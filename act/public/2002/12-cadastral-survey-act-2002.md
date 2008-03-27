@@ -9,13 +9,19 @@ assent: "2002-05-16"
 
 # Cadastral Survey Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 March 2008
 
 **Assent:** 16 May 2002
 
-This Act is administered in Land Information New Zealand.
+**Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Land Information New Zealand.
 
 <a id="DLM141998"></a>
 
@@ -52,7 +58,7 @@ The purpose of this Act is—
 
 In this Act, unless the context otherwise requires,—
 
-**Board** means the Cadastral Surveyors Licensing Board of New Zealand established by section [10](#DLM142455)
+**Board** means the Cadastral Surveyors Licensing Board of New Zealand established by [section 10](#DLM142455)
 
 **cadastral survey** means the determination and description of the spatial extent (including boundaries) of interests under a tenure system
 
@@ -80,9 +86,9 @@ In this Act, unless the context otherwise requires,—
 - (a) subsoil, airspace, and water and marine areas; and
 - (b) interests in or over land
 
-**licensed cadastral surveyor or cadastral surveyor** means a person—
+**licensed cadastral surveyor** or **cadastral surveyor** means a person—
 
-- (a) licensed as a cadastral surveyor under Part [3](#DLM142468); or
+- (a) licensed as a cadastral surveyor under [Part 3](#DLM142468); or
 - (b) deemed to be licensed as a cadastral surveyor under that Part
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
@@ -95,7 +101,7 @@ In this Act, unless the context otherwise requires,—
 
 **survey-system information** means information derived from, or relating to, survey observations in cadastral surveys
 
-**Surveyor-General** means the Surveyor-General appointed under section [5](#DLM142447)
+**Surveyor-General** means the Surveyor-General appointed under [section 5](#DLM142447)
 
 **tenure** means the kind of right or title by which land is held
 
@@ -115,7 +121,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) A person must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to hold office as the Surveyor-General.
 
-(2) No person may be appointed to hold office as Surveyor-General, and no person may be directed under section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to exercise or perform any power, act, or duty of the Surveyor-General, unless the person is or has been—
+(2) No person may be appointed to hold office as Surveyor-General, and no person may be directed under [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 to exercise or perform any power, act, or duty of the Surveyor-General, unless the person is or has been—
 
 - (a) a licensed cadastral surveyor; or
 - (b) a registered surveyor under the Survey Act 1986; or
@@ -123,7 +129,7 @@ In this Act, unless the context otherwise requires,—
 
 (3) The office of Surveyor-General may be held in conjunction with the office of chief executive.
 
-(4) However, a chief executive who has, at any time, been appointed to the office of chief executive in accordance with a direction given under section [35(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) may not, at any time, hold the office of Surveyor-General in conjunction with the office of chief executive.
+(4) However, a chief executive who has, at any time, been appointed to the office of chief executive in accordance with a direction given under [section 35(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 may not, at any time, hold the office of Surveyor-General in conjunction with the office of chief executive.
 
 1986 No 123 s 7
 
@@ -150,15 +156,15 @@ In this Act, unless the context otherwise requires,—
 
 - (a) to maintain a national geodetic system:
 - (b) to maintain a national survey control system:
-- (c) to determine how the spatial extent (including boundaries) of interests under a tenure system must be defined and described, by setting standards under section [49](#DLM142600):
-- (d) to advise the Board of any significant failures by cadastral surveyors to comply with the standards referred to in paragraph [(c)](#DLM142449):
+- (c) to determine how the spatial extent (including boundaries) of interests under a tenure system must be defined and described, by setting standards under [section 49](#DLM142600):
+- (d) to advise the Board of any significant failures by cadastral surveyors to comply with the standards referred to in paragraph (c):
 - (e) to set standards for integrating new cadastral surveys into the cadastre by the chief executive:
 - (f) to set standards for the structure, storage, and provision of cadastral survey data by the chief executive:
 - (g) to set standards for determining when cadastral survey datasets may be used to define interests under tenure systems:
 - (h) to provide advice to agencies or officers responsible under any enactment for tenure systems on matters relating to the spatial definition of interests under those systems:
 - (i) to undertake research and liaise with persons and organisations for the purposes of his or her functions:
-- (j) to audit compliance by cadastral surveyors with the standards referred to in paragraph [(c)](#DLM142449):
-- (k) to audit the exercise of the chief executive's functions under section [9(a)](#DLM142453), [(d)](#DLM142453), and [(e)](#DLM142453):
+- (j) to audit compliance by cadastral surveyors with the standards referred to in paragraph (c):
+- (k) to audit the exercise of the chief executive's functions under [section 9(a), (d), and (e)](#DLM142453):
 - (l) to perform any other functions conferred on him or her by this Act, any other enactment, or the Minister.
 
 (2) In exercising his or her functions, the Surveyor-General must have regard to—
@@ -192,7 +198,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was substituted, as from 15 December 2005, by section [3](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361124) Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 8(4): substituted, on 15 December 2005, by [section 3](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361124) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
 
 </details>
 
@@ -204,12 +210,12 @@ In this Act, unless the context otherwise requires,—
 
 For the purposes of this Act, the functions of the chief executive are—
 
-- (a) to determine whether cadastral survey datasets and cadastral surveys comply with standards set under section [7(1)(c)](#DLM142449):
+- (a) to determine whether cadastral survey datasets and cadastral surveys comply with standards set under [section 7(1)(c)](#DLM142449):
 - (b) to provide facilities to receive cadastral survey datasets:
-- (c) to set conditions for the use of the facilities referred to in paragraph [(b)](#DLM142453):
+- (c) to set conditions for the use of the facilities referred to in paragraph (b):
 - (d) to integrate new cadastral surveys into the cadastre:
 - (e) to determine the structure of, and to store and provide access to, cadastral survey data:
-- (f) to audit compliance with conditions set under paragraph [(c)](#DLM142453):
+- (f) to audit compliance with conditions set under paragraph (c):
 - (g) to exercise any other functions conferred on the chief executive by this Act or the Minister.
 
 ### Cadastral Surveyors Licensing Board of New Zealand
@@ -238,18 +244,18 @@ For the purposes of this Act, the functions of the chief executive are—
 - (f) to provide statistical information to the Minister about cadastral surveyors as requested by the Minister:
 - (g) to perform any other functions or duties conferred on it by this Act or any other enactment.
 
-(2) Fees set under subsection [(1)(c)](#DLM142456) must be set to cover only the cost of the functions of the Board.
+(2) Fees set under subsection (1)(c) must be set to cover only the cost of the functions of the Board.
 
-(3) For the purposes of subsection [(1)(d)](#DLM142456),—
+(3) For the purposes of subsection (1)(d),—
 
-- (a) the standards must relate to the competencies required by cadastral surveyors to meet the standards set by the Surveyor-General under section [7(1)(c)](#DLM142449):
+- (a) the standards must relate to the competencies required by cadastral surveyors to meet the standards set by the Surveyor-General under [section 7(1)(c)](#DLM142449):
 - (b) the standards must also relate to the legislative requirements for the subdivision of land to the extent that they are relevant to cadastral surveying:
 - (c) the standards must take into account any assignments for the Survey Board of New Zealand begun by applicants before the commencement of this Act for completion after the commencement of this Act:
-- (d) the Board may conduct, or arrange for the conduct of, examinations for the purpose of determining whether persons proposing to apply or applying for licences under this Act meet the standards set under subsection [(1)(d)](#DLM142456).
+- (d) the Board may conduct, or arrange for the conduct of, examinations for the purpose of determining whether persons proposing to apply or applying for licences under this Act meet the standards set under subsection (1)(d).
 
-(4) The Board must, from time to time, for the purpose of setting standards under subsection [(1)(d)](#DLM142456), consult the Surveyor-General about the competencies required by licensed cadastral surveyors to meet standards for cadastral surveying set by or under this Act.
+(4) The Board must, from time to time, for the purpose of setting standards under subsection (1)(d), consult the Surveyor-General about the competencies required by licensed cadastral surveyors to meet standards for cadastral surveying set by or under this Act.
 
-(5) For the purposes of subsection [(1)(d)](#DLM142456), the Board may, before issuing standards under that provision, adopt and apply the competencies that applied, immediately before the commencement of this Act, to the registration of surveyors.
+(5) For the purposes of subsection (1)(d), the Board may, before issuing standards under that provision, adopt and apply the competencies that applied, immediately before the commencement of this Act, to the registration of surveyors.
 
 1986 No 123 s 14
 
@@ -260,9 +266,9 @@ For the purposes of this Act, the functions of the chief executive are—
 (1) For the purpose of performing its functions and duties, the Board—
 
 - (a) has full capacity to undertake any activity, do any act, or enter into any transaction; and
-- (b) for the purposes of paragraph [(a)](#DLM142457), has full rights, powers, and privileges.
+- (b) for the purposes of paragraph (a), has full rights, powers, and privileges.
 
-(2) Subsection [(1)](#DLM142457) applies subject to this Act, any other enactment, and the general law.
+(2) Subsection (1) applies subject to this Act, any other enactment, and the general law.
 
 (3) The capacity, rights, powers, and privileges of the Board are not affected by a vacancy in its membership.
 
@@ -272,7 +278,7 @@ For the purposes of this Act, the functions of the chief executive are—
 
 (1) The membership of the Board consists of—
 
-- (a) 5 members appointed by the Minister in accordance with subsection [(2)](#DLM142458); and
+- (a) 5 members appointed by the Minister in accordance with subsection (2); and
 - (b) the Surveyor-General.
 
 (2) The Minister must, by notice in the *Gazette*, appoint—
@@ -283,7 +289,7 @@ For the purposes of this Act, the functions of the chief executive are—
 - (b) 2 persons who are or have been licensed cadastral surveyors and who have not been nominated by a body or bodies representing licensed cadastral surveyors; and
 - (c) 1 person who is not and never has been a licensed cadastral surveyor and who is not employed in, and does not represent, the surveying profession.
 
-(3) The Board must elect 1 of the persons appointed under subsection [(1)(a)](#DLM142458) to be the chairperson of the Board.
+(3) The Board must elect one of the persons appointed under subsection (1)(a) to be the chairperson of the Board.
 
 (4) In this section, **licensed cadastral surveyor** includes a person who, immediately before the commencement of this Act, was a registered surveyor under the Survey Act 1986.
 
@@ -293,7 +299,7 @@ For the purposes of this Act, the functions of the chief executive are—
 
 #### 14 Further provisions relating to Board and its members
 
-Schedule [1](#DLM142640) applies to the board and its members.
+[Schedule 1](#DLM142640) applies to the Board and its members.
 
 <a id="DLM142461"></a>
 
@@ -312,7 +318,7 @@ No member or employee of the Board is personally liable for any—
 
 (2) The money may be applied only to the payment of any expenditure incurred by the Board in the performance of its functions and duties or the exercise of its powers.
 
-(3) The Board may invest any money for the time being not required for any of the purposes referred to in subsection [(2)](#DLM142462) in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+(3) The Board may invest any money for the time being not required for any of the purposes referred to in subsection (2) in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
 
 1986 No 123 s 76
 
@@ -359,7 +365,7 @@ The Board may, in any financial year, expend for purposes not authorised by any 
   - (ii) specifying how they can obtain the annual report; and
 - (b) make a copy of its annual report available to all cadastral surveyors.
 
-(4) The Board complies with subsection [(3)(b)](#DLM142467) if it publishes its annual report on the Internet.
+(4) The Board complies with subsection (3)(b) if it publishes its annual report on the Internet.
 
 1986 No 123 s 21
 
@@ -387,7 +393,7 @@ The Board may, in any financial year, expend for purposes not authorised by any 
 - (a) cause the register or any part of it to be published in the form, whether abbreviated or not, that it thinks fit; and
 - (b) charge any person who wishes to purchase a copy of the register or part of the register.
 
-(6) The fee charged under subsection [(5)(b)](#DLM142469) must be not more than the fee that may be charged by a department of State for providing information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+(6) The fee charged under subsection (5)(b) must be not more than the fee that may be charged by a department of State for providing information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 1986 No 123 s 35
 
@@ -398,9 +404,9 @@ The Board may, in any financial year, expend for purposes not authorised by any 
 (1) A person, on payment of the prescribed fee, is entitled to be licensed as a cadastral surveyor if the person satisfies the Board—
 
 - (a) that he or she meets the Board's standards for the licensing of cadastral surveyors; and
-- (b) that he or she is not precluded from holding a licence because of an order made by the Board under section [39](#DLM142489).
+- (b) that he or she is not precluded from holding a licence because of an order made by the Board under [section 39](#DLM142489).
 
-(2) This section applies subject to section [23](#DLM142471).
+(2) This section applies subject to [section 23](#DLM142471).
 
 1986 No 123 s 37
 
@@ -408,9 +414,9 @@ The Board may, in any financial year, expend for purposes not authorised by any 
 
 #### 23 Character of applicant
 
-(1) A person must not be licensed under this Part if the person has, within 5 years before applying to be licensed under this Part, been convicted of an offence under any of sections [217 to 281](../1961/43-crimes-act-1961.md#DLM329886) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+(1) A person must not be licensed under this Part if the person has, within 5 years before applying to be licensed under this Part, been convicted of an offence under any of [sections 217 to 281](../1961/43-crimes-act-1961.md#DLM329886) of the Crimes Act 1961.
 
-(2) Subsection [(1)](#DLM142471) does not apply if the District Court makes an order exempting the person from that subsection.
+(2) Subsection (1) does not apply if the District Court makes an order exempting the person from that subsection.
 
 (3) An order may be made on the terms and conditions (if any) that the court thinks fit.
 
@@ -431,7 +437,7 @@ Every application for a licence under this Part must be made to the Board and mu
 (2) In considering an application for a licence, the Board must—
 
 - (a) observe the rules of natural justice; and
-- (b) without limiting paragraph [(a)](#DLM142473), give the applicant—
+- (b) without limiting paragraph (a), give the applicant—
   - (i) notice of any matter that might result in his or her application being declined; and
   - (ii) a reasonable opportunity to make submissions to the Board on the matter.
 
@@ -513,12 +519,12 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (b) be entered in the register of cadastral surveyors; and
 - (c) pay to the Board, for the purposes of this section, the amount determined by the Board.
 
-(2) The amount determined by the Board under subsection [(1)(c)](#DLM142480) must—
+(2) The amount determined by the Board under subsection (1)(c) must—
 
 - (a) be paid by a date determined by the Board; and
 - (b) not exceed the fee payable under section 47(4) of the Survey Act 1986 for the year 1 July 2001 to 30 June 2002.
 
-(3) A person who does not pay the amount determined by the Board by the date determined by the Board must be treated from that date as not holding a licence under subsection [(1)(a)](#DLM142480).
+(3) A person who does not pay the amount determined by the Board by the date determined by the Board must be treated from that date as not holding a licence under subsection (1)(a).
 
 1986 No 123 s 36
 
@@ -535,16 +541,16 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 (3) The members of the Survey Board of New Zealand holding office at the commencement of this Act must—
 
-- (a) conduct the examinations referred to in subsection [(1)](#DLM142481), and do everything else necessary to determine whether a certificate of competency should be issued to the person; and
+- (a) conduct the examinations referred to in subsection (1), and do everything else necessary to determine whether a certificate of competency should be issued to the person; and
 - (b) issue a certificate of competency to the person if the person satisfies the members about the matters specified in regulation 3 of the Surveyors Professional Regulations 1977; and
 - (c) advise the Cadastral Surveyors Licensing Board of New Zealand accordingly.
 
-(4) On receiving advice under subsection [(3)](#DLM142481), the Cadastral Surveyors Licensing Board of New Zealand must—
+(4) On receiving advice under subsection (3), the Cadastral Surveyors Licensing Board of New Zealand must—
 
 - (a) enter the name of the person concerned in the register of cadastral surveyors; and
 - (b) issue a licence to the person.
 
-(5) This section applies subject to section [23](#DLM142471).
+(5) This section applies subject to [section 23](#DLM142471).
 
 (6) For the purposes of this section, the Surveyors Professional Regulations 1977 continue to apply as if they had not been revoked by this Act.
 
@@ -554,11 +560,19 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 <a id="DLM142483"></a>
 
-#### 34 Professional Misconduct
+#### 34 Interpretation
 
-For the purposes of this Part, **professional misconduct** means the professional misconduct described in Schedule [2](#DLM142646).
+In this Part, unless the context otherwise requires,—
 
-1986 No 123 s 48
+**licensed cadastral surveyor** or **cadastral surveyor** includes a former licensed cadastral surveyor and a person who was a registered surveyor under the Survey Act 1986
+
+**professional misconduct** means the professional misconduct described in [Schedule 2](#DLM142646).
+
+<details><summary>Amendment history</summary>
+
+- Section 34: substituted, on 27 March 2008, by [section 4](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208607) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+
+</details>
 
 <a id="DLM142485"></a>
 
@@ -579,13 +593,19 @@ For the purposes of this Part, **professional misconduct** means the professiona
 - (a) must inform the cadastral surveyor concerned of the complaint; and
 - (b) may proceed to investigate the complaint.
 
-(4) For the purposes of an investigation, the Surveyor-General must provide to the Board any information he or she holds that is relevant to the complaint.
+(4) For the purposes of an investigation, the Surveyor-General or the chief executive must provide to the Board any information he or she holds that is relevant to the complaint.
 
 (5) As soon as practicable after receiving the complaint or completing an investigation of the complaint, as the case may be, the Board must decide whether to accept or decline the complaint.
 
-(6) The Board must, immediately after making a decision under subsection [(5)](#DLM142485), give written notice of the decision to the person who made the complaint and the cadastral surveyor concerned.
+(6) The Board must, immediately after making a decision under subsection (5), give written notice of the decision to the person who made the complaint and the cadastral surveyor concerned.
 
 1986 No 123 s 49
+
+<details><summary>Amendment history</summary>
+
+- Section 35(4): amended, on 27 March 2008, by [section 5](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208614) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+
+</details>
 
 <a id="DLM142486"></a>
 
@@ -597,17 +617,17 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 #### 37 Procedure if Board accepts complaint
 
-(1) If the Board accepts a complaint, the Board must, in the notice to the cadastral surveyor concerned given under section [35(6)](#DLM142485),—
+(1) If the Board accepts a complaint, the Board must, in the notice to the cadastral surveyor concerned given under [section 35(6)](#DLM142485),—
 
-- (a) state that the Board has reason to believe that 1 or more grounds exist entitling it to exercise its disciplinary powers under section [39](#DLM142489); and
+- (a) state that the Board has reason to believe that 1 or more grounds exist entitling it to exercise its disciplinary powers under [section 39](#DLM142489); and
 - (b) provide particulars that will clearly inform the cadastral surveyor of the ground or grounds; and
 - (c) specify a date, being not less than 28 days after the service of the notice, on which the Board intends to hear the matter.
 
 (2) The notice may also require the cadastral surveyor to notify the Board in writing, not later than 14 days before the date proposed for the hearing, whether or not he or she intends to appear before the Board at the hearing.
 
-(3) If the cadastral surveyor fails to notify his or her intention under subsection [(2)](#DLM142487), the cadastral surveyor is entitled to appear and be heard only on any conditions as to the payment of costs and expenses or otherwise as the Board thinks fit.
+(3) If the cadastral surveyor fails to notify his or her intention under subsection (2), the cadastral surveyor is entitled to appear and be heard only on any conditions as to the payment of costs and expenses or otherwise as the Board thinks fit.
 
-1986 No 123 s 50(1) to (4)
+1986 No 123 s 50(1)–(4)
 
 <a id="DLM142488"></a>
 
@@ -628,7 +648,7 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 (4) The Board's decision on the hearing of the complaint is the decision of the majority of members present at the hearing.
 
-(5) An order of the Board made under section [39](#DLM142489) must—
+(5) An order of the Board made under [section 39](#DLM142489) must—
 
 - (a) be recorded in writing; and
 - (b) contain a statement of the reasons on which the order is based; and
@@ -637,14 +657,14 @@ The Board is not required to investigate, and may decline to accept, a complaint
   - (ii) the time within which notice of an appeal must be given; and
 - (d) be signed by the Chairperson.
 
-(6) An order made in accordance with subsection [(5)](#DLM142488)—
+(6) An order made in accordance with subsection (5)—
 
 - (a) must be served on the cadastral surveyor; and
 - (b) takes effect from—
   - (i) the date it is served on the cadastral surveyor; or
   - (ii) a later date (if any) specified by the Board in the order.
 
-1986 No 123 s 50(6) to (12)
+1986 No 123 s 50(6)–(12)
 
 <a id="DLM142489"></a>
 
@@ -652,7 +672,7 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 (1) This section applies if the Board, after conducting a hearing in accordance with this Part, is satisfied that a licensed cadastral surveyor—
 
-- (a) has been convicted, whether before or after the cadastral surveyor became licensed, by any court in New Zealand of an offence against any of sections [217 to 281](../1961/43-crimes-act-1961.md#DLM329886) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), or by any court overseas against similar provisions; or
+- (a) has been convicted, whether before or after the cadastral surveyor became licensed, by any court in New Zealand of an offence against any of [sections 217 to 281](../1961/43-crimes-act-1961.md#DLM329886) of the Crimes Act 1961, or by any court overseas against similar provisions; or
 - (b) has been guilty of professional misconduct.
 
 (2) The Board may do 1 or more of the following:
@@ -661,7 +681,7 @@ The Board is not required to investigate, and may decline to accept, a complaint
 - (b) order that the cadastral surveyor's licence, and his or her entitlement to obtain a renewal of the licence, be suspended for a period not exceeding 3 years:
 - (c) order that the cadastral surveyor may, for a period not exceeding 3 years, practise but only subject to any conditions as to employment, supervision, relevant training or education, or otherwise that the Board may specify in the order.
 
-(3) The Board may order the cadastral surveyor concerned to pay any costs and expenses of, and incidental to, the hearing or any investigation conducted under section [35](#DLM142485) in relation to a complaint forming the subject of any hearing, including the costs of any field inspections undertaken for the purpose of testing the accuracy of any cadastral survey and the costs of remedying any defect in any such cadastral survey.
+(3) The Board may order the cadastral surveyor concerned to pay any costs and expenses of, and incidental to, the hearing or any investigation conducted under [section 35](#DLM142485) in relation to a complaint forming the subject of any hearing, including the costs of any field inspections undertaken for the purpose of testing the accuracy of any cadastral survey and the costs of remedying any defect in any such cadastral survey.
 
 (4) The Board must not make an order in respect of any offence committed by any person before the date on which he or she became licensed if, at that date, the Board was aware of his or her conviction in respect of the offence.
 
@@ -679,13 +699,13 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 #### 40 Powers and rights of Board and persons involved in proceedings of Board
 
-(1) The Board has and may exercise, for the purposes of any hearing under section [38](#DLM142488), the same powers as are conferred on Commissions of Inquiry by sections [4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145), [4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), and [4D to 8](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
+(1) The Board has and may exercise, for the purposes of any hearing under [section 38](#DLM142488), the same powers as are conferred on Commissions of Inquiry by [sections 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145), [4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), and [4D to 8](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157) of the Commissions of Inquiry Act 1908.
 
-(2) Sections [4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145), [4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), and [4D to 8](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) apply to all persons involved in any capacity in any hearing under section [38](#DLM142488) as if it were an inquiry conducted by a Commission under that Act.
+(2) [Sections 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145), [4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), and [4D to 8](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157) of the Commissions of Inquiry Act 1908 apply to all persons involved in any capacity in any hearing under [section 38](#DLM142488) as if it were an inquiry conducted by a Commission under that Act.
 
-(3) A cadastral surveyor in respect of whom a hearing is conducted under section [38](#DLM142488) is entitled to appear and be heard, either personally or by his or her representative, at the hearing.
+(3) A cadastral surveyor in respect of whom a hearing is conducted under [section 38](#DLM142488) is entitled to appear and be heard, either personally or by his or her representative, at the hearing.
 
-(4) The Board has, in relation to any hearing under section [38](#DLM142488), and any decision or order made on any such hearing, the same immunities and privileges as a District Court Judge has in the exercise of his or her civil jurisdiction.
+(4) The Board has, in relation to any hearing under [section 38](#DLM142488), and any decision or order made on any such hearing, the same immunities and privileges as a District Court Judge has in the exercise of his or her civil jurisdiction.
 
 1986 No 123 s 52
 
@@ -696,18 +716,18 @@ The Board is not required to investigate, and may decline to accept, a complaint
 (1) This section applies to a person who is dissatisfied with the whole or any part of—
 
 - (a) any decision of the Board relating to an application by the person for a licence:
-- (b) any decision by the Board under section [35](#DLM142485) or section [36](#DLM142486) to decline to accept a complaint:
-- (c) any order of the Board under section [39](#DLM142489) relating to him or her.
+- (b) any decision by the Board under [section 35](#DLM142485) or [section 36](#DLM142486) to decline to accept a complaint:
+- (c) any order of the Board under [section 39](#DLM142489) relating to him or her.
 
 (2) The person may, within 28 days after notice of the decision or order has been communicated to him or her by the Board or within any further time that the District Court may allow on application made before or after the expiration of that period, appeal to the District Court against the decision or order, as the case may be.
 
-(3) The Court must, as soon as practicable, hear the appeal, and may confirm, reverse, or modify the decision of the Board, or may refer the matter back to the Board in accordance with rules of Court, and may give any decision that the Board could have given in respect of the matter.
+(3) The court must, as soon as practicable, hear the appeal, and may confirm, reverse, or modify the decision of the Board, or may refer the matter back to the Board in accordance with rules of court, and may give any decision that the Board could have given in respect of the matter.
 
-(4) This section does not give the Court power to review any part of the Board's decision other than the part against which the appellant has appealed.
+(4) This section does not give the court power to review any part of the Board's decision other than the part against which the appellant has appealed.
 
-(5) Subject to any order of the Court, every decision or order of the Board against which an appeal is lodged continues in force and has effect according to its tenor pending the determination of the appeal.
+(5) Subject to any order of the court, every decision or order of the Board against which an appeal is lodged continues in force and has effect according to its tenor pending the determination of the appeal.
 
-(6) On any appeal under this section, the Court may make an order for the payment by the Board, or by the appellant, of the costs incurred in respect of the appeal by the other party to the appeal.
+(6) On any appeal under this section, the court may make an order for the payment by the Board, or by the appellant, of the costs incurred in respect of the appeal by the other party to the appeal.
 
 (7) The decision of the District Court on any such appeal is final.
 
@@ -717,9 +737,9 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 #### 42 Suspensions and conditions must be entered in register
 
-(1) The Board must enter in the register at the entry for the appropriate cadastral surveyor the fact that any suspension or condition of practice has been imposed upon him or her under section [39](#DLM142489) and the terms of the suspension or condition.
+(1) The Board must enter in the register at the entry for the appropriate cadastral surveyor the fact that any suspension or condition of practice has been imposed upon him or her under [section 39](#DLM142489) and the terms of the suspension or condition.
 
-(2) An entry made in the register under subsection [(1)](#DLM142492) must be removed on the expiry of the period of suspension or the lifting of the suspension by the Board or the District Court.
+(2) An entry made in the register under subsection (1) must be removed on the expiry of the period of suspension or the lifting of the suspension by the Board or the District Court.
 
 1986 No 123 s 54
 
@@ -729,7 +749,7 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 (1) A cadastral surveyor whose licence is cancelled or suspended under this Part must, within 14 days after the date on which written notice of the cancellation or suspension has been given to him or her, deliver to the Board the current licence issued to him or her under this Act.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who wilfully fails to comply with subsection [(1)](#DLM142493).
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who wilfully fails to comply with subsection (1).
 
 <a id="DLM142494"></a>
 
@@ -737,8 +757,8 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 (1) This section applies to—
 
-- (a) a decision or order made by the Board under section [39](#DLM142489) in respect of any licensed cadastral surveyor and no appeal has been brought against the decision or order:
-- (b) an order made by any court in respect of any appeal under section [41](#DLM142491) by a licensed cadastral surveyor.
+- (a) a decision or order made by the Board under [section 39](#DLM142489) in respect of any licensed cadastral surveyor and no appeal has been brought against the decision or order:
+- (b) an order made by any court in respect of any appeal under [section 41](#DLM142491) by a licensed cadastral surveyor.
 
 (2) The Board may publish a notice stating the effect of the decision or order in the *Gazette* and any other publications as the Board thinks fit.
 
@@ -770,14 +790,14 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 (3) A cadastral surveyor is responsible for a cadastral survey conducted by a person acting under his or her direction.
 
-(4) Subsection [(2)](#DLM142498) applies subject to subsection [(5)](#DLM142498) and section [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(4) Subsection (2) applies subject to subsection (5) and [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
 
 (5) If the Surveyor-General considers in a particular case that compliance with the requirements of any standards or rules under this Part is impractical or unreasonable, the Surveyor-General may—
 
 - (a) grant an exemption from the requirements; or
 - (b) specify alternative requirements.
 
-(6) Compliance with alternative requirements must be treated as compliance with subsection [(2)](#DLM142498).
+(6) Compliance with alternative requirements must be treated as compliance with subsection (2).
 
 <a id="DLM142499"></a>
 
@@ -785,7 +805,9 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring cadastral surveyors to provide cadastral survey datasets, or specified parts or classes of cadastral survey datasets, to the chief executive as digital cadastral survey datasets.
 
-(2) The Minister must not make a recommendation under subsection [(1)](#DLM142499) unless the Minister has consulted the body or bodies representing cadastral surveyors.
+(2) The Minister must not make a recommendation under subsection (1) unless the Minister has consulted the body or bodies representing cadastral surveyors.
+
+(2A) A cadastral surveyor must comply with regulations made under subsection (1) unless the chief executive has determined that it is impractical or unreasonable to provide or receive a cadastral survey dataset, or specified parts or classes of cadastral survey datasets, as digital cadastral survey datasets for the purposes of subsection (1).
 
 (3) The Governor-General may, by Order in Council, make regulations prescribing—
 
@@ -800,10 +822,16 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 (4) The [Survey (Departmental Fees and Charges) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/109-survey-departmental-fees-and-charges-regulations-1998.md), to the extent applicable,—
 
-- (a) continue in force as if they had been made under subsection [(3)](#DLM142499); and
-- (b) may be amended or revoked as if they had been made under subsection [(3)](#DLM142499).
+- (a) continue in force as if they had been made under subsection (3); and
+- (b) may be amended or revoked as if they had been made under subsection (3).
 
 1986 No 123 s 80
+
+<details><summary>Amendment history</summary>
+
+- Section 48(2A): inserted, on 27 March 2008, by [section 6](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208615) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+
+</details>
 
 <a id="DLM142600"></a>
 
@@ -816,7 +844,7 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 (2) Before making any rules under this section, the Surveyor-General must consult—
 
-- (a) the Board in relation to rules that have implications for the standards set by the Board under section [11(1)(d)](#DLM142456); and
+- (a) the Board in relation to rules that have implications for the standards set by the Board under [section 11(1)(d)](#DLM142456); and
 - (b) the body or bodies representing cadastral surveyors; and
 - (c) if the standards will affect a tenure system, the agency or officer responsible for the tenure system.
 
@@ -835,12 +863,12 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 (5) The Surveyor-General must—
 
-- (a) notify rules made under this section in a publication of a body referred to in subsection [(2)(b)](#DLM142600); and
+- (a) notify rules made under this section in a publication of a body referred to in subsection (2)(b); and
 - (b) supply, on request for a reasonable fee, a copy of rules made under this section.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 15 December 2005, by section [4](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361125) Cadastral Survey Amendment Act 2005 (2005 No 92) by substituting the words “survey marks” for the words “cadastral survey marks”.
+- Section 49(1)(a): amended, on 15 December 2005, by [section 4](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361125) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
 
 </details>
 
@@ -848,35 +876,41 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 #### 50 Transitional provision: Surveyor-General's rules
 
-(1) On and from the commencement of this Act, the provisions specified in subsection [(2)](#DLM142602)—
+*\[Expired\]*
 
-- (a) have effect as if they—
-  - (i) were rules made under section [49](#DLM142600); and
-  - (ii) had been amended in the manner specified in Schedule [3](#DLM142649); and
-- (b) may be amended or replaced under section [49](#DLM142600).
+<details><summary>Amendment history</summary>
 
-(2) The provisions are—
+- Section 50: expired, on 2 June 2003, by [section 51](#DLM142603).
 
-- (a) sections 57, 58, and 60 of the Survey Act 1986; and
-- (b) the Survey Regulations 1998.
+</details>
 
 <a id="DLM142603"></a>
 
-#### 51 Expiry of section [50](#DLM142602)
+#### 51 Expiry of section 50
 
-Section [50](#DLM142602) expires at the end of 12 months after the commencement of this Act.
+[Section 50](#DLM142602) expires at the end of 12 months after the commencement of this Act.
 
 <a id="DLM142604"></a>
 
 #### 52 Correction of errors in survey
 
-(1) If an error is found in a cadastral survey dataset affecting any title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any title or tenure under any other Act, the Surveyor-General may, in writing, require the cadastral surveyor responsible for the error to undertake the work necessary to correct the error.
+(1) If an error is found in a cadastral survey dataset affecting any title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any title or tenure under any other Act, the Surveyor-General may, in writing, require the cadastral surveyor responsible for the error to undertake, or arrange to be undertaken, the work necessary to correct the error within a time that the Surveyor-General considers reasonable.
 
-(2) Subsection [(1)](#DLM142604) does not limit—
+(2) Subsection (1) does not limit—
 
-- (a) the powers granted in sections [7](../1908/33-crown-grants-act-1908.md#DLM139519) and [46](../1908/33-crown-grants-act-1908.md#DLM139803) of the [Crown Grants Act 1908](../1908/33-crown-grants-act-1908.md#DLM139195):
-- (b) the powers of the Registrar under sections [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or the provisions of section [170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act:
+- (a) the powers granted in [sections 7](../1908/33-crown-grants-act-1908.md#DLM139519) and [46](../1908/33-crown-grants-act-1908.md#DLM139803) of the Crown Grants Act 1908:
+- (b) the powers of the Registrar under [sections 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, or the provisions of [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act:
 - (c) the powers of any court under any enactment.
+
+(3) In subsection (1), **cadastral surveyor** includes a former licensed cadastral surveyor and a person who was a registered surveyor under the Survey Act 1986.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1): amended, on 27 March 2008, by [section 7(1)(a)](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208616) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+- Section 52(1): amended, on 27 March 2008, by [section 7(1)(b)](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208616) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+- Section 52(3): added, on 27 March 2008, by [section 7(2)](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208616) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+
+</details>
 
 <a id="DLM142605"></a>
 
@@ -887,11 +921,11 @@ Section [50](#DLM142602) expires at the end of 12 months after the commencement 
 - (a) enter and re-enter any land at reasonable times, with or without any assistants, aircraft, boats, vehicles, appliances, machinery, and equipment that are reasonably necessary for the conduct of the cadastral survey or to install the survey mark; and
 - (b) on any land, do all things necessary or required of him or her for the proper conduct of the cadastral survey or the installation of the survey mark.
 
-(2) Before exercising any of the powers conferred by subsection [(1)](#DLM142605) in respect of any land that is not a road, the person doing so must, if practicable, give reasonable notice to the occupier of the land of the intention to exercise those powers.
+(2) Before exercising any of the powers conferred by subsection (1) in respect of any land that is not a road, the person doing so must, if practicable, give reasonable notice to the occupier of the land of the intention to exercise those powers.
 
-(3) Subsection [(1)](#DLM142605) does not confer on any person the power to enter any dwellinghouse or other building unless the entry is authorised by a warrant given by a District Court Judge on written application on oath, which must not be granted unless the Judge is satisfied that reasonable efforts have been made to obtain consent to the entry and that the entry is necessary for the purpose of conducting a cadastral survey.
+(3) Subsection (1) does not confer on any person the power to enter any dwellinghouse or other building unless the entry is authorised by a warrant given by a District Court Judge on written application on oath, which must not be granted unless the Judge is satisfied that reasonable efforts have been made to obtain consent to the entry and that the entry is necessary for the purpose of conducting a cadastral survey.
 
-(4) A person exercising any power under subsection [(1)](#DLM142605) must produce evidence of his or her identity and authority to exercise the powers conferred by this section—
+(4) A person exercising any power under subsection (1) must produce evidence of his or her identity and authority to exercise the powers conferred by this section—
 
 - (a) if practicable on first entering the land or premises; and
 - (b) whenever subsequently reasonably requested to do so.
@@ -925,16 +959,16 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who (having taken, destroyed, or altered the position of, or markings on, a survey mark) fails to notify the taking, destruction, or alteration to the Surveyor-General as soon as practicable after doing so.
 
-(3) Every person who is convicted of an offence against subsection [(1)](#DLM142608) or subsection [(2)](#DLM142608) is also liable to pay the costs (including any associated cadastral survey costs) of repairing, replacing, or restoring to its proper position, or restoring the markings on, the survey mark concerned.
+(3) Every person who is convicted of an offence against subsection (1) or subsection (2) is also liable to pay the costs (including any associated cadastral survey costs) of repairing, replacing, or restoring to its proper position, or restoring the markings on, the survey mark concerned.
 
-(4) The costs in subsection [(3)](#DLM142608) are—
+(4) The costs in subsection (3) are—
 
 - (a) the costs as assessed by a District Court Judge; and
 - (b) recoverable as if they were a fine.
 
 (5) This section does not apply to anything done with the prior written approval of the Surveyor-General.
 
-(6) The Surveyor-General may give approval under subsection [(5)](#DLM142608) subject to any terms and conditions that the Surveyor-General thinks fit relating to—
+(6) The Surveyor-General may give approval under subsection (5) subject to any terms and conditions that the Surveyor-General thinks fit relating to—
 
 - (a) repairing, replacing, or restoring to its proper position, or restoring the markings on, a survey mark; or
 - (b) making payment for any of those things to be done.
@@ -943,9 +977,9 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 55 was amended, as from 15 December 2005, by section [5(1)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) Cadastral Survey Amendment Act 2005 (2005 No 92) by omitting the word “cadastral”.
-- Subsection (3) was amended, as from 15 December 2005, by section [5(2)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) Cadastral Survey Amendment Act 2005 (2005 No 92) by substituting the words “survey mark” for the words “cadastral survey mark”.
-- Section (6)(a) was amended, as from 15 December 2005, by section [5(3)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) Cadastral Survey Amendment Act 2005 (2005 No 92) by omitting the word “cadastral”.
+- Section 55 heading: amended, on 15 December 2005, by [section 5(1)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 55(3): amended, on 15 December 2005, by [section 5(2)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 55(6)(a): amended, on 15 December 2005, by [section 5(3)](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361126) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
 
 </details>
 
@@ -966,7 +1000,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, not being a licensed cadastral surveyor or a person acting under the direction of a licensed cadastral surveyor, performs or executes, or undertakes to perform or execute, anything for the purposes of a cadastral survey.
 
-(2) However, subsection [(1)](#DLM142613) does not apply to anything done under the authority of another enactment by a person who is not a licensed cadastral surveyor.
+(2) However, subsection (1) does not apply to anything done under the authority of another enactment by a person who is not a licensed cadastral surveyor.
 
 1986 No 123 s 70
 
@@ -988,11 +1022,11 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 59 Infringement offences
 
-In sections [60 to 63](#DLM142621),—
+In [sections 60 to 63](#DLM142621),—
 
 **infringement fee**, in relation to an infringement offence, means $200
 
-**infringement offence** means an offence under any of sections [54 to 57](#DLM142607).
+**infringement offence** means an offence under any of [sections 54 to 57](#DLM142607).
 
 <a id="DLM142621"></a>
 
@@ -1001,7 +1035,7 @@ In sections [60 to 63](#DLM142621),—
 If any person is alleged to have committed an infringement offence, the person may either—
 
 - (a) be proceeded against for the alleged offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
-- (b) be served with an infringement notice under section [61](#DLM142622).
+- (b) be served with an infringement notice under [section 61](#DLM142622).
 
 <a id="DLM142622"></a>
 
@@ -1014,7 +1048,7 @@ If any person is alleged to have committed an infringement offence, the person m
 - (a) by delivering it personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it by post addressed to the person at the person's last known place of residence or business.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person under subsection [(2)(b)](#DLM142622) is to be treated as having been served on the person when it was so posted.
+(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person under subsection (2)(b) is to be treated as having been served on the person when it was so posted.
 
 (4) An infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -1022,18 +1056,24 @@ If any person is alleged to have committed an infringement offence, the person m
 - (b) the amount of the infringement fee; and
 - (c) the address of the place at which the infringement fee may be paid; and
 - (d) the time within which the infringement fee must be paid; and
-- (e) a summary of the provisions of section [21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
 - (f) a statement that the person served with the notice has a right to request a hearing; and
 - (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
 - (h) any other particulars that are prescribed.
 
-(5) If an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with section [21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and, in that case, the provisions of that section apply with all necessary modifications.
+(5) If an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and, in that case, the provisions of that section apply with all necessary modifications.
 
 <a id="DLM142623"></a>
 
 #### 62 Payment of infringement fees
 
-All infringement fees paid in respect of infringement offences must be paid into the Crown Bank Account.
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 62: amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM142624"></a>
 
@@ -1047,11 +1087,11 @@ The Governor-General may, by Order in Council, make regulations prescribing the 
 
 <a id="DLM142626"></a>
 
-#### 64 Dissolution of survey board of New Zealand
+#### 64 Dissolution of Survey Board of New Zealand
 
 (1) In this section,—
 
-**new Board** means the Cadastral Surveyors Licensing Board of New Zealand established by section [10](#DLM142455)
+**new Board** means the Cadastral Surveyors Licensing Board of New Zealand established by [section 10](#DLM142455)
 
 **old Board** means the Survey Board of New Zealand constituted by the Survey Act 1986.
 
@@ -1067,7 +1107,7 @@ The Governor-General may, by Order in Council, make regulations prescribing the 
 
 #### 65 Dissolution of New Zealand Institute of Surveyors
 
-(1) Despite section [68(2)](#DLM142638), the New Zealand Institute of Surveyors (the **Institute**) continues in existence for the purposes of this section.
+(1) Despite [section 68(2)](#DLM142638), the New Zealand Institute of Surveyors (the **Institute**) continues in existence for the purposes of this section.
 
 (2) The Institute must, as soon as practicable after this Act comes into force, nominate, by notice in the *Gazette*, for the purposes of this section, a society (the **society**) registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), whether registered before or after the commencement of this section.
 
@@ -1080,7 +1120,7 @@ The Governor-General may, by Order in Council, make regulations prescribing the 
 - (e) every employee of the Institute becomes an employee of the society on the same terms and conditions as applied immediately before becoming an employee of the society:
 - (f) all proceedings by or against the Institute may be continued, completed, or enforced by or against the society.
 
-(4) The employment agreement of an employee who becomes an employee of the society under subsection [(3)(e)](#DLM142631) is to be treated as not having been broken, and the employee is not entitled to any payment or benefit because the employee becomes an employee of the society under that provision.
+(4) The employment agreement of an employee who becomes an employee of the society under subsection (3)(e) is to be treated as not having been broken, and the employee is not entitled to any payment or benefit because the employee becomes an employee of the society under that provision.
 
 (5) In this section, **property**—
 
@@ -1088,6 +1128,12 @@ The Governor-General may, by Order in Council, make regulations prescribing the 
 - (b) includes—
   - (i) every type of estate and interest in property; and
   - (ii) money.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3): 26 August 2002 date appointed for the purposes of section 65(3) of the Cadastral Survey Act 2002, on 26 July 2002, by the [Cadastral Survey (Dissolution of New Zealand Institute of Surveyors) Order 2002](../../../secondary-legislation/pco-drafted/2002/214-cadastral-survey-dissolution-of-new-zealand-institute-of-surveyors-order-2002.md#DLM139033) (SR 2002/214).
+
+</details>
 
 <a id="DLM142635"></a>
 
@@ -1113,16 +1159,16 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 #### 68 Consequential amendments and repeals
 
-(1) The Acts specified in Schedule [4](#DLM142674) are amended in the manner indicated in that schedule.
+(1) The Acts specified in [Schedule 4](#DLM142674) are amended in the manner indicated in that schedule.
 
-(2) The enactments specified in Part [1](#DLM142690) of Schedule 5 are repealed.
+(2) The enactments specified in [Part 1](#DLM142690) of Schedule 5 are repealed.
 
-(3) The regulations specified in Part [2](#DLM142694) of Schedule 5 are revoked.
+(3) The regulations specified in [Part 2](#DLM142694) of Schedule 5 are revoked.
 
 (4) All surveys, matters, and proceedings commenced under the Survey Regulations 1998 that were pending or in progress on the commencement of this Act—
 
 - (a) may be continued, dealt with, and completed under those regulations as if they had not been revoked; and
-- (b) may be enforced under rules made under section [49](#DLM142600), or under provisions that have effect as if they were rules made under that section, as if continued, dealt with, and completed under those rules.
+- (b) may be enforced under rules made under [section 49](#DLM142600), or under provisions that have effect as if they were rules made under that section, as if continued, dealt with, and completed under those rules.
 
 <a id="DLM142639"></a>
 
@@ -1130,7 +1176,7 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 (1) A reference in another enactment to a chief surveyor in the context of cadastral surveys or an interest under a tenure system is to be read as a reference to the Surveyor-General.
 
-(2) A reference in another enactment to a plan that subsection [(3)](#DLM142639) applies to is to be read as including a digital cadastral survey dataset.
+(2) A reference in another enactment to a plan that subsection (3) applies to is to be read as including a digital cadastral survey dataset.
 
 (3) This subsection applies to the following references:
 
@@ -1141,9 +1187,9 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 <a id="DLM142640"></a>
 
-## Schedule 1 Further provisions applying to board
+## Schedule 1 Further provisions applying to Board
 
-s [14](#DLM142460)
+[s 14](#DLM142460)
 
 <a id="DLM142641"></a>
 
@@ -1155,7 +1201,7 @@ s [14](#DLM142460)
 
 (3) Even though a member's term of appointment may have expired, the member continues in office until his or her successor is appointed.
 
-1986 No 123 s 13(3) and (4)
+1986 No 123 s 13(3), (4)
 
 <a id="DLM142642"></a>
 
@@ -1164,7 +1210,7 @@ s [14](#DLM142460)
 (1) This section applies to—
 
 - (a) any member of the Board appointed by the Minister; and
-- (b) the substitute member of the Board appointed under clause [4](#DLM142644).
+- (b) the substitute member of the Board appointed under [clause 4](#DLM142644).
 
 (2) A member may—
 
@@ -1188,7 +1234,7 @@ s [14](#DLM142460)
 
 (3) At every meeting of the Board, the quorum necessary for the transaction of business is 3 members.
 
-(4) However, the quorum is 4 members and must include the member appointed under section [13(2)(c)](#DLM142458) if the Board is considering any matter under Part [4](#DLM142482).
+(4) However, the quorum is 4 members and must include the member appointed under [section 13(2)(c)](#DLM142458) if the Board is considering any matter under [Part 4](#DLM142482).
 
 (5) Every question before a meeting of the Board must be determined by a majority of the votes of the members present at the meeting of the Board.
 
@@ -1198,7 +1244,7 @@ s [14](#DLM142460)
 
 (8) The chairperson must preside at all meetings of the Board at which he or she is present.
 
-(9) In the absence of the chairperson from any meeting of the Board, the members present must elect 1 of their number to preside at the meeting, and the member presiding has all the powers of the chairperson for the purposes of the meeting.
+(9) In the absence of the chairperson from any meeting of the Board, the members present must elect one of their number to preside at the meeting, and the member presiding has all the powers of the chairperson for the purposes of the meeting.
 
 (10) Subject to this Act and any regulations made under this Act, the Board may regulate its procedure as it thinks fit.
 
@@ -1208,9 +1254,9 @@ s [14](#DLM142460)
 
 #### 4 Substitute for members
 
-(1) The Minister may appoint, for a term not exceeding 3 years, 1 licensed cadastral surveyor as a substitute member of the Board, who is entitled, in the absence from any meeting of the Board of a member appointed under section [13(2)(a)](#DLM142458) or [(b)](#DLM142458), to attend the meeting in his or her place.
+(1) The Minister may appoint, for a term not exceeding 3 years, 1 licensed cadastral surveyor as a substitute member of the Board, who is entitled, in the absence from any meeting of the Board of a member appointed under [section 13(2)(a) or (b)](#DLM142458), to attend the meeting in his or her place.
 
-(2) The Minister may appoint, for a term not exceeding 3 years, a suitably qualified person as a substitute member of the Board, who is entitled, in the absence from any meeting of the Board of a member appointed under section [13(2)(c)](#DLM142458), to attend the meeting in his or her place.
+(2) The Minister may appoint, for a term not exceeding 3 years, a suitably qualified person as a substitute member of the Board, who is entitled, in the absence from any meeting of the Board of a member appointed under [section 13(2)(c)](#DLM142458), to attend the meeting in his or her place.
 
 (3) A person appointed under this clause who attends a meeting of the Board is to be treated for the purposes of this Act as a member of the Board, except that he or she must not act as chairperson of the Board.
 
@@ -1223,7 +1269,7 @@ s [14](#DLM142460)
 (1) The Board may appoint committees, consisting of 2 or more members of the Board and any other persons as the Board thinks fit,—
 
 - (a) to inquire into and report to the Board on matters within the scope of its functions that are referred to them by the Board; or
-- (b) to exercise on behalf of the Board any of its functions or powers and may, from time to time, delegate to any such committee any such function or power, other than the functions and powers conferred on the Board by Parts [3](#DLM142468) and [4](#DLM142482) (which relate to licensing and discipline).
+- (b) to exercise on behalf of the Board any of its functions or powers and may, from time to time, delegate to any such committee any such function or power, other than the functions and powers conferred on the Board by [Parts 3](#DLM142468) and [4](#DLM142482) (which relate to licensing and discipline).
 
 (2) A committee appointed under this section—
 
@@ -1244,327 +1290,124 @@ s [14](#DLM142460)
 
 ## Schedule 2 Professional misconduct
 
-s [34](#DLM142483)
+[s 34](#DLM142483)
 
-<a id="DLM142647"></a>
-
-#### 1
-
-A licensed cadastral surveyor is guilty of professional misconduct if the cadastral surveyor is found in any proceedings or appeal under Part [4](#DLM142482)—
+(1) A licensed cadastral surveyor is guilty of professional misconduct if the cadastral surveyor is found in any proceedings or appeal under [Part 4](#DLM142482)—
 
 - (a) to have been negligent in the conduct of, or failure to conduct, any cadastral survey:
 - (b) to have certified to the accuracy of any cadastral survey or cadastral survey dataset without having personally carried out or directed the cadastral survey and the related field operations:
 - (c) to have certified to the accuracy of any cadastral survey or cadastral survey dataset without having carried out sufficient checks to ensure the accuracy of the entries in any field book and the accuracy of all calculations, working plans, and other cadastral survey records that may have been made by any person employed by him or her in relation to the cadastral survey:
-- (d) to have certified to the accuracy of any cadastral survey carried out by the cadastral surveyor or under his or her personal direction if the operation of pegging and ground marking, and all other requirements of the cadastral survey, have not been carried out in accordance with standards set under Part [5](#DLM142497):
+- (d) to have certified to the accuracy of any cadastral survey carried out by the cadastral surveyor or under his or her personal direction if the operation of pegging and ground marking, and all other requirements of the cadastral survey, have not been carried out in accordance with standards set under [Part 5](#DLM142497):
 - (e) to have certified to the accuracy of any cadastral survey or cadastral survey dataset, knowing it to be defective:
 - (f) to have made any entry in any field book or other record that purports to have been derived from actual observation or measurement in the field, if in fact it has not been so derived:
-- (g) to have supplied to the Surveyor-General any erroneous information in relation to any cadastral survey, cadastral survey mark, or boundary, knowing the information to be erroneous in any material particular:
-- (h) to have been convicted of any offence against section [31](#DLM142479) or section [58(b)](#DLM142614) or [(c)](#DLM142614):
-- (i) to have failed to comply with any conditions imposed by the Board under section [39(2)(c)](#DLM142489) or [(7)](#DLM142489) or the High Court on any appeal against an order under section [39](#DLM142489):
-- (j) to have failed to comply with any requirement imposed under section [52](#DLM142604):
-- (k) to have persistently exercised the powers of entry conferred by section [53](#DLM142605) in an unreasonable manner:
-- (l) to have failed, without reasonable cause, to perform any duty imposed on licensed cadastral surveyors by standards set by rules made under section [49](#DLM142600).
+- (g) to have supplied to the Surveyor-General or the chief executive any erroneous information in relation to any cadastral survey, cadastral survey mark, or boundary, knowing the information to be erroneous in any material particular:
+- (h) to have been convicted of any offence against [section 31](#DLM142479) or [section 58(b) or (c)](#DLM142614):
+- (i) to have failed to comply with any conditions imposed by the Board under [section 39(2)(c) or (7)](#DLM142489) or the High Court on any appeal against an order under section 39:
+- (j) to have failed to comply with any requirement imposed under [section 52](#DLM142604):
+- (k) to have persistently exercised the powers of entry conferred by [section 53](#DLM142605) in an unreasonable manner:
+- (l) to have failed, without reasonable cause, to perform any duty imposed on licensed cadastral surveyors by standards set by rules made under [section 49](#DLM142600).
 
-<a id="DLM142648"></a>
+<details><summary>Amendment history</summary>
 
-#### 2
+- Schedule 2 clause 1(g): amended, on 27 March 2008, by [section 8](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208618) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
 
-For the purposes of determining whether or not a licensed cadastral surveyor is guilty of professional misconduct, the fact that a cadastral survey or cadastral survey dataset may have been approved by or on behalf of the Surveyor-General or the subject of a determination by the chief executive that it complies with standards specified in rules made under section [49](#DLM142600) is not relevant.
+</details>
+
+(2) For the purposes of determining whether or not a licensed cadastral surveyor is guilty of professional misconduct, the fact that a cadastral survey or cadastral survey dataset may have been approved by or on behalf of the Surveyor-General or the subject of a determination by the chief executive that it complies with standards specified in rules made under [section 49](#DLM142600) is not relevant.
 
 <a id="DLM142649"></a>
 
-## Schedule 3 Amendments to Survey Act 1986 and Survey Regulations 1998 for purposes of section 50(1)(a)(II)
+## Schedule 3 Amendments to Survey Act 1986 and Survey Regulations 1998 for purposes of section 50(1)(a)(ii)
 
-s [50(1)(a)(ii)](#DLM142602)
+[s 50(1)(a)(ii)](#DLM142602)
 
 <a id="DLM142650"></a>
 
-### 1 Amendments to Survey Act 1986
+### Part 1 Amendments to Survey Act 1986
 
-<a id="DLM142651"></a>
-
-###### Section 57
-
-Repeal and substitute:
-
-> #### 57 Measures of length and area
->
-> (1) All measurements of length in cadastral surveys and cadastral survey datasets must be expressed in metres and decimals of metres.
->
-> (2) All measurements of area in cadastral surveys and cadastral survey datasets must be expressed in hectares and decimals of a hectare, or, where the area is less than 1 hectare, must be expressed in square metres.
-
-<a id="DLM142653"></a>
-
-###### Section 58
-
-Omit from subsection (1) the words “or section 64 of this Act”.
-
-Omit from subsection (1) the words “any survey affecting any title under the Land Transfer Act 1952 or any title or tenure under any other Act shall” and substitute the words “a cadastral survey must”.
-
-Repeal subsection (1)(c) and substitute:
-
-> - (c) supply to the chief executive all relevant cadastral survey data obtained by him or her in relation to the survey:
-
-Omit from subsection (1)(d) the words “Chief Surveyor” and substitute the words “Surveyor-General”.
-
-Repeal subsection (2) and substitute:
-
-> (2) Every cadastral survey to which subsection (1) applies must be certified—
->
-> - (a) personally by the cadastral surveyor who is responsible for the survey; and
-> - (b) in a form specified by the Surveyor-General.
-
-<a id="DLM142654"></a>
-
-###### Section 60
-
-Repeal subsection (1) and substitute:
-
-> (1) When conducting a cadastral survey, a cadastral surveyor must examine all relevant documents, from the sources specified in subsection (1A), relating to the land to be surveyed and all land adjacent to the land to be surveyed.
->
-> (1A) The sources are—
->
-> - (a) cadastral survey data and other information held by the chief executive:
-> - (b) information held by the Registrar-General of Land:
-> - (c) information held by the Maori Land Court.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM142655"></a>
 
-### 2 Amendments to Survey Regulations 1998
+### Part 2 Amendments to Survey Regulations 1998
 
-<a id="DLM142656"></a>
-
-###### Regulation 2
-
-Revoke the definition of **cadastral survey dataset** in subclause (1).
-
-Omit from the definition of the **national survey control system** in subclause (1) the expression “section 11(a)” and substitute the expression “section 4”.
-
-Omit from the definition of **the principal Act** in subclause (1) the words “the Survey Act 1986” and substitute the words “Cadastral Survey Act 2002”.
-
-Revoke the definitions of **surveyor** and **survey-system information** in subclause (1) and substitute:
-
-> **survey** means a cadastral survey as defined in section 4 of the Cadastral Survey Act 2002
->
-> **surveyor** means a licensed cadastral surveyor as defined in section 4 of the Cadastral Survey Act 2002
-
-Revoke the definition of **tenure-system information** in subclause (1).
-
-Revoke subclause (2) and substitute:
-
-> (2) Terms and expressions used but not defined in these regulations have the same meaning as in the Cadastral Survey Act 2002.
-
-<a id="DLM142661"></a>
-
-###### Regulation 3
-
-Omit.
-
-<a id="DLM142662"></a>
-
-###### Regulation 4
-
-Revoke and substitute:
-
-> #### 4 Cadastral survey datasets
->
-> A cadastral survey dataset and any related cadastral survey data required by these regulations must be submitted to the chief executive before they can be incorporated in the cadastre.
-
-<a id="DLM142664"></a>
-
-###### Regulation 18(2)(b)
-
-Insert, after the word “surveyor”, the words “(or certified by the surveyor in a form approved by the Surveyor-General)”.
-
-<a id="DLM142665"></a>
-
-###### Regulation 26(1)
-
-Omit the words “by section 58(1)(a) of the principal Act”.
-
-<a id="DLM142666"></a>
-
-###### Regulation 29
-
-Omit the words “by section 58(1)(a) of the principal Act”.
-
-<a id="DLM142667"></a>
-
-###### Regulation 36(1)
-
-Revoke paragraph (d).
-
-<a id="DLM142668"></a>
-
-###### Regulation 41(1)
-
-Omit the words “with the Chief Surveyor for examination and approval” and substitute the words “for the purposes of section 9(a) and (d) of the Act”.
-
-<a id="DLM142669"></a>
-
-###### Regulation 42
-
-Omit from subclause (1) the words “with the Chief Surveyor for examination and approval” and substitute the words “for the purposes of section 9(a) and (d) of the Act”.
-
-Insert in subclause (2)(o), after the words “Chief Surveyor,”, the words “the chief executive,”.
-
-Omit from subclause (2)(o) the word “either” and substitute the word “any”.
-
-<a id="DLM142670"></a>
-
-###### Regulation 43
-
-Revoke subclause (1) and substitute the following subclauses:
-
-> (1) The chief executive may require the record of field observations and measurements for a survey to be included in a CSD.
->
-> (1A) The Surveyor-General may require a surveyor to produce the record of field observations and measurements for a survey for the purpose of the Surveyor-General's function specified in section 7(1)(j) of the principal Act.
-
-Omit from subclause (2) the word “Surveyor-General” and substitute the words “chief executive”.
-
-<a id="DLM142671"></a>
-
-###### Regulation 46(2)
-
-Omit the words “Chief Surveyor” and substitute the words “chief executive”.
-
-<a id="DLM142672"></a>
-
-###### Regulation 47
-
-Omit the words “Chief Surveyor” in both places where they occur and substitute in each case the words “chief executive”.
-
-<a id="DLM142673"></a>
-
-###### Regulation 48(1)
-
-Omit the words “Chief Surveyor” and substitute the words “chief executive”.
+*Amendment(s) incorporated in the regulation(s)*.
 
 <a id="DLM142674"></a>
 
 ## Schedule 4 Acts amended
 
-s [68(1)](#DLM142638)
+[s 68(1)](#DLM142638)
 
 <a id="DLM142675"></a>
 
 ###### Foreshore and Seabed Endowment Revesting Act 1991 (1991 No 103)
 
-Omit from section 9(1) the words “registered surveyor” and substitute the words “licensed cadastral surveyor”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM142676"></a>
 
-###### [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448) (1983 No 42)
+###### Forestry Rights Registration Act 1983 (1983 No 42)
 
-Omit from section [5A(3)](../1983/42-forestry-rights-registration-act-1983.md#DLM72604) the words “registered surveyor” and substitute the words “licensed cadastral surveyor”.
+*Amendment(s) incorporated in the [Act(s)](../1983/42-forestry-rights-registration-act-1983.md#DLM72604)*.
 
 <a id="DLM142677"></a>
 
-###### [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) (1949 No 19)
+###### Forests Act 1949 (1949 No 19)
 
-Omit from section [67K(4)](../1949/19-forests-act-1949.md#DLM256647) the words “registered surveyor” and substitute the words “licensed cadastral surveyor”.
+*Amendment(s) incorporated in the [Act(s)](../1949/19-forests-act-1949.md#DLM256647)*.
 
 <a id="DLM142678"></a>
 
-###### [Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777) (1991 No 104)
+###### Harbour Boards Dry Land Endowment Revesting Act 1991 (1991 No 104)
 
-Omit from section [9(1)](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM249311) the words “registered surveyor” and substitute the words “licensed cadastral surveyor”.
+*Amendment(s) incorporated in the [Act(s)](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM249311)*.
 
 <a id="DLM142679"></a>
 
-###### [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (1948 No 64)
+###### Land Act 1948 (1948 No 64)
 
-Omit from the definition of Commissioner in section [2](../1948/64-land-act-1948.md#DLM250592) the words “12A(1) of the Survey Act 1986” and substitute the expression “24AA”.
-
-Repeal the definition of department in section [2](../1948/64-land-act-1948.md#DLM250592) and substitute:
-
-> **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
-
-Omit from the definition of surveyor in section [2](../1948/64-land-act-1948.md#DLM250592) the words “registered surveyor within the meaning of the Survey Act 1986” and substitute the words “licensed cadastral surveyor within the meaning of the Cadastral Survey Act 2002”.
-
-Insert, before section [24](../1948/64-land-act-1948.md#DLM251185), the following sections:
-
-> #### 24AA Commissioner of Crown Lands
->
-> (1) A person must be appointed under the State Sector Act 1988 to hold office as the Commissioner of Crown Lands.
->
-> (2) The Commissioner must report directly to the Minister on the exercise and performance of the Commissioner's statutory powers and functions.
->
-> 1986 No 123 s 12A
->
-> #### 24AB Delegation of Commissioner's functions, duties, and powers—
->
-> The Commissioner may, under section 41 of the State Sector Act 1988, delegate to the employees of the department, in the same manner and to the same extent as if the Commissioner were the chief executive of the department, any power—
->
-> - (a) conferred by statute on the Commissioner; or
-> - (b) delegated under statute to the Commissioner by a Minister of the Crown.
->
-> 1986 No 123 s 12B
-
-.
-
-Omit from section [184(2)(a)](../1948/64-land-act-1948.md#DLM253243) the words “Imposing reasonable charges for services rendered by officers of the Department, and”.
-
-Insert, after section [184](../1948/64-land-act-1948.md#DLM253243):
-
-> #### 184A Regulations for fees—
->
-> (1) The Governor-General may, by Order in Council, make regulations prescribing—
->
-> - (a) the matters in respect of which fees or charges are payable for functions of, or facilities or services provided by, the chief executive:
-> - (b) the amounts of those fees or charges, or the method or rates by which they are to be assessed:
-> - (c) the persons liable for payment of those fees or charges:
-> - (d) the circumstances in which the payment of the whole or any part of those fees or charges may be remitted or waived:
-> - (e) the manner in which the fees or charges are to be paid.
->
-> (2) This section does not apply to functions of, or facilities or services provided by, the chief executive under the Cadastral Survey Act 2002.
->
-> (3) The Survey (Departmental Fees and Charges) Regulations 1998, to the extent applicable,—
->
-> - (a) continue in force as if they had been made under subsection (1); and
-> - (ba) may be amended or revoked as if they had been made under subsection (1).
+*Amendment(s) incorporated in the [Act(s)](../1948/64-land-act-1948.md#DLM250592)*.
 
 <a id="DLM142685"></a>
 
-###### [Land Transfer Amendment Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) (1963 No 61)
+###### Land Transfer Amendment Act 1963 (1963 No 61)
 
-Omit from sections [14(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) and [16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) the words “registered surveyor” and substitute in each case the words “licensed cadastral surveyor”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md)*.
 
 <a id="DLM142686"></a>
 
-###### [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) (1989 No 68)
+###### Maori Affairs Restructuring Act 1989 (1989 No 68)
 
-Omit from section [73(2)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170688) the words “registered surveyors” and substitute the words “licensed cadastral surveyors”.
+*Amendment(s) incorporated in the [Act(s)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170688)*.
 
 <a id="DLM142687"></a>
 
 ###### Marine Farming Act 1971 (1971 No 29)
 
-Omit from section 43(2) the words “registered surveyor” and substitute the words “licensed cadastral surveyor”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM142688"></a>
 
-###### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+###### Public Audit Act 2001 (2001 No 10)
 
-Omit from Schedule [2](../2001/10-public-audit-act-2001.md#DLM88987) the words “Survey Board of New Zealand”.
-
-Repeal so much of Schedule [4](../2001/10-public-audit-act-2001.md#DLM89120) as relates to the Survey Act 1986.
+*Amendment(s) incorporated in the [Act(s)](../2001/10-public-audit-act-2001.md#DLM88987)*.
 
 <a id="DLM142689"></a>
 
 ## Schedule 5 Enactments repealed or revoked
 
-s [68(2)](#DLM142638), [(3)](#DLM142638)
+[s 68(2), (3)](#DLM142638)
 
 <a id="DLM142690"></a>
 
-### 1 Enactments repealed
+### Part 1 Enactments repealed
 
 <a id="DLM142691"></a>
 
-###### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+###### Crown Minerals Act 1991 (1991 No 70)
 
-Repeal so much of Schedule [3](../1991/70-crown-minerals-act-1991.md#DLM247371) as relates to the Survey Act 1986.
+*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM247371)*.
 
 <a id="DLM142692"></a>
 
@@ -1572,13 +1415,13 @@ Repeal so much of Schedule [3](../1991/70-crown-minerals-act-1991.md#DLM247371) 
 
 <a id="DLM142693"></a>
 
-###### [Trustee Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) (1988 No 119)
+###### Trustee Amendment Act 1988 (1988 No 119)
 
-Repeal so much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) as relates to the Survey Act 1986.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)*.
 
 <a id="DLM142694"></a>
 
-### 2 Regulations revoked
+### Part 2 Regulations revoked
 
 <a id="DLM142695"></a>
 
@@ -1588,10 +1431,55 @@ Repeal so much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/bl
 
 ###### Surveyors Professional Regulations 1977 (SR 1977/290)
 
-**Legislative history**
+**Notes**
 
-2 May 2002 Divided from Land Transfer and Cadastral Survey Legislation Bill (Bill 169-2) as Bill 169-3B
+### 1 General
 
-14 May 2002 Third reading
+This is a reprint of the Cadastral Survey Act 2002. The reprint incorporates all the amendments to the Act as at 27 March 2008, as specified in the list of amendments at the end of these notes.
 
-16 May 2002 Royal assent
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Cadastral Survey Amendment Act 2008](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208600) (2008 No 7)
+
+[Cadastral Survey Amendment Act 2005](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361118) (2005 No 92)
+
+[Cadastral Survey (Dissolution of New Zealand Institute of Surveyors) Order 2002](../../../secondary-legislation/pco-drafted/2002/214-cadastral-survey-dissolution-of-new-zealand-institute-of-surveyors-order-2002.md#DLM139033) (SR 2002/214)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
