@@ -2,6 +2,7 @@
 title: "Big Wednesday Rules 2005"
 work: "secondary-legislation/pco-drafted/2005/273"
 number: "SR 2005/273"
+made: "2005-09-22"
 gazetted: "2005-09-29"
 ---
 
@@ -9,103 +10,29 @@ gazetted: "2005-09-29"
 
 # Big Wednesday Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2008-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These rules are administered in the New Zealand Lotteries Commission.
+**Version as at:** 28 March 2008
 
-Pursuant to section [243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), the Minister of Internal Affairs approves the Big Wednesday Rules 2005, as set out in the Schedule, which were made by the New Zealand Lotteries Commission on the 6th day of September 2005.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-<a id="DLM352710"></a>
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-## Schedule
+These rules are administered by the New Zealand Lotteries Commission.
 
-<a id="DLM352711"></a>
-
-## Big Wednesday Rules 2005
-
-<a id="DLM352712"></a>
-
-## Preamble
-
-Pursuant to section [243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), the New Zealand Lotteries Commission makes the following rules.
-
-|  |  |
-| --- | --- |
-| **Contents** |  |
-| 1 | Title |
-| 2 | Commencement |
-| 3 | Interpretation |
-| 4 | Big Wednesday |
-| **Part [1](#DLM352788)** |  |
-| **Method of play** |  |
-| 5 | Cost of selection |
-| 6 | Commission may require minimum number of selections |
-| *Selections* |  |
-| 7 | General selection requirements |
-| 8 | Making selection |
-| 9 | Combo selection |
-| 10 | Dip selection |
-| 11 | Player may select cover option for jackpots each numbers selection |
-| *General provisions* |  |
-| 12 | Entry into game |
-| 13 | Cancellation of ticket |
-| 14 | Player responsibility |
-| 15 | Advance game entries |
-| 16 | Multi-draw selections |
-| 17 | Selection by post or other delivery service |
-| 18 | Players agents |
-| **Part [2](#DLM353205)** |  |
-| **Drawings and prize divisions** |  |
-| 19 | Procedure for drawings |
-| 20 | Selection of winning numbers and winning letter |
-| 21 | Amount of prize pool for game |
-| 22 | Prize divisions and allocation of prize pool |
-| *Jackpots for division 1 and division 2* |  |
-| 23 | General provisions relating to jackpots |
-| 24 | Jackpots for division 1 prize pool |
-| 25 | Jackpots for division 2 prize pool |
-| 26 | Reallocation of prize pool if no winning selection on specified Big Wednesday date |
-| *Prize allocation: Division 1* |  |
-| 27 | One winning selection in division 1 |
-| 28 | Two or more winning selections in division 1 |
-| *Prize allocation: Other divisions* |  |
-| 29 | More than 1 winning selection in other prize divisions |
-| 30 | Reallocation of prize pool if no winning selection in divisions below division 2 |
-| 31 | No more than 1 prize for each winning selection |
-| *General provisions* |  |
-| 32 | Prize reserve fund |
-| 33 | Results |
-| 34 | Extraordinary prizes |
-| **Part [3](#DLM353227)** |  |
-| **Payment of prizes and ticket validation requirements** |  |
-| 35 | Payment of prizes |
-| 36 | Determination of prize claims |
-| 37 | Further provisions relating to determination of prize claims |
-| 38 | Ticket validation requirements |
-| 39 | Certain syndicate tickets invalid |
-| 40 | Consequences of ticket being invalid |
-| **Part [4](#DLM353234)** |  |
-| **Claiming prizes** |  |
-| 41 | Time limits on claims |
-| 42 | Prizes of $1,000 or less |
-| 43 | Prizes of more than $1,000 |
-| 44 | Payment of prizes of more than $1,000 |
-| *Division 5 bonus ticket* |  |
-| 45 | Division 5 bonus ticket |
-| **Part [5](#DLM353241)** |  |
-| **Withdrawal of Big Wednesday** |  |
-| 46 | Commission may withdraw Big Wednesday |
-| 47 | Public announcement of withdrawal |
-| 48 | Effect on advance game entries and multi-draw selections |
-| 49 | Payment into prize reserve fund |
-| **Part [6](#DLM353246)** |  |
-| **Miscellaneous provisions** |  |
-| 50 | Limitation on Commission's liability |
-| 51 | Decisions of Commission binding |
+Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Gambling Act 2003, the Minister of Internal Affairs approves the Big Wednesday Rules 2005, as set out in the Schedule, which were made by the New Zealand Lotteries Commission on 6 September 2005.
 
 |  |
 | --- |
-| **Rules** |
+| \_\_\_\_ |
+
+|  |
+| --- |
+| **Schedule**<br>**Big Wednesday Rules 2005** |
+
+Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Gambling Act 2003, the New Zealand Lotteries Commission makes the following rules.
+
+**Rules**
 
 <a id="DLM352718"></a>
 
@@ -119,6 +46,25 @@ These rules are the Big Wednesday Rules 2005.
 
 These rules come into force on 1 October 2005.
 
+<a id="DLM1230503"></a>
+
+#### 2A Application
+
+(1) These rules apply to Big Wednesday tickets, whether they are issued in printed form by a terminal or purchased electronically.
+
+(2) For the purpose of enabling Big Wednesday tickets to be purchased electronically, these rules apply subject to all necessary modifications.
+
+(3) Despite subclause (2),—
+
+- (a) a reference in these rules to any act done electronically or anything in an electronic form must be read only as a reference to Big Wednesday tickets being purchased electronically; and
+- (b) an act that is described in these rules as being done electronically must be done in accordance with any additional instructions provided by the Commission, including any terms and conditions governing the use of the Commission's Internet site for the purchase of those tickets electronically.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2A: inserted, on 28 March 2008, by [rule 4](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221007) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
+
 <a id="DLM352720"></a>
 
 #### 3 Interpretation
@@ -127,12 +73,12 @@ In these rules, unless the context otherwise requires,—
 
 **Act** means the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496)
 
-**advance game entry** —
+**advance game entry**—
 
 - (a) means a selection in relation to a game or games that follow the game that is current at the time of selection; but
 - (b) does not include a multi-draw selection
 
-**board** —
+**board**—
 
 - (a) means the following grids shown on a coupon:
   - (i) the grid of numbers between 1 and 45 (inclusive); and
@@ -141,7 +87,7 @@ In these rules, unless the context otherwise requires,—
     - (B) the grid for the cover option; and
 - (b) if more than 1 grid of numbers and letters is shown on a coupon, includes each of those grids of numbers and letters denoted by a letter of the alphabet on the coupon
 
-**bonus ticket** means a ticket issued in accordance with rule [45](#DLM353240)
+**bonus ticket** means a ticket issued in accordance with [rule 45](#DLM353240)
 
 **combo dip selection** means a combo selection in which a player's—
 
@@ -164,7 +110,7 @@ In these rules, unless the context otherwise requires,—
 
 **Commission** means the New Zealand Lotteries Commission continued under the Act
 
-**coupon**, in relation to Big Wednesday, means a card supplied by the Commission containing 1 or more boards for use in marking a player selection
+**coupon**, in relation to Big Wednesday, means a coupon provided by the Commission in printed form or by electronic means that contains at least 1 board for use in making a player selection
 
 **cover option** means a selection by a player of both the letter “H” and the letter “T” to apply in relation to each numbers selection
 
@@ -180,21 +126,25 @@ In these rules, unless the context otherwise requires,—
 - (a) the winning numbers; and
 - (b) the winning letter
 
+**electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and photonic
+
 **game** means a game of Big Wednesday beginning at the time ticket sales for the game commence and ending with a drawing on a date determined by the Commission before the game begins
 
 **letter selection** means the selection of the letter “H” or the letter “T” made in conjunction with a numbers selection
 
 **mail order retailer** means a retailer appointed by the Commission as a mail order selling agent for Big Wednesday
 
-**maximum number of games** means the maximum number of games of Big Wednesday after which no further additions to the division 1 prize pool or the division 2 prize pool (as the case may be) may be made under rule [24](#DLM353212) or rule [25](#DLM353213)
+**maximum number of games** means the maximum number of games of Big Wednesday after which no further additions to the division 1 prize pool or the division 2 prize pool (as the case may be) may be made under [rule 24](#DLM353212) or [rule 25](#DLM353213)
 
 **multi-draw selection** means a selection for 2 or more consecutive games
 
 **numbers selection** means the selection of 6 numbers between 1 and 45 (inclusive) made in conjunction with a letter selection
 
-**payment** includes the handing over of a prize player means a person participating in a game
+**payment** includes the handing over of a prize
 
-**players agent** means an agent approved by the Commission to undertake, on behalf of players, the services described in rule [18](#DLM353204)
+**player** means a person participating in a game
+
+**players agent** means an agent approved by the Commission to undertake, on behalf of players, the services described in [rule 18](#DLM353204)
 
 **prize** means—
 
@@ -203,9 +153,14 @@ In these rules, unless the context otherwise requires,—
 
 **prize money** includes the cash value of a non-cash prize
 
-**prize reserve fund** means the fund established by the Commission under rule [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md)
+**prize reserve fund** means the fund established by the Commission under [rule 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the Lotto Rules 2000
 
-**retailer** —
+**purchased electronically**, in relation to a ticket,—
+
+- (a) means purchased from the Commission by electronic means; but
+- (b) does not include a purchase made from any other retailer or a purchase made by post or other delivery service
+
+**retailer**—
 
 - (a) means the Commission; and
 - (b) includes any person, company, partnership, or association appointed by the Commission as a selling agent for Big Wednesday
@@ -226,7 +181,10 @@ In these rules, unless the context otherwise requires,—
 
 **threshold amount** means the total available division 1 prize pool or division 2 prize pool (as the case may be) after which no further additions may be made
 
-ticket means the ticket issued by a terminal to record selections, the game number or numbers, cost, and other information as determined by the Commission
+**ticket** means a ticket that—
+
+- (a) records selections, the game number or numbers, cost, and other information as determined by the Commission; and
+- (b) is either issued in printed form by a terminal or purchased electronically
 
 **turnover**, in relation to a game, means the gross receipts from total ticket sales for that game, less the total of—
 
@@ -242,6 +200,15 @@ ticket means the ticket issued by a terminal to record selections, the game numb
 - (a) the 6 winning numbers and the winning letter:
 - (b) any 3 or more of the winning numbers.
 
+<details><summary>Amendment history</summary>
+
+- Rule 3 **coupon**: substituted, on 28 March 2008, by [rule 5(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **electronic**: inserted, on 28 March 2008, by [rule 5(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **purchased electronically**: inserted, on 28 March 2008, by [rule 5(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 3 **ticket**: substituted, on 28 March 2008, by [rule 5(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221009) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
+
 <a id="DLM352787"></a>
 
 #### 4 Big Wednesday
@@ -251,9 +218,9 @@ Big Wednesday is a New Zealand lottery in which each player endeavours to win pr
 - (a) the numbers selection with the winning numbers; and
 - (b) the letter selection with the winning letter.
 
-<a id="DLM352788"></a>
+<a id="DLM1769002"></a>
 
-### 1 Method of play
+## Part 1 Method of play
 
 <a id="DLM352789"></a>
 
@@ -267,85 +234,149 @@ The cost of a Big Wednesday selection is the cost determined by the Commission.
 
 The Commission may require a player to make, at any one time, a minimum number of Big Wednesday selections.
 
-<a id="DLM352791"></a>
-
-###### Selections
+### Selections
 
 <a id="DLM352792"></a>
 
-#### 7 General selection requirements
+#### 7 General selection requirements for tickets issued in printed form by terminal
 
-(1) A selection is made by a player marking, by hand, boxes on a board on a coupon constituting the player's—
+(1) For a ticket issued in printed form by a terminal, a selection is made by a player marking, by hand, boxes on a board on a coupon constituting the player's—
 
 - (a) numbers selection; and
 - (b) letter selection.
 
-(2) The player must mark the boxes specified in subclause [(1)](#DLM352792) with a vertical line that does not extend beyond the outline of the box.
+(2) The player must mark the boxes specified in subclause (1) with a vertical line that does not extend beyond the outline of the box.
 
-(3) A board that is not marked by hand, but is marked by a machine or some other means, is invalid and must not be processed by the retailer.
+(3) A board that is not marked by hand in accordance with subclause (1), but is marked by a machine or some other means, is invalid and must not be processed by the retailer.
 
 (4) A player may submit a coupon completed in accordance with this rule to a retailer for processing through the terminal to obtain a ticket recording the player selections marked on the coupon.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7 heading: amended, on 28 March 2008, by [rule 6(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221020) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 7(1): substituted, on 28 March 2008, by [rule 6(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221020) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 7(3): amended, on 28 March 2008, by [rule 6(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221020) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
+
+<a id="DLM1230520"></a>
+
+#### 7A General selection requirements for tickets purchased electronically
+
+(1) For a ticket purchased electronically, a selection is made by a player making a selection electronically on a coupon.
+
+(2) A player may electronically submit a coupon completed in accordance with this rule to electronically purchase a ticket recording the player selections made on the coupon.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7A: inserted, on 28 March 2008, by [rule 7](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221021) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM352793"></a>
 
 #### 8 Making selection
 
-(1) A player makes a selection by marking 6 boxes that constitute the player's numbers selection and either—
+A player makes a selection by—
 
-- (a) marking a letter selection on the same board on which the numbers selection has been made; or
-- (b) advising the retailer, when handing the coupon to the retailer for processing,—
-  - (i) of the player's letter selection; or
-  - (ii) that the player wants the Commission's computer system to randomly choose the player's letter selection.
+- (a) marking or selecting electronically 6 boxes that constitute the player's numbers selection; and
+- (b) marking or selecting electronically a letter selection on the same board on which the numbers selection has been made.
 
-(2) If a player—
+<details><summary>Amendment history</summary>
 
-- (a) advises the retailer of his or her letter selection in accordance with subclause [(1)(b)(i)](#DLM352793), the letter selection applies in conjunction with each numbers selection chosen by the player on his or her coupon:
-- (b) requests that the Commission's computer system randomly choose his or her letter selection in accordance with subclause [(1)(b)(ii)](#DLM352793), the Commission's computer system will, in conjunction with each numbers selection chosen by the player, randomly choose the player's letter selection.
+- Rule 8: substituted, on 28 March 2008, by [rule 8](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221023) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM352794"></a>
 
 #### 9 Combo selection
 
-(1) The Commission is not required to, but may permit players to make their selections by means of 1 or more systems for a combo selection.
+(1) The Commission is not required to, but may, in the case of a ticket issued in printed form by a terminal or a ticket purchased electronically, or in both cases, permit players to make their selections by means of 1 or more systems for a combo selection.
 
-(2) A combo selection is made by a player marking a combo selection on a board.
+(2) A combo selection is made by a player marking, or selecting electronically, a combo selection on a board.
 
-(3) For the purposes of subclause [(2)](#DLM352794), a player making a combo selection must also mark, by hand, with a vertical line, the appropriate combo selection box adjacent to the board on the coupon corresponding to the combo selection chosen.
+(3) For the purposes of subclause (2), a player making a combo selection must also mark, by hand, with a vertical line, or select electronically, the appropriate combo selection box adjacent to the board on the coupon corresponding to the combo selection chosen.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9(1): substituted, on 28 March 2008, by [rule 9(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221025) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 9(2): amended, on 28 March 2008, by [rule 9(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221025) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 9(3): amended, on 28 March 2008, by [rule 9(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221025) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM352795"></a>
 
 #### 10 Dip selection
 
-(1) If a player requests a dip selection, the retailer (without requiring a coupon) may, through the terminal, issue a ticket that has recorded on it the dip selection requested by the player.
+(1) If a player requests or selects a dip selection,—
 
-(2) For the purposes of this rule, a player may make a letter selection in conjunction with a numbers selection (made in accordance with subclause [(1)](#DLM352795)) by advising the retailer, when making the dip selection,—
+- (a) the retailer (without requiring a coupon) may, through the terminal, issue a ticket that has recorded on it the dip selection; or
+- (b) a ticket may be issued electronically that has recorded on it the dip selection.
 
-- (a) of the player's letter selection; or
-- (b) that the player wants the Commission's computer system to randomly choose the player's letter selection.
+(2) For the purposes of this rule, a player may make a letter selection in conjunction with a numbers selection (made in accordance with subclause (1)) by—
+
+- (a) advising the retailer, when making a dip selection,—
+  - (i) of the player’s letter selection; or
+  - (ii) that the player wants the Commission’s computer system to randomly choose the player’s letter selection; or
+- (b) doing either of the following:
+  - (i) selecting electronically a letter selection; or
+  - (ii) indicating electronically that the player wants the Commission’s computer system to randomly choose the player’s letter selection.
 
 (3) If a player—
 
-- (a) advises the retailer of his or her letter selection in accordance with subclause [(2)(a)](#DLM352795), that selection applies in conjunction with each numbers selection made by the Commission's computer system:
-- (b) requests that the Commission's computer system choose his or her letter selection in accordance with subclause [(2)(b)](#DLM352795), the Commission's computer system will, in conjunction with each numbers selection made by the computer, randomly choose the player's letter selection.
+- (a) advises the retailer of his or her letter selection in accordance with subclause (2)(a)(i) or selects electronically his or her letter selection in accordance with subclause (2)(b)(i), that selection applies in conjunction with each numbers selection made by the Commission's computer system:
+- (b) requests that the Commission's computer system choose his or her letter selection in accordance with subclause (2)(a)(ii) or (b)(ii), the Commission's computer system will, in conjunction with each numbers selection made by the computer, randomly choose the player's letter selection.
+
+<details><summary>Amendment history</summary>
+
+- Rule 10(1): substituted, on 28 March 2008, by [rule 10(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221026) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 10(2): substituted, on 28 March 2008, by [rule 10(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221026) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 10(3)(a): amended, on 28 March 2008, by [rule 10(2)(a)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221026) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 10(3)(b): amended, on 28 March 2008, by [rule 10(2)(b)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221026) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM352796"></a>
 
 #### 11 Player may select cover option for each numbers selection
 
-(1) Despite rules [8](#DLM352793), [9](#DLM352794), and [10](#DLM352795), a player may, instead of marking or requesting a letter selection, select the cover option to apply in relation to each numbers selection marked or requested by the player as the case may be.
+(1) Despite [rules 8](#DLM352793), [9](#DLM352794), and [10](#DLM352795), a player may, instead of making or requesting a letter selection, select the cover option to apply in relation to each numbers selection made or requested by the player as the case may be.
 
 (2) A player selects the cover option—
 
-- (a) in the case of a selection under rule [8](#DLM352793) or a combo selection under rule [9](#DLM352794), by marking the box headed “both H & T” on the same coupon on which his or her numbers selection has been made:
-- (b) in the case of a dip selection under rule [10](#DLM352795), by advising the retailer that the player wants the cover option to apply in relation to each of the player's numbers selections.
+- (a) in the case of a selection under [rule 8](#DLM352793) or a combo selection under [rule 9](#DLM352794), by marking, or selecting electronically, the box headed “both H & T” on the same coupon on which his or her numbers selection has been made:
+- (b) in the case of a dip selection under [rule 10](#DLM352795), by advising the retailer, or indicating electronically, that the player wants the cover option to apply in relation to each of the player's numbers selections.
 
 (3) To avoid doubt, the selection of the cover option for each numbers selection results in 2 separate selections being recorded on 1 or more tickets for each numbers selection, one being the numbers selection made in conjunction with the letter “H” and the other being the numbers selection made in conjunction with the letter “T”.
 
-<a id="DLM352797"></a>
+<details><summary>Amendment history</summary>
 
-###### General provisions
+- Rule 11(1): amended, on 28 March 2008, by [rule 11(1)(a)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221027) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 11(1): amended, on 28 March 2008, by [rule 11(1)(b)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221027) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 11(2)(a): amended, on 28 March 2008, by [rule 11(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221027) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 11(2)(b): amended, on 28 March 2008, by [rule 11(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221027) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
 
-<a id="DLM352798"></a>
+</details>
+
+### General provisions
+
+<a id="DLM1768600"></a>
+
+#### 11A Application of rules 12 to 18
+
+(1) [Rules 12 to 18](#DLM1768602) apply to a ticket issued in printed form by a terminal, but only rules 12, [14(1) and (3)](#DLM1768604), and [16](#DLM1768608) apply to a ticket purchased electronically.
+
+(2) To avoid doubt and for the purposes of [rule 13](#DLM1768603), a ticket purchased electronically cannot be cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11A: inserted, on 28 March 2008, by [rule 12](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221028) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
+
+<a id="DLM1768602"></a>
 
 #### 12 Entry into game
 
@@ -355,7 +386,7 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 (3) A coupon has no monetary or prize value and does not in any circumstances constitute evidence of the purchase of a ticket or a selection.
 
-<a id="DLM352799"></a>
+<a id="DLM1768603"></a>
 
 #### 13 Cancellation of ticket
 
@@ -367,21 +398,31 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 (4) If a ticket is cancelled, all selections recorded on the ticket are cancelled.
 
-(5) This rule is subject to rules [14(4)](#DLM353200), [17(6)](#DLM353203), [18(7)](#DLM353204), [39(2)](#DLM353232), [45(5)](#DLM353240), and [48(2)](#DLM353244).
+(5) This rule is subject to [rules 14(4)](#DLM1768604), [17(6)](#DLM1768614), [18(7)](#DLM1768615), [39(2)](#DLM353232), [45(5)](#DLM353240), and [48(2)](#DLM353244).
 
-<a id="DLM353200"></a>
+<a id="DLM1768604"></a>
 
 #### 14 Player responsibility
 
-(1) It is the sole responsibility of the player to verify that the selections recorded on the player's ticket correspond with those that the player marked or requested and that the game number and date of drawing printed on the ticket are correct.
+(1) It is the sole responsibility of a player to verify that the selections recorded or displayed on the player’s ticket correspond with those that the player made or requested and that the game number and date of drawing are correct, either, as the case may be,—
 
-(2) By accepting a ticket, the player is taken to have accepted that the selections recorded on the ticket correspond with those that the player marked or requested.
+- (a) by checking the ticket issued in printed form by a terminal; or
+- (b) before confirming the purchase of the ticket electronically.
+
+(2) By accepting a ticket issued in printed form, the player is taken to have accepted that the selections recorded on the ticket correspond with those that the player marked or requested.
 
 (3) Neither the Commission nor any other retailer is in any circumstances liable for any errors or omissions in respect of the information recorded on any ticket (whether in relation to a selection, game numbers, or otherwise).
 
-(4) Cancellation of a ticket under rule [13](#DLM352799) constitutes a player's or other claimant's only remedy if there is an error or omission on a ticket.
+(4) Cancellation of a ticket under [rule 13](#DLM1768603) constitutes a player's or other claimant's only remedy if there is an error or omission on a ticket.
 
-<a id="DLM353201"></a>
+<details><summary>Amendment history</summary>
+
+- Rule 14(1): substituted, on 28 March 2008, by [rule 13(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221030) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 14(2): amended, on 28 March 2008, by [rule 13(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221030) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
+
+<a id="DLM1768607"></a>
 
 #### 15 Advance game entries
 
@@ -393,7 +434,7 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 (4) In all other respects, the entry must be completed and selections made in accordance with these rules.
 
-<a id="DLM353202"></a>
+<a id="DLM1768608"></a>
 
 #### 16 Multi-draw selections
 
@@ -401,24 +442,34 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 (2) When a multi-draw selection is available, coupons must—
 
-- (a) have printed on them boxes designated multi-draw; and
+- (a) show boxes designated multi-draw; and
 - (b) state the number of consecutive games that a player can enter.
 
-(3) To make a multi-draw selection for a game, a player (in addition to marking his or her selections on a coupon) must mark the appropriate multi-draw box on the coupon to indicate the number of consecutive games for which his or her player selections have been made.
+(3) To make a multi-draw selection for a game, a player (in addition to marking, or indicating electronically, his or her selections on a coupon) must mark, or indicate electronically, the appropriate multi-draw box on the coupon to indicate the number of consecutive games for which his or her player selections have been made.
 
-(4) To make a multi-draw selection in conjunction with a dip selection, the player must advise the retailer of the number of consecutive multi-draw games that the player wishes to play.
+(4) To make a multi-draw selection in conjunction with a dip selection, the player must advise the retailer of, or, as the case may be, indicate electronically, the number of consecutive multi-draw games that the player wishes to play.
 
 (5) In all other respects, the entry must be completed and selections made in accordance with these rules.
 
-(6) If a ticket issued for a multi-draw selection entitles the bearer of the ticket to be paid a prize, the bearer of that winning ticket must, on surrender of the ticket, be issued with a substitute ticket for any games entered that have not been drawn at the time the ticket is surrendered.
+(6) If a ticket for a multi-draw selection that is issued in printed form by a terminal entitles the bearer of the ticket to be paid a prize, the bearer of that winning ticket must, on surrender of the ticket, be issued with a substitute ticket for any games entered that have not been drawn at the time the ticket is surrendered.
 
-<a id="DLM353203"></a>
+<details><summary>Amendment history</summary>
+
+- Rule 16(2)(a): amended, on 28 March 2008, by [rule 14(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 16(3): amended, on 28 March 2008, by [rule 14(2)(a)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 16(3): amended, on 28 March 2008, by [rule 14(2)(b)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 16(4): amended, on 28 March 2008, by [rule 14(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 16(6): amended, on 28 March 2008, by [rule 14(4)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221031) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
+
+<a id="DLM1768614"></a>
 
 #### 17 Selection by post or other delivery service
 
 (1) Coupons or a written request for a selection, in each case accompanied by the required payment and a stamped (with correct postage) self-addressed envelope, may be delivered by post or other delivery service to the office of the Commission or to a mail order retailer.
 
-(2) All coupons or written requests delivered by post or other delivery service to the Commission, or to a mail order retailer, may be entered in the next game following the game that is current at the time that the items referred to in subclause [(1)](#DLM353203) are received by the Commission or by the mail order retailer.
+(2) All coupons or written requests delivered by post or other delivery service to the Commission, or to a mail order retailer, may be entered in the next game following the game that is current at the time that the items referred to in subclause (1) are received by the Commission or by the mail order retailer.
 
 (3) If, at the time of processing a coupon, a selection is found to be invalid or deficient, the authorised person processing the coupon must,—
 
@@ -432,17 +483,17 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 (6) A ticket issued to a player making a selection by post or other delivery service facility may not be cancelled.
 
-<a id="DLM353204"></a>
+<a id="DLM1768615"></a>
 
 #### 18 Players agents
 
 (1) A players agent may, at premises approved by the Commission, accept completed coupons on behalf of a player, forward the coupons to the terminal of the players agent for the issue of a ticket, and then forward the ticket to the player.
 
-(2) A ticket issued in accordance with subclause [(1)](#DLM353204) is for the game next following the game that is current at the time the ticket is issued.
+(2) A ticket issued in accordance with subclause (1) is for the game next following the game that is current at the time the ticket is issued.
 
 (3) In addition to receiving from a player the cost of his or her selections, a players agent is entitled to charge the player a fee for processing his or her coupon and forwarding the ticket to the player.
 
-(4) The amount of the fee charged in accordance with subclause [(3)](#DLM353204) is the amount approved by the Commission.
+(4) The amount of the fee charged in accordance with subclause (3) is the amount approved by the Commission.
 
 (5) If, at the time of processing a coupon, any selection is found to be invalid or deficient, the players agent processing the coupon must,—
 
@@ -454,9 +505,9 @@ The Commission may require a player to make, at any one time, a minimum number o
 
 (7) Tickets issued to players using the services of a players agent may not be cancelled.
 
-<a id="DLM353205"></a>
+<a id="DLM1769005"></a>
 
-### 2 Drawings and prize divisions
+## Part 2 Drawings and prize divisions
 
 <a id="DLM353206"></a>
 
@@ -481,13 +532,13 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (1) The prize pool for a game must be determined by the Commission, but must be an amount not less than 60% of the turnover for the game.
 
-(2) The Commission may set aside, from out of the prize pool for a game, an amount up to a maximum of 10% of ticket sales for the game to be paid into the prize reserve fund under rule [32](#DLM353223).
+(2) The Commission may set aside, from out of the prize pool for a game, an amount up to a maximum of 10% of ticket sales for the game to be paid into the prize reserve fund under [rule 32](#DLM353223).
 
 (3) The available prize pool for a game therefore comprises—
 
-- (a) the prize pool for the game as determined by the Commission under subclause [(1)](#DLM353208), less any amount set aside for the prize reserve fund; and
-- (b) any additional amounts in accordance with rule [24](#DLM353212) or rule [25](#DLM353213); and
-- (c) any reallocation of the prize pool in accordance with rule [26](#DLM353214) or rule [30](#DLM353220).
+- (a) the prize pool for the game as determined by the Commission under subclause (1), less any amount set aside for the prize reserve fund; and
+- (b) any additional amounts in accordance with [rule 24](#DLM353212) or [rule 25](#DLM353213); and
+- (c) any reallocation of the prize pool in accordance with [rule 26](#DLM353214) or [rule 30](#DLM353220).
 
 <a id="DLM353209"></a>
 
@@ -509,46 +560,44 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - (b) division 2, 3.44% of the prize pool for the game after division 5 prizes have been allocated:
 - (c) division 3, 8.00% of the prize pool for the game after division 5 prizes have been allocated:
 - (d) division 4, 7.50% of the prize pool for the game after division 5 prizes have been allocated:
-- (e) division 5, to be paid and satisfied as a bonus ticket containing the minimum number of selections for the next game in accordance with, and subject to, rule [45](#DLM353240).
+- (e) division 5, to be paid and satisfied as a bonus ticket containing the minimum number of selections for the next game in accordance with, and subject to, [rule 45](#DLM353240).
 
 (3) In all prize divisions, except division 5, the allocation of the available prize pool between prize divisions is not subject to rounding off.
 
-(4) For the purposes of subclause [(2)(a)](#DLM353209),—
+(4) For the purposes of subclause (2)(a),—
 
 - (a) the division 1 prize pool may comprise a combination of prize money and non-cash prizes in the proportion that the Commission thinks fit; and
-- (b) if paragraph [(a)](#DLM353209) applies, the sum of those prizes must be treated as 1 prize for the purposes of rule [31](#DLM353221).
+- (b) if paragraph (a) applies, the sum of those prizes must be treated as 1 prize for the purposes of [rule 31](#DLM353221).
 
-<a id="DLM353210"></a>
-
-###### Jackpots for division 1 and division 2
+### Jackpots for division 1 and division 2
 
 <a id="DLM353211"></a>
 
 #### 23 General provisions relating to jackpots
 
-(1) For the purposes of rules [24](#DLM353212) and [25](#DLM353213), the Commission—
+(1) For the purposes of [rules 24](#DLM353212) and [25](#DLM353213), the Commission—
 
 - (a) must determine—
   - (i) the threshold amount; and
   - (ii) the maximum number of games:
 - (b) may nominate a specified Big Wednesday date for the division 1 prize pool or the division 2 prize pool (or both).
 
-(2) The Commission may revoke a determination made under subclause [(1)(a)](#DLM353211) and make another determination under that subclause that takes effect after the division 1 or division 2 prize pool (or both) has been won or allocated under the determination being revoked.
+(2) The Commission may revoke a determination made under subclause (1)(a) and make another determination under that subclause that takes effect after the division 1 or division 2 prize pool (or both) has been won or allocated under the determination being revoked.
 
-(3) The Commission must, as soon as reasonably practicable after making a determination or a nomination under subclause [(1)](#DLM353211), give public notice of the determination or nomination in the manner that the Commission thinks fit.
+(3) The Commission must, as soon as reasonably practicable after making a determination or a nomination under subclause (1), give public notice of the determination or nomination in the manner that the Commission thinks fit.
 
 <a id="DLM353212"></a>
 
 #### 24 Jackpots for division 1 prize pool
 
-(1) If, as a result of any drawing, there is no division 1 winning selection for a game, then the portion of the available prize pool for the game that was allocated to division 1 in that drawing will be added to the division 1 allocation in the next game (jackpot).
+(1) If, as a result of any drawing, there is no division 1 winning selection for a game, then the portion of the available prize pool for the game that was allocated to division 1 in that drawing will be added to the division 1 allocation in the next game (**jackpot**).
 
 (2) However, a jackpot may not occur—
 
 - (a) if the jackpot would result in the division 1 prize pool exceeding the threshold amount for division 1; or
 - (b) for more than the maximum number of games specified by the Commission.
 
-(3) If there is no division 1 winning selection in a game, the division 1 prize pool allocation for that game (including any additions under subclause [(1)](#DLM353212)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections, if—
+(3) If there is no division 1 winning selection in a game, the division 1 prize pool allocation for that game (including any additions under subclause (1)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections, if—
 
 - (a) the threshold amount for that game has been reached; or
 - (b) the threshold amount for the next game would be exceeded by jackpotting the unallocated division 1 prize pool for the current game.
@@ -559,14 +608,14 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 #### 25 Jackpots for division 2 prize pool
 
-(1) If, as a result of any drawing, there is no division 2 winning selection for a game, then the portion of the available prize pool for the game that was allocated to division 2 in that drawing will be added to the division 2 allocation in the next game (jackpot).
+(1) If, as a result of any drawing, there is no division 2 winning selection for a game, then the portion of the available prize pool for the game that was allocated to division 2 in that drawing will be added to the division 2 allocation in the next game (**jackpot**).
 
 (2) However, a jackpot may not occur—
 
 - (a) if the jackpot would result in the division 2 prize pool exceeding the threshold amount for division 2; or
 - (b) for more than the maximum number of games specified by the Commission.
 
-(3) If there is no division 2 winning selection in a game, the division 2 prize pool allocation for that game (including any additions under subclause [(1)](#DLM353213)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections, if—
+(3) If there is no division 2 winning selection in a game, the division 2 prize pool allocation for that game (including any additions under subclause (1)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections, if—
 
 - (a) the threshold amount for that game has been reached; or
 - (b) the threshold amount for the next game would be exceeded by jackpotting the unallocated division 2 prize pool for the current game.
@@ -579,11 +628,9 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (1) This rule applies if there is no division 1 winning selection or division 2 winning selection (or both) in a game on a specified Big Wednesday date.
 
-(2) The prize pool allocation for division 1 or division 2 (or both) for that game (including any additions under rule [24(1)](#DLM353212) or rule [25(1)](#DLM353213)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
+(2) The prize pool allocation for division 1 or division 2 (or both) for that game (including any additions under [rule 24(1)](#DLM353212) or [rule 25(1)](#DLM353213)) must be added to the prize pool allocation for the next lowest prize division with 1 or more winning selections.
 
-<a id="DLM353215"></a>
-
-###### Prize allocation: Division 1
+### Prize allocation: Division 1
 
 <a id="DLM353216"></a>
 
@@ -603,9 +650,7 @@ If, in any game, there are 2 or more winning selections in division 1, each play
 - (a) an equal share of the prize money (if any) allocated to that division; and
 - (b) an equal share of the cash value of each of the non-cash prizes (if any) allocated to that division.
 
-<a id="DLM353218"></a>
-
-###### Prize allocation: Other divisions
+### Prize allocation: Other divisions
 
 <a id="DLM353219"></a>
 
@@ -634,9 +679,7 @@ If, in any game, there are 2 or more winning selections in division 1, each play
 
 Each winning selection is eligible for 1 prize only.
 
-<a id="DLM353222"></a>
-
-###### General provisions
+### General provisions
 
 <a id="DLM353223"></a>
 
@@ -645,16 +688,16 @@ Each winning selection is eligible for 1 prize only.
 (1) The Commission must pay into the prize reserve fund—
 
 - (a) the amounts that the Commission—
-  - (i) may set aside for payment into the fund under rule [21(2)](#DLM353208); or
-  - (ii) must pay into the fund under rule [29(3)](#DLM353219); and
-- (b) the prize money or the cash value of any non-cash prizes or bonus tickets in respect of tickets that do not comply with the requirements in rule [38](#DLM353231), and any provision of subpart [2](../../../act/public/2003/51-gambling-act-2003.md#DLM209728) of Part 3 of the Act; and
+  - (i) may set aside for payment into the fund under [rule 21(2)](#DLM353208); or
+  - (ii) must pay into the fund under [rule 29(3)](#DLM353219); and
+- (b) the prize money or the cash value of any non-cash prizes or bonus tickets in respect of tickets that do not comply with the requirements in [rule 38](#DLM353231), and any provision of [subpart 2](../../../act/public/2003/51-gambling-act-2003.md#DLM209728) of Part 3 of the Act; and
 - (c) the prize money or the cash value of any non-cash prizes or bonus tickets unclaimed after 12 months from the date of drawing.
 
 (2) The Commission may, either before or after a drawing, allocate from the prize reserve fund any sum of money that it sees fit—
 
 - (a) to the total available prize pool for any game; or
 - (b) to a particular prize allocation for a prize division or divisions of any game (except division 5); or
-- (c) to any extraordinary prize determined in accordance with rule [34](#DLM353225).
+- (c) to any extraordinary prize determined in accordance with [rule 34](#DLM353225).
 
 <a id="DLM353224"></a>
 
@@ -686,7 +729,7 @@ Each winning selection is eligible for 1 prize only.
   - (ii) the class of player, or classes of players, that may enter the draw; and
 - (c) conduct the draw.
 
-(2) In subclause [(1)](#DLM353225), **draw** means a draw that—
+(2) In subclause (1), **draw** means a draw that—
 
 - (a) may be entered by members of—
   - (i) a particular class of player; or
@@ -699,11 +742,11 @@ Each winning selection is eligible for 1 prize only.
 
 (3) Any sum or sums of money for extraordinary prizes must be allocated from the prize reserve fund.
 
-(4) This rule is not affected by rule [31](#DLM353221).
+(4) This rule is not affected by [rule 31](#DLM353221).
 
-<a id="DLM353227"></a>
+<a id="DLM1769010"></a>
 
-### 3 Payment of prizes and ticket validation requirements
+## Part 3 Payment of prizes and ticket validation requirements
 
 <a id="DLM353228"></a>
 
@@ -711,25 +754,39 @@ Each winning selection is eligible for 1 prize only.
 
 (1) Prizes payable to players are payable in prize money, as non-cash prizes, or as bonus tickets.
 
-(2) A prize payable to a player in accordance with these rules may be claimed from and including the day following the drawing as a result of which the prize has been won.
+(2) A prize that is won through a ticket issued in printed form by a terminal and is payable to a player in accordance with these rules may be claimed from and including the day following the drawing as a result of which the prize has been won.
 
-(3) A prize is available for payment only when the terminal and the Commission's online gaming computer system are operating.
+(3) That prize is available for payment only when the terminal and the Commission's online gaming computer system are operating.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35(2): amended, on 28 March 2008, by [rule 15(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221032) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 35(3): amended, on 28 March 2008, by [rule 15(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221032) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM353229"></a>
 
 #### 36 Determination of prize claims
 
-(1) In all cases, the determination of prize entitlement is subject to the ticket validation requirements set out in rule [38](#DLM353231).
+(1) In all cases, the determination of prize entitlement is subject to the ticket validation requirements set out in [rule 38](#DLM353231).
 
-(2) A ticket must in all circumstances be regarded by the Commission and by retailers as being owned by the bearer (physical possessor) of the ticket who is determined in accordance with these rules.
+(2) A ticket issued in printed form by a terminal must in all circumstances be regarded by the Commission and by retailers as being owned by the bearer (physical possessor) of the ticket who is determined in accordance with these rules.
 
-(3) The person named on a duly completed prize claim form must be treated as the bearer of the ticket accompanying the prize claim form.
+(3) The person named on a duly completed prize claim form must be treated as the bearer of the ticket issued in printed form by a terminal that accompanies the prize claim form.
+
+<details><summary>Amendment history</summary>
+
+- Rule 36(2): amended, on 28 March 2008, by [rule 16(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221033) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 36(3): amended, on 28 March 2008, by [rule 16(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221033) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM353230"></a>
 
 #### 37 Further provisions relating to determination of prize claims
 
-(1) For the purposes of rule [36(3)](#DLM353229), if more than 1 person is named on a prize claim form, the person first named must be treated as the bearer of the accompanying ticket.
+(1) For the purposes of [rule 36(3)](#DLM353229), if more than 1 person is named on a prize claim form, the person first named must be treated as the bearer of the accompanying ticket.
 
 (2) Even though a ticket bears the name or other identification of another person or a syndicate, retailers—
 
@@ -744,19 +801,36 @@ Each winning selection is eligible for 1 prize only.
 
 #### 38 Ticket validation requirements
 
-In addition to any other requirements in these rules, the following requirements apply before a ticket is regarded as a valid prize winning ticket:
+(1) In addition to any other requirements in these rules, the requirements in subclause (2) or, as the case may be, subclause (3) apply before a ticket is regarded as a valid prize winning ticket.
+
+(2) For a ticket issued in printed form by a terminal,—
 
 - (a) the ticket must include 1 or more selections that are winning selections:
 - (b) the ticket must have been issued on behalf of the Commission by a retailer through a terminal in the authorised manner:
 - (c) the ticket must be intact and must not be mutilated, altered, unreadable, reconstituted, or tampered with in any manner:
-- (d) the information recorded on the ticket must correspond with the Commission's computer record of prize-winning tickets:
-- (e) each number and letter on the ticket, whether a numbers selection or a letter selection, game number, or otherwise, must be fully legible:
+- (d) the information recorded on the ticket must correspond with the Commission’s computer record of prize winning tickets:
+- (e) each number and letter on the ticket, whether a numbers selection or a letter selection, game number, or otherwise must be fully legible:
 - (f) the ticket must not be defectively printed or produced in error to an extent that it cannot be processed by the Commission or any other retailer:
-- (g) the ticket must not be counterfeit or cancelled:
-- (h) the ticket must not appear on the Commission's computer record of cancelled tickets:
-- (i) all information appearing on the ticket must appear in the Commission's official computer record of winning tickets, and a prize must not have already been paid in relation to another ticket with identical data:
+- (g) the ticket must not be false, counterfeit, or cancelled:
+- (h) the ticket must not appear on the Commission’s computer record of cancelled tickets:
+- (i) all information appearing on the ticket must appear in the Commission’s official computer record of winning tickets, and a prize must not have already been paid in relation to another ticket with identical data:
 - (j) the ticket must pass all additional confidential validation tests and security criteria established by the Commission:
 - (k) the ticket must not have been issued in return for a machine-completed coupon.
+
+(3) For a ticket purchased electronically,—
+
+- (a) the ticket must include 1 or more selections that are winning selections:
+- (b) the information recorded on the ticket must correspond with the Commission’s computer record of prize winning tickets:
+- (c) the ticket must not be false or counterfeit:
+- (d) the ticket must not appear on the Commission’s computer record of cancelled tickets:
+- (e) all information appearing on the ticket must appear in the Commission’s official computer record of winning tickets, and a prize must not have already been paid in relation to another ticket with identical data:
+- (f) the ticket must pass all additional confidential validation tests and security criteria established by the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Rule 38: substituted, on 28 March 2008, by [rule 17](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221034) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM353232"></a>
 
@@ -774,13 +848,32 @@ In addition to any other requirements in these rules, the following requirements
 
 #### 40 Consequences of ticket being invalid
 
-(1) If a ticket fails to pass all the ticket validation requirements set out in rule [38](#DLM353231), the ticket is void and ineligible for a prize.
+(1) If a ticket fails to pass all the ticket validation requirements set out in [rule 38](#DLM353231), the ticket is void and ineligible for a prize.
 
 (2) The Commission may replace an invalid ticket with a ticket of equivalent sales price for any subsequent game.
 
-<a id="DLM353234"></a>
+<a id="DLM1769011"></a>
 
-### 4 Claiming prizes
+## Part 4 Claiming prizes
+
+<a id="DLM1230552"></a>
+
+#### 40A Prizes won through tickets purchased electronically
+
+(1) Despite anything in this Part, the following provisions apply to all prizes won through tickets purchased electronically:
+
+- (a) prizes cannot be claimed from a retailer:
+- (b) monetary prizes will be credited to the purchaser:
+- (c) the purchaser must comply with the Commission’s terms and conditions for prizes:
+- (d) non-monetary prizes will be delivered to the purchaser’s nominated address.
+
+(2) [Rule 43](#DLM353237) does not apply to prizes won through tickets purchased electronically, but the rest of the rules in this Part apply to those prizes.
+
+<details><summary>Amendment history</summary>
+
+- Rule 40A: inserted, on 28 March 2008, by [rule 18](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221036) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM353235"></a>
 
@@ -800,7 +893,7 @@ In addition to any other requirements in these rules, the following requirements
 
 (3) Retailers must pay the bearer of a ticket winning $1,000 or less presented within that 12-month period if all the ticket validation requirements and other requirements set out in these rules have been satisfied.
 
-(4) If the retailer is for any reason unable to validate the claimant's ticket, or is not authorised to pay the cash prize, or the claimant decides to submit the claim direct to the Commission, the claimant must make the claim direct to the Commission in the manner and on the basis set out in rule [43](#DLM353237).
+(4) If the retailer is for any reason unable to validate the claimant's ticket, or is not authorised to pay the cash prize, or the claimant decides to submit the claim direct to the Commission, the claimant must make the claim direct to the Commission in the manner and on the basis set out in [rule 43](#DLM353237).
 
 <a id="DLM353237"></a>
 
@@ -830,48 +923,58 @@ In addition to any other requirements in these rules, the following requirements
 
 #### 44 Payment of prizes of more than $1,000
 
-(1) The Commission must pay a claimant under rule [43](#DLM353237) in the manner set out in subclause [(2)](#DLM353238) of this rule if all the ticket validation requirements set out in these rules have been satisfied.
+(1) The Commission must pay a claimant under [rule 43](#DLM353237) in the manner set out in subclause (2) of this rule if all the ticket validation requirements set out in these rules have been satisfied.
 
 (2) The Commission must pay—
 
 - (a) prize money by means of a cheque payable to the order of the claimant or a direct credit to the claimant, for the amount of the prize due; and
 - (b) a non-cash prize in the manner determined by the Commission.
 
-(3) For the purposes of subclause [(2)(a)](#DLM353238),—
+(3) For the purposes of subclause (2)(a),—
 
 - (a) payment by cheque must be either posted to the claimant or, for a claim made in person, handed to the claimant:
 - (b) payment by direct credit must be made by transferring the prize money to the bank account nominated by the claimant.
 
 (4) A cheque posted to the claimant's address as specified on the prize claim form must be treated as having been received by the claimant on the third day after the cheque is posted.
 
-(5) The Commission must pay a claimant under this rule only if all the ticket validation requirements set out in rule [38](#DLM353231) have been met.
+(5) The Commission must pay a claimant under this rule only if all the ticket validation requirements set out in [rule 38](#DLM353231) have been met.
 
 (6) If a ticket is not validated by the Commission, the claim must be refused and the claimant notified promptly of the refusal.
 
-<a id="DLM353239"></a>
-
-###### Division 5 bonus ticket
+### Division 5 bonus ticket
 
 <a id="DLM353240"></a>
 
 #### 45 Division 5 bonus ticket
 
-(1) If the ticket validation requirements and the other requirements of these rules are satisfied in respect of a division 5 prize, that prize must not be paid and satisfied in cash, but must instead be paid and satisfied by the issue, to the bearer of the ticket, of a bonus ticket with a minimum number of selections for the game to be drawn next following the date of issue of the bonus ticket.
+(1) If the ticket validation requirements and the other requirements of these rules are satisfied in respect of a division 5 prize, that prize must not be paid and satisfied monetarily, but must instead be paid and satisfied by the issue, to the bearer of the ticket or, in the case of a ticket purchased electronically, to the purchaser of the ticket, of a bonus ticket with a minimum number of selections for the game to be drawn next following the date of issue of the bonus ticket.
 
 (2) The bonus ticket selections must be chosen randomly by the Commission's computer system.
 
-(3) If, when the bearer of a ticket claims a division 5 prize or when the bearer of a bonus ticket presents that ticket for validation, there is no game on sale, then,—
+(3) If, when the bearer of a ticket claims a division 5 prize or when the bearer of a bonus ticket presents that ticket for validation, there is no game on sale (or, in the case of a ticket purchased electronically, the purchaser is eligible for a division 5 prize and there is no game on sale), then,—
 
-- (a) instead of the prize being a bonus selection, the prize is the cash value of the ticket; and
-- (b) the bonus ticket may be redeemed for its cash value.
+- (a) instead of the prize being a bonus selection, the prize is the monetary value of the ticket; and
+- (b) the bonus ticket may be redeemed for its monetary value (which, in the case of a ticket purchased electronically, will be credited to the purchaser).
 
-(4) The cash value for each winning division 5 selection is the cost of the minimum number of selections for the next game.
+(4) The monetary value for each winning division 5 selection is the cost of the minimum number of selections for the next game.
 
-(5) A ticket issued to a player in accordance with subclause [(1)](#DLM353240) may not be cancelled.
+(5) A ticket issued in printed form by a terminal to a player in accordance with subclause (1) may not be cancelled.
 
-<a id="DLM353241"></a>
+<details><summary>Amendment history</summary>
 
-### 5 Withdrawal of Big Wednesday
+- Rule 45(1): amended, on 28 March 2008, by [rule 19(1)(a)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 45(1): amended, on 28 March 2008, by [rule 19(1)(b)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 45(3): amended, on 28 March 2008, by [rule 19(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 45(3)(a): amended, on 28 March 2008, by [rule 19(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 45(3)(b): amended, on 28 March 2008, by [rule 19(4)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 45(4): amended, on 28 March 2008, by [rule 19(5)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 45(5): amended, on 28 March 2008, by [rule 19(6)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221038) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
+
+<a id="DLM1769013"></a>
+
+## Part 5 Withdrawal of Big Wednesday
 
 <a id="DLM353242"></a>
 
@@ -889,17 +992,27 @@ If the Commission decides to withdraw Big Wednesday it must, as soon as is reaso
 
 #### 48 Effect on advance game entries and multi-draw selections
 
-(1) If a player has made an advance game entry or multi-draw selection for a game of Big Wednesday that is withdrawn, the player may either—
+(1) For a ticket issued in printed form by a terminal, if a player has made an advance game entry or multi-draw selection for a game of Big Wednesday that is withdrawn, the player may either—
 
 - (a) retain his or her ticket in relation to the game or games that will be held before the withdrawal; or
 - (b) obtain a refund for the selections he or she made in relation to the game or games for which a drawing will be held before the withdrawal.
 
-(2) If, for any reason, a drawing for Big Wednesday to which an advance game entry or multi-draw selection relates is not held, the player, despite rules [17(6)](#DLM353203) or [18(7)](#DLM353204), is entitled,—
+(2) For a ticket issued in printed form by a terminal, if, for any reason, a drawing for Big Wednesday to which an advance game entry or multi-draw selection relates is not held, the player, despite [rules 17(6)](#DLM353203) or [18(7)](#DLM353204), is entitled,—
 
 - (a) within 12 months, to return for cancellation any ticket on which any multi-draw selections or advance game entries are recorded; and
 - (b) on the cancellation of that ticket, to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
 
-(3) If a ticket is not cancelled under subclause [(2)](#DLM353244) within 12 months, the money paid to the Commission for the purchase of the ticket must be transferred into the prize reserve fund.
+(3) If a ticket is not cancelled under subclause (2) within 12 months, the money paid to the Commission for the purchase of the ticket must be transferred into the prize reserve fund.
+
+(4) For a ticket purchased electronically, if, for any reason, a drawing for Big Wednesday to which a multi-draw selection relates is not held, the player is entitled to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
+
+<details><summary>Amendment history</summary>
+
+- Rule 48(1): amended, on 28 March 2008, by [rule 20(1)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221039) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 48(2): amended, on 28 March 2008, by [rule 20(2)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221039) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+- Rule 48(4): added, on 28 March 2008, by [rule 20(3)](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221039) of the Big Wednesday Amendment Rules 2008 (SR 2008/81).
+
+</details>
 
 <a id="DLM353245"></a>
 
@@ -907,9 +1020,9 @@ If the Commission decides to withdraw Big Wednesday it must, as soon as is reaso
 
 Any prize, or the cash value of any non-cash prize, that is not won in the last game of Big Wednesday before its withdrawal must be paid into the prize reserve fund.
 
-<a id="DLM353246"></a>
+<a id="DLM1769014"></a>
 
-### 6 Miscellaneous provisions
+## Part 6 Miscellaneous provisions
 
 <a id="DLM353247"></a>
 
@@ -932,32 +1045,65 @@ Dated at Auckland this 6th day of September 2005.
 
 The Common Seal of the New Zealand Lotteries Commission was, pursuant to a resolution of the Commission, affixed in the presence of:
 
-John Goulter,
+\[Seal\]
 
-Presiding Member,
+John Goulter, <br>Presiding Member,
 
-\[LS\]
+\[Seal\]
 
-Trevor Hall,
-
-Chief Executive, New Zealand Lotteries Commission.
-
-\[LS\]
+Trevor Hall,<br>Chief Executive, New Zealand Lotteries Commission.
 
 Dated at Auckland this 2nd day of September 2005.
 
-GW Hawkins,
-
-Minister of Internal Affairs.
-
-<a id="DLM353250"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 October 2005, provide for the conduct and operation by the New Zealand Lotteries Commission of a New Zealand lottery known as Big Wednesday, in accordance with subpart 2 of Part [3](../../../act/public/2003/51-gambling-act-2003.md#DLM209709) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496).
+G W Hawkins,<br>Minister of Internal Affairs.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 29 September 2005.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Big Wednesday Rules 2005. The reprint incorporates all the amendments to the rules as at 28 March 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Big Wednesday Amendment Rules 2008](../2008/81-big-wednesday-amendment-rules-2008.md#DLM1221000) (SR 2008/81)
