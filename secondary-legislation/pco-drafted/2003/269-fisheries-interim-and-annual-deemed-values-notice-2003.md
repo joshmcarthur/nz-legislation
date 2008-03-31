@@ -10,9 +10,9 @@ gazetted: "2003-09-25"
 
 # Fisheries (Interim and Annual Deemed Values) Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/269/en/2007-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/269/en/2008-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2007
+**Version as at:** 31 March 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -230,15 +230,15 @@ cls [5](#DLM215012), [6](#DLM215013)
 | COC 7C | 1.90 | 3.80 |
 | COC 8 | 1.90 | 3.80 |
 | COC 9 | 1.90 | 3.80 |
-| CRA 1 | 26.00 | 52.00 |
-| CRA 2 | 31.00 | 62.00 |
-| CRA 3 | 40.00 | 80.00 |
-| CRA 4 | 40.00 | 80.00 |
-| CRA 5 | 44.74 | 89.47 |
-| CRA 6 | 40.00 | 80.00 |
-| CRA 7 | 40.00 | 80.00 |
-| CRA 8 | 52.69 | 105.37 |
-| CRA 9 | 45.31 | 90.61 |
+| CRA1 | 75.00 | 100.00 |
+| CRA2 | 75.00 | 100.00 |
+| CRA3 | 75.00 | 100.00 |
+| CRA4 | 75.00 | 100.00 |
+| CRA5 | 75.00 | 100.00 |
+| CRA6 | 75.00 | 100.00 |
+| CRA7 | 75.00 | 100.00 |
+| CRA8 | 75.00 | 100.00 |
+| CRA9 | 75.00 | 100.00 |
 | CRA 10 | 40.00 | 80.00 |
 | ELE 1 | 0.24 | 0.48 |
 | ELE 2 | 0.84 | 1.67 |
@@ -435,7 +435,7 @@ cls [5](#DLM215012), [6](#DLM215013)
 | PIL 7 | 0.30 | 0.60 |
 | PIL 8 | 0.30 | 0.60 |
 | PIL 10 | 0.30 | 0.60 |
-| PHC 1 | 15.00 | 30.00 |
+| PHC1 | 75.00 | 100.00 |
 | POR 1 | 0.68 | 1.35 |
 | POR 2 | 0.35 | 0.69 |
 | POR 3 | 0.68 | 1.35 |
@@ -506,10 +506,10 @@ cls [5](#DLM215012), [6](#DLM215013)
 | RSN2 | 2.05 | 4.09 |
 | RSN10 | 2.05 | 4.09 |
 | SBW1 | 0.15 | 0.30 |
-| SBW6A | 0.15 | 0.30 |
-| SBW6B | 0.15 | 0.30 |
-| SBW6I | 0.15 | 0.30 |
-| SBW6R | 0.15 | 0.30 |
+| SBW6A | 0.32 | 0.36 |
+| SBW6B | 0.32 | 0.36 |
+| SBW6I | 0.32 | 0.36 |
+| SBW6R | 0.32 | 0.36 |
 | SCA 1 | 14.00 | 28.00 |
 | SCA 1A | 3.50 | 7.00 |
 | SCA 2A | 3.50 | 7.00 |
@@ -701,6 +701,15 @@ cls [5](#DLM215012), [6](#DLM215013)
 - Schedule 1 BAR7: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 BCO3: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 BNS2: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
+- Schedule 1 CRA 1: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 CRA 2: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 CRA 3: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 CRA 4: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 CRA 5: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 CRA 6: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 CRA 7: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 CRA 8: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 CRA 9: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
 - Schedule 1 FLA3: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 GUR3: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 HOK1: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
@@ -716,6 +725,7 @@ cls [5](#DLM215012), [6](#DLM215013)
 - Schedule 1 LIN7: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 ORH1: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 ORH7B: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
+- Schedule 1 PHC1: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
 - Schedule 1 PRK1: inserted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 PRK2: inserted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 PRK3: inserted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
@@ -728,6 +738,10 @@ cls [5](#DLM215012), [6](#DLM215013)
 - Schedule 1 PRK9: inserted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 PRK10: inserted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 RCO3: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
+- Schedule 1 SBW6A: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 SBW6B: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 SBW6I: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
+- Schedule 1 SBW6R: substituted, on 31 March 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (SR 2008/87).
 - Schedule 1 SCH1: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 SKI2: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 - Schedule 1 SNA2: substituted, on 30 September 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md)of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
@@ -791,6 +805,8 @@ cl 6(ab)
 |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% | 6.00 |
 | ORH1, ORH3B, ORH7B | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% | 5.00 |
+| SBW6A, SBW6B, SBW6I, SBW6R | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 2% | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM215032) |
+|  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 2% | 0.50 |
 | SKI2 | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 20% | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM215032) |
 |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 40% | 3.60 |
 |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 60% | 4.20 |
@@ -822,6 +838,12 @@ cl 6(ab)
 |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% | 2.00 |
 | WWA3, WWA4, WWA7 | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% | 2.00 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A SBW6A, SBW6B, SBW6I, SBW6R: inserted, on 31 March 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008 (2008/87).
+
+</details>
 
 <a id="DLM215048"></a>
 
@@ -876,16 +898,42 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 25 September 2003.
 
+**Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008**
+
+Pursuant to [section 75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539) of the Fisheries Act 1996, the Minister of Fisheries, after consultation in accordance with [section 75A](../../../act/public/1996/88-fisheries-act-1996.md#DLM396542) of the Act, gives the following notice.
+
+**Notice**
+
+#### 1 Title
+
+This notice is the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008.
+
+#### 2 Commencement
+
+This notice comes into force on 31 March 2008.
+
+#### 3 Application
+
+This notice applies on and from the fishing year commencing on 1 April 2008.
+
+Dated at Wellington this 20th day of March 2008.
+
+Jim Anderton,<br>Minister of Fisheries.
+
+Date of notification in *Gazette*: 27 March 2008.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Fisheries (Interim and Annual Deemed Values) Notice 2003. It incorporates all the amendments to the Fisheries (Interim and Annual Deemed Values) Notice 2003 as at 30 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Interim and Annual Deemed Values) Notice 2003. It incorporates all the amendments to the Fisheries (Interim and Annual Deemed Values) Notice 2003 as at 31 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Interim and Annual Deemed Values) Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/87-fisheries-interim-and-annual-deemed-values-amendment-notice-2008.md) (SR 2008/87)
 
 [Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) (SR 2007/282)
