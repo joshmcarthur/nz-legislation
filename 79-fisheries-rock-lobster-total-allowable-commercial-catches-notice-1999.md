@@ -2,6 +2,7 @@
 title: "Fisheries (Rock Lobster Total Allowable Commercial Catches) Notice 1999"
 work: "secondary-legislation/pco-drafted/1999/79"
 number: "SR 1999/79"
+made: "1999-03-22"
 gazetted: "1999-03-25"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1999-03-25"
 
 # Fisheries (Rock Lobster Total Allowable Commercial Catches) Notice 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/79/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/79-fisheries-rock-lobster-total-allowable-commercial-catches-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/79/en/2008-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Ministry of Fisheries.
 
@@ -53,6 +60,8 @@ cl [3](#DLM278618)
 
 <details><summary>Amendment history</summary>
 
+- Schedule Spiny rock lobster Quota Management Area CRA 7: amended, on 31 March 2008, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/89-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2008.md) of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2008 (SR 2008/89).
+- Schedule Spiny rock lobster Quota Management Area CRA 8: amended, on 31 March 2008, by [clause 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/89-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2008.md) of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2008 (SR 2008/89).
 - The Schedule was amended, as from 1 April 2001, by clause 3(a) Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2001 (2001/48) by substituting the expression “89.000” for the expression “111.000”.
 - The Schedule was amended, as from 1 April 2001, by clause 3(b) Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2001 (2001/48) by substituting the expression “568.000” for the expression “711.000”.
 - The Schedule was amended, as from 1 April 2004, by clause [3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/75-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2004.md) Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2004 (SR 2004/75), by substituting the expression “94.886” for the expression “89.000”.
@@ -73,8 +82,8 @@ cl [3](#DLM278618)
 |  | Canterbury/ | CRA 5 | 350.000 |
 |  | Marlborough |  |  |
 |  | Chatham Islands | CRA 6 | 360.000 |
-|  | Otago | CRA 7 | 120.200 |
-|  | Southern | CRA 8 | 755.200 |
+|  | Otago | CRA 7 | 123.880 |
+|  | Southern | CRA 8 | 966.000 |
 |  | Westland/ | CRA 9 | 47.008 |
 |  | Taranaki |  |  |
 |  | Kermadec | CRA 10 | 0.086 |
@@ -109,3 +118,39 @@ The TACC for all other areas is unchanged from that set under the Fisheries (Roc
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 25 March 1999.
+
+**Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2008**
+
+Pursuant to [section 20](../../../act/public/1996/88-fisheries-act-1996.md#DLM395549) of the Fisheries Act 1996, the Minister of Fisheries, after having regard to the matters specified in [section 21](../../../act/public/1996/88-fisheries-act-1996.md#DLM395551) of the Act, gives the following notice.
+
+#### 1 Title
+
+This notice is the Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2008.
+
+#### 2 Commencement
+
+This notice comes into force on 31 March 2008.
+
+#### 3 Application
+
+This notice applies on and from the fishing year commencing on 1 April 2008.
+
+Dated at Wellington this 26th day of March 2008.
+
+P T Horomia,<br>Acting Minister of Fisheries.
+
+Date of notification in *Gazette*: 28 March 2008.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Rock Lobster Total Allowable Commercial Catches) Notice 1999. It incorporates all the amendments to the Fisheries (Rock Lobster Total Allowable Commercial Catches) Notice 1999 as at 31 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Rock Lobster Total Allowable Commercial Catches) Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/89-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2008.md) (SR 2008/89)
