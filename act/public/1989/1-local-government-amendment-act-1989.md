@@ -9,9 +9,15 @@ assent: "1989-03-06"
 
 # Local Government Amendment Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/1-local-government-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/1-local-government-amendment-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/1-local-government-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/1-local-government-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/1-local-government-amendment-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/1-local-government-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/1/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 6 March 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs.
 
@@ -563,11 +569,12 @@ A transitional committee may, with the agreement of every local authority that i
 
 #### 29A Special provisions in relation to taxation
 
-For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the Accident Compensation Act 1982, and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), every local authority constituted pursuant to a final reorganisation scheme shall be deemed to be the same local authority as each of the local authorities whose district, region, or functions are wholly transferred to that local authority.
+For the purposes of the Income Tax Act 2007, the Accident Compensation Act 1982, and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), every local authority constituted pursuant to a final reorganisation scheme shall be deemed to be the same local authority as each of the local authorities whose district, region, or functions are wholly transferred to that local authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 29A was inserted, as from 1 November 1989, by section [54](29-local-government-amendment-act-no-2-1989.md#DLM159286) Local Government Amendment Act (No 2) 1989.
+- Section 29A: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 29A was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Section 29A was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -593,3 +600,17 @@ shall not be under any civil or criminal liability in respect thereof, whether o
 (4) Leave to bring such proceedings shall not be granted unless application for such leave is made within 12 months after the act complained of, or, in the case of a continuance of injury or damage, within 12 months after the ceasing of the injury or damage.
 
 (5) In granting leave to bring any such proceedings as aforesaid, the Judge may limit the time within which such leave may be exercised.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Government Amendment Act 1989. It incorporates all the amendments to the Local Government Amendment Act 1989 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
