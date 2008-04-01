@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2007-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 20 April 2005
 
@@ -286,11 +286,11 @@ This section establishes the Charities Commission.
 (2) The trustees of a trust must be treated as complying with subsection [(1)(a)](#DLM345023) if,—
 
 - (a) in accordance with a ruling made under Part [5A](../1994/166-tax-administration-act-1994.md#DLM353678) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
-  - (i) an amount of income derived by the trustees in trust is treated as having been derived by the trustees in trust for charitable purposes for the purposes of section [CW 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-  - (ii) income is treated as having been derived directly or indirectly from a business carried on by, or for, or for the benefit of the trustees in trust for charitable purposes for the purposes of section [CW 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+  - (i) an amount of income derived by the trustees in trust is treated as having been derived by the trustees in trust for charitable purposes for the purposes of section CW 41 of the Income Tax Act 2007; or
+  - (ii) income is treated as having been derived directly or indirectly from a business carried on by, or for, or for the benefit of the trustees in trust for charitable purposes for the purposes of section CW 42 of the Income Tax Act 2007; or
 - (b) the income derived by the trustees is deemed to be income derived by trustees in trust for charitable purposes under section [24B](../1955/37-maori-trust-boards-act-1955.md#DLM289520) of the [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314).
 
-(3) A society or an institution must be treated as complying with subsection [(1)(b)](#DLM345023) if, in accordance with a ruling made under Part [5A](../1994/166-tax-administration-act-1994.md#DLM353678) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), that society or institution is treated as being a society or institution that is established and maintained exclusively for charitable purposes and not carried on for the private pecuniary profit of any individual for the purposes of section [CW 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [CW 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(3) A society or an institution must be treated as complying with subsection [(1)(b)](#DLM345023) if, in accordance with a ruling made under Part [5A](../1994/166-tax-administration-act-1994.md#DLM353678) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), that society or institution is treated as being a society or institution that is established and maintained exclusively for charitable purposes and not carried on for the private pecuniary profit of any individual for the purposes of section CW 41 or CW 42 of the Income Tax Act 2007.
 
 (4) Subsections [(2)](#DLM345023) and [(3)](#DLM345023) cease to apply in relation to an entity if—
 
@@ -305,6 +305,9 @@ This section establishes the Charities Commission.
 
 <details><summary>Amendment history</summary>
 
+- Section 13(2)(a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 13(2)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 13(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 13(5)(a): amended, on 20 November 2007, by [section 46(2)(a)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13(5)(a): amended, on 20 November 2007, by [section 46(2)(b)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13(5)(b): amended, on 20 November 2007, by [section 46(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -445,7 +448,13 @@ The name of an entity complies with this section if—
 
 (3) Before the Commission exercises its powers under subsection [(1)](#DLM345032), the Commission must be satisfied that the entity was qualified for registration as a charitable entity at all times during the period between the effective registration time and the time at which the entity actually became registered as a charitable entity.
 
-(4) If the Commission exercises its powers under subsection [(1)](#DLM345032) in relation to an entity, the entity must be treated as having become registered as a charitable entity at the effective registration time for the purposes of this Act, the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
+(4) If the Commission exercises its powers under subsection [(1)](#DLM345032) in relation to an entity, the entity must be treated as having become registered as a charitable entity at the effective registration time for the purposes of this Act, the Income Tax Act 2007, and the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 ### Register of charitable entities established
 
@@ -588,11 +597,17 @@ A search of the register for personal information that has not been carried out 
 
 A society has become registered as a charitable entity.
 
-Members of the public donate money to the society and claim rebates of income tax in respect of those gifts under section [KC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+Members of the public donate money to the society and claim rebates of income tax in respect of those gifts under subpart LD of the Income Tax Act 2007.
 
-In order to determine whether a rebate can properly he claimed, the Inland Revenue Department needs to consider whether the society is of a kind referred to in section [KC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md). The information contained in the application for registration of the society as a charitable entity could assist in this process.
+In order to determine whether a rebate can properly he claimed, the Inland Revenue Department needs to consider whether the society is of a kind referred to in subpart LD of the Income Tax Act 2007. The information contained in the application for registration of the society as a charitable entity could assist in this process.
 
 The Commission may supply a copy of the application for registration of the society as a charitable entity to the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2) example: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 ### Deregistration of charitable entities
 
@@ -889,11 +904,17 @@ If a single entity is registered as a charitable entity, then, unless the terms 
 
 - (a) each entity that forms part of the single entity under section [44(1)](#DLM345069) must be treated as being registered under this Act as a charitable entity for the purposes of—
   - (i) the provisions of this Act (including section [37](#DLM345057)); and
-  - (ii) the provisions of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+  - (ii) the provisions of the Income Tax Act 2007; and
   - (iii) the provisions of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591); and
 - (b) the register—
   - (i) must contain the information and documents referred to in section [24](#DLM345038) in relation to the single entity; and
   - (ii) is not required to separately contain the information and documents referred to in that section in relation to the entities that form part of the single entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 <a id="DLM345075"></a>
 
@@ -1334,13 +1355,19 @@ OIC Estate 2008-07-01
 - (f) declaring any class or classes of persons to be, or not to be, officers for the purposes of this Act:
 - (g) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) Without limiting subsection [(1)(a)](#DLM345517), forms prescribed under this section may require the inclusion in, or attachment to, forms of information or documents for the purpose of assisting any person in the exercise of the person's powers in connection with section [KC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or in the performance of the person's functions in connection with that section (regardless of whether or not that information or documentation is collected for the purposes of this Act).
+(2) Without limiting subsection [(1)(a)](#DLM345517), forms prescribed under this section may require the inclusion in, or attachment to, forms of information or documents for the purpose of assisting any person in the exercise of the person's powers in connection with subpart LD of the Income Tax Act 2007 or in the performance of the person's functions in connection with that section (regardless of whether or not that information or documentation is collected for the purposes of this Act).
 
 (3) The Commission may refuse to perform a function or exercise a power until the prescribed fee is paid.
 
 (4) Any Order in Council made under subsection [(1)](#DLM345517) may authorise the Commission to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee or amount payable in relation to any person or class of persons.
 
 (5) Any fee or amount payable to the Commission is recoverable by the Commission in any court of competent jurisdiction as a debt due to the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 <a id="DLM345518"></a>
 
@@ -1407,7 +1434,7 @@ Charities Commission.
 
 ### 1 General
 
-This is an eprint of the Charities Act 2005. It incorporates all the amendments to the Charities Act 2005 as at 20 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Charities Act 2005. It incorporates all the amendments to the Charities Act 2005 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1416,3 +1443,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 46](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
