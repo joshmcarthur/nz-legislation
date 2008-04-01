@@ -2,6 +2,7 @@
 title: "Income Tax (Withholding Payments) Regulations 1979"
 work: "secondary-legislation/pco-drafted/1979/259"
 number: "SR 1979/259"
+made: "1979-12-03"
 gazetted: "1979-12-06"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1979-12-06"
 
 # Income Tax (Withholding Payments) Regulations 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/259/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/259/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Income Tax (Withholding Payments) Regulations 1979: revoked, on 1 April 2008, by section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 PURSUANT to the Income Tax Act 1976, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -528,3 +541,159 @@ Most of the tax deductions from withholding payments have been increased.
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 6 December 1979.
+
+**Income Tax Act 2007**
+
+1 November 2007
+
+see section 2
+
+#### A 1 Title
+
+This Act is the Income Tax Act 2007.
+
+2004 No 35 [s A 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+#### A 2 Commencement
+
+**1 April 2008**
+
+(1) This Act comes into force on 1 April 2008.
+
+**Charitable entities**
+
+(1B) Despite subsection (1), sections CW 41(2) and CW 42(1)(b) come into force on 1 July 2008.
+
+**Act effective for 2008–09 income year and later**
+
+(2) However, except when the context requires otherwise, this Act applies only with respect to the tax on income derived in the 2008–09 income year and later income years.
+
+income year, tax
+
+2004 No 35 [s A 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section A 2(1B): inserted, on 1 April 2008, by [section 307](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172356) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+## Part Z Repeals, amendments, and savings
+
+#### ZA 1 Repeals
+
+**Schedule 48**
+
+(1) *Amendments incorporated into principal Act and regulations.*
+
+**Repeals effective only for 2008–09 income year and later**
+
+(2) However, unless the context requires otherwise, the repeals listed in schedule 48 apply only in relation to the tax on income derived in the 2008–09 income year and later income years.
+
+income, income year, tax
+
+2004 No 35 [s YA 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+#### ZA 3 Transitional provisions
+
+**When reference to this Act includes earlier Act**
+
+(1) A reference in an enactment or document to this Act, or to a provision of it, is to be interpreted as a reference to the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), or the Income Tax Act 1976, or to the corresponding provision of the earlier Act, to the extent necessary to reflect sensibly the intent of the enactment or document.
+
+**When reference to earlier Act includes this Act**
+
+(2) A reference in an enactment or document to the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), or the Income Tax Act 1976, or to a provision of that earlier Act, is to be interpreted as a reference to this Act, or to the corresponding provision in this Act, to the extent necessary to reflect sensibly the intent of the enactment or document.
+
+**Intention of new law**
+
+(3) The provisions of this Act, including any amendments made by this Act to the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342), are the provisions of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) in rewritten form, and are intended to have the same effect as the corresponding provisions of the Income Tax Act 2004. Subsection (5) overrides this subsection.
+
+**Using old law as interpretation guide**
+
+(4) Unless a limit in subsection (5) applies, in circumstances where the meaning of a taxation law that comes into force at the commencement of this Act (the **new law**) is unclear or gives rise to absurdity—
+
+- (a) the wording of a taxation law that is repealed by section ZA 1 and that corresponds to the new law (the **old law**) must be used to determine the correct meaning of the new law; and
+- (b) it can be assumed that a corresponding old law provision exists for each new law provision.
+
+**Limits to subsections (3) and (4)**
+
+(5) Subsections (3) and (4) do not apply in the case of—
+
+- (a) a new law listed in schedule 51 (Identified changes in legislation); or
+- (b) a new law that is amended after the commencement of this Act, with effect from the date on which the amendment comes into force.
+
+taxation law
+
+2004 No 35[s YA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+#### ZA 4 Saving of binding rulings
+
+**When, and extent to which, this section applies**
+
+(1) This section applies when, and to the extent to which,—
+
+- (a) either—
+  - (i) an applicant has applied for a private ruling, a product ruling, or a status ruling, before the beginning of the 2008–09 income year on an arrangement that is entered into, or that the applicant seriously contemplates will be entered into before the commencement of this Act; or
+  - (ii) a public ruling is issued before the beginning of the 2008–09 income year; and
+- (b) the binding ruling is about—
+  - (i) a taxation law that is repealed by section ZA 1 (the **old law**); or
+  - (ii) a taxation law in the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) that preceded and corresponded to the old law; and
+- (c) a new taxation law that corresponds to the old law (the **new law**) comes into force at the commencement of this Act; and
+- (d) in the absence of this section, the commencement of this Act would mean that the binding ruling would cease to apply because of [section 91G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM354156) of the Tax Administration Act 1994.
+
+**Ruling about new law**
+
+(2) The binding ruling is treated as if it were made about the new law, so that the effect of the ruling at the commencement of this Act is the same as its effect before the commencement.
+
+**No confirmation rulings**
+
+(3) To the extent to which a binding ruling continued by subsection (2) exists and applies to an arrangement, or to a person and an arrangement, the Commissioner must not make a binding ruling on how—
+
+- (a) the new law applies to the arrangement or to the person and the arrangement; or
+- (b) this subsection applies to the arrangement or to the person and the arrangement.
+
+arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
+
+2004 No 35 [s YA 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+#### ZA 5 Saving of accrual determinations
+
+**When, and extent to which, this section applies**
+
+(1) This section applies when—
+
+- (a) a determination has been made before the beginning of the 2008–09 income year under—
+  - (i) [section 90](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353323) or [90AC](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353362) of the Tax Administration Act 1994; or
+  - (ii) section 64E of the Income Tax Act 1976; and
+- (b) the determination has not been cancelled before the beginning of the 2008–09 income year; and
+- (c) the determination is about—
+  - (i) a taxation law that is repealed by section ZA 1 (the **old law**); or
+  - (ii) a taxation law in the Income Tax Act 1994 or the Income Tax Act 1976 that preceded and corresponded to the old law; and
+- (d) a new taxation law that corresponds to the old law (the **new law**) comes into force at the commencement of this Act; and
+- (e) in the absence of this section, the commencement of this Act would mean that that determination would cease to apply because the taxation law to which it applied had ceased to exist.
+
+**Determination about new law**
+
+(2) The determination is treated as if it were made about the new law, so that the effect of the determination at the commencement of this Act is the same as its effect before the commencement.
+
+**No confirmation determinations**
+
+(3) To the extent to which a determination continued by subsection (2) applies, the Commissioner must not make a determination on how the new law applies.
+
+commencement of this Act, Commissioner, taxation law
+
+2004 No 35 [s YA 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Income Tax (Withholding Payments) Regulations 1979. It incorporates all the amendments to the Income Tax (Withholding Payments) Regulations 1979 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97) section ZA 1(1)
