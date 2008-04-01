@@ -9,35 +9,48 @@ assent: "2001-09-10"
 
 # Tutae-Ka-Wetoweto Forest Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/48-tutae-ka-wetoweto-forest-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/48-tutae-ka-wetoweto-forest-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/48-tutae-ka-wetoweto-forest-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/48-tutae-ka-wetoweto-forest-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/48-tutae-ka-wetoweto-forest-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/48-tutae-ka-wetoweto-forest-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/48/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 10 September 2001
 
-This Act is administered in the Department of Conservation.
+**Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Conservation.
 
 <a id="DLM99422"></a>
 
 ## Preamble
 
-- (1) Rakiura Maori Land Trust is an ahu whenua trust established under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) in respect of the sections of blocks IX and X Lords River Survey District that contain the Tutae-Ka-Wetoweto Forest:
-- (2) Rakiura is the kaitiaki and registered proprietor of the Forest:
-- (3) Members of Rakiura are the tangata whenua and beneficial owners of the Forest, with full rights of ownership, possession, and use of the Forest:
-- (4) The Forest contains virgin indigenous timber, vegetation, and wildlife which Rakiura wish to preserve and protect not only for their own benefit but also for the benefit of the New Zealand public:
-- (5) By a deed dated 9 October 1999, the Crown and Rakiura have agreed, among other things,—
-  - (a) that Rakiura will continue to be the kaitiaki and registered proprietor of the Forest; and
-  - (b) that Rakiura members will continue to be the beneficial owners of the Forest; and
-  - (c) that Rakiura members will continue to have full rights of ownership, possession, and use of the Forest; and
-  - (d) that upon payment by the Crown of valuable consideration Rakiura will enter into a deed of covenant to preserve and protect the Forest in perpetuity; and
-  - (e) that despite its rights to undisturbed possession and enjoyment of the Forest Rakiura will allow controlled public access to the Forest; and
-  - (f) that the Crown will not seek to acquire title or possession of the Forest; and
-  - (g) that Rakiura will not manage or use the Forest for any purpose inconsistent with the deed of covenant; and
-  - (h) that the Crown will introduce legislation to ensure that Rakiura does not incur any liability for income tax arising out of the payment of money as provided for in the deed:
-- (6) By a deed of covenant dated 9 October 1999, the Crown and Rakiura agreed that Rakiura would manage the Forest in perpetuity, in accordance with the covenant,—
-  - (a) to preserve the natural environment, landscape, amenities, wildlife, freshwater, and historic values of the Forest; and
-  - (b) to recognise that the Forest contains scenery of such distinctive quality, and ecological systems and natural features so beautiful, unique, or scientifically important that the Forest should be preserved in perpetuity for its intrinsic worth and for the benefit, use, and enjoyment of not only members of Rakiura, but also the wider public, as if it were a national park;
-  - (c) to provide, subject to a management plan to be prepared under the deed of covenant, freedom of access to the Forest for the New Zealand public:
+(1) Rakiura Maori Land Trust is an ahu whenua trust established under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) in respect of the sections of blocks IX and X Lords River Survey District that contain the Tutae-Ka-Wetoweto Forest:
 
-The Parliament of New Zealand therefore enacts as follows:
+(2) Rakiura is the kaitiaki and registered proprietor of the Forest:
+
+(3) Members of Rakiura are the tangata whenua and beneficial owners of the Forest, with full rights of ownership, possession, and use of the Forest:
+
+(4) The Forest contains virgin indigenous timber, vegetation, and wildlife which Rakiura wish to preserve and protect not only for their own benefit but also for the benefit of the New Zealand public:
+
+(5) By a deed dated 9 October 1999, the Crown and Rakiura have agreed, among other things,—
+
+- (a) that Rakiura will continue to be the kaitiaki and registered proprietor of the Forest; and
+- (b) that Rakiura members will continue to be the beneficial owners of the Forest; and
+- (c) that Rakiura members will continue to have full rights of ownership, possession, and use of the Forest; and
+- (d) that upon payment by the Crown of valuable consideration Rakiura will enter into a deed of covenant to preserve and protect the Forest in perpetuity; and
+- (e) that despite its rights to undisturbed possession and enjoyment of the Forest Rakiura will allow controlled public access to the Forest; and
+- (f) that the Crown will not seek to acquire title or possession of the Forest; and
+- (g) that Rakiura will not manage or use the Forest for any purpose inconsistent with the deed of covenant; and
+- (h) that the Crown will introduce legislation to ensure that Rakiura does not incur any liability for income tax arising out of the payment of money as provided for in the deed:
+
+(6) By a deed of covenant dated 9 October 1999, the Crown and Rakiura agreed that Rakiura would manage the Forest in perpetuity, in accordance with the covenant,—
+
+- (a) to preserve the natural environment, landscape, amenities, wildlife, freshwater, and historic values of the Forest; and
+- (b) to recognise that the Forest contains scenery of such distinctive quality, and ecological systems and natural features so beautiful, unique, or scientifically important that the Forest should be preserved in perpetuity for its intrinsic worth and for the benefit, use, and enjoyment of not only members of Rakiura, but also the wider public, as if it were a national park; and
+- (c) to provide, subject to a management plan to be prepared under the deed of covenant, freedom of access to the Forest for the New Zealand public.
 
 <a id="DLM99425"></a>
 
@@ -74,9 +87,9 @@ In this Act, unless the context otherwise requires,—
 
 **deed** means the deed dated 9 October 1999 and entered into by Rakiura and the Crown; and includes any amendments to the deed
 
-**deed of covenant** means the conservation covenant dated 9 October 1999 and entered into by Rakiura and the Crown, a copy of which is set out in Schedule [2](#DLM99454); and includes any amendments to the covenant
+**deed of covenant** means the conservation covenant dated 9 October 1999 and entered into by Rakiura and the Crown, a copy of which is set out in [Schedule 2](#DLM99454); and includes any amendments to the covenant
 
-**Forest** means the Tutae-Ka-Wetoweto Forest comprising the land described in Schedule [1](#DLM99453)
+**Forest** means the Tutae-Ka-Wetoweto Forest comprising the land described in [Schedule 1](#DLM99453)
 
 **Minister** means the Minister of Conservation
 
@@ -98,7 +111,7 @@ This Act binds the Crown.
 
 (2) This section applies despite any other enactment or rule of law.
 
-[1997 No 84](../1997/84-waitutu-block-settlement-act-1997.md#DLM413913) s [15](../1997/84-waitutu-block-settlement-act-1997.md#DLM413962)
+1997 No 84 [s 15](../1997/84-waitutu-block-settlement-act-1997.md#DLM413962)
 
 <a id="DLM99444"></a>
 
@@ -110,27 +123,27 @@ This Act binds the Crown.
 
 (3) This section applies despite any other enactment or rule of law.
 
-[1997 No 84](../1997/84-waitutu-block-settlement-act-1997.md#DLM413913) s [17](../1997/84-waitutu-block-settlement-act-1997.md#DLM413965)
+1997 No 84 [s 17](../1997/84-waitutu-block-settlement-act-1997.md#DLM413965)
 
 <a id="DLM99445"></a>
 
 #### 9 Registration of deed of covenant
 
-(1) The Registrar of the Maori Land Court must, without fee, on the application of any person authorised in writing by the Minister or Rakiura register the deed of covenant and any amendment to the deed of covenant against the land described in Schedule [1](#DLM99453).
+(1) The Registrar of the Maori Land Court must, without fee, on the application of any person authorised in writing by the Minister or Rakiura register the deed of covenant and any amendment to the deed of covenant against the land described in [Schedule 1](#DLM99453).
 
 (2) Every covenant contained in the deed of covenant runs with and binds the land that is subject to the covenant and is deemed to be an interest in the land for the purposes of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
 
-[1997 No 84](../1997/84-waitutu-block-settlement-act-1997.md#DLM413913) s [11](../1997/84-waitutu-block-settlement-act-1997.md#DLM413957)
+1997 No 84 [s 11](../1997/84-waitutu-block-settlement-act-1997.md#DLM413957)
 
 <a id="DLM99446"></a>
 
 #### 10 Exemption from income tax
 
-Any money paid to Rakiura under the deed is exempt income for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+Any money paid to Rakiura under the deed is exempt income for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 10: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -145,13 +158,13 @@ Rakiura must manage the Forest—
 
 <a id="DLM99449"></a>
 
-#### 12 Forest not to be treated as rateable land for purposes of [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393)
+#### 12 Forest not to be treated as rateable land for purposes of Local Government (Rating) Act 2002
 
-For the purposes of clause [1](../2002/6-local-government-rating-act-2002.md#DLM133513) of Part 1 of Schedule 1 of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393), the Forest is to be treated as if it were forming a national park within the meaning of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
+For the purposes of [clause 1](../2002/6-local-government-rating-act-2002.md#DLM133513) of Part 1 of Schedule 1 of the Local Government (Rating) Act 2002, the Forest is to be treated as if it were forming a national park within the meaning of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Section 12: substituted, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -161,79 +174,103 @@ For the purposes of clause [1](../2002/6-local-government-rating-act-2002.md#DLM
 
 (1) This section applies while the deed of covenant is in force.
 
-(2) Sections [93 to 100](../1977/66-reserves-act-1977.md#DLM444968) , [101](../1977/66-reserves-act-1977.md#DLM445012), and [102(3) to 105](../1977/66-reserves-act-1977.md#DLM445015) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) apply to the Forest as if it were a reserve under that Act.
+(2) [Sections 93 to 100](../1977/66-reserves-act-1977.md#DLM444968), [101](../1977/66-reserves-act-1977.md#DLM445012), and [102(3) to 105](../1977/66-reserves-act-1977.md#DLM445015) of the Reserves Act 1977 apply to the Forest as if it were a reserve under that Act.
 
-(3) Subsection [(2)](#DLM99451) applies subject to the terms and conditions of the deed of covenant.
+(3) Subsection (2) applies subject to the terms and conditions of the deed of covenant.
 
 <a id="DLM99452"></a>
 
-#### 14 Amendment to [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+#### 14 Amendment to Conservation Act 1987
 
-Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) is amended by inserting, in its appropriate alphabetical order, the item “The Tutae-Ka-Wetoweto Forest Act 2001”.
-
-[1997 No 84](../1997/84-waitutu-block-settlement-act-1997.md#DLM413913) s [18](../1997/84-waitutu-block-settlement-act-1997.md#DLM413966)
+*Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM107200)*.
 
 <a id="DLM99453"></a>
 
-## Schedule 1 Tutae-Ka-Wetoweto forest land
+## Schedule 1 Tutae-Ka-Wetoweto Forest land
 
-s [5](#DLM99429), [9](#DLM99445)
+[ss 5](#DLM99429), [9](#DLM99445)
 
 The following pieces of land are situated in the Lords River Survey District in the Southland Land District
 
-All that land containing 3510.6076 hectares described as:
+All that land containing 3 510.6076 hectares described as:
 
-- Lords River, Block IX, Section 1
-- Lords River, Block IX, Section 2
-- Lords River, Block IX, Section 3
-- Lords River, Block IX, Section 4
-- Lords River, Block IX, Section 5
-- Lords River, Block IX, Section 6
-- Lords River, Block IX, Section 7
-- Lords River, Block IX, Section 8
-- Lords River, Block IX, Section 9
-- Lords River, Block IX, Section 10
-- Lords River, Block IX, Section 11
-- Lords River, Block IX, Section 12
-- Lords River, Block IX, Section 13
-- Lords River, Block IX, Section 14
-- Lords River, Block IX, Section 15
-- Lords River, Block IX, Section 16
-- Lords River, Block IX, Section 17
-- Lords River, Block X, Section 1
-- Lords River, Block X, Section 2
-- Lords River, Block X, Section 3
-- Lords River, Block X, Section 4
-- Lords River, Block X, Section 5
-- Lords River, Block X, Section 6
-- Lords River, Block X, Section 7
-- Lords River, Block X, Section 8
-- Lords River, Block X, Section 9
-- Lords River, Block X, Section 10
-- Lords River, Block X, Section 11
-- Lords River, Block X, Section 12
-- Lords River, Block X, Section 13
-- Lords River, Block X, Section 14
+Lords River, Block IX, Section 1
+
+Lords River, Block IX, Section 2
+
+Lords River, Block IX, Section 3
+
+Lords River, Block IX, Section 4
+
+Lords River, Block IX, Section 5
+
+Lords River, Block IX, Section 6
+
+Lords River, Block IX, Section 7
+
+Lords River, Block IX, Section 8
+
+Lords River, Block IX, Section 9
+
+Lords River, Block IX, Section 10
+
+Lords River, Block IX, Section 11
+
+Lords River, Block IX, Section 12
+
+Lords River, Block IX, Section 13
+
+Lords River, Block IX, Section 14
+
+Lords River, Block IX, Section 15
+
+Lords River, Block IX, Section 16
+
+Lords River, Block IX, Section 17
+
+Lords River, Block X, Section 1
+
+Lords River, Block X, Section 2
+
+Lords River, Block X, Section 3
+
+Lords River, Block X, Section 4
+
+Lords River, Block X, Section 5
+
+Lords River, Block X, Section 6
+
+Lords River, Block X, Section 7
+
+Lords River, Block X, Section 8
+
+Lords River, Block X, Section 9
+
+Lords River, Block X, Section 10
+
+Lords River, Block X, Section 11
+
+Lords River, Block X, Section 12
+
+Lords River, Block X, Section 13
+
+Lords River, Block X, Section 14
 
 <a id="DLM99454"></a>
 
 ## Schedule 2 Conservation covenant
 
-s [5](#DLM99429)
+[s 5](#DLM99429)
 
-<a id="DLM99455"></a>
-
-## *Section [77](../1977/66-reserves-act-1977.md#DLM444912) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)*
+|  |
+| --- |
+| *[Section 77](../1977/66-reserves-act-1977.md#DLM444912), Reserves Act 1977* |
 
 **THIS DEED OF COVENANT** is made between **RAKIURA MAORI LAND TRUST** (“Rakiura”) of the First Part
 
 **AND**
 
 **THE MINISTER OF CONSERVATION** (“the Minister”) of the Other Part
-
-<a id="DLM99457"></a>
-
-## Preamble
 
 **WHEREAS**
 
@@ -248,11 +285,11 @@ s [5](#DLM99429)
 - (J.) Rakiura acknowledge that it is consistent with its ownership and mana to recognise its obligations to preserve and protect the land in the manner set out in this Covenant.
 - (K.) On the date of this Covenant the Crown and Rakiura entered into a Deed whereby Rakiura agreed to enter into this Covenant.
 
-**NOW THEREFORE THIS COVENANT WITNESSES** that in accordance with section [77](../1977/66-reserves-act-1977.md#DLM444912) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) Rakiura and the Minister mutually agree as follows:
+**NOW THEREFORE THIS COVENANT WITNESSES** that in accordance with [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977 Rakiura and the Minister mutually agree as follows:
 
 <a id="DLM99461"></a>
 
-#### 1 INTERPRETATION
+#### 1. INTERPRETATION
 
 (1.1) In this Covenant unless the context other requires:
 
@@ -260,11 +297,11 @@ s [5](#DLM99429)
 
 **Deed** means the Deed between the parties executed contemporaneously with this Covenant.
 
-**Management Plan or plan** means the management plan to be prepared and implemented by Rakiura as described in clause [6](#DLM99478) and Schedule 2.
+**Management Plan or plan** means the management plan to be prepared and implemented by Rakiura as described in [clause 6](#DLM99478) and [Schedule 2](#DLM2587814).
 
 **Minister** means the Minister of Conservation and includes the Department of Conservation.
 
-**SILNA Sections** means the land described in Schedule [1](#DLM99488) attached to this Covenant of which Rakiura are kaitiaki and registered proprietor and whose members are the tangata whenua and beneficial owners. The SILNA Sections are held by Rakiura as an ahu whenua trust, the trustees of which are Graham Lloyd, Phillip Smith, Richard Manning, Tina Nixon, Alan Groves, Adrian Hart and Rewi Anglem.
+**SILNA Sections** means the land described in [Schedule 1](#DLM2587813) attached to this Covenant of which Rakiura are kaitiaki and registered proprietor and whose members are the tangata whenua and beneficial owners. The SILNA Sections are held by Rakiura as an ahu whenua trust, the trustees of which are Graham Lloyd, Phillip Smith, Richard Manning, Tina Nixon, Alan Groves, Adrian Hart and Rewi Anglem.
 
 **Weeds and pests** includes noxious, troublesome or adventitious plants, trees or other vegetation, animals or pests.
 
@@ -284,7 +321,7 @@ s [5](#DLM99429)
 
 <a id="DLM99474"></a>
 
-#### 2. MINISTER'S ACKNOWLEDGEMENT
+#### 2. MINISTER’S ACKNOWLEDGEMENT
 
 (2.1) The Minister acknowledges that except as agreed in this Covenant:
 
@@ -301,7 +338,7 @@ s [5](#DLM99429)
 - (3.1.1) To preserve the natural environment, landscape, amenities, wildlife, freshwater or historic values of the SILNA Sections;
 - (3.1.2) To recognise that the SILNA Sections contain scenery of such distinctive quality, ecological systems or natural features so beautiful, unique or scientifically important that they should be preserved in perpetuity for their intrinsic worth and for the benefit, use and enjoyment of not only of the members of Rakiura but also of the public as if they were a national park is in the national interest.
 - (3.1.3) To provide, subject to the management plan, freedom of access to the public.
-- (3.1.4) Except as provided in clause [4](#DLM99476) and in accordance with this Covenant and the management plan Rakiura must manage the SILNA Sections to achieve the objectives set out in this clause.
+- (3.1.4) Except as provided in [clause 4](#DLM99476) and in accordance with this Covenant and the management plan Rakiura must manage the SILNA Sections to achieve the objectives set out in this clause.
 
 (3.1) As provided in the management plan, Rakiura may in respect of the indigenous vegetation and the land generally continue to exercise their Maori customary rights.
 
@@ -315,11 +352,11 @@ s [5](#DLM99429)
 - (4.1.2) Felling, removal or damage of any tree, shrub or other plant on the land;
 - (4.1.3) The planting of any species of tree, shrub or other plant;
 - (4.1.4) Except as provided by the management plan the erection of any fence, building, structure or other improvements whether for the purposes of Rakiura or the Minister or other private or public purpose;
-  - (4.1.5) Any burning, top-dressing or sowing of seed;
+- (4.1.5) Any burning, top-dressing or sowing of seed;
 - (4.1.6) Any cultivation, earthworks or other soil disturbance;
-  - (4.1.7) Any archaeological or other scientific research involving disturbance of the soil.
+- (4.1.7) Any archaeological or other scientific research involving disturbance of the soil.
 
-(4.2) For avoidance of doubt **livestock** in clause [4.1.1](#DLM99476) does not include wild deer.
+(4.2) For avoidance of doubt “livestock” in clause 4.1.1 does not include wild deer.
 
 (4.3) In continuing to provide public access Rakiura:
 
@@ -333,15 +370,18 @@ s [5](#DLM99429)
 - (4.4.1) eradicate or control all weeds and pests on the SILNA Sections to the extent required by any enactment;
 - (4.4.2) prevent any wildfire upon or threatening the SILNA Sections and not permit the wildfire to escape;
 - (4.4.3) notify the Minister as soon as practical in the event of wildfire threatening land.
-- (4.5) Rakiura must comply with all requisite statutes, regulations and bylaws in relation to the SILNA Sections.
-- (4.6) Rakiura acknowledges that this Covenant does not affect the Minister's exercise of his powers under the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622).
-- (4.7) Subject to clause [4.6](#DLM99476) Rakiura must control the deer herds on the SILNA Sections by way of hunting.
+
+(4.5) Rakiura must comply with all requisite statutes, regulations and bylaws in relation to the SILNA Sections.
+
+(4.6) Rakiura acknowledges that this Covenant does not affect the Minister’s exercise of his powers under the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622).
+
+(4.7) Subject to clause 4.6 Rakiura must control the deer herds on the SILNA Sections by way of hunting.
 
 <a id="DLM99477"></a>
 
 #### 5. MANAGEMENT
 
-(5.1) If the Minister at Rakiura's request provides assistance and support to Rakiura in their management of the SILNA Sections Rakiura must manage the SILNA Sections in accordance with this clause.
+(5.1) If the Minister at Rakiura’s request provides assistance and support to Rakiura in their management of the SILNA Sections Rakiura must manage the SILNA Sections in accordance with this clause.
 
 (5.2) If requested by Rakiura the Minister may provide Rakiura with assistance and support in management of the SILNA Sections subject to:
 
@@ -357,9 +397,9 @@ s [5](#DLM99429)
 
 (6.1) Rakiura must prepare the management plan.
 
-(6.2) If requested by Rakiura, the Minister may, subject to clause [5.2](#DLM99477), assist Rakiura in the implementation of any matters identified in the plan as requiring the Minister's assistance.
+(6.2) If requested by Rakiura, the Minister may, subject to [clause 5.2](#DLM99477), assist Rakiura in the implementation of any matters identified in the plan as requiring the Minister’s assistance.
 
-(6.3) The management plan must implement the objectives in clause [3](#DLM99475) and give effect to clause [4](#DLM99476) as set out in Schedule [2](#DLM99454).
+(6.3) The management plan must implement the objectives in [clause 3](#DLM99475) and give effect to [clause 4](#DLM99476) as set out in [Schedule 2](#DLM2587814).
 
 (6.4) The management plan may prescribe the responsibilities of the Minister in the management of the SILNA Sections.
 
@@ -389,7 +429,7 @@ s [5](#DLM99429)
 
 (8.1) If Rakiura sells, lease or otherwise parts with possession of the SILNA Sections Rakiura must ensure that it obtains the agreement of any purchaser, lessee or assignee to comply with the terms of this Covenant, including any agreement by the purchaser or assignee to ensure that upon any subsequent sale or assignment (whether by sale, lease or otherwise) any subsequent purchaser, lessee or assignee must also comply with the terms of this Covenant including this clause.
 
-(8.2) If, for any reason, this Covenant is unregistered and Rakiura fails to obtain the agreement of any purchaser, lessee or assignee to comply with the terms of this Covenant as set out in clause [6.5](#DLM99478) Rakiura shall continue to be liable in damages for any breach of Covenant committed after it has parted with all interest in the SILNA Sections in respect which such breach has occurred.
+(8.2) If, for any reason, this Covenant is unregistered and Rakiura fails to obtain the agreement of any purchaser, lessee or assignee to comply with the terms of this Covenant as set out in [clause 6.5](#DLM99478) Rakiura shall continue to be liable in damages for any breach of Covenant committed after it has parted with all interest in the SILNA Sections in respect which such breach has occurred.
 
 <a id="DLM99481"></a>
 
@@ -405,7 +445,7 @@ s [5](#DLM99429)
 
 (10.2) **Trespass Act:** except as provided in this Covenant, the Covenant does not diminish or affect the rights of Rakiura to exercise the rights of a landowner under the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926) or any other statute or generally at law or otherwise. For avoidance of doubt these rights may be exercised by Rakiura if Rakiura reasonably considers that a person has breached the rights and/or restrictions of access conferred by this Covenant.
 
-(10.3) While this Covenant remains in force and subject to the terms and conditions set out in this Covenant, sections [95 to 105](../1977/66-reserves-act-1977.md#DLM444984) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) as far as they are applicable and with necessary modifications shall apply to the SILNA Sections as if the SILNA Sections were a reserve.
+(10.3) While this Covenant remains in force and subject to the terms and conditions set out in this Covenant, [sections 95 to 105](../1977/66-reserves-act-1977.md#DLM444984) of the Reserves Act 1977 as far as they are applicable and with necessary modifications shall apply to the SILNA Sections as if the SILNA Sections were a reserve.
 
 (10.4) **Registration and titles:** this Covenant shall be signed by both parties and shall be registered against the certificate(s) of title and that Rakiura shall undertake all reasonable endeavours to make available to the Crown the certificates of title to the SILNA Sections. If Rakiura cannot produce any certificate of title it shall, at its own expense, obtain a duplicate of such a certificate of title. The Crown shall then, at its expense, register this Covenant on the certificates of title to the SILNA Sections.
 
@@ -417,7 +457,7 @@ s [5](#DLM99429)
 
 #### 11. NOTICES
 
-(11.1) Any notice required to be given under this Covenant should be sufficiently given if made in writing and served as provided in section [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) and shall be sufficiently given if actually received by the party to whom it is addressed or that party's solicitor.
+(11.1) Any notice required to be given under this Covenant should be sufficiently given if made in writing and served as provided in [section 152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the Property Law Act 1952 and shall be sufficiently given if actually received by the party to whom it is addressed or that party’s solicitor.
 
 (11.2) Any notice required to be given by the Minister shall be sufficiently given if it is signed by the Director-General of Conservation, Wellington. Any notice required to be served upon the Minister shall be sufficiently served if delivered to the office for time being of the Director-General of Conservation at Wellington.
 
@@ -433,7 +473,7 @@ s [5](#DLM99429)
 
 (12.1) Where there is any breach of any agreement contained in this Covenant by either party then the other party shall be entitled to take such action as may be necessary to remedy the breach or prevent any further damage occurring as a result of the breach and shall also be entitled to recover from the party responsible for the breach as a debt due all costs incurred by the other party as a result of remedying such a breach or preventing further damage.
 
-(12.2) Should either party to this Covenant become of the reasonable view that the other party (the **defaulting party**) has defaulted in performance of or observance of any of its obligations under this Covenant then party (the **notifying party**) may by written notice:
+(12.2) Should either party to this Covenant become of the reasonable view that the other party (the “defaulting party”) has defaulted in performance of or observance of any of its obligations under this Covenant then party (the “notifying party”) may by written notice:
 
 - (12.2.1) Advise the defaulting party of the default;
 - (12.2.2) State the action reasonably required of the defaulting party to perform in accordance with this Covenant; and
@@ -443,47 +483,47 @@ s [5](#DLM99429)
 
 #### 13. DISPUTE RESOLUTION PROCESSES
 
-(13.1) **Resolve by managers:** If the defaulting party fails to take the requisite actions required within the time required in the notice under clause [12.2](#DLM99484) or if the defaulting party disputes the notice or any aspect of if; or any other dispute arising in connection with this Covenant and the rights and obligations contained herein; then the parties agree to make efforts to resolve the issues through negotiation between representatives with managerial responsibility on behalf of each party.
+(13.1) **Resolve by managers:** If the defaulting party fails to take the requisite actions required within the time required in the notice under [clause 12.2](#DLM99484) or if the defaulting party disputes the notice or any aspect of if; or any other dispute arising in connection with this Covenant and the rights and obligations contained herein; then the parties agree to make efforts to resolve the issues through negotiation between representatives with managerial responsibility on behalf of each party.
 
-(13.2) **Resolve by the Minister and Chairperson:** In the event a resolution is not agreed within one month of the date given in clause [12.2.3](#DLM99484) then the matter will be referred directly to the Chairperson of Rakiura and to the Minister for the time being on behalf of the Crown for negotiation and/or resolution.
+(13.2) **Resolve by the Minister and Chairperson:** In the event a resolution is not agreed within one month of the date given in [clause 12.2.3](#DLM99484) then the matter will be referred directly to the Chairperson of Rakiura and to the Minister for the time being on behalf of the Crown for negotiation and/or resolution.
 
-(13.3) **Mediation:** If a resolution contemplated by the process provided in clause [13.2](#DLM99487) is not agreed within (3 months) of the date given in clause [12.2.3](#DLM99484) then the matter will be referred to formal mediation by the parties with a mediator agreed between them. Failing agreement between the parties as to an agreed mediator then such will be appointed by the President of the New Zealand Law Society.
+(13.3) **Mediation:** If a resolution contemplated by the process provided in clause 13.2 is not agreed within (3 months) of the date given in [clause 12.2.3](#DLM99484) then the matter will be referred to formal mediation by the parties with a mediator agreed between them. Failing agreement between the parties as to an agreed mediator then such will be appointed by the President of the New Zealand Law Society.
 
-(13.4) **Failure of mediation:** In the even that the matter is not resolved by mediation within nine months of the date referred to in clause [12.2.3](#DLM99484) then the parties agree that the provisions of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) shall apply. The parties further agree that the result of arbitration shall be binding upon the parties.
+(13.4) **Failure of mediation:** In the even that the matter is not resolved by mediation within nine months of the date referred to in [clause 12.2.3](#DLM99484) then the parties agree that the provisions of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) shall apply. The parties further agree that the result of arbitration shall be binding upon the parties.
 
-<a id="DLM99488"></a>
+<a id="DLM3254225"></a>
 
-## Schedule 1 Descriptions of SILNA Sections
+### Schedule 1 Descriptions of SILNA Sections
 
-\[Schedule 1 of the Deed of Covenant has been omitted. That Schedule contains a description of the land comprising Tutae-Ka-Wetoweto Forest. A description of the land is set out in Schedule [1](#DLM99453) of this Act.\]
+\[Schedule 1 of the Deed of Covenant has been omitted. That Schedule contains a description of the land comprising Tutae-Ka-Wetoweto Forest. A description of the land is set out in [Schedule 1](#DLM99453) of this Act.\]
 
-<a id="DLM99489"></a>
+<a id="DLM3254226"></a>
 
-## Schedule 2 Management Plan
+### Schedule 2 Management Plan
 
 The management plan shall:
 
-- • Describe the land (ie resources on land, geological features, habitats, wildlife, wild animals)
-- • Describe current uses of land
-- • Identify and discuss management issues
-- • Identify existing customary use rights
-- • Set out the contents of plan
-- • Provide a process for plan
-- • Provide for the approval of the plan
-- • Review/amendment of the plan
-- • Provide for monitoring of plan
-- • Provide objectives, policies and implementations for management and may include (but is not limited to) management objectives for one or more of the following:
-  - • Identification of the responsibilities of the parties (ie what Rakiura will undertake and what the Minister will undertake)
-  - • Protection of customary use rights
-  - • Conditions Relating to Public Access including:
-    - • Free access to tracks
-    - • The registration system for entering the SILNA Sections
-    - • Any conditions which may relate to entry (ie visitor entry — tramping, walking, hunting, fishing)
-    - • Details of facilities and services which are available
-    - • Details of charges for facilities or services, who receives the charges, and who enforces and collects the charges
-  - • Conditions for deer hunting
-  - • Whether animals, guns, vehicles can be brought on to the land and if so on what conditions
-  - • Closure for management and cultural reasons
+- Describe the land (ie resources on land, geological features, habitats, wildlife, wild animals)
+- Describe current uses of land
+- Identify and discuss management issues
+- Identify existing customary use rights
+- Set out the contents of plan
+- Provide a process for plan
+- Provide for the approval of the plan
+- Review/amendment of the plan
+- Provide for monitoring of plan
+- Provide objectives, policies and implementations for management and may include (but is not limited to) management objectives for one or more of the following:
+  - Identification of the responsibilities of the parties (ie what Rakiura will undertake and what the Minister will undertake)
+  - Protection of customary use rights
+  - Conditions Relating to Public Access including:
+    - Free access to tracks
+    - The registration system for entering the SILNA Sections
+    - Any conditions which may relate to entry (ie visitor entry – tramping, walking, hunting, fishing)
+    - Details of facilities and services which are available
+    - Details of charges for facilities or services, who receives the charges, and who enforces and collects the charges
+  - Conditions for deer hunting
+  - Whether animals, guns, vehicles can be brought on to the land and if so on what conditions
+  - Closure for management and cultural reasons
 
 **WITNESS WHEREOF THIS COVENANT HAS BEEN EXECUTED** this 9th day of October 1999
 
@@ -513,7 +553,7 @@ The management plan shall:
 | in the presence of: |  |
 | Witness: Sam Burridge |  |
 | Occupation: Director |  |
-| Address: 2 Latimer Sq Ch |  |
+| Address: 2 Latimer Sq Chch |  |
 | **SIGNED** by **ADRIAN HART** a trustee of **RAKIURA MAORI LAND TRUST** |  |
 | in the presence of: |  |
 | Witness: |  |
@@ -529,18 +569,113 @@ The management plan shall:
 | Occupation: Skipper |  |
 | Address: 5 Argyle Street Stewart Island |  |
 
-**Legislative history**
+**Local Government (Rating) Act 2002**
 
-6 October 2000 Introduction (Bill 68-1)
+2002-03-30
 
-18 October 2000 First reading and referral to Maori Affairs Committee
+see section 2
 
-11 April 2001 Reported from Maori Affairs Committee (Bill 68-2)
+<a id="DLM3254206"></a>
 
-15 August 2001 Second reading
+#### 1 Title
 
-16, 30 August 2001 Committee of the whole House
+This Act is the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393).
 
-6 September 2001 Third reading
+## Part 1 Preliminary and key provisions
 
-10 September 2001 Royal assent
+### Subpart 1–– Preliminary provisions
+
+<a id="DLM3254207"></a>
+
+#### 2 Commencement
+
+(1) Section 137(1), so far as it relates to the item relating to section 122ZAA of the Local Government Act 1974 in Schedule 5, comes into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The following provisions come into force on the day after the date on which this Act receives the Royal assent, but only for the purpose of rating in a financial year that begins on or after 1 July 2003:
+
+- (a) section 11, so far as it relates to district valuation rolls; and
+- (b) section 137(1), so far as it relates to—
+  - (i) Schedule 4; and
+  - (ii) items relating to the Rating Valuations Regulations 1998 in Schedule 5.
+
+(3) The following provisions come into force on 30 April 2003:
+
+- (a) section 11, so far as it relates to rating information databases; and
+- (b) sections 27 to 36.
+
+(4) The rest of this Act comes into force on 1 July 2003.
+
+## Part 5 Replacement of rates and miscellaneous matters
+
+### Subpart 2–– Miscellaneous matters
+
+<a id="DLM3254219"></a>
+
+#### 137 Amendments to other enactments
+
+(1) The Acts and regulations specified in Schedules 4 and 5 are amended in the manner indicated in those schedules.
+
+(2) However, those Acts and regulations continue in force as if they had not been amended to the extent necessary for the levying and collection of rates made or levied for the financial year ending on 30 June 2003 or a previous financial year.
+
+## Schedule 5 Amendments to other Acts and regulations
+
+### Part 1 Amendments to other Acts (other than local and private Acts)
+
+<a id="DLM133855"></a>
+
+###### Tutae-Ka-Wetoweto Forest Act 2001 (2001 No 48)
+
+Repeal section 12 and substitute:
+
+> #### 12 Forest not to be treated as rateable land for purposes of Local Government (Rating) Act 2002
+>
+> For the purposes of clause 1 of Part 1 of Schedule 1 of the Local Government (Rating) Act 2002, the Forest is to be treated as if it were forming a national park within the meaning of the National Parks Act 1980.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Tutae-Ka-Wetoweto Forest Act 2001. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of section 17C of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500)
