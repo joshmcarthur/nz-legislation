@@ -9,15 +9,21 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 7 May 2004
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Income Tax Act 2004: repealed, on 1 April 2008, by section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -12386,6 +12392,10 @@ amountcapital limitationdeductionemployeeemployergeneral limitationgeneral permi
 
 (1) An employer is allowed a deduction for a contribution to an employees' superannuation scheme.
 
+**Exclusion**
+
+(1B) The employer is denied a deduction for a contribution, to the extent of the amount of the tax credit under [section KJ 6](#DLM1347602) (Tax credits relating to employers contributing to KiwiSaver schemes and complying superannuation funds) for the PAYE period to which the contribution relates.
+
 **Timing of deduction**
 
 (2) The deduction is allocated to the income year in which the employer makes the contribution.
@@ -12401,6 +12411,13 @@ amountcapital limitationdeductionemployeeemployergeneral limitationgeneral permi
 capital limitationdeductionemployeeemployergeneral limitationgeneral permissionincome yearsuperannuation scheme
 
 1994 No 164 s DF 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Section DC 6(1B) heading: inserted, on 1 April 2008, by [section 5](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107132) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section DC 6(1B): inserted, on 1 April 2008, by [section 5](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107132) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
 
 <a id="DLM251253"></a>
 
@@ -46108,7 +46125,7 @@ but does not include a person who, during the specified period, receives an inco
 
 where—
 
-- (amount) is $18,044 or a greater amount prescribed by the Governor-General by Order in Council under section [KD 5C](#DLM266020)
+- (amount) is $18,460 or a greater amount prescribed by the Governor-General by Order in Council under section [KD 5C](#DLM266020)
 - (NSI) is the person's net specified income for the specified period containing the eligible period
 - (1WPs) is the number of 1 week periods in the eligible period for which the person is a full-time earner.
 
@@ -46120,7 +46137,7 @@ where—
 
 where—
 
-- (amount) is $18,044 or a greater amount prescribed by the Governor-General by Order in Council under section [KD 5C](#DLM266020)
+- (amount) is $18,460 or a greater amount prescribed by the Governor-General by Order in Council under section [KD 5C](#DLM266020)
 
 **NSI** is the net specified income, for a specified period containing the eligible period, of the person, or of the person's spouse, civil union partner, or de facto partner, or of the person and the person's spouse, civil union partner, or de facto partner
 
@@ -46134,10 +46151,12 @@ where—
 - Subsection (1) was amended, as from 18 December 2006, by section [107(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400980) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “In this section and section KD 3A” for “In this section”.
 - Subsection (2) was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse, civil union partner, or de facto partner” for “spouse”.
 - Subsection (3) the item “amount” was substituted, as from 1 April 2005, by section [5(1)](52-taxation-working-for-families-act-2004.md#DLM299541) Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section KD 3(3) item amount: amended, on 1 April 2008, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/349-income-tax-family-tax-credit-order-2007.md) of the Income Tax (Family Tax Credit) Order 2007 (SR 2007/349).
 - Subsection (3) the item amount was amended, as from 1 April 2006, by clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/264-income-tax-family-tax-credit-order-2005.md) Income Tax (Family Tax Credit) Order 2005 (SR 2005/264) by substituting “$17,680” for “$15,080” with application as from the 2006–07 tax year.
 - Subsection (3) the item amount was amended, as from 1 April 2007, by clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) Income Tax (Family Tax Credit) Order 2006 (2006/344) by substituting “$18,044” for “$17,680” with application as from the 2007–08 tax year.
 - Subsection (4) was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11), by substituting “spouse, civil union partner, or de facto partner” for “spouse”.
 - Subsection (5) the item amount was substituted, as from 1 April 2005, by section [5(2)](52-taxation-working-for-families-act-2004.md#DLM299541) Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section KD 3(5) item amount: amended, on 1 April 2008, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/349-income-tax-family-tax-credit-order-2007.md) of the Income Tax (Family Tax Credit) Order 2007 (SR 2007/349).
 - Subsection (5) the item amount was amended, as from 1 April 2006, by clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/264-income-tax-family-tax-credit-order-2005.md) Income Tax (Family Tax Credit) Order 2005 (SR 2005/264) by substituting “$17,680” for the expression “$15,080” with application as from the 2006–07 tax year.
 - Subsection (5) the item amount was amended, as from 1 April 2007, by clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) Income Tax (Family Tax Credit) Order 2006 (2006/344) by substituting the figure “$18,044” for the figure “$17,680” with application as from the 2007–08 tax year.
 - Subsection (5) the item NSI was substituted, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11).
@@ -47010,6 +47029,212 @@ amountcomplying fund rulescomplying superannuation fund, employee's superannuati
 - Subpart KJ (sections KJ 1 to KJ 5) was inserted, as from 1 July 2007, by section [39](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408153) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section KJ 5(3): amended (with effect from 1 July 2007), on 19 December 2007, by [section 9(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107144) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section KJ 5(6)(a)(i): amended (with effect from 1 July 2007), on 19 December 2007, by [section 9(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107144) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1347602"></a>
+
+#### KJ 6 Tax credits relating to employers contributing to KiwiSaver schemes and complying superannuation funds
+
+**Tax credit**
+
+(1) An employer who meets the requirements in [section KJ 7](#DLM1347604) for a PAYE period has an amount of tax credit for the PAYE period.
+
+**Amount of tax credit**
+
+(2) The amount of the tax credit is calculated under [section KJ 8](#DLM1347606).
+
+**Rules**
+
+(3) [Section KJ 9](#DLM1347610) provides some rules for using the tax credit. [Section KJ 10](#DLM1347612) provides a special rule for certain shortpaid and unpaid amounts of compulsory employer contribution. [Section KJ 11](#DLM1347614) provides a special rule for when employees opt out of a KiwiSaver scheme. [Section KJ 12](#DLM1347616) provides a special rule to treat a group of persons as 1 employer.
+
+**Treatment of private domestic workers**
+
+(4) For the purposes of this section and [sections KJ 7 to KJ 12](#DLM1347604), a private domestic worker who is an employer under paragraph (c) of the definition of **employer** in [section 4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006 is treated as making payments of salary or wages to themselves in the capacity of employee. Consequently, the private domestic worker may be both employer and employee, for the purposes of this section and sections KJ 7 to KJ 12.
+
+amount, complying superannuation fund, compulsory employer contribution, employee, employer, KiwiSaver scheme, PAYE period, private domestic worker
+
+<details><summary>Amendment history</summary>
+
+- Section KJ 6: added, on 1 April 2008, by [section 10](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107145) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1347604"></a>
+
+#### KJ 7 Employer requirements
+
+For the purposes of [section KJ 6(1)](#DLM1347602), the requirements are that the employer—
+
+- (a) pays an amount of employer contribution, and the employee is—
+  - (i) aged 18 or over; and
+  - (ii) is not entitled to withdraw an amount from a fund or scheme under schedule 1, [clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) (which relates to lock-in of funds) of the KiwiSaver scheme rules in the KiwiSaver Act 2006 or a rule the same as that clause; and
+- (b) claims the amount of their entitlement to a tax credit under this subpart for an employee, in an employer monthly schedule or remittance certificate they furnish, unless they meet a requirement in paragraph (c); and
+- (c) if paragraph (b) does not apply,—
+  - (i) has an amount of compulsory employer contribution unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006; or
+
+    There is no section 101I of the KiwiSaver Act until 1 April 2009 so link can't be populated
+
+  - (ii) has an amount of short payment under Part 3, [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379084) of that Act.
+- (d) meets 1 of the requirements in [section 6(2)](../2006/40-kiwisaver-act-2006.md#DLM378821) of that Act.
+
+amount, compulsory employer contribution, employee, employer, employer contribution, employer monthly schedule, remittance certificate
+
+<details><summary>Amendment history</summary>
+
+- Section KJ 7: added, on 1 April 2008, by [section 10](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107145) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1347606"></a>
+
+#### KJ 8 Tax credit amount
+
+**Tax credit amount**
+
+(1) For the PAYE period, the amount of the tax credit is equal to the lesser of—
+
+- (a) the employer contributions for the employee, to the extent to which the employee meets the requirements of [section KJ 7(a)](#DLM1347604) for the period; and
+- (b) the amount calculated using the following formula:
+
+  $20 × weeks in PAYE period.
+
+**Definition of item in formula**
+
+(2) In the formula, **weeks in PAYE period** is the number of weeks (with fractions of a week expressed as a decimal) in the PAYE period that the employee meets the requirements of [section KJ 7(a)](#DLM1347604), including weeks in the PAYE period that the employer does not pay an amount of employer contribution.
+
+amount, employee, employer, employer contribution, PAYE period
+
+<details><summary>Amendment history</summary>
+
+- Section KJ 8: added, on 1 April 2008, by [section 10](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107145) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1347610"></a>
+
+#### KJ 9 Using the tax credit
+
+**Timing**
+
+(1) The tax credit arises—
+
+- (a) on the last day for the payment of tax deductions prescribed in [section NC 15](#DLM1306556) for the PAYE period, if [section KJ 7(b)](#DLM1347604) applies to the employer and the employer is not a private domestic worker:
+- (b) on the last day for the payment of tax prescribed in [section NC 16](#DLM1306559) for the PAYE period, if [section KJ 7(b)](#DLM1347604) applies to the employer and the employer is a private domestic worker:
+- (c) if [section KJ 7(c)](#DLM1347604) applies to the employer, on the day the Commissioner—
+  - (i) receives the notice under section 101I(5) of the KiwiSaver Act 2006; or
+
+    Section 101I not inserted until 1 April 2009
+
+  - (ii) decides that the employer has an amount of short payment under Part 3, [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379084) of that Act.
+
+**Use**
+
+(2) The tax credit is used in the following order:
+
+- (a) first, either—
+  - (i) used by the Commissioner to pay the amount of short payment under Part 3, [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379084) of the KiwiSaver Act 2006 that relates to a compulsory employer contribution for the PAYE period; or
+  - (ii) paid by the Commissioner to the fund provider of the complying superannuation fund to meet the amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act:
+
+    Section 101I not inserted until 1 April 2009
+
+- (b) second, used by the Commissioner to pay employer contributions:
+- (c) third, used by the Commissioner to pay an amount that is payable by the employer to the Commissioner under an Inland Revenue Act for the PAYE period:
+- (d) fourth, used by the Commissioner to pay an amount that is payable by the employer to the Commissioner under an Inland Revenue Act:
+- (e) fifth, treated as tax paid in excess and refundable under [section MD 1](#DLM267534).
+
+**Treatment of tax credit used**
+
+(3) An amount of tax credit used or paid under subsection (2)(a) is treated as an amount of compulsory employer contribution—
+
+- (a) received by the Commissioner for the PAYE period, for the purposes of calculating an amount of short payment under Part 3, [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379084) of the KiwiSaver Act 2006:
+- (b) consequentially reducing a relevant amount of compulsory employer contributions remaining unpaid, for the purposes of section 101K of that Act:
+
+  Section 101K not inserted until 1 April 2009
+
+- (c) received by the Commissioner, for the purposes of [section 74](../2006/40-kiwisaver-act-2006.md#DLM379052) of that Act.
+
+amount, Commissioner, compulsory employer contribution, employer, PAYE period, tax deduction
+
+<details><summary>Amendment history</summary>
+
+- Section KJ 9: added, on 1 April 2008, by [section 10](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107145) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1347612"></a>
+
+#### KJ 10 Treatment when short payment and unpaid amount of compulsory employer contributions found after tax credit used
+
+**When this section applies**
+
+(1) This section applies, for an employer, if—
+
+- (a) the Commissioner has used an amount of tax credit, under 1 or both of [section KJ 9(2)(c)](#DLM1347610) and (d), to pay an amount payable that is described in those paragraphs; and
+- (b) after the amount of tax credit has been used by the Commissioner under those paragraphs, there is, for the PAYE period to which the amount of tax credit relates,—
+  - (i) an amount of short payment under Part 3, [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379084) of the KiwiSaver Act 2006:
+  - (ii) compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act.
+
+    Section 101I not inserted until 1 April 2009
+
+**Liability to pay for credits already used**
+
+(2) The employer is liable to pay an amount equal to the lesser of—
+
+- (a) the amount of tax credit used that relates to the PAYE period; and
+- (b) the amounts described in subsections (1)(b)(i) and (ii) for that PAYE period.
+
+**Treatment of liability**
+
+(3) The employer's liability under subsection (2) is treated as a liability to pay a tax deduction for the PAYE period in which the relevant amounts in subsections (1)(b)(i) and (ii) are notified to the employer.
+
+**New tax credit granted**
+
+(4) An amount equal to the employer's liability under this section is treated as a tax credit to be used under [section KJ 9(2)(a)](#DLM1347610).
+
+amount, Commissioner, compulsory employer contribution, employer, PAYE period, tax deduction
+
+<details><summary>Amendment history</summary>
+
+- Section KJ 10: added, on 1 April 2008, by [section 10](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107145) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1347614"></a>
+
+#### KJ 11 Employees who opt out
+
+**When this section applies**
+
+(1) This section applies when an employee opts out under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
+
+**Treatment of tax credits**
+
+(2) The amount of tax credit for an employer contribution for the employee's salary or wages is treated as an amount of tax credit paid in excess of that properly payable under this subpart.
+
+employee, salary or wages
+
+<details><summary>Amendment history</summary>
+
+- Section KJ 11: added, on 1 April 2008, by [section 10](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107145) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1347616"></a>
+
+#### KJ 12 Group of persons 1 employer
+
+For the purposes of [sections KJ 6 to KJ 11](#DLM1347602), a group of persons described in 1 of the following paragraphs is treated as 1 employer:
+
+- (a) 2 or more companies, if those companies are a group of companies; and
+- (b) all partners in a partnership; and
+- (c) all persons in whom property has become vested or to whom the control of property has passed in the case of each estate of a deceased person or each trust or each company in liquidation or each assigned estate or each other case where property is vested or controlled in a fiduciary capacity.
+
+company, employer, group of companies
+
+<details><summary>Amendment history</summary>
+
+- Section KJ 12: added, on 1 April 2008, by [section 10](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107145) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -57137,8 +57362,6 @@ total KiwiSaver contributions − previous exempt KiwiSaver contributions.
 
 </details>
 
-**salary or wages** means salary or wages, as defined in section [4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
-
 1994 No 164 s NE 3
 
 <details><summary>Amendment history</summary>
@@ -57153,6 +57376,7 @@ total KiwiSaver contributions − previous exempt KiwiSaver contributions.
 - Subsection (5)(b)(ii) was amended, as from 1 July 2007, by section [145(5)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “subsection (2) or (2B)” for “subsection (2)”.
 - Subsection (5)(c) was amended, as from 1 July 2007, by section [145(5)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “period:” for “period.”
 - Subsection (5)(d) was inserted, as from 1 July 2007, by section [145(5)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section NE 3(6) **salary or wages**: repealed, on 1 April 2008, by [section 11](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107162) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -59833,10 +60057,11 @@ commercial bill—
 
 **complying fund rules**, for a superannuation fund, and for an employee's superannuation accumulation, means rules that—
 
-- (a) are the same as the rules for KiwiSaver schemes in schedule 1, clauses [4(1) to (4)](../2006/40-kiwisaver-act-2006.md#DLM379491), [7](../2006/40-kiwisaver-act-2006.md#DLM379496), [9](../2006/40-kiwisaver-act-2006.md#DLM379700), and [17](../2006/40-kiwisaver-act-2006.md#DLM379713) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (with necessary modifications); and
+- (a) are the same as the rules for KiwiSaver schemes in schedule 1, clauses [2](../2006/40-kiwisaver-act-2006.md#DLM379489), [4(1) to (4)](../2006/40-kiwisaver-act-2006.md#DLM379491), [7](../2006/40-kiwisaver-act-2006.md#DLM379496), [9](../2006/40-kiwisaver-act-2006.md#DLM379700), and [17](../2006/40-kiwisaver-act-2006.md#DLM379713) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (with necessary modifications); and
 - (b) allow withdrawals in some or all of the circumstances described in regulations made under [section 229(1)](../2006/40-kiwisaver-act-2006.md#DLM379480) of the KiwiSaver Act 2006 and the rules for KiwiSaver schemes in schedule 1, clauses [8](../2006/40-kiwisaver-act-2006.md#DLM379497) and [10 to 14](../2006/40-kiwisaver-act-2006.md#DLM379701) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (with necessary modifications), or in none of those circumstances; and
 - (c) do not allow withdrawals under any other circumstances except those described in paragraphs (a) and (b); and
 - (cb) require that an employee's superannuation accumulation is used to fund benefits that are calculated only by reference to the amount of that accumulation; and
+- (cc) require the trustees, at the member's request, to pay any withdrawal that is allowed under the rules in paragraphs (a) to (c) as a lump sum, as if the withdrawal were a permitted withdrawal to which schedule 1, clause 5 of the KiwiSaver Act 2006 applied (with necessary modifications); and
 - (d) require a transfer of all or part of an employee's superannuation accumulation to another complying superannuation fund, or to a KiwiSaver scheme, if the employee requests such a transfer and, in the case of a transfer to a KiwiSaver scheme, the requirements of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) are met; and
 - (e) require that an employee's superannuation accumulation is subject to complying fund rules, if it is transferred to another complying superannuation fund in accordance with paragraph (d); and
 - (eb) require that, for a transfer to another complying superannuation fund in accordance with paragraph (d), the new fund provider is given notice of—
@@ -59848,12 +60073,10 @@ commercial bill—
   - (ii) may not remain a member for any reason except a transfer in accordance with paragraphs (d), (e), and (g), or a withdrawal of all or part of an employee's superannuation accumulation in accordance with complying fund rules; and
 - (g) require a transfer of an employee's superannuation accumulation to a KiwiSaver scheme, if the Government Actuary revokes approval of the superannuation fund as a complying superannuation fund and the accumulation is not transferred to another complying superannuation fund and is not subject to complying fund rules; and
 - (h) require that the Commissioner is notified that the employee's superannuation accumulation must be transferred in accordance with paragraphs (f) and (g), and the notice must include the name, address, and tax file number of the employee, the name and address of their employer, and the name and tax file number of the employee's complying superannuation fund; and
-- (i) require total minimum superannuation contributions to be deducted in relation to an employee, equal to at least the amount required to be contributed to a superannuation scheme under section [25(1)(d)](../2006/40-kiwisaver-act-2006.md#DLM378858) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); and
-- (j) for the purposes of calculating whether or not superannuation contributions count towards the total minimum superannuation contributions described in paragraph (i),—
-  - (i) are the same as section [26](../2006/40-kiwisaver-act-2006.md#DLM378864) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (with necessary modifications); and
-  - (ii) do not count a superannuation contribution unless the contribution is for the payment of future benefits to the employee, or for fees, under the superannuation fund; and
-- (k) require that any specified superannuation contribution that counts towards the total minimum superannuation contributions described in paragraph (i) vests completely in the employee, immediately after the contribution is made; and
-- (l) are the same as the rules in section [196](../2006/40-kiwisaver-act-2006.md#DLM379433) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) for KiwiSaver schemes (with necessary modifications); and
+- (i) require, as a minimum, the same contributions to be deducted for an employee as those provided by section 66 or 66A of the KiwiSaver Act 2006 ignoring the 8% contribution rate; and
+- (j) prevent a person over the New Zealand superannuation qualification age from joining; and
+- (k) *\[Repealed\]*
+- (l) are the same as the rules in sections 101G and 196 of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) for KiwiSaver schemes (with necessary modifications); and
 - (m) commit an employee to continue to be a member unless otherwise provided by rules described in paragraphs (a) to (l); and
 - (n) do not derogate from rules described in paragraphs (a) to (m)
 
@@ -59864,6 +60087,8 @@ commercial bill—
 - complying superannuation fund: this definition was inserted, as from 18 December 2006, by section [155(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
+
+**compulsory employer contribution** has the same meaning as in the KiwiSaver Act 2006.
 
 **conduct**, in sections [FF 18](#DLM262084) (Land used in specified activity) and [IE 2](#DLM264646) (Specified activity net losses), and in the definitions of **existing farmer** and **specified activity**, means carry on or engage in or hold an interest in a specified activity, whether—
 
@@ -60566,17 +60791,9 @@ where—
 
 **employee's superannuation accumulation** means the total superannuation contributions, together with any return on them, that are subject to complying fund rules and are—
 
-- (a) specified superannuation contributions vested in an employee:
+- (a) employer contributions:
 - (ab) the amount of tax credit under section [KJ 1](#DLM266064) (Tax credits relating to KiwiSaver scheme and complying superannuation fund members) that is treated as a Crown contribution for an employee under section [KJ 5(2)](#DLM266080) (Rules):
 - (b) deducted from the employee's salary or wages
-
-<details><summary>Amendment history</summary>
-
-- employee's superannuation accumulation: this definition was inserted, as from 18 December 2006, by section [155(12)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- employee's superannuation accumulation: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(6)(a) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by omitting “completely”.
-- employee's superannuation accumulation: paragraph (ab) of this definition was inserted, as from 1 July 2007, by section 49(6)(b) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-
-</details>
 
 **employer**—
 
@@ -60598,6 +60815,8 @@ where—
   - (iv) the Crown:
 - (e) is defined in section [ND 1Q(6)](#DLM270174) (Unclassified benefits) for the purposes of that section:
 - (f) for an employee, means the employer of the employee
+
+**employer contribution** has the same meaning as in the KiwiSaver Act 2006.
 
 **employer monthly schedule** means a form that an employer must provide to the Commissioner in manual format or in electronic format, or that a PAYE intermediary must provide to the Commissioner in electronic format, showing—
 
@@ -62977,7 +63196,10 @@ where—
 
 </details>
 
-**PAYE period** is defined in section [NC 15(8)](#DLM270109) (Payment of tax deductions to Commissioner) for the purposes of that section
+**PAYE period**,—
+
+- (a) for the purposes of subpart KJ (KiwiSaver scheme and complying superannuation fund tax credits) means the first PAYE period, the second PAYE period, or the month in which a deduction of PAYE is made or to which a payment of tax under section NC 16 relates, as the case may be:
+- (b) is defined in section NC 15(8) (Payment of tax deductions to Commissioner) for the purposes of that section
 
 **PAYE rules** means—
 
@@ -64050,15 +64272,7 @@ where—
   - (ii) salary, wages, or other income to which section [OB 2(2)](#DLM1281490) (Meaning of source deduction payment: shareholder-employees of close companies) applies; or
   - (iii) employer's superannuation contributions; or
   - (iv) payments that are declared by regulations under this Act not to be salary or wages
-- (d) is defined in section [NE 3(6)](#DLM270564) (Specified superannuation contribution withholding tax to be deducted) for the purposes of that section
-
-<details><summary>Amendment history</summary>
-
-- salary or wages: paragraph (b)(v) of this definition was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “wife, husband, civil union partner” for “wife or husband”.
-- salary or wages: paragraph (b)(v) of this definition was amended, as from 1 April 2007, by section [3(2)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “wife, husband, civil union partner, de facto partner” for “wife, husband, civil union partner”.
-- salary or wages: paragraph (d) of this definition was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
-
-</details>
+- (d) for the purposes of sections NE 3 and NE 3B (which relate to SSCWT) means **salary or wages**, as defined in section 4 of the KiwiSaver Act 2006
 
 **schedular income** means income of any of the following types
 
@@ -65242,10 +65456,17 @@ short-term agreement for the sale and purchase of property or services means an 
 - civil union partner: this definition was inserted, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11).
 - Section OB 1 **civil union partner**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(7)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - complying fund rules: this definition was inserted, as from 18 December 2006, by section [155(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 **complying fund rules** paragraph (a): amended, on 1 April 2008, by [section 12(2)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - complying fund rules: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(3) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting “7, 9, and 17” for “7, and 9”.
 - Section OB 1 **complying fund rules** paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by [section 12(2)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - complying fund rules: paragraph (cb) of this definition was inserted, as from 21 May 2007, by section 49(4) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section 49(19) of that Act as to the application of this amendment “for a superannuation fund and an employee's superannuation accumulation, on and after 1 July 2007, unless the fund is approved by the Government Actuary as a complying superannuation fund before 17 May 2007”. Section 49(20) of that Act states, “If subsection (4) does not apply, because of subsection (19), the law that would apply if subsection (4) did not exist applies instead”.
+- Section OB 1 **complying fund rules** paragraph (cc): inserted, on 1 April 2008, by [section 12(2)(c)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - complying fund rules: paragraph (eb) of this definition was inserted, as from 1 July 2007, by section 49(5) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 **complying fund rules** paragraph (i): substituted, on 1 April 2008, by [section 12(2)(d)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 **complying fund rules** paragraph (j): substituted, on 1 April 2008, by [section 12(2)(d)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 **complying fund rules** paragraph (k): repealed, on 1 April 2008, by [section 12(2)(e)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 **complying fund rules** paragraph (l): amended, on 1 April 2008, by [section 12(2)(f)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 **compulsory employer contribution**: inserted, on 1 April 2008, by [section 12(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 **consolidation rules** paragraph (a)(vii): amended, on 1 October 2007, by [section 191(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **creditable membership**: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 12(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 **elected period**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(8)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -65257,6 +65478,11 @@ short-term agreement for the sale and purchase of property or services means an 
 - eligible period: paragraph (e) of this definition was substituted, as from 1 October 2005, by section [87(8)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355232) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - eligible period: paragraph (f) of this definition was inserted, as from 1 April 2005, by section [155(11)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 - Section OB 1 **eligible period** paragraph (f): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(9)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- employee's superannuation accumulation: this definition was inserted, as from 18 December 2006, by section [155(12)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 **employee's superannuation accumulation** paragraph (a): substituted, on 1 April 2008, by [section 12(5)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- employee's superannuation accumulation: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(6)(a) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by omitting “completely”.
+- employee's superannuation accumulation: paragraph (ab) of this definition was inserted, as from 1 July 2007, by section 49(6)(b) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 **employer contribution**: inserted, on 1 April 2008, by [section 12(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 **employment** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(10)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **employment** paragraph (e): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(11)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - employment: paragraph (e) of this definition was amended, as from 18 December 2006, by section [155(14)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “that section and section KD 3A (Rules for family tax credit)” for “that section”.
@@ -65313,6 +65539,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **NZIAS 39**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(30)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **NZIAS 41**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(30)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **old company tax rate**: inserted (with effect from 1 October 2007), on 19 December 2007, by [section 182(31)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **PAYE period**: substituted, on 1 April 2008, by [section 12(8)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 **petroleum mining operations**: substituted (with effect from 1 April 2005), on 19 December 2007, by [section 182(33)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **portfolio allocation period**: inserted, on 1 October 2007, by [section 155(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 **portfoilio calculation period**: inserted, on 1 October 2007, by [section 155(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -65399,6 +65626,10 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **retirement scheme prescribed rate**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **retirement scheme withholding rate**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **RSCWT rules**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(50)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- salary or wages: paragraph (b)(v) of this definition was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “wife, husband, civil union partner” for “wife or husband”.
+- salary or wages: paragraph (b)(v) of this definition was amended, as from 1 April 2007, by section [3(2)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “wife, husband, civil union partner, de facto partner” for “wife, husband, civil union partner”.
+- Section OB 1 **salary or wages** paragraph (d): substituted, on 1 April 2008, by [section 12(9)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- salary or wages: paragraph (d) of this definition was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
 - Section OB 1 **schedular income** paragraph (db): inserted, on 1 October 2007, by [section 155(43)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 **second instalment date**: repealed, on 1 October 2007, by [section 191(56)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **separated person** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(51)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -78324,6 +78555,176 @@ This Act is the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007.
 
 (22) Subsection (18) applies for the 2008–09 and later income years.
 
+**Income Tax Act 2007**
+
+1 November 2007
+
+see section 2
+
+#### A 1 Title
+
+This Act is the Income Tax Act 2007.
+
+2004 No 35 [s A 1](#DLM245345)
+
+#### A 2 Commencement
+
+**1 April 2008**
+
+(1) This Act comes into force on 1 April 2008.
+
+**Charitable entities**
+
+(1B) Despite subsection (1), sections CW 41(2) and CW 42(1)(b) come into force on 1 July 2008.
+
+**Act effective for 2008–09 income year and later**
+
+(2) However, except when the context requires otherwise, this Act applies only with respect to the tax on income derived in the 2008–09 income year and later income years.
+
+income year, tax
+
+2004 No 35 [s A 2](#DLM245346)
+
+<details><summary>Amendment history</summary>
+
+- Section A 2(1B): inserted, on 1 April 2008, by [section 307](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172356) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+## Part Z Repeals, amendments, and savings
+
+#### ZA 1 Repeals
+
+**Schedule 48**
+
+(1) *Amendments incorporated into principal Act and regulations.*
+
+**Repeals effective only for 2008–09 income year and later**
+
+(2) However, unless the context requires otherwise, the repeals listed in schedule 48 apply only in relation to the tax on income derived in the 2008–09 income year and later income years.
+
+income, income year, tax
+
+2004 No 35 [s YA 1](#DLM277145)
+
+#### ZA 3 Transitional provisions
+
+**When reference to this Act includes earlier Act**
+
+(1) A reference in an enactment or document to this Act, or to a provision of it, is to be interpreted as a reference to the [Income Tax Act 2004](#DLM245341), or the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), or the Income Tax Act 1976, or to the corresponding provision of the earlier Act, to the extent necessary to reflect sensibly the intent of the enactment or document.
+
+**When reference to earlier Act includes this Act**
+
+(2) A reference in an enactment or document to the [Income Tax Act 2004](#DLM245341), or the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), or the Income Tax Act 1976, or to a provision of that earlier Act, is to be interpreted as a reference to this Act, or to the corresponding provision in this Act, to the extent necessary to reflect sensibly the intent of the enactment or document.
+
+**Intention of new law**
+
+(3) The provisions of this Act, including any amendments made by this Act to the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), are the provisions of the [Income Tax Act 2004](#DLM245341) in rewritten form, and are intended to have the same effect as the corresponding provisions of the Income Tax Act 2004. Subsection (5) overrides this subsection.
+
+**Using old law as interpretation guide**
+
+(4) Unless a limit in subsection (5) applies, in circumstances where the meaning of a taxation law that comes into force at the commencement of this Act (the **new law**) is unclear or gives rise to absurdity—
+
+- (a) the wording of a taxation law that is repealed by section ZA 1 and that corresponds to the new law (the **old law**) must be used to determine the correct meaning of the new law; and
+- (b) it can be assumed that a corresponding old law provision exists for each new law provision.
+
+**Limits to subsections (3) and (4)**
+
+(5) Subsections (3) and (4) do not apply in the case of—
+
+- (a) a new law listed in schedule 51 (Identified changes in legislation); or
+- (b) a new law that is amended after the commencement of this Act, with effect from the date on which the amendment comes into force.
+
+taxation law
+
+2004 No 35[s YA 3](#DLM277148)
+
+#### ZA 4 Saving of binding rulings
+
+**When, and extent to which, this section applies**
+
+(1) This section applies when, and to the extent to which,—
+
+- (a) either—
+  - (i) an applicant has applied for a private ruling, a product ruling, or a status ruling, before the beginning of the 2008–09 income year on an arrangement that is entered into, or that the applicant seriously contemplates will be entered into before the commencement of this Act; or
+  - (ii) a public ruling is issued before the beginning of the 2008–09 income year; and
+- (b) the binding ruling is about—
+  - (i) a taxation law that is repealed by section ZA 1 (the **old law**); or
+  - (ii) a taxation law in the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) that preceded and corresponded to the old law; and
+- (c) a new taxation law that corresponds to the old law (the **new law**) comes into force at the commencement of this Act; and
+- (d) in the absence of this section, the commencement of this Act would mean that the binding ruling would cease to apply because of [section 91G](../1994/166-tax-administration-act-1994.md#DLM354156) of the Tax Administration Act 1994.
+
+**Ruling about new law**
+
+(2) The binding ruling is treated as if it were made about the new law, so that the effect of the ruling at the commencement of this Act is the same as its effect before the commencement.
+
+**No confirmation rulings**
+
+(3) To the extent to which a binding ruling continued by subsection (2) exists and applies to an arrangement, or to a person and an arrangement, the Commissioner must not make a binding ruling on how—
+
+- (a) the new law applies to the arrangement or to the person and the arrangement; or
+- (b) this subsection applies to the arrangement or to the person and the arrangement.
+
+arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
+
+2004 No 35 [s YA 4](#DLM277150)
+
+#### ZA 5 Saving of accrual determinations
+
+**When, and extent to which, this section applies**
+
+(1) This section applies when—
+
+- (a) a determination has been made before the beginning of the 2008–09 income year under—
+  - (i) [section 90](../1994/166-tax-administration-act-1994.md#DLM353323) or [90AC](../1994/166-tax-administration-act-1994.md#DLM353362) of the Tax Administration Act 1994; or
+  - (ii) section 64E of the Income Tax Act 1976; and
+- (b) the determination has not been cancelled before the beginning of the 2008–09 income year; and
+- (c) the determination is about—
+  - (i) a taxation law that is repealed by section ZA 1 (the **old law**); or
+  - (ii) a taxation law in the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) or the Income Tax Act 1976 that preceded and corresponded to the old law; and
+- (d) a new taxation law that corresponds to the old law (the **new law**) comes into force at the commencement of this Act; and
+- (e) in the absence of this section, the commencement of this Act would mean that that determination would cease to apply because the taxation law to which it applied had ceased to exist.
+
+**Determination about new law**
+
+(2) The determination is treated as if it were made about the new law, so that the effect of the determination at the commencement of this Act is the same as its effect before the commencement.
+
+**No confirmation determinations**
+
+(3) To the extent to which a determination continued by subsection (2) applies, the Commissioner must not make a determination on how the new law applies.
+
+commencement of this Act, Commissioner, taxation law
+
+2004 No 35 [s YA 5](#DLM277152)
+
+**Income Tax (Family Tax Credit) Order 2007**
+
+At Wellington this 12th day of November 2007
+
+Pursuant to [section KD 5C](#DLM266020) of the Income Tax Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+### **Order**
+
+#### 1 Title
+
+This order is the Income Tax (Family Tax Credit) Order 2007.
+
+#### 2 Commencement
+
+This order comes into force on 1 April 2008.
+
+#### 3 Increase of amount of family tax credit
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subclause (1) applies in respect of the 2008-09 and later tax years.
+
+Diane Morcom,
+
+Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 15 November 2007.
+
 **Taxation (Business Taxation and Remedial Matters) Act 2007**
 
 19 December 2007
@@ -79206,7 +79607,7 @@ Skeleton
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -79217,6 +79618,10 @@ This eprint has not been officialised. For more information about officialisatio
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 3–12](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107128)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [Part 1](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171706)
+
+Income Tax (Family Tax Credit) Order 2007 (SR 2007/349): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/349-income-tax-family-tax-credit-order-2007.md)
+
+Income Tax Act 2007 (2007 No 97): section ZA 1
 
 State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292)
 
