@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 28 September 1993
 
@@ -2407,7 +2407,7 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 **associated persons** are—
 
-- (a) persons who are relatives within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or de facto partners; or
+- (a) persons who are relatives within the meaning of the Income Tax Act 2007 or de facto partners; or
 - (b) persons who are partners to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies; or
 - (c) bodies corporate that consist of substantially the same shareholders or are under the control of the same persons; or
 - (d) a body corporate and a person who has the power, directly or indirectly, to exercise, or control the exercise of, the right to vote attached to 25% or more of the voting securities of the body corporate; or
@@ -2422,6 +2422,7 @@ Section 1323(1), Corporations Act 2001 (Aust.)
 <details><summary>Amendment history</summary>
 
 - Subpart 4 (comprising sections 44F to 44P) was inserted, as from 25 October 2006, by section [24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) Takeovers Amendment Act 2006 (2006 No 48). *See* sections [31](../2006/48-takeovers-amendment-act-2006.md#DLM384845) and [32](../2006/48-takeovers-amendment-act-2006.md#DLM384846) of that Act for the transitional provisions.
+- Section 44L(3) **associated persons** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2948,12 +2949,14 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 ### 1 General
 
-This is an eprint of the Takeovers Act 1993. It incorporates all the amendments to the Takeovers Act 1993 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Takeovers Act 1993. It incorporates all the amendments to the Takeovers Act 1993 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Takeovers Amendment Act 2006](../2006/48-takeovers-amendment-act-2006.md#DLM384516) (2006 No 48)
