@@ -9,9 +9,15 @@ assent: "1935-03-26"
 
 # Companies (Bondholders Incorporation) Act 1934-35
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/39/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/39/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 26 March 1935
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -444,7 +450,7 @@ Any shares in a bondholders company surrendered in pursuance of an order of the 
 
 #### 37 Proportionate part of cost of bonds to be included in cost of timber for income tax purposes
 
-For the purpose of calculating the taxable income for an income year of any bondholders company that has acquired any bonds affecting timber , the cost of such timber, for the purposes of Part [D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), shall be deemed to include such part of the cost to the bondholders company of the bonds as, in the opinion of the Commissioner of Inland Revenue, is attributable to the timber.
+For the purpose of calculating the taxable income for an income year of any bondholders company that has acquired any bonds affecting timber , the cost of such timber, for the purposes of Part D of the Income Tax Act 2007, shall be deemed to include such part of the cost to the bondholders company of the bonds as, in the opinion of the Commissioner of Inland Revenue, is attributable to the timber.
 
 <details><summary>Amendment history</summary>
 
@@ -452,6 +458,7 @@ For the purpose of calculating the taxable income for an income year of any bond
 - Section 37 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section CJ 1(1) of the Income Tax Act 1994” for “paragraph (b) of subsection (2) of section 74 of the Income Tax Act 1976”.
 - Section 37 was substituted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
 - The heading to section 37 was amended, as from 1 April 1990, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting “or flax”.
+- Section 37: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 37 was amended, as from 1 April 1990, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting “or flax” in all places in which it appears.
 - Section 37 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a tax year” for “an income year”.
 - Section 37 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Part D of the Income Tax Act 2004” for “sections DJ 14 and DL 1 of the Income Tax Act 1994”.
@@ -475,3 +482,17 @@ Every share certificate issued in relation to shares in a bondholders company, a
 #### 40 Regulations
 
 The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or convenient for giving effect to the provisions of this Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Companies (Bondholders Incorporation) Act 1934-35. It incorporates all the amendments to the Companies (Bondholders Incorporation) Act 1934-35 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
