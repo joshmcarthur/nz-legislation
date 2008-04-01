@@ -9,9 +9,15 @@ assent: "1996-07-26"
 
 # State-Owned Enterprises Amendment Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/82/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/82/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 26 July 1996
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to amend the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)
 
@@ -28,6 +34,12 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 (3) A date may be appointed pursuant to subsection [(2)](#DLM394112) of this section for bringing sections [4](#DLM394116), [5](#DLM394117), and [7](#DLM394121) of this Act into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that at least 50 percent of the ordinary shares in Works and Development Services Corporation (NZ) Limited are no longer held by Ministers of the Crown on behalf of the Crown.
 
 (4) A date may be appointed pursuant to subsection [(2)](#DLM394112) of this section for bringing section [6](#DLM394118) of this Act into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that none of the ordinary shares in Works and Development Services Corporation (NZ) Limited is held by Ministers of the Crown on behalf of the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): section 3 brought into force, on 27 August 1996, by the [State-Owned Enterprises Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/236-state-owned-enterprises-amendment-act-commencement-order-1996.md#DLM223372) (SR 1996/236).
+
+</details>
 
 <a id="DLM394113"></a>
 
@@ -73,13 +85,15 @@ The [Official Information Act 1982](../1982/156-official-information-act-1982.md
 
 <a id="DLM394118"></a>
 
-#### 6 Amendment to [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+#### 6 Amendment to Income Tax Act 2007
 
-The [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) is hereby amended by omitting from Schedule 18 the item “Works and Development Services Corporation (NZ) Limited”.
+The Income Tax Act 2007 is hereby amended by omitting from schedule 36 the item “Works and Development Services Corporation (NZ) Limited”.
 
 <details><summary>Amendment history</summary>
 
+- Section 6 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - The heading to section 6 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 6: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 6 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -89,3 +103,17 @@ The [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/gu
 #### 7 Repeal
 
 The State-Owned Enterprises Amendment Act 1988 is hereby consequentially repealed.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the State-Owned Enterprises Amendment Act 1996. It incorporates all the amendments to the State-Owned Enterprises Amendment Act 1996 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
