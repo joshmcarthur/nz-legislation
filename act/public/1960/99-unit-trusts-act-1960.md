@@ -9,9 +9,9 @@ assent: "1960-10-25"
 
 # Unit Trusts Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 25 October 1960
 
@@ -122,11 +122,14 @@ An Act to provide for regulating the operations of unit trusts
 - (da) any group investment fund established under the Public Trust Office Act 1957 or the [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998); or
 - (e) Any friendly society or credit union registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or
 - (f) Any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); or
-- (g) a share purchase scheme as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (g) a share purchase scheme as defined in section YA 1 of the Income Tax Act 2007; or
 - (h) Any trust fund or global asset trust or GAT subsidiary or pool within the meaning of the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563).
+
+(2) Section 63 of the Companies Act 1955 shall apply to interests in a unit trust as if they were shares.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Unit trust: this definition was amended, as from 1 January 1974, by section 56(1) Syndicates Act 1973 (1973 No 17) by inserting the words “and not as an association”.
 - Unit trust: this definition was amended, as from 1 December 2002, by section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) Securities Amendment Act 2002 (2002 No 43), by inserting the words “that is established under New Zealand law and” after the words “whether made before or after the commencement of this Act,”.
 - Unit trust: paragraph (b) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
@@ -138,15 +141,8 @@ An Act to provide for regulating the operations of unit trusts
 - Unit trust: paragraph (g) was inserted, as from 2 August 1974, by section 2(2) Unit Trusts Amendment Act 1974 (1974 No 34).
 - Unit trust: paragraph (g), section 166 of the Income Tax Act 1976 was substituted for section 129CH of the repealed Land and Income Tax Act 1954.
 - Unit trust: paragraph (g) was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **unit trust** paragraph (g): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Unit trust: paragraph (h) was inserted, as from 1 April 1991, by section [77](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226612) National Provident Fund Restructuring Act 1990 (1990 No 126).
-
-</details>
-
-(2) Section 63 of the Companies Act 1955 shall apply to interests in a unit trust as if they were shares.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -164,7 +160,7 @@ An Act to provide for regulating the operations of unit trusts
 
 (3) Subject to this Act, the trustee of a unit trust must have vested in it or in 1 or more nominated persons of the trustee or in 1 or more nominees of a nominated person of the trustee the investments and other property that are for the time being subject to the trusts governing the unit trust.
 
-(4) A trustee corporation or company or bank must not act as trustee of a unit trust, and a company must not act as manager of a unit trust if the persons who are deemed by section [OD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to control the manager or proposed manager, and the persons who are deemed by that section to control the trustee or proposed trustee are the same persons.
+(4) A trustee corporation or company or bank must not act as trustee of a unit trust, and a company must not act as manager of a unit trust if the persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager, and the persons who are deemed by that section to control the trustee or proposed trustee are the same persons.
 
 <details><summary>Amendment history</summary>
 
@@ -173,6 +169,7 @@ An Act to provide for regulating the operations of unit trusts
 - In the original subsection (4) a reference to section 7 of the Income Tax Act 1976 was substituted for section 3 of the repealed Land and Income Tax Act 1954.
 - Subsection (4) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OD1 of the Income Tax Act 1994” for the words “section 7 of the Income Tax Act 1976”.
 - Subsection (4) was substituted, as from 3 June 1998, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 3(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -237,12 +234,13 @@ Every trustee of a unit trust shall be—
 A person must not be nominated by a trustee under section [6](#DLM325434) if—
 
 - (a) The person is the manager or proposed manager of the unit trust in respect of which the nomination relates; or
-- (b) The persons who are deemed by section [OD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominated person are the same persons.
+- (b) The persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominated person are the same persons.
 
 <details><summary>Amendment history</summary>
 
 - Sections 6A to 6C were inserted, as from 3 June 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
 - Section 6A was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 6A(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -267,12 +265,13 @@ A person must not be nominated by a trustee under section [6](#DLM325434) if—
 A person must not be appointed nominee by a nominated person under section [6B](#DLM325439) if—
 
 - (a) The person is the manager or proposed manager of the unit trust in respect of which the appointment relates; or
-- (b) The persons who are deemed by section [OD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominee are the same persons.
+- (b) The persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominee are the same persons.
 
 <details><summary>Amendment history</summary>
 
 - Sections 6A to 6C were inserted, as from 3 June 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/64-unit-trusts-amendment-act-1998.md) Unit Trusts Amendment Act 1998 (1998 No 64).
 - Section 6C was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 6C(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -776,13 +775,15 @@ If the statement by the manager of the unit trust is issued after any date on wh
 
 ### 1 General
 
-This is an eprint of the Unit Trusts Act 1960. It incorporates all the amendments to the Unit Trusts Act 1960 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Unit Trusts Act 1960. It incorporates all the amendments to the Unit Trusts Act 1960 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921)
 
