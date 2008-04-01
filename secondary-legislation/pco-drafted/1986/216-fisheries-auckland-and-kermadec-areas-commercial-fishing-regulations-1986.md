@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2007-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1122,7 +1122,7 @@ No commercial fisher shall use for taking fish a trawl net or a Danish seine net
 
 (2) A commercial fisher may take cockle by means of hand-gathering (and may possess cockle so taken) in the following waters:
 
-- (a) the waters of quota management area COC1A:
+- (a) the area known as Snake Bank lying within Whangarei Harbour, being the area enclosed by a straight line commencing at One Tree Point (at 35°49.15′S and 174°27.28′E) to Reserve Point (at 35°47.69′S and 174°27.65′E) then along a straight line to Darch Point (at 35°49.17′S and 174°29.60′E) then along the mean high water mark to Lort Point (at 35°49.87′S and 174°30.15′E) then along a straight line to the point of commencement at One Tree Point:
 - (b) the waters of Ohiwa Harbour lying inside a straight line drawn between the western entrance of the harbour (at 37°59.40′S and 177°09.00′E) and the eastern area of the harbour (at 37°59.40′S and 177°09.50′E).
 
 <details><summary>Amendment history</summary>
@@ -1130,6 +1130,7 @@ No commercial fisher shall use for taking fish a trawl net or a Danish seine net
 - Regulations 4A to 4E were inserted by regulation 3 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1989/291).
 - Regulation 4C was amended, as from 1 October 2001, by regulation [4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) Fisheries (Auckland And Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 - Regulations 4C and 4D were substituted, as from 5 January 2006, by regulation [4](../2005/313-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM360028) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2005 (SR 2005/313).
+- Regulation 4C(2)(a): substituted, on 1 April 2008, by [regulation 4](../2008/25-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1164947) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/25).
 
 </details>
 
@@ -1527,21 +1528,13 @@ Notwithstanding regulation [31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 #### 14 Stalling permitted in Kaipara Harbour
 
-Notwithstanding regulation [61](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78022) of the [Fisheries (Commercial Fishing) Regulations 2001](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406) or any other regulations made pursuant to the Act relating to stalling or set netting, any commercial fisher may take fish by stalling using a set net on the mudflats in Kaipara Harbour subject to the following conditions:
-
-- (a) The size of mesh of set nets used shall not be less than 100mm:
-- (b) No set net the size of the mesh of which is less than 100mm shall be aboard any fishing vessel used in such fishing or any tender:
-- (c) Not more than 540m of set net shall be set from any one fishing vessel (including any tender):
-- (d) Not more than 540m of set net shall be carried aboard any one fishing vessel (including any tender):
-- (e) The set nets used or set by different commercial fishers shall not be joined together:
-- (f) There shall be a clear space of not less than 90m between any nets set by different commercial fishers, and no commercial fishers shall set nets without leaving such a space.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 14 was amended, as from 1 October 2001, by regulation [4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) Fisheries (Auckland And Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264) by substituting the words “commercial fisher” for the words “commercial fisherman”. Subclause (1)(e) and (f) was amended, by substituting the words “commercial fishers” for the words “commercial fishermen”, as from 1 October 2001, as it is assumed that Parliament meant these changes to be made also.
-- Regulation 14 was further amended, as from 1 October 2001, by regulation [9](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82183) Fisheries (Auckland And Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264), by substituting the words “regulation 61 of the Fisheries (Commercial Fishing) Regulations 2001” for the words “regulation 22 of the Fisheries (Commercial Fishing) Regulations 1986”.
+- Regulation 14: revoked, on 1 April 2008, by [regulation 5](../2008/25-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1164948) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/25).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM105921"></a>
 
@@ -1836,10 +1829,11 @@ No person shall sell or possess for sale any species of fish taken from the Auck
 
 #### 21 Taking of rock lobster prohibited near North Cape light
 
-No commercial fisher shall take any rock lobster from those waters lying to the north-east of the North Island bounded by a line commencing at the North Cape light (at 34°25.2′S and 173°03.6′E) and proceeding northerly along the 173°03′ East meridian of longitude to its intersection with the 34°20′ South parallel of latitude; then easterly along that parallel of latitude to its intersection with the 173°09′ East meridian of longitude; then southerly along that meridian of longitude to its intersection with the 34°28′ South parallel of latitude to its intersection with the 173°03′ East meridian of longitude; then northerly along that meridian of longitude to the North Cape light.
+No commercial fisher shall take any rock lobster from those waters lying to the north-east of the North Island bounded by a line commencing at the North Cape light (at 34°24.90′S and 173°03.00′E) and proceeding northerly along the 173°03.00′ East meridian of longitude to its intersection with the 34°20.00′ South parallel of latitude; then easterly along that parallel of latitude to its intersection with the 173°09.00′ East meridian of longitude; then southerly along that meridian of longitude to its intersection with the 34°28.00′ South parallel of latitude, then westerly to its intersection with the 173°03.00′ East meridian of longitude; then northerly along that meridian of longitude to the point of commencement at the North Cape light.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 21: substituted, on 1 April 2008, by [regulation 6](../2008/25-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1164949) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/25).
 - Regulation 21 was amended, as from 1 October 2001, by regulation [4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) Fisheries (Auckland And Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 
 </details>
@@ -2153,12 +2147,14 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986 as at 15 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2008](../2008/25-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1164940) (SR 2008/25)
 
 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/311).
