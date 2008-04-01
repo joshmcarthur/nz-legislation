@@ -9,9 +9,15 @@ assent: "1990-04-01"
 
 # Government Superannuation Fund Amendment Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/30-government-superannuation-fund-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/30-government-superannuation-fund-amendment-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/30-government-superannuation-fund-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/30/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/30-government-superannuation-fund-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/30-government-superannuation-fund-amendment-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/30-government-superannuation-fund-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/30/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 1 April 1990
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Government Superannuation Fund Department.
 
@@ -131,7 +137,7 @@ This Part of this Act does not apply to any retiring allowance, annual allowance
 (1) Notwithstanding anything in section [9](#DLM207546) of this Act, every retiring allowance, annual allowance, or annuity that is payable under the principal Act to any person—
 
 - (a) To whom section [9](#DLM207546) of this Act refers, or who is the spouse or partner of any such person who becomes entitled to an annuity on the death of that person; and
-- (b) Who becomes resident in New Zealand within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)—
+- (b) Who becomes resident in New Zealand within the meaning of the Income Tax Act 2007—
 
 shall be reduced, as from the date on which the person becomes so resident, in accordance with this Part of this Act.
 
@@ -140,16 +146,18 @@ shall be reduced, as from the date on which the person becomes so resident, in a
 - (a) As if, for the purposes of section [4](#DLM207534) of this Act, the item **P** is the amount of the first full instalment of the retiring allowance, annual allowance, or annuity that would, but for this section, have been payable on and after the date on which the person becomes so resident; and
 - (b) As if, for the purposes of calculating the item **T** in that section, the tax code **G** that was in force for the tax year commencing on the 1st day of April 1989 applied to that person.
 
-(3) Every person to whom subsection [(1)](#DLM207547) of this section refers shall, within 20 days of becoming resident in New Zealand within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), notify the board that that person has become so resident.
+(3) Every person to whom subsection [(1)](#DLM207547) of this section refers shall, within 20 days of becoming resident in New Zealand within the meaning of the Income Tax Act 2007, notify the board that that person has become so resident.
 
 (4) The Board may deduct, from any payments due under the principal Act to any person who fails to comply with subsection [(3)](#DLM207547) of this section, the amount of any overpayment caused by any reduction not having been made on time in accordance with this section.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 26 April 2005, by section [4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words “or partner” for the word “spouse”.
+- Section 10(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsections (1)(b) and (3) were amended, as from 1 April 1995, by section YB1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Section 10 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 - Subsection (2)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 10(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -324,7 +332,7 @@ For the purpose of calculating any retiring allowance, annual allowance, annuity
 (1) This section applies to every retiring allowance, annual allowance, annuity, or other payment that commences, on or after the 1st day of April 1990 and before the 1st day of October 1990, to be payable under the principal Act to an address outside New Zealand in respect of a person—
 
 - (a) Who was a contributor, or who is the surviving spouse or partner of any deceased contributor; and
-- (b) Who is not resident in New Zealand within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (b) Who is not resident in New Zealand within the meaning of the Income Tax Act 2007.
 
 (2) Every retiring allowance, annual allowance, annuity, or other payment to which this section applies—
 
@@ -334,6 +342,7 @@ For the purpose of calculating any retiring allowance, annual allowance, annuity
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 26 April 2005, by section [4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words “or partner” for the word “spouse”.
+- Section 32(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b) was amended, as from 1 April 1995, by section YB1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -346,7 +355,7 @@ For the purpose of calculating any retiring allowance, annual allowance, annuity
 (1) Notwithstanding anything in section [32](#DLM207577) of this Act, every retiring allowance, annual allowance, or annuity that is payable under the principal Act to any person—
 
 - (a) To whom section [32](#DLM207577) of this Act refers, or who is the spouse or partner of any such person who becomes entitled to an annuity of the death of that person; and
-- (b) Who becomes resident in New Zealand within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)—
+- (b) Who becomes resident in New Zealand within the meaning of the Income Tax Act 2007—
 
 shall be reduced, as from the date on which the person becomes so resident, in accordance with the provisions of Part [1](#DLM207531) of this Act.
 
@@ -355,15 +364,17 @@ shall be reduced, as from the date on which the person becomes so resident, in a
 - (a) As if, for the purposes of section [4](#DLM207534) of this Act, the item **P** is the amount of the first full instalment of the retiring allowance, annual allowance, or annuity that would, but for this section, have been payable on and after the date on which the person becomes so resident; and
 - (b) As if, for the purposes of calculating the item **T** in that section, the tax code **G** that was in force for the tax year commencing on the 1st day of April 1989 applied to that person.
 
-(3) Every person to whom subsection [(1)](#DLM207581) of this section refers shall, within 20 days of becoming resident in New Zealand within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), notify the Board that that person has become so resident.
+(3) Every person to whom subsection [(1)](#DLM207581) of this section refers shall, within 20 days of becoming resident in New Zealand within the meaning of the Income Tax Act 2007, notify the Board that that person has become so resident.
 
 (4) The Board may deduct, from any payments due under the principal Act to any person who fails to comply with subsection [(3)](#DLM207581) of this section, the amount of any overpayment caused by any allowance or annuity not having been reduced on time in accordance with this section.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 26 April 2005, by section [4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words “or partner” for the word “spouse”.
+- Section 33(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b) was amended, as from 1 April 1995, by section YB1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (2)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 33(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 1995, by section YB1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Section 33 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear. .
 
@@ -450,3 +461,17 @@ For the purpose of calculating the amount of any variation of a retiring allowan
 #### 38 Amount of retiring allowance, etc, to mean amount as reduced under Part [2](#DLM207552)
 
 For the avoidance of doubt, it is hereby declared that any reference in section [36](#DLM207591) of this Act to the amount of an instalment of any retiring allowance, annual allowance, or annuity that would, but for this Part of this Act, have been payable, is a reference to any such amount that is payable after taking account of Part [2](#DLM207552) of this Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Government Superannuation Fund Amendment Act 1990. It incorporates all the amendments to the Government Superannuation Fund Amendment Act 1990 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
