@@ -9,9 +9,15 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 8 November 1974
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs.
 
@@ -27694,7 +27700,7 @@ are, in the opinion of the council, the parts of the region over which the rate 
 (2) Nothing in subsection [(1)(c)](#DLM425024) or [(d)](#DLM425024)—
 
 - (a) Limits the right of any person who is both a customer and a shareholder to participate in any surplus returned to customers pursuant to subsection [(1)(d)](#DLM425024):
-- (b) Prevents Watercare Services Limited from making a taxable bonus issue (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)).
+- (b) Prevents Watercare Services Limited from making a taxable bonus issue (as defined in section YA 1 of the Income Tax Act 2007).
 
 (2A) Watercare Services Limited may only enter into an agreement under subsection [(1)(ea)](#DLM425024) if that agreement is supported by territorial authorities that hold 75% or more of the shares in Watercare Services Limited.
 
@@ -27712,6 +27718,7 @@ are, in the opinion of the council, the parts of the region over which the rate 
 
 - Part 44C (comprising sections 707ZZH to 707ZZZZG) was inserted by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89). *See* section [707ZZH](#DLM424799) as to that Part coming into force as from 1 October 1998. Sections [707ZZS to 707ZZZA](#DLM424837), [707ZZZL(4)](#DLM425000), and [707ZZZR(4)](#DLM425021) came into force as from 30 July 1998.
 - Subsection (1)(ea) was inserted, as from 1 July 2002, by section [263(1)](../2002/84-local-government-act-2002.md#DLM174089) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
+- Section 707ZZZS(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2A) was inserted, as from 1 July 2002, by section [263(2)](../2002/84-local-government-act-2002.md#DLM174089) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
 
@@ -27721,17 +27728,13 @@ are, in the opinion of the council, the parts of the region over which the rate 
 
 #### 707ZZZT Auckland Regional Council allowed certain deductions for tax purposes
 
-For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the Auckland Regional Council—
-
-- (a) Is allowed a deduction for interest on money borrowed for the purpose of acquiring assets sold to Watercare Services Limited under Part [34A](#DLM422509) of this Act; and
-- (b) May offset or receive payments for any losses arising from those deductions to Watercare Services Limited under sections [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [IG 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), as if the Auckland Regional Council and Watercare Services Limited were a wholly-owned group of companies.
-
 <details><summary>Amendment history</summary>
 
-- Part 44C (comprising sections 707ZZH to 707ZZZZG) was inserted by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) Local Government Amendment Act 1998 (1998 No 89). *See* section [707ZZH](#DLM424799) as to that Part coming into force as from 1 October 1998. Sections [707ZZS to 707ZZZA](#DLM424837), [707ZZZL(4)](#DLM425000), and [707ZZZR(4)](#DLM425021) came into force as from 30 July 1998.
-- Section 707ZZZT was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
+- Section 707ZZZT: repealed, on 1 April 2008, by [section 707ZZZU](#DLM425032).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM425032"></a>
 
@@ -30536,3 +30539,17 @@ Section [726(1)](#DLM425415)
 1972, No 132-The Counties Amendment Act 1972: Part 3 of Schedule 3.
 
 1974, No 8-The Counties Amendment Act 1974: Sections 29 and 30, Part 3 of Schedule 1, and so much of Part 2 of Schedule 2 as relates to the Counties Amendment Act 1968.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Government Act 1974. It incorporates all the amendments to the Local Government Act 1974 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
