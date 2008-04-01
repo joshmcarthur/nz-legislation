@@ -9,9 +9,15 @@ assent: "1990-09-07"
 
 # National Provident Fund Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 7 September 1990
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury.
 
@@ -513,13 +519,14 @@ Nothing effected or authorised by any Part of this Act—
 
 - (a) Be deemed for the purposes of any enactment to be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) as a superannuation scheme; and
 - (b) For the purposes of the Acts specified in the Schedule to the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) and any other enactment that imposes or provides for the collection of a tax, duty, levy, or other charge, be one superannuation scheme notwithstanding that it may have separate pools and different classes of units; and
-- (c) Be deemed to be a superannuation scheme for the purposes of section [EW 5(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or paragraph (b) of the definition of **excepted financial arrangement** in section EZ 45 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (c) Be deemed to be a superannuation scheme for the purposes of section EW 5(14) or paragraph (b) of the definition of **excepted financial arrangement** in section EZ 48 of the Income Tax Act 2007.
 
 (2) Nothing in subsection [(1)(b)](#DLM225894) of this section shall limit section [73](#DLM226601) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
+- Section 25(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 64B of the Income Tax Act 1976”.
 - Subsection (1)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section EW 5(14) or paragraph (b) of the definition of excepted financial arrangement in section EZ 45 of the Income Tax Act 2004” for the words “paragraph (b) of the definition of 'excepted financial arrangement' in section OB 1 of the Income Tax Act 1994”.
 
@@ -641,9 +648,9 @@ and to have been entered into or performed by the Board as trustee of the global
 
 (2) Where any property which is vested under the proposal in the Board as trustee of the global asset trust or a GAT subsidiary consists of shares or an interest in shares, those shares shall not, by reason of that vesting, be treated as having ceased to be held by or on behalf of the same persons for the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account, dividend withholding payment account, or branch equivalent tax account under section [ME 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MG 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account, FDP account, or branch equivalent tax account under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of the Income Tax Act 2007—
 
 and, for the purposes of determining the application of those sections in relation to any subsequent dealings in those shares, the shares (or interest therein) shall be treated as having been acquired by the Board as trustee of the global asset trust or the GAT subsidiary at the time they were acquired by the Board established under the National Provident Fund Act 1950.
 
@@ -662,8 +669,11 @@ and, for the purposes of determining the application of those sections in relati
 
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164), as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
 - Subsection (2) (that part after paragraph (c)) READS as amended (as from 1/4/91) by section [4](../1991/114-national-provident-fund-restructuring-amendment-act-1991.md#DLM250133) of 1991 No 114.
+- Section 35(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(a) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section IF (1)(a) of the Income Tax Act 1994” for the words “section 188(7)(a) of the Income Tax Act 1976”.
+- Section 35(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “wholly-owned group for the purposes of section IG 1 of the Income Tax Act 1994” for the words “specified group for the purposes of section 191 of the Income Tax Act 1976”.
+- Section 35(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 1994” for the words “section 394E or section 394ZW or section 394ZZP of the Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which it appears.
 
@@ -1964,3 +1974,17 @@ Section [81(2)](#DLM226617)
 | The National Provident Fund Regulations 1943 | 1943/115 |
 | The National Provident Fund Regulations 1943, Amendment No 2 | 1953/172 |
 | The National Provident Fund (Scale of Contributions) Notice 1957 | *Gazette* 1957, Vol III, p 2225 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the National Provident Fund Restructuring Act 1990. It incorporates all the amendments to the National Provident Fund Restructuring Act 1990 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
