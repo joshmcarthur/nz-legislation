@@ -9,9 +9,15 @@ assent: "1996-06-04"
 
 # Co-operative Companies Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 4 June 1996
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to reform the law relating to co-operative companies and, in particular—
 
@@ -478,7 +484,7 @@ the shareholder may, by notice in writing, require the company to accept the sur
 
 #### 24 Co-operative company may hold its own shares
 
-(1) For the purposes of this Act and the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), shares in a company registered under this Act that are surrendered under section [20](#DLM376849) or section [21](#DLM376850) of this Act shall not be deemed to be cancelled under section [23](#DLM376852) of this Act if—
+(1) For the purposes of this Act and the Income Tax Act 2007, shares in a company registered under this Act that are surrendered under section [20](#DLM376849) or section [21](#DLM376850) of this Act shall not be deemed to be cancelled under section [23](#DLM376852) of this Act if—
 
 - (a) The constitution of the company expressly permits the company to hold its own shares; and
 - (b) The board of the company resolves that the shares concerned shall not be cancelled on surrender; and
@@ -496,6 +502,7 @@ the shareholder may, by notice in writing, require the company to accept the sur
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -971,3 +978,17 @@ Section [51](#DLM377310)
 - The item relating to the Income Tax Act 1994 was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Co-operative Companies Act 1996. It incorporates all the amendments to the Co-operative Companies Act 1996 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
