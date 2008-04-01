@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 22 March 1989
 
@@ -1311,13 +1311,14 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 (6) Nothing in the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) shall apply to a company that is subject to statutory management.
 
-(7) Nothing in any enactment other than the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) shall require a corporation that is subject to statutory management or a statutory manager to file any annual or other return.
+(7) Nothing in any enactment other than the Income Tax Act 2007 or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) shall require a corporation that is subject to statutory management or a statutory manager to file any annual or other return.
 
 <details><summary>Amendment history</summary>
 
 - Section 71 was substituted, as from 1 July 1994, by section [9](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327447) Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
 - Subsection (4) was repealed, as from 1 July 1994, by section 4 Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
 - Subsection (5) was amended, as from 18 June 2007, by section [17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177) Companies Amendment Act (No 2) 2006 (2006 No 62) by substituting “209B” for “210”.
+- Section 71(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (7) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “Income Tax Act 1994” for “Income Tax Act 1976”.
 - Subsection (7) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
 
@@ -1329,7 +1330,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 (1) The Governor-General may, from time to time, by Order in Council, declare that the provisions of any enactment that require a corporation that is subject to statutory management, or a statutory manager, to file any annual or other return shall not apply to that corporation or statutory manager.
 
-(2) No such order shall exclude the application of any provision of the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) or the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(2) No such order shall exclude the application of any provision of the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) or the Income Tax Act 2007.
 
 (3) Any such order may apply—
 
@@ -1340,6 +1341,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 <details><summary>Amendment history</summary>
 
 - Section 71A was inserted, as from 1 July 1994, by section 5 Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
+- Section 71A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -1411,13 +1413,15 @@ Section [73](#DLM145341)
 
 ### 1 General
 
-This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Corporations (Investigation and Management) Act 1989 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Corporations (Investigation and Management) Act 1989 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
