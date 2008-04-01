@@ -9,9 +9,9 @@ assent: "1998-07-08"
 
 # Electricity Industry Reform Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/88/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/88/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 8 July 1998
 
@@ -1370,10 +1370,11 @@ Subject to their express provisions, sections [62 to 67](#DLM428581) are intende
 - (a) To exempt from liability for gift duty, any gift component on a transfer by a company of assets and liabilities comprising all or part of an electricity lines business or an electricity supply business, being a co-operative company or a company in respect of which at least one electricity trust holds all of the voting interests and market value interests (if any), to a mirror co-operative or a company in respect of which an electricity trust's mirror trust holds, or more than one electricity trusts' mirror trusts hold in the same proportions, all of the voting interests and market value interests (if any); and
 - (b) To modify the application of the consolidation rules to electricity companies that use those rules to separate their electricity lines business and their electricity supply business; and
 - (c) To exempt from liability for stamp duty certain instruments executed to enable or assist a person to comply with Part [2](#DLM428470); and
-- (d) To specify that shares acquired and sold for the purpose of enabling or assisting a person to comply with Part [2](#DLM428470) are not acquired for the purpose of resale within the meaning of a specific limb of a section of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (d) To specify that shares acquired and sold for the purpose of enabling or assisting a person to comply with Part [2](#DLM428470) are not acquired for the purpose of resale within the meaning of a specific limb of a section of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
+- Section 60(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paragraph (d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -1425,7 +1426,7 @@ Subject to their express provisions, sections [62 to 67](#DLM428581) are intende
 
 #### 63 Consolidation rules modified generally for purposes of corporate ownership split and ownership split
 
-(1) Section [FD 10(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) is deemed not to apply to a company in a consolidated group where and to the extent that it can be concluded that the consolidation rules were utilised by the company for the purpose of complying with its obligations, or the obligations of any other company in the consolidated group, under Part [2](#DLM428470).
+(1) Section FM 22 of the Income Tax Act 2007 is deemed not to apply to a company in a consolidated group where and to the extent that it can be concluded that the consolidation rules were utilised by the company for the purpose of complying with its obligations, or the obligations of any other company in the consolidated group, under Part [2](#DLM428470).
 
 (2) In addition to any provision of the consolidation rules that applies in respect of a company ceasing, or that requires a company to cease, to be a member of a consolidated group, every transferee company is deemed to cease to be a member of the consolidated group when a transferring company ceases to be a member of the consolidated group.
 
@@ -1433,6 +1434,7 @@ Subject to their express provisions, sections [62 to 67](#DLM428581) are intende
 
 <details><summary>Amendment history</summary>
 
+- Section 63(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -1467,13 +1469,15 @@ Subject to their express provisions, sections [62 to 67](#DLM428581) are intende
 - (b) While the shareholder holds the relevant shares, the company purchases or otherwise acquires all or part of the assets and liabilities of an electricity lines business or an electricity supply business; and
 - (c) After such purchase or other acquisition by the company, the shareholder sells all or some of the relevant shares so as to enable or assist a person to comply with that person's obligations under Part [2](#DLM428470),—
 
-the shareholder is deemed not to have acquired the relevant shares for the purpose of selling them (within the meaning of sections [CB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [CB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)).
+the shareholder is deemed not to have acquired the relevant shares for the purpose of selling them (within the meaning of sections CB 4 and CB 5 of the Income Tax Act 2007).
 
-(2) Nothing in subsection [(1)](#DLM428590) is taken to imply that sections [CB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [CB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) necessarily applies to a sale of shares in a company where that sale is to enable or assist a person to comply with that person's obligations under Part [2](#DLM428470).
+(2) Nothing in subsection [(1)](#DLM428590) is taken to imply that sections CB 4 and CB 5 of the Income Tax Act 2007 necessarily applies to a sale of shares in a company where that sale is to enable or assist a person to comply with that person's obligations under Part [2](#DLM428470).
 
 <details><summary>Amendment history</summary>
 
 - Section 66 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections CB 3 and CB 4 of the Income Tax Act 2004” for the words “section CD 4 of the Income Tax Act 1994” in all places in which it appears.
+- Section 66(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 66(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1481,7 +1485,7 @@ the shareholder is deemed not to have acquired the relevant shares for the purpo
 
 #### 67 Definitions for tax sections
 
-(1) For the purposes of this section and sections [60 to 66](#DLM428576), the following words have the meanings given to them in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+(1) For the purposes of this section and sections [60 to 66](#DLM428576), the following words have the meanings given to them in section YA 1 of the Income Tax Act 2007:
 
 - (a) *\[Repealed\]*
 - (b) Consolidated group:
@@ -1503,6 +1507,7 @@ the shareholder is deemed not to have acquired the relevant shares for the purpo
 
 <details><summary>Amendment history</summary>
 
+- Section 67(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (1)(a) was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 - Subsection (2)(b) was amended, as from 8 August 2001, by section [19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/42-electricity-industry-reform-amendment-act-2001.md) Electricity Industry Reform Amendment Act 2001 (2001 No 42) by substituting the expression “61(1)” for the “61(1)(a)”.
@@ -2225,12 +2230,14 @@ Section [100](#DLM428672)
 
 ### 1 General
 
-This is an eprint of the Electricity Industry Reform Act 1998. It incorporates all the amendments to the Electricity Industry Reform Act 1998 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Electricity Industry Reform Act 1998. It incorporates all the amendments to the Electricity Industry Reform Act 1998 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
