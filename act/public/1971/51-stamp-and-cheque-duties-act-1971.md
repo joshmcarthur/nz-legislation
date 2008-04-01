@@ -9,9 +9,15 @@ assent: "1971-11-19"
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 19 November 1971
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Inland Revenue Department.
 
@@ -1791,45 +1797,17 @@ All money payable by way of refunding any cheque duty shall be paid out of the C
 
 In this Part of this Act, unless the context otherwise requires,—
 
-**Approved issuer** has the meaning assigned to that term by section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Approved issuer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 309(1) of the Income Tax Act 1976”.
-- Approved issuer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Approved issuer** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007
 
 **Approved issuer levy** means the levy referred to in section [86J](#DLM400878) of this Act
 
-**Interest** has the meaning assigned to that term by paragraphs (a) and (c) of the definition of **interest** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the purposes of the NRWT rules of that Act
-
-<details><summary>Amendment history</summary>
-
-- Interest: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraphs (a) and (d) of the definition of **interest** in section OB 1 of the Income Tax Act 1994 for the purposes of the NRWT rules of that Act” for the words “sections 2 and 309(1) of the Income Tax Act 1976 of the purposes of Part 9 of that Act”.
-- Interest: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “and (c) of the definition of interest in section OB 1 of the Income Tax Act 2004” for the words “and (d) of the definition of interest in section OB 1 of the Income Tax Act 1994”.
-
-</details>
+**Interest** has the meaning assigned to that term by paragraphs (a) and (b) of the definition of “interest” in section YA 1 of the Income Tax Act 2007 for the purposes of the NRWT rules of that Act
 
 **Leviable value** means, in respect of any registered security at the time of any payment of interest in respect of that registered security, the amount of that payment of interest
 
-**Money lent** has the meaning assigned to that term by section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and **money lending** has a corresponding meaning
+**Money lent** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007; and **money lending** has a corresponding meaning
 
-<details><summary>Amendment history</summary>
-
-- Money lent: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- Money lent: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
-
-**paid** and **payment** each has the meaning corresponding to paragraph (c) of the definition of pay in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- Paid: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (e) of the definition of **paid** in section OB 1 of the Income Tax Act 1994” for the words “section 309(1) of the Income Tax Act 1976”.
-- Paid: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
+**paid** and **payment** each has the meaning corresponding to paragraph (c) of the definition of **pay** in section YA 1 of the Income Tax Act 2007.
 
 **Registered security** means at any time any transaction involving money lent to an approved issuer that is—
 
@@ -1839,6 +1817,18 @@ In this Part of this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86F **approved issuer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Approved issuer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 309(1) of the Income Tax Act 1976”.
+- Approved issuer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 86F **interest**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Interest: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraphs (a) and (d) of the definition of **interest** in section OB 1 of the Income Tax Act 1994 for the purposes of the NRWT rules of that Act” for the words “sections 2 and 309(1) of the Income Tax Act 1976 of the purposes of Part 9 of that Act”.
+- Interest: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “and (c) of the definition of interest in section OB 1 of the Income Tax Act 2004” for the words “and (d) of the definition of interest in section OB 1 of the Income Tax Act 1994”.
+- Section 86F **money lent**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Money lent: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
+- Money lent: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 86F **paid** and **payment**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Paid: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (e) of the definition of **paid** in section OB 1 of the Income Tax Act 1994” for the words “section 309(1) of the Income Tax Act 1976”.
+- Paid: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -1885,7 +1875,7 @@ the Commissioner shall, within 20 working days after receipt of the application 
 
 #### 86I Application of approved issuer levy and zero-rating
 
-For the purposes of the NRWT rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and section [86J](#DLM400878) of this Act, and notwithstanding any provision of the NRWT rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where and to the extent that payment is made by or on behalf of the approved issuer of approved issuer levy on the leviable value of the registered security at the time of the payment of interest—
+For the purposes of the NRWT rules of the Income Tax Act 2007 and section [86J](#DLM400878) of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where and to the extent that payment is made by or on behalf of the approved issuer of approved issuer levy on the leviable value of the registered security at the time of the payment of interest—
 
 - (a) At the rate specified in section [86J](#DLM400878) of this Act; and
 - (b) by the date specified in either section [86K](#DLM400880) or section [86KA](#DLM400883), or by a later date upon the payment of any interest or penalties imposed under Parts [7](../1994/166-tax-administration-act-1994.md#DLM354985) or [9](../1994/166-tax-administration-act-1994.md#DLM356110) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) respectively.
@@ -1893,10 +1883,11 @@ For the purposes of the NRWT rules of the [Income Tax Act 2004](https://github.c
 <details><summary>Amendment history</summary>
 
 - Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86I: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 86I was amended by section [72(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86477) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words “by or on behalf of the approved issuer” for the words “by the approved issuer”, with application as from 1 August 1991.
 - Section 86I was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “the NRWT rules of the Income Tax Act 1994 and section 86J of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 1994” for the words “Part 9 of the Income Tax Act 1976 and section 86J of this Act, and notwithstanding any provision of that Part 9 of that Act”.
-- Paragraph (b) was substituted by section [72(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86477) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to payments of interest paid on and after the 27 March 2001.
 - Section 86I was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
+- Paragraph (b) was substituted by section [72(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86477) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to payments of interest paid on and after the 27 March 2001.
 
 </details>
 
@@ -1980,7 +1971,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 (1A) A refund under subsection [(1)](#DLM400887) must be made in accordance with the requirements of section [184A](../1994/166-tax-administration-act-1994.md#DLM358789) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-(2) Where the Commissioner is satisfied that the requirements of this section have been met, the Commissioner shall refund that amount and the relevant payment of interest shall be deemed, for the purposes of the NRWT rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), not to have been paid in respect of a registered security.
+(2) Where the Commissioner is satisfied that the requirements of this section have been met, the Commissioner shall refund that amount and the relevant payment of interest shall be deemed, for the purposes of the NRWT rules of the Income Tax Act 2007, not to have been paid in respect of a registered security.
 
 (3) All money payable by the Commissioner under this section by way of refund of levy shall be paid without further appropriation than this section.
 
@@ -1988,6 +1979,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 - Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
 - Subsection (1A) was inserted by section [83](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433078) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application top levies paid in error or in excess on and after 1 April 2000.
+- Section 86L(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “the NRWT rules of the Income Tax Act 1994” for the words “Part 9 of the Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -2377,3 +2369,17 @@ Section [101](#DLM401040)
 - The Earthquake and War Damage Act 1944 was repealed, as from 1 January 1994, by section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) Earthquake Commission Act 1993 (1993 No 84).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Stamp and Cheque Duties Act 1971. It incorporates all the amendments to the Stamp and Cheque Duties Act 1971 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
