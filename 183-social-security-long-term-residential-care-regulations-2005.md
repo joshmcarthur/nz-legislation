@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2007-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 October 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -132,10 +132,11 @@ For the purposes of Part [4](https://github.com/joshmcarthur/nz-legislation/blob
 
 (1) A clothing allowance is payable on, or as soon as is practicable after, 1 April each year to both classes of persons specified in section [154(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
-(2) The clothing allowance is $231.48.
+(2) The clothing allowance is $238.84.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(2): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/52-social-security-long-term-residential-care-amendment-regulations-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2008 (SR 2008/52).
 - Subclause (2) was amended, as from 1 April 2006, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/47-social-security-long-term-residential-care-amendment-regulations-2006.md) Social Security (Long-term Residential Care) Amendment Regulations 2006 (SR 2006/47) by substituting “$225.55” for “$218.64”.
 - Subclause (2) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/56-social-security-long-term-residential-care-amendment-regulations-2007.md) Social Security (Long-term Residential Care) Amendment Regulations 2007 (SR 2007/56) by substituting “$231.48” for “$225.55”.
 
@@ -345,12 +346,13 @@ For the purpose of paragraph (k) of the definition of income in clause 5 of Part
 
 #### 12 Personal allowance
 
-The personal allowance defined in section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is $32.69 per week
+The personal allowance defined in section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is $33.73 per week
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12 was amended, as from 1 April 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/47-social-security-long-term-residential-care-amendment-regulations-2006.md) Social Security (Long-term Residential Care) Amendment Regulations 2006 (SR 2006/47) by substituting “$31.85” for “$30.87”.
 - Regulation 12 was substituted, as from 1 April 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/56-social-security-long-term-residential-care-amendment-regulations-2007.md) Social Security (Long-term Residential Care) Amendment Regulations 2007 (SR 2007/56).
+- Regulation 12: amended, on 1 April 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/52-social-security-long-term-residential-care-amendment-regulations-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2008 (SR 2008/52).
 
 </details>
 
@@ -429,12 +431,14 @@ Date of notification in *Gazette*: 30 June 2005.
 
 ### 1 General
 
-This is an eprint of the Social Security (Long-term Residential Care) Regulations 2005. It incorporates all the amendments to the Social Security (Long-term Residential Care) Regulations 2005 as at 26 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security (Long-term Residential Care) Regulations 2005. It incorporates all the amendments to the Social Security (Long-term Residential Care) Regulations 2005 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Long-term Residential Care) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/52-social-security-long-term-residential-care-amendment-regulations-2008.md) (SR 2008/52)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/323-social-security-long-term-residential-care-amendment-regulations-no-4-2007.md) (SR 2007/323)
