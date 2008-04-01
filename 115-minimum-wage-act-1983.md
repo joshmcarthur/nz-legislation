@@ -9,11 +9,19 @@ assent: "1983-12-16"
 
 # Minimum Wage Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 16 December 1983
 
-This Act is administered in the Department of Labour
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Labour.
 
 An Act to consolidate and amend the law relating to minimum wages
 
@@ -25,28 +33,31 @@ An Act to consolidate and amend the law relating to minimum wages
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
+<details><summary>Amendment history</summary>
+
+- Section 1(2): this Act brought into force, on 2 September 1985, by the [Minimum Wage Act Commencement Order 1985](../../../secondary-legislation/pco-drafted/1985/212-minimum-wage-act-commencement-order-1985.md#DLM102168) (SR 1985/212).
+
+</details>
+
 <a id="DLM74098"></a>
 
 #### 2 Interpretation
 
 In this Act, unless the context otherwise requires,—
 
-**Employer** means a person employing any worker or workers; and includes a person engaging or employing a homeworker
+**employer** means a person employing any worker or workers; and includes a person engaging or employing a homeworker
 
 **Employment Relations Authority** means the Employment Relations Authority established under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
 
-**Homeworker** has the meaning given to it by section [5](../2000/24-employment-relations-act-2000.md#DLM58337) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+**homeworker** has the meaning given to it by [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
-**Labour Inspector** means a Labour Inspector designated under section [223](../2000/24-employment-relations-act-2000.md#DLM61444) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+**Labour Inspector** means a Labour Inspector designated under [section 223](../2000/24-employment-relations-act-2000.md#DLM61444) of the Employment Relations Act 2000
 
-**Worker** has the same meaning as that given to the term **employee** by section [6](../2000/24-employment-relations-act-2000.md#DLM58619) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+**worker** has the same meaning as that given to the term employee by [section 6](../2000/24-employment-relations-act-2000.md#DLM58619) of the Employment Relations Act 2000.
 
 <details><summary>Amendment history</summary>
 
-- Section 2 was substituted, as from 1 August 1987, by section 2 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Employment Tribunal: this definition in the previous section 2 was inserted, as from 15 May 1991, by section 2(1) Minimum Wage Amendment Act 1991 (1991 No 27).
-- Inspector: this definition in the previous section 2 was repealed, as from 15 May 1991, and the definition of Labour Inspector inserted, as from 15 May 1991, by section 2(2) Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 2 was substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Section 2: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
 
@@ -62,22 +73,40 @@ This Act shall bind the Crown.
 
 #### 4 Prescription of minimum wages
 
-(1) The Governor-General may, by Order in Council, prescribe the minimum rates of wages payable to either or both of the following:
+(1) The Governor-General may, by Order in Council, prescribe the minimum rate of wages payable to—
 
-- (a) 1 or more classes of workers—
-  - (i) defined in the order by reference to the age of the workers; and
-  - (ii) to whom paragraph [(b)](#DLM74414) does not apply:
-- (b) 1 or more classes of workers—
+- (a) workers—
+  - (i) who are 16 years of age or older; and
+  - (ii) to whom neither paragraph (b) nor (c) applies:
+- (b) workers who are new entrants, being workers who are 16 or 17 years of age except workers—
+  - (i) who have completed 3 months or 200 hours of employment, whichever is the shorter; or
+  - (ii) who are supervising or training other workers; or
+  - (iii) to whom paragraph (c) applies:
+- (c) 1 or more classes of workers—
   - (i) defined in the order; and
   - (ii) who are employed under contracts of service under which they are required to undergo training, instruction, or examination for the purpose of becoming qualified for the occupation to which their contract of service relates.
 
-(2) Any minimum rate of wages prescribed pursuant to subsection [(1)](#DLM74414) of this section may be prescribed as a monetary amount or as a percentage of any other minimum rate of wages prescribed pursuant to subsection [(1)](#DLM74414) of this section.
+(2) A minimum rate of wages prescribed under subsection (1) may be prescribed as—
+
+- (a) a monetary amount; or
+- (b) a percentage of any other minimum rate prescribed under subsection (1).
+
+(3) However, a minimum rate prescribed for the purposes of subsection (1)(b) must not be less than 80% of any rate prescribed for the purposes of subsection (1)(a).
+
+(4) In subsection (1)(b)(i), **employment**—
+
+- (a) includes employment undertaken with more than 1 employer; and
+- (b) includes any employment undertaken before the commencement of the [Minimum Wage (New Entrants) Amendment Act 2007](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967906); but
+- (c) does not include any employment undertaken before a new entrant turns 16 years of age.
 
 1945 No 44 s 2(2); 1952 No 18 s 2(1)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 17 June 2003, by section [3](../2003/24-minimum-wage-amendment-act-2003.md#DLM197071) Minimum Wage Amendment Act 2003 (2003 No 24).
+- Section 4(1): substituted, on 1 April 2008, by [section 5](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967914) of the Minimum Wage (New Entrants) Amendment Act 2007 (2007 No 37).
+- Section 4(2): substituted, on 1 April 2008, by [section 5](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967914) of the Minimum Wage (New Entrants) Amendment Act 2007 (2007 No 37).
+- Section 4(3): added, on 1 April 2008, by [section 5](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967914) of the Minimum Wage (New Entrants) Amendment Act 2007 (2007 No 37).
+- Section 4(4): added, on 1 April 2008, by [section 5](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967914) of the Minimum Wage (New Entrants) Amendment Act 2007 (2007 No 37).
 
 </details>
 
@@ -85,13 +114,13 @@ This Act shall bind the Crown.
 
 #### 5 Annual review of minimum wages
 
-(1) The Minister of Labour shall, in each year ending on the 31st day of December, review any minimum rate prescribed pursuant to section [4](#DLM74414) of this Act.
+(1) The Minister of Labour shall, in each year ending on 31 December, review any minimum rate prescribed pursuant to [section 4](#DLM74414).
 
-(2) Following a review under subsection [(1)](#DLM74416) of this section, the Minister may, whether in that year or subsequently, make recommendations to the Governor-General regarding the adjustments that should be made to that minimum rate.
+(2) Following a review under subsection (1), the Minister may, whether in that year or subsequently, make recommendations to the Governor-General regarding the adjustments that should be made to that minimum rate.
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was substituted, as from 1 August 1987, by section 3 Minimum Wage Amendment Act 1987 (1987 No 83).
+- Section 5: substituted, on 1 August 1987, by section 3 of the Minimum Wage Amendment Act 1987 (1987 No 83).
 
 </details>
 
@@ -99,26 +128,26 @@ This Act shall bind the Crown.
 
 #### 6 Payment of minimum wages
 
-Notwithstanding anything to the contrary in any enactment, award, collective agreement, determination, or contract of service, but subject to sections [7 to 9](#DLM74419) of this Act, every worker who belongs to a class of workers in respect of whom a minimum rate of wages has been prescribed under this Act, shall be entitled to receive from his employer payment for his work at not less than that minimum rate.
+Notwithstanding anything to the contrary in any enactment, award, collective agreement, determination, or contract of service, but subject to [sections 7 to 9](#DLM74419), every worker who belongs to a class of workers in respect of whom a minimum rate of wages has been prescribed under this Act, shall be entitled to receive from his employer payment for his work at not less than that minimum rate.
 
-1945 No 44 s 2(1); [1970 No 137](../1970/137-age-of-majority-act-1970.md#DLM396478) s [6](../1970/137-age-of-majority-act-1970.md#DLM396805); 1974 No 137 s 2
+1945 No 44 s 2(1); 1970 No 137 [s 6](../1970/137-age-of-majority-act-1970.md#DLM396805); 1974 No 137 s 2
 
 <a id="DLM74419"></a>
 
 #### 7 Deductions for board or lodging or time lost
 
-(1) In any case where a worker is provided with board or lodging by his employer, the deduction in respect thereof by the employer shall not exceed such amount as will reduce the worker's wage calculated at the appropriate minimum rate by more than the cash value thereof as fixed by or under any Act, determination, or agreement relating to the worker's employment, or, if it is not so fixed, the deduction in respect thereof by the employer shall not exceed such amount as will reduce the worker's wages (as so calculated) by more than 15 percent for board or by more than 5 percent for lodging.
+(1) In any case where a worker is provided with board or lodging by his employer, the deduction in respect thereof by the employer shall not exceed such amount as will reduce the worker's wage calculated at the appropriate minimum rate by more than the cash value thereof as fixed by or under any Act, determination, or agreement relating to the worker's employment, or, if it is not so fixed, the deduction in respect thereof by the employer shall not exceed such amount as will reduce the worker's wages (as so calculated) by more than 15% for board or by more than 5% for lodging.
 
 (2) No deduction in respect of time lost by any worker shall be made from the wages payable to the worker under this Act except for time lost—
 
-- (a) By reason of the default of the worker; or
-- (b) By reason of the worker's illness or of any accident suffered by the worker.
+- (a) by reason of the default of the worker; or
+- (b) by reason of the worker's illness or of any accident suffered by the worker.
 
 1945 No 44 s 2(4), (5); 1974 No 106 s 3
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 3 Minimum Wage Amendment Act 1991 (1991 No 27) by omitting “award, collective agreement,”.
+- Section 7(1): amended, on 15 May 1991, by section 3 of the Minimum Wage Amendment Act 1991 (1991 No 27).
 
 </details>
 
@@ -132,7 +161,7 @@ Notwithstanding anything to the contrary in any enactment, award, collective agr
 - (b) any reasonable accommodations that could have been made to facilitate carrying out the requirements of the work have been considered by the employer and the worker; and
 - (c) it is reasonable and appropriate to grant the permit.
 
-(2) To avoid doubt, nothing in subsection [(1)(b)](#DLM74421) limits or affects any legal obligations that the employer has towards a worker.
+(2) To avoid doubt, nothing in subsection (1)(b) limits or affects any legal obligations that the employer has towards a worker.
 
 (3) A permit—
 
@@ -143,14 +172,11 @@ Notwithstanding anything to the contrary in any enactment, award, collective agr
 
 (5) A Labour Inspector may revoke a permit at any time if the Inspector considers it is no longer reasonable and appropriate for the permit to remain in force.
 
-(6) in this section, **disability** has the same meaning as in section [21(1)(h)](../1993/82-human-rights-act-1993.md#DLM304475) of the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211).
+(6) In this section, **disability** has the same meaning as in [section 21(1)(h)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 August 1987, by section 4 Minimum Wage Amendment Act 1987 (1987 No 83) by omitting “of Awards”.
-- Subsection (1) was amended, as from 15 May 1991, by section 4(1) Minimum Wage Amendment Act 1991 (1991 No 27) by substituting “a Labour Inspector” and “the Labour Inspector” for “an Inspector” and “the Inspector”, respectively.
-- Subsection (3) was repealed, as from 15 May 1991, by section 4(2) Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8 was substituted, as from 28 March 2007, by section [4](../2007/12-minimum-wage-amendment-act-2007.md#DLM406428) Minimum Wage Amendment Act 2007 (2007 No 12). *See* section [6](../2007/12-minimum-wage-amendment-act-2007.md#DLM406432) of that Act as to the transitional provision for under-rate workers' permits.
+- Section 8: substituted, on 28 March 2007, by [section 4](../2007/12-minimum-wage-amendment-act-2007.md#DLM406428) of the Minimum Wage Amendment Act 2007 (2007 No 12).
 
 </details>
 
@@ -160,15 +186,15 @@ Notwithstanding anything to the contrary in any enactment, award, collective agr
 
 (1) Every employer who employs any worker whose wages or rates of wages are prescribed or paid pursuant to this Act shall keep a record (called the wages and time record) showing, in the case of each such worker,—
 
-- (a) The name of the worker:
-- (b) The worker's age, if under 20 years of age:
-- (c) The worker's postal address:
-- (d) The kind of work on which the worker is usually employed:
-- (e) The contract of service under which the worker is employed:
-- (f) The classification or designation of the worker according to which the worker is paid:
-- (g) The hours between which the worker is employed on each day, and the days of the worker's employment during each week:
-- (h) The wages paid to the worker each week and the method of calculation:
-- (i) Such other particulars as are prescribed.
+- (a) the name of the worker:
+- (b) the worker's age, if under 20 years of age:
+- (c) the worker's postal address:
+- (d) the kind of work on which the worker is usually employed:
+- (e) the contract of service under which the worker is employed:
+- (f) the classification or designation of the worker according to which the worker is paid:
+- (g) the hours between which the worker is employed on each day, and the days of the worker's employment during each week:
+- (h) the wages paid to the worker each week and the method of calculation:
+- (i) such other particulars as are prescribed.
 
 (2) Every employer shall, upon request made at any reasonable time by a Labour Inspector, produce forthwith for inspection by that Labour Inspector every wages and time record that is, or at any time during the preceding 6 years was, in use under this Act in respect of any worker employed by that employer at any time in those 6 years.
 
@@ -176,22 +202,22 @@ Notwithstanding anything to the contrary in any enactment, award, collective agr
 
 <details><summary>Amendment history</summary>
 
-- Section 8A was inserted, as from 1 August 1987, by section 5 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Subsection (1)(e) and (f) were substituted, as from 15 May 1991, by section 5(1) Minimum Wage Amendment Act 1991 (1991 No 27).
-- Subsection (2) was amended, as from 15 May 1991, by section 5(2) Minimum Wage Amendment Act 1991 (1991 No 27) by substituting the words “a Labour Inspector” and “that Labour Inspector” for the words “an Inspector” and “that Inspector” respectively.
-- Subsection (3): the Labour Relations Act 1987 was repealed, as from 15 May 1991, by section 174 Employment Contracts Act 1991 (1991 No 22).
-- Subsection (3) was substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Section 8A: inserted, on 1 August 1987, by section 5 of the Minimum Wage Amendment Act 1987 (1987 No 83).
+- Section 8A(1)(e): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(1)(f): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(2): amended, on 15 May 1991, by section 5(2)(a) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(2): amended, on 15 May 1991, by section 5(2)(b) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(3): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
 
 <a id="DLM74433"></a>
 
-#### 8B
+#### 8B Offence of failing to keep records
 
 <details><summary>Amendment history</summary>
 
-- Sections 8B-8D were inserted, as from 1 August 1987, by section 5 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Sections 8B and 8D were repealed, as from 15 May 1991, by section 6 Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8B: repealed, on 15 May 1991, by section 6 of the Minimum Wage Amendment Act 1991 (1991 No 27).
 
 </details>
 
@@ -199,12 +225,11 @@ Notwithstanding anything to the contrary in any enactment, award, collective agr
 
 <a id="DLM74436"></a>
 
-#### 8C
+#### 8C Right of entry for enforcement purposes
 
 <details><summary>Amendment history</summary>
 
-- Sections 8B-8D were inserted, as from 1 August 1987, by section 5 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Section 8C was repealed, as from 31 August 1990, by section 3 Minimum Wage Amendment Act 1990 (1990 No 113).
+- Section 8C: repealed, on 31 August 1990, by section 3 of the Minimum Wage Amendment Act 1990 (1990 No 113).
 
 </details>
 
@@ -212,12 +237,11 @@ Notwithstanding anything to the contrary in any enactment, award, collective agr
 
 <a id="DLM74439"></a>
 
-#### 8D
+#### 8D Provisions as to summary proceedings
 
 <details><summary>Amendment history</summary>
 
-- Sections 8B-8D were inserted, as from 1 August 1987, by section 5 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Sections 8B and 8D were repealed, as from 15 May 1991, by section 6 Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8D: repealed, on 15 May 1991, by section 6 of the Minimum Wage Amendment Act 1991 (1991 No 27).
 
 </details>
 
@@ -229,19 +253,17 @@ Notwithstanding anything to the contrary in any enactment, award, collective agr
 
 This Act shall not apply to—
 
-- (a) Apprentices under apprenticeship contracts (within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)):
-- (b) Apprentices bound by an indenture of apprenticeship entered into under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191), the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972), the Post Office Act 1959, or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or under any other Act:
+- (a) apprentices under apprenticeship contracts (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training Act 1992):
+- (b) apprentices bound by an indenture of apprenticeship entered into under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191), the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), the Defence Act 1971, the Post Office Act 1959, or the State Services Act 1962, or under any other Act:
 - (c) *\[Repealed\]*
-- (d) Inmates of any charitable institution (not being persons residing on the premises by reason only of their being employed therein) who, as such inmates, do any work in or in connection with the institution.
+- (d) inmates of any charitable institution (not being persons residing on the premises by reason only of their being employed therein) who, as such inmates, do any work in or in connection with the institution.
 
-1945 No 44 s 3; [1946 No 40](../1946/40-statutes-amendment-act-1946.md#DLM242153) s [55](../1946/40-statutes-amendment-act-1946.md#DLM242416); 1968 No 94 s 2; [1970 No 137](../1970/137-age-of-majority-act-1970.md#DLM396478) s [6](../1970/137-age-of-majority-act-1970.md#DLM396805)
+1945 No 44 s 3; 1946 No 40 [s 55](../1946/40-statutes-amendment-act-1946.md#DLM242416); 1968 No 94 s 2; 1970 No 137 [s 6](../1970/137-age-of-majority-act-1970.md#DLM396805)
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was substituted, as from 1 July 1992, by section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) Industry Training Act 1992.
-- Paragraph (b): the Defence Act 1971 and the Post Office Act 1959 referred to in paragraph (b) were repealed, as from 1 April 1990, by section [105(2)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28), and, as from 1 January 1988, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/115-post-office-act-repeal-act-1987.md) Post Office Act Repeal Act 1987 (1987 No 115) respectively. The reference to the “State Sector Act 1988” replaced an earlier reference to the “State Services Act 1962”, as from 1 April 1988, pursuant to section [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
-- Paragraph (c) was repealed, as from 17 June 2003, by section [4](../2003/24-minimum-wage-amendment-act-2003.md#DLM197072) Minimum Wage Amendment Act 2003 (2003 No 24).
-- The Defence Act 1971 (1971 No 52) was substituted, as from 1 April 1990, by section [105(2)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28).
+- Section 9(a): substituted, on 1 July 1992, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training Act 1992 (1992 No 55).
+- Section 9(c): repealed, on 17 June 2003, by [section 4](../2003/24-minimum-wage-amendment-act-2003.md#DLM197072) of the Minimum Wage Amendment Act 2003 (2003 No 24).
 
 </details>
 
@@ -253,9 +275,7 @@ Every person who makes default in the full payment of any wages payable by that 
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was substituted, as from 1 August 1987, by section 6 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Section 10 was substituted, as from 15 May 1991, by section 7(1) Minimum Wage Amendment Act 1991 (1991 No 27). *See* also section 7(2) of that Act.
-- Section 10 was substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Section 10: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
 
@@ -263,13 +283,12 @@ Every person who makes default in the full payment of any wages payable by that 
 
 #### 11 Recovery of wages
 
-Without affecting any other remedies for the recovery of wages or other money payable by an employer to any worker whose wages are prescribed under this Act, where there has been any default in payment of any such wages or other money or where any payment of any such wages or other money has been made at a rate lower than that prescribed under this Act or otherwise legally payable to the worker, the whole or any part, as the case may require, of any such wages or other money may be recovered by the worker or by a Labour Inspector to the use of the worker by action commenced in the Employment Relations Authority in the same manner as an action under section [131](../2000/24-employment-relations-act-2000.md#DLM60376) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), notwithstanding the acceptance by the worker of any payment at a lower rate or any express or implied agreement to the contrary, and subsection [(2)](../2000/24-employment-relations-act-2000.md#DLM60376) of that section shall apply accordingly.
+Without affecting any other remedies for the recovery of wages or other money payable by an employer to any worker whose wages are prescribed under this Act, where there has been any default in payment of any such wages or other money or where any payment of any such wages or other money has been made at a rate lower than that prescribed under this Act or otherwise legally payable to the worker, the whole or any part, as the case may require, of any such wages or other money may be recovered by the worker or by a Labour Inspector to the use of the worker by action commenced in the Employment Relations Authority in the same manner as an action under [section 131](../2000/24-employment-relations-act-2000.md#DLM60376) of the Employment Relations Act 2000, notwithstanding the acceptance by the worker of any payment at a lower rate or any express or implied agreement to the contrary, and subsection (2) of that section shall apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 11 was substituted, as from 1 August 1987, by section 7 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Section 11 was substituted, as from 15 May 1991, by section 8(1) Minimum Wage Amendment Act 1991 (1991 No 27). *See* also section 8(2) of that Act.
-- Section 11 was amended, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24) by substituting the words “Employment Relations Authority in the same manner as an action under section 131 of the Employment Relations Act 2000” for the words “Employment Tribunal in the same manner as an action under section 48 of the Employment Contracts Act 1991”.
+- Section 11: substituted, on 15 May 1991, by section 8(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 11: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
 
@@ -277,13 +296,11 @@ Without affecting any other remedies for the recovery of wages or other money pa
 
 #### 11A Compliance order
 
-Sections [131](../2000/24-employment-relations-act-2000.md#DLM60376) and [138](../2000/24-employment-relations-act-2000.md#DLM60393) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) apply to the non-observance or non-compliance with any provision of, or requirement given under, this Act as if it were a provision of, or requirement given under, Parts [5 to 9](../2000/24-employment-relations-act-2000.md#DLM58658) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), and proceedings under that Act may be commenced by the worker or employer affected by the non-observance or non-compliance.
+[Sections 137](../2000/24-employment-relations-act-2000.md#DLM60387) and [138](../2000/24-employment-relations-act-2000.md#DLM60393) of the Employment Relations Act 2000 apply to the non-observance or non-compliance with any provision of, or requirement given under, this Act as if it were a provision of, or requirement given under, [Parts 5 to 9](../2000/24-employment-relations-act-2000.md#DLM58658) of the Employment Relations Act 2000, and proceedings under that Act may be commenced by the worker or employer affected by the non-observance or non-compliance.
 
 <details><summary>Amendment history</summary>
 
-- Section 11A was inserted, as from 1 August 1987, by section 8 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Section 11A was substituted, as from 15 May 1991, by section 9 Minimum Wage Amendment Act 1991 (1991 No 27).
-- Sections 11A and 11B were substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Section 11A: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
 
@@ -291,7 +308,7 @@ Sections [131](../2000/24-employment-relations-act-2000.md#DLM60376) and [138](.
 
 #### 11B 40-hour 5-day week
 
-(1) Subject to subsections [(2)](#DLM74459) and [(3)](#DLM74459), every employment agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) must fix at not more than 40 the maximum number of hours (exclusive of overtime) to be worked in any week by any worker bound by that employment agreement.
+(1) Subject to subsections (2) and (3), every employment agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) must fix at not more than 40 the maximum number of hours (exclusive of overtime) to be worked in any week by any worker bound by that employment agreement.
 
 (2) The maximum number of hours (exclusive of overtime) fixed by an employment agreement to be worked by any worker in any week may be fixed at a number greater than 40 if the parties to the agreement agree.
 
@@ -299,8 +316,7 @@ Sections [131](../2000/24-employment-relations-act-2000.md#DLM60376) and [138](.
 
 <details><summary>Amendment history</summary>
 
-- Section 11B was inserted, as from 15 May 1991, by section 10 Minimum Wage Amendment Act 1991 (1991 No 27).
-- Sections 11A and 11B were substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Section 11B: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
 
@@ -322,17 +338,119 @@ Nothing in this Act reduces or authorises any employer to reduce the wages being
 
 #### 14 Repeals
 
-The enactments specified in the Schedule to this Act are hereby repealed.
+The enactments specified in the [Schedule](#DLM74465) are hereby repealed.
 
 <a id="DLM74465"></a>
 
 ## Schedule Enactments repealed
 
-Section [14](#DLM74464)
+[s 14](#DLM74464)
 
-- 1945, No 44—The Minimum Wage Act 1945. (RS Vol 3, p 633)
-- 1946, No 40—The [Statutes Amendment Act 1946](../1946/40-statutes-amendment-act-1946.md#DLM242153): Section [55](../1946/40-statutes-amendment-act-1946.md#DLM242416). (RS Vol 3, p 636)
-- 1952, No 18—The Minimum Wage Amendment Act 1952. (RS Vol 3, p 636)
-- 1968, No 94—The Minimum Wage Amendment Act 1968. (RS Vol 3, p 637)
-- 1970, No 137—The [Age of Majority Act 1970](../1970/137-age-of-majority-act-1970.md#DLM396478): So much of Schedule [1](../1970/137-age-of-majority-act-1970.md#DLM396810) as relates to the Minimum Wage Act 1945.
-- 1974, No 106—The Minimum Wage Amendment Act 1974. (RS Vol 3, p 637)
+<a id="DLM2873603"></a>
+
+#### Age of Majority Act 1970 (1970 No 137)
+
+*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396810).*
+
+<a id="DLM2873604"></a>
+
+#### Minimum Wage Act 1945 (1945 No 44) (RS Vol 3, p 633)
+
+<a id="DLM2873605"></a>
+
+#### Minimum Wage Amendment Act 1952 (1952 No 18) (RS Vol 3, p 636)
+
+<a id="DLM2873606"></a>
+
+#### Minimum Wage Amendment Act 1968 (1968 No 94) (RS Vol 3, p 637)
+
+<a id="DLM2873607"></a>
+
+#### Minimum Wage Amendment Act 1974 (1974 No 106) (RS Vol 3, p 637)
+
+<a id="DLM2873608"></a>
+
+#### Statutes Amendment Act 1946 (1946 No 40) (RS Vol 3, p 636)
+
+*Amendment(s) incorporated in the [Act(s)](../1946/40-statutes-amendment-act-1946.md#DLM242416).*
+
+**Minimum Wage Amendment Act 2007**
+
+2007-03-27
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Minimum Wage Amendment Act 2007](../2007/12-minimum-wage-amendment-act-2007.md#DLM406421).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 6 Transitional provision for under-rate workers' permits
+
+An under-rate worker's permit granted under the principal Act and in force immediately before the commencement of this Act continues in force and is to be treated as if it had been issued under section 8 of the principal Act as inserted by this Act.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Minimum Wage Act 1983. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Minimum Wage (New Entrants) Amendment Act 2007](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967906) (2007 No 37)
+
+[Minimum Wage Amendment Act 2007](../2007/12-minimum-wage-amendment-act-2007.md#DLM406421) (2007 No 12)
+
+[Minimum Wage Amendment Act 2003](../2003/24-minimum-wage-amendment-act-2003.md#DLM197065) (2003 No 24)
+
+Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-relations-act-2000.md#DLM61487)
+
+Industry Training Act 1992 (1992 No 55): section 19
+
+Minimum Wage Amendment Act 1991 (1991 No 27)
+
+Minimum Wage Amendment Act 1990 (1990 No 113)
+
+Minimum Wage Amendment Act 1987 (1987 No 83)
+
+[Minimum Wage Act Commencement Order 1985](../../../secondary-legislation/pco-drafted/1985/212-minimum-wage-act-commencement-order-1985.md#DLM102168) (SR 1985/212)
