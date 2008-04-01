@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 3 December 1985
 
@@ -133,7 +133,7 @@ but does not include—
 
 </details>
 
-**Company** means any body corporate, whether incorporated in New Zealand or elsewhere; but does not include a local authority or a public authority
+**Company** means any body corporate, whether incorporated in New Zealand or elsewhere, and any limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100); but does not include a local authority or a public authority
 
 **Consideration**, in relation to the supply of goods and services to any person, includes any payment made or any act or forbearance, whether or not voluntary, in respect of, in response to, or for the inducement of, the supply of any goods and services, whether by that person or by any other person; but does not include any payment made by any person as an unconditional gift to any non-profit body
 
@@ -235,15 +235,7 @@ but does not include—
 
 **Hire**, in relation to goods, includes a letting on any terms, including a lease
 
-**hire purchase agreement** has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (g) of the definition of that term in that section
-
-<details><summary>Amendment history</summary>
-
-- hire purchase agreement: this definition was inserted, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
-- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraph (g)” for the words “paragraph (b)(iii)”.
-
-</details>
+**hire purchase agreement** has the same meaning as in section YA 1 of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f) of the definition of that term in that section
 
 **hospital**—
 
@@ -259,7 +251,7 @@ but does not include—
 
 </details>
 
-**income year** means an income year as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
+**income year** means an income year as defined in section YA 1 of the Income Tax Act 2007
 
 **Input tax**
 
@@ -354,14 +346,7 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 </details>
 
-**New Zealand** means New Zealand as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- New Zealand: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- New Zealand: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**New Zealand** means New Zealand as defined in section YA 1 of the Income Tax Act 2007
 
 **Non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
@@ -424,7 +409,7 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **Person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
-**provisional tax** means provisional tax as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
+**provisional tax** means provisional tax as defined in section YA 1 of the Income Tax Act 2007
 
 **Public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
@@ -449,22 +434,12 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **Registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
 
-**Resident** means resident as determined in accordance with sections [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [OE 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Resident** means resident as determined in accordance with sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007
 
 Provided that, notwithstanding anything in those sections,—
 
 - (a) A person shall be deemed to be resident in New Zealand to the extent that that person carries on, in New Zealand, any taxable activity or any other activity, while having any fixed or permanent place in New Zealand relating to that taxable activity or other activity:
 - (b) a person who is an unincorporated body is deemed to be resident in New Zealand if the body has its centre of administrative management in New Zealand:
-
-<details><summary>Amendment history</summary>
-
-- Resident: the proviso was substituted, as from 3 December 1985, by section 2(6) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “sections OE 1 and OE 2(1) of the Income Tax Act 1994” for the words “section 241 of the Income Tax Act 1976”.
-- Resident: paragraph (b) of the proviso was substituted by section [82(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Resident: the proviso was amended, as from 21 December 2004, by section [144(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “those sections” for the words “that section”.
-- Resident: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
 
 **Residential establishment** means any commercial dwelling in which not less than 70 percent of the individuals to whom domestic goods and services are supplied reside, or are expected to reside, for a period of, or in excess of, 4 weeks; and also includes any hospital to the extent that it is used to provide domestic goods and services in a way similar to any such residential establishment:
 
@@ -526,14 +501,7 @@ Provided that, notwithstanding anything in those sections,—
 
 **Tax** means goods and services tax
 
-**Tax file number** has the meaning assigned to that term by section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Tax file number: this definition was inserted, as from 23 September 1997, by section [109](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412952) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Tax file number: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Tax file number** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007
 
 **Tax fraction** means the fraction calculated in accordance with the following formula
 
@@ -561,7 +529,7 @@ where—
 
 </details>
 
-**tax year** means a tax year as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
+**tax year** means a tax year as defined in section YA 1 of the Income Tax Act 2007
 
 **Taxable period**, in relation to a registered person, means a taxable period determined under [sections 15 to 15E](#DLM83096) of this Act
 
@@ -647,11 +615,31 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **balance date**: substituted, on 1 October 2007, by [section 283(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **company**: amended, on 1 April 2008, by [section 30](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185187) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- hire purchase agreement: this definition was inserted, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
+- Section 2(1) **hire purchase agreement**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraph (g)” for the words “paragraph (b)(iii)”.
 - Section 2(1) **income year**: inserted, on 1 October 2007, by [section 283(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **income year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **New Zealand**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- New Zealand: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- New Zealand: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
 - Section 2(1) **provisional tax**: inserted, on 1 October 2007, by [section 283(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **provisional tax**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **resident**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Resident: the proviso was substituted, as from 3 December 1985, by section 2(6) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “sections OE 1 and OE 2(1) of the Income Tax Act 1994” for the words “section 241 of the Income Tax Act 1976”.
+- Resident: paragraph (b) of the proviso was substituted by section [82(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
+- Resident: the proviso was amended, as from 21 December 2004, by section [144(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “those sections” for the words “that section”.
+- Resident: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 2(1) **return of income**: inserted, on 1 October 2007, by [section 283(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Tax file number: this definition was inserted, as from 23 September 1997, by section [109](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412952) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 2(1) **tax file number**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax file number: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 2(1) **tax invoice**: amended, on 19 December 2007, by [section 271(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 2(1) **tax year**: inserted, on 1 October 2007, by [section 283(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **taxable period**: amended, on 1 October 2007, by [section 283(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1) was amended by section [82(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 12” for the expression “sections 12 and 13”, with application as from 1 October 1996.
 
@@ -690,13 +678,13 @@ where—
   - (i) person B is associated with a third person (person C) under any one of paragraphs [(a) to (h)](#DLM81798); and
   - (ii) person C is associated with person A under any one of paragraphs [(a) to (h)](#DLM81798).
 
-(2) For the purpose of subsection [(1)(a)](#DLM81798), **group of persons** has the meaning set out in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(2) For the purpose of subsection [(1)(a)](#DLM81798), **group of persons** has the meaning set out in section YA 1 of the Income Tax Act 2007.
 
 (3) For the purpose of subsection [(1)(a)](#DLM81798) and [(1)(b)](#DLM81798)—
 
-- (a) **market value circumstance** has the meaning set out in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), as if the reference to this Act in paragraph (e) of the definition were to “the Goods and Services Tax Act 1985”:
-- (b) **market value interest** has the meaning set out in paragraph (a) of the definition of **market value interest** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-- (c) **voting interest** has the meaning set out in paragraph (a) of the definition of **voting interest** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (a) **market value circumstance** has the meaning set out in section YA 1 of the Income Tax Act 2007, as if the reference to this Act in paragraph (e) of the definition were to “the Goods and Services Tax Act 1985”:
+- (b) **market value interest** has the meaning set out in paragraph (a) of the definition of **market value interest** in section YA 1 of the Income Tax Act 2007:
+- (c) **voting interest** has the meaning set out in paragraph (a) of the definition of **voting interest** in section YA 1 of the Income Tax Act 2007.
 
 (4) For the purpose of subsection [(1)(a)](#DLM81798) and [(1)(b)](#DLM81798), if a person (person A) and another person (person B) are **associated persons** under any of subsection [(1)(c) to (1)(i)](#DLM81798), person A is treated as holding anything held by person B.
 
@@ -708,7 +696,7 @@ where—
 - (b) persons are connected by marriage, civil union or de facto relationship if one is in a marriage, civil union or de facto relationship with the other or with a person who is connected by blood relationship to the other:
 - (c) persons are connected by adoption if one has been adopted as the child of the other or as a child of a person who is within the first degree of relationship to the other.
 
-(7) For the purpose of subsection [(1)(g)](#DLM81798) and [(1)(h)](#DLM81798), **settlor** has the meaning set out in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(7) For the purpose of subsection [(1)(g)](#DLM81798) and [(1)(h)](#DLM81798), **settlor** has the meaning set out in section YA 1 of the Income Tax Act 2007.
 
 (8) Subsection [(1)(i)](#DLM81798) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection [(1)(c)](#DLM81798).
 
@@ -720,14 +708,19 @@ where—
 - Subsection (1)(c)(iv) was repealed, as from 18 December 2006, by section [211(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(cb) was inserted, as from 18 December 2006, by section [211(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(g) was substituted by section [61(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 10 October 2000.
+- Section 2A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004, as if the reference to 'this Act' in paragraph (e)” for the words “Income Tax Act 1994, as if the reference to 'this Act' in paragraph (a)(v)”.
+- Section 2A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2A(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (5) was repealed, as from 26 April 2005, by section [3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Subsection (6) was amended, as from 26 April 2005, by section [3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) Goods and Services Tax Amendment Act 2005 (2005 No 9) by substituting the words “For the purpose of subsection (1)(c)—” for the words “In subsection (5)—”.
 - Subsection (6)(b) was substituted, as from 26 April 2005, by section [3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Subsection (6)(b) was substituted, as from 1 April 2007, by section [3(2)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 2A(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (7) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -983,7 +976,7 @@ that payment shall be deemed to be consideration for a supply of goods and servi
   - (ii) Any payment in the nature of a grant or subsidy of a kind that is declared by the Governor-General by Order in Council to be a taxable grant or subsidy for the purposes of subsection [(6D)](#DLM81877) of this section, being a payment that, but for such declaration, would be excluded from this definition by virtue of paragraph [(b)(ii)](#DLM81877) of this subsection:
 - (b) Does not include—
   - (i) Any payment of a benefit paid under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
-  - (ii) Subject to paragraph [(a)(ii)](#DLM81877) of this subsection, any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in section OB 1 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) of the person; or
+  - (ii) Subject to paragraph [(a)(ii)](#DLM81877) of this subsection, any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007) of the person; or
   - (iii) Any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection [(6D)](#DLM81877) of this section.
 
 (7) For the purposes of this Act—
@@ -1128,6 +1121,7 @@ will, for the avoidance of doubt but subject to subsections [(17)](#DLM81877), [
 - Subsection (6CA) was inserted, as from 28 February 2002, by section [102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) Electoral Amendment Act 2002 (2002 No 1).
 - Subsections (6D) and (6E) were inserted, as from 1 October 1986, by section [2(1)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48). *See* section [2(3)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) of that Act as to nothing in that amendment applying to any payment made on behalf of the Crown or by any public authority to any person to the extent that any objection has, before 19 December 1990, been lodged in respect of that particular payment pursuant to Part [5](#DLM84371) of the principal Act by a person to whom or on whose behalf the payment was made.
 - Subsection (6E)(b)(i) was amended, as from 1 October 1998, by section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19) by omitting the words “Part 1 of”.
+- Section 5(6E)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (6E)(b)(ii) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
 - Subsection (6E)(b)(ii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004” for the words “paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994”.
 - Subsection (6E)(b)(ii) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
@@ -1436,7 +1430,7 @@ This Act shall bind the Crown.
 
 - (a) the supply is made by a person for no consideration or for a consideration that is less than the open market value of the supply; and
 - (b) the supply is an associated supply; and
-- (c) the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to the recipient, being a person employed under a contract of service by the supplier.
+- (c) the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the Income Tax Act 2007 to the recipient, being a person employed under a contract of service by the supplier.
 
 (3A) Subsection [(3)](#DLM82442) does not apply to a supply if—
 
@@ -1461,14 +1455,14 @@ This Act shall bind the Crown.
 
 (3C) Subsection [(3)](#DLM82442) does not apply to a supply of services that is treated by section [8(4B)](#DLM82299) as being made in New Zealand if—
 
-- (a) the amount of the consideration for the supply is a deduction under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the recipient of the supply; or
-- (b) the amount of the consideration for the supply would have been a deduction under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the recipient of the supply if the recipient had given any consideration for the supply.
+- (a) the amount of the consideration for the supply is a deduction under the Income Tax Act 2007 for the recipient of the supply; or
+- (b) the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the recipient of the supply if the recipient had given any consideration for the supply.
 
 (3D) Subsection [(3)](#DLM82442) does not apply to a supply of services that is treated by section [8(4B)](#DLM82299) as being made in New Zealand if—
 
 - (a) the recipient of the supply is a branch or division that is treated by section [56B](#DLM84891) as being a separate person; and
-- (b) the amount of the consideration for the supply would have been a deduction under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the branch or division if—
-  - (i) the branch or division were entitled to deductions under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+- (b) the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the branch or division if—
+  - (i) the branch or division were entitled to deductions under the Income Tax Act 2007:
   - (ii) the branch or division had given any consideration for the supply.
 
 (3E) The value of a supply of services that is treated by section [8(4B)](#DLM82299) as being made in New Zealand is the amount that, before the addition of the tax charged, is equal to the amount of the consideration for the supply.
@@ -1503,7 +1497,7 @@ Provided that to the extent that any supply is a supply of domestic goods and se
 
 (7) If goods and services are treated by section [21I(1)](#DLM83958) as being supplied by a person, the consideration in money for the supply is—
 
-- (a) an amount equal to the taxable value of the fringe benefit as determined by sections [CX 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [ND 1S to ND 1V](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), if paragraph [(b)](#DLM82442) does not apply; or
+- (a) an amount equal to the taxable value of the fringe benefit as determined by sections CX 20, and RD 54 to RD 57 of the Income Tax Act 2007, if paragraph [(b)](#DLM82442) does not apply; or
 - (b) nil, if the person would not have a deduction under section [20(3)](#DLM83479) relating to the supply of the fringe benefit if the consideration in money for the supply were given by paragraph [(a)](#DLM82442).
 
 Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to historical text.
@@ -1541,14 +1535,14 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 
 (15B) For the purposes of subsection [(15A)](#DLM82442), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in section [4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496).
 
-(15C) If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) as the supplier, or who is treated by section [56B](#DLM84891) as being a separate person from the supplier, and the supply is treated by sections [5B](#DLM82288) and [8(4B)](#DLM82299) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
+(15C) If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IA 6 of the Income Tax Act 2007 as the supplier, or who is treated by section [56B](#DLM84891) as being a separate person from the supplier, and the supply is treated by sections [5B](#DLM82288) and [8(4B)](#DLM82299) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
 
 - (a) the amount of the consideration for the supply that represents salary or wages paid to an employee of—
   - (i) the non-resident:
-  - (ii) a company that is in a wholly-owned group with the non-resident under section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+  - (ii) a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007; and
 - (b) the amount of the consideration for the supply that represents interest incurred by—
   - (i) the non-resident:
-  - (ii) a company that is in a wholly-owned group with the non-resident under section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+  - (ii) a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007.
 
 (16) *\[Repealed\]*
 
@@ -1572,6 +1566,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Subsection (3) was amended, as from 1 January 2005, by section [148(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the expression “subsections (3A), (3B), (3C), (3D)” for the expression “subsections (3A)”. *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
 - Subsection (3) (before paragraph (a)) was amended, as from 3 April 2006, by section [287(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the expression “(3AB),” after the expression “subsections (3A),” with application for supplies made as from 1 October 1986.
 - Subsection (3)(b) was substituted, as from 3 April 2006, by section [287(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “the FBT rules of the Income Tax Act 1994” for the words “Part 10B of the Income Tax Act 1976”.
 - Subsection (3)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3A) was inserted, as from 3 December 1985, by section 3(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -1581,7 +1576,12 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Subsection (3A) was substituted, as from 1 January 2005, by section [148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
 - Subsection (3AB) was inserted, as from 3 April 2006, by section [287(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for supplies made as from 1 October 1986.
 - Subsections (3B) to (3F) were inserted, as from 1 January 2005, by section [148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
-- Subsections (3C) and (3D) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
+- Subsection (3C) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
+- Section 10(3C)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3C)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (3D) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
+- Section 10(3D)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3D)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was substituted, as from 3 December 1985, by section 8(4) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (4) was amended by section [89(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 11(3)” for the words “the proviso to section 11(1) of this Act”, with application as from 10 October 2000.
 - Subsection (4) first proviso was amended, as from 1 April 1993, by section 4 Goods and Services Tax Amendment Act 1993 (1993 No 10) by omitting the words “the greater of the purchase price of those goods to that supplier and the”.
@@ -1598,6 +1598,8 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Subsection (7) was amended by section [89(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 21I(1)” for the words “section 21(3) of this Act”, with application as from 10 October 2000.
 - Subsection (7) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections CX 23, and ND 1S to ND 1V of the Income Tax Act 2004” for the words “section CI 4 of the Income Tax Act 1994”.
 - Subsection (7) was substituted, as from 18 December 2006, by section [213(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401652) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application for fringe benefits provided or granted on or after 18 December 2006.
+- Section 10(7)(a): amended, on 1 April 2008, by [section 272(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 10(7)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (7A) was inserted, by section [89(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - Subsection (8) was amended, as from 3 December 1985, by section 8(7)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “the consideration in money for” for the words “the value of”.
 - Subsection (8) was amended, as from 3 December 1985, by section 8(7)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “including any tax charged in respect of the supply of those goods and services to that supplier” for the words “excluding the tax charged”.
@@ -1631,7 +1633,10 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Subsection (15B) was inserted, as from 2 August 1990, by section 118(3) Casino Control Act 1990 (1990 No 62).
 - Subsection (15B) was substituted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
 - Subsection (15C) was inserted, as from 1 January 2005, by section [148(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
+- Section 10(15C): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (15C) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
+- Section 10(15C)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (16) was amended, as from 2 August 1990, by section 118(4) Casino Control Act 1990 (1990 No 62) by inserting the words “Subject to subsection (15A) of this section,”.
 - Subsection (16) was amended, as from 19 December 1989, by section 6(4) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by substituting the words “(not being … Act 1987)” for the words “(not being a stamp or special stamp as defined in section 67 of the Post Office Act 1959)”.
 - Subsection (16) was amended, as from 1 April 1998, by section [62(1)](../1998/2-postal-services-act-1998.md#DLM423785) Postal Services Act 1998 (1998 No 2) by substituting the words “(not being a postage stamp as defined in section 2(1) of the Postal Services Act 1998)” for the words “(not being a postage stamp as defined in section 2 of the Postal Services Act 1987)”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245759) [Postal Services Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245754) (SR 1998/49).
@@ -1871,7 +1876,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - (q) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section [20F](#DLM83894), to a registered person who makes supplies of goods and services such that taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph [(r)](#DLM83012) make up not less than 75% of the total value of the supplies in respect of—
   - (i) a 12-month period that includes the taxable period; or
   - (ii) a period acceptable to the Commissioner; or
-- (r) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section [20F](#DLM83894), to a person who is a member of a group of companies for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and—
+- (r) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section [20F](#DLM83894), to a person who is a member of a group of companies for the purposes of section IA 6 of the Income Tax Act 2007 and—
   - (i) the members of the group make supplies of goods and services to persons who are not members of the group in respect of—
     - (A) a 12-month period that includes the taxable period; or
     - (B) a period acceptable to the Commissioner; and
@@ -1911,6 +1916,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Subsection (1)(ma)(ii) was amended, as from 25 November 2003, by section [149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
 - Subsection (1)(p) was amended, as from 1 January 2005 by section [149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “New Zealand; or” for the words “New Zealand.” *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
 - Subsections (1)(q) and (r) were inserted, as from 1 January 2005 by section [149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
+- Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(r) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (1B) was inserted, as from 1 January 2005 by section [149(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
 - Subsection (1B) was substituted, as from 1 January 2005, by section [145(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -2198,7 +2204,7 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 
 (1) Unless section 15(3) or (4) applies, a person with a provisional tax liability must have a taxable period that is either a 2-month period or a 6-month period.
 
-(2) A person must have a taxable period that is aligned with the person's balance date under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) or [38](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994, reflecting the applicable payment dates in [schedule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), part A of the Income Tax Act 2004.
+(2) A person must have a taxable period that is aligned with the person's balance date under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) or [38](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994, reflecting the applicable payment dates in schedule 3, part A of the Income Tax Act 2007.
 
 (3) For the purposes of subsection (2), a person whose balance date changes during an income year must,
 
@@ -2221,6 +2227,7 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 15B: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15B(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2271,12 +2278,13 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 
 (3) Despite subsection (2), for a person to whom [section 15B](#DLM83418) applies, the Commissioner must adjust the effective date of the change in taxable period if, as a result of the change, the person's taxable period is not aligned with the person's balance date.
 
-(4) [Sections MB 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 override this section.
+(4) Section RC 27 of the Income Tax Act 2007 override this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 15D: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 15D(1)(a): amended, on 1 October 2007, by [section 215(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 15D(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2291,13 +2299,14 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 (3) Subsection (4) applies if 1 or more of the following events occurs in relation to a registered person:
 
 - (a) the natural person dies or is made bankrupt:
-- (b) the company goes into liquidation or receivership, or ceases to exist on amalgamation (as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)of the Income Tax Act 2004).
+- (b) the company goes into liquidation or receivership, or ceases to exist on amalgamation (as defined in section YA 1 of the Income Tax Act 2007).
 
 (4) Despite subsection (1), if an event referred to in subsection (3) occurs, the date of the event is treated as the end of the person's taxable period.
 
 <details><summary>Amendment history</summary>
 
 - Section 15E: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15E(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2586,7 +2595,7 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 
 (1) A registered person who makes a supply of goods and services for a consideration of more than $225,000 must account for tax payable on an invoice basis for that supply.
 
-(2) Subsection [(1)](#DLM83476) does not apply if the supply of goods and services is a **short term agreement for the sale and purchase of property or services**, as that term is defined in section OB 1 of the Income Tax Act 2004, except the reference to 93rd day is to be read as on or before the day that is 1 year.
+(2) Subsection [(1)](#DLM83476) does not apply if the supply of goods and services is a **short term agreement for the sale and purchase of property or services**, as that term is defined in section YA 1 of the Income Tax Act 2007, except the reference to 93rd day is to be read as on or before the day that is 1 year.
 
 (3) For the purpose of subsection [(1)](#DLM83476), the Commissioner may treat a registered person as having made a supply of goods and services for a consideration of more than $225,000 if—
 
@@ -2596,6 +2605,7 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 <details><summary>Amendment history</summary>
 
 - Section 19D was inserted by section [98(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71217) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
+- Section 19D(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004, except that the reference to “93rd day” is to be read as “on or before the day that is 1 year”” for the words “Income Tax Act 1994, except the reference to “93 days” is to be read as being to “1 year””.
 
 </details>
@@ -2777,15 +2787,7 @@ Provided that a registered person who is entitled to deduct an amount from the o
 
 </details>
 
-**Taxable income**, **tax year** and **taxpayer** have the same meanings as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- Taxable income income year and taxpayer: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-- Taxable income income year and taxpayer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Taxable income income year and taxpayer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-
-</details>
+**Taxable income**, **tax year** and **taxpayer** have the same meanings as in section YA 1 of the Income Tax Act 2007.
 
 (2) Subject to this section, any goods and services acquired by the registered person in connection with—
 
@@ -2811,6 +2813,10 @@ shall be deemed to be goods and services acquired by the registered person for t
 <details><summary>Amendment history</summary>
 
 - Section 20A was inserted, as from 24 March 1988, by section 11(1) Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Taxable income, income year and taxpayer: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 20A(1) **taxable income, tax year, and taxpayer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Taxable income, income year and taxpayer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Taxable income, income year and taxpayer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (2)(a) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “of the taxable” for the words “or determination of the assessable” with application as from 1 April 1997.
 - Subsection (2)(c) was amended, as from 1 October 1996, by section [3(1)(a)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting, after the word “objection”, the words “or challenge”. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
 - Subsection (2)(c) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “Tax Administration Act 1994” for the words “Income Tax Act 1976” with application as from 1 April 1997.
@@ -3190,7 +3196,7 @@ Despite section [21(1)](#DLM83898), a registered person is not treated as supply
 
 #### 21I Fringe benefits and entertainment expenses
 
-(1) If a registered person has or is deemed to have provided or granted a fringe benefit to another person under the FBT rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the providing or granting of the fringe benefit is treated as being a supply of goods and services made by the registered person in the course or furtherance of their taxable activity.
+(1) If a registered person has or is deemed to have provided or granted a fringe benefit to another person under the FBT rules of the Income Tax Act 2007, the providing or granting of the fringe benefit is treated as being a supply of goods and services made by the registered person in the course or furtherance of their taxable activity.
 
 (2) Subsection [(1)](#DLM83958) does not apply to the extent that—
 
@@ -3201,22 +3207,25 @@ Despite section [21(1)](#DLM83898), a registered person is not treated as supply
 
 (3) Despite sections [9](#DLM82419) and [21C](#DLM83934), the supply of goods and services is treated as taking place at the time the fringe benefit is or is deemed to be provided or granted.
 
-(4) If sections [DD 1 to DD 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) apply to limit the deduction under that Act for expenditure or loss (including depreciation loss) that a registered person is allowed in the course of or furtherance of a taxable activity with respect to entertainment, as described by section [DD 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act,—
+(4) If sections DD 1 to DD 3 of the Income Tax Act 2007 apply to limit the deduction under that Act for expenditure or loss (including depreciation loss) that a registered person is allowed in the course of or furtherance of a taxable activity with respect to entertainment, as described by section DD 2 of that Act,—
 
-- (a) the registered person is treated as having supplied entertainment for a consideration in money equal to the amount of the deduction prevented by sections [DD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [DD 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act; and
+- (a) the registered person is treated as having supplied entertainment for a consideration in money equal to the amount of the deduction prevented by sections DD 1 and DD 2 of that Act; and
 - (b) the time of the supply is treated as being the earlier of—
   - (i) the date on which the person furnishes a return of income under section [37](../1994/166-tax-administration-act-1994.md#DLM351161) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for the tax year for which the deduction is allowed; and
   - (ii) the date by which the person must furnish a return of income under section [37](../1994/166-tax-administration-act-1994.md#DLM351161) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for the tax year for which the deduction is allowed.
 
-(5) For the purpose of subsection [(4)](#DLM83958), expenditure does not include an entertainment allowance to an employee or a reimbursing payment that is exempt income under section [CW 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [CW 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(5) For the purpose of subsection [(4)](#DLM83958), expenditure does not include an entertainment allowance to an employee or a reimbursing payment that is exempt income under section CW 17 or CW 18 of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Sections 21A to 21I were inserted, by section [100(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71221) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to goods and services treated as being supplied as from 10 October 2000.
+- Section 21I(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2)(c) was amended, as from 1 July 2003, by section [158](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187121) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the expression “11AB” after the expression “11A,”.
 - Subsection (3) was substituted by section [68(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86471) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to fringe benefits provided or granted: (a) as from 1 January 2002, for an employer who pays fringe benefit tax on a quarterly basis; and (b) as from 1 April 2001, for an employer who pays fringe benefit tax on an annual basis; and (c) as from the 2000-01 income year, for an employer who pays fringe benefit tax on an income year basis.
 - Subsection (4) was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 21I(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 21I(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section CW 13 or CW 14 of the Income Tax Act 2004” for the words “section CB 12 of the Income Tax Act 1994”.
 
 </details>
@@ -3268,15 +3277,17 @@ Provided that this section shall not apply in relation to any goods and services
 
 #### 23A Payment of tax relating to fringe benefits
 
-(1) A registered person who provides or grants a fringe benefit to another person under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) must pay the tax on the taxable value of the fringe benefit in the person's fringe benefit tax return by the time specified in sections [ND 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [ND 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) as is appropriate.
+(1) A registered person who provides or grants a fringe benefit to another person under the Income Tax Act 2007 must pay the tax on the taxable value of the fringe benefit in the person's FBT return by the time specified in sections RA 15, and RD 59 to RD 62 of the Income Tax Act 2007 and [sections 46B to 46D](../1994/166-tax-administration-act-1994.md#DLM1258153) of the Tax Administration Act 1994 as is appropriate.
 
-(2) Payment of the tax on the taxable value of the fringe benefit is treated as a payment of fringe benefit tax for the purposes of filing the fringe benefit return and Parts [4A](../1994/166-tax-administration-act-1994.md#DLM353135), [6](../1994/166-tax-administration-act-1994.md#DLM354188), [7](../1994/166-tax-administration-act-1994.md#DLM354985), [9](../1994/166-tax-administration-act-1994.md#DLM356110), [10](../1994/166-tax-administration-act-1994.md#DLM356976) and [11](../1994/166-tax-administration-act-1994.md#DLM358317) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+(2) Payment of the tax on the taxable value of the fringe benefit is treated as a payment of FBT for the purposes of filing the fringe benefit return and Parts [4A](../1994/166-tax-administration-act-1994.md#DLM353135), [6](../1994/166-tax-administration-act-1994.md#DLM354188), [7](../1994/166-tax-administration-act-1994.md#DLM354985), [9](../1994/166-tax-administration-act-1994.md#DLM356110), [10](../1994/166-tax-administration-act-1994.md#DLM356976) and [11](../1994/166-tax-administration-act-1994.md#DLM358317) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
 <details><summary>Amendment history</summary>
 
 - Section 23A was inserted by section [69(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86472) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to fringe benefit tax returns due: (a) as from 31 May 2002, for an employer who pays fringe benefit tax on a quarterly or an annual basis; and (b) by the terminal tax date for the 2000-01 income year, for an employer who pays fringe benefit tax on an income year basis, and to subsequent fringe benefit tax returns required to be filed on an income year basis.
-- Subsection (2) was inserted by section [105(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149775) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section [105(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149775) of that Act as to its application.
 - Section 23A was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 23A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2) was inserted by section [105(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149775) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section [105(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149775) of that Act as to its application.
+- Section 23A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -4231,7 +4242,7 @@ the Commissioner may, in the Commissioner's discretion and to the extent that in
 
 #### 48A Relief from tax where new start grant made
 
-(1) In this section, **new start grant** has the meaning given to the term by section OB 1 of the Income Tax Act 1994.
+(1) In this section, **new start grant** has the meaning given to the term by section YA 1 of the Income Tax Act 2007.
 
 (2) Where, in respect of a taxable activity, a registered person—
 
@@ -4245,26 +4256,29 @@ the Commissioner may remit, in whole or in part, any amount of tax payable by th
 
 (3) Where, in relation to a taxable activity in respect of which a person has received a new start grant,—
 
-- (a) Any registered person is a person or entity associated with the person who received the new start grant within the meaning of section CX 41B(4) or EW 47B(4) of the Income Tax Act 2004; and
+- (a) Any registered person is a person or entity associated with the person who received the new start grant within the meaning of section CX 48(4) or EW 46(4) of the Income Tax Act 2007; and
 - (b) That registered person is liable for tax in respect of—
   - (i) The taxable activity, including its ending, whether premature or otherwise; or
   - (ii) Land on which the taxable activity was carried on (including its sale or other disposal); and
 - (c) That registered person has furnished all returns required under this Act,—
 
-the Commissioner may, having regard to the matters referred to in section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004, remit in whole or in part any amount of tax payable by that registered person that relates to that taxable activity on that land.
+the Commissioner may, having regard to the matters referred to in section CX 48(4) and or EW 46(4) and (5) of the Income Tax Act 2007, remit in whole or in part any amount of tax payable by that registered person that relates to that taxable activity on that land.
 
 <details><summary>Amendment history</summary>
 
 - Section 48A was inserted, as from 4 November 1988, by section 9(1) Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - The heading to section 48A was amended, as from 1 February 2004, by section [156(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words “in respect of drought relief” with application as from the 2003–04 income year.
-- Subsection (1) was amended, as from 4 November 1988, by section 13(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words “or, as the case may be, extreme rainfall relief”.
 - Subsection (1) was substituted, as from 1 February 2004, by section [156(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2003–04 income year.
+- Section 48A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (1) was amended, as from 4 November 1988, by section 13(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words “or, as the case may be, extreme rainfall relief”.
 - Subsection (2) was amended, as from 4 November 1988, by section 13(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by substituting the words “may remit, in whole or in part,” for the words “shall remit”.
 - Subsection (2)(c)(ii) was amended by section [108(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “, including its ending, whether premature or otherwise” for the words “(including its termination)”, with application as from 10 October 2000.
+- Section 48A(3): amended, on 1 April 2008, by [section 278(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172283) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section EZ 9(3) of the Income Tax Act 1994” for the words “section 64FB(3) of the Income Tax Act 1976”.
-- Subsection (3)(b)(i) was amended by section [108(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “, including its ending, whether premature or otherwise” for the words “(including its termination)”, with application as from 10 October 2000.
 - Subsection (3) was amended, as from 1 February 2004, by section [156(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “section EZ 9(3) and (4)” for the words “section EZ 9(3)” with application as from the 2003–04 income year.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004” for “section EZ 9(3) and (4) of the Income Tax Act 1994”.
+- Section 48A(3)(a): amended, on 1 April 2008, by [section 278(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172283) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (3)(b)(i) was amended by section [108(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “, including its ending, whether premature or otherwise” for the words “(including its termination)”, with application as from 10 October 2000.
 
 </details>
 
@@ -4458,7 +4472,7 @@ The obligations and liabilities under this Act of any person in respect of anyth
 
 (1) For the purposes of this Act, 2 or more companies (the **companies**) are eligible to be a group of companies at a time if,—
 
-- (a) at the time and under [section IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, the companies—
+- (a) at the time and under section IC 3 of the Income Tax Act 2007, the companies—
   - (i) are a group of companies:
   - (ii) are part of a group of companies:
   - (iii) would be a group of companies or part of a group of companies but for 1 or more of the companies being a portfolio tax rate entity; and
@@ -4526,6 +4540,8 @@ the Commissioner may deem those registered persons to be members of a group, and
 <details><summary>Amendment history</summary>
 
 - Section 55(1): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 279(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 55(1)(a): amended, on 1 April 2008, by [section 279(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 55(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) proviso was inserted from 3 December 1985 by section 29(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (1) was substituted, as from 1 April 1992, by section 65(1) Income Tax Amendment Act (No 2) 1992 (1992 No 14)). *See* section 65(2) of that Act as to the application of that section with respect to supplies made on or after the 1 April 1992 and, for this purpose only, section [25](#DLM83995) of this Act shall be deemed to apply also with effect from such date.
 - Subsection (1) was amended by section 10(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by omitting the words “and, are”, with application with respect to supplies made on or after 1 April 1992.
@@ -4768,13 +4784,14 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 
 #### 61 Liability for tax payable by company left with insufficient assets
 
-Section [HK 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), with any necessary modifications, applies for the purpose of this Act as if the terms **income tax** or **tax** read **goods and services tax**.
+Section HD 15 of the Income Tax Act 2007, with any necessary modifications, applies for the purpose of this Act as if the terms **income tax** or **tax** read **goods and services tax**.
 
 <details><summary>Amendment history</summary>
 
-- Section 61 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Section HK 11 of the Income Tax Act 1994” for the words “Section 276 of the Income Tax Act 1976”.
 - Section 61 was substituted, by section [114(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71252) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
+- Section 61: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 61 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 61 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Section HK 11 of the Income Tax Act 1994” for the words “Section 276 of the Income Tax Act 1976”.
 
 </details>
 
@@ -4782,7 +4799,7 @@ Section [HK 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 61A Company Amalgamations
 
-(1) For the purposes of this section, the terms **amalgamated company**, **amalgamating company**, and **amalgamation** have the same meanings as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(1) For the purposes of this section, the terms **amalgamated company**, **amalgamating company**, and **amalgamation** have the same meanings as in section YA 1 of the Income Tax Act 2007.
 
 (2) In any case where—
 
@@ -4832,6 +4849,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 - Section 61A was inserted, as from 1 July 1994, by section [8](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333520) Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Subsection (1) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 61A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2)(f) was amended by section [115(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71257) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 21 to 21H” for the expression “section 21 of this Act”, with application as from 10 October 2000
 - Subsection (4)(b) was amended by section [115(2](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71257) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 21I(3) or 21I(4)” for the expression “subsection (3B) or subsection (4) of section 21 of this Act”, with application as from 10 October 2000
@@ -5183,7 +5201,7 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 
 (4) Every person, whether registered or not, who is required to make a return pursuant to section [16(4)](#DLM83422) of this Act in respect of any period in which a new rate of tax comes into force shall (except where the new rate comes into force on the first day of that period) furnish a return in 2 parts in accordance with this section, as if the period for which the return is required to be made were a taxable period.
 
-(5) Any registered person who, pursuant to a determination to the Commissioner under section [15(7)](#DLM83096) of this Act, has a taxable period that ends within 7 days before or after the day immediately preceding the date on which a new rate of tax comes into force may, upon written notification to the Commissioner, disregard that determination in relation to the 2 taxable periods that, but for that determination, would have—
+(5) Any registered person who, pursuant to a determination to the Commissioner under [section 15E](#DLM83421) of this Act, has a taxable period that ends within 7 days before or after the day immediately preceding the date on which a new rate of tax comes into force may, upon written notification to the Commissioner, disregard that determination in relation to the 2 taxable periods that, but for that determination, would have—
 
 - (a) Ended with the day immediately preceding the date on which the new rate comes into force; or
 - (b) Commenced with the day on which the new tax rate comes into force;—
@@ -5199,6 +5217,7 @@ and where a person so notifies the Commissioner, that person shall accordingly f
 - In subsection (1) the words “(other than a … this section)” were inserted, as from 23 March 1989, by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
 - Subsection (4) was amended, as from 31 March 2007, by section [297(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting “section 16(4)” for “section 16(2)” with application for taxable periods ending as from 31 March 2007.
 - Subsection (5) was inserted, as from 23 March 1989, by section [21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78A(5): amended, on 1 April 2008, by [section 297(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -5748,6 +5767,17 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
 
+#### 297 Returns to be furnished in 2 parts for taxable period in which change in rate of tax occurs
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1)(a) applies for taxable periods ending on or after 31 March 2007.
+
+(3) Subsection (1)(b) applies for a registered person for
+
+- (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
+- (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
+
 **Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006**
 
 18 December 2006
@@ -5906,7 +5936,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 ### 1 General
 
-This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -5914,10 +5944,14 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Taxation (Limited Partnerships) Act 2008 (2008 No 2): [section 30](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185187)
+
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 271 to 279](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [sections 283(4)-(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [294–296](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741)
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [sections 283(4)-(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [294–297](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741)
