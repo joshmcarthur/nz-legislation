@@ -9,9 +9,9 @@ assent: "1996-09-02"
 
 # Investment Advisers (Disclosure) Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/104-investment-advisers-disclosure-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/104-investment-advisers-disclosure-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/104-investment-advisers-disclosure-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/104/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/104-investment-advisers-disclosure-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/104-investment-advisers-disclosure-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/104-investment-advisers-disclosure-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/104/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 2 September 1996
 
@@ -167,7 +167,7 @@ and **written** has a corresponding meaning.
 
 (3) For the purposes of this Act, unless the context otherwise requires, **associated persons** or **persons associated with each other** are—
 
-- (a) Persons who are **relatives** within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (a) Persons who are **relatives** within the meaning of the Income Tax Act 2007; or
 - (b) Persons who are partners to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies; or
 - (c) Bodies corporate that consist substantially of the same shareholders or are under the control of the same persons; or
 - (d) A body corporate and a person who has the power, directly or indirectly, to exercise, or control the exercise of, the right to vote attached to 25 percent or more of the voting securities of the body corporate; or
@@ -175,6 +175,7 @@ and **written** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -364,12 +365,14 @@ together with the costs (including reasonable costs incurred between solicitor a
 
 ### 1 General
 
-This is an eprint of the Investment Advisers (Disclosure) Act 1996. It incorporates all the amendments to the Investment Advisers (Disclosure) Act 1996 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Investment Advisers (Disclosure) Act 1996. It incorporates all the amendments to the Investment Advisers (Disclosure) Act 1996 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Securities Markets Amendment Act 2006 (2006 No 47): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
