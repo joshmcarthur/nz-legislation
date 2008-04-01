@@ -9,9 +9,15 @@ assent: "2000-10-14"
 
 # Legal Services Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 14 October 2000
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -2946,9 +2952,15 @@ In this schedule, unless the context otherwise requires,—
   - (vi) a special benefit fixed under section [61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
   - (vii) a disability allowance payable under section [69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
 - (d) excludes any payment payable under a welfare programme approved by the Minister under section [124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); but
-- (e) includes any tax credit or amount received under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976.
+- (e) includes any tax credit or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976.
 
 (2) Subclause [(1)](#DLM73115) is subject to clauses [4](#DLM73119) and [5](#DLM73120).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 <a id="DLM73117"></a>
 
@@ -3432,12 +3444,14 @@ s [9(5)](#DLM71940)
 
 ### 1 General
 
-This is an eprint of the Legal Services Act 2000. It incorporates all the amendments to the Legal Services Act 2000 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Legal Services Act 2000. It incorporates all the amendments to the Legal Services Act 2000 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Legal Services Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) (2007 No 68)
