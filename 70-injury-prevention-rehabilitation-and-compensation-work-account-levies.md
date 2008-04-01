@@ -2,6 +2,7 @@
 title: "Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007"
 work: "secondary-legislation/pco-drafted/2007/70"
 number: "SR 2007/70"
+made: "2007-03-19"
 gazetted: "2007-03-22"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2007-03-22"
 
 # Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/70/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/70/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007: revoked, on 1 April 2008, by [regulation 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/42-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) of the  Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2008 (SR 2008/42).
+
+</details>
 
 <a id="DLM429142"></a>
 
@@ -2612,3 +2625,51 @@ These regulations deal with the levies payable to fund the new Work Account for�
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 March 2007.
+
+**Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 25th day of February 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [sections 244](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103106), [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497), and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2008.
+
+#### 2 Commencement
+
+These regulations come into force on 1 April 2008.
+
+## Part 5 Miscellaneous
+
+#### 51 Revocations and savings
+
+(1) *Amendment incorporated in principal regulations*
+
+(2) Despite subclause (1), those regulations continue to apply with respect to the period commencing on 1 April 2007 and ending with 31 March 2008 as if they had not been revoked.
+
+Rebecca Kitteridge, <br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 28 February 2008.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2008 (SR 2008/42): [regulation 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/42-injury-prevention-rehabilitation-and-compensation-work-account-levies.md)
