@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 20 October 1978
 
@@ -59,20 +59,11 @@ An Act to establish a Securities Commission; and to consolidate and amend the la
 
 **Associated persons** or **persons associated with each other** are—
 
-- (a) Persons who are relatives within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (a) Persons who are relatives within the meaning of the Income Tax Act 2007; or
 - (b) Persons who are partners to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies; or
 - (c) Bodies corporate that consist substantially of the same members or shareholders or that are under the control of the same persons; or
 - (d) A body corporate and a person who has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25 percent or more of the voting securities of the body corporate; or
 - (e) A body corporate and a person who is a director of the body corporate:
-
-<details><summary>Amendment history</summary>
-
-- Associated persons: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OD 7 of the Income Tax Act 1994” for the words “section 8 of the Income Tax Act 1976”.
-- Associated persons: this definition was repealed, as from 1 October 1997, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
-- Associated persons or persons associated with each other: this definition was inserted, as from 1 October 1997, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
-- Associated persons: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
 
 **Authorised advertisement** has the meaning assigned to it by section [38](#DLM28390) or section [38AA](#DLM28396) of this Act
 
@@ -170,15 +161,7 @@ and, for the purposes of this definition, money owing to not more than 5 persons
 
 but does not include such a scheme or arrangement if the number of investors therein does not exceed 5, and neither a manager of the scheme nor any associated person is a manager of any other such scheme or arrangement
 
-**Convertible note** has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section FZ 2 of the Income Tax Act 1994” for the words “section 196 of the Income Tax Act 1976”.
-- Convertible note: this definition was amended, as from 15 April 2004, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the expression “section OB 1” for the expression “section FZ 2”.
-- Convertible note: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Convertible note** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
 **Co-operative company** means—
 
@@ -571,14 +554,7 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 </details>
 
-**Relative** has the same meaning as in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Relative: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
-- Relative: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Relative** has the same meaning as in the Income Tax Act 2007
 
 **Scheme** means,—
 
@@ -719,10 +695,22 @@ and **written** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Associated persons: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OD 7 of the Income Tax Act 1994” for the words “section 8 of the Income Tax Act 1976”.
+- Associated persons: this definition was repealed, as from 1 October 1997, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
+- Associated persons or persons associated with each other: this definition was inserted, as from 1 October 1997, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
+- Associated persons: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2(1) **associated persons** or **persons associated with each other** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **convertible note**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section FZ 2 of the Income Tax Act 1994” for the words “section 196 of the Income Tax Act 1976”.
+- Convertible note: this definition was amended, as from 15 April 2004, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the expression “section OB 1” for the expression “section FZ 2”.
+- Convertible note: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **portfolio investment interest**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **Registrar**: amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) of the Securities Amendment Act 2007 (2007 No 79).
 - Registrar: this definition was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **relative**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Relative: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
+- Relative: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2) was inserted, as from 16 December 1982, by section 2(12) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (2) was repealed by section [3(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 
@@ -942,7 +930,7 @@ shall not constitute an offer of securities to the public.
 - (e) Any interest or right to participate in the capital, assets, earnings, royalties, or other property of any company, partnership, or other person whose sole undertaking is the practice, conduct, or operation of any one or more of the professions, occupations, or businesses that may in law be practised, conducted, or operated only by persons having or possessing qualifications specified in Schedule [2](#DLM30446) to this Act; or
 - (f) A mortgage of land other than a contributory mortgage; or
 - (g) *\[Repealed\]*
-- (h) a share purchased or subscribed for by an employee of a company under a share purchase scheme as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (h) a share purchased or subscribed for by an employee of a company under a share purchase scheme as defined in section YA 1 of the Income Tax Act 2007; or
 - (i) An interest in the Government Superannuation Fund; or
 - (j) *\[Repealed\]*
 - (k) an interest in a retirement village that is an interest exempted from this Act by section [107(1)](../2003/112-retirement-villages-act-2003.md#DLM220978) of the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364).
@@ -1066,6 +1054,7 @@ and may in like manner vary or revoke any such exemption. Every such exemption s
 - Subsection (1)(a) was repealed, as from 21 December 1988, by section [43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) Securities Amendment Act 1988 (1988 No 234).
 - Subsection (1)(d) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (1)(g) was repealed, as from 1 September 1983, by section 5(1) Securities Amendment Act 1982 (1982 No 147).
+- Section 5(1)(h): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(h) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 166 of the Income Tax Act 1976”.
 - Subsection (1)(h) was amended, as from 15 April 2004, by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by omitting the words “a labour share or”.
 - Subsection (1)(h) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004” for the words “an employee share purchase scheme (as defined in section OB 1 of the Income Tax Act 1994)”.
@@ -6364,13 +6353,15 @@ This Act is the Securities Amendment Act 2006.
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Securities Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) (2007 No 79)
 
