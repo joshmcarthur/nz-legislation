@@ -9,9 +9,15 @@ assent: "2005-06-21"
 
 # Misuse of Drugs Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/81/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/81/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 21 June 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -528,7 +534,7 @@ In this Part, unless the context otherwise requires,—
 
 **enforcement officer** means an officer appointed under section [55](#DLM356843)
 
-manufacturer includes any company with which a manufacturer is associated within the meaning of section [OD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**manufacturer** includes any company with which a manufacturer is associated within the meaning of subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)
 
 **restricted substance** means a substance specified or described in Schedule [4](#DLM356877) that is not in a preparation, concentration, form, or use exempted from being a restricted substance by regulations made under this Part
 
@@ -555,6 +561,12 @@ manufacturer includes any company with which a manufacturer is associated within
   - (viii) tobacco product or herbal smoking product (as defined in section [2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190))
 
 **supply** means distribute or give, but does not include sell.
+
+<details><summary>Amendment history</summary>
+
+- Section 31 **manufacturer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 ### Functions of Expert Advisory Committee on Drugs under this Part
 
@@ -1387,14 +1399,24 @@ Insert in the second and third columns of Part [2](../1957/87-summary-proceeding
 
 s [31](#DLM356285), s [33(1)](#DLM356807)
 
-BZP (1-benzylpiperazine or A2 benzylpiperazine or N-benzylpiperazine) (1-Benzyl-1, 4-diazacyclohexane)
+<details><summary>Amendment history</summary>
 
-**Legislative history**
+- Schedule 4 BZP: repealed, on 1 April 2008, by [section 8](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152235) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
-8 September 2004 Introduction (Bill 186-1)
+</details>
 
-15 September 2004 First reading and referral to Health Committee
+**Notes**
 
-23 May 2005 Reported from Health Committee (Bill 186-2)
+### 1 General
 
-14 June 2005 Second reading, committee of the whole House, third reading
+This is an eprint of the Misuse of Drugs Amendment Act 2005. It incorporates all the amendments to the Misuse of Drugs Amendment Act 2005 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5): [section 8](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152235)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
