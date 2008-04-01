@@ -2,6 +2,7 @@
 title: "Court of Appeal (Civil) Rules 2005"
 work: "secondary-legislation/pco-drafted/2005/69"
 number: "SR 2005/69"
+made: "2005-03-21"
 gazetted: "2005-03-24"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice.
 
@@ -118,13 +125,22 @@ SR 1997/180 r 27; SR 2004/199 r [6](../2004/199-supreme-court-rules-2004.md#DLM2
 
 #### 7 Judge may exercise certain powers under rules
 
-(1) A Judge may exercise a power conferred on the Court by these rules to give directions or to decide a matter, except the determination of an application for leave to appeal or an appeal.
+(1) A Judge may exercise—
+
+- (a) a power conferred on the Court by these rules to give directions or to decide a matter, except the determination of an application for leave to appeal or an appeal:
+- (b) the power conferred on the Court by [rule 30(2)](../2004/199-supreme-court-rules-2004.md#DLM270867) of the Supreme Court Rules 2004.
 
 (2) A Judge may, on application, review any decision of the Registrar under these rules.
 
 (3) An application under subclause [(2)](#DLM319779) must be made within 10 working days after the Registrar's decision.
 
 SR 2004/199 r [7](../2004/199-supreme-court-rules-2004.md#DLM270840)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7(1): substituted, on 1 April 2008, by [rule 4](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157207) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
 
 <a id="DLM319780"></a>
 
@@ -427,7 +443,7 @@ SR 2004/199 r [22](../2004/199-supreme-court-rules-2004.md#DLM270856)
 
 (2) The applicant's written submissions under subclause [(1)](#DLM320305)
 
-- (a) must not exceed 10 pages; and
+- (a) be contained in a document of not more than 10 pages, using 1.5 line spacing; and
 - (b) must set out clearly and succinctly—
   - (i) a narrative of the facts of the case relevant to the appeal:
   - (ii) the points of law or fact involved:
@@ -441,12 +457,19 @@ SR 2004/199 r [22](../2004/199-supreme-court-rules-2004.md#DLM270856)
 
 (4) The written submissions referred to in subclause [(3)](#DLM320305)—
 
-- (a) must not exceed 10 pages; and
+- (a) be contained in a document of not more than 10 pages, using 1.5 line spacing; and
 - (b) must set out clearly and succinctly the reasons that support the arguments advanced in response.
 
 (5) This rule is subject to any contrary direction given by the Court in a particular case.
 
 SR 2004/199 r [20](../2004/199-supreme-court-rules-2004.md#DLM270854)
+
+<details><summary>Amendment history</summary>
+
+- Rule 23(2)(a): amended, on 1 April 2008, by [rule 5(1)](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157208) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+- Rule 23(4)(a): amended, on 1 April 2008, by [rule 5(2)](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157208) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
 
 <a id="DLM320306"></a>
 
@@ -587,7 +610,18 @@ This Part applies to—
 
 #### 30 Form of appeal
 
-A notice of appeal or cross-appeal must be in form [2](#DLM320357) of the Schedule or in a form to similar effect.
+(1) A notice of appeal or cross-appeal must be in form [2](#DLM320357) of the Schedule or in a form to similar effect.
+
+(2) If a notice of appeal or cross-appeal is defective, a Judge may require the party who has filed the notice to remedy the defect within a specified period of not less than 10 working days.
+
+(3) If the defect is not remedied within the specified period, the appeal is to be treated as having been abandoned.
+
+<details><summary>Amendment history</summary>
+
+- Rule 30(2): added, on 1 April 2008, by [rule 6](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157209) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+- Rule 30(3): added, on 1 April 2008, by [rule 6](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157209) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
 
 <a id="DLM320318"></a>
 
@@ -791,7 +825,7 @@ SR 2004/199 r [34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 (1) The appellant must—
 
 - (a) file in the Registry 4 copies of the case on appeal; and
-- (b) as soon as practicable after complying with paragraph [(a)](#DLM320329), serve a copy of the case on appeal on the other party.
+- (b) as soon as practicable after complying with paragraph (a), serve a copy of the case on appeal on the other party.
 
 (2) The case on appeal must be filed on the earlier of—
 
@@ -802,9 +836,9 @@ SR 2004/199 r [34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 
 (4) Each volume must—
 
-- (a) be bound by cloth binding or by a flexibinding or spiral binding process; and
+- (a) be bound by cloth binding or by a flexibinding or a spiral binding process; and
 - (b) be limited to a maximum of 250 pages; and
-- (c) have a title page as the cover showing
+- (c) have a title page as the cover showing—
   - (i) a heading; and
   - (ii) the names of the solicitors; and
   - (iii) the address for service of each party; and
@@ -812,45 +846,117 @@ SR 2004/199 r [34](../2004/199-supreme-court-rules-2004.md#DLM270872)
   - (i) appears immediately after the title page; and
   - (ii) consists of a complete list of all documents contained in the case on appeal.
 
-(5) If the appeal involves a question of fact, the evidence bearing on the question that was taken in the court or tribunal of first instance, or the court appealed from, must be shown by including in the case on appeal—
-
-- (a) copies of affidavits and other documents; and
-- (b) if oral evidence is involved, a copy of the notes of evidence or, if those are not available, any other material as the court or tribunal of first instance or the court appealed from or the Court of Appeal directs.
-
-(6) The list of documents described in subclause [(4)(d)(ii)](#DLM320329) must include references to each page—
-
-- (a) at which the evidence in chief, cross-examination, and re-examination of a witness commences; and
-- (b) at which any exhibit appears.
-
-(7) If there is more than 1 volume, there is to be a separate volume containing only—
+(5) If there is more than 1 volume, there is to be a separate volume containing only—
 
 - (a) the notice of appeal or the order or orders of the court giving leave:
 - (b) the notice of cross-appeal (if any):
 - (c) the pleadings:
 - (d) all relevant decisions that have been made in the proceeding:
-- (e) any separate reasons for the decisions described in paragraph [(d)](#DLM320329):
+- (e) any separate reasons for the decisions described in paragraph (d):
 - (f) all relevant orders made in the proceeding.
 
-(8) So far as possible and subject to subclause [(7)](#DLM320329), all documents must be arranged in chronological order.
+<details><summary>Amendment history</summary>
 
-(9) If a case on appeal was prepared for the hearing of an application for leave, that case may be reused for the hearing of the appeal—
+- Rule 40: substituted, on 1 April 2008, by [rule 7](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157210) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
+
+<a id="DLM1231846"></a>
+
+#### 40A Reuse of case on appeal used for leave application
+
+(1) If a case on appeal was prepared for the hearing of an application for leave, that case may be reused for the hearing of the appeal—
 
 - (a) if the Registrar so approves; and
-- (b) subject to any directions and conditions that the Registrar or a Judge may impose.
+- (b) subject to any directions that the Registrar or a Judge may impose.
 
-(10) If subclause [(9)(a)](#DLM320329) applies, a supplementary case on appeal may be prepared containing additional documents relevant to the appeal but which were not relevant to the application for leave.
+(2) If subclause (1)(a) applies, a supplementary case on appeal may be prepared containing additional documents relevant to the appeal but which were not relevant to the application for leave.
 
-SR 2004/199 r [35](../2004/199-supreme-court-rules-2004.md#DLM270873)
+<details><summary>Amendment history</summary>
+
+- Rule 40A: inserted, on 1 April 2008, by [rule 7](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157210) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
+
+<a id="DLM1231847"></a>
+
+#### 40B Evidence included in case on appeal
+
+(1) If the appeal involves a question of fact, the evidence on the question that was taken in the court appealed from must be included in the case on appeal by showing—
+
+- (a) in a volume the evidence given by witnesses (in this rule and in [rules 40C](#DLM1231850) and [40D](#DLM1231851) called the **evidence volume**); and
+- (b) in another volume any related exhibits (in this rule and in [rules 40C](#DLM1231850) and [40D](#DLM1231851) called the **exhibits volume**).
+
+(2) Only evidence that is relevant to an issue in the appeal may be shown in the evidence volume or the exhibits volume.
+
+(3) The fact that a witness’s evidence or an exhibit has been omitted from the evidence volume or the exhibits volume does not prevent a party from referring to that evidence or exhibit at the hearing of the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Rule 40B: inserted, on 1 April 2008, by [rule 7](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157210) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
+
+<a id="DLM1231850"></a>
+
+#### 40C Evidence volume
+
+(1) The evidence volume must set out the evidence of witnesses in the order in which the evidence was given and must, for each witness, set it out in the following order:
+
+- (a) copies of whichever of the following are applicable:
+  - (i) affidavits:
+  - (ii) written statements:
+  - (iii) transcripts of oral evidence in chief:
+- (b) transcripts of supplementary evidence in chief (if any):
+- (c) transcripts of cross-examination (if any):
+- (d) transcripts of re-examination (if any).
+
+(2) A copy of an affidavit that is included under subclause (1)(a)(i) must be stripped of any exhibits.
+
+(3) If, in an affidavit or in a written statement included under subclause (1)(a), a witness has produced or referred to an exhibit, the affidavit or statement must be marked, in the margin next to the relevant passage, with a cross-reference to the page in the exhibits volume where that exhibit is shown.
+
+(4) The index to the evidence volume must refer, by page number, to the commencement of the evidence in chief, cross-examination, and re-examination of each witness.
+
+<details><summary>Amendment history</summary>
+
+- Rule 40C: inserted, on 1 April 2008, by [rule 7](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157210) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
+
+<a id="DLM1231851"></a>
+
+#### 40D Exhibits volume
+
+(1) The exhibits volume must set out the exhibits in the following order:
+
+- (a) if there was a common bundle of documents, the exhibits included in that bundle, in the order in which they were included in that bundle:
+- (b) other exhibits, in chronological order, or any other order that is logical for the appeal.
+
+(2) The index to the exhibits volume must show the following details for each exhibit:
+
+- (a) the date of the exhibit:
+- (b) a brief description of the exhibit:
+- (c) the witness who produced the exhibit, unless the exhibit was in the common bundle of documents:
+- (d) a cross-reference, by page number, to the evidence volume where—
+  - (i) the production of the exhibit is recorded; or
+  - (ii) if the exhibit was included in the bundle of documents, the first reference to the exhibit is recorded:
+- (e) the number of the page in the exhibits volume where the exhibit commences.
+
+<details><summary>Amendment history</summary>
+
+- Rule 40D: inserted, on 1 April 2008, by [rule 7](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157210) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
 
 <a id="DLM320330"></a>
 
 #### 41 Written submissions on appeals
 
-(1) Each party to an appeal must file in the Registry 4 copies of the party's written submissions, which must be contained in a document of not more than 30 pages that sets out—
+(1) Each party to an appeal must file in the Registry 4 copies of the party's written submissions, which must be contained in a document of not more than 30 pages, using 1.5 line spacing, that sets out—
 
 - (a) at the beginning of the document, a summary of the argument; and
 - (b) a narrative of facts relevant to the issues on appeal; and
-- (c) the party's submissions; and
+- (c) the party’s submissions, including submissions as to costs; and
 - (d) at the end of the document, a list of authorities to be cited by the party.
 
 (2) The appellant's written submissions must, whenever appropriate, be accompanied by a chronology; but if counsel are unable to agree on the chronology, the respondent must include, with the respondent's written submissions, a memorandum detailing areas of disagreement.
@@ -867,6 +973,13 @@ SR 2004/199 r [35](../2004/199-supreme-court-rules-2004.md#DLM270873)
 (6) This rule is subject to any contrary direction given by the Court in a particular case.
 
 SR 2004/199 r [36](../2004/199-supreme-court-rules-2004.md#DLM270874)
+
+<details><summary>Amendment history</summary>
+
+- Rule 41(1): amended, on 1 April 2008, by [rule 8(1)](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157218) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+- Rule 41(1)(c): substituted, on 1 April 2008, by [rule 8(2)](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157218) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
 
 <a id="DLM320331"></a>
 
@@ -895,6 +1008,24 @@ SR 2004/199 r [36](../2004/199-supreme-court-rules-2004.md#DLM270874)
 - (b) by sending it by mail to the postal address supplied by the other party for the purposes of the appeal.
 
 SR 2004/199 r [37](../2004/199-supreme-court-rules-2004.md#DLM270875)
+
+<a id="DLM1231862"></a>
+
+#### 42A Issues
+
+(1) The parties to an appeal must attempt to agree on a list of issues to be determined on the appeal.
+
+(2) If the parties reach agreement, the appellant must, not later than 5 working days before the date allocated for the hearing of the appeal, file and serve on the other party the agreed list of the issues.
+
+(3) If the parties cannot reach agreement, each party must, not later than 5 working days before the date allocated for the hearing of the appeal, file and serve on the other party a list of the issues as the filing party perceives them to be.
+
+(4) This rule is subject to any contrary direction given by the Court in a particular case.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42A: inserted, on 1 April 2008, by [rule 9](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157219) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
+
+</details>
 
 ### Termination before hearing
 
@@ -1257,3 +1388,17 @@ Revocation and transitional provision:
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 March 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Court of Appeal (Civil) Rules 2005. It incorporates all the amendments to the Court of Appeal (Civil) Rules 2005 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Court of Appeal (Civil) Amendment Rules 2008](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157200) (SR 2008/17)
