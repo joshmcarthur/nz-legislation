@@ -9,9 +9,15 @@ assent: "1993-05-10"
 
 # Health Sector (Transfers) Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 10 May 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health.
 
@@ -400,22 +406,25 @@ for such consideration (if any), and on such terms and conditions (if any), as t
 
 (3) A transfer of assets or liabilities from a transferor to a transferee pursuant to an agreement entered into under section [4](#DLM294993) of this Act, or a proposal approved under section [5](#DLM294994) of this Act, shall be deemed not to be a supply of goods or services for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
-(4) Nothing in sections [CB 5 to CB 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [EE 37 to EE 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) shall apply in respect of any asset transferred by a transferor to a transferee under an agreement entered into under section [4](#DLM294993) of this Act, or a proposal approved under section [5](#DLM294994) of this Act.
+(4) Nothing in sections CB 6 to CB 23 or EE 44 to EE 52 of the Income Tax Act 2007 shall apply in respect of any asset transferred by a transferor to a transferee under an agreement entered into under section [4](#DLM294993) of this Act, or a proposal approved under section [5](#DLM294994) of this Act.
 
-(5) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), assets and liabilities acquired by a transferee from a transferor under an agreement entered into under section [4](#DLM294993) of this Act, or a proposal approved under section [5](#DLM294994) of this Act, shall be deemed to have been acquired—
+(5) For the purposes of the Income Tax Act 2007, assets and liabilities acquired by a transferee from a transferor under an agreement entered into under section [4](#DLM294993) of this Act, or a proposal approved under section [5](#DLM294994) of this Act, shall be deemed to have been acquired—
 
 - (a) On the date on which such assets or liabilities are transferred to the transferee under the agreement or the proposal; and
 - (b) For a consideration equal, in the case of transfer by an agreement under section [4](#DLM294993) of this Act, to the consideration specified in the agreement, and in the case of transfer by a proposal approved under section [5](#DLM294994) of this Act for a consideration equal to the value attributed to such asset or liability in the proposal.
 
-(6) Nothing in sections [EE 34 to EE 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) shall apply in respect of any asset acquired by a transferee from a transferor under an agreement entered into under section [4](#DLM294993) of this Act, or a proposal approved under section [5](#DLM294994) of this Act.
+(6) Nothing in sections EE 41 to EE 43 of the Income Tax Act 2007 shall apply in respect of any asset acquired by a transferee from a transferor under an agreement entered into under section [4](#DLM294993) of this Act, or a proposal approved under section [5](#DLM294994) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was repealed, as from 20 May 1999, by section [7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 8(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section CD 1 or section EG 19 of the Income Tax Act 1994” for the words “section 67 or section 117 of the Income Tax Act 1976”.
 - Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections CB 5 to CB 21 or EE 37 to EE 44 of the Income Tax Act 2004” for the words “section CD 1 or section EG 19 of the Income Tax Act 1994”.
+- Section 8(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (5) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 8(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (6) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section EG 17 of the Income Tax Act 1994” for the words “section 111 of the Income Tax Act 1976”.
 - Subsection (6) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections EE 34 to EE 36 of the Income Tax Act 2004” for the words “section EG 17 of the Income Tax Act 1994”.
 
@@ -1524,3 +1533,17 @@ Section [24(3)](#DLM295159)
 | The Drug Tariff 1990, Amendment No 12 | 1992/329 |
 | The Social Security (Dental Benefits) Regulations 1983, Amendment No 10 | 1992/357 |
 | The Drug Tariff 1990, Amendment No 13 | 1992/369 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Health Sector (Transfers) Act 1993. It incorporates all the amendments to the Health Sector (Transfers) Act 1993 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
