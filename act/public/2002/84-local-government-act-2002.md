@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2007-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 24 December 2002
 
@@ -6061,7 +6061,7 @@ ss [5(1)](#DLM170881), [24(2)](#DLM171833), [25(3)-(4)](#DLM171834), [26(3)](#DL
 
 <a id="DLM174271"></a>
 
-### 1 Reorganisation proposals
+### Part 1 Reorganisation proposals
 
 <a id="DLM174272"></a>
 
@@ -7038,7 +7038,7 @@ The Governor-General may, by Order in Council, make regulations under section [2
 
 <a id="DLM175153"></a>
 
-### 2 Content of reorganisation schemes
+### Part 2 Content of reorganisation schemes
 
 <a id="DLM175154"></a>
 
@@ -7071,7 +7071,7 @@ The Governor-General may, by Order in Council, make regulations under section [2
 
 <a id="DLM175156"></a>
 
-### 3 Implementation of reorganisation schemes
+### Part 3 Implementation of reorganisation schemes
 
 <a id="DLM175157"></a>
 
@@ -7154,7 +7154,7 @@ Nothing effected or authorised by an Order in Council giving effect to a reorgan
 
 <a id="DLM175166"></a>
 
-### 4 Provisions for giving effect to reorganisation schemes
+### Part 4 Provisions for giving effect to reorganisation schemes
 
 <a id="DLM175167"></a>
 
@@ -7251,12 +7251,13 @@ The following provisions apply to each reorganisation scheme unless amended or d
 
 (5) An order of the Commission under subclause [(2)](#DLM175174) may be enforced as if it were an agreement between the local authorities concerned.
 
-(6) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), and the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), a local authority constituted under a reorganisation scheme is deemed to be the same local authority as each of the local authorities whose district, region, or functions are wholly transferred to that local authority.
+(6) For the purposes of the Income Tax Act 2007, the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), and the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), a local authority constituted under a reorganisation scheme is deemed to be the same local authority as each of the local authorities whose district, region, or functions are wholly transferred to that local authority.
 
 [1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [37E](../1974/66-local-government-act-1974.md#DLM416424), cls [27-31](../1974/66-local-government-act-1974.md#DLM425514) of Part 3 of Schedule 3B, [1989 No 1](../1989/1-local-government-amendment-act-1989.md#DLM142034) s [29A](../1989/1-local-government-amendment-act-1989.md#DLM142099)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 69(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (6) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -9057,13 +9058,13 @@ A transfer of liabilities in relation to an undertaking from a local authority t
 
 <a id="DLM176041"></a>
 
-#### 6 Application of [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
+#### 6 Application of Income Tax Act 2007 and [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
-(1) Nothing in sections [CB 5 to CB 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies to any land or asset disposed of by the local authority to a council-controlled organisation under this Act.
+(1) Nothing in sections CB 6 to CB 23 of the Income Tax Act 2007 applies to any land or asset disposed of by the local authority to a council-controlled organisation under this Act.
 
-(2) For the purposes of sections [CB 5 to CB 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), if any land or asset is acquired by a council-controlled organisation from a local authority, that land or asset is deemed to have been acquired by the council-controlled organisation on the date on which it was acquired by that local authority.
+(2) For the purposes of sections CB 6 to CB 23 of the Income Tax Act 2007, if any land or asset is acquired by a council-controlled organisation from a local authority, that land or asset is deemed to have been acquired by the council-controlled organisation on the date on which it was acquired by that local authority.
 
-(3) Nothing in sections [EE 34(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [EZ 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies to any property acquired by a council-controlled organisation from a local authority under this schedule.
+(3) Nothing in sections EE 41(1) to (3) and EZ 12 of the Income Tax Act 2007 applies to any property acquired by a council-controlled organisation from a local authority under this schedule.
 
 (4) For the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), a transfer of an undertaking from a local authority to a council-controlled organisation under this schedule is deemed to be a transfer of a part of a taxable activity as a going concern that is capable of separate operation.
 
@@ -9071,9 +9072,13 @@ A transfer of liabilities in relation to an undertaking from a local authority t
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 clause 6 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - The heading to clause 6 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Schedule 9 clause 6(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections CB 5 to CB 21 of the Income Tax Act 2004” for the words “section CD 1 of the Income Tax Act 1994”.
+- Schedule 9 clause 6(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections CB 5 to CB 21 of the Income Tax Act 2004” for the words “section CD 1 of the Income Tax Act 1994” wherever they appear.
+- Schedule 9 clause 6(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections EE 34(1) to (3) and EZ 11 of the Income Tax Act 2004” for the words “sections EG 17(1) and EZ 11 of the Income Tax Act 1994”.
 
 </details>
@@ -16735,13 +16740,15 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 14 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Local Government Act 2002 Amendment Act 2007](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968402) (2007 No 69)
 
