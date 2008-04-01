@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 10 October 1975
 
@@ -2258,7 +2258,11 @@ Section [2(1)](#DLM436106)
 
 <a id="DLM436724"></a>
 
-### 1
+### Part 1
+
+<a id="DLM1269145"></a>
+
+#### 1
 
 - CANNABIS FRUIT.
 - CANNABIS PLANT (whether fresh, dried, or otherwise)—That is, any part of any plant of the genus *Cannabis* except a part from which all the resin has been extracted.
@@ -2273,9 +2277,81 @@ Section [2(1)](#DLM436106)
 
 </details>
 
+<a id="DLM1269110"></a>
+
+#### 2
+
+The following substances:
+
+**BZP** (1-benzylpiperazine or A2 benzylpiperazine or N-benzylpiperazine (1-benzyl-1,4-diazacyclohexane))
+
+**TFMPP** (1-(3-trifluoromethylphenyl)piperazine or N-(3-trifluoromethylphenyl)piperazine)
+
+**pFPP** (1-(4-fluorophenyl)piperazine)
+
+**MeOPP** (1-(4-methoxyphenyl)piperazine)
+
+**mCPP** (1-(meta-chlorophenyl)piperazine) or 1-(3-chlorophenyl)piperazine)
+
+**MBZP** (1-methyl-4-benzylpiperazine).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 clause 2: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+</details>
+
+<a id="DLM1269123"></a>
+
+#### 3
+
+The isomers of the substances mentioned in [clause 2](#DLM1269110) whenever the existence of such isomers is possible within the specific chemical designation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 clause 3: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+</details>
+
+<a id="DLM1269124"></a>
+
+#### 4
+
+The esters and ethers of the substances mentioned in [clause 2](#DLM1269110) and the esters and the ethers of the isomers mentioned in [clause 3](#DLM1269123) whenever the existence of such esters or ethers is possible.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 clause 4: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+</details>
+
+<a id="DLM1269125"></a>
+
+#### 5
+
+The salts of the substances mentioned in [clause 2](#DLM1269110) and the salts of the isomers, esters, and ethers mentioned in [clause 3](#DLM1269123) or [4](#DLM1269124).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 clause 5: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+</details>
+
+<a id="DLM1269126"></a>
+
+#### 6
+
+Substances containing any proportion of a substance mentioned in [clause 2](#DLM1269110), [3](#DLM1269123), [4](#DLM1269124), or [5](#DLM1269125).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 clause 6: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+</details>
+
 <a id="DLM436727"></a>
 
-### 2
+### Part 2
 
 - CODEINE (3-methylmorphine); its isomers, esters, and ethers, if any; its salts, and the salts of its isomers, esters, or ethers, if any; and any substance, preparation or mixture containing any proportion of the said substance or of any such isomer, ester, ether, or salt, other than a preparation or mixture named or described in Part [6](#DLM436765) of this Schedule.
 - DIHYDROCODEINE; its isomers, esters, and ethers, if any; its salts, and the salts of its isomers, esters, or ethers, if any; and any substance, preparation, or mixture containing any proportion of the said substance or of any such isomer, ester, ether, or salt, other than a preparation or mixture named or described in Part [6](#DLM436765) of this Schedule.
@@ -2291,7 +2367,7 @@ Section [2(1)](#DLM436106)
 
 <a id="DLM436731"></a>
 
-### 3
+### Part 3
 
 <a id="DLM436732"></a>
 
@@ -2355,7 +2431,7 @@ Preparations of pseudoephedrine, its salts, isomers, esters, and ethers (if any)
 
 <a id="DLM436740"></a>
 
-### 4
+### Part 4
 
 <a id="DLM436741"></a>
 
@@ -2415,7 +2491,7 @@ Substances containing any proportion of a substance mentioned in clause [1](#DLM
 
 <a id="DLM436749"></a>
 
-### 5
+### Part 5
 
 <a id="DLM436750"></a>
 
@@ -2541,7 +2617,7 @@ Substances containing any proportion of a substance mentioned in clause [1](#DLM
 
 <a id="DLM436765"></a>
 
-### 6
+### Part 6
 
 The following substances, namely:
 
@@ -2566,7 +2642,7 @@ The following substances, namely:
 
 <a id="DLM436767"></a>
 
-### 7
+### Part 7
 
 <details><summary>Amendment history</summary>
 
@@ -2732,19 +2808,88 @@ ss [2(1A)](#DLM436106), [6(1)(f)](#DLM436222)
 <details><summary>Amendment history</summary>
 
 - Schedule 5 was inserted, as from 22 June 2005, by section [22](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356262) Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Schedule 5 was amended, as from 9 September 2005, by clause [4](../../../secondary-legislation/pco-drafted/2005/174-misuse-of-drugs-presumption-of-supplyamphetamine-order-2005.md#DLM335109) Misuse of Drugs (Presumption of Supply-Amphetamine) Order 2005 SR 2005/174) by inserting the item “Amphetamine”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/230-misuse-of-drugs-presumption-of-supply-amphetamine-order-commencement-order-2005.md#DLM344109) [Misuse of Drugs (Presumption of Supply-Amphetamine) Order Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/230-misuse-of-drugs-presumption-of-supply-amphetamine-order-commencement-order-2005.md#DLM344104) (SR 2005/230).
 
 </details>
 
-![Image](116-misuse-of-drugs-act-1975/act_nzl_pub.1975_116_end_sch.5_gph.216_v2.jpg)
+<a id="DLM1269151"></a>
 
-![Image](116-misuse-of-drugs-act-1975/act_nzl_pub.1975_116_end_sch.5_gph.217_v1.jpg)
+#### 1
+
+The controlled drugs listed in the first column are presumed to be for supply at and over the amount, level, or quantity listed in the second column.
+
+|  |  |
+| --- | --- |
+| Amphetamine | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| Morphine | 5 grams, whether or not contained in a substance, preparation, or mixture |
+| Cocaine | half a gram, whether or not contained in a substance, preparation, or mixture |
+| Heroin | half a gram, whether or not contained in a substance, preparation, or mixture |
+| Lysergide | 2 and a half milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| DOB (2-amino-l-(4-bromo-2.5-dimethoxyphenyl) propane) (also known as bromo-DMA) | 100 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| MDMA (2-methylamino-1-(3,4-methylenedioxyphenyl) propane) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| N-ETHYL MDA (2-ethylamino-l-(3,4-methylenedioxyphenyl) propane) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| MDA (2-amino-l-(3,4-methylenedioxyphenyl) propane) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| Tetrahydrocannabinol (as described in Schedule 2) | 250 milligrams, whether or not contained in a substance, preparation, or mixture |
+| Any cannabis preparation (as described in Schedule 2) | 5 grams or 100 cigarettes containing the drug |
+| Cannabis plant (as described in Schedule 3) | 28 grams or 100 cigarettes containing the drug |
+| BZP (1-benzylpiperazine or A2 benzylpiperazine or N-benzylpiperazine (1-benzyl-1,4-diazacyclohexane)) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| TFMPP (1-(3-trifluoromethylphenyl)piperazine or N-(3-trifluoromethylphenyl)piperazine) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| pFPP (1-(4-fluorophenyl)piperazine) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| MeOPP (1-(4-methoxyphenyl)piperazine) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| mCPP (1-(meta-chlorophenyl)piperazine) or 1-(3-chlorophenyl)piperazine) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| MBZP (1-methyl-4-benzylpiperazine) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| Methamphetamine | 5 grams, whether or not contained in a substance, preparation, or mixture |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1: amended, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 5 clause 1 was amended, as from 9 September 2005, by clause [4](../../../secondary-legislation/pco-drafted/2005/174-misuse-of-drugs-presumption-of-supplyamphetamine-order-2005.md#DLM335109) Misuse of Drugs (Presumption of Supply-Amphetamine) Order 2005 SR 2005/174) by inserting the item “Amphetamine”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/230-misuse-of-drugs-presumption-of-supply-amphetamine-order-commencement-order-2005.md#DLM344109) [Misuse of Drugs (Presumption of Supply-Amphetamine) Order Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/230-misuse-of-drugs-presumption-of-supply-amphetamine-order-commencement-order-2005.md#DLM344104) (SR 2005/230).
+
+</details>
+
+<a id="DLM1269153"></a>
+
+#### 2
+
+Any controlled drug not specified in clause 1 is presumed to be for supply at and over the level of 56 grams.
+
+**Misuse of Drugs (Classification of BZP) Amendment Act 2008**
+
+14 March 2008
+
+see section 2
+
+#### 1 Title
+
+This Act is the Misuse of Drugs (Classification of BZP) Amendment Act 2008.
+
+#### 2 Commencement
+
+This Act comes into force on 1 April 2008.
+
+## Part 1 Amendments to principal Act and amnesty provision
+
+### Amnesty provision
+
+#### 6 Amnesty in relation to use and possession for personal use of BZP
+
+(1) Despite [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of this Act and [section 7](#DLM436239) of the principal Act, it is not an offence for a person, in relation to any of the controlled drugs added by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of this Act to Part 1 of [Schedule 3](#DLM436723) of the principal Act, to do either or both of the following before 1 October 2008:
+
+- (a) to possess for his or her own use an amount of that controlled drug that is less than the amount, level, or quantity at and over which that controlled drug is presumed to be for supply, as specified in [Schedule 5](#DLM436784) of the principal Act (as amended by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of this Act):
+- (b) to use that controlled drug.
+
+(2) This section is subject to [section 6](#DLM436222) of the principal Act and to [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of this Act.
+
+(3) This section expires at the close of 30 September 2008.
+
+2008-10-01
+
+[Skeletons](#DLM436100) Misuse of Drugs Act 1975
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Misuse of Drugs Act 1975. It incorporates all the amendments to the Misuse of Drugs Act 1975 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Misuse of Drugs Act 1975. It incorporates all the amendments to the Misuse of Drugs Act 1975 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2753,3 +2898,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Misuse of Drugs Amendment Act 2008](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209300) (2008 No 13)
+
+[Misuse of Drugs (Classification of BZP) Amendment Act 2008](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152215) (2008 No 5)
