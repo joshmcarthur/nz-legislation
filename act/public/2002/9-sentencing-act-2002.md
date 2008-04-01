@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 5 May 2002
 
@@ -4398,14 +4398,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (b) a leasing agreement:
 - (c) any other agreement entered into between the offender and another party under which the other party obtains or retains any interest in the motor vehicle
 
-**hire purchase agreement** means a hire purchase agreement within the meaning of section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Hire Purchase Act 1971”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
-- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**hire purchase agreement** means a hire purchase agreement within the meaning of section YA 1 of the Income Tax Act 2007
 
 **interest** means any proprietary interest, whether legal or equitable, and whether vested or contingent
 
@@ -4416,6 +4409,14 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 (2) For the purposes of sections [128 to 142](#DLM136850), a motor vehicle is owned by an offender whether the offender owns it solely or as a joint tenant or tenant in common with any other person.
 
 [1985 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) s [84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 127(1) **hire purchase agreement**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Hire Purchase Act 1971”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
 
 <a id="DLM136850"></a>
 
@@ -6036,13 +6037,15 @@ If an offender is convicted of an offence committed before the commencement of [
 
 ### 1 General
 
-This is an eprint of the Sentencing Act 2002. It incorporates all the amendments to the Sentencing Act 2002 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Sentencing Act 2002. It incorporates all the amendments to the Sentencing Act 2002 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
