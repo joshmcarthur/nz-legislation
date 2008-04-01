@@ -9,31 +9,37 @@ assent: "1994-05-27"
 
 # National Bank of New Zealand Limited Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1994/3-national-bank-of-new-zealand-limited-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1994/3-national-bank-of-new-zealand-limited-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1994/3-national-bank-of-new-zealand-limited-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/private/1994/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1994/3-national-bank-of-new-zealand-limited-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1994/3-national-bank-of-new-zealand-limited-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1994/3-national-bank-of-new-zealand-limited-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/private/1994/3/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 27 May 1994
 
+**Commencement:** see section 1
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
 An Act to provide for—
 
-- (a) The transfer to The National Bank of New Zealand Limited of the undertaking of The Rural Bank Limited; and
-- (b) The dissolution of The Rural Bank Limited; and
-- (c) The repeal of the [Rural Banking and Finance Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md); and
-- (d) Various consequential amendments and related matters
+- (a) the transfer to The National Bank of New Zealand Limited of the undertaking of The Rural Bank Limited; and
+- (b) the dissolution of The Rural Bank Limited; and
+- (c) the repeal of the [Rural Banking and Finance Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md); and
+- (d) various consequential amendments and related matters
 
 <a id="DLM116481"></a>
 
 ## Preamble
 
-WHEREAS—
+Whereas—
 
-- (A.) The National Bank of New Zealand Limited is a duly incorporated company under the Companies Act 1955 and a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
-- (B.) The Rural Bank Limited, which was formerly named Rural Banking and Finance Corporation of New Zealand Limited, is a duly incorporated company under the Companies Act 1955 and a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
-- (C.) The Rural Bank Limited is a wholly owned subsidiary of The National Bank of New Zealand Limited:
-- (D.) It is expedient in the interests of banking efficiency that the banking business conducted by The Rural Bank Limited should be amalgamated with the banking business of The National Bank of New Zealand Limited, and that The Rural Bank Limited be dissolved:
-- (E.) Legislation is the only means by which the amalgamation of the banking business of both the banks can be effected efficiently and economically and without interference with the conduct and continuity of the business of banking in the interests of the banks, their customers, and other persons having business with them and the only means by which appropriate amendments to, and repeals of, existing legislation can be effected:
-- (F.) The objects of this Act cannot be attained without the authority of Parliament:
-
-BE IT THEREFORE ENACTED by the Parliament of New Zealand as follows:
+- (A) The National Bank of New Zealand Limited is a duly incorporated company under the Companies Act 1955 and a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+- (B) The Rural Bank Limited, which was formerly named Rural Banking and Finance Corporation of New Zealand Limited, is a duly incorporated company under the Companies Act 1955 and a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+- (C) The Rural Bank Limited is a wholly owned subsidiary of The National Bank of New Zealand Limited:
+- (D) it is expedient in the interests of banking efficiency that the banking business conducted by The Rural Bank Limited should be amalgamated with the banking business of The National Bank of New Zealand Limited, and that The Rural Bank Limited be dissolved:
+- (E) legislation is the only means by which the amalgamation of the banking business of both the banks can be effected efficiently and economically and without interference with the conduct and continuity of the business of banking in the interests of the banks, their customers, and other persons having business with them and the only means by which appropriate amendments to, and repeals of, existing legislation can be effected:
+- (F) the objects of this Act cannot be attained without the authority of Parliament.
 
 <a id="DLM116484"></a>
 
@@ -41,11 +47,17 @@ BE IT THEREFORE ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the National Bank of New Zealand Limited Act 1994.
 
-(2) Except as provided in subsection [(3)](#DLM116484) of this section, this Act shall come into force on the day after the date on which it receives the Royal assent.
+(2) Except as provided in subsection (3), this Act shall come into force on the day after the date on which it receives the Royal assent.
 
-(3) Sections [4 to 10](#DLM116916), [13](#DLM116927), [14](#DLM116928), and [15](#DLM116929) of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
+(3) [Sections 4 to 10](#DLM116916), [13](#DLM116927), [14](#DLM116928), and [15](#DLM116929) shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
 (4) The date appointed by the Governor-General shall be a date that is not earlier than 28 days after the date on which the order is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(3): sections 4–10, 13, 14, and 15 brought into force, on 1 July 1994, by the [National Bank of New Zealand Limited Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/88-national-bank-of-new-zealand-limited-act-commencement-order-1994.md#DLM190111) (SR 1994/88).
+
+</details>
 
 <a id="DLM116485"></a>
 
@@ -53,44 +65,44 @@ BE IT THEREFORE ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-**Appointed day** means the date appointed for the commencement of sections [4 to 10](#DLM116916), [13](#DLM116927), [14](#DLM116928), and [15](#DLM116929) of this Act
+**appointed day** means the date appointed for the commencement of [sections 4 to 10](#DLM116916), [13](#DLM116927), [14](#DLM116928), and [15](#DLM116929)
 
-**Inland Revenue Acts** means the Acts specified in the Schedule to the [Tax Administration Act 1994](../../public/1994/166-tax-administration-act-1994.md#DLM348342)
+**Inland Revenue Acts** means the Acts specified in the [Schedule](../../public/1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994
 
-<details><summary>Amendment history</summary>
+**instrument** includes—
 
-- Inland Revenue Acts: this definition was amended by section YB 1 Income Tax Act 1994 by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974” with application as from the 1995-96 income year.
+- (a) any instrument (other than this Act) of any form or kind that creates, evidences, modifies, or extinguishes rights, interests, or liabilities or would do so if it or a copy of it were lodged, filed, or registered under any enactment; and
+- (b) any judgment, order, or a process of a court
 
-</details>
+**instrument by way of security** has the meaning assigned to it in section 2 of the Chattels Transfer Act 1924
 
-**Instrument** includes—
+**land** has the meaning assigned to it in section 2 of the Land Transfer Act 1952
 
-- (a) Any instrument (other than this Act) of any form or kind that creates, evidences, modifies, or extinguishes rights, interests, or liabilities or would do so if it or a copy of it were lodged, filed, or registered under any enactment; and
-- (b) Any judgment, order, or a process of a court:
-
-**Instrument by way of security** has the meaning assigned to it in section 2 of the Chattels Transfer Act 1924
-
-**Land** has the meaning assigned to it in section 2 of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
-
-**Liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
+**liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
 **National Bank** and **The National Bank** mean The National Bank of New Zealand Limited, an incorporated company having its registered office at Wellington
 
-**Property** means property of every kind, whether tangible or intangible, real or personal, corporeal or incorporeal and, without limiting the generality of the foregoing, includes—
+**property** means property of every kind, whether tangible or intangible, real or personal, corporeal or incorporeal and, without limiting the generality of the foregoing, includes—
 
-- (a) Choses in action and money:
-- (b) Goodwill:
-- (c) Rights, interests, and claims of every kind in or to property, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise and whether liquidated or unliquidated, actual, contingent, or prospective:
+- (a) choses in action and money:
+- (b) goodwill:
+- (c) rights, interests, and claims of every kind in or to property, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise and whether liquidated or unliquidated, actual, contingent, or prospective
 
-**Rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
+**rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
 **Rural Bank** and **The Rural Bank** mean The Rural Bank Limited incorporated as Rural Banking and Finance Corporation of New Zealand Limited under the Companies Act 1955 by virtue of the [Rural Banking and Finance Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md)
 
-**Security** means a mortgage, submortgage or charge (whether legal or equitable), debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability, and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent; and includes an agreement or undertaking to give or execute, whether upon demand or otherwise, any of the foregoing
+**security** means a mortgage, submortgage or charge (whether legal or equitable), debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability, and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent; and includes an agreement or undertaking to give or execute, whether upon demand or otherwise, any of the foregoing
 
-**Subsidiary** has the same meaning as in the Companies Act 1955
+**subsidiary** has the same meaning as in the Companies Act 1955
 
-**Undertaking**, in relation to The Rural Bank, means the property, rights, and liabilities of The Rural Bank.
+**undertaking**, in relation to The Rural Bank, means the property, rights, and liabilities of The Rural Bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **Inland Revenue Acts**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+
+</details>
 
 <a id="DLM116915"></a>
 
@@ -107,39 +119,39 @@ This Act binds the Crown.
 (2) On the appointed day—
 
 - (a) The Rural Bank shall be deemed to be dissolved; and
-- (b) Every person holding office as a director, secretary, or auditor of The Rural Bank shall cease to hold that office.
+- (b) every person holding office as a director, secretary, or auditor of The Rural Bank shall cease to hold that office.
 
 <a id="DLM116917"></a>
 
-#### 5 Consequential provisions on vesting of undertaking of the Rural Bank
+#### 5 Consequential provisions on vesting of undertaking of The Rural Bank
 
-(1) Without limiting the generality of section [4](#DLM116916) of this Act, the following provisions shall apply on and after the appointed day:
+(1) Without limiting the generality of [section 4](#DLM116916), the following provisions shall apply on and after the appointed day:
 
-- (a) A reference (express or implied) to The Rural Bank in any other Act, or in any regulation, order, or notice made or given under any enactment, or in any contract, instrument, register, record, notice, security, document, or communication made, given, passed or executed before or after the appointed day shall, unless the context otherwise requires, be read and construed as a reference to The National Bank:
-- (b) A reference (express or implied) to the holder for the time being of a particular office within The Rural Bank in any instrument made, given, passed, or executed before the appointed day shall be read and construed as a reference to the person for the time being holding office as Chief Executive of The National Bank or such other officer of The National Bank as is designated from time to time by the Chief Executive of The National Bank or by any other officer acting under delegation from the Chief Executive:
-- (c) The relationship between The Rural Bank and a customer shall become the same relationship between The National Bank and that customer and the same rights and liabilities, including rights of set-off, shall exist between The National Bank and a customer as existed immediately before the appointed day between The Rural Bank and that customer:
-- (d) All contracts (including contracts of employment), agreements, conveyances, deeds, leases, licences, securities, and other instruments, undertakings, and notices (whether or not in writing) entered into by, made with, given to or by, or addressed to The Rural Bank (whether alone or with any other person) before the appointed day and subsisting immediately before the appointed day shall, to the extent that they were previously binding on and enforceable by, against, or in favour of The Rural Bank, be binding on and enforceable by, against, or in favour of The National Bank as fully and effectually in every respect as if, instead of The Rural Bank, The National Bank had been the person by whom they were entered into, with whom they were made, or to or by whom they were given or addressed, as the case may be:
-- (e) Any instruction, order, direction, mandate, or authority given to The Rural Bank shall be deemed to have been given to The National Bank:
-- (f) A security held by The Rural Bank as security for a debt or other liability to The Rural Bank incurred before the appointed day shall be available to The National Bank as security for the discharge of that debt or liability and, where the security extends to future or prospective debts or liabilities, shall be available as security for the discharge of debts or liabilities to The National Bank incurred on or after the appointed day; and, in relation to a security, The National Bank shall be entitled to all the rights and priorities, however they arise, and shall be subject to all liabilities to which The Rural Bank would have been entitled or subject if this Act had not been passed:
-- (g) All the rights and liabilities of The Rural Bank as bailor or bailee of documents or chattels shall be vested in and assumed by The National Bank:
-- (h) A negotiable instrument or order for payment of money which, before or on the appointed day, is drawn on or given to or accepted or endorsed by The Rural Bank or payable at a place of business of The Rural Bank shall, unless the context otherwise requires, have the same effect on and after the appointed day as if it had been drawn on or given to or accepted by or endorsed by The National Bank instead of The Rural Bank or was payable at the place of business of The National Bank:
-- (i) A reference (express or implied) to The Rural Bank in any notice or other communication served, given, or sent on or after the appointed day in relation to any instrument or other document subsisting immediately before the appointed day shall, unless the context otherwise requires, be read as a reference to The National Bank.
+- (a) a reference (express or implied) to The Rural Bank in any other Act, or in any regulation, order, or notice made or given under any enactment, or in any contract, instrument, register, record, notice, security, document, or communication made, given, passed or executed before or after the appointed day shall, unless the context otherwise requires, be read and construed as a reference to The National Bank:
+- (b) a reference (express or implied) to the holder for the time being of a particular office within The Rural Bank in any instrument made, given, passed, or executed before the appointed day shall be read and construed as a reference to the person for the time being holding office as Chief Executive of The National Bank or such other officer of The National Bank as is designated from time to time by the Chief Executive of The National Bank or by any other officer acting under delegation from the Chief Executive:
+- (c) the relationship between The Rural Bank and a customer shall become the same relationship between The National Bank and that customer and the same rights and liabilities, including rights of set-off, shall exist between The National Bank and a customer as existed immediately before the appointed day between The Rural Bank and that customer:
+- (d) all contracts (including contracts of employment), agreements, conveyances, deeds, leases, licences, securities, and other instruments, undertakings, and notices (whether or not in writing) entered into by, made with, given to or by, or addressed to The Rural Bank (whether alone or with any other person) before the appointed day and subsisting immediately before the appointed day shall, to the extent that they were previously binding on and enforceable by, against, or in favour of The Rural Bank, be binding on and enforceable by, against, or in favour of The National Bank as fully and effectually in every respect as if, instead of The Rural Bank, The National Bank had been the person by whom they were entered into, with whom they were made, or to or by whom they were given or addressed, as the case may be:
+- (e) any instruction, order, direction, mandate, or authority given to The Rural Bank shall be deemed to have been given to The National Bank:
+- (f) a security held by The Rural Bank as security for a debt or other liability to The Rural Bank incurred before the appointed day shall be available to The National Bank as security for the discharge of that debt or liability and, where the security extends to future or prospective debts or liabilities, shall be available as security for the discharge of debts or liabilities to The National Bank incurred on or after the appointed day; and, in relation to a security, The National Bank shall be entitled to all the rights and priorities, however they arise, and shall be subject to all liabilities to which The Rural Bank would have been entitled or subject if this Act had not been passed:
+- (g) all the rights and liabilities of The Rural Bank as bailor or bailee of documents or chattels shall be vested in and assumed by The National Bank:
+- (h) a negotiable instrument or order for payment of money which, before or on the appointed day, is drawn on or given to or accepted or endorsed by The Rural Bank or payable at a place of business of The Rural Bank shall, unless the context otherwise requires, have the same effect on and after the appointed day as if it had been drawn on or given to or accepted by or endorsed by The National Bank instead of The Rural Bank or was payable at the place of business of The National Bank:
+- (i) a reference (express or implied) to The Rural Bank in any notice or other communication served, given, or sent on or after the appointed day in relation to any instrument or other document subsisting immediately before the appointed day shall, unless the context otherwise requires, be read as a reference to The National Bank.
 
 (2) On and after the appointed day, for the purposes of any agreement relating to any bonds, stock, debentures, and other securities issued before the appointed day by The Rural Bank and which by virtue of this Act vest in The National Bank, The Rural Bank and The National Bank shall be deemed to be the same legal entity.
 
 (3) Nothing effected or authorised by this Act—
 
-- (a) Shall be regarded as placing The Rural Bank or The National Bank or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
-- (b) Shall be regarded as placing The Rural Bank, The National Bank, or any other person, in breach of—
-  - (i) Any enactment, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property; or
-  - (ii) The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment, rule of law, or contractual provision relating to the collection, use, or disclosure of any information; or
-- (c) Shall release any surety wholly or in part from all or any of the surety's obligations; or
-- (d) Shall be regarded as giving rise to a right for any person to—
-  - (i) Terminate or cancel or modify any contract or agreement; or
-  - (ii) Enforce or accelerate the performance of an obligation; or
-  - (iii) Require the performance of an obligation not otherwise arising for performance; or
-- (e) Shall invalidate or discharge any contract or security; or
-- (f) Shall affect the rights of The National Bank in respect of any promise, covenant, warranty, or guarantee given to it by any person relating to the liabilities of The Rural Bank.
+- (a) shall be regarded as placing The Rural Bank or The National Bank or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
+- (b) shall be regarded as placing The Rural Bank, The National Bank, or any other person, in breach of—
+  - (i) any enactment, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property; or
+  - (ii) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment, rule of law, or contractual provision relating to the collection, use, or disclosure of any information; or
+- (c) shall release any surety wholly or in part from all or any of the surety's obligations; or
+- (d) shall be regarded as giving rise to a right for any person to—
+  - (i) terminate or cancel or modify any contract or agreement; or
+  - (ii) enforce or accelerate the performance of an obligation; or
+  - (iii) require the performance of an obligation not otherwise arising for performance; or
+- (e) shall invalidate or discharge any contract or security; or
+- (f) shall affect the rights of The National Bank in respect of any promise, covenant, warranty, or guarantee given to it by any person relating to the liabilities of The Rural Bank.
 
 <a id="DLM116918"></a>
 
@@ -147,8 +159,8 @@ This Act binds the Crown.
 
 (1) This section applies to—
 
-- (a) Any action, arbitration, or proceeding, or cause of action, arbitration or proceeding which, immediately before the appointed day, is pending or existing by, against, or in favour of The Rural Bank or to which The Rural Bank is a party:
-- (b) Any cause of action, arbitration, or proceeding that arises on or after the appointed day in respect of any contract entered into by The Rural Bank or any act done or omitted to be done by or to The Rural Bank, as the case may be, before the appointed day that would, but for this Act, be available to, against, or in favour of The Rural Bank or to which The Rural Bank could have been a party.
+- (a) any action, arbitration, or proceeding, or cause of action, arbitration or proceeding which, immediately before the appointed day, is pending or existing by, against, or in favour of The Rural Bank or to which The Rural Bank is a party:
+- (b) any cause of action, arbitration, or proceeding that arises on or after the appointed day in respect of any contract entered into by The Rural Bank or any act done or omitted to be done by or to The Rural Bank, as the case may be, before the appointed day that would, but for this Act, be available to, against, or in favour of The Rural Bank or to which The Rural Bank could have been a party.
 
 (2) Any action, arbitration, or proceeding and any cause of action, arbitration, or proceeding to which this section applies shall not abate or be discontinued or be prejudicially affected by this Act, but may be prosecuted and, without amendment of any writ, pleading, or other document, continued and enforced by, against, or in favour of The National Bank in its own name to the same extent that it might have been prosecuted, continued, and enforced by, against, or in favour of The Rural Bank if this Act had not been passed.
 
@@ -158,7 +170,7 @@ This Act binds the Crown.
 
 (1) Any document, matter, or thing which, if this Act had not been passed, would have been admissible in evidence in respect of any matter for or against The Rural Bank shall, on and after the appointed day, be admissible in evidence in respect of the same matter for or against The National Bank.
 
-(2) In this section, **document** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the [Evidence Amendment Act (No 2) 1980](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md).
+(2) In this section, **document** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980.
 
 <a id="DLM116920"></a>
 
@@ -168,15 +180,15 @@ This Act binds the Crown.
 
 (2) The presentation to any Registrar or other person of any instrument (whether or not comprising an instrument of transfer) by The National Bank—
 
-- (a) Executed or purporting to be executed by The National Bank; and
-- (b) Relating to any property held immediately before the appointed day by The Rural Bank; and
-- (c) Containing a recital that that property has become vested in The National Bank by virtue of the provisions of this Act—
+- (a) executed or purporting to be executed by The National Bank; and
+- (b) relating to any property held immediately before the appointed day by The Rural Bank; and
+- (c) containing a recital that that property has become vested in The National Bank by virtue of the provisions of this Act—
 
 shall, in the absence of evidence to the contrary, be sufficient evidence that the property is vested in The National Bank.
 
-(3) Without limiting subsection [(1)](#DLM116920) or subsection [(2)](#DLM116920) of this section, where any security issued by any person or any rights or interests in property of any person are, by virtue of this Act, vested in The National Bank, that person, on presentation of a certificate signed by the Chief Executive of The National Bank or by an officer of The National Bank acting under delegation from the Chief Executive, stating that that security or any such rights or interests have, by virtue of this Act, vested in The National Bank, shall, notwithstanding any other enactment or rule of law or the provisions of any instrument, register The National Bank as the holder of that security or as the person entitled to such rights or interests, as the case may be.
+(3) Without limiting subsection (1) or subsection (2), where any security issued by any person or any rights or interests in property of any person are, by virtue of this Act, vested in The National Bank, that person, on presentation of a certificate signed by the Chief Executive of The National Bank or by an officer of The National Bank acting under delegation from the Chief Executive, stating that that security or any such rights or interests have, by virtue of this Act, vested in The National Bank, shall, notwithstanding any other enactment or rule of law or the provisions of any instrument, register The National Bank as the holder of that security or as the person entitled to such rights or interests, as the case may be.
 
-(4) In subsection [(3)](#DLM116920) of this section, **security** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+(4) In subsection (3), **security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 
 (5) Except as provided in this section, nothing in this Act derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
@@ -184,24 +196,23 @@ shall, in the absence of evidence to the contrary, be sufficient evidence that t
 
 #### 9 Taxes and duties
 
-(1) Subject to subsections [(2)](#DLM116921) and [(3)](#DLM116921) of this section, for the purposes of the Inland Revenue Acts, and any other enactment that imposes or provides for the collection of a tax, duty, levy, rate, or other charge,—
+(1) Subject to subsections (2) and (3), for the purposes of the Inland Revenue Acts, and any other enactment that imposes or provides for the collection of a tax, duty, levy, rate, or other charge,—
 
-- (a) On and from the appointed day The Rural Bank and The National Bank shall be deemed to be the same person; and
-- (b) All transactions entered into by, and acts of, The Rural Bank before the appointed day shall be deemed to have been entered into by, or to be those of, The National Bank and to have been entered into or performed by The National Bank at the time when they were entered into or performed by The Rural Bank.
+- (a) on and from the appointed day The Rural Bank and The National Bank shall be deemed to be the same person; and
+- (b) all transactions entered into by, and acts of, The Rural Bank before the appointed day shall be deemed to have been entered into by, or to be those of, The National Bank and to have been entered into or performed by The National Bank at the time when they were entered into or performed by The Rural Bank.
 
-(2) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), any losses that may have been incurred by The Rural Bank—
+(2) For the purposes of the Income Tax Act 2007, any losses that may have been incurred by The Rural Bank—
 
-- (a) In The Rural Bank's non-standard accounting year ended on the 30th day of June 1993 (to the extent attributable, in accordance with section 188(10) of the Income Tax Act 1976, to the period after the 18th day of December 1992), shall be deemed not to have been incurred by The Rural Bank, but to have been incurred by The National Bank, in its non-standard accounting year ended on the 31st day of December 1992; and
-- (b) In The Rural Bank's non-standard accounting year beginning on the 1st day of July 1993 shall be deemed not to have been incurred by The Rural Bank, but to have been incurred by The National Bank in its non-standard accounting year beginning on the 1st day of January 1993—
+- (a) in The Rural Bank's non-standard accounting year ended on 30 June 1993 (to the extent attributable, in accordance with section 188(10) of the Income Tax Act 1976, to the period after 18 December 1992), shall be deemed not to have been incurred by The Rural Bank, but to have been incurred by The National Bank, in its non-standard accounting year ended on 31 December 1992; and
+- (b) in The Rural Bank's non-standard accounting year beginning on 1 July 1993 shall be deemed not to have been incurred by The Rural Bank, but to have been incurred by The National Bank in its non-standard accounting year beginning on 1 January 1993—
 
 in each case to the extent not already set off against assessable income under section 188 or section 191 of the Income Tax Act 1976.
 
-(3) Any credit balance in The Rural Bank's imputation credit account as at the appointed day shall be transferred to The National Bank's imputation credit account on the appointed day, and for the purposes of section 394E(1)(g) of the Income Tax Act 1976, the credits making up that credit balance shall be determined by applying the principles of section 394E(4) of that Act and shall be deemed to have arisen in The National Bank's imputation credit account at the same time as they were deemed to have arisen in The Rural Bank's imputation credit account under section 394D(2), as modified by section 394E (4)(b), of that Act.
+(3) Any credit balance in The Rural Bank's imputation credit account as at the appointed day shall be transferred to The National Bank's imputation credit account on the appointed day, and for the purposes of section 394E(1)(g) of the Income Tax Act 1976, the credits making up that credit balance shall be determined by applying the principles of section 394E(4) of that Act and shall be deemed to have arisen in The National Bank's imputation credit account at the same time as they were deemed to have arisen in The Rural Bank's imputation credit account under section 394D(2), as modified by section 394E(4)(b), of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended was amended by section YB 1 Income Tax Act 1994 by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976” with application as from the 1995-96 income year.
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 9(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -213,55 +224,61 @@ in each case to the extent not already set off against assessable income under s
 
 (2) The Reserve Bank of New Zealand shall,—
 
-- (a) On the appointed day, remove the name “The Rural Bank Limited” from the register of registered banks maintained under the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
-- (b) As soon as practicable after removing the name, give notice of the removal of the name in the *Gazette*.
+- (a) on the appointed day, remove the name “The Rural Bank Limited” from the register of registered banks maintained under the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
+- (b) as soon as practicable after removing the name, give notice of the removal of the name in the *Gazette*.
 
 <a id="DLM116925"></a>
 
 #### 11 Notice to depositors
 
-(1) Not later than 21 days after the date on which an Order in Council is made under section [1(3)](#DLM116484) of this Act, The National Bank shall—
+(1) Not later than 21 days after the date on which an Order in Council is made under [section 1(3)](#DLM116484), The National Bank shall—
 
-- (a) Give written notice of the matters set out in subsection [(2)](#DLM116925) of this section to every depositor with The Rural Bank; and
-- (b) Give public notice of the matters set out in subsection [(3)](#DLM116925) of this section in a principal metropolitan daily newspaper circulating in each of Auckland, Wellington, Christchurch, and Dunedin.
+- (a) give written notice of the matters set out in subsection (2) to every depositor with The Rural Bank; and
+- (b) give public notice of the matters set out in subsection (3) in a principal metropolitan daily newspaper circulating in each of Auckland, Wellington, Christchurch, and Dunedin.
 
-(2) The notice given under subsection [(1)(a)](#DLM116925) of this section must state that—
+(2) The notice given under subsection (1)(a) must state that—
 
-- (a) By virtue of this Act, the undertaking of The Rural Bank is to vest in The National Bank on the date (which must also be stated) specified in the Order in Council made under section [1(3)](#DLM116484) of this Act:
-- (b) By virtue of this Act, all deposits with The Rural Bank will, on that date, become deposits with The National Bank:
-- (c) The depositor has the right to withdraw the amount standing to the credit of his or her account as a depositor as from the date of the notice at any time before the appointed day and to do so without penalty.
+- (a) by virtue of this Act, the undertaking of The Rural Bank is to vest in The National Bank on the date (which must also be stated) specified in the Order in Council made under [section 1(3)](#DLM116484):
+- (b) by virtue of this Act, all deposits with The Rural Bank will, on that date, become deposits with The National Bank:
+- (c) the depositor has the right to withdraw the amount standing to the credit of his or her account as a depositor as from the date of the notice at any time before the appointed day and to do so without penalty.
 
-(3) The notice given under subsection [(1)(b)](#DLM116925) of this section must state that—
+(3) The notice given under subsection (1)(b) must state that—
 
-- (a) By virtue of this Act, the undertaking of The Rural Bank is to vest in The National Bank on the date (which must also be stated), specified in the Order in Council made under section [1(3)](#DLM116484) of this Act:
-- (b) By virtue of this Act, all deposits with The Rural Bank will, on that date, become deposits with The National Bank:
-- (c) Every person who is a depositor at the date on which notices under subsection [(1)(a)](#DLM116925) of this section are sent to all depositors has the right to withdraw the amount standing to the credit of his or her account as a depositor at any time before the appointed day and to do so without penalty.
+- (a) by virtue of this Act, the undertaking of The Rural Bank is to vest in The National Bank on the date (which must also be stated), specified in the Order in Council made under [section 1(3)](#DLM116484):
+- (b) by virtue of this Act, all deposits with The Rural Bank will, on that date, become deposits with The National Bank:
+- (c) every person who is a depositor at the date on which notices under subsection (1)(a) are sent to all depositors has the right to withdraw the amount standing to the credit of his or her account as a depositor at any time before the appointed day and to do so without penalty.
 
-(4) Every notice to a depositor under subsection [(1)(a)](#DLM116925) of this section shall be sent to the depositor's last known address.
+(4) Every notice to a depositor under subsection (1)(a) shall be sent to the depositor's last known address.
 
-(5) A failure to comply with this section does not affect the validity of anything done by or under this Act or the validity of any Order in Council made under section [1(3)](#DLM116484) of this Act.
+(5) A failure to comply with this section does not affect the validity of anything done by or under this Act or the validity of any Order in Council made under [section 1(3)](#DLM116484).
 
 <a id="DLM116926"></a>
 
 #### 12 Repayment of deposits
 
-The Rural Bank shall, on receipt of a request in writing from a depositor, being a person who was a depositor as at the date on which notices under section [11(1)(a)](#DLM116925) of this Act were sent to all depositors, repay without penalty the amount standing to the credit of the account of the depositor together with any interest accrued due.
+The Rural Bank shall, on receipt of a request in writing from a depositor, being a person who was a depositor as at the date on which notices under [section 11(1)(a)](#DLM116925) were sent to all depositors, repay without penalty the amount standing to the credit of the account of the depositor together with any interest accrued due.
 
 <a id="DLM116927"></a>
 
 #### 13 Government guarantee of certain securities to continue
 
-(1) All bonds, stock, debentures, and other securities to which section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the [Rural Banking and Finance Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) applied immediately before the appointed day and that, by virtue of this Act, vest in The National Bank shall continue to be guaranteed in accordance with the following provisions of this section.
+(1) All bonds, stock, debentures, and other securities to which [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the Rural Banking and Finance Corporation of New Zealand Act 1989 applied immediately before the appointed day and that, by virtue of this Act, vest in The National Bank shall continue to be guaranteed in accordance with the following provisions of this section.
 
-(2) If any default is made by The National Bank in the payment of any principal or interest payable by it in respect of any bonds, stock, debentures, or other securities specified in subsection [(1)](#DLM116927) of this section, such principal or interest, as the case may be, shall forthwith be paid out of the Crown Bank Account without further appropriation than this section.
+(2) If any default is made by The National Bank in the payment of any principal or interest payable by it in respect of any bonds, stock, debentures, or other securities specified in subsection (1), such principal or interest, as the case may be, shall forthwith be paid out of a Crown Bank Account without further appropriation than this section.
 
-(3) All money paid under the authority of subsection [(2)](#DLM116927) of this section on account of any bonds, stock, debentures, or other securities shall constitute a debt due by The National Bank to the Crown and shall be recoverable as such in any Court of competent jurisdiction.
+(3) All money paid under the authority of subsection (2) on account of any bonds, stock, debentures, or other securities shall constitute a debt due by The National Bank to the Crown and shall be recoverable as such in any court of competent jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../../public/1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM116928"></a>
 
 #### 14 Consequential amendments
 
-The enactments specified in the Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in the [Schedule](#DLM116931) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM116929"></a>
 
@@ -271,7 +288,7 @@ The enactments specified in the Schedule to this Act are hereby amended in the m
 
 (2) The Rural Banking and Finance Corporation Amendment Act Commencement Order 1988 (SR 1988/181) and the Rural Banking and Finance Corporation Act Commencement Order 1989 (SR 1989/303) are hereby revoked.
 
-(3) Notwithstanding subsection [(1)](#DLM116929) of this section, subsections [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of section 21, and section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md), of the [Rural Banking and Finance Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) shall continue in force in all respects as if that Act had not been repealed; and as if the references in those sections to “the company” were references to The National Bank.
+(3) Notwithstanding subsection (1) of this section, subsections (3) and (4) of [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md), and [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md), of the Rural Banking and Finance Corporation of New Zealand Act 1989 shall continue in force in all respects as if that Act had not been repealed; and as if the references in those sections to “the company” were references to The National Bank.
 
 <a id="DLM116930"></a>
 
@@ -283,10 +300,75 @@ This Act is hereby declared to be a private Act.
 
 ## Schedule Enactments amended
 
-Section [14](#DLM116928)
+[s 14](#DLM116928)
 
-| Enactments | Amendment |
-| --- | --- |
-| 1946, No 5—The [Rural Intermediate Credit Amendment Act 1946](../../public/1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240167) (RS Vol 11, p 275) | By repealing the definition of the term “Corporation” in section [2](../../public/1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240173) (as amended by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the [Rural Banking and Finance Corporation Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md)), and substituting the following definition:<br>**Corporation** means The National Bank of New Zealand Limited<br>. |
-| 1974, No 45—The [Farm Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md) (Reprinted 1976, Vol 5, p 3685) | By repealing the definition of the term “Corporation” in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md) (as amended by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the [Rural Banking and Finance Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md)), and substituting the following definition:<br>**Corporation** means The National Bank of New Zealand Limited<br>. |
-| 1977, No 62—The [Fishing Vessel Ownership Savings Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md) | By repealing the definition of the term “Corporation” in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md) (as amended by section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the [Rural Banking and Finance Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md)), and substituting the following definition:<br>**Corporation** means The National Bank of New Zealand Limited<br>. |
+<a id="DLM2244301"></a>
+
+#### Farm Ownership Savings Act 1974 (1974 No 45) (Reprinted 1976, Vol 5, p 3685)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md).*
+
+<a id="DLM2244303"></a>
+
+#### Fishing Vessel Ownership Savings Act 1977 (1977 No 62)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md).*
+
+<a id="DLM2244305"></a>
+
+#### Rural Intermediate Credit Amendment Act 1946 (1946 No 5) (RS Vol 11, p 275)
+
+*Amendment(s) incorporated in the [Act(s)](../../public/1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240173).*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the National Bank of New Zealand Limited Act 1994. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+[National Bank of New Zealand Limited Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/88-national-bank-of-new-zealand-limited-act-commencement-order-1994.md#DLM190111) (SR 1994/88)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../../public/1989/44-public-finance-act-1989.md#DLM162942)
