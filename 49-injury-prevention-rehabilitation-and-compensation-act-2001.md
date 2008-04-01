@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 January 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 19 September 2001
 
@@ -171,13 +171,7 @@ This Act binds the Crown.
 
 </details>
 
-**close company** has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- close company: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**close company** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
 **Code**—
 
@@ -261,32 +255,15 @@ This Act binds the Crown.
 
 **employee** means a natural person who receives, or is entitled to receive,—
 
-- (a) any amount that is treated as income from employment, as defined in paragraph (a) of the definition of **income from employment** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) any salary, wages, or other income to which section [OB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies
-
-<details><summary>Amendment history</summary>
-
-- employee: paragraphs (a) and (b) of this definition were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- employee: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
-
-</details>
+- (a) any amount that is treated as income from employment, as defined in paragraph (a) of the definition of **income from employment** in section YA 1 of the Income Tax Act 2007; or
+- (b) any salary, wages, or other income to which section RD 3(2) to (4) of the Income Tax Act 2007 applies
 
 **employer**—
 
-- (a) means a person, other than a person acting for an employer as a PAYE intermediary as defined in section OB 1 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), who pays, or is liable to pay,—
-  - (i) any amount that, in relation to any other person, is treated as income from employment, as defined in paragraph (a) of the definition of **income from employment** in section OB 1 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
-  - (ii) any salary, wages, or other gross income to which section [OB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies; but
-- (b) does not include, for the purpose of Part [6](#DLM101861), a person who is an employer solely by reason of any of paragraph (b)(ix) or (xi) to (xvi) of the definition of **salary or wages** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- employer: paragraph (a) of this definition was amended by section [165(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187131) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “, other than a person acting for an employer as a PAYE intermediary as defined in section OB 1 of the Income Tax Act 1994,” after the words “a person” with application to obligations that arise as from 1 April 2004.
-- employer: paragraph (a) of this definition (before subpara (i)) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- employer: paragraphs (a)(i) and (a)(ii) of this definition were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- employer: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
-- employer: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraph (b)(ix) or (xi) to (xvi) of the definition of **salary or wages** in section OB 1 of the Income Tax Act 2004” for the words “paragraphs (f), (g), (h), (i), (ia), (ib), or (iba) of the definition of salary or wages in section OB 1 of the Income Tax Act 1994”.
-
-</details>
+- (a) means a person, other than a person acting for an employer as a PAYE intermediary as defined in section YA 1 of the Income Tax Act 2007, who pays, or is liable to pay,—
+  - (i) any amount that, in relation to any other person, is treated as income from employment, as defined in paragraph (a) of the definition of **income from employment** in section YA 1 of the Income Tax Act 2007; and
+  - (ii) any salary, wages, or other gross income to which section RD 3(2) to (4) of the Income Tax Act 2007 applies; but
+- (b) does not include, for the purpose of Part [6](#DLM101861), a person who is an employer solely by reason of any of section RD 5(1)(b)(iii), (6)(b), or (c) of the Income Tax Act 2007
 
 **Employers' Account**
 
@@ -547,6 +524,8 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 </details>
 
+**PAYE income payment** has the same meaning as in section RD 3(1) of the Income Tax Act 2007
+
 **personal injury** has the meaning set out in section [26](#DLM100910)
 
 **personal injury caused by a work-related gradual process, disease, or infection** has the meaning set out in section [30](#DLM100926)
@@ -646,13 +625,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
   - (ii) the employment is for the performance of work in or about the dwellinghouse or premises or the garden or grounds belonging to the dwellinghouse or premises; and
   - (iii) the employment is not in relation to any business carried on by the employer or to any occupation or calling of the employer; and
   - (iv) the employment is not regular full-time employment; and
-- (b) to whom section [NC 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (obligation to make own tax deductions) applies
-
-<details><summary>Amendment history</summary>
-
-- private domestic worker: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+- (b) to whom section RD 4 of the Income Tax Act 2007 (obligation to make own tax deductions) applies
 
 **public health acute services** means services (as defined in regulations made under section [322(2)](#DLM103482)) that are purchased through the Minister of Health and provided by a publicly funded provider
 
@@ -709,14 +682,6 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **shareholder-employee** means a natural person who is a shareholder in, and an employee of, a close company
 
-**source deduction payment** has the same meaning as in section [OB 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- source deduction payment: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
-
 **specified maximum**, in relation to earnings, means the relevant prescribed maximum amount of earnings on which a levy is payable by or in respect of any person
 
 **specified registry**, in relation to an appeal under Part [5](#DLM101816), means a registry of a District Court that is for the time being specified in regulations made under this Act for the purposes of sending or filing notices of appeal
@@ -737,13 +702,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 </details>
 
-**tax year**, in relation to any person, has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the purposes of furnishing a return of income under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
-
-<details><summary>Amendment history</summary>
-
-- tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
+**tax year**, in relation to any person, has the same meaning as in section YA 1 of the Income Tax Act 2007 for the purposes of furnishing a return of income under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
 **trade plate** means a trade plate issued under section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or section [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
@@ -812,6 +771,32 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 [1998 No 114](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425311) s [13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330)
 
+<details><summary>Amendment history</summary>
+
+- Section 6(1) **close company**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- close company: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 6(1) **employee** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- employee: paragraphs (a) and (b) of this definition were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 6(1) **employee** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- employee: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
+- Section 6(1) **employer** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- employer: paragraph (a) of this definition was amended by section [165(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187131) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “, other than a person acting for an employer as a PAYE intermediary as defined in section OB 1 of the Income Tax Act 1994,” after the words “a person” with application to obligations that arise as from 1 April 2004.
+- employer: paragraph (a) of this definition (before subpara (i)) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 6(1) **employer** paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **employer** paragraph (a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- employer: paragraphs (a)(i) and (a)(ii) of this definition were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- employer: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
+- Section 6(1) **employer** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- employer: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraph (b)(ix) or (xi) to (xvi) of the definition of **salary or wages** in section OB 1 of the Income Tax Act 2004” for the words “paragraphs (f), (g), (h), (i), (ia), (ib), or (iba) of the definition of salary or wages in section OB 1 of the Income Tax Act 1994”.
+- Section 6(1) **PAYE income payment**: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **private domestic worker** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- private domestic worker: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 6(1) **source deduction payment**: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 6(1) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
+
 <a id="DLM100602"></a>
 
 #### 7 Acute treatment
@@ -842,7 +827,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 #### 9 Earnings as an employee: what it means
 
-(1) **Earnings as an employee**, in relation to any person and any tax year, means all source deduction payments of the person for the tax year.
+(1) **Earnings as an employee**, in relation to any person and any tax year, means all PAYE income payments of the person for the tax year.
 
 (2) This section is subject to sections [10 to 13](#DLM100611).
 
@@ -850,6 +835,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 
 </details>
@@ -860,7 +846,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 (1) **Earnings as an employee**, in relation to any person and any tax year, does not include any amount paid to the person (**person A**) for services he or she performs for his or her spouse or partner (**person B**), as person B's employee or otherwise.
 
-(2) However, subsection [(1)](#DLM100611) does not apply if person B, in order to calculate his or her income for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), has made a written application for, and obtained, the Commissioner's consent to a deduction being made for any amounts paid by person B to person A for the services person A performs.
+(2) However, subsection [(1)](#DLM100611) does not apply if person B, in order to calculate his or her income for the purposes of the Income Tax Act 2007, has made a written application for, and obtained, the Commissioner's consent to a deduction being made for any amounts paid by person B to person A for the services person A performs.
 
 (3) If subsection [(2)](#DLM100611) applies, account must be taken of the following in determining person A's weekly earnings for as long as the Commissioner's consent relates to the services and to the amounts paid:
 
@@ -871,7 +857,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 - (a) person A provides services to person B; and
 - (b) person B submits or has submitted a return of income to the Commissioner; and
-- (c) person B shows the amounts paid to person A for such services in the return as an expense incurred in the production of income for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+- (c) person B shows the amounts paid to person A for such services in the return as an expense incurred in the production of income for the purposes of the Income Tax Act 2007; and
 - (d) person A includes the amounts paid to him or her by person B for such services in a return of income submitted to the Commissioner; and
 - (e) person A pays or has paid tax (if appropriate) on such amounts.
 
@@ -882,7 +868,9 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - The heading to section 10 was amended, as from 26 April 2005, by section [8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12) by inserting the words “or partner” after the word “spouse”.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (1) was amended, as from 26 April 2005, by section [8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12) by inserting the words “or partner” after the word “spouse”.
+- Section 10(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 10(4)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “income for the purposes of the Income Tax Act 2004” for the words “gross income for the purposes of the Income Tax Act 1994”.
 
 </details>
@@ -893,30 +881,38 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 (1) **Earnings as an employee**, in relation to any person and any tax year, does not include—
 
-- (a) any income-tested benefit, veteran's pension, New Zealand superannuation, living alone payment, or withholding payment; or
+- (a) any income-tested benefit, veteran's pension, New Zealand superannuation, living alone payment, or schedular payment; or
 - (aa) any parental leave payments paid under Part [7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103); or
 - (b) any student allowance established in accordance with regulations made under section [303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); or
-- (c) any amount allocated to a person or persons, other than the person who is the employee in question, under section [GD 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (d) any amount deemed to be a dividend paid by any person, to the person who is the employee in question, under section [GD 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (c) any amount allocated to a person or persons, other than the person who is the employee in question, under sections CD 11, CW 63, DB 58, GB 23, and GB 24 of the Income Tax Act 2007; or
+- (d) any amount deemed to be a dividend paid by any person, to the person who is the employee in question, under section GB 25 of the Income Tax Act 2007; or
 - (e) any redundancy payment; or
 - (f) any retiring allowance; or
 - (g) any pension from a superannuation scheme or pension fund not registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); or
 - (h) any pension that is paid in the circumstances set out in any of the following provisions:
-  - (i) section DF 4 of the Income Tax Act 1994 or section [DC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-  - (ii) section DF 8A or section DF 8B of the Income Tax Act 1994 or section [DC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+  - (i) section DF 4 of the Income Tax Act 1994 or section [DC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section DC 2 of the Income Tax Act 2007:
+  - (ii) section DF 8A or section DF 8B of the Income Tax Act 1994 or section [DC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section DC 3 of the Income Tax Act 2007:
   - (iii) section FF 17 of the Income Tax Act 1994.
 
-(2) In this section, **income-tested benefit**, **veteran's pension**, **New Zealand superannuation**, **living alone payment**, and **withholding payment** have the same meanings as in section OB 1 of the Income Tax Act 1994.
+  Amendment to 11(1)(h)(iii) cannot be made as the wording differs to that specified in the amendment
+
+(2) In this section, **income-tested benefit**, **veteran's pension**, **New Zealand superannuation**, **living alone payment**, and **schedular payment** have the same meanings as in section YA 1 of the Income Tax Act 2007.
 
 1998 No 114 s 19
 
 <details><summary>Amendment history</summary>
 
 - Section 11 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
-- Subsection (1)(aa) was inserted, as from 1 July 2002, by section [6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 11(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (1)(aa) was inserted, as from 1 July 2002, by section [6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 11(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(g) was amended, as from 1 July 2005, by section [4](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347065) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by inserting the expression “; or”.
 - Subsection (1)(h) was inserted, as from 1 July 2005, by section [4](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347065) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 11(1)(h)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1)(h)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -961,10 +957,10 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 (2) A is the amount of income (if any)—
 
-- (a) that the person derives in the tax year for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+- (a) that the person derives in the tax year for the purposes of the Income Tax Act 2007; and
 - (b) that is dependent on the person's personal exertions.
 
-(3) B is all amounts that the person is allowed as deductions for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) because of the person deriving the income described in subsection [(2)](#DLM100638).
+(3) B is all amounts that the person is allowed as deductions for the purposes of the Income Tax Act 2007 because of the person deriving the income described in subsection [(2)](#DLM100638).
 
 1998 No 114 s 20
 
@@ -973,7 +969,9 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the words “gross”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 14(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 14(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “that the person is allowed as deductions for the purposes of the Income Tax Act 2004” for the words “allowable as deductions to the person for the purposes of the Income Tax Act 1994”.
 
 </details>
@@ -989,8 +987,8 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 (2) The **subsection (2) amount** is—
 
-- (a) all source deduction payments of the person for the income year derived from a company of which the person is a shareholder-employee; and
-- (b) all income of the person that is deemed to be income derived otherwise than from source deduction payments under section [OB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (a) all PAYE income payments of the person for the income year derived from a company of which the person is a shareholder-employee; and
+- (b) all income of the person that is deemed to be income derived otherwise than from PAYE income payments under section RD 3(2) to (4) of the Income Tax Act 2007.
 
 (3) The **subsection (3) amount** is an amount determined by the Corporation in the following way:
 
@@ -1013,6 +1011,8 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in all places in which they appear.
+- Section 15(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in all places in which they appear.
 - Subsection (6) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
@@ -2795,7 +2795,7 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 First week compensation is salary or wages payable to the employee for the purposes of—
 
 - (a) section [131](../2000/24-employment-relations-act-2000.md#DLM60376) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
-- (b) the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+- (b) the Income Tax Act 2007:
 - (c) the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (d) this Act:
 - (e) the laws relating to insolvency, receivership, and the liquidation of companies.
@@ -2804,6 +2804,7 @@ First week compensation is salary or wages payable to the employee for the purpo
 
 <details><summary>Amendment history</summary>
 
+- Section 99(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paragraph (b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -4290,14 +4291,16 @@ An appeal under section [149](#DLM101842) is dealt with in accordance with the D
 
 (1) In determining a person's earnings as a self-employed person, no offset may be allowed for the amount of—
 
-- (a) any net loss of the person for an earlier tax year that might otherwise be offset by the person under section [IE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) any part of the net loss of a loss attributing qualifying company (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) attributable to the person as a shareholder of that company under section [HG 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (a) any net loss of the person for an earlier tax year that might otherwise be offset by the person under sections IA 1 to IA 4, IA 7(9) and IA 9 of the Income Tax Act 2007; or
+- (b) any part of the net loss of a loss attributing qualifying company (as defined in section YA 1 of the Income Tax Act 2007) attributable to the person as a shareholder of that company under sections HA 20, HA 24, HA 26, HA 27, and IA 7(2) of the Income Tax Act 2007.
 
 (2) If the result of the calculation of a person's earnings as a self-employed person is a negative amount and the person also derives earnings as an employee, the person's earnings as an employee must not be reduced by the negative amount.
 
 <details><summary>Amendment history</summary>
 
 - Section 169A was inserted, as from 1 April 2007, by section [7](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405294) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8). *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
+- Section 169A(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 169A(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -4827,7 +4830,7 @@ by allowing accredited employers (after consulting their employees or their empl
 (5) A self-employed person or employer of a shareholder-employee must pay the levy in accordance with the following provisions:
 
 - (a) a self-employed person must pay the levy by the date specified for payment, whether in an invoice or other appropriate document given to the self-employed person by the Corporation or an agent of the Corporation:
-- (b) however, if the Commissioner is acting as an agent of the Corporation, a self-employed person or employer of a shareholder-employee must pay the levy on or before the date for payment on which income tax not previously due and payable is due and payable as specified in section [MC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (b) however, if the Commissioner is acting as an agent of the Corporation, a self-employed person or employer of a shareholder-employee must pay the levy on or before the date for payment on which income tax not previously due and payable is due and payable as specified in section RA 3 of the Income Tax Act 2007.
 
 (6) If the Commissioner is acting as an agent of the Corporation, an employer must file a statement with the Commissioner by 31 May in each year setting out the total amount of earnings as an employee paid by the employer.
 
@@ -4837,9 +4840,9 @@ by allowing accredited employers (after consulting their employees or their empl
 
 (9) For the purposes of this section, **employer** includes—
 
-- (a) an employer to whom section [NC 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies; and
+- (a) an employer to whom section RD 16 of the Income Tax Act 2007 applies; and
 - (b) *\[Repealed\]*
-- (c) an employer who makes a payment of an amount to which section [OB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies; and
+- (c) an employer who makes a payment of an amount to which section RD 3(2) to (4) of the Income Tax Act 2007 applies; and
 - (d) a private domestic worker.
 
 (10) Sections [195](#DLM102465) and [196](#DLM102467) apply to private domestic workers as if they were both the employer and the employee.
@@ -4849,10 +4852,13 @@ by allowing accredited employers (after consulting their employees or their empl
 <details><summary>Amendment history</summary>
 
 - Section 193 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 193(5)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5)(b) was amended by section [166(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187132) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the words “or section MC 2” with application as from the 2002-2003 income year.
 - Subsection (7) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (8) was repealed, as from 11 May 2005, by section [60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 193(9)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (9)(b) was repealed, as from 11 May 2005, by section [34](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347222) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 193(9)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (9)(c) was amended, as from 11 May 2005, by section [60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by inserting the expression “; and”.
 - Subsection (9)(d) was inserted, as from 11 May 2005, by section [60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subsection (10) was inserted, as from 11 May 2005, by section [60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -5441,13 +5447,14 @@ Regulations made under this Act may establish a system for differential levies i
 
 (2) Schedule [4](#DLM105479) applies to any deduction under subsection [(1)](#DLM102837), and applies to private domestic workers with any necessary modifications.
 
-(3) In this section, PAYE intermediary means a PAYE intermediary as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(3) In this section, PAYE intermediary means a PAYE intermediary as defined in section YA 1 of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) was amended by section [167(1)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “or a PAYE intermediary for an employer” after the words “an employer” with application to obligations that arise as from 1 April 2004.
 - Subsection (1)(a) was amended by section [167(1)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “or person” after the words “employer, the employer” with application to obligations that arise as from 1 April 2004.
 - Subsection (3) was inserted by section [167(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187133) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to obligations that arise as from 1 April 2004.
+- Section 221(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -5795,7 +5802,7 @@ SR 1999/196 r 20
 
 (1) Any person who is dissatisfied with any decision of the Corporation in respect of any levy paid or payable or claimed to be payable under this Part by that person may seek a review by the Corporation of that decision within 3 months after the person is notified of the decision.
 
-(2) However, no right of review exists under this Act in respect of the calculation for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the taxable income of any person or in respect of the levy payable under section [213(2)(c)](#DLM102817).
+(2) However, no right of review exists under this Act in respect of the calculation for the purposes of the Income Tax Act 2007 of the taxable income of any person or in respect of the levy payable under section [213(2)(c)](#DLM102817).
 
 (3) The entitlements that have been given or are to be given to any person under this Act may not be challenged in any review under subsection [(1)](#DLM102894).
 
@@ -5805,6 +5812,7 @@ SR 1999/196 r 20
 
 <details><summary>Amendment history</summary>
 
+- Section 236(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 July 2003, by section [9](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198339) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29) by inserting the words “or in respect of the levy payable under section 213(2)(c)”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -5958,13 +5966,13 @@ SR 1999/196 r 27
 
 #### 246 Information available to Corporation
 
-(1) The purpose of this section is to enable the Corporation to establish liability for levies under this Part effectively in relation to employers, self-employed persons, and private domestic workers, and to shareholder-employees to whom section [OB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies.
+(1) The purpose of this section is to enable the Corporation to establish liability for levies under this Part effectively in relation to employers, self-employed persons, and private domestic workers, and to shareholder-employees to whom section RD 3(2) to (4) of the Income Tax Act 2007 applies.
 
 (2) The Corporation may, for the purposes of this section, from time to time request the Commissioner to provide a list of all those employers, self-employed persons, private domestic workers, and shareholder-employees, or of any category of those employers, self-employed persons, private domestic workers, and shareholder-employees as the Corporation may specify.
 
-(3) The list is to include the names of the employers, self-employed persons, and private domestic workers, and shareholder-employees to whom section [OB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, their addresses and ACC file numbers, and (if available) the time at which the employers, self-employed persons, private domestic workers, and shareholder-employees became or ceased to be employers, self-employed persons, private domestic workers, or shareholder-employees.
+(3) The list is to include the names of the employers, self-employed persons, and private domestic workers, and shareholder-employees to whom section RD 3(2) to (4) of the Income Tax Act 2007 applies, their addresses and ACC file numbers, and (if available) the time at which the employers, self-employed persons, private domestic workers, and shareholder-employees became or ceased to be employers, self-employed persons, private domestic workers, or shareholder-employees.
 
-(4) The Corporation may request the Commissioner to provide any information relating to an employer's, self-employed person's, or private domestic worker's industry classification and the total amount paid by an employer or a private domestic worker as earnings as an employee, or as earnings as a shareholder-employee to whom section [OB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, or (in the case of a self-employed person) the earnings as a self-employed person that the Corporation may specify for the purposes of this section.
+(4) The Corporation may request the Commissioner to provide any information relating to an employer's, self-employed person's, or private domestic worker's industry classification and the total amount paid by an employer or a private domestic worker as earnings as an employee, or as earnings as a shareholder-employee to whom section RD 3(2) to (4) of the Income Tax Act 2007 applies, or (in the case of a self-employed person) the earnings as a self-employed person that the Corporation may specify for the purposes of this section.
 
 (5) The Commissioner, as agent for the Corporation, is authorised to comply with requests made under this section.
 
@@ -5977,6 +5985,9 @@ SR 1999/196 r 27
 <details><summary>Amendment history</summary>
 
 - Section 246 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 246(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 246(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 246(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7308,7 +7319,7 @@ A person who commits an offence against this Act or any regulations made under i
 
 (5) No person may be convicted of an offence under this section in respect of any deduction required to be made on account of the levy payable under this Act (levy deduction) if the person is convicted of an offence under section [143A(1)](../1994/166-tax-administration-act-1994.md#DLM356691) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of any deduction required to be made under the PAYE rules, being a deduction which, if the levy deduction were a deduction on account of income tax for the purposes of the PAYE rules, would have included the amount of the levy deduction.
 
-(6) In this section, PAYE intermediary means a PAYE intermediary as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(6) In this section, PAYE intermediary means a PAYE intermediary as defined in section YA 1 of the Income Tax Act 2007.
 
 1998 No 114 s 382
 
@@ -7317,6 +7328,7 @@ A person who commits an offence against this Act or any regulations made under i
 - Subsection (1)(a) was amended by section [168(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “, or a PAYE intermediary” after the words “an employer” with application to obligations that arise as from 1 April 2004.
 - Subsection (1)(d) was amended by section [168(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “, any PAYE intermediary” after the words “any employer” with application to obligations that arise as from 1 April 2004.
 - Subsection (6) was inserted by section [168(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187134) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to obligations that arise as from 1 April 2004.
+- Section 316(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (6) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -8917,7 +8929,7 @@ ss [6](#DLM100103), [67](#DLM101401)
 
 <a id="DLM104542"></a>
 
-### 1 Rehabilitation
+### Part 1 Rehabilitation
 
 <a id="DLM104543"></a>
 
@@ -9654,13 +9666,13 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 
 <a id="DLM104822"></a>
 
-### 2 Weekly compensation
+### Part 2 Weekly compensation
 
 <a id="DLM104823"></a>
 
 #### 30 Meaning of relevant year
 
-(1) In this Part, **relevant year** means the most recent tax year (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) last ended before the commencement of the period of incapacity.
+(1) In this Part, **relevant year** means the most recent tax year (as defined in section YA 1 of the Income Tax Act 2007) last ended before the commencement of the period of incapacity.
 
 (2) However, in the case of a self-employed person or a shareholder-employee, the relevant year is the most recent year ending with the balance date (whether 31 March or another date) of the self-employed person or shareholder-employee before the commencement of the period of incapacity.
 
@@ -9670,6 +9682,7 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 
 - Clause 30 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Clause 30 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Schedule 1 clause 30(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -10413,7 +10426,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 <a id="DLM105409"></a>
 
-### 3 Lump sum compensation for permanent impairment
+### Part 3 Lump sum compensation for permanent impairment
 
 <a id="DLM105410"></a>
 
@@ -10586,7 +10599,7 @@ If a claimant dies after the completion of the assessment of the degree of perma
 
 <a id="DLM105425"></a>
 
-### 4 Entitlements arising from fatal injuries
+### Part 4 Entitlements arising from fatal injuries
 
 <a id="DLM105426"></a>
 
@@ -11259,24 +11272,28 @@ s [221(2)](#DLM102837)
 
 #### 1
 
-Subject to this schedule, the PAYE rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (the **PAYE rules**) apply, with all necessary modifications, with respect to—
+Subject to this schedule, the PAYE rules of the Income Tax Act 2007 (the **PAYE rules**) apply, with all necessary modifications, with respect to—
 
-- (a) any amount included in the earnings as an employee of an employer as if such amount were a source deduction payment (or, as the case may require, salary or wages) of the employee for the purposes of the PAYE rules; and
+- (a) any amount included in the earnings as an employee of an employer as if such amount were a PAYE income payment (or, as the case may require, salary or wages under section RD 5 of the Income Tax Act 2007) of the employee for the purposes of the PAYE rules; and
 - (b) the levy payable by any employee under this Act as if such levy were income tax; and
-- (c) the deduction required to be made under section [221](#DLM102837) as if such deduction were a tax deduction, which tax deduction is—
+- (c) the deduction required to be made under section [221](#DLM102837) as if such deduction were an amount of tax, amount of tax is—
   - (i) on account of income tax; and
   - (ii) made or required to be made for the purposes of the PAYE rules; and
 - (d) any employer under this Act as if such employer were an employer for the purposes of the PAYE rules; and
-- (db) a PAYE intermediary as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+- (db) a PAYE intermediary as defined in section YA 1 of the Income Tax Act 2007; and
 - (e) any employee under this Act as if such employee were an employee for the purposes of the PAYE rules;—
 
 and every employer, PAYE intermediary, and employee must comply with the requirements of the PAYE rules, to the extent to which the PAYE rules apply by virtue of this schedule.
 
 <details><summary>Amendment history</summary>
 
-- Clause 1 was amended by section [169(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “, PAYE intermediary,” after the words “every employer” with application to obligations that arise as from 1 April 2004.
-- Paragraph (db) was inserted by section [169(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to obligations that arise as from 1 April 2004.
+- Schedule 4 clause 1: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Clause 1 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Clause 1 was amended by section [169(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “, PAYE intermediary,” after the words “every employer” with application to obligations that arise as from 1 April 2004.
+- Schedule 4 clause 1(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 1(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Paragraph (db) was inserted by section [169(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to obligations that arise as from 1 April 2004.
+- Schedule 4 clause 1(db): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11284,16 +11301,23 @@ and every employer, PAYE intermediary, and employee must comply with the require
 
 #### 2
 
-Any deduction made must not be treated as part of or included in any tax deduction made under the PAYE rules on account of income tax.
+Any deduction made must not be treated as part of or included in any amount of tax withheld under the PAYE rules on account of income tax.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 <a id="DLM105486"></a>
 
 #### 3
 
-If the earnings of any employee include a benefit to which section [NC 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, that section applies for the purposes of determining the amount of the deduction required to be made from the benefit under this schedule by the employer providing the benefit.
+If the earnings of any employee include a benefit to which section RD 6 of the Income Tax Act 2007 applies, that section applies for the purposes of determining the amount of the deduction required to be made from the benefit under this schedule by the employer providing the benefit.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 3: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Clause 3 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -11304,13 +11328,15 @@ If the earnings of any employee include a benefit to which section [NC 4](https:
 
 If an employer or a PAYE intermediary makes a deduction under section [221(1)](#DLM102837) and fails to deal with the deduction or any part of it in the manner required by this Act, the deduction, to the extent to which the employer or the PAYE intermediary has not made payment of the deduction to the Corporation or an agent of the Corporation, in the application of the assets of the employer or the PAYE intermediary, ranks—
 
-- (a) equally with the amount of any tax deduction not paid by the employer or the PAYE intermediary, as provided for in section [167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); or
-- (b) if there are no such unpaid tax deductions, in accordance with section [167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), as if the deduction were a tax deduction not paid by the employer or the PAYE intermediary.
+- (a) equally with any amount of tax not paid by the employer or the PAYE intermediary, as provided for in section [167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); or
+- (b) if there are no such unpaid amounts of tax, in accordance with section [167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), as if the deduction were an amount of tax withheld and not paid by the employer or the PAYE intermediary.
 
 <details><summary>Amendment history</summary>
 
 - Clause 4 was amended by section [169(3)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “or a PAYE intermediary” after the words “an employer” with application to obligations that arise as from 1 April 2004.
 - Clause 4 was amended by section [169(3)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “or the PAYE intermediary” after the words “the employer” wherever they occur with application to obligations that arise as from 1 April 2004.
+- Schedule 4 clause 4(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 4 clause 4(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -11318,10 +11344,11 @@ If an employer or a PAYE intermediary makes a deduction under section [221(1)](#
 
 #### 5
 
-In relation to an employee who is a private domestic worker, neither the employer of that employee nor a PAYE intermediary is obliged to make any deduction under section [221(1)](#DLM102837) from amounts paid or provided by the employer in respect of the employment of that employee as a private domestic worker; and section [NC 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies to that employee in respect of such amounts.
+In relation to an employee who is a private domestic worker, neither the employer of that employee nor a PAYE intermediary is obliged to make any deduction under section [221(1)](#DLM102837) from amounts paid or provided by the employer in respect of the employment of that employee as a private domestic worker; and section RD 4 of the Income Tax Act 2007 applies to that employee in respect of such amounts.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 5: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Clause 5 was amended by section [169(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “neither the employer of that employee nor a PAYE intermediary is” for the words “the employer of that employee is not” with application to obligations that arise as from 1 April 2004.
 - Clause 5 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -11347,11 +11374,12 @@ For the purpose of section [221(1)](#DLM102837), the employer of a shareholder-e
 An employer who makes a payment to a shareholder-employee must,—
 
 - (a) within the time within which the employer is required to furnish a return of income under section [33](../1994/166-tax-administration-act-1994.md#DLM351027) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), deliver a statement of the total amount of shareholder-employee earnings paid or payable by the employer for the tax year to which the return relates; and
-- (b) pay, by the date that income tax not previously due and payable is due and payable by the employer as specified in section [MC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the Residual Claims levy payable on such shareholder-employee earnings by virtue of section [193](#DLM102454) or Part [11](#DLM104145) calculated at the rate prescribed in regulations made under this Act, and the earner levy payable by virtue of section [219](#DLM102835) calculated at the rates prescribed by regulations made under this Act.
+- (b) pay, by the date that income tax not previously due and payable is due and payable by the employer as specified in section RA 3 of the Income Tax Act 2007, the Residual Claims levy payable on such shareholder-employee earnings by virtue of section [193](#DLM102454) or Part [11](#DLM104145) calculated at the rate prescribed in regulations made under this Act, and the earner levy payable by virtue of section [219](#DLM102835) calculated at the rates prescribed by regulations made under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 7(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Schedule 4 clause 7(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Clause 7(b) was amended by section [169(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the words “or section MC 2” with application as from the 2002–03 income year.
 - Clause 7(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -11361,10 +11389,11 @@ An employer who makes a payment to a shareholder-employee must,—
 
 #### 8
 
-Neither an employer of any person referred to in section [KC 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) nor a PAYE intermediary is obliged to make any deduction under section [221(1)](#DLM102837) from amounts paid or provided by the employer to that person, unless the employer or the PAYE intermediary makes a tax deduction on account of income tax under the PAYE rules from any such amount.
+Neither an employer of any person referred to in section LC 3 of the Income Tax Act 2007 nor a PAYE intermediary is obliged to make any deduction under section [221(1)](#DLM102837) from amounts paid or provided by the employer to that person, unless the employer or the PAYE intermediary withholds an amount of tax on account of income tax under the PAYE rules from any such amount.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 8: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Clause 8 was amended by section [169(6)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the word “Neither” before the words “An employer” with application to obligations that arise as from 1 April 2004.
 - Clause 8 was amended by section [169(6)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “nor a PAYE intermediary is” for the words “is not” with application to obligations that arise as from 1 April 2004.
 - Clause 8 was amended by section [169(6)(c)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “or the PAYE intermediary” after the words “unless the employer” with application to obligations that arise as from 1 April 2004.
@@ -11376,10 +11405,11 @@ Neither an employer of any person referred to in section [KC 2](https://github.c
 
 #### 9
 
-Despite clause 1, sections [LD 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and [NC 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and section [33A](../1994/166-tax-administration-act-1994.md#DLM351039) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) do not apply to any such amount required to be deducted.
+Despite clause 1, sections LA 3, LA 6, RA 2, RD 10, RD 11, RD 16, RD 18 of the Income Tax Act 2007 and [sections 24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, and section [33A](../1994/166-tax-administration-act-1994.md#DLM351039) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) do not apply to any such amount required to be deducted.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 9: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Clause 9 was amended by section [169(7)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the expression “and NC 14” for the expression “NC 14, and NC 17” with application as from the 2002–03 income year.
 - Clause 9 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -11431,7 +11461,13 @@ In this schedule, **deduction** includes all or part of a deduction required to 
 
 #### 14
 
-No person is chargeable with a penalty under this schedule in respect of any deduction or earner levy payable to the Commissioner as part of a combined tax and earner levy deduction.
+No person is chargeable with a penalty under this schedule in respect of any deduction or earner levy payable to the Commissioner as part of a combined tax and earner-related payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 14: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 <a id="DLM106116"></a>
 
@@ -11519,10 +11555,11 @@ The Corporation may not refund or give credit for any amount under clause [20](#
 
 #### 22
 
-For the purposes of this schedule, **combined tax and earner levy deduction**, **Commissioner**, **employee**, **employer**, **income tax**, **PAYE intermediary**, **salary or wages**, **shareholder-employee**, **source deduction payment**, and **tax deduction** have the same meanings as in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+For the purposes of this schedule, **combined tax and earner-related payment**, **Commissioner**, **employee**, **employer**, **income tax**, **PAYE intermediary**, **PAYE income payment**, **salary or wages**, and **shareholder-employee** have the same meanings as in the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 22: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Clause 22 was amended by section [169(11)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “PAYE intermediary,” after the words “income tax” with application to obligations that arise as from 1 April 2004.
 - Clause 22 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -12585,7 +12622,7 @@ s [339](#DLM104119)
 
 ### 1 General
 
-This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 17 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -12594,3 +12631,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402): [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
