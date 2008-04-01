@@ -2,6 +2,7 @@
 title: "Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/38"
 number: "SR 2006/38"
+made: "2006-03-06"
 gazetted: "2006-03-09"
 ---
 
@@ -9,17 +10,27 @@ gazetted: "2006-03-09"
 
 # Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/38/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/38/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Agriculture and Forestry.
+**Version as at:** 1 April 2008
 
-<a id="DLM369355"></a>
+Silvia Cartwright, Governor-General
 
-## Preamble
+**Order in Council**
 
 At Wellington this 6th day of March 2006
 
-Pursuant to section [166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) and section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), Her Excellency the Governor-General, on the recommendation of the Minister given in accordance with section [39](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), and acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+The Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006 are administered by the Ministry of Agriculture and Forestry.
+
+Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999 and [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999, Her Excellency the Governor-General, on the recommendation of the Minister given in accordance with [section 39](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of the Animal Products Act 1999, and acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM369358"></a>
 
@@ -65,12 +76,12 @@ The prime purpose of the scheme is to identify, monitor, evaluate, and manage th
   - (ii) the BMS undergo primary processing, in any other case:
 - (b) the collection and analysis of samples of BMS and associated things for monitoring under this scheme.
 
-(2) The activities referred to in subclause [(1)(a)](#DLM369363)—
+(2) The activities referred to in subclause (1)(a)—
 
 - (a) include, but are not limited to, relaying, temporary storage, and wet storage occurring in a coastal marine area or a land-based aquaculture facility; but
 - (b) do not include wet storage or other forms of primary processing that are covered by a risk management programme.
 
-(3) In this regulation, **primary processing** has the meaning given it by clauses [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/213-animal-products-definition-of-primary-processor-notice-2000.md) and [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/213-animal-products-definition-of-primary-processor-notice-2000.md) of the [Animal Products (Definition of Primary Processor) Notice 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/213-animal-products-definition-of-primary-processor-notice-2000.md).
+(3) In this regulation, **primary processing** has the meaning given it by [clauses 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/213-animal-products-definition-of-primary-processor-notice-2000.md) and [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/213-animal-products-definition-of-primary-processor-notice-2000.md) of the Animal Products (Definition of Primary Processor) Notice 2000.
 
 <a id="DLM369364"></a>
 
@@ -130,7 +141,7 @@ In these regulations, unless the context otherwise requires,—
 
 **operator** means a harvest operator, transport operator, sorting shed operator, BMS depot operator, or relay operator
 
-**recognised verifier**, or **recognised verifying agency** means a person or agency recognised under section [103](../../../act/public/1999/93-animal-products-act-1999.md#DLM35263) of the Act to perform verification functions or activities for the purposes of this scheme
+**recognised verifier** or **recognised verifying agency** means a person or agency recognised under [section 103](../../../act/public/1999/93-animal-products-act-1999.md#DLM35263) of the Act to perform verification functions or activities for the purposes of this scheme
 
 **relay** means to transfer BMS from a growing area to another growing area for the purpose of reducing pathogens or other contaminants by using the ambient coastal marine area environment or a land-based aquaculture facility as the treatment process
 
@@ -138,13 +149,13 @@ In these regulations, unless the context otherwise requires,—
 
 **sanitary survey** means the written evaluation report of all the environmental factors, including actual and potential pollution sources, that have a bearing on the quality of water or BMS in a growing area
 
-**scheme or regulated control scheme**, means these regulations and any associated specifications, specified requirements, and determinations given or made by the Director-General
+**scheme** or **regulated control scheme**, means these regulations and any associated specifications, specified requirements, and determinations given or made by the Director-General
 
 **sorting shed** means a building or structure where BMS are handled directly after harvesting to enable separation of BMS for farm management, wet storage, relaying, or culling, prior to transport to a processor, wholesaler, or retailer
 
 **sorting shed operator** means a person who is the owner or other person in control of a business involving sorting BMS in sorting sheds
 
-**specification** means a requirement specified by notice under section [167(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Act
+**specification** means a requirement specified by notice under [section 167(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Act
 
 **specified person** means a person specified in specifications for the purposes of this scheme
 
@@ -272,25 +283,25 @@ Every person with overall management or control of the growing of BMS for commer
 
 - (a) ensure that the operation of the farm or other growing area does not contravene the requirements of this scheme; and
 - (b) give relevant specified persons such freedom and access as will allow them to carry out their functions and activities under this scheme, including verification functions and activities; and
-- (c) ensure that sufficient information is provided to the Director-General to enable the Director-General to maintain in the list of growing areas the particulars referred to in regulation [49(1)(b)](#DLM369669).
+- (c) ensure that sufficient information is provided to the Director-General to enable the Director-General to maintain in the list of growing areas the particulars referred to in [regulation 49(1)(b)](#DLM369669).
 
 <a id="DLM369634"></a>
 
 #### 20 Obligation of harvest operators to be registered
 
-No person may harvest BMS for commercial purposes unless the person is registered as a harvest operator under regulation [38](#DLM369656).
+No person may harvest BMS for commercial purposes unless the person is registered as a harvest operator under [regulation 38](#DLM369656).
 
 <a id="DLM369635"></a>
 
 #### 21 Obligation of relay operators to hold permit
 
-No person may operate as a relay operator unless the person holds a relay permit issued under regulation [45](#DLM369664) by an animal product officer.
+No person may operate as a relay operator unless the person holds a relay permit issued under [regulation 45](#DLM369664) by an animal product officer.
 
 <a id="DLM369636"></a>
 
 #### 22 Obligation of transport, sorting shed, and BMS depot operators to be listed
 
-No person may operate as a transport operator, sorting shed operator, or BMS depot operator unless the person is listed as such an operator under regulation [48](#DLM369668).
+No person may operate as a transport operator, sorting shed operator, or BMS depot operator unless the person is listed as such an operator under [regulation 48](#DLM369668).
 
 <a id="DLM369637"></a>
 
@@ -335,9 +346,9 @@ No person may operate as a transport operator, sorting shed operator, or BMS dep
 - (a) that is not open for harvesting; or
 - (b) where harvesting of BMS is prohibited under specifications.
 
-(3) No person may harvest BMS using a vessel or vehicle other than a vessel or vehicle specified in the register under regulation [35(d)](#DLM369653).
+(3) No person may harvest BMS using a vessel or vehicle other than a vessel or vehicle specified in the register under [regulation 35(d)](#DLM369653).
 
-(4) Despite subclause [(2)](#DLM369639), a person may harvest BMS from a growing area that is not open if—
+(4) Despite subclause (2), a person may harvest BMS from a growing area that is not open if—
 
 - (a) it is for the purpose of relaying, depuration, or other post-harvest treatment that minimises contamination and deterioration; and
 - (b) that relaying, depuration, or other treatment is carried out in accordance with specifications.
@@ -348,7 +359,7 @@ No person may operate as a transport operator, sorting shed operator, or BMS dep
 
 (1) The ongoing performance of harvest operators must be verified by a recognised verifier at frequencies and intensities specified in the relevant specifications.
 
-(2) In preparing the initial verification report on each vessel and vehicle used in the harvesting operation referred to in regulation [36(1)(a)](#DLM369654), the recognised verifier must, if required by specifications, conduct an onboard assessment of the harvesting vessel or vehicle to assess—
+(2) In preparing the initial verification report on each vessel and vehicle used in the harvesting operation referred to in [regulation 36(1)(a)](#DLM369654), the recognised verifier must, if required by specifications, conduct an on-board assessment of the harvesting vessel or vehicle to assess—
 
 - (a) the vessel’s or vehicle’s suitability for the harvesting operations to be undertaken; and
 - (b) the vessel’s or vehicle’s compliance with the design and construction requirements of this scheme.
@@ -414,20 +425,20 @@ A laboratory that conducts microbiological, chemical, marine biotoxin, phytoplan
 
 (2) The Director-General or an animal product officer may, in accordance with specifications, declare a growing area to be open or, where necessary to prevent contaminated or potentially contaminated BMS being consumed, to be closed.
 
-(3) The Director-General or an animal product officer must notify affected harvest operators in writing of the status of a growing area and of any change in that status (other than a change in status referred to in subclause [(5)](#DLM369648)).
+(3) The Director-General or an animal product officer must notify affected harvest operators in writing of the status of a growing area and of any change in that status (other than a change in status referred to in subclause (5)).
 
-(4) For the purposes of subclause [(3)](#DLM369648),—
+(4) For the purposes of subclause (3),—
 
 - (a) the Director-General may approve systems for the automatic issue of notifications; and
 - (b) any such automatic notification is deemed to be issued by the Director-General or an animal product officer.
 
-(5) Nothing in this regulation affects the power of the Director-General to impose controls in respect of any growing area under section [81B](../../../act/public/1999/93-animal-products-act-1999.md#DLM35211) of the Act.
+(5) Nothing in this regulation affects the power of the Director-General to impose controls in respect of any growing area under [section 81B](../../../act/public/1999/93-animal-products-act-1999.md#DLM35211) of the Act.
 
 <a id="DLM369649"></a>
 
 #### 33 Listing of growing areas
 
-The Director-General must list all growing areas that the Director-General is aware of in accordance with regulations [48](#DLM369668) and [49](#DLM369669).
+The Director-General must list all growing areas that the Director-General is aware of in accordance with [regulations 48](#DLM369668) and [49](#DLM369669).
 
 <a id="DLM369650"></a>
 
@@ -461,7 +472,7 @@ The Director-General must list all growing areas that the Director-General is aw
 
 The register of harvest operators must contain the following particulars in relation to each operator:
 
-- (a) the name and, address (including the electronic address, if available) of the operator:
+- (a) the name and address (including the electronic address, if available) of the operator:
 - (b) the name, position, or designation of the person or persons nominated by the operator as responsible for the day-to-day management of the harvesting operations (if applicable):
 - (c) the date on which the operator was registered, the latest date of renewal of registration, and the period for which the operator is registered:
 - (d) the name or unique identification number of each vessel and vehicle used in the harvesting operation (if any):
@@ -481,7 +492,7 @@ The register of harvest operators must contain the following particulars in rela
 - (c) such further information and other material as may be required by the Director-General:
 - (d) the fee prescribed in regulations made under the Act (if any).
 
-(2) The application must specify the matters to be shown on the register under regulation [35(a)](#DLM369653), [(b)](#DLM369653), and [(d)](#DLM369653).
+(2) The application must specify the matters to be shown on the register under [regulation 35(a), (b), and (d)](#DLM369653).
 
 (3) The Director-General may require an applicant to supply further information or other material before determining whether or not to register a harvest operator.
 
@@ -493,7 +504,7 @@ The register of harvest operators must contain the following particulars in rela
 
 (1) An application for renewal of registration of a harvest operator must be made by the operator and received by the Director-General at least 1 month before the expiry of the operator’s current registration.
 
-(2) Regulations [36](#DLM369654) (except for regulation [36(1)(a)](#DLM369654) unless the Director-General determines that it is to apply), 38, and 39 apply to an application for renewal as if it were an application for registration, with all necessary modifications.
+(2) [Regulations 36](#DLM369654) (except for regulation 36(1)(a) unless the Director-General determines that it is to apply), [38](#DLM369656), and [39](#DLM369654) apply to an application for renewal as if it were an application for registration, with all necessary modifications.
 
 (3) If the Director-General fails to determine the application for renewal before the date the harvest operator’s current registration expires, the operator is nevertheless deemed to be registered under this scheme until the date the Director-General notifies the operator of his or her determination on the application.
 
@@ -501,15 +512,15 @@ The register of harvest operators must contain the following particulars in rela
 
 #### 38 Registration of harvest operators
 
-(1) Subject to subclause [(2)](#DLM369656), the Director-General must register an applicant as a harvest operator if satisfied that—
+(1) Subject to subclause (2), the Director-General must register an applicant as a harvest operator if satisfied that—
 
 - (a) the initial verification report confirms that the applicant’s vessel or vehicle meets the suitability requirements; and
-- (b) the applicant is resident in New Zealand within the meaning of section [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [OE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (b) the applicant is resident in New Zealand within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007.
 
 (2) The Director-General may decline to register an applicant if he or she considers that—
 
-- (a) there has in the past been a serious or repeated failure by the applicant to comply with the duties specified in regulation [23](#DLM369637); or
-- (b) there are other good grounds for considering that the applicant is likely in the future to fail to comply with the duties specified in regulation [23](#DLM369637).
+- (a) there has in the past been a serious or repeated failure by the applicant to comply with the duties specified in [regulation 23](#DLM369637); or
+- (b) there are other good grounds for considering that the applicant is likely in the future to fail to comply with the duties specified in [regulation 23](#DLM369637).
 
 (3) Registration may be subject to such reasonable conditions as to harvesting operations as the Director-General may specify.
 
@@ -517,35 +528,41 @@ The register of harvest operators must contain the following particulars in rela
 
 - (a) the registration identifier of the operator; and
 - (b) the period of registration; and
-- (c) any conditions imposed under subclause [(3)](#DLM369656).
+- (c) any conditions imposed under subclause (3).
 
 (5) Registration of a harvest operator under this regulation continues in force for the period specified on the notice of registration, unless—
 
-- (a) the operator is deregistered under regulation [43](#DLM369661); or
-- (b) the registration is surrendered under regulation [44](#DLM369662).
+- (a) the operator is deregistered under [regulation 43](#DLM369661); or
+- (b) the registration is surrendered under [regulation 44](#DLM369662).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 <a id="DLM369657"></a>
 
 #### 39 Refusal to register
 
-(1) If, after considering an application and any further information or material supplied under regulation [36](#DLM369654), the Director-General proposes to refuse to register a person as a harvest operator the Director-General must give the applicant—
+(1) If, after considering an application and any further information or material supplied under [regulation 36](#DLM369654), the Director-General proposes to refuse to register a person as a harvest operator, the Director-General must give the applicant—
 
 - (a) a notice containing such particulars as will clearly inform the applicant of the grounds on which the Director-General proposes to refuse to register; and
 - (b) a reasonable opportunity to make written submissions or be heard in respect of the matter.
 
 (2) Where the Director-General finally determines to refuse to register a person as a harvest operator, the Director-General must as soon as practicable notify that fact to the applicant in writing, giving reasons.
 
-(3) If a person acting under the delegated authority of the Director-General declines to register a person as a harvest operator, the applicant may seek a review of that decision under section [162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
+(3) If a person acting under the delegated authority of the Director-General declines to register a person as a harvest operator, the applicant may seek a review of that decision under [section 162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
 
 <a id="DLM369658"></a>
 
 #### 40 Conditions on registration
 
-(1) The Director-General may from time to time, by written notification, impose on a person registered as a harvest operator reasonable conditions as to harvesting operations, or revoke or amend any conditions imposed under regulation [38(3)](#DLM369656) or this subclause.
+(1) The Director-General may from time to time, by written notification, impose on a person registered as a harvest operator reasonable conditions as to harvesting operations, or revoke or amend any conditions imposed under [regulation 38(3)](#DLM369656) or this subclause.
 
 (2) The imposition, revocation, or amendment takes effect on the date specified in the notification, which may not be before the date on which the notice is received.
 
-(3) If a person acting under the delegated authority of the Director-General imposes or amends any conditions under this regulation or under regulation [38(3)](#DLM369656), the harvest operator may seek a review of that decision under section [162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
+(3) If a person acting under the delegated authority of the Director-General imposes or amends any conditions under this regulation or under [regulation 38(3)](#DLM369656), the harvest operator may seek a review of that decision under [section 162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
 
 <a id="DLM369659"></a>
 
@@ -565,8 +582,8 @@ The register of harvest operators must contain the following particulars in rela
 
 (1) The Director-General may at any time suspend any or all the operations of a registered harvest operator (including the use of any vessel or vehicle) for a period of up to 3 months if satisfied that—
 
-- (a) there has been a serious or repeated failure by the operator to comply with the duties specified in regulation [23](#DLM369637); or
-- (b) the harvest operator has failed to comply with any conditions imposed under regulation [38(3)](#DLM369656) or regulation [40](#DLM369658).
+- (a) there has been a serious or repeated failure by the operator to comply with the duties specified in [regulation 23](#DLM369637); or
+- (b) the harvest operator has failed to comply with any conditions imposed under [regulation 38(3)](#DLM369656) or [regulation 40](#DLM369658).
 
 (2) The Director-General may impose conditions and requirements in respect of the implementation and operation of a suspension under this regulation.
 
@@ -586,9 +603,9 @@ The register of harvest operators must contain the following particulars in rela
 
 (7) A suspension does not affect any other actions that the Director-General may take under this regulation.
 
-(8) Where operations are suspended under this regulation, the Director-General may direct the operator or person in charge to take action appropriate to deal with any affected BMS, and may exercise any of his or her other powers under section [82](../../../act/public/1999/93-animal-products-act-1999.md#DLM35214) of the Act.
+(8) Where operations are suspended under this regulation, the Director-General may direct the operator or person in charge to take action appropriate to deal with any affected BMS, and may exercise any of his or her other powers under [section 82](../../../act/public/1999/93-animal-products-act-1999.md#DLM35214) of the Act.
 
-(9) If a person acting under the delegated authority of the Director-General suspends any operations under this section, the harvest operator may seek a review of the suspension under section [162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
+(9) If a person acting under the delegated authority of the Director-General suspends any operations under this section, the harvest operator may seek a review of the suspension under [section 162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
 
 <a id="DLM369661"></a>
 
@@ -596,8 +613,8 @@ The register of harvest operators must contain the following particulars in rela
 
 (1) The Director-General may remove a harvest operator from the register of harvest operators if satisfied that—
 
-- (a) there has been a serious or repeated failure by the operator to comply with the duties specified in regulation [23](#DLM369637); or
-- (b) the operator fails to comply with regulation [38(1)(b)](#DLM369656), or fails to comply with any condition imposed under regulation [38(3)](#DLM369656) or regulation [40](#DLM369658), being a failure to comply that—
+- (a) there has been a serious or repeated failure by the operator to comply with the duties specified in [regulation 23](#DLM369637); or
+- (b) the operator fails to comply with [regulation 38(1)(b)](#DLM369656), or fails to comply with any condition imposed under regulation 38(3) or [regulation 40](#DLM369658), being a failure to comply that—
   - (i) arose after the operator’s registration; or
   - (ii) first came to the attention of the Director-General after the operator’s registration; or
 - (c) any failure to pay the registration fee or any other charge or fee prescribed under regulations made under the Act by the due date has persisted for more than 30 days; or
@@ -608,16 +625,16 @@ The register of harvest operators must contain the following particulars in rela
 - (a) notify the operator in writing of his or her intention, giving the reasons for that intention and the facts and assumptions on which it is based; and
 - (b) give the operator a reasonable opportunity, within the time specified in the written notice, to provide evidence, information, and submissions as to why the operator should not be removed from the register.
 
-(3) After considering the material (if any) supplied by the operator under subclause [(2)(b)](#DLM369661), the Director-General must—
+(3) After considering the material (if any) supplied by the operator under subclause (2)(b), the Director-General must—
 
 - (a) make a final decision as to whether or not to remove the harvest operator from the register; and
 - (b) as soon as practicable—
   - (i) notify the operator of the decision in writing, giving reasons and the facts or assumptions on which the decision is based, in the case of a decision to deregister the operator; and
   - (ii) notify the relevant recognised verifying agency of the decision to remove the harvest operator from the register.
 
-(4) Where a harvest operator is removed from the register under this regulation, the Director-General may direct the operator or person in charge to take action appropriate to deal with any affected BMS, and may exercise any of his or her other powers under section [82](../../../act/public/1999/93-animal-products-act-1999.md#DLM35214) of the Act.
+(4) Where a harvest operator is removed from the register under this regulation, the Director-General may direct the operator or person in charge to take action appropriate to deal with any affected BMS, and may exercise any of his or her other powers under [section 82](../../../act/public/1999/93-animal-products-act-1999.md#DLM35214) of the Act.
 
-(5) If a person acting under the delegated authority of the Director-General deregisters a harvest operator, the person who was the operator may seek a review of that decision under section [162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
+(5) If a person acting under the delegated authority of the Director-General deregisters a harvest operator, the person who was the operator may seek a review of that decision under [section 162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
 
 <a id="DLM369662"></a>
 
@@ -631,7 +648,7 @@ The register of harvest operators must contain the following particulars in rela
 - (b) surrender the notice of registration to the Director-General; and
 - (c) notify the appropriate recognised verifying agency of that fact.
 
-(3) At the same time as an operator gives notification under subclause [(1)](#DLM369662) or subclause [(2)](#DLM369662), the operator must also notify the Director-General of how it is proposed to deal with any remaining BMS covered by this regulated control scheme.
+(3) At the same time as an operator gives notification under subclause (1) or subclause (2), the operator must also notify the Director-General of how it is proposed to deal with any remaining BMS covered by this regulated control scheme.
 
 (4) The Director-General may approve or agree to any such proposal subject to conditions, and the operator must comply with those conditions.
 
@@ -655,19 +672,19 @@ An animal product officer must grant a relay permit to a person applying for it 
 
 #### 46 Conditions on permit
 
-(1) An animal product officer may, by written notification, either on the initial grant of the permit or subsequently, attach any reasonable conditions to a permit granted under regulation [45](#DLM369664) for the purpose of ensuring the suitability of BMS for its intended purpose.
+(1) An animal product officer may, by written notification, either on the initial grant of the permit or subsequently, attach any reasonable conditions to a permit granted under [regulation 45](#DLM369664) for the purpose of ensuring the suitability of BMS for its intended purpose.
 
-(2) An animal product officer may revoke or reasonably amend any conditions imposed under subclause [(1)](#DLM369665).
+(2) An animal product officer may revoke or reasonably amend any conditions imposed under subclause (1).
 
 <a id="DLM369666"></a>
 
 #### 47 Revocation of permit
 
-(1) An animal product officer may revoke a permit granted under regulation [45](#DLM369664) if satisfied that—
+(1) An animal product officer may revoke a permit granted under [regulation 45](#DLM369664) if satisfied that—
 
 - (a) the permit holder has failed to comply with—
   - (i) any relevant specifications; or
-  - (ii) any condition attached to the permit under regulation [46](#DLM369665); or
+  - (ii) any condition attached to the permit under [regulation 46](#DLM369665); or
 - (b) any failure to pay the prescribed permit fee or other charge or fee prescribed under regulations made under the Act by the due date has persisted for more than 30 days.
 
 (2) Before revoking a permit, the animal product officer must—
@@ -675,12 +692,12 @@ An animal product officer must grant a relay permit to a person applying for it 
 - (a) notify the permit holder in writing of his or her intention, giving the reasons for that intention and the facts and assumptions on which it is based; and
 - (b) give the permit holder a reasonable opportunity, within the time specified in the written notice, to provide evidence, information, and submissions as to why the permit should not be revoked.
 
-(3) After considering the material (if any) supplied by the permit holder under subclause [(2)(b)](#DLM369666), the animal product officer must—
+(3) After considering the material (if any) supplied by the permit holder under subclause (2)(b), the animal product officer must—
 
 - (a) make a final decision as to whether or not to revoke the permit; and
 - (b) as soon as practicable, notify the permit holder of the decision in writing, giving reasons and the facts or assumptions on which the decision is based, in the case of a decision to revoke the permit.
 
-(4) A person whose permit has been revoked under this regulation may seek a review of the decision by the Director-General or by a person designated by the Director-General who was not involved in the decision to revoke the permit, and subsections [(3) to (8)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of section 162 of the Act apply in relation to any such review.
+(4) A person whose permit has been revoked under this regulation may seek a review of the decision by the Director-General or by a person designated by the Director-General who was not involved in the decision to revoke the permit, and subsections (3) to (8) of [section 162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act apply in relation to any such review.
 
 ### Listing of growing areas and of transport, sorting shed, and BMS depot operators
 
@@ -732,7 +749,7 @@ A person who wishes to be a transport operator, sorting shed operator, or BMS de
 
 (2) Where the Director-General determines to list an applicant as a transport, sorting shed, or BMS depot operator, the Director-General must—
 
-- (a) include the applicant and the applicant’s operation on the list under regulation [48](#DLM369668); and
+- (a) include the applicant and the applicant’s operation on the list under [regulation 48](#DLM369668); and
 - (b) notify the applicant in writing accordingly.
 
 <a id="DLM369672"></a>
@@ -751,21 +768,21 @@ If the Director-General determines to refuse to list an applicant as a transport
 (1) The Director-General may remove any transport, sorting shed, or BMS depot operator from the list if—
 
 - (a) the listed operator so requests; or
-- (b) the Director-General is satisfied that the criteria referred to in regulation [51](#DLM369671) no longer apply, or the person no longer operates as a transport, sorting shed, or BMS depot operator; or
+- (b) the Director-General is satisfied that the criteria referred to in [regulation 51](#DLM369671) no longer apply, or the person no longer operates as a transport, sorting shed, or BMS depot operator; or
 - (c) any failure to pay the listing fee (if any) by the due date has persisted for more than 30 days.
 
-(2) Before delisting an operator on any of the grounds referred to in subclause [(1)(b)](#DLM369673) and [(c)](#DLM369673), the Director-General must—
+(2) Before delisting an operator on any of the grounds referred to in subclause (1)(b) and (c), the Director-General must—
 
 - (a) notify the operator in writing of his or her intention; and
 - (b) give the operator a reasonable opportunity, within the time specified in the written notice, to explain why he or she should not be delisted, or to pay the unpaid fee.
 
-(3) The delisting of an operator under this section does not affect the right of a person to make a further application for listing under regulation [50](#DLM369670).
+(3) The delisting of an operator under this section does not affect the right of a person to make a further application for listing under [regulation 50](#DLM369670).
 
 <a id="DLM369674"></a>
 
 #### 54 Review of decision to refuse to list, or to delist
 
-If a person acting under the delegated authority of the Director-General refuses an application to list a person as a transport, sorting shed, or BMS depot operator, or delists an operator, the person aggrieved by the decision may seek a review of the decision under section [162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
+If a person acting under the delegated authority of the Director-General refuses an application to list a person as a transport, sorting shed, or BMS depot operator, or delists an operator, the person aggrieved by the decision may seek a review of the decision under [section 162](../../../act/public/1999/93-animal-products-act-1999.md#DLM36111) of the Act.
 
 <a id="DLM369675"></a>
 
@@ -783,17 +800,17 @@ Every person listed as a transport, sorting shed, or BMS depot operator is liabl
 
 #### 56 Offences
 
-(1) A person commits an offence for the purposes of section [135(1)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM35758) of the Act who fails to comply with—
+(1) A person commits an offence for the purposes of [section 135(1)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM35758) of the Act who fails to comply with—
 
-- (a) regulation [19](#DLM369633) (obligations of growers); or
-- (b) regulation [20](#DLM369634) (obligation of harvest operators to register); or
-- (c) regulation [21](#DLM369635) (obligation of relay operators to hold permit); or
-- (d) regulation [22](#DLM369636) (obligation of transport, sorting shed, and BMS depot operators to be listed); or
-- (e) regulation [23](#DLM369637) (duties of harvest operators); or
-- (f) regulation [25(2)](#DLM369639) or [25(3)](#DLM369639) (harvesting from growing area in certain circumstances); or
-- (g) any conditions imposed under regulation [38(3)](#DLM369656) or regulation [40](#DLM369658) or regulation [46](#DLM369665).
+- (a) [regulation 19](#DLM369633) (obligations of growers); or
+- (b) [regulation 20](#DLM369634) (obligation of harvest operators to register); or
+- (c) [regulation 21](#DLM369635) (obligation of relay operators to hold permit); or
+- (d) [regulation 22](#DLM369636) (obligation of transport, sorting shed, and BMS depot operators to be listed); or
+- (e) [regulation 23](#DLM369637) (duties of harvest operators); or
+- (f) [regulation 25(2)](#DLM369639) or 25(3) (harvesting from growing area in certain circumstances); or
+- (g) any conditions imposed under [regulation 38(3)](#DLM369656) or [regulation 40](#DLM369658) or [regulation 46](#DLM369665).
 
-(2) A person who commits such an offence is liable to the penalty specified in section [135(3)](../../../act/public/1999/93-animal-products-act-1999.md#DLM35758) of the Act.
+(2) A person who commits such an offence is liable to the penalty specified in [section 135(3)](../../../act/public/1999/93-animal-products-act-1999.md#DLM35758) of the Act.
 
 ### Transitional provisions
 
@@ -801,31 +818,31 @@ Every person listed as a transport, sorting shed, or BMS depot operator is liabl
 
 #### 57 Transitional provisions: interpretation
 
-In regulations [58 to 60](#DLM369682), the **1995 Circular** means the New Zealand Fishing Industry Agreed Implementation Standards IAIS 005.1 Shellfish Quality Assurance Circular 1995, available at offices of the Ministry.
+In [regulations 58 to 60](#DLM369682), the **1995 Circular** means the *New Zealand Fishing Industry Agreed Implementation Standards IAIS 005.1 Shellfish Quality Assurance Circular 1995*, available at offices of the Ministry.
 
 <a id="DLM369682"></a>
 
 #### 58 Harvest operators, vessels, and vehicles
 
-(1) Every person who is listed as a shellfish harvester in the list referred to in section 5.2.3 of the 1995 Circular is deemed to be registered as a harvest operator under regulation [38](#DLM369656) until the earliest of the following:
+(1) Every person who is listed as a shellfish harvester in the list referred to in section 5.2.3 of the 1995 Circular is deemed to be registered as a harvest operator under [regulation 38](#DLM369656) until the earliest of the following:
 
 - (a) the expiry of the term of that listing; or
-- (b) the expiry of 6 months from the date of commencement of these regulations (but subject to subclause [(3)](#DLM369682)); or
-- (c) the deregistration of the person under regulation [43](#DLM369661).
+- (b) the expiry of 6 months from the date of commencement of these regulations (but subject to subclause (3)); or
+- (c) the deregistration of the person under [regulation 43](#DLM369661).
 
 (2) Every vessel or vehicle approved under section 5.2.4 of the 1995 Circular may be used in the relevant harvest operator’s harvest operations until the earliest of the following:
 
 - (a) the expiry of the term of the approval; or
-- (b) the expiry of 6 months from the date of commencement of these regulations (but subject to subclause [(3)](#DLM369682)); or
-- (c) the suspension of the use of the vessel or vehicle in the harvest operations under regulation [42](#DLM369660).
+- (b) the expiry of 6 months from the date of commencement of these regulations (but subject to subclause (3)); or
+- (c) the suspension of the use of the vessel or vehicle in the harvest operations under [regulation 42](#DLM369660).
 
-(3) Despite subclauses [(1)](#DLM369682) and [(2)](#DLM369682), if a person to whom subclause [(1)](#DLM369682) applies submits a properly made application for registration as a harvest operator under regulation [36](#DLM369654) not less than 30 days before the expiry of the 6-month period referred to in subclause [(1)(b)](#DLM369682), that person is deemed to be registered as a harvest operator, and may use any vessel or vehicle to which subclause [(2)](#DLM369682) applies, until the application for registration is determined.
+(3) Despite subclauses (1) and (2), if a person to whom subclause (1) applies submits a properly made application for registration as a harvest operator under [regulation 36](#DLM369654) not less than 30 days before the expiry of the 6-month period referred to in subclause (1)(b), that person is deemed to be registered as a harvest operator, and may use any vessel or vehicle to which subclause (2) applies, until the application for registration is determined.
 
 <a id="DLM369683"></a>
 
 #### 59 Certain relay operators deemed to hold permits
 
-Every person who holds a permit referred to in section 4.3.1 of the 1995 Circular is deemed to hold a permit to operate as a relay operator granted under regulation [45](#DLM369664) until the earlier of—
+Every person who holds a permit referred to in section 4.3.1 of the 1995 Circular is deemed to hold a permit to operate as a relay operator granted under [regulation 45](#DLM369664) until the earlier of—
 
 - (a) the expiry of the permit according to its terms; or
 - (b) the revocation of the permit by an animal product officer.
@@ -839,12 +856,12 @@ Every person who holds a permit referred to in section 4.3.1 of the 1995 Circula
 - (a) its reclassification under this scheme; or
 - (b) the expiry of 6 months from the date of commencement of these regulations.
 
-(2) Every person who is listed as a shellfish harvester or road transport operator in the list referred to in section 5.2.3 of the 1995 Circular is deemed to be listed as a transport operator under regulation [48](#DLM369668) until the earlier of—
+(2) Every person who is listed as a shellfish harvester or road transport operator in the list referred to in section 5.2.3 of the 1995 Circular is deemed to be listed as a transport operator under [regulation 48](#DLM369668) until the earlier of—
 
 - (a) the expiry of the term of that listing; or
 - (b) the expiry of 6 months from the date of commencement of these regulations.
 
-(3) Every person who operates a sorting shed that is approved under section 5.7.2 or is on the list of approved sorting sheds referred to in section 5.7.4 of the 1995 Circular is deemed to be listed as a sorting shed operator under regulation [48](#DLM369668) until the earlier of—
+(3) Every person who operates a sorting shed that is approved under section 5.7.2 or is on the list of approved sorting sheds referred to in section 5.7.4 of the 1995 Circular is deemed to be listed as a sorting shed operator under [regulation 48](#DLM369668) until the earlier of—
 
 - (a) the expiry of the term of the approval; or
 - (b) the expiry of 6 months from the date of commencement of these regulations.
@@ -853,27 +870,64 @@ Every person who holds a permit referred to in section 4.3.1 of the 1995 Circula
 
 <a id="DLM369686"></a>
 
-#### 61 [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) amended
+#### 61 Food (Safety) Regulations 2002 amended
 
 The [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) are amended—
 
-- (a) by revoking the definition of **shellfish** in regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md):
-- (b) by revoking regulations [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) and [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md):
-- (c) by omitting from regulation [22(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) the words “or regulation 19”:
-- (d) by revoking regulation [23(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) and [(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md).
+- (a) by revoking the definition of **shellfish** in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md):
+- (b) by revoking [regulations 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) and [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md):
+- (c) by omitting from [regulation 22(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) the words “or regulation 19”:
+- (d) by revoking [regulation 23(1)(l) and (m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md).
 
-Diane Morcom,
-
-Clerk of the Executive Council.
-
-<a id="DLM369688"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 June 2006, impose a regulated control scheme under Part [3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) in respect of the commercial growing, harvesting, sorting, and transporting of bivalve molluscan shellfish.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 9 March 2006.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006. The reprint incorporates all the amendments to the Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006 as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
