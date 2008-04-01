@@ -2,6 +2,7 @@
 title: "Taxation Review Authorities Regulations 1998"
 work: "secondary-legislation/pco-drafted/1998/460"
 number: "SR 1998/460"
+made: "1998-12-18"
 gazetted: "1998-12-22"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1998-12-22"
 
 # Taxation Review Authorities Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Inland Revenue Department.
 
@@ -154,12 +161,104 @@ A disputant must file 3 copies of a notice of claim with the Registrar of the Au
 
 <a id="DLM272207"></a>
 
-#### 10 Filing fees
+#### 10 Filing fee
 
-The fees payable to the Registrar on the filing of a notice of claim are as follows:
+The disputant must pay a filing fee of $400 to the Registrar at the time of filing a notice of claim.
 
-- (a) A filing fee of $50 in respect of a notice of claim filed in the small claims jurisdiction; and
-- (b) A filing fee of $100 in respect of a notice of claim filed in the general jurisdiction.
+<details><summary>Amendment history</summary>
+
+- Regulation 10: substituted, on 1 April 2008, by [regulation 4](../2008/83-taxation-review-authorities-amendment-regulations-2008.md#DLM1221207) of the Taxation Review Authorities Amendment Regulations 2008 (SR 2008/83).
+
+</details>
+
+<a id="DLM1262803"></a>
+
+#### 10A Power to waive filing fees
+
+(1) The disputant may apply to the Registrar for a waiver of the filing fee payable under [regulation 10](#DLM272207).
+
+(2) The Registrar may waive the filing fee payable by the disputant if satisfied,—
+
+- (a) on the basis of one of the criteria specified in subclause (3), that the disputant is unable to pay the fee; or
+- (b) that the proceeding,—
+  - (i) on the basis of one of the criteria specified in subclause (4), concerns a matter of genuine public interest; and
+  - (ii) is unlikely to be commenced or continued unless the fee is waived.
+
+(3) For the purposes of these regulations, a disputant is unable to pay the filing fee sought to be waived if—
+
+- (a) the disputant has been granted legal aid in respect of the matter for which the fee is payable; or
+- (b) the disputant has not been granted legal aid in respect of the matter for which the fee is payable and the disputant—
+  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), or (j) of the definition of **income-tested benefit** in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
+  - (iii) would otherwise suffer undue financial hardship if he or she paid the fee.
+
+(4) For the purposes of these regulations, a proceeding that concerns a matter of genuine public interest is—
+
+- (a) a proceeding that has been or is intended to be commenced to determine a question of law that is of significant interest to the public or to a substantial section of the public; or
+- (b) a proceeding that—
+  - (i) raises issues of significant interest to the public or to a substantial section of the public; and
+  - (ii) has been or is intended to be commenced by an organisation that, by its governing enactment, constitution, or rules, is expressly or by necessary implication required to promote matters in the public interest.
+
+(5) An application under subclause (1) must be made in a form approved for the purpose by the chief executive of the Ministry of Justice unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 April 2008, by [regulation 4](../2008/83-taxation-review-authorities-amendment-regulations-2008.md#DLM1221207) of the Taxation Review Authorities Amendment Regulations 2008 (SR 2008/83).
+
+</details>
+
+<a id="DLM1262805"></a>
+
+#### 10B Payment of fee may be postponed pending determination of application for waiver or review
+
+(1) The Registrar may, on application by a person who is awaiting the determination of an application under [regulation 10A(1)](#DLM1262803), postpone the payment of the fee to which the application relates until the date on which the person is notified of the determination.
+
+(2) The Registrar may exercise the power under subclause (1) if satisfied that the person awaiting the determination of his or her application would be prejudiced if the matter to which the fee relates did not proceed before the determination.
+
+(3) An application under subclause (1) must be made in a form approved for the purpose by the chief executive of the Ministry of Justice unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10B: inserted, on 1 April 2008, by [regulation 4](../2008/83-taxation-review-authorities-amendment-regulations-2008.md#DLM1221207) of the Taxation Review Authorities Amendment Regulations 2008 (SR 2008/83).
+
+</details>
+
+<a id="DLM1262806"></a>
+
+#### 10C Recovery of postponed fee
+
+(1) This regulation applies to a fee (the **fee**) that has been postponed under [regulation 10B](#DLM1262805).
+
+(2) If the effect of a determination under [regulation 10A](#DLM1262803) is that the fee is not to be waived, the fee—
+
+- (a) must be paid, without delay, to the Registrar; and
+- (b) is recoverable as a debt due to the Crown in any court of competent jurisdiction.
+
+(3) Following a determination that has the effect referred to in subclause (2), the person responsible for paying the fee may not take a step in the proceeding to which the fee relates unless the fee is paid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10C: inserted, on 1 April 2008, by [regulation 4](../2008/83-taxation-review-authorities-amendment-regulations-2008.md#DLM1221207) of the Taxation Review Authorities Amendment Regulations 2008 (SR 2008/83).
+
+</details>
+
+<a id="DLM1262808"></a>
+
+#### 10D Power to refund fees
+
+(1) The Registrar may, on application made to him or her, refund a fee that has already been paid if satisfied that—
+
+- (a) no application, under [regulation 10A](#DLM1262803), for a waiver of the fee was made; and
+- (b) the fee would have been waived, in accordance with [regulation 10A](#DLM1262803), had such an application been made; and
+- (c) the criteria that would have justified that waiver still apply at the date of the application for the refund.
+
+(2) An application under subclause (1) must be made in a form approved for the purpose by the chief executive of the Ministry of Justice unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10D: inserted, on 1 April 2008, by [regulation 4](../2008/83-taxation-review-authorities-amendment-regulations-2008.md#DLM1221207) of the Taxation Review Authorities Amendment Regulations 2008 (SR 2008/83).
+
+</details>
 
 <a id="DLM272208"></a>
 
@@ -519,7 +618,7 @@ Reg [7(1)](#DLM272204)
 | In the Taxation Review Authority |  |  |
 |  | No | / . |
 | *Jurisdiction* | \[*Specify General or Small Claims*\] |  |
-| *In the Matter of* | \[*Specify the appropriate Act(s), for example the Income Tax Act 1994, the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)*\] |  |
+| *In the Matter of* | \[*Specify the appropriate Act(s), for example the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the Income Tax Act 2007, or the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)*\] |  |
 | *Between* | \[*Full name, address, and occupation*\] |  |
 |  | Disputant |  |
 | *And* | **THE COMMISSIONER OF INLAND REVENUE** |  |
@@ -545,6 +644,7 @@ Reg [7(1)](#DLM272204)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 1: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Form 1 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 1994, the Income Tax Act 2004” for the words “Income Tax Act 1976, the Income Tax Act 1994”.
 
 </details>
@@ -564,3 +664,19 @@ These regulations, which come into force on the 28th day after the date of their
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 December 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Taxation Review Authorities Regulations 1998. It incorporates all the amendments to the Taxation Review Authorities Regulations 1998 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Taxation Review Authorities Amendment Regulations 2008](../2008/83-taxation-review-authorities-amendment-regulations-2008.md#DLM1221200) (SR 2008/83)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
