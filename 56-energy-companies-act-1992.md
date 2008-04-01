@@ -9,9 +9,9 @@ assent: "1992-06-25"
 
 # Energy Companies Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 25 June 1992
 
@@ -1066,12 +1066,12 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 (1) For the purposes of the Inland Revenue Acts, and any other enactment that imposes or provides for the collection of a tax, duty, levy, or other charge, a Board and its successor company shall be deemed to be the same person.
 
-(2) For the purposes of sections [IE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [IG 2(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the person or persons on whom voting interests or, in any case where a market value circumstance exists, market value interests in a Board's successor company are conferred—
+(2) For the purposes of section IA 5 of the Income Tax Act 2007, the person or persons on whom voting interests or, in any case where a market value circumstance exists, market value interests in a Board's successor company are conferred—
 
 - (a) By reason of the vesting in that person or those persons, by virtue of section [47(1)(b)](#DLM267788) of this Act, of shares in that company; or
 - (b) By reason of the issue to that person or those persons, pursuant to section [48(3)](#DLM267789) of this Act, of equity securities in that company—
 
-shall be deemed to be the same persons as those persons who, immediately before the appointed day in relation to that Board, were deemed by the Income Tax Act 2004 to hold shares in that Board.
+shall be deemed to be the same persons as those persons who, immediately before the appointed day in relation to that Board, were treated by the Income Tax Act 2007 as holding shares in that Board.
 
 (3) Neither—
 
@@ -1080,15 +1080,17 @@ shall be deemed to be the same persons as those persons who, immediately before 
 
 shall constitute a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
 
-(4) In this section, the terms **voting interest**, **market value circumstance**, and **market value interest** have the same meanings as they have in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(4) In this section, the terms **voting interest**, **market value circumstance**, and **market value interest** have the same meanings as they have in the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Section 54 was substituted, as from 1 July 1992, by section [5](123-energy-companies-amendment-act-1992.md#DLM285403) Energy Companies Amendment Act 1992 (1992 No 123).
+- Section 54(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “sections IE 1, IF 1, IG 2(1)(b) and IG 2(2)(e) of the Income Tax Act 1994” for the words “sections 188, 191A(1)(b), and 191A (2)(e) of the Income Tax Act 1976”.
 - Subsection (2) was amended by section YB 1 Income Tax Act 1994 (1994 No 164) (as amended by section 428 Taxation (Core Provisions) Act 1996 (1996 No 67)) by substituting the expression “section IG 2 (1)” for the expression “section IG 2(1)(b)” with application as from the 1997-98 income year.
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 54(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -1206,30 +1208,33 @@ unless there is in force an express commitment by the local authority that the u
 
 (1) Where any energy undertaking of a local authority is transferred to an energy company in accordance with this Act, then, for the purposes of the Inland Revenue Acts, and any other enactment that imposes or provides for the collection of a tax, duty, levy, or other charge, that local authority (in its capacity as an energy trading operator within the meaning given to that term by section OB 1 of the Income Tax Act 1994 immediately before the repeal of that Act) and that energy company shall be deemed to be the same person.
 
-(2) Where an energy undertaking of a local authority is transferred to an energy company in accordance with this Act, then, for the purposes of sections [IE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [IG 2(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the person or persons on whom voting interests or, in any case where a market value circumstance exists, market value interests in that energy company are conferred by reason of the allocation, to that person or those persons, in accordance with an approved establishment plan, of equity securities in that company shall be deemed to be the same persons as those persons who, immediately before the transfer of that undertaking to that energy company, were deemed by the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to hold shares in that local authority (in its capacity as an energy trading operator within the meaning given to that term by section OB 1 of the Income Tax Act 1994 immediately before the repeal of that Act).
+(2) Where an energy undertaking of a local authority is transferred to an energy company in accordance with this Act, then, for the purposes of section IA 5 of the Income Tax Act 2007, the person or persons on whom voting interests or, in any case where a market value circumstance exists, market value interests in that energy company are conferred by reason of the allocation, to that person or those persons, in accordance with an approved establishment plan, of equity securities in that company shall be deemed to be the same persons as those persons who, immediately before the transfer of that undertaking to that energy company, were treated by the Income Tax Act 2007 as holding shares in that local authority (in its capacity as an energy trading operator within the meaning given to that term by section OB 1 of the Income Tax Act 1994 immediately before the repeal of that Act).
 
-(3) Notwithstanding anything in subsection [(1)](#DLM268318) of this section, where an energy undertaking of a local authority is transferred to 2 or more energy companies in accordance with this Act, then, for the purposes of sections [IE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [IG 2(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), if any net loss as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that local authority (in its capacity as an energy trading operator within the meaning given to that term by section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) immediately before the repeal of that Act) is taken into account in the accounts of 1 of the energy companies to which that energy undertaking is so transferred, that net loss as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) may not be taken into account in the accounts of any other energy company.
+(3) Notwithstanding anything in subsection [(1)](#DLM268318) of this section, where an energy undertaking of a local authority is transferred to 2 or more energy companies in accordance with this Act, then, for the purposes of section IA 5 of the Income Tax Act 2007, if any net loss as defined in section YA 1 of the Income Tax Act 2007 of that local authority (in its capacity as an energy trading operator within the meaning given to that term by section YA 1 of the Income Tax Act 2007 immediately before the repeal of that Act) is taken into account in the accounts of 1 of the energy companies to which that energy undertaking is so transferred, that net loss as defined in section YA 1 of the Income Tax Act 2007 may not be taken into account in the accounts of any other energy company.
 
 (4) This section shall apply in relation to any company or entity to which section [81](#DLM268368) of this Act applies as if it were an energy company.
 
-(5) In this section, the terms **voting interest**, **market value circumstance**, and **market value interest** have the same meanings as they have in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(5) In this section, the terms **voting interest**, **market value circumstance**, and **market value interest** have the same meanings as they have in the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Section 62 was substituted, as from 1 July 1992, by section [7](123-energy-companies-amendment-act-1992.md#DLM285405) Energy Companies Amendment Act 1992 (1992 No 123).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 197C of the Income Tax Act 1976”.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “given to that term by section OB 1 of the Income Tax Act 1994 immediately before the repeal of that Act” for the words “of section OB 1 of the Income Tax Act 1994”.
+- Section 62(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “sections IE 1, IF 1, IG 2(1)(b) and IG 2(2)(e) of the Income Tax Act 1994” for the words “sections 188, 191A(1)(b), and 191A(2)(e) of the Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”, and by substituting the expression “section OB 1” for the expression “section 197C”.
 - Subsection (2) was amended by section YB 1 Income Tax Act 1994 (1994 No 164) (as amended by section 428 Taxation (Core Provisions) Act 1996 (1996 No 67)) by substituting the expression “section IG 2(1)” for the expression “section IG 2(1)(b)” with application as from the 1997-98 income year.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “given to that term by section OB 1 of the Income Tax Act 1994 immediately before the repeal” for the words “of section OB 1”.
+- Section 62(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “sections IE 1, IF 1, IG 2(1)(b) and IG 2(2)(e) of the Income Tax Act 1994” for the words “sections 188, 191A(1)(b), and 191A(2)(e) of the Income Tax Act 1976”.
 - Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the expression “section OB 1” for the expression “section 197C”.
 - Subsection (3) was amended by section YB 1 Income Tax Act 1994 (1994 No 164) (as amended by section 428 Taxation (Core Provisions) Act 1996 (1996 No 67)) by substituting the expression “section IG 2 (1)” for the expression “section IG 2(1)(b)” with application as from the 1997-98 income year.
 - Subsection (3) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “net loss as defined in section OB 1 of the Income Tax Act 1994” for the word “loss” with application as from the 1997-98 income year.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “given to that term by section OB 1 of the Income Tax Act 1994 immediately before the repeal” for the words “of section OB 1”.
+- Section 62(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (5) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -1930,12 +1935,14 @@ Section [96(2)](#DLM268395)
 
 ### 1 General
 
-This is an eprint of the Energy Companies Act 1992. It incorporates all the amendments to the Energy Companies Act 1992 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Energy Companies Act 1992. It incorporates all the amendments to the Energy Companies Act 1992 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
