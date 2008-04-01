@@ -9,9 +9,15 @@ assent: "2004-07-01"
 
 # Local Government (Auckland) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/57/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/57/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 1 July 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -506,7 +512,7 @@ ARH must ensure that its administration costs in any financial year do not excee
 
 (4) If, as a result of a disposition, ARTNL or a subsidiary company of ARTNL becomes a subsidiary company of ARH, then any income derived by ARH from ARTNL or the subsidiary company of ARTNL is to be treated as income derived as if ARH were a local authority and ARTNL or the subsidiary company of ARTNL were a council-controlled organisation.
 
-(5) Subsection [(4)](#DLM301303) prevails over paragraph (b)(viii) of the definition of **local authority** in section OB 1 of the Income Tax Act 1994 and of the Income Tax Act 2004.
+(5) Subsection [(4)](#DLM301303) prevails over paragraph (b)(viii) of the definition of **local authority** in section YA 1 of the Income Tax Act 2007 and in section OB 1 of the Income Tax Act 1994 and of the Income Tax Act 2004.
 
 (6) In this section,—
 
@@ -518,6 +524,12 @@ ARH must ensure that its administration costs in any financial year do not excee
 - (b) the assets and liabilities of ARTNL or a subsidiary company of ARTNL
 
 **Inland Revenue Acts** has the meaning given to it in section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+
+<details><summary>Amendment history</summary>
+
+- Section 30(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 ### Changes to land transport role of Auckland local authorities
 
@@ -1254,12 +1266,16 @@ Repeal section [6(4)(d)](../2002/84-local-government-act-2002.md#DLM171482).
 
 Omit the item relating to Infrastructure Auckland in Part [3](../1975/9-ombudsmen-act-1975.md#DLM431685) of Schedule 1.
 
-**Legislative history**
+**Notes**
 
-29 March 2004 Introduction (Bill 113-1)
+### 1 General
 
-7 April 2004 First reading and referral to Transport and Industrial Relations Committee
+This is an eprint of the Local Government (Auckland) Amendment Act 2004. It incorporates all the amendments to the Local Government (Auckland) Amendment Act 2004 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-4 June 2004 Reported from Transport and Industrial Relations Committee (Bill 113-2)
+### 2 About this eprint
 
-29 June 2004 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
