@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 29 June 1974
 
@@ -1487,7 +1487,7 @@ On and after the vesting day,—
 
 (2) If the assets and liabilities of an existing company vest in the Corporation under section [53](#DLM412450),—
 
-- (a) sections [FE 6(5)(a)(v)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [(vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [FE 7(1)(a)(iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [(v)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) must be treated as having been satisfied; and
+- (a) section FO 12(1)(b) and (d) of the Income Tax Act 2007 must be treated as having been satisfied; and
 - (b) for the purposes of section [FE 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, the company must be treated as having been solvent immediately before the vesting day.
 
 (3) For the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), the vesting of the assets and liabilities of an existing company under section [53](#DLM412450) is an amalgamation under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) of the company and the Corporation.
@@ -1496,9 +1496,12 @@ On and after the vesting day,—
 
 (5) Subsections [(1)](#DLM412456) and [(2)](#DLM412456) override section [45](#DLM412416).
 
+History note for 56(2)(a) 1 April 2008 — 'pursuant to' wording has been used in the history note as the amendment wording of 2007 No 97 and the words to be changed in the principal differ (words that had been substituted as in 56(2)(a) 1 April 2005 history note were used in the amendment). Even though the words differ, the intention of the amendment is clear, therefore the change has been made. \[CW\]
+
 <details><summary>Amendment history</summary>
 
 - Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 56(2)(a): amended, on 1 April 2008, pursuant to section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) “sections FE 6(5)(a)(v) and (vi) and FE 7(1)(a)(iv) and (v) of the Income Tax Act 2004” for the words “subparagraphs (v) and (vi) of section FE 6(5)(a) and subparagraphs (iv) and (v) of section FE 7(1)(a) of the Income Tax Act 1994”“Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -2549,12 +2552,14 @@ Section [50(2)](#DLM412430)
 
 ### 1 General
 
-This is an eprint of the Housing Corporation Act 1974. It incorporates all the amendments to the Housing Corporation Act 1974 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Housing Corporation Act 1974. It incorporates all the amendments to the Housing Corporation Act 1974 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
