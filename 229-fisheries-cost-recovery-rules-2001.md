@@ -3,24 +3,34 @@ title: "Fisheries (Cost Recovery) Rules 2001"
 work: "secondary-legislation/pco-drafted/2001/229"
 number: "SR 2001/229"
 made: "2001-09-10"
-gazetted: "2001-09-13"
+gazetted: "2001-09-12"
 ---
 
 <a id="DLM68473"></a>
 
 # Fisheries (Cost Recovery) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2007-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2007
+**Version as at:** 1 April 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Silvia Cartwright, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These rules are administered in the Ministry of Fisheries.
+At Wellington this 10th day of September 2001
 
-Pursuant to section [263](../../../act/public/1996/88-fisheries-act-1996.md#DLM399333) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), Her Excellency the Governor-General, on the recommendation of the Minister of Fisheries under that section, and acting on the advice and with the consent of the Executive Council, makes the following rules.
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Fisheries.
+
+Pursuant to [section 263](../../../act/public/1996/88-fisheries-act-1996.md#DLM399333) of the Fisheries Act 1996, Her Excellency the Governor-General, on the recommendation of the Minister of Fisheries under that section, and acting on the advice and with the consent of the Executive Council, makes the following rules.
+
+**Rules**
 
 <a id="DLM68477"></a>
 
@@ -46,12 +56,6 @@ These rules come into force on the day after the date of their notification in t
 
 **coastal permit** means a coastal permit under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
-<details><summary>Amendment history</summary>
-
-- coastal permit: this definition was inserted, as from 1 January 2006, by rule [3](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360823) Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
-
-</details>
-
 **costs** includes both direct and indirect costs
 
 **deepwater benthic research** means research, in the exclusive economic zone, relating to—
@@ -74,19 +78,13 @@ These rules come into force on the day after the date of their notification in t
 
 **pelagic fisheries resources** includes albacore, jack mackerel, kahawai, skipjack tuna, southern bluefin tuna, kingfish (yellowtail), and other game fish species
 
-**permit holder** means any person who holds a fishing permit issued under section [91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act
+**permit holder** means any person who holds a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act
 
-**port price** means the surveyed average price paid by licensed fish receivers to independent fishers for fish landed to those licensed fish receivers, as set or updated under rule [12](#DLM69545)
+**port price** means the surveyed average price paid by licensed fish receivers to independent fishers for fish landed to those licensed fish receivers, as set or updated under [rule 12](#DLM69545)
 
 **QMS** means quota management system
 
-**registered fish farmer** means a fish farmer registered under Part [9A](../../../act/public/1996/88-fisheries-act-1996.md#DLM397980) of the Act
-
-<details><summary>Amendment history</summary>
-
-- registered fish farmer: this definition was inserted, as from 1 January 2006, by rule [3](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360823) Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
-
-</details>
+**registered fish farmer** means a fish farmer registered under [Part 9A](../../../act/public/1996/88-fisheries-act-1996.md#DLM397980) of the Act
 
 **research relating to the protected species population** means research required or carried out in the interests of the effective management of any species that is—
 
@@ -104,7 +102,9 @@ These rules come into force on the day after the date of their notification in t
 <details><summary>Amendment history</summary>
 
 - Rule 3(1) **bottom trawling**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+- Rule 3(1) **coastal permit**: inserted, on 1 January 2006, by [rule 3](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360823) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
 - Rule 3(1) **deepwater benthic research**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+- Rule 3(1) **registered fish farmer**: inserted, on 1 January 2006, by [rule 3](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360823) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
 
 </details>
 
@@ -132,24 +132,28 @@ The proportion of costs to be recovered from the commercial fishing industry for
 - (d) fish farmers (being persons undertaking fish farming under licences granted under the [Freshwater Fish Farming Regulations 1983](../1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755)), on the basis of—
   - (i) the area of the relevant fish farm in hectares, in the case of costs for research services:
   - (ii) the number of coastal permits or other authorisations held, in the case of costs for enforcement or other services.
-  - (e) fish farmers (being registered fish farmers), on the basis of the aggregate area in hectares of all fish farms in relation to which a fish farmer is registered.
+- (e) fish farmers (being registered fish farmers), on the basis of the aggregate area in hectares of all fish farms in relation to which a fish farmer is registered.
 
 (2) The levy payable for any fishing year on quota weight equivalent in relation to quota share, ICE held, or actual catch of non-QMS stock reported on a permit holder's MHR is to be calculated for each stock in accordance with the following formula:
 
-![Image](229-fisheries-cost-recovery-rules-2001/reg_nzl_pub.2001_229_bdy_rule.6_srule.2_eqn.17_gph.26_v1.jpg)
+|  |
+| --- |
+| g |
+| h |
 
 where—
 
-- (g) is the total amount of costs to be recovered from the stock for the fishing year
-- (h) is the total TACC, ICE, or estimated catch likely to be extracted from the stock in the fishing year, as appropriate.
+*g* is the total amount of costs to be recovered from the stock for the fishing year
 
-(3) Levies imposed on the persons specified in subclause [(1)(a) to (c)](#DLM69523) may be expressed as a levy amount per tonne, per kilogram, or per quota share.
+*h* is the total TACC, ICE, or estimated catch likely to be extracted from the stock in the fishing year, as appropriate.
+
+(3) Levies imposed on the persons specified in subclause (1)(a) to (c) may be expressed as a levy amount per tonne, per kilogram, or per quota share.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(d) was amended, as from 1 January 2006, by rule [4(1)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321) by inserting the words “(being persons undertaking fish farming under licences granted under the Freshwater Fish Farming Regulations 1983)” after the words “fish farmers”.
-- Subclause (1)(d)(ii) was amended, as from 1 January 2006, by rule [4(2)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321) by substituting the words “coastal permits” for the words “licences, permits,”.
-- Subclause (1)(e) was inserted, as from 1 January 2006, by rule [4(3)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 6(1)(d): amended, on 1 January 2006, by [rule 4(1)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 6(1)(d)(ii): amended, on 1 January 2006, by [rule 4(2)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 6(1)(e): added, on 1 January 2006, by [rule 4(3)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
 
 </details>
 
@@ -161,29 +165,58 @@ where—
 
 - (a) the services specified in item 1 of the [Schedule](#DLM69547) (which relates to monitoring and offence detection):
 - (b) the services specified in items 2 and 3 of the [Schedule](#DLM69547) (which relate to protected species research):
-- (c) the services specified in item 4 of the [Schedule](#DLM69547) (which relates to mitigation, etc, of effects of commercial fishing on the aquatic environment or biological diversity):
+- (c) the services specified in items 4, 4A, and 4B of the [Schedule](#DLM69547) (which relate to mitigation, etc, of effects of commercial fishing on the aquatic environment or biological diversity):
 - (d) the services specified in item 9 of the [Schedule](#DLM69547) (which relates to the monitoring of harvest levels):
 - (e) the services specified in item 10 of the [Schedule](#DLM69547) (which relates to administration and registry services).
 
-(2) The percentage of the costs to be recovered from each stock in respect of the services listed in subclause [(1)](#DLM69529) is to be determined in accordance with the following formula:
+(2) The percentage of the costs to be recovered from each stock in respect of the services listed in subclause (1) is to be determined in accordance with the following formula:
 
-![Image](229-fisheries-cost-recovery-rules-2001/reg_nzl_pub.2001_229_bdy_rule.7_srule.2_eqn.19_gph.27_v1.jpg)
+|  |
+| --- |
+| a |
+| b |
 
 where—
 
-- (a) is the value of the particular stock, derived by multiplying the total TACC, ICE, or estimated catch for the stock by the port price for that stock
-- (b) is the total value of all stocks, derived by—
-  - (a) multiplying the total TACC, ICE, or estimated catch for each stock by its relevant port price; and
-  - (b) adding all the results.
+*a* is the value of the particular stock, derived by multiplying the total TACC, ICE, or estimated catch for the stock by the port price for that stock
 
-(3) If, in the case of the services specified in items 2, 3, 4, and 4A of the [Schedule](#DLM69547), the chief executive identifies particular stocks as risk exacerbators in all or any areas to which the services relate, then—
+*b* is the total value of all stocks, derived by—<br>- (a) multiplying the total TACC, ICE, or estimated catch for each stock by its relevant port price; and<br>- (b) adding all the results.
+
+(3) If, in the case of the services specified in items 2, 3, 4, 4A, and 4B of the [Schedule](#DLM69547), the chief executive identifies particular stocks as risk exacerbators in all or any areas to which the services relate, then—
 
 - (a) the costs of those services in these areas are not to be recovered from other stocks; and
-- (b) the costs to be recovered in those areas from the identified stocks are to be determined in accordance with the formula in subclause [(2)](#DLM69529) as if item b related only to the total value of those stocks identified as exacerbators.
+- (b) the costs to be recovered in those areas from the identified stocks are to be determined in accordance with the formula in subclause (2) as if item b related only to the total value of those stocks identified as exacerbators.
 
 <details><summary>Amendment history</summary>
 
+- Rule 7(1)(c): amended, on 1 April 2008, by [rule 4(1)](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166307) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
+- Rule 7(3): amended, on 1 April 2008, by [rule 4(2)](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166307) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
 - Rule 7(3): amended, on 13 September 2007, by [rule 5](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445192) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+
+</details>
+
+<a id="DLM1229303"></a>
+
+#### 7A Allocation of costs for deepwater benthic research
+
+(1) Where the cost of all deepwater benthic research for fisheries services does not exceed $1,000,000 (excluding GST) in any financial year, the percentage of the costs to be recovered from industry in respect of that year is 33.33%.
+
+(2) Where the cost of all deepwater benthic research for fisheries services exceeds $1,000,000 (excluding GST) in any financial year, the percentage of costs to be recovered from industry in respect of that year is to be determined in accordance with the following formula:
+
+|  |  |
+| --- | --- |
+| a | × 33.33% |
+| b |  |
+
+where—
+
+*a* is $1,000,000; and
+
+*b* is the total cost of all deepwater benthic research for fisheries services in the relevant financial year.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7A: inserted, on 1 April 2008, by [rule 5](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166308) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
 
 </details>
 
@@ -193,12 +226,16 @@ where—
 
 In respect of the observer coverage services specified in item 8 of the [Schedule](#DLM69547), the percentage of costs to be recovered from each stock is to be determined in accordance with the following formula:
 
-![Image](229-fisheries-cost-recovery-rules-2001/reg_nzl_pub.2001_229_bdy_rule.8_eqn.21_gph.28_v1.jpg)
+|  |
+| --- |
+| c |
+| d |
 
 where—
 
-- (c) is the number of observer seadays in the relevant fishing year or financial year or other relevant period attributable to the particular stock
-- (d) is the total number of observer sea days during that year or period.
+*c* is the number of observer seadays in the relevant fishing year or financial year or other relevant period attributable to the particular stock
+
+*d* is the total number of observer sea days during that year or period.
 
 <a id="DLM69535"></a>
 
@@ -208,36 +245,43 @@ where—
 
 - (a) the costs of services attributable to a single stock are to be recovered from that stock:
 - (b) where the services relate to more than 1 stock, the costs are to be recovered from each stock to which the services relate in accordance with—
-  - (i) the formula in subclause [(2)](#DLM69535), if the chief executive has determined a percentage allocation for the research effort in respect of the particular stock; or
-  - (ii) the formula in subclause [(3)](#DLM69535), if the chief executive has not determined such a percentage allocation for the stock.
+  - (i) the formula in subclause (2), if the chief executive has determined a percentage allocation for the research effort in respect of the particular stock; or
+  - (ii) the formula in subclause (3), if the chief executive has not determined such a percentage allocation for the stock.
 
 (2) If, in respect of services that relate to more than 1 stock, the chief executive has determined a percentage allocation for the research effort in respect of a particular stock, the costs to be recovered from that stock are to be determined in accordance with the following formula:
 
-c x d × h
+c × d × h
 
 where—
 
-- (c) is the total cost of the services (before deduction of any Crown contribution)
-- (d) is the percentage allocation determined by the chief executive as reflecting the research effort in respect of the particular stock
-- (h) is the percentage of costs to be recovered from the particular stock, as indicated in the second column of item 5 or the second column of item 6 of the Schedule (whichever is relevant).
+*c* is the total cost of the services (before deduction of any Crown contribution)
+
+*d* is the percentage allocation determined by the chief executive as reflecting the research effort in respect of the particular stock
+
+*h* is the percentage of costs to be recovered from the particular stock, as indicated in the second column of item 5 or the second column of item 6 of the Schedule (whichever is relevant).
 
 (3) If, in respect of services that relate to more than 1 stock, the chief executive has not determined a percentage allocation for the research effort in respect of a particular stock, the costs to be recovered from that stock are to be determined in accordance with the following formula:
 
-![Image](229-fisheries-cost-recovery-rules-2001/reg_nzl_pub.2001_229_bdy_rule.9_srule.3_eqn.27_gph.28_v2.jpg) (c - e) x f/g x h
+|  |  |  |
+| --- | --- | --- |
+| (c − e) × | f | × h |
+| g |  |  |
 
 where—
 
-- (c) is the total cost of the services (before deduction of any Crown contribution)
-- (e) is the sum of any research costs allocated under subclause [(2)](#DLM69535) to other stocks for the services concerned
-- (f) is the value of the particular stock, derived by multiplying the total TAC, ICE, or estimated catch for the stock by the port price for the stock
-- (g) is the total value of all the stocks to which the services relate (other than stocks for which an allocation has been made under subclause [(2)](#DLM69535)), derived by—
-  - (a) multiplying the total TAC, ICE, or estimated catch for each stock (other than stocks for which an allocation has been made under subclause [(2)](#DLM69535)) by its relevant port price; and
-  - (b) adding all the results
-- (h) is the percentage of costs to be recovered from the particular stock, as indicated in the second column of item 5 or the second column of item 6 of the Schedule (whichever is relevant).
+*c* is the total cost of the services (before deduction of any Crown contribution)
+
+*e* is the sum of any research costs allocated under subclause (2) to other stocks for the services concerned
+
+*f* is the value of the particular stock, derived by multiplying the total TAC, ICE, or estimated catch for the stock by the port price for the stock
+
+*g* is the total value of all the stocks to which the services relate (other than stocks for which an allocation has been made under subclause (2)), derived by—<br>- (a) multiplying the total TAC, ICE, or estimated catch for each stock (other than stocks for which an allocation has been made under subclause (2)) by its relevant port price; and<br>- (b) adding all the results
+
+*h* is the percentage of costs to be recovered from the particular stock, as indicated in the second column of item 5 or the second column of item 6 of the [Schedule](#DLM69547) (whichever is relevant).
 
 <details><summary>Amendment history</summary>
 
-- Rule 9 was substituted, as from 26 July 2002, by rule [3](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137192) Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
+- Rule 9: substituted, on 26 July 2002, by [rule 3](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137192) of the Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
 
 </details>
 
@@ -254,9 +298,9 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Rule 10 was amended, as from 1 January 2006, by rule [5(1)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321) by inserting the words “in relation to a fish farm (being the area and premises specified in a current licence under the Freshwater Fish Farming Regulations 1983)” after the word “recovered”.
-- Paragraph (b) was amended, as from 1 January 2006, by rule [5(2)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321) by substituting the words “coastal permits” for the words “licences, permits,”.
-- Subclause (2) was inserted, as from 1 January 2006, by rule [5(3)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 10(1): amended, on 1 January 2006, by [rule 5(1)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 10(1)(b): amended, on 1 January 2006, by [rule 5(2)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 10(2): added, on 1 January 2006, by [rule 5(3)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
 
 </details>
 
@@ -282,77 +326,62 @@ The Fisheries (Crown Contribution) Order 1999 (SR 1999/381) is revoked.
 
 ## Schedule Apportionment of costs of fisheries and conservation services
 
-rr 6, 8
+[rr 6](#DLM69523), [8](#DLM69532)
 
 |  | **Services** | **Percentage of costs to be borne by industry** | **Allocation between stocks** |
 | --- | --- | --- | --- |
-| 1 | Monitoring and offence detection of commercial fishing activities | 100% | As in rule [7(2)](#DLM69529) |
-| 2 | Research relating to protected species populations where risk to those populations by human intervention has been estimated | a/b expressed as a percentage, where— | As in rule [7(2)](#DLM69529) or [(3)](#DLM69529) |
-|  |  | a is the risk to the populations posed by commercial fishing in New Zealand fisheries waters: |  |
-|  |  | b is the total risk of human interventions on the populations |  |
-| 3 | Research relating to protected species populations where risk to those populations by human intervention has not been estimated | 50% | As in rule [7(2)](#DLM69529) or [(3)](#DLM69529) |
-| 4 | Services (including research, other than deepwater benthic research) provided to avoid, remedy, or mitigate that portion of the risk to, or adverse effect on, the aquatic environment or biological diversity of the aquatic environment caused by commercial fishing | 100% | As in rule [7(2)](#DLM69529) or [(3)](#DLM69529) |
-|  |  | a is the TACC for the stock |  |
-|  |  | b is the TACC for the stock |  |
-| 4A | Deepwater benthic research | 33.33% | As in [rule 7(2)](#DLM69529) or (3) |
-| 6 | Stock assessment research for stock for which a TACC or a TAC has not been set | The following percentage, as appropriate, for the stock being researched: | As in rule [9(1)(a)](#DLM69535) |
-|  |  | (a) blue cod—40%: |  |
-|  |  | (b) freshwater eels—50%: |  |
-|  |  | (c) cockles, pipis, or tuatua—25%: |  |
-|  |  | (d) paua or rock lobster—75%: |  |
-|  |  | (e) shellfish other than cockles, pipis, tuatua, paua, or rock lobster—90%: |  |
-|  |  | (f) inshore finfish other than freshwater eels or blue cod—75%: |  |
-|  |  | (g) pelagic fisheries other than kahawai and kingfish—95%: |  |
-|  |  | (ga) kahawai—70%: |  |
-|  |  | (gb) kingfish—50%: |  |
-|  |  | (h) seaweed—25%: |  |
-|  |  | (i) all other stocks not specified in paragraphs (a) to (h)—100% |  |
-| 7 | Stock assessment research across more than one stock | For each stock, the relevant percentage for that stock specified in this column in item 5 or item 6 (which percentage is to be applied to the stock's share of the costs determined in rule [9(2))](#DLM69535) | As in rule [9(2)](#DLM69535) |
-| 8 | Observer coverage to support stock assessment process and conservation services | 100% | As in rule [8](#DLM69532) |
-| 9 | Monitoring harvest levels | 100% | As in rule [7(2)](#DLM69529) |
-| 10 | Quota and commercial fishing administration and registry services, including access and introducing new species into QMS | 100% | As in rule [7(2)](#DLM69529) |
-| 11 | Aquaculture services | 100% | As in rule [10](#DLM69540) |
+| 1 | Monitoring and offence detection of commercial fishing activities | 100% | As in [rule 7(2)](#DLM69529) |
+| 2 | Research relating to protected species populations where risk to those populations by human intervention has been estimated | ![formula](229-fisheries-cost-recovery-rules-2001/reg_nzl_pub.2001_229_bdy_rule.7_srule.2_eqn.19_gph.27_v1.jpg)<br>, expressed as a percentage, where—<br>- (a) is the risk to the populations posed by commercial fishing in New Zealand fisheries waters:<br>- (b) is the total risk of human interventions on the populations | As in [rule 7(2) or (3)](#DLM69529) |
+| 3 | Research relating to protected species populations where risk to those populations by human intervention has not been estimated | 50% | As in [rule 7(2) or (3)](#DLM69529) |
+| 4 | Services (including research, other than deepwater benthic research) provided to avoid, remedy, or mitigate that portion of the risk to, or adverse effect on, the aquatic environment or biological diversity of the aquatic environment caused by commercial fishing | 100% | As in [rule 7(2) or (3)](#DLM69529) |
+| 4A | Deepwater benthic research for fisheries services | As in [rule 7A(1) and (2)](#DLM1229303) | As in [rule 7(2) or (3)](#DLM69529) |
+| 4B | Deepwater benthic research for conservation services | 100% | As in [rule 7(2) or (3)](#DLM69529) |
+| 5 | Stock assessment research for stock for which a TAC and a TACC have been set | ![formula](229-fisheries-cost-recovery-rules-2001/reg_nzl_pub.2001_229_bdy_rule.7_srule.2_eqn.19_gph.27_v1.jpg)<br>, expressed as a percentage, where—<br>- (a) is the TACC for the stock<br>- (b) is the TAC for the stock | As in [rule 9(1)(a)](#DLM69535) |
+| 6 | Stock assessment research for stock for which a TACC or a TAC has not been set | The following percentage, as appropriate, for the stock being researched:<br>- (a) blue cod—40%:<br>- (b) freshwater eels—50%:<br>- (c) cockles, pipis, or tuatua—25%:<br>- (d) paua or rock lobster—75%:<br>- (e) shellfish other than cockles, pipis, tuatua, paua, or rock lobster—90%:<br>- (f) inshore finfish other than freshwater eels or blue cod—75%:<br>- (g) pelagic fisheries other than kahawai and kingfish—95%:<br>- (ga) kahawai—70%:<br>- (gb) kingfish—50%:<br>- (h) seaweed—25%:<br>- (i) all other stocks not specified in paragraphs (a) to (h)—100% | As in [rule 9(1)(a)](#DLM69535) |
+| 7 | Stock assessment research across more than one stock | For each stock, the relevant percentage for that stock specified in this column in item 5 or item 6 (which percentage is to be applied to the stock's share of the costs determined in [rule 9(2))](#DLM69535) | As in [rule 9(2)](#DLM69535) |
+| 8 | Observer coverage to support stock assessment process and conservation services | 100% | As in [rule 8](#DLM69532) |
+| 9 | Monitoring harvest levels | 100% | As in [rule 7(2)](#DLM69529) |
+| 10 | Quota and commercial fishing administration and registry services, including access and introducing new species into QMS | 100% | As in [rule 7(2)](#DLM69529) |
+| 11 | Aquaculture services | 100% | As in [rule 10](#DLM69540) |
 
 <details><summary>Amendment history</summary>
 
-- Schedule item 4 column 1: amended, on 13 September 2007, by [rule 6(1)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445193) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
-- Schedule item 4A: inserted, on 13 September 2007, by [rule 6(2)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445193) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
-- Item 2 was amended, as from 1 October 2004, by rule [3](../2004/290-fisheries-cost-recovery-amendment-rules-2004.md#DLM285342) Fisheries (Cost Recovery) Amendment Rules 2004 (SR 2004/290) by substituting in the second column the words “New Zealand fisheries waters” for the words “the EEZ of New Zealand”.
-- Item 6, paragraph (g) was substituted, as from 26 July 2002, by rule [4](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137196) Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
-- Item 6, paragraphs (ga) and (gb) were inserted, as from 26 July 2002, by rule [4](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137196) Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
+- Schedule item 2: amended, on 1 October 2004, by [rule 3](../2004/290-fisheries-cost-recovery-amendment-rules-2004.md#DLM285342) of the Fisheries (Cost Recovery) Amendment Rules 2004 (SR 2004/290).
+- Schedule item 4: amended, on 13 September 2007, by [rule 6(1)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445193) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+- Schedule item 4A: substituted, on 1 April 2008, by [rule 6](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166312) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
+- Schedule item 4B: inserted, on 1 April 2008, by [rule 6](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166312) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
+- Schedule item 6: amended, on 26 July 2002, by [rule 4](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137196) of the Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
 
 </details>
 
-Marie Shroff,
+Marie Shroff,<br>Clerk of the Executive Council.
 
-Clerk of the Executive Council.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
-<a id="DLM69553"></a>
+Date of notification in *Gazette*: 12 September 2001.
 
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on the day after the date of their notification in the *Gazette*, set out general background rules in relation to the imposition of cost recovery levies.
-
-Among other things, the rules indicate the proportion of costs of various fisheries and conservation services that are to be borne by the commercial fishing industry, either as a specific percentage or by means of a formula that establishes the appropriate proportion. These provisions replace the Fisheries (Crown Contribution) Order 1999, which is revoked.
-
-The rules also indicate the basis on which levies are to be allocated to particular fishstocks or levy payers.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
-Date of notification in *Gazette*: 13 September 2001.
-
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is an eprint of the Fisheries (Cost Recovery) Rules 2001. It incorporates all the amendments to the Fisheries (Cost Recovery) Rules 2001 as at 13 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Fisheries (Cost Recovery) Rules 2001 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-### 2 About this eprint
+### 2 Legal status
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Editorial and format changes
 
-[Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445178)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fisheries (Cost Recovery) Amendment Rules 2008](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166300) (SR 2008/32)
+
+[Fisheries (Cost Recovery) Amendment Rules 2007](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445178) (SR 2007/223)
+
+[Fisheries (Cost Recovery) Amendment Rules 2005](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360816) (SR 2005/321)
+
+[Fisheries (Cost Recovery) Amendment Rules 2004](../2004/290-fisheries-cost-recovery-amendment-rules-2004.md#DLM285335) (SR 2004/290)
+
+[Fisheries (Cost Recovery) Amendment Rules 2002](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137185) (SR 2002/212)
