@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Electricity Governance Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/374/en/2008-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/374/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2008
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -2037,6 +2037,33 @@ The system operator is not liable under this Part for a sum in excess of—
 
 - (a) the extent to which the acts or omissions of other persons have impacted on the asset owner's ability to comply with these regulations or the rules; and
 - (b) the fact that the real time operation of the power system may involve a number of complex judgments and interrelated incidents.
+
+(3) In addition to the matters set out in subclause (2), if considering compensation for a breach of the outage protocol, the Rulings Panel must also take into account—
+
+- (a) the extent to which an order for compensation would encourage Transpower and designated transmission customers to take steps to manage efficiently the risks of outages; and
+- (b) the extent to which Transpower has operated the grid in accordance with good electricity industry practice; and
+- (c) the extent to which other participants have acted in accordance with good electricity industry practice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 114(3): added, on 1 April 2008, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1233101"></a>
+
+#### 114A Limit of liability of Transpower and designated transmission customers
+
+Transpower or a designated transmission customer is not liable under this Part in respect of any breach of section VI or VII of Part F of the rules for a sum in excess of—
+
+- (a) $2 million in respect of any 1 event or series of closely related events arising from the same cause or circumstance; or
+- (b) $6 million in respect of all events occurring in any financial year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 114A: inserted, on 1 April 2008, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232244"></a>
 
@@ -4163,7 +4190,7 @@ Date of notification in *Gazette*: 18 December 2003.
 
 ### 1 General
 
-This is an eprint of the Electricity Governance Regulations 2003. It incorporates all the amendments to the Electricity Governance Regulations 2003 as at 20 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Electricity Governance Regulations 2003. It incorporates all the amendments to the Electricity Governance Regulations 2003 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
