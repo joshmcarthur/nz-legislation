@@ -9,9 +9,15 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 18 December 1991
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Inland Revenue Department.
 
@@ -92,23 +98,9 @@ An Act—
 
 **Eligible custodian** has the same meaning as in section [8](#DLM253527) of this Act
 
-**Employee** has the same meaning as in paragraph (a) of the definition of **employee** in section OB 1 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Employee** has the same meaning as in paragraph (a) of the definition of **employee** in section YA 1 of the Income Tax Act 2007
 
-<details><summary>Amendment history</summary>
-
-- Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (a) of the definition of **employee** in section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- Employee: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
-
-**Employer** has the same meaning as in paragraphs (a) and (b) of the definition of **employer** in section OB 1 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- Employer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraphs (a) and (b) of the definition of **employer** in section OB 1 of the Income Tax Act 2004” for the words “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994”.
-
-</details>
+**Employer** has the same meaning as in paragraphs (a) and (b) of the definition of **employer** in section YA 1 of the Income Tax Act 2007
 
 **Family Court** means a division of a District Court known, in accordance with section [4](../1980/161-family-courts-act-1980.md#DLM42268) of the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253), as a Family Court
 
@@ -155,14 +147,7 @@ An Act—
 
 </details>
 
-**Income from employment** has the same meaning as in paragraph (a) of the definition of that term in section OB1 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and includes a payment made to a specified office holder (as defined in section [OB1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) in respect of the activities of a specified office.
-
-<details><summary>Amendment history</summary>
-
-- Income from employment: this definition was inserted by section [3(1)](../2001/90-child-support-amendment-act-2001.md#DLM119907) Child Support Amendment Act 2001 (2001 No 90) with application to child support payable as from the child support year commencing on 1 April 2001. *See* subsection [3(6)](../2001/90-child-support-amendment-act-2001.md#DLM119907) for savings provisions relating to the assessment being objected to pursuant to the Act, or the assessment being altered by the Commissioner.
-- Income from employment: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which it appears.
-
-</details>
+**Income from employment** has the same meaning as in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007 in respect of the activities of a specified office.
 
 **Income year**
 
@@ -309,14 +294,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 
 </details>
 
-**Source deduction payment** has the same meaning as in section [OB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Source deduction payment: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 2 of the Income Tax Act 1994” for the words “section 6 of the Income Tax Act 1976”.
-- Source deduction payment: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**source deduction payment** means a PAYE income payment (as defined in section RD 3 of the Income Tax Act 2007)
 
 **Spousal maintenance**
 
@@ -340,15 +318,8 @@ and **social security beneficiary** means a person who is in receipt of one of t
 
 **Withholding income** means—
 
-- (a) income from employment that has a New Zealand source that is subject to the PAYE rules (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)):
-- (b) interest or a dividend that has a New Zealand source that is subject to the RWT rules (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)).
-
-<details><summary>Amendment history</summary>
-
-- Withholding income: this definition was inserted by section [3(1)](../2001/90-child-support-amendment-act-2001.md#DLM119907) Child Support Amendment Act 2001 (2001 No 90), with application to child support payable as from the child support year commencing on 1 April 2001. *See* section [3(6)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of that Act for savings provisions relating to the assessment being objected to pursuant to the Act, or the assessment being altered by the Commissioner.
-- Withholding income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in both places they appear.
-
-</details>
+- (a) income from employment that has a New Zealand source that is subject to the PAYE rules (as defined in section YA 1 of the Income Tax Act 2007):
+- (b) interest or a dividend that has a New Zealand source that is subject to the RWT rules (as defined in section YA 1 of the Income Tax Act 2007).
 
 (2) Unless otherwise specified, the application of any provision of this Act to a person, assessment, payment, or other matter shall be determined in respect of each day in a child support year, and any assessment or other calculation shall be made on the basis of the circumstances existing in relation to that day.
 
@@ -363,6 +334,22 @@ and **social security beneficiary** means a person who is in receipt of one of t
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **employee**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (a) of the definition of **employee** in section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
+- Employee: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2(1) **employer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
+- Employer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraphs (a) and (b) of the definition of **employer** in section OB 1 of the Income Tax Act 2004” for the words “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994”.
+- Income from employment: this definition was inserted by section [3(1)](../2001/90-child-support-amendment-act-2001.md#DLM119907) Child Support Amendment Act 2001 (2001 No 90) with application to child support payable as from the child support year commencing on 1 April 2001. *See* subsection [3(6)](../2001/90-child-support-amendment-act-2001.md#DLM119907) for savings provisions relating to the assessment being objected to pursuant to the Act, or the assessment being altered by the Commissioner.
+- Section 2(1) **income from employment**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Income from employment: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which it appears.
+- Section 2(1) **source deduction payment**: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Source deduction payment: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 2 of the Income Tax Act 1994” for the words “section 6 of the Income Tax Act 1976”.
+- Source deduction payment: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Withholding income: this definition was inserted by section [3(1)](../2001/90-child-support-amendment-act-2001.md#DLM119907) Child Support Amendment Act 2001 (2001 No 90), with application to child support payable as from the child support year commencing on 1 April 2001. *See* section [3(6)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of that Act for savings provisions relating to the assessment being objected to pursuant to the Act, or the assessment being altered by the Commissioner.
+- Withholding income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in both places they appear.
+- Section 2(1) **withholding income** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **withholding income** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was inserted by section [2(3)](../1999/81-child-support-amendment-act-1999.md#DLM31220) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2001.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
@@ -637,7 +624,7 @@ Child Support (Assessment) Act 1989 (Aust), s 8
 - (c) It requires the payment of child support by a person to whom section [6](#DLM253517) of this Act applies in respect of that child; and
 - (d) It is made to the Commissioner in the appropriate approved form; and
 - (e) It contains such proof as the Commissioner may require that the person from whom child support is sought is a parent of the qualifying child; and
-- (ea) The tax file number (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) of the qualifying child is provided; and
+- (ea) The tax file number (as defined in section YA 1 of the Income Tax Act 2007) of the qualifying child is provided; and
 - (f) *\[Repealed\]*
 - (g) It is verified as required by the form of application; and
 - (h) It is accompanied by such documents (if any) as are required by the form of application to accompany the application.
@@ -649,6 +636,7 @@ Child Support (Assessment) Act 1989 (Aust) s 27
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(ea) was inserted by section [3](../1998/103-child-support-amendment-act-1998.md#DLM433086) Child Support Amendment Act 1998 (1998 No 103) with application as from 1 April 1999.
+- Section 14(1)(ea): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(ea) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (1)(f) was repealed, as from 24 July 1999, by section [3](../1999/81-child-support-amendment-act-1999.md#DLM31225) Child Support Amendment Act 1999 (1999 No 81).
 
@@ -983,30 +971,12 @@ or, if less, an amount equal to 2.5 times the yearly equivalent of the relevant 
 
 </details>
 
-**tax year** has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+**tax year** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
-<details><summary>Amendment history</summary>
-
-- tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
-
-**Taxable income** has the meaning provided in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and—
+**Taxable income** has the meaning provided in section YA 1 of the Income Tax Act 2007 and—
 
 - (a) If a liable parent's taxable income for a tax year has not been assessed and no income statement has been issued, the taxable income for the income year may be determined on the basis of the income and any other particulars known to the Commissioner; and
 - (b) The taxable income of a liable parent who receives an income statement in respect of a tax year for which taxable income has not been assessed is the amount of taxable income shown on the income statement:
-
-<details><summary>Amendment history</summary>
-
-- Subsection (1)(b) Taxable income: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (a) of the definition of **taxable income** in section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- Subsection (1)(b) Taxable income: this definition was substituted by section [2](../1998/103-child-support-amendment-act-1998.md#DLM433085) Child Support Amendment Act 1998 (1998 No 103) with application as from the 1999-2000 income year.
-- Subsection (1)(b) Taxable income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (1)(b) Taxable income: paragraph (a) of this definition was amended, by section [258(1)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116874) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words “a liable parent's taxable income for an income year has not been assessed” for the words “the Commissioner has not assessed a liable parent's taxable income for an income year”, with application as from 2002-03 income year.
-- Subsection (1)(b) Taxable income: paragraph (a) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (1)(b) Taxable income: paragraph (b) of this definition was amended, by section [258(1)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116874) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words “by the Commissioner”, with application as from 2002-03 income year.
-- Subsection (1)(b) Taxable income: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-
-</details>
 
 **Yearly equivalent of the relevant average weekly earnings amount**, in relation to a child support year, means 52 times the relevant average weekly earnings amount in relation to the child support year.
 
@@ -1015,6 +985,16 @@ or, if less, an amount equal to 2.5 times the yearly equivalent of the relevant 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) was substituted by section [5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) Child Support Amendment Act 2001 (2001 No 90), with application to child support payable as from the child support year commencing on 1 April 2002.
+- tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (1)(b) Taxable income: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “paragraph (a) of the definition of **taxable income** in section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
+- Subsection (1)(b) Taxable income: this definition was substituted by section [2](../1998/103-child-support-amendment-act-1998.md#DLM433085) Child Support Amendment Act 1998 (1998 No 103) with application as from the 1999-2000 income year.
+- Section 29(1)(b) **taxable income**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (1)(b) Taxable income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (1)(b) Taxable income: paragraph (a) of this definition was amended, by section [258(1)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116874) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words “a liable parent's taxable income for an income year has not been assessed” for the words “the Commissioner has not assessed a liable parent's taxable income for an income year”, with application as from 2002-03 income year.
+- Subsection (1)(b) Taxable income: paragraph (a) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
+- Subsection (1)(b) Taxable income: paragraph (b) of this definition was amended, by section [258(1)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116874) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words “by the Commissioner”, with application as from 2002-03 income year.
+- Subsection (1)(b) Taxable income: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 
 </details>
 
@@ -1060,11 +1040,11 @@ shall be entitled to a living allowance for the child support year of an amount 
 
 **Gross married rate of community wage**
 
-**Gross married rate of invalid's benefit**, in relation to any child support year, means the rate (as specified in paragraph (f) of Schedule 6 to the Social Security Act 1964 and before any diminution based on income) of invalid's benefit in force on the 1st day of January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net rate (as determined in accordance with section [NC 6(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md))
+**Gross married rate of invalid's benefit**, in relation to any child support year, means the rate (as specified in paragraph (f) of Schedule 6 to the Social Security Act 1964 and before any diminution based on income) of invalid's benefit in force on the 1st day of January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net rate (as determined in accordance with section RD 11(3) of the Income Tax Act 2007)
 
-**gross married rate of unemployment benefit**, in relation to any child support year, means the rate specified in clause (1)(e) of Schedule 9 of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and before any diminution based on income, in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with section [NC 6(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)).
+**gross married rate of unemployment benefit**, in relation to any child support year, means the rate specified in clause (1)(e) of Schedule 9 of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and before any diminution based on income, in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with section RD 11(3) of the Income Tax Act 2007).
 
-**Gross single rate of invalid's benefit**, in relation to any child support year, means the rate (as specified in paragraph (b) of Schedule 6 to the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and before any diminution based on income) of invalid's benefit in force on the 1st day of January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net rate (as determined in accordance with section [NC 6(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)).
+**Gross single rate of invalid's benefit**, in relation to any child support year, means the rate (as specified in paragraph (b) of Schedule 6 to the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and before any diminution based on income) of invalid's benefit in force on the 1st day of January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net rate (as determined in accordance with section RD 11(3) of the Income Tax Act 2007).
 
 <details><summary>Amendment history</summary>
 
@@ -1089,13 +1069,16 @@ shall be entitled to a living allowance for the child support year of an amount 
 - Subsection (5) Gross married rate of community wage: this definition was inserted, as from 1 October 1998, by section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
 - Subsection (5) Gross married rate of community wage: this definition was repealed, as from 1 July 2001, by section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
 - Subsection (5) gross married rate of invalid's benefit, gross married rate of unemployment benefit, and gross single rate of invalid's benefit: these definitions were amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “the fourth proviso to section NC 6(1) of the Income Tax Act 1994” for the words “the fourth proviso to section 343(1) of the Income Tax Act 1976”.
+- Section 30(5) **gross married rate of invalid's benefit**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) Gross married rate of invalid's benefit: amended, as from 10 May 1996, by section [2(1)](../1997/76-child-support-amendment-act-no-3-1997.md#DLM413131) Child Support Amendment Act (No 3) 1997 (1997 No 76) by substituting the expression “paragraph (f)” for the expression “paragraph (h)”.
 - Subsection (5) Gross married rate of invalid's benefit: this definition was amended, by section [259(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116875) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words “section NC 6(1D)” for the words “the fourth proviso to section NC 6(1)”, with application as from 1 April 1999.
 - Subsection (5) Gross married rate of unemployment benefit: this definition was repealed, as from 1 October 1998, by section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
 - Subsection (5) gross married rate of unemployment benefit: a new definition was inserted, as from 1 July 2001, by section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section **gross married rate of unemployment benefit**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) gross married rate of unemployment benefit: this definition was amended, as from 4 June 2004, by section [22(2)](../2004/52-taxation-working-for-families-act-2004.md#DLM299805) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting the expression “(1)(e)” for the expression “(1)(h)” with application as from the 2005–06 child support year.
 - Subsection (5) gross married rate of unemployment benefit: this definition was amended, as from 4 June 2004, by section [3(4)](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361135) Child Support Amendment Act (No 2) 2005 (2005 No 93) by substituting the expression “(1)(h)” for the expression “(1)(e)” with application as from the 2005–06 child support year.
 - Subsection (5) gross married rate of unemployment benefit: this definition was amended, as from 1 April 2006, by section [3(6)](../2005/93-child-support-amendment-act-no-2-2005.md#DLM361135) Child Support Amendment Act (No 2) 2005 (2005 No 93) by substituting the expression “(1)(e)” for the expression “(1)(h)” with application as from the 2006–07 child support year.
+- Section **gross single rate of invalid's benefit**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) Gross single rate of invalid's benefit: this definition was amended, by section [259(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116875) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words “section NC 6(1D)” for the words “the fourth proviso to section NC 6(1)”, with application as from 1 April 1999.
 
 </details>
@@ -1431,7 +1414,7 @@ Child Support (Assessment) Act 1989 (Aust), s 58
 - (b) An income amount order is in force in relation to the person and to any months in the child support year in respect of which the election is to apply; or
 - (ba) The person—
   - (i) Made an election under section [40](#DLM254018) in respect of an earlier child support year; and
-  - (ii) Was required to furnish a return of income under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of the tax year that corresponds with that earlier child support year; and
+  - (ii) Was required to furnish a return of income under the Income Tax Act 2007 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of the tax year that corresponds with that earlier child support year; and
   - (iii) At the time the notice is given under subsection [(2)](#DLM254018), is in breach of the requirement to furnish a return of income in respect of that tax year; or
 - (c) The person is subject to an order of the Court under section [187](#DLM257040) of this Act.
 
@@ -1443,6 +1426,7 @@ Child Support (Assessment) Act 1989 (Aust), s 60
 - Subsection (1) was amended, as from 24 July 1999, by section [15(2)](../1999/81-child-support-amendment-act-1999.md#DLM31244) Child Support Amendment Act 1999 (1999 No 81) by substituting the words “sections 41 to 44A” for the words “sections 41 to 44 of this Act”.
 - Subsection (1) was substituted by section [10](../1999/81-child-support-amendment-act-1999.md#DLM31239) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2001.
 - Subsection (2) was substituted, as from 24 July 1999, by section [9(1)](../1999/81-child-support-amendment-act-1999.md#DLM31238) Child Support Amendment Act 1999 (1999 No 81).
+- Section 40(3)(ba)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(ba)(ii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3)(ba) was inserted, as from 24 July 1999, by section [9(2)](../1999/81-child-support-amendment-act-1999.md#DLM31238) Child Support Amendment Act 1999 (1999 No 81).
 
@@ -1551,7 +1535,7 @@ Child Support (Assessment) Act 1989 (Aust), s 63
 
 #### 44 Reconciliation of estimated and actual taxable income after end of child support year
 
-(1) This section applies where, under any provision of the Income Tax Act 1976 (other than section 21) or the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (other than section [106](../1994/166-tax-administration-act-1994.md#DLM354673)), an assessment of taxable income of a person for a tax year (being a tax year that corresponds with a child support year in which at least 1 election made by that person under section [40](#DLM254018) has applied) has been made.
+(1) This section applies where, under any provision of the Income Tax Act 1976 (other than section 21) or the Income Tax Act 2007 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (other than section [106](../1994/166-tax-administration-act-1994.md#DLM354673)), an assessment of taxable income of a person for a tax year (being a tax year that corresponds with a child support year in which at least 1 election made by that person under section [40](#DLM254018) has applied) has been made.
 
 (1A) The person's child support income amount that is to be used in a formula assessment for that child support year is to be taken to be, and always to have been, the lesser of—
 
@@ -1566,6 +1550,7 @@ Child Support (Assessment) Act 1989 (Aust), s 64
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by inserting the words “or the Tax Administration Act 1994 (other than section 106)”.
 - Subsection (1) was substituted by section [14(1)](../1999/81-child-support-amendment-act-1999.md#DLM31243) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2000.
 - Subsection (1) was amended, by section [263(1)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116879) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words “the Commissioner makes”, with application as from the 2002-03 income year.
@@ -1584,7 +1569,7 @@ Child Support (Assessment) Act 1989 (Aust), s 64
 (1) This section applies if a person—
 
 - (a) Makes an election under section [40](#DLM254018) in respect of a child support year; and
-- (b) Is or was required to furnish a return of income under the Income Tax Act 1976 or the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of the tax year that corresponds with that child support year; and
+- (b) Is or was required to furnish a return of income under the Income Tax Act 1976 or the Income Tax Act 2007 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of the tax year that corresponds with that child support year; and
 - (c) Does not furnish a return of income within 28 days of the date the return was required to be furnished under those Acts.
 
 (2) Despite section [41](#DLM254025), the person's child support income amount that is to be used in a formula assessment for that child support year is to be taken to be, and always to have been, the child support income amount that would have been used for the purposes of a formula assessment for that child support year if that person had not made any election under section [40](#DLM254018).
@@ -1605,6 +1590,7 @@ Child Support (Assessment) Act 1989 (Aust), s 64
 <details><summary>Amendment history</summary>
 
 - Section 44A was inserted, as from 24 July 1999, by section [15(1)](../1999/81-child-support-amendment-act-1999.md#DLM31244) Child Support Amendment Act 1999 (1999 No 81).
+- Section 44A(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsections (1)(b) and (5)(b) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 
@@ -1635,9 +1621,9 @@ where—
 
 (3) Where the Commissioner is satisfied that the person, in relation to an election period in a child support year, has become liable to pay a penalty under this section as the result of the taxable income derived by the person in the child support year being higher than it would otherwise have been by reason of—
 
-- (a) The enactment of any Act amending the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the making of any regulation or Order in Council relating to income tax, during the period commencing on the 1st day of the last month in that child support year and ending with the due date for payments in respect of that month; or
-- (b) The Commissioner making public, during the period commencing on the 1st day of the last month in that child support year and ending with the due date for payments in respect of that month, any ruling in relation to any provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and that ruling is different from a ruling previously made public by the Commissioner in relation to that provision; or
-- (c) The adoption by the person of an incorrect interpretation of any provision of this Act or of the Income Tax Act 1976 or the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), being an interpretation which, although incorrect, is reasonable having regard to the circumstances of the case,—
+- (a) The enactment of any Act amending the Income Tax Act 2007 or the making of any regulation or Order in Council relating to income tax, during the period commencing on the 1st day of the last month in that child support year and ending with the due date for payments in respect of that month; or
+- (b) The Commissioner making public, during the period commencing on the 1st day of the last month in that child support year and ending with the due date for payments in respect of that month, any ruling in relation to any provision of the Income Tax Act 2007 and that ruling is different from a ruling previously made public by the Commissioner in relation to that provision; or
+- (c) The adoption by the person of an incorrect interpretation of any provision of this Act or of the Income Tax Act 1976 or the Income Tax Act 2007, being an interpretation which, although incorrect, is reasonable having regard to the circumstances of the case,—
 
 the Commissioner shall, to the extent that the penalty is higher than it would otherwise have been, write-off the penalty or any part thereof.
 
@@ -1651,7 +1637,11 @@ the Commissioner shall, to the extent that the penalty is higher than it would o
 
 - Section 45 was amended, as from 24 July 1999, by section [15(4)](../1999/81-child-support-amendment-act-1999.md#DLM31244) Child Support Amendment Act 1999 (1999 No 81) by inserting the words “or section 44A” after the expression “section 44” wherever they appear.
 - Subsection (3)(a) to (c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by inserting the words “or the Income Tax Act 1994”.
-- Subsection (3)(a) and (b) was substituted, by section [16(1)](../1999/81-child-support-amendment-act-1999.md#DLM31245) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2001.
+- Subsection (3)(a) was substituted, by section [16(1)](../1999/81-child-support-amendment-act-1999.md#DLM31245) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2001.
+- Section 45(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (3)(b) was substituted, by section [16(1)](../1999/81-child-support-amendment-act-1999.md#DLM31245) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2001.
+- Section 45(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 45(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(a) to (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (4) was repealed, by section [17(2)](../1999/81-child-support-amendment-act-1999.md#DLM31246) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 1999.
 - Subsection (5) was amended, by section [17(3)](../1999/81-child-support-amendment-act-1999.md#DLM31246) Child Support Amendment Act 1999 (1999 No 81) by omitting the words “subsection (4) of this section and” with application to child support payable as from the child support year commencing on 1 April 1999.
@@ -1831,7 +1821,7 @@ Nothing in this Part of this Act shall affect the operation of a voluntary agree
   - (ii) In any other case, by both the person by whom any money is to be paid under the agreement and the person to whom that money is to be so paid; and
 - (c) The person by whom any money is to be paid, and the person to whom that money is to be paid, are both either New Zealand citizens or persons who are ordinarily resident in New Zealand; and
 - (d) It is made to the Commissioner in the appropriate approved form; and
-- (da) The tax file number (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) of the qualifying child is provided; and
+- (da) The tax file number (as defined in section YA 1 of the Income Tax Act 2007) of the qualifying child is provided; and
 - (e) *\[Repealed\]*
 - (f) It is verified as required by the form of application; and
 - (g) It is accompanied by such documents (if any) as are required by the form of application to accompany the application.
@@ -1844,6 +1834,7 @@ Child Support (Assessment) Act 1989 (Aust), s 89
 
 - Subsection (1)(b)(i) was amended, as from 26 April 2005, by section [3](../2005/6-child-support-amendment-act-2005.md#DLM335005) Child Support Amendment Act 2005 (2005 No 6) by substituting the words “domestic maintenance” for the words “spousal maintenance”.
 - Subsection (1)(da) was inserted by section [4](../1998/103-child-support-amendment-act-1998.md#DLM433087) Child Support Amendment Act 1998 (1998 No 103) with application as from 1 April 1999.
+- Section 55(1)(da): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(da) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (1)(e) was repealed, as from 24 July 1999, by section [18](../1999/81-child-support-amendment-act-1999.md#DLM31247) Child Support Amendment Act 1999 (1999 No 81).
 
@@ -2313,12 +2304,13 @@ and ending with the earlier of the following days:
 
 #### 77 Assessment on basis of information supplied to Commissioner
 
-In making an assessment of child support or domestic maintenance payable under this Act, the Commissioner may act on the basis of the documents and information in his or her possession, and is not required to conduct any enquiries or investigations into the matter or to require (under this Act or the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or otherwise) the supply of any information or the production of any document.
+In making an assessment of child support or domestic maintenance payable under this Act, the Commissioner may act on the basis of the documents and information in his or her possession, and is not required to conduct any enquiries or investigations into the matter or to require (under this Act or the Income Tax Act 2007 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or otherwise) the supply of any information or the production of any document.
 
 Child Support (Assessment) Act 1989 (Aust), s 65
 
 <details><summary>Amendment history</summary>
 
+- Section 77: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - This section was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994 or the Tax Administration Act 1994” for the words “Income Tax Act 1976”.
 - Section 77 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2005 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 77 was amended, as from 26 April 2005, by section [3](../2005/6-child-support-amendment-act-2005.md#DLM335005) Child Support Amendment Act 2005 (2005 No 6) by substituting the words “domestic maintenance” for the words “spousal maintenance”.
@@ -2613,8 +2605,8 @@ In this Part, unless the context otherwise requires,—
 
 **income**—
 
-- (a) has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
-- (b) includes gross income (within the meaning of section OB 1 of the Income Tax Act 1994) and assessable income (within the meaning of the Income Tax Act 1976)
+- (a) has the same meaning as in section YA 1 of the Income Tax Act 2007; and
+- (b) includes gross income (within the meaning of section OB 1 of the Income Tax Act 1994 and the Income Tax Act 2004) and assessable income (within the meaning of the Income Tax Act 1976)
 
 **long-term** means a period of 13 weeks or more
 
@@ -2643,6 +2635,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section [17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) Child Support Amendment Act 2006 (2006 No 42). *See* section [17(2)](../2006/42-child-support-amendment-act-2006.md#DLM380694) and [17(3)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of that Act as to the application of this amendment, and sections [46 to 49](../2006/42-child-support-amendment-act-2006.md#DLM381375) of that Act as to the transitional provisions.
+- Section 89B **income** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 89B **income** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -3342,7 +3336,7 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 - (a) A decision under section [17(1)](#DLM253548) of this Act to accept an application for formula assessment of child support:
 - (b) A decision under section [17(2)](#DLM253548) of this Act to refuse to accept an application for formula assessment of child support:
 - (c) A decision not to accept an election made under section [40](#DLM254018) of this Act:
-- (ca) A decision under section [44A](#DLM254052) to reconcile estimated income where no return of income is furnished under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
+- (ca) A decision under section [44A](#DLM254052) to reconcile estimated income where no return of income is furnished under the Income Tax Act 2007 and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (d) A decision under section [45](#DLM254058) or section [134](#DLM256023) of this Act in relation to the charging of a penalty:
 - (e) *\[Repealed\]*
 - (f) A decision under section [57(1)](#DLM254093) of this Act to accept an application for acceptance of an agreement:
@@ -3357,6 +3351,7 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 
 <details><summary>Amendment history</summary>
 
+- Section 90(1)(ca): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(ca) was inserted, as from 24 July 1999, by section [23](../1999/81-child-support-amendment-act-1999.md#DLM31252) Child Support Amendment Act 1999 (1999 No 81).
 - Subsection (1)(ca) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (1)(d) was amended by section 2 Child Support Amendment Act 1996 (1996 No 65) by omitting the words “or section 173” with application to obligations, liabilities, and rights as from 1 April 1997.
@@ -6147,7 +6142,7 @@ Where a payer deducts an amount under this Part of this Act from any money payab
 
 #### 165 Protected net earnings rate
 
-(1) Notwithstanding anything in this Part of this Act, the employer of a liable person, or a PAYE intermediary for the employer, shall not in making deductions under a deduction notice reduce the net earnings of the liable person in respect of any pay period (within the meaning of section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) to an amount that is less than 60 percent of the residue that remains after deducting from the source deduction payment the amount of any tax deduction made therefrom under the PAYE rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(1) Notwithstanding anything in this Part of this Act, the employer of a liable person, or a PAYE intermediary for the employer, shall not in making deductions under a deduction notice reduce the net earnings of the liable person in respect of any pay period (within the meaning of section YA 1 of the Income Tax Act 2007) to an amount that is less than 60 percent of the residue that remains after deducting from the source deduction payment the amount of any tax withheld or deducted under the PAYE rules of the Income Tax Act 2007.
 
 (2) This section is subject to any instruction received by an employer or a PAYE intermediary under section [166](#DLM256585).
 
@@ -6159,6 +6154,7 @@ Where a payer deducts an amount under this Part of this Act from any money payab
 
 - Section 165 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “the PAYE rules of the Income Tax Act 1994” for the words “Part 11 of the Income Tax Act 1976”.
 - Section 165 was amended, as from 24 July 1999, by section [29(a)](../1999/81-child-support-amendment-act-1999.md#DLM31259) Child Support Amendment Act 1999 (1999 No 81) by substituting the words “pay period (within the meaning of section OB 1 of the Income Tax Act 1994)” for the word “week”.
+- Section 165(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended by section [5(1)](../2003/8-child-support-amendment-act-2003.md#DLM187173) Child Support Amendment Act 2003 (2003 No 8) by inserting the words “, or a PAYE intermediary for the employer,” after the words “the employer of a liable person” with application as from 1 April 2004.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in both places they appear.
 - Subsection (2) was inserted, as from 24 July 1999, by section [29(b)](../1999/81-child-support-amendment-act-1999.md#DLM31259) Child Support Amendment Act 1999 (1999 No 81).
@@ -6176,13 +6172,14 @@ Where a payer deducts an amount under this Part of this Act from any money payab
 - (a) Treat any one of the employers as the only employer for the purposes of this Part of this Act; or
 - (b) Apply this Part of this Act in relation to any 2 or more of the employers with such modifications as the Commissioner considers appropriate, being modifications made for the purpose of ensuring that the amounts collected under this Part in relation to the liability are, in the aggregate, the same as those that would be collected in relation to the liability if the liable person had only one employer.
 
-(2) Without limiting the generality of subsection [(1)(b)](#DLM256585), where a liable person has more than 1 employer, the Commissioner may, under that subsection and on the request of the liable person, disregard, and instruct an employer of the liable person, or a PAYE intermediary for the employer, to disregard, the provisions of section [165(1)](#DLM256577) provided that the total deductions made under deduction notices by all employers of the liable person and all PAYE intermediaries must not reduce the person's total net earnings in respect of a pay period to an amount that is less than 60% of the residue that remains after deducting from the source deduction payments the amount of any tax deductions made under the PAYE rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(2) Without limiting the generality of subsection [(1)(b)](#DLM256585), where a liable person has more than 1 employer, the Commissioner may, under that subsection and on the request of the liable person, disregard, and instruct an employer of the liable person, or a PAYE intermediary for the employer, to disregard, the provisions of section [165(1)](#DLM256577) provided that the total deductions made under deduction notices by all employers of the liable person and all PAYE intermediaries must not reduce the person's total net earnings in respect of a pay period to an amount that is less than 60% of the residue that remains after deducting from the source deduction payments the amount of any tax withheld under the PAYE rules of the Income Tax Act 2007.
 
 (3) In this section, PAYE intermediary has the same meaning as in section OB 1 of the Income Tax Act 1994.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was inserted, as from 24 July 1999, by section [30](../1999/81-child-support-amendment-act-1999.md#DLM31260) Child Support Amendment Act 1999 (1999 No 81).
+- Section 166(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended by section [6(1)(a)](../2003/8-child-support-amendment-act-2003.md#DLM187174) Child Support Amendment Act 2003 (2003 No 8) by inserting the words “, or a PAYE intermediary for the employer,” after the words “an employer of the liable person” with application as from 1 April 2004.
 - Subsection (2) was amended by section [6(1)(b)](../2003/8-child-support-amendment-act-2003.md#DLM187174) Child Support Amendment Act 2003 (2003 No 8) by inserting the words “and all PAYE intermediaries” after the words “all employers of the liable person” with application as from 1 April 2004.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
@@ -7127,13 +7124,14 @@ For the purposes of this Part of this Act, unless the context otherwise requires
 
 (4) The Commissioner may refund so much of the excess financial support as has not been paid to the payee without receiving a request from the person if the person neither has, nor is known to have at some future time, any liability to make further payments of financial support under this Act.
 
-(5) If the person is entitled to a refund not exceeding $5 but does not request it within 12 months of first becoming entitled to it, the Commissioner must transfer the refund to the person's tax credit account for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(5) If the person is entitled to a refund not exceeding $5 but does not request it within 12 months of first becoming entitled to it, the Commissioner must transfer the refund to the person's tax credit account for the purposes of the Income Tax Act 2007.
 
 (6) This section and sections [216A to 216D](#DLM257317) are subject to section [89J](#DLM254763).
 
 <details><summary>Amendment history</summary>
 
 - Section 216 was substituted, as from 24 July 1999, by section [33](../1999/81-child-support-amendment-act-1999.md#DLM31263) Child Support Amendment Act 1999 (1999 No 81).
+- Section 216(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (6) was inserted, as from 26 September 2006, by section [40](../2006/42-child-support-amendment-act-2006.md#DLM381365) Child Support Amendment Act 2006 (2006 No 42). *See* sections [46 to 49](../2006/42-child-support-amendment-act-2006.md#DLM381375) of that Act as to the transitional provisions.
 
@@ -8210,3 +8208,17 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 - Section 275 was inserted by section 12 Child Support Amendment Act 1996 (1996 No 65) with application to obligations, liabilities, and rights as from 1 April 1997.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Child Support Act 1991. It incorporates all the amendments to the Child Support Act 1991 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
