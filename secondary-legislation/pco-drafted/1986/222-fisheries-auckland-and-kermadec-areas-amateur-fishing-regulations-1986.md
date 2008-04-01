@@ -2,6 +2,7 @@
 title: "Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/222"
 number: "SR 1986/222"
+made: "1986-09-02"
 gazetted: "1986-09-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Fisheries.
 
@@ -664,12 +671,13 @@ No person may take shellfish from, or be in possession of any shellfish taken fr
 
 <a id="DLM114642"></a>
 
-#### 8 Seasonal restrictions on taking of scallops
+#### 8 Seasonal restrictions on taking scallop
 
-Despite regulation [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), no person may take or possess scallops taken from the Auckland Fishery Management Area (East) between 1 April and 31 August in the same year (both days inclusive).
+Despite [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person may take scallop, or possess scallop taken, from the Auckland Fishery Management Area (East) or the Auckland Fishery Management Area (West) between 1 April and 31 August in the same year (both days inclusive).
 
 <details><summary>Amendment history</summary>
 
+- Second regulation 8: substituted, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/24-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2008 (SR 2008/24).
 - Regulation 8 was inserted, as from 1 April 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/30-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2007.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/30).
 
 </details>
@@ -778,3 +786,17 @@ These regulations should be considered in conjunction with the [Fisheries (Amate
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/24-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2008.md) (SR 2008/24)
