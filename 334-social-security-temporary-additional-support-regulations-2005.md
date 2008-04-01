@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -397,7 +397,7 @@ net unemployment benefit; and
 
 $119.00
 
-family tax credit—a credit of tax under subpart [KD of the Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+family tax credit—a credit of tax under subparts MA to MF and MZ of the Income Tax Act 2007; and
 
 $84.00
 
@@ -469,7 +469,7 @@ net unemployment benefit; and
 
 $166.00
 
-family tax credit—a credit of tax under subpart [KD of the Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+family tax credit—a credit of tax under subparts MA to MF and MZ of the Income Tax Act 2007; and
 
 $102.08
 
@@ -598,8 +598,10 @@ If X is eligible for temporary additional support under regulations [6 to 8](#DL
 <details><summary>Amendment history</summary>
 
 - Examples 1 to 3 were substituted, as from 1 April 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
+- Regulation 13 example 1 item 1: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 13 example 1 item 1: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Regulation 13 example 1 item 4: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 13 example 2 item 1: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 13 example 2 item 1: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Regulation 13 example 2 item 4: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -641,8 +643,8 @@ r [4](#DLM362490)
 - (2) A reference in this schedule to a person includes a reference to the person's spouse or partner.
 - (3) The items referred to in clause [1](#DLM363282) are—
   - (a) the net rate of any benefit payable to the person under the Act (other than an orphan's benefit, an unsupported child's benefit, or any childcare assistance payable under section [61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act):
-  - (b) the amount of any credit of tax under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) that is—
-    - (i) paid to the person by instalments in accordance with section [KD 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [KD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act; or
+  - (b) the amount of any credit of tax under subparts MA to MF and MZ of the Income Tax Act 2007 that is—
+    - (i) paid to the person by instalments in accordance with [section 80KI to 80KU](../../../act/public/1994/166-tax-administration-act-1994.md#DLM1259631) of the Tax Administration Act 1994; or
     - (ii) not paid by instalments but is one to which, in the chief executive's opinion, the person is entitled under that subpart:
   - (c) any parental leave payment payable to the person under Part [7A](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
   - (d) any war pension or allowance payable to the person under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md):
@@ -669,6 +671,13 @@ r [4](#DLM362490)
 - (6) In calculating the amount of a person's chargeable income, the chief executive must disregard any deduction or reduction of the amount of any item of that income made or imposed by or under any statutory power or under any deduction notice or attachment order or otherwise, on account of any debt, liability, sanction, penalty, child support payment, or student loan repayment.
 - (7) Clause [6](#DLM363282) overrides clauses [1 to 5](#DLM363282).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 1 clause 3(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
+
 <a id="DLM363283"></a>
 
 ## Schedule 2 Allowable costs
@@ -682,7 +691,7 @@ r [4](#DLM362490)
   - (a) is essential for a person to pay or incur in order to meet the daily living needs of the person, of members of the person's family, or of both; and
   - (b) could not, when the expense or the liability for the expense was incurred, readily be avoided or varied.
 - (3) The kinds of expenses and limits referred to in clause [2](#DLM363283) are as follows:
-  - (a) the person's accommodation costs (as defined in clause [5](#DLM363283)) less 21.47:
+  - (a) the person's accommodation costs (as defined in clause [5](#DLM363283)) less $22.09:
   - (b) agreed period payments (as defined in clause [6](#DLM363283)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
 
     |  |  |  |
@@ -690,19 +699,19 @@ r [4](#DLM362490)
     | **Payments for essential household items** |  |  |
     | **Column 1** | **Column 2** | **Column 3** |
     | **Essential household item** | **Maximum number of items** | **Maximum weekly amount ($)** |
-    | Beds (including mattresses) |  | 25.41 |
-    | Combined refrigerator-freezer | 1 | 20.12 |
+    | Beds (including mattresses) |  | 26.22 |
+    | Combined refrigerator-freezer | 1 | 20.76 |
     | or | or | or |
-    | separate refrigerator and separate freezer | 1 of each if separate items | 20.12 in total if separate items |
-    | Dining suite | 1 | 25.41 |
-    | Lounge suite | 1 | 25.41 |
-    | Portable heaters |  | 13.76 |
-    | Washing machine | 1 | 20.12 |
-    | Stove | 1 | 20.12 |
-    | Television set | 1 | 19.06 |
+    | separate refrigerator and separate freezer | 1 of each if separate items | 20.76 in total if separate items |
+    | Dining suite | 1 | 26.22 |
+    | Lounge suite | 1 | 26.22 |
+    | Portable heaters |  | 14.20 |
+    | Washing machine | 1 | 20.76 |
+    | Stove | 1 | 20.76 |
+    | Television set | 1 | 19.67 |
 
   - (c) revolving credit payments (as defined in clause [7](#DLM363283)) for any of the items in column 1 of the table in paragraph [(b)](#DLM363283) (being items acquired in accordance with clause [4](#DLM363283) and within the maximum numbers in column 2 of that table) and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in clause [8](#DLM363283)) and the maximum weekly payment in column 3 of that table:
-  - (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding 20.12 per week:
+  - (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $20.76 per week:
   - (e) disability costs (as defined in regulation [4](#DLM362490)),—
     - (i) including any disability costs that are payments to which clause [9](#DLM363283) or clause [10](#DLM363283) applies; but
     - (ii) excluding in all cases any costs of residential care services in respect of which temporary additional support must not be granted under section [61G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
@@ -710,14 +719,14 @@ r [4](#DLM362490)
     - (i) claimed by the person; and
     - (ii) treated by the chief executive as an additional expense under section [69C(2A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
   - (g) running costs, at a per kilometre rate set by the chief executive, for a motor vehicle where no suitable public transport is available for the purpose of transporting the applicant and his or her spouse or partner to and from their places of employment and where the vehicle is essential for that purpose:
-  - (h) agreed period payments (as defined in clause [6](#DLM363283)) not exceeding 54.36 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)
+  - (h) agreed period payments (as defined in clause [6](#DLM363283)) not exceeding $56.09 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)
     - (i) for the applicant and his or her spouse or partner (if any) (whether or not either or both of them are beneficiaries), where no suitable public transport is available for the relevant purpose and the vehicle is essential—
       - (A) for the purpose of transporting the applicant and his or her spouse or partner to and from their places of employment; or
       - (B) for the purpose of transporting the applicant or a member of his or her family who is chronically ill or has a disability; or
     - (ii) for an applicant who is a beneficiary where—
       - (A) there is no public transport reasonably available to the applicant; and
       - (B) the contract or arrangement to acquire the vehicle was entered into before the applicant became a beneficiary:
-  - (i) revolving credit payments (as defined in clause [7](#DLM363238)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with clause [4](#DLM363283) and where paragraph [(h)(i)](#DLM363283) or paragraph [(h)(ii)(A)](#DLM363283) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in clause [8](#DLM363283)) and 54.36 per week:
+  - (i) revolving credit payments (as defined in clause [7](#DLM363238)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with clause [4](#DLM363283) and where paragraph [(h)(i)](#DLM363283) or paragraph [(h)(ii)(A)](#DLM363283) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in clause [8](#DLM363283)) and $56.09 per week:
   - (j) the costs of public transport of the applicant and his or her spouse or partner to and from their places of employment:
   - (k) the net costs of essential childcare (that is, the gross costs of essential childcare, as defined in clause [12](#DLM363283), minus any childcare assistance payable under section [61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act or by way of special assistance under section [124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act):
   - (l) essential expenses in respect of a child in the care of the applicant or his or her spouse or partner for whom an orphan's benefit or an unsupported child's benefit is paid that are not able to be met from the total of that benefit and any disability allowance payable in respect of the child:
@@ -728,14 +737,27 @@ r [4](#DLM362490)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 3(a): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
 - Clause 3(a) was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting “20.96” for “20.44”.
 - Clause 3(a) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/58-social-security-temporary-additional-support-amendment-regulations-2007.md) Social Security (Temporary Additional Support) Amendment Regulations 2007 (SR 2007/58) by substituting “21.47” for “20.96”.
+- Schedule 2 clause 3(b) table Beds (including mattresses): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
+- Schedule 2 clause 3(b) table Combined refrigerator-freezer: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
+- Schedule 2 clause 3(b) table Separate refrigerator and separate freezer: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
+- Schedule 2 clause 3(b) table Dining suite: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
+- Schedule 2 clause 3(b) table Lounge suite: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
+- Schedule 2 clause 3(b) table Portable heaters: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
+- Schedule 2 clause 3(b) table Washing machine: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
+- Schedule 2 clause 3(b) table Stove: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
+- Schedule 2 clause 3(b) table Television set: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
 - Clause 3(b) was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting “24.76”, “19.60”, “19.60 in total if separate items”, “24.76”, “24.76”, “13.41”, “19.60”, “19.60”, “18.57” for “24.00”, “19.00”, “19.00 in total if separate items”, “24.00”, “24.00”, “13.00”, “19.00”, “19.00”, “18.00”.
 - Clause 3(b) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/58-social-security-temporary-additional-support-amendment-regulations-2007.md) Social Security (Temporary Additional Support) Amendment Regulations 2007 (SR 2007/58) by substituting “25.41”, “20.12”, “20.12”, “25.41”, “25.41”, “13.76”, “20.12”, “20.12”, “19.06” for “24.76”, “19.60”, “19.60”, “24.76”, “24.76”, “13.41”, “19.60”, “19.60”, “18.57”.
+- Schedule 2 clause 3(d): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
 - Clause 3(d) was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting “19.60” for “19.00”.
 - Clause 3(d) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/58-social-security-temporary-additional-support-amendment-regulations-2007.md) Social Security (Temporary Additional Support) Amendment Regulations 2007 (SR 2007/58) by substituting “20.12” for “19.60”.
+- Schedule 2 clause 3(h): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
 - Clause 3(h) was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting “52.97” for “51.35”.
 - Clause 3(h) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/58-social-security-temporary-additional-support-amendment-regulations-2007.md) Social Security (Temporary Additional Support) Amendment Regulations 2007 (SR 2007/58) by substituting “54.36” for “52.97”.
+- Schedule 2 clause 3(i): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
 - Clause 3(i) was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting “52.97” for “51.35”.
 - Clause 3(i) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/58-social-security-temporary-additional-support-amendment-regulations-2007.md) Social Security (Temporary Additional Support) Amendment Regulations 2007 (SR 2007/58) by substituting “54.36” for “52.97”.
 
@@ -770,19 +792,21 @@ r [4](#DLM362490)
     - (i) the period of 20 months after the acquisition of the item; and
     - (ii) the period in whole months that the chief executive estimates is necessary for that amount owing to be repaid fully at a rate of payment that is the maximum monthly payment (as defined in clause [8](#DLM363283)).
 - (8) The **maximum monthly payment**, in relation to an item to which clause [3(c)](#DLM363283) or [(i)](#DLM363283) or clause [10](#DLM363283) applies, means 5% of the cash price of the item.
-- (9) The payments (referred to in clause [3(e)(i)](#DLM363283)) to which this clause applies are agreed period payments (as defined in clause [6](#DLM363283)) not exceeding 20.12 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person's disability.
+- (9) The payments (referred to in clause [3(e)(i)](#DLM363283)) to which this clause applies are agreed period payments (as defined in clause [6](#DLM363283)) not exceeding $20.76 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person's disability.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 9: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
 - Clause 9 was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting “19.60” for “19.00”.
 - Clause 9 was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/58-social-security-temporary-additional-support-amendment-regulations-2007.md) Social Security (Temporary Additional Support) Amendment Regulations 2007 (SR 2007/58) by substituting “20.12” for “19.60”.
 
 </details>
 
-- (10) The payments (referred to in clause [3(e)(i)](#DLM363283)) to which this clause applies are revolving credit payments (as defined in clause [7](#DLM363283)) for 1 clothes dryer, acquired in accordance with clause [4](#DLM363283), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person's disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in clause [8](#DLM363239)) and 20.12 per week.
+- (10) The payments (referred to in clause [3(e)(i)](#DLM363283)) to which this clause applies are revolving credit payments (as defined in clause [7](#DLM363283)) for 1 clothes dryer, acquired in accordance with clause [4](#DLM363283), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person's disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in clause [8](#DLM363239)) and $20.76 per week.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 10: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2008 (SR 2008/54).
 - Clause 10 was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting “19.60” for “19.00”.
 - Clause 10 was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/58-social-security-temporary-additional-support-amendment-regulations-2007.md) Social Security (Temporary Additional Support) Amendment Regulations 2007 (SR 2007/58) by substituting “20.12” for “19.60”.
 
@@ -810,13 +834,14 @@ r [4](#DLM362490)
 | **Applicant** |  | **Standard costs** |  |
 | 1 | Person who is a beneficiary | 70% of the total before any abatement on account of income or other deduction of the amount per week of |  |
 |  |  | (a) | the net rate of the 1 or more specified benefits payable to the person and his or her spouse or partner (if any): and |
-|  |  | (b) | any family tax credit payable to the person or the person's spouse or partner under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) |
+|  |  | (b) | any family tax credit payable to the person or the person's spouse or partner under subparts MA to MF and MZ of the Income Tax Act 2007 |
 | 2 | Person who is a non-beneficiary payable to the person and to his or her spouse or partner (if any) | The amount in clause [1](#DLM362486), calculated as if an unemployment benefit were |  |
 
 <details><summary>Amendment history</summary>
 
 - Clause 1 was amended, as from 1 April 2006, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting the word “amount” for the words “net rate”.
 - Clause 1(a) was amended, as from 1 April 2006, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by inserting the words “the net rate of” before the words “the 1 or more”.
+- Schedule 3 part 1 clause 1(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 3 part 1 clause 1(b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -877,7 +902,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is an eprint of the Social Security (Temporary Additional Support) Regulations 2005. It incorporates all the amendments to the Social Security (Temporary Additional Support) Regulations 2005 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security (Temporary Additional Support) Regulations 2005. It incorporates all the amendments to the Social Security (Temporary Additional Support) Regulations 2005 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -885,6 +910,10 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Social Security (Temporary Additional Support) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/54-social-security-temporary-additional-support-amendment-regulations-2008.md) (SR 2008/54)
+
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/322-social-security-temporary-additional-support-amendment-regulations-no-4-2007.md) (SR 2007/322)
