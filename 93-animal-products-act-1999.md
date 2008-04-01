@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2007-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 8 September 1999
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Agriculture and Forestry.
+The Animal Products Act 1999 is administered by the New Zealand Food Safety Authority.
 
 An Act to replace the Meat Act 1981 and the Dairy Industry Act 1952, and to reform and restate the law relating to the processing of animal material into products for use, trade, and export
 
@@ -962,7 +962,7 @@ The register of risk management programmes must contain the following particular
   - (i) Complies with the requirements imposed by or under this Act; and
   - (ii) Ensures that, as far as practicable, the animal product to be produced under the programme will be fit for intended purpose; and
 - (b) The applicant is a fit and proper person to operate an animal product business, taking into account whether the applicant or any directors or managers of the business concerned have been convicted, whether in New Zealand or overseas, of any offence relating to fraud or dishonesty, or relating to management control or business activities in respect of businesses of a kind (whether in New Zealand or elsewhere) that are regulated under this Act; and
-- (c) The business, or its operator, is resident in New Zealand within the meaning of section [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [OE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (c) The business, or its operator, is resident in New Zealand within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007.
 
 (1A) Nothing in subsection [(1)](#DLM34351) requires the Director-General to register a risk management programme that purports to apply to a business or part-business of a person other than the applicant if the Director-General has not approved the programme's coverage of that business or part-business under section [17A](#DLM34334).
 
@@ -983,6 +983,7 @@ The register of risk management programmes must contain the following particular
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (1A) was inserted, as from 1 June 2005, by section [12(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338069) Animal Products Amendment Act 2005 (2005 No 26).
 - Subsection (3A) was inserted, as from 1 June 2005, by section [12(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338069) Animal Products Amendment Act 2005 (2005 No 26).
@@ -1764,7 +1765,7 @@ The register of exporters must contain the following particulars in relation to 
 
 (3) No person may be registered as an exporter unless—
 
-- (a) They are a New Zealand resident within the meaning of section [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [OE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (a) They are a New Zealand resident within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007; or
 - (b) They have an agent who is a New Zealand resident within the meaning of those sections.
 
 (4) For the purpose of assessing the matters specified in subsection [(2)](#DLM34820), the Director-General may require an applicant to supply information additional to that contained in the application.
@@ -1773,6 +1774,7 @@ The register of exporters must contain the following particulars in relation to 
 
 <details><summary>Amendment history</summary>
 
+- Section 54(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -4579,7 +4581,7 @@ Section [94](#DLM35239)
 
 ### 1 General
 
-This is an eprint of the Animal Products Act 1999. It incorporates all the amendments to the Animal Products Act 1999 as at 15 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Animal Products Act 1999. It incorporates all the amendments to the Animal Products Act 1999 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4588,5 +4590,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Dairy Industry Restructuring Amendment Act 2007 (2007 No 107): [section 22](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063018)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Animal Products Amendment Act 2007](../2007/39-animal-products-amendment-act-2007.md#DLM967994) (2007 No 39)
