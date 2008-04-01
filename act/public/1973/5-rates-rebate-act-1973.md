@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 13 June 1973
 
@@ -68,14 +68,14 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 - (a) Includes all money received by the ratepayer from any source for the use or advantage of the ratepayer; and
 - (b) Includes all money received by the spouse of the ratepayer from any source (being a spouse who is ordinarily resident on the property in respect of which a rebate of rates is applied for under this Act) for the use or advantage of the spouse of the ratepayer; and
-- (c) Includes, in the case of a ratepayer who carries on any business as a self-employed person, the amount that would be the ratepayer's net income in the preceding tax year (within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) if the only income for that year of the ratepayer was derived in carrying on that business; but
+- (c) Includes, in the case of a ratepayer who carries on any business as a self-employed person, the amount that would be the ratepayer's net income in the preceding tax year (within the meaning of the Income Tax Act 2007) if the only income for that year of the ratepayer was derived in carrying on that business; but
 - (d) Does not include—
   - (i) Any capital money received from any source:
   - (ii) Any war widows' pensions or war disablement pension:
   - (iii) Any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) which the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) determines is analogous to a payment described in subparagraph (ii) of this paragraph:
   - (iv) Any money received as a grant to meet funeral expenses:
   - (v) Any money paid in respect of any military decoration and received by the recipient of such decoration:
-  - (vi) Any family tax credit payable under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+  - (vi) Any family tax credit payable under the Income Tax Act 2007:
   - (vii) Any salary or wages of a person in receipt of a widow's, invalid's, domestic purposes, or related emergency benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or a war veteran's pension under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or a veteran's pension under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), being salary or wages earned in respect of a period before the date of commencement of that benefit or pension:
 
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
@@ -177,7 +177,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 </details>
 
-(2) For the purposes of paragraph (c) of the definition of the term **income** in subsection (1) of this section, any income of any person allowed by any provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to be spread back or forward or allowed to be apportioned to a financial year earlier or later than that in which it was derived shall be included in the income of that person for the financial year in which it was derived.
+(2) For the purposes of paragraph (c) of the definition of the term **income** in subsection (1) of this section, any income of any person allowed by any provision of the Income Tax Act 2007 to be spread back or forward or allowed to be apportioned to a financial year earlier or later than that in which it was derived shall be included in the income of that person for the financial year in which it was derived.
 
 (3) For the purposes of the rating year commencing on the 1st day of July 1990, the expression “immediately preceding rating year” shall refer—
 
@@ -190,7 +190,9 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Income: this definition was substituted, as from 1 July 1994, by section [2(1)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332317) Rates Rebate Amendment Act 1994 (1994 No 58).
 - Income: paragraph (c) of this definition was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Income: paragraph (c) of this definition was substituted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 2(1) **income** paragraph (c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Income: paragraph (d)(iii) of this definition was amended, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96) by substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” for the words “Director-General of Social Welfare”.
+- Section 2(1) **income** paragraph (d)(vi): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **income** paragraph (d)(vi): amended (with effect from 1 April 2007), on 19 December 2007, by [section 299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Income: paragraph (d)(vi) of this definition was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”. The amending provision incorrectly specified (d)(iv) as being amended.
 - Income: paragraph (d)(vii) of this definition was amended, as from 1 October 1998, by section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social security Amendment Act 1998 (1998 No 19) by omitting the words “Part 1 of”.
@@ -198,6 +200,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
 - Income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear wherever it appears.
 - Income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
+- Section 2(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”. The Income Tax Act 1976 was earlier substituted for the repealed Land and Income Tax Act 1954, as from 1 April 1977, by section 436(1) Income Tax Act 1976 (1976 No 65).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3) was substituted, as from 16 December 1989, by section 40(2) Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).
@@ -507,7 +510,7 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 
 ### 1 General
 
-This is an eprint of the Rates Rebate Act 1973. It incorporates all the amendments to the Rates Rebate Act 1973 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Rates Rebate Act 1973. It incorporates all the amendments to the Rates Rebate Act 1973 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -516,3 +519,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
