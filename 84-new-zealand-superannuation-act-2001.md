@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 11 October 2001
 
@@ -109,13 +109,7 @@ The purpose of this Act is—
 
 **Minister** means the Minister of Finance, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of Parts [2](#DLM114280) and [3](#DLM114859) or particular provisions of this Act
 
-**net cost** is the cost of New Zealand superannuation entitlements net of any tax deduction made or required to be made under the PAYE rules in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- net cost: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**net cost** is the cost of New Zealand superannuation entitlements net of any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the Income Tax Act 2007
 
 **New Zealand superannuation**—
 
@@ -133,6 +127,8 @@ The purpose of this Act is—
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **net cost**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- net cost: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by omitting the words “contingent liability,”.
 
 </details>
@@ -346,13 +342,7 @@ New Zealand superannuation commences on the date on which the applicant becomes 
 
 </details>
 
-**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in section [NC 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- standard tax: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994.
 
 (2) Subject to subsection [(3)](#DLM114207), the rates of New Zealand superannuation stated in paragraphs [(a)](#DLM115004), [(b)](#DLM115004), and [(c)](#DLM115004) of clause 1 and paragraph [(b)](#DLM115004) of clause 2 of Schedule 1 must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
@@ -368,6 +358,13 @@ New Zealand superannuation commences on the date on which the applicant becomes 
 (6) Every Order in Council made under subsection [(2)](#DLM114207) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to New Zealand superannuation payable on and after that date.
 
 [1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [13A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1) **standard tax**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- standard tax: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
 
 <a id="DLM114216"></a>
 
@@ -887,11 +884,12 @@ where—
 | a | is the percentage of that year's GDP that, if the same percentage of the GDP that is projected for each of the next 40 years were contributed (by way of either or both of annual required capital contributions and annual expense payments under section [45](#DLM114804)) each year for the next 40 years, would be just sufficient, taking into account the Fund balance at the start of that year and projected Fund investment income over the next 40 years, to enable the Fund to meet the expected net cost of the New Zealand superannuation entitlements payable out of the Fund over the next 40 years |
 | GDP | is the projected annual gross domestic product of New Zealand |
 | b | is the expected net cost of the New Zealand superannuation entitlements payable out of the Fund in the year |
-| net cost | is the cost of New Zealand superannuation entitlements net of any tax deduction made or required to be made under the PAYE rules in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) |
+| net cost | is the cost of New Zealand superannuation entitlements net of any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the Income Tax Act 2007 |
 | next 40 years | means the financial year for which the required annual capital contribution is being calculated plus each of the following 39 financial years. |
 
 <details><summary>Amendment history</summary>
 
+- Section 43 formula item net cost: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - net cost: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -1387,13 +1385,13 @@ The annual report of the Guardians prepared each financial year under Part [4](.
 
 #### 76 Taxation of Fund and Guardians
 
-(1) The Fund is subject to income tax on any income derived from the Fund's investments, and that income is to be treated as income of the Fund under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(1) The Fund is subject to income tax on any income derived from the Fund's investments, and that income is to be treated as income of the Fund under the Income Tax Act 2007.
 
-(2) The Fund may claim deductions under section [BD 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(2) The Fund may claim deductions under section BD 2 of the Income Tax Act 2007.
 
 (3) The Fund is treated as if it were a body corporate for tax purposes.
 
-(4) The Fund is not required to establish and maintain an imputation credit account under section [ME 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(4) The Fund is not required to establish and maintain an imputation credit account under section OB 1 of the Income Tax Act 2007.
 
 (5) *\[Repealed\]*
 
@@ -1401,8 +1399,11 @@ The annual report of the Guardians prepared each financial year under Part [4](.
 
 <details><summary>Amendment history</summary>
 
+- Section 76(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “income of the Fund under the Income Tax Act 2004” for the words “gross income of the Fund under the Income Tax Act 1994”.
+- Section 76(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “deductions under section BD 2 of the Income Tax Act 2004” for the words “allowable deductions under section BD 2 of the Income Tax Act 1994”.
+- Section 76(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsections (5) and (6) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
@@ -1624,17 +1625,25 @@ The following rates are before deduction of tax:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |  |  |  | $ |
-| 1 | (a) | to a single person who has been granted a living alone payment under section [13](#DLM114201) | $336.65 a week |
-|  | (b) | to a single person who has not been granted a living alone payment under section [13](#DLM114201) | $309.66 a week |
-|  | (c) | to a person who is married or in a civil union or in a de facto relationship | $255.70 a week |
+| 1 | (a) | to a single person who has been granted a living alone payment under section [13](#DLM114201) | $347.77 a week |
+|  | (b) | to a single person who has not been granted a living alone payment under section [13](#DLM114201) | $320.11 a week |
+|  | (c) | to a person who is married or in a civil union or in a de facto relationship | $264.37 a week |
 | 2 | Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran's pension |  |  |
-|  | (a) | to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran's pension at the alternative rate before 1 October 1991 | $511.40 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b) of this clause, whichever is the greater |
-|  | (b) | to any other person who is married or in a civil union or in a de facto relationship | $486.56 a week, subject to Income Test 3 |
-| 3 | Hospital rate payable under section [19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in section [NC 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) is equal to $32.69 a week |
-| 4 | Rate of special disability allowance under section [20](#DLM114246) |  | $32.69 a week |
+|  | (a) | to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran's pension at the alternative rate before 1 October 1991 | $528.74 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b) of this clause, whichever is the greater |
+|  | (b) | to any other person who is married or in a civil union or in a de facto relationship | $502.84 a week, subject to Income Test 3 |
+| 3 | Hospital rate payable under section [19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to $33.73 a week |
+| 4 | Rate of special disability allowance under section [20](#DLM114246) |  | $33.73 a week |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1(a): amended, on 1 April 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 1 clause 1(b): amended, on 1 April 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 1 clause 1(c): amended, on 1 April 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 1 clause 2(a): amended, on 1 April 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 1 clause 2(b): amended, on 1 April 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 1 clause 3: amended, on 1 April 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 1 clause 3: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 1 clause 4: amended, on 1 April 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 1: clauses 1(a), 1(b), 1(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2002, by clause 6 Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53) by substituting “288.31”, “264.90”, “218.50”, “437.00”, “415.28”, and “28.30” for “282781”, “260.12”, “214.38”, “428.76”, “407.34”, and “28.30”, respectively.
 - Schedule 1: clauses 1(a), 1(b), 1(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2003, by 6 Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44) by substituting “296.49”, “272.58”, “224.76”, “449.52”, “427.34”, “29.60”, and “29.60” for “288.31”, “264.90”, “218.50”, “437.00”, “415.28”, “28.82”, and “28.82”, respectively.
 - Schedule 1: clauses 1(a), 1(b), 1(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2004, by clause 6 Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52) by substituting “301.33”, “277.13”, “228.52”, “457.04”, “434.60”, “30.06”, and “30.06” for “296.49”, “272.58”, “224.76”, “449.52”, “427.34”, “29.60”, and “29.60”, respectively.
@@ -2760,12 +2769,16 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 ### 1 General
 
-This is an eprint of the New Zealand Superannuation and Retirement Income Act 2001. It incorporates all the amendments to the New Zealand Superannuation and Retirement Income Act 2001 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the New Zealand Superannuation and Retirement Income Act 2001. It incorporates all the amendments to the New Zealand Superannuation and Retirement Income Act 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2007](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968418) (2007 No 70)
