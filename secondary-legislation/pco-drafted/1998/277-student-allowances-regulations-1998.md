@@ -10,15 +10,15 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-These regulations are administered in the Department of Work and Income.
+These regulations are administered in the Ministry of Social Development.
 
 PURSUANT to sections [303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [306](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [307](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -88,13 +88,7 @@ PURSUANT to sections [303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (e) In respect of whom an unsupported child's benefit is not paid; and
 - (f) Who receives financial support from that parent:
 
-**Foreign-sourced amount** has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Foreign-sourced amount: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Foreign-sourced amount** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
 **Full-time course** means any recognised course of study approved by the chief executive as a full-time course forming part of a recognised programme
 
@@ -192,7 +186,7 @@ PURSUANT to sections [303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (iv) An orphan's benefit; or
   - (v) An unsupported child's benefit; or
   - (vi) A special benefit; or
-  - (via) temporary additional support; Zor
+  - (via) temporary additional support; or
   - (vii) A childcare subsidy; or
   - (viii) A home help payment; and
 - (b) Does not include any other benefit, pension, or other payment from time to time determined by the chief executive; and
@@ -206,7 +200,7 @@ PURSUANT to sections [303](https://github.com/joshmcarthur/nz-legislation/blob/g
     - (A) The total of all amounts received by the student under merit grants:
     - (B) $750; or
   - (vii) Any student loan, within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), received by the student; and
-- (d) Does not include any amount received by way of family tax credit under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+- (d) Does not include any amount received by way of family tax credit under the Income Tax Act 2007; and
 - (e) Does not include income from work that is a pre-requisite to a course:
 
 **Programme** means,—
@@ -330,21 +324,9 @@ PURSUANT to sections [303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 </details>
 
-**Taxable income** has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Taxable income** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-<details><summary>Amendment history</summary>
-
-- Taxable income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
-
-**tax year** has the the same meaning as in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
+**tax year** has the the same meaning as in the Income Tax Act 2007
 
 **Tertiary provider** means a university, polytechnic, college of education, or wananga, a private training establishment continued by the Act, or any other education provider approved by the chief executive of the Ministry of Education for the purpose
 
@@ -364,6 +346,8 @@ SR 1991/295, reg 2
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **foreign-sourced amount**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Foreign-sourced amount: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Personal income: this definition was amended, as from 7 October 2004, by regulation [3(1)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by substituting the word “and” for the word “but”.
 - Personal income: paragraph (aa) of this definition was inserted, as from 7 October 2004, by regulation [3(1)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Personal income: paragraph (a)(via) of this definition was inserted, as from 1 April 2006, by regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -372,6 +356,7 @@ SR 1991/295, reg 2
 - Personal income: paragraph (c)(ii) of this definition was amended, as from 15 December 2006, by regulation [5](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418343) Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356) by inserting the expression “, childless,” after the word “single”. *See* regulation [4](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418342) of those regulations as to this amendment applying to allowances payable on and after 1 January 2007 whether granted before, on, or after that date.
 - Personal income: paragraph (c)(iii) of this definition was amended, as from 7 October 2004, by regulation [3(1)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “lump”.
 - Personal income: paragraph (c)(v) of this definition was amended, as from 7 October 2004, by regulation [3(1)(d)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “amounts”.
+- Regulation 2(1) **personal income** paragraph (d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **personal income** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Personal income: paragraph (d) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Spousal income: this definition was amended, as from 7 October 2004, by regulation [3(6)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by substituting the word “and” for the word “but”.
@@ -382,6 +367,10 @@ SR 1991/295, reg 2
 - Spousal income: paragraph (c)(i) of this definition was amended, as from 7 October 2004, by regulation [3(6)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “lump”.
 - Spousal income: paragraph (c)(iii) of this definition was amended, as from 7 October 2004, by regulation [3(6)(d)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “amounts”.
 - Regulation 2(1) **spousal or partner's income** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 2(1) **taxable income**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Taxable income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Regulation 2(1) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -1382,11 +1371,11 @@ r [18](#DLM260352)
 
 <a id="DLM260857"></a>
 
-### 1 Basic grant
+### Part 1 Basic grant
 
 <a id="DLM260858"></a>
 
-#### 1 Married and partnered students
+#### Subpart 1 Married and partnered students
 
 <a id="DLM260859"></a>
 
@@ -1397,10 +1386,10 @@ r [18](#DLM260352)
 |  |  |  |
 | --- | --- | --- |
 | **Item** | **Circumstances** | **Value ($)** |
-| 1 | The student's spouse or partner is not enrolled in more than half of a full-time course | 362.66 |
-| 2 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student has one or more supported children | 309.73 |
-| 3 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student is childless | 212.06 |
-| 4 | The student's spouse or partner is enrolled in more than half of a full-time course and receives, or is eligible for, a grant | 174.98 |
+| 1 | The student's spouse or partner is not enrolled in more than half of a full-time course | 374.63 |
+| 2 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student has one or more supported children | 320.02 |
+| 3 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student is childless | 219.25 |
+| 4 | The student's spouse or partner is enrolled in more than half of a full-time course and receives, or is eligible for, a grant | 180.54 |
 
 (2) However, if the student's personal income exceeds $180 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
@@ -1408,6 +1397,10 @@ r [18](#DLM260352)
 
 - Subclause (1) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “353.01”, “301.44”, “206.28” and “170.49” for “341.77”, “291.78”, “199.53” and “165.27”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/57-student-allowances-amendment-regulations-2007.md) Student Allowances Amendment Regulations 2007 (SR 2007/57) by substituting “362.66”, “309.73”, “212.06” and “174.98” for “353.01”, “301.44”, “206.28” and “170.49”.
+- Schedule 2 clause 1(1) item 1: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 1(1) item 2: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 1(1) item 3: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 1(1) item 4: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 
 </details>
 
@@ -1420,8 +1413,8 @@ r [18](#DLM260352)
 |  |  |  |
 | --- | --- | --- |
 | **Item** | **Circumstances** | **Value ($)** |
-| 1 | The student is not living with his or her spouse or partner | 113.01 |
-| 2 | The student is living with his or her spouse or partner | 75.86 |
+| 1 | The student is not living with his or her spouse or partner | 116.60 |
+| 2 | The student is living with his or her spouse or partner | 78.27 |
 
 (2) However, if the student's personal income exceeds $180 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
@@ -1431,12 +1424,14 @@ r [18](#DLM260352)
 
 - Subclause (1) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “110.12” and “73.92” for “106.74” and “71.66”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/57-student-allowances-amendment-regulations-2007.md) Student Allowances Amendment Regulations 2007 (SR 2007/57) by substituting “113.01” and “75.86” for “110.12” and “73.92”.
+- Schedule 2 clause 2(1) item 1: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 2(1) item 2: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 
 </details>
 
 <a id="DLM260867"></a>
 
-#### 2 Single students
+#### Subpart 2 Single students
 
 <a id="DLM260868"></a>
 
@@ -1447,15 +1442,15 @@ r [18](#DLM260352)
 |  |  |  |
 | --- | --- | --- |
 | **Item** | **Circumstances** | **Value ($)** |
-| 1 | The student has one or more supported children | 309.73 |
-| 2 | The student is 25 or older, childless, and not living in a parental home | 212.06 |
-| 3 | The student is 25 or older, childless, and living in a parental home | 167.98 |
-| 4 | The student is under 25, childless, and not living in a parental home | 174.98 |
-| 5 | The student is under 25, childless, and living in a parental home | 139.98 |
+| 1 | The student has one or more supported children | 320.02 |
+| 2 | The student is 25 or older, childless, and not living in a parental home | 219.25 |
+| 3 | The student is 25 or older, childless, and living in a parental home | 173.32 |
+| 4 | The student is under 25, childless, and not living in a parental home | 180.54 |
+| 5 | The student is under 25, childless, and living in a parental home | 144.44 |
 
 (2) However, if the student's personal income exceeds $180 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
-(3) Despite subclause [(1)](#DLM260868), if the student is childless and under 25, and the weekly parental income of the student's parents or parent exceeds 852.57 for the week, the value of the basic grant for the week is reduced by 29.41176% of that excess.
+(3) Despite subclause [(1)](#DLM260868), if the student is childless and under 25, and the weekly parental income of the student's parents or parent exceeds 879.69 for the week, the value of the basic grant for the week is reduced by 29.41176% of that excess.
 
 - (a) *\[Revoked\]*
 - (b) *\[Revoked\]*
@@ -1465,9 +1460,15 @@ r [18](#DLM260352)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3(3): amended, on 1 September 2007, by [regulation 7](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972190) of the Student Allowances Amendment Regulations (No 2) 2007 (SR 2007/253).
 - Subclause (1) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “301.44”, “206.28”, “163.67”, “170.49” and “136.40” for “291.78”, “199.53”, “158.66”, “165.27” and “132.21”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/57-student-allowances-amendment-regulations-2007.md) Student Allowances Amendment Regulations 2007 (SR 2007/57) by substituting “309.73”, “212.06”, “167.98”, “174.98” and “139.98” for “301.44”, “206.28”, “163.67”, “170.49” and “136.40”.
+- Schedule 2 clause 3(1) item 1: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 3(1) item 2: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 3(1) item 3: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 3(1) item 4: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 3(1) item 5: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 3(3): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 3(3): amended, on 1 September 2007, by [regulation 7](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972190) of the Student Allowances Amendment Regulations (No 2) 2007 (SR 2007/253).
 - Subclause (3) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “686.53” for “665.50” in both places where it occurs.
 - Subclause (3) was amended, as from 28 September 2006, by regulation [7](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407804) Student Allowances Amendment Regulations (No 2) 2006 (2006/270) by substituting “$755.19” for “686.53” in both places where it occurs.
 - Subclause (3) was amended, as from 19 January 2007, by regulation [7(a)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421625) Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379) by substituting “by 29.41176% of that excess.” for “to the value calculated as follows:”. *See* regulation [4](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421622) of those Regulations for this amendment applying in respect of allowances payable on and after 19 January 2007, whether granted before, on, or after that date.
@@ -1478,18 +1479,19 @@ r [18](#DLM260352)
 
 <a id="DLM260877"></a>
 
-### 2 Independent circumstances grant
+### Part 2 Independent circumstances grant
 
 <a id="DLM260878"></a>
 
 #### 4 Independent circumstances grant for week
 
-(1) The value of an independent circumstances grant payable for a week to a student is $174.98.
+(1) The value of an independent circumstances grant payable for a week to a student is $180.54.
 
 (2) However, if the student's personal income exceeds $180 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 4(1): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Subclause (1) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “170.49” for “165.27”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/57-student-allowances-amendment-regulations-2007.md) Student Allowances Amendment Regulations 2007 (SR 2007/57) by substituting “174.98” for “170.49”.
 
@@ -1497,7 +1499,7 @@ r [18](#DLM260352)
 
 <a id="DLM260881"></a>
 
-### 3 Bursaries
+### Part 3 Bursaries
 
 <details><summary>Amendment history</summary>
 
@@ -1691,7 +1693,7 @@ Date of notification in *Gazette*: 30 August 2007.
 
 ### 1 General
 
-This is an eprint of the Student Allowances Regulations 1998. It incorporates all the amendments to the Student Allowances Regulations 1998 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Student Allowances Regulations 1998. It incorporates all the amendments to the Student Allowances Regulations 1998 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1699,6 +1701,10 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Student Allowances Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) (SR 2008/55)
+
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Student Allowances Amendment Regulations (No 2) 2007](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972178) (SR 2007/253).
