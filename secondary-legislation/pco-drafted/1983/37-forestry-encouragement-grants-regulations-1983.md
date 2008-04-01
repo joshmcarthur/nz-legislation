@@ -2,6 +2,7 @@
 title: "Forestry Encouragement Grants Regulations 1983"
 work: "secondary-legislation/pco-drafted/1983/37"
 number: "SR 1983/37"
+made: "1983-03-14"
 gazetted: "1983-03-17"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1983-03-17"
 
 # Forestry Encouragement Grants Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/37/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/37/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the New Zealand Forest Service.
 
@@ -43,32 +50,23 @@ In these regulations, unless the context otherwise requires,—
 
 **Local authority** means a local authority as defined in section [2](../../../act/public/1974/66-local-government-act-1974.md#DLM415539) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)
 
-<details><summary>Amendment history</summary>
-
-- Local authority: this definition was inserted, as from 9 November 1984, by regulation 2 Forestry Encouragement Grants Regulations 1983, Amendment No 3 (SR 1984/279).
-
-</details>
-
-**Maori authority** means a Maori authority as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Maori authority: this definition was inserted, as from 9 November 1984, by regulation 2 Forestry Encouragement Grants Regulations 1983, Amendment No 3 (SR 1984/279).
-- Maori authority: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section OB 1 of the Income Tax Act 2004” for the words “section 234 of the Income Tax Act 1976”.
-
-</details>
+**Maori authority** means a Maori authority as defined in section YA 1 of the Income Tax Act 2007
 
 **Prescribed form** means such form as may be prescribed by the Director-General under regulation [9](#DLM84436) of these regulations
 
 **Qualifying expenditure** means any expenditure, value of labour, or depreciation of a type specified in the [Schedule](#DLM84455) to these regulations, not being expenditure, value of labour, or depreciation to which regulation [6A](#DLM84432) of these regulations applies
 
+**Year** means any period of 12 months ending on the annual balance date of the forest owner, or, if there is no such date, on the 31st day of March.
+
 <details><summary>Amendment history</summary>
 
+- Local authority: this definition was inserted, as from 9 November 1984, by regulation 2 Forestry Encouragement Grants Regulations 1983, Amendment No 3 (SR 1984/279).
+- Maori authority: this definition was inserted, as from 9 November 1984, by regulation 2 Forestry Encouragement Grants Regulations 1983, Amendment No 3 (SR 1984/279).
+- Regulation 2 **Maori authority**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Maori authority: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section OB 1 of the Income Tax Act 2004” for the words “section 234 of the Income Tax Act 1976”.
 - Qualifying expenditure: this definition was substituted, as from 23 November 1983, by regulation 2 Forestry Encouragement Grants Regulations 1983, Amendment No 1 (SR 1983/254).
 
 </details>
-
-**Year** means any period of 12 months ending on the annual balance date of the forest owner, or, if there is no such date, on the 31st day of March.
 
 <a id="DLM84426"></a>
 
@@ -345,10 +343,11 @@ The value of the labour of the forest owner, being an individual, or the labour 
 
 #### 3
 
-Depreciation on any motor vehicle, plant, or machinery acquired or constructed, on or after the 1st day of April 1983, that is used primarily and principally in preparing or developing forestry land or in planting, tending, or maintaining the tree crop, under the Income Tax Act 2004.
+Depreciation on any motor vehicle, plant, or machinery acquired or constructed, on or after the 1st day of April 1983, that is used primarily and principally in preparing or developing forestry land or in planting, tending, or maintaining the tree crop, under the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 3: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Clause 3 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “under the Income Tax Act 2004” for the words “not exceeding the rate of depreciation allowance in respect of such asset as determined from time to time for income tax purposes by the Commissioner of Inland Revenue”.
 
 </details>
@@ -424,3 +423,17 @@ The Schedule sets out the types of qualifying expenditure.
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 17 March 1983.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Forestry Encouragement Grants Regulations 1983. It incorporates all the amendments to the Forestry Encouragement Grants Regulations 1983 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
