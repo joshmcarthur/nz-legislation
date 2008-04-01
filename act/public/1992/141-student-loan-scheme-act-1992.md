@@ -9,9 +9,9 @@ assent: "1992-12-21"
 
 # Student Loan Scheme Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/141/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/141-student-loan-scheme-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/141/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 21 December 1992
 
@@ -57,19 +57,6 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
-**Base interest rate**—
-
-- (a) Means,—
-  - (i) In respect of the tax year ending with the 31st day of March 1993, 6 percent:
-  - (ii) In respect of each subsequent tax year, such rate as is prescribed in respect of that tax year by regulations made under section [87](#DLM288673) of this Act in the last 6 months of the immediately preceding tax year; and
-- (b) Includes any interest rate specified in a loan contract as the **real interest rate**:
-
-<details><summary>Amendment history</summary>
-
-- Base interest rate: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
-
-</details>
-
 **Borrower** means any person who has received a student loan and who has not fully repaid that loan
 
 **Challenge**, for the purposes of Part [5](#DLM288286) of this Act, has the meaning given to it in section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):.
@@ -106,50 +93,15 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Department** means the Inland Revenue Department
 
-**Employee** means an employee as defined in paragraph (a) of the definition of **employee** in section OB 1 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Employee** means an employee as defined in paragraph (a) of the definition of **employee** in section YA 1 of the Income Tax Act 2007
 
-<details><summary>Amendment history</summary>
+**Employer** means an employer as defined in paragraphs (a) and (b) of the definition of **employer** in section YA 1 of the Income Tax Act 2007
 
-- Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “paragraph (a) of the definition of **employee** in section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Employee: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+**extra emolument**, in relation to any person, has the meaning given to extra pay in section YA 1 of the Income Tax Act 2007.
 
-</details>
+**gross income** has the meaning given to income in section YA 1 of the Income Tax Act 2007.
 
-**Employer** means an employer as defined in paragraphs (a) and (b) of the definition of **employer** in section OB 1 of the Income Tax Act 2004
-
-<details><summary>Amendment history</summary>
-
-- Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Employer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “paragraphs (a) and (b) of the definition of **employer** in section OB 1 of the Income Tax Act 2004” for “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994”.
-
-</details>
-
-**extra emolument**, in relation to any person, has the meaning given to extra pay in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- Extra emolument: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
-- Extra emolument: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
-
-**gross income** has the meaning given to income in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- Gross income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-- Gross income: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
-
-**Income-tested benefit** means an **income-tested benefit** as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Income-tested benefit: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Income-tested benefit: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
-
-</details>
+**Income-tested benefit** means an **income-tested benefit** as defined in section YA 1 of the Income Tax Act 2007
 
 **Income year**
 
@@ -157,17 +109,6 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 - year: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
 - Income year: this definition was omitted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
-
-**Interest adjustment rate** means,—
-
-- (a) In respect of the tax year ending with the 31st day of March 1993, 2.2 percent:
-- (b) In respect of each subsequent tax year, such rate as is prescribed in respect of that tax year by regulations made under section [87](#DLM288673) of this Act in the last 6 months of the immediately preceding tax year:
-
-<details><summary>Amendment history</summary>
-
-- Interest adjustment rate: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever it appears.
 
 </details>
 
@@ -209,14 +150,7 @@ and includes any increase under section [103](#DLM288864)
 
 **Loan year** means a period of 12 months commencing on the 1st day of January and ending with the 31st day of December
 
-**Net income** means net income as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Net income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-- Net income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Net income** means net income as defined in section YA 1 of the Income Tax Act 2007
 
 **New Zealand based** has the meaning set out in subsection [(2)](#DLM286959)
 
@@ -226,14 +160,7 @@ and includes any increase under section [103](#DLM288864)
 
 </details>
 
-**Non-resident** means a person who is not resident in New Zealand in terms of section [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Non-resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OE 1 of the Income Tax Act 1994” for “section 241 of the Income Tax Act 1976”.
-- Non-resident: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Non-resident** means a person who is not resident in New Zealand in terms of section YD 1 of the Income Tax Act 2007
 
 **overseas based** has the meaning set out in subsection [(3)](#DLM286959)
 
@@ -251,14 +178,7 @@ and includes any increase under section [103](#DLM288864)
 
 </details>
 
-**PAYE intermediary** means a PAYE intermediary as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- PAYE intermediary: this definition was inserted by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004
-- PAYE intermediary: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
-
-</details>
+**PAYE intermediary** means a PAYE intermediary as defined in section YA 1 of the Income Tax Act 2007.
 
 **Penal charge** means a charge imposed under section [86](#DLM288668) of this Act
 
@@ -283,14 +203,7 @@ and includes any increase under section [103](#DLM288864)
 
 **Periodic payer** means a borrower who is obliged to make interim repayments in accordance with sections [26 to 28](#DLM287619) of this Act
 
-**Primary employment earnings**, in relation to an employee and to any pay period, means **primary employment earnings** as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Primary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Primary employment earnings: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
-
-</details>
+**Primary employment earnings**, in relation to an employee and to any pay period, means **primary employment earnings** as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **repayment code** means the repayment code specified in section [17B](#DLM287471)
 
@@ -328,34 +241,13 @@ and includes any increase under section [103](#DLM288864)
 
 </details>
 
-**Resident** means a person who is resident in New Zealand in terms of section [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OE 1 of the Income Tax Act 1994” for “section 241 of the Income Tax Act 1976”.
-- Resident: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
-
-</details>
+**Resident** means a person who is resident in New Zealand in terms of section YD 1 of the Income Tax Act 2007
 
 **Residual repayment obligation** has the meaning given to that term by section [26(2)](#DLM287619) of this Act
 
-**Salary or wages**, in relation to any person, means **salary or wages** as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), except that, in this Act, it includes extra emoluments
+**Salary or wages**, in relation to any person, means **salary or wages** as defined in section YA 1 of the Income Tax Act 2007, except that, in this Act, it includes extra emoluments
 
-<details><summary>Amendment history</summary>
-
-- Salary or wages: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- Salary or wages: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
-
-</details>
-
-**Secondary employment earnings**, in relation to an employee and to any pay period, means **secondary employment earnings** as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- secondary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
-- secondary employment earnings: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
-
-</details>
+**Secondary employment earnings**, in relation to an employee and to any pay period, means **secondary employment earnings** as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **Student loan**—
 
@@ -366,26 +258,11 @@ and includes any increase under section [103](#DLM288864)
 
 **Student loan scheme** means the scheme established by the lender on the 1st day of January 1992 to provide loan assistance to tertiary students; and includes the scheme so established as amended from time to time
 
-**tax year**, in respect of the income of a person, means a tax year as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- tax year: this definition was inserted, as from 1 April 2005, by section [161](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356200) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-
-</details>
+**tax year**, in respect of the income of a person, means a tax year as defined in section YA 1 of the Income Tax Act 2007
 
 **Terminal repayment obligation** has the same meaning as in section [29(2)](#DLM287640) of this Act
 
-**total interest rate** means,—
-
-- (a) in respect of any tax year ending on or before 31 March 2006, the sum of the base interest rate and the interest adjustment rate:
-- (b) in respect of each tax year ending after 31 March 2006, the rate prescribed in respect of that tax year by regulations made under section [87](#DLM288673) in the last 6 months of the immediately preceding tax year.
-
-<details><summary>Amendment history</summary>
-
-- total interest rate: this definition was substituted, as from 22 December 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
-
-</details>
+**total interest rate** means the rate prescribed in respect of a tax year by regulations made under [section 87](#DLM288673) in the last 6 months of the immediately preceding tax year.
 
 (2) For the purposes of this Act, a borrower is **New Zealand based** for each day on which that borrower is entitled to a full interest write-off under section [38AA](#DLM287913).
 
@@ -393,6 +270,50 @@ and includes any increase under section [103](#DLM288864)
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **base interest rate**: repealed, on 1 April 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Base interest rate: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
+- Section 2(1) **employee**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “paragraph (a) of the definition of **employee** in section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
+- Employee: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **employer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
+- Employer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “paragraphs (a) and (b) of the definition of **employer** in section OB 1 of the Income Tax Act 2004” for “paragraph (a) of the definition of **employer** in section OB 1 of the Income Tax Act 1994”.
+- Extra emolument: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **extra emolument**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Extra emolument: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
+- Gross income: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Gross income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 2(1) **gross income**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **income-tested benefit**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Income-tested benefit: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
+- Income-tested benefit: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **interest adjustment rate**: repealed, on 1 April 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Interest adjustment rate: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever it appears.
+- Net income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 2(1) **net income**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Net income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2(1) **non-resident**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Non-resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OE 1 of the Income Tax Act 1994” for “section 241 of the Income Tax Act 1976”.
+- Non-resident: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- PAYE intermediary: this definition was inserted by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004
+- Section 2(1) **PAYE intermediary**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- PAYE intermediary: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **primary employment earnings**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Primary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
+- Primary employment earnings: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **resident**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OE 1 of the Income Tax Act 1994” for “section 241 of the Income Tax Act 1976”.
+- Resident: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **salary or wages**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Salary or wages: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
+- Salary or wages: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 2(1) **secondary employment earnings**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- secondary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
+- secondary employment earnings: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- tax year: this definition was inserted, as from 1 April 2005, by section [161](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356200) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 2(1) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **total interest rate**: substituted, on 1 April 2008, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- total interest rate: this definition was substituted, as from 22 December 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
 - Subsections (2) and (3) were inserted, as from 1 April 2007, by section [4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 </details>
@@ -589,7 +510,7 @@ Notwithstanding section [4](#DLM287414) of this Act or any provision of the loan
 
 (1) This section applies to borrowers who, for the purposes of this Act, are New Zealand based but are not resident.
 
-(2) For each tax year and each part tax year in respect of which this section applies to a borrower, that borrower must furnish to the Commissioner details of all amounts of that borrower's gross income that are not treated as having a source in New Zealand under section [OE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(2) For each tax year and each part tax year in respect of which this section applies to a borrower, that borrower must furnish to the Commissioner details of all amounts of that borrower's gross income that are not treated as having a source in New Zealand under section YD 4 of the Income Tax Act 2007.
 
 (3) The borrower must furnish the information to the Commissioner at the time when the borrower would have furnished his or her return of income for a tax year under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) if he or she was resident.
 
@@ -598,6 +519,7 @@ Notwithstanding section [4](#DLM287414) of this Act or any provision of the loan
 <details><summary>Amendment history</summary>
 
 - Section 14A was inserted, as from 1 April 2007, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 14A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -621,7 +543,7 @@ Notwithstanding section [4](#DLM287414) of this Act or any provision of the loan
 
 (4) The Commissioner shall, as soon as practicable after making any such assessment, give notice to the borrower of the amount assessed.
 
-(5) In this section, income statement has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(5) In this section, income statement has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
@@ -635,14 +557,15 @@ Notwithstanding section [4](#DLM287414) of this Act or any provision of the loan
 - Subsection (3)(c) was amended, as from 1 April 2007, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by adding “; or”.
 - Subsection (3)(d) was inserted, as from 1 April 2007, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Subsection (5) was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 15(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
 <a id="DLM287452"></a>
 
-#### 16 Sections of [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) and [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) relating to returns and assessments to apply
+#### 16 Sections of [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) and Income Tax Act 2007 relating to returns and assessments to apply
 
-Sections [21](../1994/166-tax-administration-act-1994.md#DLM350437), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [41 to 44](../1994/166-tax-administration-act-1994.md#DLM351186), [63](../1994/166-tax-administration-act-1994.md#DLM351816), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 111](../1994/166-tax-administration-act-1994.md#DLM354673), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and [114](../1994/166-tax-administration-act-1994.md#DLM354955) of the Tax Administration Act 1994 and section [KB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and paragraph (b) of the definition of **applicable basic tax rate** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 shall, as far as applicable and with all necessary modifications, apply for the purposes of this Act as if—
+Sections [21](../1994/166-tax-administration-act-1994.md#DLM350437), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [41 to 44](../1994/166-tax-administration-act-1994.md#DLM351186), [63](../1994/166-tax-administration-act-1994.md#DLM351816), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 111](../1994/166-tax-administration-act-1994.md#DLM354673), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and [114](../1994/166-tax-administration-act-1994.md#DLM354955) of the Tax Administration Act 1994 and section LC 10 and paragraph (b) of the definition of **basic tax rate** in section YA 1 of the Income Tax Act 2007 shall, as far as applicable and with all necessary modifications, apply for the purposes of this Act as if—
 
 - (a) Every reference to a taxpayer were a reference to a borrower; and
 - (b) Every reference to the assessment and levy of income tax or tax were a reference to the assessment and levy of a repayment obligation; and
@@ -650,9 +573,11 @@ Sections [21](../1994/166-tax-administration-act-1994.md#DLM350437), [33](../199
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 16 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Sections 21, 33, 34, 36 to 39, 41 to 44, 63, 79, 80, 92, 106 to 111, 113, and 114 of the Tax Administration Act 1994 and sections GC 1, IB 1, IB 4, and KB 2 of the Income Tax Act 1994” for the words “Part 2 of the Income Tax Act 1976”.
 - The heading to section 16 was substituted, by section [255(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Section 16 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - The heading to section 16 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- The heading to section 16 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Sections 21, 33, 34, 36 to 39, 41 to 44, 63, 79, 80, 92, 106 to 111, 113, and 114 of the Tax Administration Act 1994 and sections GC 1, IB 1, IB 4, and KB 2 of the Income Tax Act 1994” for the words “Part 2 of the Income Tax Act 1976”.
+- Section 16: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 16 was amended by section 31 Income Tax Act 1994 Amendment Act (No 3) 1995 (1995 No 71) by omitting the expression “GC 1”, with application to tax on income derived as from 1 April 1996.
 - Section 16 was amended, by section [255(2)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting after the expression “92” the expression “92A”, with application as from the 2002-03 income year.
 - Section 16 was amended, by section [255(2)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116870) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words “section KB 2 and paragraph (b) of the definition of applicable basic tax rate in section OB 1” for the expression “sections IB 1, IB 4, and KB 2”, with application as from the 2002-03 income year.
@@ -680,17 +605,18 @@ Sections [21](../1994/166-tax-administration-act-1994.md#DLM350437), [33](../199
 - (c) As a **casual agricultural worker**; or
 - (d) As an **election day worker**,—
 
-(as those terms are defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) shall not be taken into account under subsection [(1)(a)](#DLM287463) of this section.
+(as those terms are defined in section YA 1 of the Income Tax Act 2007) shall not be taken into account under subsection [(1)(a)](#DLM287463) of this section.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by substituting the words “Sections 17B to 25” for the words “Sections 18 to 25” with application for pay periods ending as from 25 November 2003.
 - Subsection (1)(a) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word “gross” for the word “assessable” with application as from 1 April 1997.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words words “tax year” for the words “income year” wherever they appear.
+- Section 17(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
+- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2)(a) and (b) was repealed, as from 1 April 1999, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/105-student-loan-scheme-amendment-act-no-2-1998.md) Student Loan Scheme Amendment Act (No 2) 1998 (1998 No 105).
 - Subsection (2)(b) was substituted, and subsections (2)(c) and (d) were inserted, as from 1 April 1995, by section 2 Student Loan Scheme Amendment Act 1995 (1995 No 26).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
 
@@ -698,11 +624,12 @@ Sections [21](../1994/166-tax-administration-act-1994.md#DLM350437), [33](../199
 
 #### 17B Repayment codes for application of PAYE rules
 
-For the purpose of the application of the PAYE rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) under section [25](#DLM287600) of this Act, the repayment code of any borrower in relation to any salary or wages is “SL”.
+For the purpose of the application of the PAYE rules of the Income Tax Act 2007 under section [25](#DLM287600) of this Act, the repayment code of any borrower in relation to any salary or wages is “SL”.
 
 <details><summary>Amendment history</summary>
 
 - Section 17B was inserted by section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
+- Section 17B: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 17B was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -719,12 +646,13 @@ For the purpose of the application of the PAYE rules of the [Income Tax Act 2004
 (2) A notice under this section must inform the employer that—
 
 - (a) the borrower is required to have repayment deductions made under this Part from any amount paid to the borrower by way of salary or wages; and
-- (b) the tax code prescribed by section [NC 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the borrower should be followed by the repayment code “SL” for the purpose of making a repayment deduction from salary or wages paid to the borrower.
+- (b) the tax code prescribed by [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 for the borrower should be followed by the repayment code “SL” for the purpose of making a repayment deduction from salary or wages paid to the borrower.
 
 <details><summary>Amendment history</summary>
 
 - Section 18 was substituted by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
 - Section 18 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 18(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -737,7 +665,7 @@ For the purpose of the application of the PAYE rules of the [Income Tax Act 2004
 
 (2) The deduction shall be made at the standard deduction rate or, if the employer is aware that a special deduction rate applies, at that rate.
 
-(3) The repayment deductions made under this section shall be in addition to any tax deductions required to be made under the PAYE rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(3) The repayment deductions made under this section shall be in addition to any tax deductions required to be made under the PAYE rules of the Income Tax Act 2007.
 
 1992 No 13 s 115(1)
 
@@ -747,6 +675,7 @@ For the purpose of the application of the PAYE rules of the [Income Tax Act 2004
 - Subsection (1) was substituted by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
 - Subsection (2) was amended, as from 28 March 2007, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting “the employer is aware that” after “if”.
+- Section 19(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “the PAYE rules of the Income Tax Act 1994” for “Part 11 of the Income Tax Act 1976”.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
 
@@ -781,18 +710,20 @@ For the purpose of the application of the PAYE rules of the [Income Tax Act 2004
 - (a) The borrower's estimated repayment obligation for the tax year; or
 - (b) Some other amount required by the borrower.
 
-(2) Any borrower who has been issued with a special tax code certificate under section [NC 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and whose net income for the tax year will exceed the repayment threshold shall be deemed to have made such an application.
+(2) Any borrower who has been issued with a special tax code certificate under [section 24F](../1994/166-tax-administration-act-1994.md#DLM1253917) of the Tax Administration Act 1994 and whose net income for the tax year will exceed the repayment threshold shall be deemed to have made such an application.
 
-(3) Section [NC 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) shall apply, with all necessary modifications, to any special deduction rate certificate issued under this section.
+(3) [Section 24F](../1994/166-tax-administration-act-1994.md#DLM1253917) of the Tax Administration Act 1994 shall apply, with all necessary modifications, to any special deduction rate certificate issued under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 21 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
 - Subsection (1) was substituted, as from 2 September 1996, by section [46](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407430) Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 21(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section NC 14 of the Income Tax Act 1994” for the words “section 351 of the Income Tax Act 1976”.
 - Subsection (2) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the word “net” for the word “assessable” with application as from 1 April 1997.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Section 21(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section NC 14 of the Income Tax Act 1994” for the words “section 351 of the Income Tax Act 1976”.
 
 </details>
@@ -836,30 +767,34 @@ Notwithstanding section [20](#DLM287485) of this Act, where a repayment deductio
 
 <a id="DLM287600"></a>
 
-#### 25 PAYE rules of [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to apply to repayment deductions
+#### 25 PAYE rules of Income Tax Act 2007 to apply to repayment deductions
 
-(1) Subject to this section, the PAYE rules as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) shall, as far as applicable and with the necessary modifications, apply as if—
+(1) Subject to this section, the PAYE rules as defined in section YA 1 of the Income Tax Act 2007 shall, as far as applicable and with the necessary modifications, apply as if—
 
 - (a) Every reference to income tax were a reference to a borrower's repayment obligation; and
-- (b) Every reference to tax deductions were a reference to repayment deductions; and
+- (b) Every reference to withholding or deducting an amount of tax were a reference to repayment deductions; and
 - (c) every reference to a tax code were a reference to a repayment code,—
 
-and every employer, PAYE intermediary, and employee shall comply with the requirements of the PAYE rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to the extent to which those rules apply by virtue of this section.
+and every employer, PAYE intermediary, and employee shall comply with the requirements of the PAYE rules of the Income Tax Act 2007 to the extent to which those rules apply by virtue of this section.
 
-(2) Notwithstanding subsection [(1)](#DLM287600) of this section, sections [BC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and NC 17 of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) shall not apply to any amount required to be deducted under this Part of this Act.
+(2) Notwithstanding subsection [(1)](#DLM287600) of this section, sections BC 1, LD 1(2) and (3), RC 2(1), RC 6, RC 7, RC 16, and RC 17 of the Income Tax Act 2007 shall not apply to any amount required to be deducted under this Part of this Act.
 
-(3) Any repayment deduction made under this Part of this Act shall not be treated as part of or included in any tax deduction made under the PAYE rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) on account of income tax.
+(3) Any repayment deduction made under this Part of this Act shall not be treated as part of or included in any tax deduction made under the PAYE rules of the Income Tax Act 2007 on account of income tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 25 was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 25 heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - The heading to section 25 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 25(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 1997, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by inserting the words “as defined in section OZ 1(1)” after the words “PAYE rules” where they first appear.
 - Subsection (1) was amended by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words “, PAYE intermediary,” after the words “every employer” with application as from 1 April 2004.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in both places they appear.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section OB 1” for the words “section OZ 1(1)”.
+- Section 25(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b) was amended by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by substituting the words “deductions; and” for the expression “deductions,—” with application for pay periods ending as from 25 November 2003.
 - Subsection (1)(c) was inserted by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
+- Section 25(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1997, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the expression “sections 143A(1)(d) and (e) and 143B(1)(d), and Part 9 (except section 146)” for the expression “sections 194 and 206”.
 - Subsection (2) was amended, as from 1 April 1997, by section [8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/124-student-loan-scheme-amendment-act-no-2-2003.md) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) by omitting the words “and sections 143A(1)(d) and (e) and 143B(1)(d), and Part 9 (except section 146) of the Tax Administration Act 1994”.
 - Subsection (2) was amended by section [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/7-student-loan-scheme-amendment-act-2003.md) Student Loan Scheme Amendment Act 2003 (2003 No 7) by omitting the expression “NC 17,” with application as from the 2002–03 income year.
@@ -868,6 +803,7 @@ and every employer, PAYE intermediary, and employee shall comply with the requir
 - It was proposed that subsection (2) was to be amended by section [110(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149782) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting the expression “and NC 17” for the expression “NC 17, and OB 4” with application as from 17 October 2002.
 - Subsection (2) was to be amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the words “and sections 143A(1)(d) and (e) and 143B(1)(d), and Part 9 (except section 146) of the Tax Administration Act 1994”. However, this amendment appears to be redundant as those words had already been repealed as from 1 April 1997, see above.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections BC 1, LD 1(2) and (3), NC 2(1), NC 6, NC 7, NC 16, and NC 17 of the Income Tax Act 2004” for the words “sections BC 2, LD 1(2), LD 1(3), NC 2(1), NC 6, NC 7, and NC 16 of the Income Tax Act 1994”.
+- Section 25(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -899,12 +835,13 @@ and every employer, PAYE intermediary, and employee shall comply with the requir
 
 (1) The amount payable by a periodic payer by way of interim payments in respect of the net income for any tax year shall be, subject to subsection [(2)](#DLM287623) of this section, an amount equal to 105 percent of the amount of the payer's residual repayment obligation for the immediately preceding tax year.
 
-(2) The amount payable under subsection [(1)](#DLM287623) of this section, may be varied in accordance with this Act and the provisions of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (as applied by section [28](#DLM287628) of this Act).
+(2) The amount payable under subsection [(1)](#DLM287623) of this section, may be varied in accordance with this Act and the provisions of the Income Tax Act 2007 (as applied by section [28](#DLM287628) of this Act).
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “net income for” for the words “income derived in” with application as from 1 April 1997.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in both places they appear.
+- Section 27(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -916,10 +853,10 @@ and every employer, PAYE intermediary, and employee shall comply with the requir
 
 (1) Subject to this section, interim repayments shall be payable in the same manner as provisional tax.
 
-(2) The provisional tax rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) shall, as far as applicable and with all necessary modifications, apply as if—
+(2) The provisional tax rules of the Income Tax Act 2007 and of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) shall, as far as applicable and with all necessary modifications, apply as if—
 
 - (a) Every reference to provisional tax were a reference to the amount of interim repayments payable by a periodic payer; and
-- (b) Every reference to a provisional taxpayer were a reference to a periodic payer; and
+- (b) Every reference to a provisional taxpayer or a person liable to pay provisional tax were a reference to a periodic payer; and
 - (c) Every reference to residual income tax were a reference to the amount of residual repayment obligation; and
 - (d) Every reference to income tax were a reference to the repayment obligation,—
 
@@ -927,34 +864,42 @@ and every periodic payer shall comply with the requirements of that Part to the 
 
 (3) Notwithstanding subsection [(1)](#DLM287628) of this section,—
 
-- (a) [sections MB 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (which determine the amount of provisional tax payable) and section LD 7 of that Act (which provides that provisional tax is to be credited against a taxpayer's income tax liability) shall not apply to any amount of interim repayments; and
-- (b) [section MB 4(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (which relates to amounts of instalments where return not furnished)—
+- (a) sections RC 3 and RC 5(2) of the Income Tax Act 2007 and section LB 2 of that Act (which provides that provisional tax is to be credited against a taxpayer's income tax liability) shall not apply to any amount of interim repayments; and
+- (b) section RC 5(3) of the Income Tax Act 2007 (which relates to amounts of instalments where return not furnished)—
   - (i) Shall apply only where the periodic payer's residual repayment obligation for the second preceding tax year exceeds $1,000; and
   - (ii) Shall apply as if, where the return for the immediately preceding tax year, or an estimate of the residual repayment obligation, is not furnished by the due date for payment of the third instalment, the periodic payer is deemed to have furnished a statement showing an estimate of the residual repayment obligation for that tax year equal to the amount of any interim repayments paid by the periodic payer on or before that date; and
-- (c) [section MB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (under which a provisional taxpayer may use the GST ratio method to determine an amount of provisional tax payable) shall not apply to any amount of interim payments; and
-- (d) [section MB 8(3)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and (ii) and (b)(i) of the Income Tax Act 2004 (which provide for exceptions to the requirements of section MB 8(2) of that Act) shall not apply to any amount of interim payments; and
-- (e) [section MB 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (which provides for payments of provisional tax by a provisional taxpayer who pays GST on a 6-monthly basis) shall not apply to any amount of interim payments; and
-- (f) [sections MB 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MB 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MB 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and [MB 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)of the Income Tax Act 2004 (which provide for the use by a provisional taxpayer of the GST ratio method) shall not apply to any amount of interim payments.
+- (c) section RC 8 of the Income Tax Act 2007 (under which a provisional taxpayer may use the GST ratio method to determine an amount of provisional tax payable) shall not apply to any amount of interim payments; and
+- (d) section RC 9(4)(a)(i) and (ii) and (b)(i) of the Income Tax Act 2007 (which provide for exceptions to the requirements of section RC 9(3) of that Act) shall not apply to any amount of interim payments; and
+- (e) section RC 9(5) of the Income Tax Act 2007 (which provides for payments of provisional tax by a provisional taxpayer who pays GST on a 6-monthly basis) shall not apply to any amount of interim payments; and
+- (f) sections RC 11, RC 16 to RC 19, RC 24, and RC 31 of the Income Tax Act 2007 (which provide for the use by a provisional taxpayer of the GST ratio method) shall not apply to any amount of interim payments.
 
 <details><summary>Amendment history</summary>
 
 - Section 28 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
+- Section 28(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “The provisional tax rules of the Income Tax Act 1994” for the words “Part 12 of the Income Tax Act 1976”.
 - Subsection (2) was amended by section [2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) by inserting the words “and of the Tax Administration Act 1994” with application as from the 1998-99 income year.
+- Section 28(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
 - Subsection (3)(a) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 28(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(a): amended, on 1 October 2007, by [section 300(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (3)(a) was amended by section [2(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) by substituting the expression “(1)(a)” for the expression “(1)” with application as from the 1998-99 income year.
 - Subsection (3)(a) was amended by section [2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) by substituting the expression “LD 7” for the expression “LD 6” with application as from the 1998-99 income year.
 - Subsection (3)(a) was amended, by section [256(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116871) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words “a taxpayer's income tax liability” for the words “tax assessment”, with application as from the 2002-03 income year.
+- Section 28(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(b): amended, on 1 October 2007, by [section 300(1)(b)(i)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (3)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Section MB 5 of the Income Tax Act 1994” for the words “Section 381 of the Income Tax Act 1976”.
 - Subsection (3)(b) was amended by section [2(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) by substituting the expression “MB 2(1)(b)” for the expression “MB 5” with application as from the 1998-99 income year.
 - Section 28(3)(b)(ii): amended, on 1 October 2007, by [section 300(1)(b)(ii)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 28(3)(c): added, on 1 October 2007, by [section 300(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(d): added, on 1 October 2007, by [section 300(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(e): added, on 1 October 2007, by [section 300(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 28(3)(f): added, on 1 October 2007, by [section 300(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 28(3)(f): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -982,7 +927,7 @@ and every periodic payer shall comply with the requirements of that Part to the 
 
 #### 30 Payment of terminal repayment obligation
 
-(1) A terminal repayment obligation for a tax year that is not previously due and payable is due and payable on the borrower's **terminal tax date**, as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), for the tax year.
+(1) A terminal repayment obligation for a tax year that is not previously due and payable is due and payable on the borrower's **terminal tax date**, as defined in section YA 1 of the Income Tax Act 2007, for the tax year.
 
 (2) Notwithstanding subsection [(1)](#DLM287642) of this section, where an assessment is not made until after the due date of the terminal repayment obligation, or is increased after the due date of the terminal repayment obligation, the Commissioner may, having regard to the circumstances of the case and if the Commissioner thinks it equitable to do so, fix a new date for the payment of the terminal repayment obligation, or part thereof, or of the increase, as the case may be, and the date so fixed shall be deemed to be the due date for the purposes of this Part of this Act.
 
@@ -990,6 +935,7 @@ and every periodic payer shall comply with the requirements of that Part to the 
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule 13 to the Income Tax Act 1994” for the words “Schedule 8 to the Income Tax Act 1976”.
 - Subsection (1) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by omitting the word “income” with application as from 1 April 1997.
 - Subsection (1) was substituted by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
@@ -1474,7 +1420,7 @@ An applicant under section [38AE(1)(e)](#DLM287923) must—
 - (a) have been a resident during the time in question; and
 - (b) have a permanent place of abode only in New Zealand; and
 - (c) provide proof that the applicant receives either—
-  - (i) a source deduction payment, as defined in section [OB 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), derived from New Zealand; or
+  - (i) a PAYE income payment as defined in section RD 3(1) of the Income Tax Act 2007, derived from New Zealand; or
   - (ii) income from a business that has a permanent place of business in New Zealand; and
 - (d) provide proof that the majority of the applicant's personal absences from New Zealand are because of the applicant's employment or occupation.
 
@@ -1482,6 +1428,7 @@ An applicant under section [38AE(1)(e)](#DLM287923) must—
 
 - Sections 38AA to 38AK were inserted, as from 22 December 2005, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
 - Paragraph (c)(i) was substituted, as from 28 March 2007, by section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13). *See* section [14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of that Act for the requirement of paragraph (c)(i) applying to a borrower.
+- Section 38AH(c)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1817,18 +1764,10 @@ and includes the amount of any late payment penalty payable under this section
 
 **Due date** means—
 
-- (a) For a terminal repayment obligation, the date specified in schedule [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or any later date specified in the notice of assessment:
-- (b) For any instalment of an interim repayment due on or before the third instalment date, the date specified in schedule [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) as the date for payment of the third instalment:
+- (a) For a terminal repayment obligation, the date specified in schedule 3 of the Income Tax Act 2007 or any later date specified in the notice of assessment:
+- (b) For any instalment of an interim repayment due on or before the third instalment date, the date specified in schedule 3 of the Income Tax Act 2007 as the date for payment of the third instalment:
 - (c) For any instalment of an interim repayment due after the third instalment date, the date specified in the notice of assessment as the due date:
 - (d) For an overseas based repayment obligation, the last day of the tax year.
-
-<details><summary>Amendment history</summary>
-
-- Due date: paragraphs (a) and (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 13 of the Income Tax Act 2004” for “Schedule 13 to the Income Tax Act 1994” wherever it appears.
-- Due date: paragraph (d) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
-- Due date: paragraph (d) of this definition was amended, as from 1 April 2007, by section [19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “an overseas based” for “a non-resident”.
-
-</details>
 
 <details><summary>Amendment history</summary>
 
@@ -1839,6 +1778,11 @@ and includes the amount of any late payment penalty payable under this section
 - Subsection (1)(c) was amended, as from 1 April 2007, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “an overseas based” for “a non-resident”.
 - Subsection (1)(e) was inserted by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/79-student-loan-scheme-amendment-act-1997.md) Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
 - Subsection (2)(a) and (b) was amended, as from 1 April 2007, by section [19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “1.5%” for “2%”.
+- Section 44(3) **due date** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44(3) **due date** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Due date: paragraphs (a) and (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 13 of the Income Tax Act 2004” for “Schedule 13 to the Income Tax Act 1994” wherever it appears.
+- Due date: paragraph (d) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
+- Due date: paragraph (d) of this definition was amended, as from 1 April 2007, by section [19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “an overseas based” for “a non-resident”.
 
 </details>
 
@@ -1866,8 +1810,8 @@ where—
 
 (3) If the Commissioner is satisfied that a periodic payer has become liable for underestimation penalty for a tax year under this section by reason of—
 
-- (a) The enactment of any Act amending the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the making of any regulation or Order in Council relating to income tax, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year; or
-- (b) The Commissioner making public, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year, any ruling in relation to any provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and that ruling is different from that previously made public by the Commissioner in relation to that provision; or
+- (a) The enactment of any Act amending the Income Tax Act 2007 or the making of any regulation or Order in Council relating to income tax, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year; or
+- (b) The Commissioner making public, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year, any ruling in relation to any provision of the Income Tax Act 2007 and that ruling is different from that previously made public by the Commissioner in relation to that provision; or
 - (c) The adoption by the person of an incorrect tax position which is corrected for the tax year,
 
 the Commissioner shall, to the extent that the penalty is higher than it would otherwise have been, write off the penalty or a part thereof.
@@ -1875,7 +1819,7 @@ the Commissioner shall, to the extent that the penalty is higher than it would o
 (4) A penalty imposed under this section is deemed to be due and payable on—
 
 - (a) The 7th day of the month specified in Schedule 13 Part A of the Income Tax Act 1994 as the month for payment of the borrower's terminal tax, unless the month is January; and
-- (b) The 15th day of January, when January is the month specified in schedule 13, part [A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (b) The 15th day of January, when January is the month specified in schedule 3, part A of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
@@ -1889,7 +1833,10 @@ the Commissioner shall, to the extent that the penalty is higher than it would o
 - Subsections (2) and (3) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” wherever they appear.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in both places they appear.
+- Section 44A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “schedule 13, part A, of the Income Tax Act 2004” for the words “Schedule 13 Part A of the Income Tax Act 1994” wherever they appear.
+- Section 44A(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2236,11 +2183,12 @@ If an application has been made under section [54](#DLM288198), the Commissioner
 
 (3) If a borrower has given his or her employer notice in accordance with section [18](#DLM287474) and the Commissioner subsequently reduces the amount to be deducted from, or paid by, a borrower to zero, the borrower must give a copy of the special repayment deduction rate certificate to his or her employer as soon as practicable after it is issued.
 
-(4) Section [NC 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, with all necessary modifications, to any special deduction rate certificate issued under this section.
+(4) [Section 24F](../1994/166-tax-administration-act-1994.md#DLM1253917) of the Tax Administration Act 1994 applies, with all necessary modifications, to any special deduction rate certificate issued under this section.
 
 <details><summary>Amendment history</summary>
 
 - Sections 55A to 55D were inserted, as from 1 April 2007, by section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 55B(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -3153,14 +3101,8 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
   that shall apply in respect of any tax year or years:
 
-- (ab) specifying a formula or methodology, and other requirements, in accordance with which the following interest rates must be set or reset for the purposes of this Act:
-  - (i) the base interest rate; and
-  - (ii) the interest adjustment rate; and
-  - (iii) the total interest rate:
-- (ac) determining, in accordance with the formula or methodology and requirements specified under paragraph [(ab)](#DLM288673), the following interest rates that are to apply in respect of any tax year:
-  - (i) the base interest rate; and
-  - (ii) the interest adjustment rate; and
-  - (iii) the total interest rate:
+- (ab) specifying a formula or methodology, and other requirements, in accordance with which the total interest rate must be set or reset for the purposes of this Act:
+- (ac) determining, in accordance with the formula or methodology and requirements specified under paragraph (ab), the total interest rate that is to apply in respect of any tax year
 - (b) Amending any amount specified in section [32](#DLM287661) of this Act:
 - (ba) *\[Repealed\]*
 - (bb) specifying a list of charitable organisations for the purposes of section [38AE(1)(b)](#DLM287923):
@@ -3179,6 +3121,8 @@ If any borrower evades, or attempts to evade, or does any act with intent to eva
 
 - Subsection (1)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
 - Subsection (1)(a)(ii) and (iii) was repealed, as from 22 December 2005, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
+- Section 87(1)(ab): substituted, on 1 April 2008, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 87(1)(ac): substituted, on 1 April 2008, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Subsection (1)(ab) and (ac) was inserted, as from 22 December 2005, by section [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) and [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/122-student-loan-scheme-amendment-act-2005.md) of that Act as to the transitional provisions.
 - Subsection (1)(ba) was inserted by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
 - Subsection (1)(ba) was repealed, as from 1 April 2007, by section [37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
@@ -3795,13 +3739,15 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 ### 1 General
 
-This is an eprint of the Student Loan Scheme 1992. It incorporates all the amendments to the Student Loan Scheme 1992 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Student Loan Scheme Act 1992. It incorporates all the amendments to the Student Loan Scheme Act 1992 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Student Loan Scheme Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) (2007 No 13)
 
