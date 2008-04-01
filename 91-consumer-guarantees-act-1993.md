@@ -9,9 +9,15 @@ assent: "1993-08-20"
 
 # Consumer Guarantees Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 20 August 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -205,7 +211,7 @@ Consumer Products Warranties Act 1977, s 3 (Saskatchewan)
 - (a) That the supplier has a right to sell the goods; and
 - (b) That the goods are free from any undisclosed security; and
 - (c) That the consumer has the right to undisturbed possession of the goods, except in so far as that right is varied pursuant to—
-  - (i) A term of the agreement for supply in any case where that agreement is a hire purchase agreement within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+  - (i) A term of the agreement for supply in any case where that agreement is a hire purchase agreement within the meaning of the Income Tax Act 2007; or
   - (ii) A security, or a term of the agreement for supply, in respect of which the consumer has received—
     - (A) Oral advice, acknowledged in writing by the consumer, as to the way in which the consumer's right to undisturbed possession of the goods could be affected, sufficient to enable a reasonable consumer to understand the general nature and effect of the variation; and
     - (B) A written copy of the agreement for supply or security, or a written copy of the part thereof which provides for the variation.
@@ -224,6 +230,7 @@ Consumer Products Warranties Act 1977, s 3 (Saskatchewan)
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1)(c)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(c)(i) was amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words “Income Tax Act 1994” for the words “Hire Purchase Act 1971”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
 - Subsection (1)(c)(i) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -1047,3 +1054,17 @@ The Building Act 1991 is hereby amended by repealing section 63, and substitutin
 This Act does not apply to any contract for the supply of goods or services made before the commencement of this Act.
 
 [1979 No 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) s [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); [1982 No 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md) s [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Consumer Guarantees Act 1993. It incorporates all the amendments to the Consumer Guarantees Act 1993 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
