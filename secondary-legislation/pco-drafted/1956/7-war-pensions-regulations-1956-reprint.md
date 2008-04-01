@@ -1,15 +1,22 @@
 ---
-title: "War Pensions Regulations 1956 (Reprint)"
+title: "War Pensions Regulations 1956"
 work: "secondary-legislation/pco-drafted/1956/7"
 number: "SR 1956/7"
+made: "1956-01-31"
 gazetted: "1956-02-02"
 ---
 
 <a id="DLM60011"></a>
 
-# War Pensions Regulations 1956 (Reprint)
+# War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Social Welfare Department.
 
@@ -842,7 +849,7 @@ and who in either case—
 - (d) Receives all or part of his disablement pension in respect of the amputation of all or part of a limb; or
 - (e) Is otherwise unfit to travel alone—
 
-may, at the Secretary's discretion, be granted a travelling allowance or allowances in respect of the combined personal expenses of himself and his escort (if any) not exceeding $21.34 a week.
+may, at the Secretary's discretion, be granted a travelling allowance or allowances in respect of the combined personal expenses of himself and his escort (if any) not exceeding $22.02 a week.
 
 <details><summary>Amendment history</summary>
 
@@ -865,6 +872,7 @@ may, at the Secretary's discretion, be granted a travelling allowance or allowan
 - Regulation 44 was amended, as from 1 April 2005, by regulation 3 War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$20.15” for “$19.62”.
 - Regulation 44 was amended, as from 1 April 2006, by regulation 3 War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$20.79” for “$20.15”.
 - Regulation 44 was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$21.34” for “$20.79”.
+- Regulation 44(e): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
 
 </details>
 
@@ -1263,6 +1271,25 @@ Reg [50](#DLM60722)
 - Schedule 6 was substituted, as from 1 April 1998, by regulation 3 War Pensions Amendment Regulations 1998 (SR 1998/36).
 - Schedule 6 was substituted, as from 1 April 1999, by regulation 3 War Pensions Amendment Regulations 1999 (SR 1999/62).
 - Schedule 6 was substituted, as from 1 April 2000, by regulation 10 War Pensions Amendment Regulations 2000 (SR 2000/45).
+
+</details>
+
+|  |  | Per Year<br>$ |
+| --- | --- | --- |
+| 1. | Rates for orphan children and children of veteran's pensioners |  |
+|  | (a) secondary school students | $797.88 |
+|  | (b) full-time students of institutions as defined in section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | $946.79 |
+|  | (c) part-time students of such institutions | $199.46 |
+| 2. | Rates in other cases |  |
+|  | (a) secondary school students | $398.92 |
+|  | (b) full-time students of such institutions | $473.38 |
+|  | (c) part-time students of such institutions | $199.46 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1(a): amended, on 1 April 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
+- Schedule 6 clause 1(b): amended, on 1 April 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
+- Schedule 6 clause 1(c): amended, on 1 April 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
 - Clause 1 was amended, as from 1 April 2001, by regulation 4(1) War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$669.60”, “$794.57” and “$167.39” for “$643.97”, “$764.16” and “$160.98”.
 - Clause 1 was amended, as from 1 April 2002, by regulation 4(1) War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$681.79”, “$809.03”, and “$170.44” for “$669.60”, “$794.57”, and “$167.39”.
 - Clause 1 was amended, as from 1 April 2003, by regulation 4(1) War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$700.33”, “$831.04”, and “$175.08” for “$681.79”, “$809.03”, and “$170.44”.
@@ -1270,6 +1297,9 @@ Reg [50](#DLM60722)
 - Clause 1 was amended, as from 1 April 2005, by clause 4(1) War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$730.39”, “$866.71” and “$182.59” for “$711.19”, “$843.92”, and “$177.79”.
 - Clause 1 was amended, as from 1 April 2006, by regulation 4(1) War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$753.47”, “$894.10” and “$188.36” for “$730.39”, “$866.71”, and “$182.59”.
 - Clause 1 was amended, as from 1 April 2007, by regulation [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$773.29”, “$917.61” and “$193.31” for “$753.47”, “$894.10”, and “$188.36”.
+- Schedule 6 clause 2(a): amended, on 1 April 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
+- Schedule 6 clause 2(b): amended, on 1 April 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
+- Schedule 6 clause 2(c): amended, on 1 April 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
 - Clause 2 was amended, as from 1 April 2001, by regulation 4(2) War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$334.79”, “$397.28” and “$167.39” for “$321.98”, “$382.07” and “$160.98”.
 - Clause 2 was amended, as from 1 April 2002, by regulation 4(2) War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$340.88”, “$404.51”, and “$170.44” for “$334.79”, “$397.28”, and “$167.39”.
 - Clause 2 was amended, as from 1 April 2003, by regulation 4(2) War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$350.15”, “$415.51”, and “$175.08” for “$340.88”, “$404.51”, and “$170.44”.
@@ -1279,17 +1309,6 @@ Reg [50](#DLM60722)
 - Clause 2 was amended, as from 1 April 2007, by regulation [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$386.63”, “$458.79” and “$193.31” for “$376.72”“$447.03”, and “$188.36”.
 
 </details>
-
-|  |  | Per Year<br>$ |
-| --- | --- | --- |
-| 1. | Rates for orphan children and children of veteran's pensioners |  |
-|  | (a) secondary school students | $773.29 |
-|  | (b) full-time students of institutions as defined in section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | $917.61 |
-|  | (c) part-time students of such institutions | $193.31 |
-| 2. | Rates in other cases |  |
-|  | (a) secondary school students | $386.63 |
-|  | (b) full-time students of such institutions | $458.79 |
-|  | (c) part-time students of such institutions | $193.31 |
 
 <a id="DLM60792"></a>
 
@@ -1319,13 +1338,6 @@ Regs [59](#DLM60747), [60](#DLM60749)
 - Schedule 8 was substituted, as from 1 April 1998, by regulation 4 War Pensions Amendment Regulations 1998 (SR 1998/36).
 - Schedule 8 was substituted, as from 1 April 1999, by regulation 4 War Pensions Amendment Regulations 1999 (SR 1999/62).
 - Schedule 8 was substituted, as from 1 April 2000, by regulation 11 War Pensions Amendment Regulations 2000 (SR 2000/45).
-- Schedule 8 was amended, as from 1 April 2001, by regulation 5 War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$13,736.48”, and “$6,181.81” for “$13,210.69”, and “$5,945.19”.
-- Schedule 8 was amended, as from 1 April 2002, by regulation 5 War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$13,986.48” and “$6,294.32” for “$13,736.48” and “$6,181.81”.
-- Schedule 8 was amended, as from 1 April 2003, by regulation 5 War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$14,366.91” and “$6,465.53” for “$13,986.48” and “$6,294.32”.
-- Schedule 8 was amended, as from 1 April 2004, by clause 5 War Pensions Amendment Regulations 2004 (SR 2004/59) by substituting “$14,589.60” and “$6,565.75” for “$14,366.91” and “$6,465.53”.
-- Schedule 8 was amended, as from 1 April 2005, by clause 5 War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$14,983.52” and “$6,743.03” for “$14,589.60” and “$6,565.75”.
-- Schedule 8 was amended, as from 1 April 2006, by regulation 5 War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$15,457” and “$6,956.11” for “$14,983.52” and “$6,743.03”.
-- Schedule 8 was amended, as from 1 April 2007, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$15,863.52” and “$7,139.06” for “$15,457” and “$6,956.11”.
 
 </details>
 
@@ -1334,8 +1346,22 @@ Regs [59](#DLM60747), [60](#DLM60749)
 |  |  | $ | Years |
 | 1. | Any applicant who is in receipt of a war pension for permanent disablement in respect of— |  |  |
 |  | (a) amputation of both legs; or |  |  |
-|  | (b) paraplegia or other equivalent loss of function of both legs | $15,863.52 | 5 |
-| 2. | In any other case where the applicant is in receipt of a war pension in respect of a permanent locomotive disability assessed at 85% or more of total disablement | $7,139.06 | 2 |
+|  | (b) paraplegia or other equivalent loss of function of both legs | $16,367.98 | 5 |
+| 2. | In any other case where the applicant is in receipt of a war pension in respect of a permanent locomotive disability assessed at 85% or more of total disablement | $7,366.08 | 2 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 was amended, as from 1 April 2001, by regulation 5 War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$13,736.48”, and “$6,181.81” for “$13,210.69”, and “$5,945.19”.
+- Schedule 8 was amended, as from 1 April 2002, by regulation 5 War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$13,986.48” and “$6,294.32” for “$13,736.48” and “$6,181.81”.
+- Schedule 8 was amended, as from 1 April 2003, by regulation 5 War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$14,366.91” and “$6,465.53” for “$13,986.48” and “$6,294.32”.
+- Schedule 8 was amended, as from 1 April 2004, by clause 5 War Pensions Amendment Regulations 2004 (SR 2004/59) by substituting “$14,589.60” and “$6,565.75” for “$14,366.91” and “$6,465.53”.
+- Schedule 8 was amended, as from 1 April 2005, by clause 5 War Pensions Amendment Regulations 2005 (SR 2005/51) by substituting “$14,983.52” and “$6,743.03” for “$14,589.60” and “$6,565.75”.
+- Schedule 8 was amended, as from 1 April 2006, by regulation 5 War Pensions Amendment Regulations 2006 (SR 2006/42) by substituting “$15,457” and “$6,956.11” for “$14,983.52” and “$6,743.03”.
+- Schedule 8 was amended, as from 1 April 2007, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$15,863.52” and “$7,139.06” for “$15,457” and “$6,956.11”.
+- Schedule 8 clause 1: amended, on 1 April 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
+- Schedule 8 clause 2: amended, on 1 April 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
+
+</details>
 
 <a id="DLM61011"></a>
 
@@ -1367,6 +1393,27 @@ Regs [39A](#DLM60452), [39B](#DLM60455)
 - Schedules 10 and 11 were substituted, as from 1 April 1998, by regulation 4 War Pensions Amendment Regulations 1998 (SR 1998/36).
 - Schedules 10 and 11 were substituted, as from 1 April 1999, by regulation 5 War Pensions Amendment Regulations 1999 (SR 1999/62).
 - Schedules 10 and 11 were substituted, as from 1 April 2000, by regulation 12 War Pensions Amendment Regulations 2000 (SR 2000/45).
+
+</details>
+
+|  | Allowances (per week) |
+| --- | --- |
+| Decorations | $ |
+| The Conspicuous Gallantry Medal (Flying) | $9.60 |
+| The Conspicuous Gallantry Medal (Navy) | $9.60 |
+| The Distinguished Conduct Medal | $9.60 |
+| The Distinguished Flying Cross | $9.60 |
+| The Distinguished Flying Medal | $9.60 |
+| The Distinguished Service Cross | $9.60 |
+| The Distinguished Service Medal | $9.60 |
+| The Distinguished Service Order | $9.60 |
+| The Military Cross | $9.60 |
+| The Military Medal | $9.60 |
+| The Victoria Cross | $9.60 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: amended, on 1 April 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
 - Schedule 10 was amended, as from 1 April 2001, by regulation 6 War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$8.05” for “$7.74” in each place where it occurred.
 - Schedule 10 was amended, as from 1 April 2002, by regulation 6 War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$8.20” for each occurrence of “$8.05”.
 - Schedule 10 was amended, as from 1 April 2003, by regulation 6 War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$8.42” for “$8.20” in each place where it occurs.
@@ -1376,21 +1423,6 @@ Regs [39A](#DLM60452), [39B](#DLM60455)
 - Schedule 10 was amended, as from 1 April 2007, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/54-war-pensions-amendment-regulations-2007.md) War Pensions Amendment Regulations 2007 (SR 2007/54) by substituting “$9.30” for “$9.06” in each place where it appears.
 
 </details>
-
-|  | Allowances (per week) |
-| --- | --- |
-| Decorations | $ |
-| The Conspicuous Gallantry Medal (Flying) | $8.20 |
-| The Conspicuous Gallantry Medal (Navy) | $9.30 |
-| The Distinguished Conduct Medal | $9.30 |
-| The Distinguished Flying Cross | $9.30 |
-| The Distinguished Flying Medal | $9.30 |
-| The Distinguished Service Cross | $9.30 |
-| The Distinguished Service Medal | $9.30 |
-| The Distinguished Service Order | $9.30 |
-| The Military Cross | $9.30 |
-| The Military Medal | $9.30 |
-| The Victoria Cross | $9.30 |
 
 <a id="DLM61029"></a>
 
@@ -1407,6 +1439,14 @@ Reg [39C](#DLM60460)
 - Schedules 10 and 11 were substituted, as from 1 April 1998, by regulation 4 War Pensions Amendment Regulations 1998 (SR 1998/36).
 - Schedules 10 and 11 were substituted, as from 1 April 1999, by regulation 5 War Pensions Amendment Regulations 1999 (SR 1999/62).
 - Schedules 10 and 11 were substituted, as from 1 April 2000, by regulation 12 War Pensions Amendment Regulations 2000 (SR 2000/45).
+
+</details>
+
+In every case, $1,918.86.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11: amended, on 1 April 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) of the War Pensions Amendment Regulations 2008 (SR 2008/57).
 - Schedule 11 was amended, as from 1 April 2001, by regulation 7 War Pensions Amendment Regulations 2001 (SR 2001/30) by substituting “$1,610.35” for “$1,548.71” in each place where it occurred.
 - Schedule 11 was amended, as from 1 April 2002, by regulation 7 War Pensions Amendment Regulations 2002 (SR 2002/58), by substituting “$1,639.66” for “$1,610.35”.
 - Schedule 11 was amended, as from 1 April 2003, by regulation 7 War Pensions Amendment Regulations 2002 (SR 2003/62) by substituting “$1,684.26” for “$1,639.66”.
@@ -1417,8 +1457,6 @@ Reg [39C](#DLM60460)
 
 </details>
 
-In every case, $1,859.72.
-
 T J SHERRARD,
 
 Clerk of the Executive Council.
@@ -1426,3 +1464,17 @@ Clerk of the Executive Council.
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification of principal regulations in *Gazette*: 2 February 1956. Date of notification of this reprint in *Gazette*: 16 February 1978.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the War Pensions Regulations 1956. It incorporates all the amendments to the War Pensions Regulations 1956 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[War Pensions Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) (SR 2008/57)
