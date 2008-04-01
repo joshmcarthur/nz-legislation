@@ -9,26 +9,41 @@ assent: "2001-10-24"
 
 # Sydenham Money Club Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2001/2-sydenham-money-club-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2001/2-sydenham-money-club-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2001/2-sydenham-money-club-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/private/2001/2/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2001/2-sydenham-money-club-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2001/2-sydenham-money-club-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2001/2-sydenham-money-club-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/private/2001/2/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 24 October 2001
+
+**Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM120340"></a>
 
 ## Preamble
 
-- (1) The Sydenham Money Club was created in 1882 and registered in 1885 under the Friendly Societies Act 1882:
-- (2) On the coming into force of the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), the club was deemed to be registered under that Act:
-- (3) The club has not, since its registration under the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), been able to comply with the strict terms of that Act:
-- (4) The [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) does not permit a credit union to change its status to that of another legal entity (for example, a credit union cannot become registered as a company or as a building society):
-- (5) The club wishes to be registered as a building society under the [Building Societies Act 1965](../../public/1965/22-building-societies-act-1965.md#DLM367767) with the name “SMC Building Society” and with the initial shares in the society held by the members of the club:
-- (6) The registration of the club as a building society may result in the club and the members of the club becoming liable for the payment of taxes and duties:
-- (7) It is not appropriate that, on the conversion of the club into a building society, taxes and duties be incurred or be payable solely as a result of a change in the legal status of the club:
-- (8) The club wishes to make provision for other matters in connection with its registration as a building society:
-- (9) Legislation is the only means by which the club can be registered as a building society conveniently and without the risk of adverse tax and other consequences:
-- (10) The objects of this Act can be obtained only by legislation:
+(1) The Sydenham Money Club was created in 1882 and registered in 1885 under the Friendly Societies Act 1882:
 
-The Parliament of New Zealand therefore enacts as follows:
+(2) On the coming into force of the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), the club was deemed to be registered under that Act:
+
+(3) The club has not, since its registration under the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), been able to comply with the strict terms of that Act:
+
+(4) The [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) does not permit a credit union to change its status to that of another legal entity (for example, a credit union cannot become registered as a company or as a building society):
+
+(5) The club wishes to be registered as a building society under the [Building Societies Act 1965](../../public/1965/22-building-societies-act-1965.md#DLM367767) with the name “SMC Building Society” and with the initial shares in the society held by the members of the club:
+
+(6) The registration of the club as a building society may result in the club and the members of the club becoming liable for the payment of taxes and duties:
+
+(7) It is not appropriate that, on the conversion of the club into a building society, taxes and duties be incurred or be payable solely as a result of a change in the legal status of the club:
+
+(8) The club wishes to make provision for other matters in connection with its registration as a building society:
+
+(9) Legislation is the only means by which the club can be registered as a building society conveniently and without the risk of adverse tax and other consequences:
+
+(10) The objects of this Act can be obtained only by legislation.
 
 <a id="DLM120343"></a>
 
@@ -48,7 +63,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (1) In this Act, unless the context otherwise requires,—
 
-**appointed day** means the date stated in the certificate of incorporation issued under section [8](#DLM120382)
+**appointed day** means the date stated in the certificate of incorporation issued under [section 8](#DLM120382)
 
 **board** means,—
 
@@ -83,7 +98,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
-**rules** means the rules approved by the members of the club under section [6](#DLM120380)
+**rules** means the rules approved by the members of the club under [section 6](#DLM120380)
 
 **scheme** means the scheme for the reconstitution of the club as a building society to be effected under this Act
 
@@ -126,7 +141,7 @@ The purpose of this Act is to reconstitute the club, at present a credit union u
 - (d) a statement as to the locations where a copy of the rules can be inspected; and
 - (e) the date on which it is proposed that the scheme will take effect.
 
-(4) The scheme, including the rules, is approved if the members pass a special resolution approving the scheme under section [82](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60251) of the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731).
+(4) The scheme, including the rules, is approved if the members pass a special resolution approving the scheme under [section 82](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60251) of the Friendly Societies and Credit Unions Act 1982.
 
 <a id="DLM120381"></a>
 
@@ -141,15 +156,15 @@ The purpose of this Act is to reconstitute the club, at present a credit union u
 
 (3) The application must be accompanied by—
 
-- (a) the rules of the society that comply with section [17](../../public/1965/22-building-societies-act-1965.md#DLM371389) of the [Building Societies Act 1965](../../public/1965/22-building-societies-act-1965.md#DLM367767) and that are approved by the members of the club under section [6](#DLM120380); and
-- (b) a certificate signed by not less than 3 directors of the club certifying that the requirements of section [6](#DLM120380) have been met; and
-- (c) a copy of the resolution approving the scheme under section [6(4)](#DLM120380).
+- (a) the rules of the society that comply with [section 17](../../public/1965/22-building-societies-act-1965.md#DLM371389) of the Building Societies Act 1965 and that are approved by the members of the club under [section 6](#DLM120380); and
+- (b) a certificate signed by not less than 3 directors of the club certifying that the requirements of [section 6](#DLM120380) have been met; and
+- (c) a copy of the resolution approving the scheme under [section 6(4)](#DLM120380).
 
 <a id="DLM120382"></a>
 
 #### 8 Reconstitution of club as building society
 
-(1) As soon as practicable after receiving an application that complies with section [7](#DLM120381), the Registrar must—
+(1) As soon as practicable after receiving an application that complies with [section 7](#DLM120381), the Registrar must—
 
 - (a) register the application and accompanying documents; and
 - (b) issue a certificate of incorporation for the society with the name “SMC Building Society”.
@@ -163,7 +178,7 @@ The purpose of this Act is to reconstitute the club, at present a credit union u
 
 - (a) the club ceases to be a credit union registered under the [Friendly Societies and Credit Unions Act 1962](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); and
 - (b) the club is a building society registered under the [Building Societies Act 1965](../../public/1965/22-building-societies-act-1965.md#DLM367767); and
-- (c) the [Building Societies Act 1965](../../public/1965/22-building-societies-act-1965.md#DLM367767), except section [29](../../public/1965/22-building-societies-act-1965.md#DLM371632), applies to the society.
+- (c) the [Building Societies Act 1965](../../public/1965/22-building-societies-act-1965.md#DLM367767), except [section 29](../../public/1965/22-building-societies-act-1965.md#DLM371632), applies to the society.
 
 (4) The Registrar must, as soon as practicable after issuing the certificate of incorporation, send a copy of the certificate to the Registrar of Friendly Societies and Credit Unions.
 
@@ -176,7 +191,7 @@ The purpose of this Act is to reconstitute the club, at present a credit union u
 On the appointed day,—
 
 - (a) the subscribed capital of the society is represented by shares in the society that are deemed to have been issued, in the manner provided in the scheme, to every person who was a member of the club immediately before the appointed day; and
-- (b) the rules of the society are the rules that are approved under section [6](#DLM120380); and
+- (b) the rules of the society are the rules that are approved under [section 6](#DLM120380); and
 - (c) the directors of the society hold office on the terms and conditions set out in the rules; and
 - (d) the directors of the society are the directors of the club who held office immediately before the appointed day.
 
@@ -254,15 +269,16 @@ Nothing in this Act, and nothing done under this Act,—
 
 #### 18 Taxes and duties
 
-(1) On and after the appointed day, the Society is the same legal entity as the Club for the purposes of the Acts specified in the Schedule of the [Tax Administration Act 1994](../../public/1994/166-tax-administration-act-1994.md#DLM348342).
+(1) On and after the appointed day, the society is the same legal entity as the club for the purposes of the Acts specified in the [Schedule](../../public/1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994.
 
-(2) Shares issued to members on the appointed day in accordance with the scheme are shares of the same class, within the meaning of that expression in section OB 1 of the Income Tax Act 1994.
+(2) Shares issued to members on the appointed day in accordance with the scheme are shares of the same class, within the meaning of that expression in [section YA 1](../../public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
-(3) For the purposes of the definition of **available subscribed capital** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the club is deemed to have received an aggregate amount of consideration, in respect of shares issued to members on the appointed day in accordance with the scheme, equal to the aggregate amount of the members' call units on the appointed day.
+(3) For the purposes of the definition of available subscribed capital in [section YA 1](../../public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, the club is deemed to have received an aggregate amount of consideration, in respect of shares issued to members on the appointed day in accordance with the scheme, equal to the aggregate amount of the members' call units on the appointed day.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 18(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 18(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -270,17 +286,17 @@ Nothing in this Act, and nothing done under this Act,—
 
 #### 19 Financial reporting
 
-(1) The society must comply with sections [90 to 97A](../../public/1965/22-building-societies-act-1965.md#DLM372035) of the [Building Societies Act 1965](../../public/1965/22-building-societies-act-1965.md#DLM367767) and with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) for the financial year ending with the close of 31 December 2001 as if the society and the club were the same legal entity during that period.
+(1) The society must comply with [sections 90 to 97A](../../public/1965/22-building-societies-act-1965.md#DLM372035) of the Building Societies Act 1965 and with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) for the financial year ending with the close of 31 December 2001 as if the society and the club were the same legal entity during that period.
 
-(2) Nothing in sections [119 to 129](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60828) of the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) applies to the society or the club on and after the appointed day.
+(2) Nothing in [sections 119 to 129](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60828) of the Friendly Societies and Credit Unions Act 1982 applies to the society or the club on and after the appointed day.
 
-(3) Subsections [(1)](#DLM120394) and [(2)](#DLM120394) do not limit section [8](#DLM120382).
+(3) Subsections (1) and (2) do not limit [section 8](#DLM120382).
 
 <a id="DLM120395"></a>
 
 #### 20 Registers
 
-(1) Subsection [(2)](#DLM120395) applies to an instrument, whether or not it comprises an instrument of transfer,—
+(1) Subsection (2) applies to an instrument, whether or not it comprises an instrument of transfer,—
 
 - (a) executed or purporting to be executed by the society; and
 - (b) relating to any property held immediately before the appointed day by the club; and
@@ -292,7 +308,7 @@ Nothing in this Act, and nothing done under this Act,—
 
 (4) On presentation of the certificate to the person named in it, the person must register, or authorise the registration of, the society as the holder of that security or as the person entitled to the rights or interests.
 
-(5) In subsection [(3)](#DLM120395), **security** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+(5) In subsection (3), **security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 
 (6) Apart from this section, this Act does not affect the application of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
@@ -300,29 +316,64 @@ Nothing in this Act, and nothing done under this Act,—
 
 #### 21 Validations
 
-(1) Despite section [106(1)](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60298) of the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731),—
+(1) Despite [section 106(1)](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60298) of the Friendly Societies and Credit Unions Act 1982,—
 
 - (a) persons are and have always been entitled to be members of the club even though those persons are or were not individuals:
 - (b) every act of the club or of an officer of the club on and after 1 April 1983 is, and has always been, lawful even though persons, other than individuals, are or have been members of the club.
 
-(2) Despite section [106(3)](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60298) of the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731),—
+(2) Despite [section 106(3)](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60298) of the Friendly Societies and Credit Unions Act 1982,—
 
 - (a) an interest of a member of the club or any claim to an interest by a member of the club in the shares of the club, whether before or after the coming into force of this Act, is, and has always been, lawful even though the amount of the interest exceeds or exceeded the amount stated in or declared under that subsection:
 - (b) every act of the club or of an officer of the club on and after 1 April 1983 is, and has always been, lawful even though the amount of an interest of a member of the club or a claim of a member of the club in the shares of the club exceeded the amount stated in or declared under that subsection.
 
-(3) Despite sections [108](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60806) and 109 of the [Friendly Societies and Credit Unions Act 1982](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731),—
+(3) Despite [sections 108](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60806) and [109](../../public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60808) of the Friendly Societies and Credit Unions Act 1982,—
 
 - (a) every deposit or loan made to the club is, and has always been, lawfully made even though the deposit or loan was made by a person who was not a member of the club:
 - (b) every act of the club or of an officer of the club on and after 1 April 1983 is, and has always been, lawful even though a deposit or loan was made to the club by a person who was not a member of the club.
 
-**Legislative history**
+**Notes**
 
-29 March 2001 Introduction (Bill 114-1)
+### 1 General
 
-2 May 2001 First reading and referral to Commerce Committee
+This is a reprint of the Sydenham Money Club Act 2001. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
 
-22 August 2001 Reported from Commerce Committee (Bill 114-2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-3 October 2001 Second reading
+### 2 Status of reprints
 
-17 October 2001 Committee of the whole House, third reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176)
