@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 13 August 1996
 
@@ -3291,8 +3291,8 @@ An interest in fishing quota that is forfeited under section [58](#DLM396325) or
 
 - (a) any person who is in partnership with the person:
 - (b) any person who is a director or employee of any company of which the person is a director or employee:
-- (c) any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004:
-- (d) any person who would be an associated person under the test provided in [section OD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, except that paragraph (e) of the definition of “market value circumstance” in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act does not apply:
+- (c) any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007:
+- (d) any person who would be an associated person under the test provided in subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), except that paragraph (e) of the definition of **market value circumstance** in section YA 1 of that Act does not apply:
 - (e) any beneficiary or trustee of any trust of which the person is a trustee or beneficiary.
 
 (10A) For the purposes of subsection [(10)(b)](#DLM396334) and [(e)](#DLM396334), a person is not a person referred to in that subsection solely because the person is—
@@ -3318,7 +3318,9 @@ An interest in fishing quota that is forfeited under section [58](#DLM396325) or
 - Subsection (8A) was inserted, as from 29 November 2004, by section [214](../2004/78-maori-fisheries-act-2004.md#DLM313622) Maori Fisheries Act 2004 (2004 No 78). *See* clause [3](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300218) [Maori Fisheries (Appointed Day) Order 2004](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300212) (SR 2004/401).
 - Subsection (9) was repealed, as from 1 October 2001, by section [9(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) Fisheries Amendment Act 2001 (2001 No 65).
 - Subsections (10) and (11) were inserted, as from 1 October 2001, by section [9(2)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(10)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (10(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004” for the words “paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994”.
+- Section 59(10)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (10(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “2004, except that paragraph (e)” for the words “1994, except that subparagraph (a)(v)”.
 - Subsection (10A) was inserted, as from 29 November 2004, by section [214](../2004/78-maori-fisheries-act-2004.md#DLM313622) Maori Fisheries Act 2004 (2004 No 78). *See* clause [3](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300218) [Maori Fisheries (Appointed Day) Order 2004](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300212) (SR 2004/401).
 - Subsection (11) was amended, as from 29 November 2004, by section [214](../2004/78-maori-fisheries-act-2004.md#DLM313622) Maori Fisheries Act 2004 (2004 No 78) by substituting the words “Te Ohu Kai Moana Trustee Limited” for the words “the Commission” in both places where they appear. *See* clause [3](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300218) [Maori Fisheries (Appointed Day) Order 2004](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300212) (SR 2004/401).
@@ -16144,6 +16146,20 @@ Section [72](#DLM396514)
 | Blue shark (Prionace glauca) | All New Zealand fisheries waters | A commercial fisher may return any blue shark to the waters from which it was taken if— |  |
 |  |  |  | (a) that blue shark is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the blue shark is taken. |
+| Chatham Islands scallops (*Pecten novaezelandiae*) | Chatham Islands scallop fishery | A commercial fisher must immediately return a Chatham Islands scallop to the waters from which it was taken if the scallop is taken— |  |
+|  |  |  | (a) during any closed season in the Chatham Islands scallop fishery; or |
+|  |  |  | (b) in any area in which the taking of Chatham Islands scallops is, at that time, prohibited. |
+| Cockle (*Austrovenus stutchburyi*) | All New Zealand fisheries waters except fisheries management area 10 |  | A commercial fisher may return any cockle to the waters from which it is taken if— |
+|  |  |  | (a) the cockle is likely to survive the return; and |
+|  |  |  | (b) the return takes place as soon as practicable after the cockle is taken. |
+| Coromandel scallops (*Pecten novaezelandiae*) | Coromandel scallop fishery | A commercial fisher must immediately return a Coromandel scallop to the waters from which it was taken if the scallop is taken— |  |
+|  |  |  | (a) During any closed season in the Coromandel scallop fishery; or |
+|  |  |  | (b) In any area in which the taking of Coromandel scallops is, at that time, prohibited. |
+| Deepwater crab (*Chaceon bicolor*, *Lithodes murrayi*, *Neolithodes brodiei*, and *Jacquinotia edwardsii*) | All New Zealand fisheries waters | A commercial fisher may return any deepwater crab to the waters from which it was taken if that deepwater crab—<br>- (a) is taken using potting gear; and<br>- (b) is likely to survive; and<br>- (c) the return takes place as soon as practicable after the deepwater crab is taken. |  |
+| Dredge oyster (*Ostrea chilensis*) | All New Zealand fisheries waters except quota management area OYU5 and fisheries management area 10 | A commercial fisher may return a dredge oyster of legal size to the waters from which it was taken if the oyster is likely to survive on return. |  |
+| Freshwater eel (*Anguilla australis*, *Anguilla dieffenbachii*, and *Anguilla reinhardtii)* | All New Zealand fisheries waters |  | A commercial fisher may return any freshwater eel of legal size to the waters from which it is taken if— |
+|  |  |  | (a) That eel is likely to survive on return; and |
+|  |  |  | (b) The return takes place as soon as practicable after the eel is taken. |
 | Green-lipped mussel (Perna canaliculus) | Quota Management Areas GLM1, GLM2, GLM3, GLM7A, GLM7B, GLM8, and GLM10 | A commercial fisher may return any green-lipped mussel to the sea if that green-lipped mussel is likely to survive on return. |  |
 | Green-lipped mussel (Perna canaliculus) | Quota Management Area GLM9 | A commercial fisher may return any green-lipped mussel to the sea. |  |
 | Kingfish (*Seriola lalandi*) | All New Zealand fisheries waters | A commercial fisher may return a kingfish of legal size to the waters from which it was taken if that fish— |  |
@@ -16158,12 +16174,19 @@ Section [72](#DLM396514)
 | Mako shark (Isurus oxyrinchus) | All New Zealand fisheries waters | A commercial fisher may return any mako shark to the waters from which it was taken if— |  |
 |  |  |  | (a) that mako shark is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the mako shark is taken. |
+| Northern scallops (*Pecten novaezelandiae*) | Northland scallop fishery | A commercial fisher shall immediately return any Northland scallop to the waters from which it was taken if the scallop is taken— |  |
+|  |  |  | (a) During any closed season in the Northland scallop fishery; or |
+|  |  |  | (b) In any area in which the taking of northern scallops is, at the time, prohibited. |
+| Paddle crab (*Ovalipes catharus*) | All New Zealand fisheries waters | A commercial fisher may return any paddle crab to the waters from which it was taken if that paddle crab—<br>- (a) is taken using potting gear; and<br>- (b) is likely to survive; and<br>- (c) the return takes place as soon as practicable after the paddle crab is taken. |  |
 | Pipi (Paphies australis) | All New Zealand fisheries waters except fisheries management area 10 | A commercial fisher may return any pipi to the seabed from which it was taken if- |  |
 |  |  |  | (a) that pipi is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the pipi is taken. |
 | Porbeagle shark (Lamna nasus) | All New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken if— |  |
 |  |  |  | (a) that porbeagle shark is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the porbeagle shark is taken. |
+| Queen scallop (*Zygochlamys delicatula*) | All New Zealand fisheries waters |  | A commercial fisher may return any queen scallop to the waters from which it is taken if— |
+|  |  |  | (a) the queen scallop is likely to survive the return: and |
+|  |  |  | (b) the return takes place as soon as practicable after the queen scallop is taken. |
 | Rock lobster (*Jasus verreauxi*, *Jasus edwardsii*) | All New Zealand fisheries waters | 1. A commercial fisher may return any rock lobster of legal size to the waters from which it is taken if— |  |
 |  |  |  | (a) That rock lobster is likely to survive on return; and |
 |  |  |  | (b) The return takes place as soon as practicable after the rock lobster is taken. |
@@ -16173,39 +16196,20 @@ Section [72](#DLM396514)
 |  |  |  | (b) The lobster is in the soft-shell stage, being the stage following moulting when the exoskeleton of the lobster has not reached full hardness; or |
 |  |  |  | (c) The calcified bar or any part of the exoskeleton (the outer shell of the tail) of the first abdominal segment of the tail is in such a state that its tail cannot properly be measured in the manner required under regulations made under section [297](#DLM399599) of this Act; or |
 |  |  |  | (d) In the case of spiny rock lobster, the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the tail is fractured; or any part of any pleural spine of the second abdominal segment is broken. |
-| Southern scallops (*Pecten novaezelandiae*) | Southern scallop fishery | A commercial fisher may return a southern scallop of legal size to the waters from which it was taken if the scallop is likely to survive on return. |  |
-| Coromandel scallops (*Pecten novaezelandiae*) | Coromandel scallop fishery | A commercial fisher must immediately return a Coromandel scallop to the waters from which it was taken if the scallop is taken— |  |
-|  |  |  | (a) During any closed season in the Coromandel scallop fishery; or |
-|  |  |  | (b) In any area in which the taking of Coromandel scallops is, at that time, prohibited. |
-| Chatham Islands scallops (*Pecten novaezelandiae*) | Chatham Islands scallop fishery | A commercial fisher must immediately return a Chatham Islands scallop to the waters from which it was taken if the scallop is taken— |  |
-|  |  |  | (a) during any closed season in the Chatham Islands scallop fishery; or |
-|  |  |  | (b) in any area in which the taking of Chatham Islands scallops is, at that time, prohibited. |
-| Northern scallops (*Pecten novaezelandiae*) | Northland scallop fishery | A commercial fisher shall immediately return any Northland scallop to the waters from which it was taken if the scallop is taken— |  |
-|  |  |  | (a) During any closed season in the Northland scallop fishery; or |
-|  |  |  | (b) In any area in which the taking of northern scallops is, at the time, prohibited. |
-| Dredge oyster (*Ostrea chilensis*) | All New Zealand fisheries waters except quota management area OYU5 and fisheries management area 10 | A commercial fisher may return a dredge oyster of legal size to the waters from which it was taken if the oyster is likely to survive on return. |  |
-| Freshwater eel (*Anguilla australis*, *Anguilla dieffenbachii*, and *Anguilla reinhardtii)* | All New Zealand fisheries waters |  | A commercial fisher may return any freshwater eel of legal size to the waters from which it is taken if— |
-|  |  |  | (a) That eel is likely to survive on return; and |
-|  |  |  | (b) The return takes place as soon as practicable after the eel is taken. |
-| Cockle (*Austrovenus stutchburyi*) | All New Zealand fisheries waters except fisheries management area 10 |  | A commercial fisher may return any cockle to the waters from which it is taken if— |
-|  |  |  | (a) the cockle is likely to survive the return; and |
-|  |  |  | (b) the return takes place as soon as practicable after the cockle is taken. |
-| Queen scallop (*Zygochlamys delicatula*) | All New Zealand fisheries waters |  | A commercial fisher may return any queen scallop to the waters from which it is taken if— |
-|  |  |  | (a) the queen scallop is likely to survive the return: and |
-|  |  |  | (b) the return takes place as soon as practicable after the queen scallop is taken. |
 | Rough skate (*Dipturus nasutus*) | All New Zealand fisheries waters | A commercial fisher may return any rough skate to the waters from which it was taken if— |  |
 |  |  |  | (a) that rough skate is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the rough skate is taken. |
 | Scallop (*Pecten novaezelandiae*) | SCA1A, SCA2A, SCA3, SCA5, SCA7A, SCA7B, SCA7C, SCA8A, SCA9A | A commercial fisher may return a scallop of legal size to the waters from which it was taken if the scallop is likely to survive on return. |  |
-| Smooth skate (*Dipturus innominatus*) | All New Zealand fisheries waters | A commercial fisher may return any smooth skate to the waters from which it was taken if— |  |
-|  |  |  | (a) that smooth skate is likely to survive on return; and |
-|  |  |  | (b) the return takes place as soon as practicable after the smooth skate is taken |
 | Sea cucumber (*Stichopus mollis*) | All New Zealand fisheries waters | A commercial fisher may return any sea cucumber to the waters from which it was taken if— |  |
 |  |  |  | (a) that sea cucumber is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the sea cucumber is taken. |
-| Southern bluefin tuna(*Thunnus maccoyii*) | All New Zealand fisheries waters and all waters outside the outer boundary of the exclusive economic zone | A person who is a New Zealand national fishing against New Zealand's national allocation of southern bluefin tuna may return any southern bluefin tuna to the waters from which it was taken if— |  |
+| Smooth skate (*Dipturus innominatus*) | All New Zealand fisheries waters | A commercial fisher may return any smooth skate to the waters from which it was taken if— |  |
+|  |  |  | (a) that smooth skate is likely to survive on return; and |
+|  |  |  | (b) the return takes place as soon as practicable after the smooth skate is taken |
+| Southern bluefin tuna (*Thunnus maccoyii*) | All New Zealand fisheries waters and all waters outside the outer boundary of the exclusive economic zone | A person who is a New Zealand national fishing against New Zealand's national allocation of southern bluefin tuna may return any southern bluefin tuna to the waters from which it was taken if— |  |
 |  |  |  | (a) that southern bluefin tuna is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the southern bluefin tuna is taken. |
+| Southern scallops (*Pecten novaezelandiae*) | Southern scallop fishery | A commercial fisher may return a southern scallop of legal size to the waters from which it was taken if the scallop is likely to survive on return. |  |
 | Spiny dogfish (*Squalus acanthias*) | All New Zealand fisheries waters | A commercial fisher may return any spiny dogfish (whether live or dead) to the waters from which it was taken. |  |
 | Surf clams (*Bassina yatei*, *Dosinia anus*, *Dosinia subrosea*, *Mactra discors*, *Mactra murchisoni*, *Paphies donacina*, *Spisula aequilatera*) | All New Zealand fisheries waters except fisheries management areas 6 and 10 | A commercial fisher may return any surf clam to the waters from which it was taken if— |  |
 |  |  |  | (a) the surf clam is likely to survive on return; and |
@@ -16225,6 +16229,7 @@ Section [72](#DLM396514)
 - The item relating to “Cockle” was amended, as from 5 January 2006, by clause [4(1)(b)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317) by substituting “All New Zealand fisheries waters except the Otago cockle fishery (COC3) and fisheries management area 10” for the words in the second column.
 - The item relating to “Cockle” was amended, as from 1 April 2007, by clause [5(2)](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426777) Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31) by omitting “the Otago cockle fishery (COC3) and” in the second column.
 - The item relating to “Coromandel scallops *(Pecten novaezelandiae)*” was inserted, as from 11 July 2002, by clause [5(a)](../../../secondary-legislation/pco-drafted/2002/154-fisheries-schedules-2-5a-and-6-order-2002.md#DLM129942) Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154)
+- Schedule 6 Deepwater crab: inserted, on 1 April 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md#DLM1151306) of the Fisheries (Schedule 6) Order 2008 (SR 2008/33).
 - The item relating to “Dredge oysters *(Tiostrea chilensis lutaria)*” was substituted, as from 11 July 2002, by clause [5(b)](../../../secondary-legislation/pco-drafted/2002/154-fisheries-schedules-2-5a-and-6-order-2002.md#DLM129942) Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154)
 - The item relating to “Dredge oysters” was substituted, as from 5 January 2006, by clause [4(2)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
 - The item relating to “Freshwater eel” (Anguilla australis, Anguilla dieffenbachii, and Anguilla reinhardtii) was inserted, as from 9 September 1999, by section [35](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41981) Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
@@ -16233,6 +16238,7 @@ Section [72](#DLM396514)
 - The item relating to “Kingfish (*Seriola lalandi*)” was inserted, as from 5 January 2006, by clause [4(3)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
 - The item relating to “Knobbed whelk (*Austrofusus glans*)” was inserted, as from 1 October 2006, by clause [3](../../../secondary-legislation/pco-drafted/2006/242-fisheries-schedule-6-order-2006.md#DLM404966) Fisheries (Schedule 6) Order 2006 (SR 2006/242).
 - The item relating to “Mako shark” was inserted, as from 1 October 2004, by clause [5](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284603) Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
+- Schedule 6 Paddle crab: inserted, on 1 April 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md#DLM1151306) of the Fisheries (Schedule 6) Order 2008 (SR 2008/33).
 - The item relating to “Pipi” was inserted, as from 1 October 2004, by clause [5](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284603) Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
 - The item relating to “Pipi” was amended, as from 5 January 2006, by clause [4(4)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317) by substituting the words “All New Zealand fisheries waters except fisheries management area 10” for the words in the second column.
 - The item relating to “Porbeagle shark” was inserted, as from 1 October 2004, by clause [5](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284603) Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
@@ -18190,7 +18196,7 @@ s [369T(2)](#DLM400798)
 
 ### 1 General
 
-This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -18199,6 +18205,10 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Fisheries Amendment Act 2008](../2008/11-fisheries-amendment-act-2008.md#DLM1209425) (2008 No 11)
+
+[Fisheries (Schedule 6) Order 2008](../../../secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md#DLM1151300) (SR 2008/33)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Fisheries (Amalgamation of Quota Management Areas) Order 2007](../../../secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md#DLM441519) (SR 2007/175)
 
