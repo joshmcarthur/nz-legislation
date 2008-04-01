@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 29 September 1989
 
@@ -12037,9 +12037,9 @@ The money of an institution shall be applied only—
 
 (2) For the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section [ME 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or in a taxpayer's dividend withholding payment account under section [ME 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, or in a taxpayer's branch equivalent tax account under section [MF 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act,—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
 shares held by the previous governing body of an existing non-university institution in any company (whether directly or through any one or more interposed companies) immediately before the vesting effected by section [204(1)](#DLM184639) of this Act shall be treated as having been acquired by that institution at the time when they were acquired by the previous governing body.
 
@@ -12051,8 +12051,15 @@ shares held by the previous governing body of an existing non-university institu
 
 - Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
-- Subsection (2)(a) to (c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Subsection (2)(a) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 205(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (2)(b) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 205(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (2)(c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 205(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
 
@@ -12406,9 +12413,9 @@ shall give to the Council of the disestablished institution any assistance that 
 
 (2) For the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section [ME 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or in a taxpayer's dividend withholding payment account under section [MG 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, or in a taxpayer's branch equivalent tax account under section [MF 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act,—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
 shares held by a disestablished institution in any company (whether directly or through any one or more interposed companies) immediately before the vesting effected by section [217(5)](#DLM184683) of this Act shall be treated as having been acquired by the other institution referred to in that section at the time when they were acquired by the disestablished institution.
 
@@ -12421,7 +12428,10 @@ shares held by a disestablished institution in any company (whether directly or 
 - Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
 - Subsection (2)(a) to (c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 218(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 218(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 218(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(a) to (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 - Subsection (3) was amended, as from 20 May 1999, by section [7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) Stamp Duty Abolition Act 1999 (1999 No 61) by omitting the words “or as a conveyance for the purposes of the Stamp and Cheque Duties Act 1971”.
 
 </details>
@@ -12437,9 +12447,9 @@ shares held by a disestablished institution in any company (whether directly or 
 
 (2) For the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section [ME 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or in a taxpayer's dividend withholding payment account under section [MG 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, or in a taxpayer's branch equivalent tax account under section [MF 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act,—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
 shares held by a disestablished institution in any company (whether directly or through any one or more interposed companies) immediately before the vesting effected by section [217(6)](#DLM184683) of this Act shall be treated as having been acquired by the Minister at the time when they were acquired by the disestablished institution.
 
@@ -12452,7 +12462,10 @@ shares held by a disestablished institution in any company (whether directly or 
 - Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
 - Subsection (2)(a) to (c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 219(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 219(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 219(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(a) to (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 - Subsection (3) was amended, as from 20 May 1999, by section [7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) Stamp Duty Abolition Act 1999 (1999 No 61) by omitting the words “or as a conveyance for the purposes of the Stamp and Cheque Duties Act 1971”.
 
 </details>
@@ -13930,9 +13943,9 @@ The Committee has—
 
 (2) For the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section [ME 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or in a taxpayer's dividend withholding payment account under section [MG 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, or in a taxpayer's branch equivalent tax account under section [MF 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act,—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
 shares held by the University Grants Committee in any company (whether directly or through any one or more interposed companies) immediately before the vesting effected by section [243(1)](#DLM185956) of this Act shall, if the shares vest under that section in the Vice-Chancellors Committee, be treated as having been acquired by the Vice-Chancellors Committee at the time when they were acquired by the University Grants Committee.
 
@@ -13945,7 +13958,10 @@ shares held by the University Grants Committee in any company (whether directly 
 - Part 19, comprising sections 239 to 245, was inserted, as from 23 July 1990, by section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
 - Subsection (2)(a) to (c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 244(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 244(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 244(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(a) to (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 
 </details>
 
@@ -15626,9 +15642,9 @@ each commit an offence.
 
 (2) For the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section [ME 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or in a taxpayer's dividend withholding payment account under section [MG 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, or in a taxpayer's branch equivalent tax account under section [MF 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act,—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
 shares held by the National Council in any company (whether directly or through any one or more interposed companies) immediately before the vesting effected by section [293(1)(a)](#DLM186698) of this Act shall be treated as having been acquired by the Trustees at the time when they were acquired by the National Council.
 
@@ -15641,7 +15657,10 @@ shares held by the National Council in any company (whether directly or through 
 - Part 24 (comprising sections 292 to 301) was inserted, as from 23 July 1990, by section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
 - Subsection (2)(a) to (c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Section 294(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 294(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 294(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(a) to (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 
 </details>
 
@@ -15781,9 +15800,9 @@ the Chairperson of the Vice-Chancellors Committee is, by force of this subsectio
 
 (2) For the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section [ME 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or in a taxpayer's dividend withholding payment account under section [MG 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, or in a taxpayer's branch equivalent tax account under section [MF 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act,—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
 shares held by the University Grants Committee in any company (whether directly or through any one or more interposed companies) immediately before the vesting effected by section [297(1)(a)](#DLM186817) of this Act shall, if the shares vest under that section in the Minister, be treated as having been acquired by the Minister at the time when they were acquired by that Committee.
 
@@ -15796,6 +15815,9 @@ shares held by the University Grants Committee in any company (whether directly 
 - Part 24 (comprising sections 292 to 301) was inserted, as from 23 July 1990, by section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
 - Subsection (2)(a) to (c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 298(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 298(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 298(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 
 </details>
@@ -15845,9 +15867,9 @@ shares held by the University Grants Committee in any company (whether directly 
 
 (2) For the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section [ME 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or in a taxpayer's dividend withholding payment account under section [MG 5(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, or in a taxpayer's branch equivalent tax account under section [MF 4(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act,—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
 shares held by the previous Authority in any company (whether directly or through any one or more interposed companies) immediately before the vesting effected by section [299(2)(a)](#DLM186825) of this Act shall be treated as having been acquired by the Qualifications Authority at the time when they were acquired by the previous Authority.
 
@@ -15860,6 +15882,9 @@ shares held by the previous Authority in any company (whether directly or throug
 - Part 24 (comprising sections 292 to 301) was inserted, as from 23 July 1990, by section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
 - Subsection (2)(a) to (c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 300(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 300(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 300(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 
 </details>
@@ -16256,13 +16281,7 @@ and the recipient commits an offence and is liable on summary conviction to impr
 
 **Department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-**Tax file number** has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- Tax file number: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 (2) During any period in which the Ministry and the department are the same department,—
 
@@ -16286,9 +16305,10 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 
 <details><summary>Amendment history</summary>
 
-- Section 307A was inserted, as from 19 December 1991, by section 2 Education Amendment Act (No 3) 1991 (1991 No 135).
-- Subsection (1) Tax file number: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 327A(1) of the Income Tax Act 1976”.
 - Section 307A was substituted, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Section 307A(1) **tax file number**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax file number: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (1) Tax file number: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 327A(1) of the Income Tax Act 1976”.
 - Subsection (2)(a) was amended, as from 1 November 1999, by section [8(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) Education Amendment Act 1999 (1999 No 107) by omitting the words “and beneficiary information” and substituting the words “, beneficiary information, and student loan information”.
 - Subsection (2)(b) was amended, as from 1 November 1999, by section [8(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) Education Amendment Act 1999 (1999 No 107) by inserting, after the words “and beneficiary information”, the words “and student loan information”.
 - Subsection (2)(c)(i) was amended, as from 1 November 1999, by section [8(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) Education Amendment Act 1999 (1999 No 107) by inserting, after the words “for any benefit”, the words “or student loan”.
@@ -16296,6 +16316,7 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 - Subsection (2)(d) was amended, as from 1 November 1999, by section [8(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) Education Amendment Act 1999 (1999 No 107) by inserting, after the word “allowance” in both places where it appears, the words “or student loan”.
 - Subsection (2)(da) was inserted, as from 1 November 1999, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) Education Amendment Act 1999 (1999 No 107).
 - Subsection (2)(e) was amended, as from 1 November 1999, by section [8(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) Education Amendment Act 1999 (1999 No 107) by omitting the words “or beneficiary information, or both” and substituting the words “, beneficiary information, and student loan information”.
+- Section 307A was inserted, as from 19 December 1991, by section 2 Education Amendment Act (No 3) 1991 (1991 No 135).
 
 </details>
 
@@ -19198,7 +19219,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is an eprint of the Education Act 1989. It incorporates all the amendments to the Education Act 1989 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Education Act 1989. It incorporates all the amendments to the Education Act 1989 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -19207,5 +19228,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Education (Tertiary Reforms) Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) (2007 No 106)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Education Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) (2007 No 52)
