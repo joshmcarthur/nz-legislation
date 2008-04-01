@@ -9,9 +9,9 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 25 November 1968
 
@@ -1704,8 +1704,8 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
   - (i) the proceeds of the sale of shares or equity securities referred to in that section; or
   - (ii) any income derived from or capital gain arising on such proceeds, if that income or gain is paid to that community trust before a date set by the Governor-General by Order in Council for the purposes of this subparagraph either in relation to that community trust or to community trusts generally:
 - (l) Any gift to the New Zealand Antarctic Institute for the purposes of the [New Zealand Antarctic Institute Act 1996:](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390267)
-- (m) any gift to the trustee of the Tokelau International Trust Fund, as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, for the purposes of that trust:
-- (n) any gift to the trustee of the Niue International Trust Fund, as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, for the purposes of that trust.
+- (m) any gift to the trustee of the Tokelau International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust.
+- (n) any gift to the trustee of the Niue International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust.
 
 1947 No 63 ss [10B(6)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246940), [45(2)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM247294); 1949 No 20 s [3(1)](../1949/20-patriotic-and-canteen-funds-amendment-act-1949.md#DLM257447); 1950 No 20 s 20(3); 1954 No 14 s 22(2); 1955 No 105 s 47(a); 1962 No 37 s 13; 1963 No 54 s 25(2)
 
@@ -1734,8 +1734,10 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - Subsection (2)(ka) was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Subsection (2)(l) was inserted, as from 1 July 1996, by section [18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) New Zealand Antarctic Institute Act 1996 (1996 No 38).
 - Section 73(2)(l): amended (with effect from 1 April 1999), on 19 December 2007, by [section 269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): substituted, on 1 April 2008, by [section 269(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 73(2)(m): added (with effect from 1 April 1999), on 19 December 2007, by [section 269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 73(2)(m): amended (with effect from 1 April 2003), on 19 December 2007, by [section 269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(n): substituted, on 1 April 2008, by [section 269(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 73(2)(n): added (with effect from 1 April 2003), on 19 December 2007, by [section 269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -1767,11 +1769,12 @@ the election shall not constitute a dutiable gift.
 
 #### 74A Exemption for gifts between members of consolidated group
 
-No gift shall constitute a dutiable gift where the donor and the donee are at the time the gift is made members of the same consolidated group within the meaning of the consolidation rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+No gift shall constitute a dutiable gift where the donor and the donee are at the time the gift is made members of the same consolidated group within the meaning of the consolidation rules of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Sections 74A and 74B were inserted, as from 14 December 1992, by section 2 Estate and Gift Duties Amendment (No 2) Act 1992 (1992 No 117).
+- Section 74A: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 74A was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “the consolidation rules of the Income Tax Act 1994” for the words “sections 191C to 191WC of the Income Tax Act 1976”.
 - Section 74A was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -1781,11 +1784,14 @@ No gift shall constitute a dutiable gift where the donor and the donee are at th
 
 #### 74B Exemption for dividends
 
-No **payment**, **distribution**, or **transaction** (whether in money or money's worth) made by a donor being a **company**, **unit trust**, or **group investment fund** (as each of those terms are defined in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) to or with a donee being a company, unit trust, or group investment fund (as so defined) shall constitute a dutiable gift by the donor to the donee to the extent that the payment, distribution, or transaction constitutes a dividend derived by the donee for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or would constitute such a dividend but for the application of section [CD 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act .
+No **payment**, **distribution**, or **transaction** (whether in money or money's worth) made by a donor being a **company**, **unit trust**, or **group investment fund** (as each of those terms are defined in the Income Tax Act 2007) to or with a donee being a company, unit trust, or group investment fund (as so defined) shall constitute a dutiable gift by the donor to the donee to the extent that the payment, distribution, or transaction constitutes a dividend derived by the donee for the purposes of the that Act, or would constitute such a dividend but for the application of section CD 27 of that Act.
+
+Error “the that Act” recorded in Queries database (SH)
 
 <details><summary>Amendment history</summary>
 
 - Sections 74A and 74B were inserted, as from 14 December 1992, by section 2 Estate and Gift Duties Amendment (No 2) Act 1992 (1992 No 117).
+- Section 74B: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 74B was amended, as from 1 April 1993, by section 88(1) Income Tax Amendment Act (No 2) 1993 (1993 No 17) by substituting the expression “subsections (12), (13) and (14) of section 4” for the expression “section 4(12)”.
 - Section 74B was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Section 74B was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by omitting the words “, or would constitute such a dividend but for the application of section 4(12) of that Act”. It would appear that the omitted words should have read “, or would constitute such a dividend but for the application of subsections (12), (13) and (14) of section 4 of that Act”.
@@ -1799,7 +1805,7 @@ No **payment**, **distribution**, or **transaction** (whether in money or money'
 
 #### 74C Exemption for gifts in respect of amalgamating companies
 
-(1) No gift shall constitute a dutiable gift where the donor is an **amalgamating company** (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)), the donee is the **amalgamated company** (as so defined), and the gift occurs as part of the **amalgamation** (as so defined).
+(1) No gift shall constitute a dutiable gift where the donor is an **amalgamating company** (as defined in section YA 1 of the Income Tax Act 2007), the donee is the **amalgamated company** (as so defined), and the gift occurs as part of the **amalgamation** (as so defined).
 
 (2) No gift shall constitute a dutiable gift where the donor is a shareholder in an amalgamating company, the donee is the amalgamated company or a company which directly or indirectly wholly owns the amalgamated company, the gift occurs as part of the amalgamation, and the amalgamation occurs under section [222](../1993/105-companies-act-1993.md#DLM321146) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or section 209D of the Companies Act 1955.
 
@@ -1807,6 +1813,7 @@ No **payment**, **distribution**, or **transaction** (whether in money or money'
 
 - Section 74C was inserted, as from 1 July 1994, by section 5 Estate and Gift Duties Amendment Act 1994 (1994 No 78).
 - Section 74C was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 191WD(2) of the Income Tax Act 1976”.
+- Section 74C(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -1815,11 +1822,12 @@ No **payment**, **distribution**, or **transaction** (whether in money or money'
 
 #### 74D Exemption for gifts in respect of distribution by co-operative company or company owned by co-operative company
 
-No gift shall constitute a dutiable gift if the donor is a co-operative company or a company owned by a co-operative company, the donee is a member of the co-operative company, and the gift is an amount of a distribution that is excluded from being a dividend by section [CD 24B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+No gift shall constitute a dutiable gift if the donor is a co-operative company or a company owned by a co-operative company, the donee is a member of the co-operative company, and the gift is an amount of a distribution that is excluded from being a dividend by section CD 34 of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Section 74D was inserted, as from 3 April 2006, by section [299](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370747) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for gifts made after 1 October 2005.
+- Section 74D: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1832,22 +1840,23 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 - (a) Contributions to a group superannuation scheme by an employer in respect of his employees or any class or classes of his employees:
 - (b) Payments made by an employer to an employee in consequence of the retirement of that employee from the service of the employer, and any gratuity or bonus paid by an employer to an employee during the continuance of the employment in recognition of special or faithful services rendered, if—
   - (i) The employer is a body corporate other than an incorporated company; or
-  - (ii) The employer is an incorporated company and the Commissioner is satisfied that more than 50 percent of the issued shares (measured by reference to their available subscribed capital (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) per share ) in the employer company, or in a company which controls the voting power of the employer company, is held for the benefit of a person or persons other than the employee, the spouse, civil union partner or de facto partner of the employee, and relatives of the employee of or within the second degree of relationship; or
+  - (ii) The employer is an incorporated company and the Commissioner is satisfied that more than 50 percent of the issued shares (measured by reference to their available subscribed capital (as defined in section YA 1 of the Income Tax Act 2007) per share ) in the employer company, or in a company which controls the voting power of the employer company, is held for the benefit of a person or persons other than the employee, the spouse, civil union partner or de facto partner of the employee, and relatives of the employee of or within the second degree of relationship; or
   - (iii) The employer is an unincorporated firm or an individual, and the Commissioner is satisfied that the employee is not a relative of or within the second degree of relationship or a spouse, civil union partner or de facto partner of the employer or any of the employers:
 - (c) Payments made by an employer to the widow or the widower or the surviving civil union partner or de facto partner of a deceased employee or to any infant child of that employee, if—
   - (i) The employer is a body corporate other than an incorporated company; or
-  - (ii) The employer is an incorporated company and the Commissioner is satisfied that more than 50 percent of the issued shares (measured by reference to their available subscribed capital (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) per share) in the employer company, or in a company which controls the voting power of the employer company, is held for the benefit of a person or persons other than the widow or the widower or the surviving civil union partner or de facto partner and the relatives of or within the second degree of relationship of the widow, or widower or the surviving civil union partner or de facto partner or of her or his deceased spouse or civil union partner or de facto partner; or
+  - (ii) The employer is an incorporated company and the Commissioner is satisfied that more than 50 percent of the issued shares (measured by reference to their available subscribed capital (as defined in section YA 1 of the Income Tax Act 2007) per share) in the employer company, or in a company which controls the voting power of the employer company, is held for the benefit of a person or persons other than the widow or the widower or the surviving civil union partner or de facto partner and the relatives of or within the second degree of relationship of the widow, or widower or the surviving civil union partner or de facto partner or of her or his deceased spouse or civil union partner or de facto partner; or
   - (iii) The employer is an unincorporated firm or an individual, and the Commissioner is satisfied that the widow or widower or surviving civil union partner or de facto partner is not, and her or his deceased spouse or civil union partner or de facto partner was not, a relative of or within the second degree of relationship of the employer or any of the employers:
 - (d) *\[Repealed\]*
-- (e) Any payment made by an employer to the extent to which it is allowed as a deduction under section [DC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (e) Any payment made by an employer to the extent to which it is allowed as a deduction under section DC 1 of the Income Tax Act 2007.
 
-(2) Any issue or sale of shares under a share purchase scheme as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) made by a company or by the trustee of the scheme to any employee, to the extent that it is a gift, shall not constitute a dutiable gift.
+(2) Any issue or sale of shares under a share purchase scheme as defined in section YA 1 of the Income Tax Act 2007 made by a company or by the trustee of the scheme to any employee, to the extent that it is a gift, shall not constitute a dutiable gift.
 
 1954 No 67 s 129(6); 1955 No 105 s 47(b), (c), (d); 1960 No 43 s 14; 1963 No 50 s 3
 
 <details><summary>Amendment history</summary>
 
 - Section 75 was amended, as from 2 August 1974, by section 2(1) Estate and Gift Duties Amendment Act (No 2) 1974 (1974 No 33) by inserting “(1)”.
+- Section 75(1)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(ii) was amended, as from 1 July 1994, by section 6 Estate and Gift Duties Amendment Act 1994 (1994 No 78) by substituting “issued shares (measured by reference to their available subscribed capital per share (as defined in section 2 of the Income Tax Act 1976))” for “nominal value of the allotted shares”.
 - Subsection (1)(b)(ii) was further amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
 - Subsection (1)(b)(ii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “(as defined in section OB 1 of the Income Tax Act 2004) per share” for “per share (as defined in section OB 1 of the Income Tax Act 1994)”.
@@ -1858,6 +1867,7 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 - Subsection (1)(c) was amended, as from 16 September 1977, by section 6(a) Estate and Gift Duties Amendment Act 1977 (1977 No 58) by inserting the words “or the widower”.
 - Subsection (1)(c) was amended, as from 26 April 2005, by section [3(1)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by inserting “or the surviving civil union partner” after “widower”.
 - Subsection (1)(c) was amended, as from 1 April 2007, by section [3(2)](../2005/8-estate-and-gift-duties-amendment-act-2005.md#DLM335083) Estate and Gift Duties Amendment Act 2005 (2005 No 8) by inserting “or de facto partner” after “civil union partner”.
+- Section 75(1)(c)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(c)(ii) was amended, as from 16 September 1977, by section 6(b) Estate and Gift Duties Amendment Act 1977 (1977 No 58) by substituting “or the widower and the relatives of or within the second degree of relationship of the widow, or widower or of her or his deceased spouse” for “and the relatives of or within the second degree of relationship of the widow or of her deceased husband”.
 - Subsection (1)(c)(ii) was amended, as from 1 July 1994, by section 6 Estate and Gift Duties Amendment Act 1994 (1994 No 78) by substituting “issued shares (measured by reference to their available subscribed capital per share (as defined in section 2 of the Income Tax Act 1976))” for “nominal value of the allotted shares”.
 - Subsection (1)(c)(ii) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section OB 1 of the Income Tax Act 1994” for “section 2 of the Income Tax Act 1976”.
@@ -1872,10 +1882,12 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 - Subsection (1)(d) was amended by substituting references to sections 153 and 152 of the Income Tax Act 1976 for references to sections 129 and 128B respectively of the repealed Land and Income Tax Act 1954. It was further amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section DF 6(1) of the Income Tax Act 1994 or is included in the assessable income of any such person under section CC 2(1) of that Act” for “subsection (2) of section 153 of the Income Tax Act 1976 or is included in the assessable income of any such person under subsection (3) of that section”.
 - Subsection (1)(d) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting “gross” for “assessable” with application as from 1 April 1997.
 - Subsection (1)(d) was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 75(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(e) was amended by substituting references to sections 153 and 152 of the Income Tax Act 1976 for references to sections 129 and 128B respectively of the repealed Land and Income Tax Act 1954. It was further amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section DF 5 of the Income Tax Act 1994” for “section 152 of the Income Tax Act 1976”.
 - Subsection (1)(e) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by omitting “in calculating his assessable income” with application as from 1 April 1997.
 - Subsection (1)(e) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “section DC 1 of the Income Tax Act 2004” for “section DF 5 of the Income Tax Act 1994”.
 - Subsection (2) was inserted, as from 2 August 1974, by section 2(1) Estate and Gift Duties Amendment Act (No 2) 1974 (1974 No 33). A reference to section 166 of the Income Tax Act 1976 replaced an earlier reference to section 129CH of the repealed Land and Income Tax Act 1954.
+- Section 75(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting “section DF 7 of the Income Tax Act 1994” for “section 166 of the Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004” for “an employee share purchase scheme (within the meaning of section DF 7 of the Income Tax Act 1994)”.
 
@@ -1942,13 +1954,15 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 
 <a id="DLM387329"></a>
 
-#### 75B Exemption for base price adjustment under financial arrangements rules in [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+#### 75B Exemption for base price adjustment under financial arrangements rules in Income Tax Act 2007
 
 (1) For the purposes of this section,—
 
-- (a) financial arrangements rules is defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+- (a) financial arrangements rules is defined in section YA 1 of the Income Tax Act 2007:
 - (b) dividend means a dividend derived by a person from the release of an obligation to repay an amount lent:
-- (c) financial arrangement is defined in section [EW 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (c) financial arrangement is defined in section EW 3(3)(a) or (b) of the that Act.
+
+Error “the that Act” noted in Queries Database.
 
 (2) The forgiveness or remission of a liability, in whole or in part, under a financial arrangement is not a gift under this Act if and to the extent that the forgiveness or remission must be taken into account under the financial arrangements rules when a person calculates their income because it—
 
@@ -1959,6 +1973,15 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 
 <details><summary>Amendment history</summary>
 
+- Section 75B was substituted by section [118(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29342) Taxation Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application to financial arrangements entered into as from 20 May 1999.
+- Section 75B heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- The heading of section 75B was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “financial arrangements rules in Income Tax Act 2004” for the words “accrual rules in Income Tax Act 1994”.
+- Subsection (1) was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 75B(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 75B(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “financial arrangements” for the word “accrual”.
+- Subsection (2) was amended, as from 1 April 1990, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the words “gross” in all places in which it appears.
+- Subsection (2)(a) was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 - Section 75B was inserted, as from 1 October 1987, by section 3(1) Estate and Gift Duties Amendment Act 1987 (1987 No 192). This applies to any forgiveness or other remission made on or after 1 October 1987 of a liability under a financial arrangement.
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “as defined in paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994” for the words “within the meaning of sections 64B to 64M of the Income Tax Act 1976”.
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “qualified accruals rules of the Income Tax Act 1994” for the words “said sections 64B to 64M”.
@@ -1966,12 +1989,6 @@ No gift shall constitute a dutiable gift if the donor is a co-operative company 
 - Subsection (1)(a) and (b) was substituted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
 - Subsection (2) was inserted, as from 26 July 1989, by section 26 Income Tax Amendment Act (No 2) 1989 (1989 No 46).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section CF 2(1)(b) of the Income Tax Act 1994” for the words “paragraph (ba) of section 4(1) of the Income Tax Act 1976”.
-- Section 75B was substituted by section [118(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29342) Taxation Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application to financial arrangements entered into as from 20 May 1999.
-- The heading of section 75B was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “financial arrangements rules in Income Tax Act 2004” for the words “accrual rules in Income Tax Act 1994”.
-- Subsection (1) was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “financial arrangements” for the word “accrual”.
-- Subsection (2) was amended, as from 1 April 1990, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the words “gross” in all places in which it appears.
-- Subsection (2)(a) was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -3050,7 +3067,7 @@ Section [100](#DLM387465)
 
 ### 1 General
 
-This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Estate and Gift Duties Act 1968 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Estate and Gift Duties Act 1968 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3059,3 +3076,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 269](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
