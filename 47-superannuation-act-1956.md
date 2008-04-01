@@ -9,9 +9,15 @@ assent: "1956-10-25"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 25 October 1956
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury.
 
@@ -1011,7 +1017,7 @@ The following must from time to time be paid out of the Fund:
 
 (1) The functions of the Authority are to manage and administer the Fund and the schemes in accordance with this Act.
 
-(2) The Authority is not a trustee, or a constructive trustee, in relation to the exercise of its functions or to any other matter (except as otherwise provided in section HJ 1 of the Income Tax Act 2004 for tax purposes).
+(2) The Authority is not a trustee, or a constructive trustee, in relation to the exercise of its functions or to any other matter (except as otherwise provided in section HR 4 of the Income Tax Act 2007 for tax purposes).
 
 (3) The functions of the Authority include, if the Minister so directs in accordance with section [112](../2004/115-crown-entities-act-2004.md#DLM330360) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the provision of services in respect of any fund or superannuation scheme that is—
 
@@ -1023,6 +1029,7 @@ The following must from time to time be paid out of the Fund:
 <details><summary>Amendment history</summary>
 
 - Sections 15A to 15O were inserted, as from 2 October 2001, by section [7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section [2(3)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) and [2(4)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) was assented) and 2 October 2001. *See* section [28](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98886) of that Act, which allows the Minister to enter into transitional agreements. *See* Part [2](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98878) of that Act as to various miscellaneous provisions.
+- Section 15D(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “in accordance with section 112 of the Crown Entities Act 2004” after the words “if the Minister so directs”.
 
@@ -9725,3 +9732,17 @@ The board may delegate any of the functions or powers of the board or the Author
 - Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “Despite clause 52,”.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Government Superannuation Fund Act 1956. It incorporates all the amendments to the Government Superannuation Fund Act 1956 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
