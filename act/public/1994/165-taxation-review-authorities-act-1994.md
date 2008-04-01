@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Taxation Review Authorities Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 20 December 1994
 
@@ -65,12 +65,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Widely-held company** is defined in section [17(4)](#DLM347495) for the purposes of that section.
 
-(2) As the context requires, words and phrases used in this Act have the same meanings as they have in the [Tax Administration Act 1994](166-tax-administration-act-1994.md#DLM348342) and the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(2) As the context requires, words and phrases used in this Act have the same meanings as they have in the [Tax Administration Act 1994](166-tax-administration-act-1994.md#DLM348342) and the Income Tax Act 2007.
 
 1974 No 133 s 2
 
 <details><summary>Amendment history</summary>
 
+- Section 3(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -330,13 +331,7 @@ that are disclosed in the Commissioner's statement of position and in the disput
 
 </details>
 
-**Widely-held company** has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- Widely-held company: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
+**Widely-held company** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 1974 No 133 s 35
 
@@ -345,6 +340,8 @@ that are disclosed in the Commissioner's statement of position and in the disput
 - Subsection (1) was amended by section 5(1) Taxation Review Authorities Amendment Act 1996 (1996 No 57) with application as from 1 October 1996 by substituting the words “Except as provided by subsections (2A) and (2B), an Authority” for the words “An Authority”.
 - Subsections (2A) to (2C) were inserted by section 5(2) Taxation Review Authorities Amendment Act 1996 (1996 No 57) with application as from 1 October 1996.
 - Subsection (2C) was amended, as from 23 September 1997, by section [122(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412971) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by substituting the expression “subsection (2A)” for the expression “subsection (1)”.
+- Section 17(4) **widely-held company**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Widely-held company: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
 
@@ -431,6 +428,18 @@ and the provisions of sections [25 to 29](#DLM348321) shall apply accordingly wi
 
 - Section 22 was amended by section 8(a) Taxation Review Authorities Amendment Act 1996 (1996 No 57) by inserting, after the word “objector” wherever it occurs, the words “or a disputant” with application as from 1 October 1996.
 - Section 22 was further amended by section 8(b) Taxation Review Authorities Amendment Act 1996 (1996 No 57) by inserting, after the word “objection” wherever it occurs, the words “or challenge” with application as from 1 October 1996.
+
+</details>
+
+<a id="DLM1262300"></a>
+
+#### 22B Power to order costs for filing fees
+
+An Authority may order the Commissioner to pay to an objector or a disputant an amount of costs not more than the filing fee paid by the objector or disputant under the relevant regulation
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 1 April 2008, by [section 290](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172304) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -640,7 +649,7 @@ The decision of the High Court on any case on appeal under section [26](#DLM3483
 
 ### 1 General
 
-This is an eprint of the Taxation Review Authorities Act 1994. It incorporates all the amendments to the Taxation Review Authorities Act 1994 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Taxation Review Authorities Act 1994. It incorporates all the amendments to the Taxation Review Authorities Act 1994 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -648,4 +657,6 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 290 to 291](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172304)
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 290 and 291](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172304)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
