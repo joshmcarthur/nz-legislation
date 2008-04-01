@@ -9,9 +9,15 @@ assent: "1988-04-29"
 
 # Port Companies Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 29 April 1988
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport.
 
@@ -760,7 +766,7 @@ No stamp duty shall be payable under the [Stamp and Cheque Duties Act 1971](../1
 
 (4) For the purposes of this section,—
 
-- (a) The term **port operator** means any local authority (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) which operates a port related commercial undertaking; but does not include a port company or a local authority (as so defined) to the extent that it operates a port related commercial undertaking through a port company; and
+- (a) The term **port operator** means any local authority (as defined in section YA 1 of the Income Tax Act 2007) which operates a port related commercial undertaking; but does not include a port company or a local authority (as so defined) to the extent that it operates a port related commercial undertaking through a port company; and
 - (b) In relation to a port operator, the definition of the term **port related commercial undertaking** in section [2](#DLM131688) of this Act shall apply as if the references in that definition to a Harbour Board were references to the port operator.
 
 <details><summary>Amendment history</summary>
@@ -769,6 +775,7 @@ No stamp duty shall be payable under the [Stamp and Cheque Duties Act 1971](../1
 - Subsection (2A) was amended, as from 1 August 1990, by section 62(1) Income Tax Amendment Act (No 2) 1990 (1990 No 63) by inserting the words “or after”.
 - Subsection (2D)(a) to (c) were substituted, as from 1 August 1990, by section 62(2) Income Tax Amendment Act (No 2) 1990 (1990 No 63). *See* also section 62(3) and (4) of that Act (which amended, as from 1 August 1990, section 14(3) Income Tax Amendment Act 1990 (1990 No 24)).
 - Subsection (4) was inserted, as from 28 March 1990, by section 14 Income Tax Amendment Act 1990 (1990 No 24).
+- Section 38(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section OB 1 of the Income Tax Act 2004” for the words “section 2 of the Income Tax Act 1976”.
 
 </details>
@@ -939,3 +946,17 @@ Section [45](#DLM132511)
 - 1959, No 16 (Local)—The Bay of Plenty Harbour Board Loan and Empowering Act 1959: Section 10.
 - 1966, No 16 (Local)—The [Timaru Harbour Board Loan and Empowering Act 1966](../../local/1966/16-timaru-harbour-board-loan-and-empowering-act-1966.md#DLM64021): Sections [7](../../local/1966/16-timaru-harbour-board-loan-and-empowering-act-1966.md#DLM64034) and [8](../../local/1966/16-timaru-harbour-board-loan-and-empowering-act-1966.md#DLM64036).
 - 1967, No 15 (Local)—The [Wellington Harbour Board Loan and Empowering Act 1967](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM65867): Section [12](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM65894).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Port Companies Act 1988. It incorporates all the amendments to the Port Companies Act 1988 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
