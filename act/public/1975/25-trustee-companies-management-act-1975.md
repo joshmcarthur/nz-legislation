@@ -9,9 +9,9 @@ assent: "1975-08-15"
 
 # Trustee Companies Management Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 15 August 1975
 
@@ -61,12 +61,13 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **Trustee company** means a trustee company within the meaning of section [2](../1967/35-trustee-companies-act-1967.md#DLM381185) of the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179).
 
-(2) For the purposes of section [3](#DLM431774) of this Act a company shall be deemed to be associated with another company if, under section [OD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the 2 companies are deemed to be under the control of substantially the same persons or to consist of substantially the same shareholders.
+(2) For the purposes of section [3](#DLM431774) of this Act a company shall be deemed to be associated with another company if, under section YC 1 of the Income Tax Act 2007, the 2 companies are deemed to be under the control of substantially the same persons or to consist of substantially the same shareholders.
 
 1958 No 23 s 2(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1977, pursuant to section 436 Income Tax Act 1976 (1976 No 65) by substituting the words “section 7 of the Income Tax Act 1976” for the words “section 3 Land and Income Tax Act 1954”.
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OD 1 of the Income Tax Act 1994” for the words “section 7 of the Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
@@ -448,12 +449,14 @@ Sections 130 to 135 (both inclusive) and 152 to 162 (both inclusive), and Part 7
 
 ### 1 General
 
-This is an eprint of the Trustee Companies Management Act 1975. It incorporates all the amendments to the Trustee Companies Management Act 1975 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trustee Companies Management Act 1975. It incorporates all the amendments to the Trustee Companies Management Act 1975 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
