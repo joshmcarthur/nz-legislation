@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -461,7 +461,7 @@ In these regulations, unless the context otherwise requires,—
 | Marlin \_\_\_\_ | 1 |
 | Porbeagle shark \_\_\_\_ | 1 |
 | Quinnat salmon \_\_\_\_ | 2 |
-| Red cod \_\_\_\_ | — |
+| Red cod \_\_\_\_ | 10 |
 | Red gurnard \_\_\_\_ | — |
 | Red moki \_\_\_\_ | 15 |
 | Rig \_\_\_\_ | 5 |
@@ -518,6 +518,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulations 3A to 3D were inserted by regulation 3 Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/288).
 - Subclause (1) of the original regulation 3A was amended, as from 1 October 1994, by regulation 2 Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1994/186) by substituting the item relating to snapper in the table.
 - Regulation 3A was substituted, as from 15 July 1999, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
+- Regulation 3A(1) table Red cod: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/29-fisheries-south-east-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/29).
 - Subclause (1) was amended, as from 1 April 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2007 (SR 2007/49) by omitting the item relating to “white pointer”.
 - Subclause (3A) was inserted, as from 14 December 2000, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/241-fisheries-south-east-area-amateur-fishing-amendment-regulations-2000.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/241).
 - Subclauses (6) and (7) were inserted, as from 1 October 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
@@ -864,12 +865,14 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (South-East Area Amateur Fishing) Regulations 1986 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (South-East Area Amateur Fishing) Regulations 1986 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/29-fisheries-south-east-area-amateur-fishing-amendment-regulations-2008.md) (SR 2008/29)
 
 Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2007 (SR 2007/248)
