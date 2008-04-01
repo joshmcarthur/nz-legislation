@@ -9,9 +9,15 @@ assent: "1997-10-28"
 
 # National Provident Fund Restructuring Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/83/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/83/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 28 October 1997
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by Treasury.
 
@@ -589,15 +595,18 @@ For the purposes of the Acts specified in the [Schedule](../1994/166-tax-adminis
 
 Where property which is vested under an amalgamation proposal in the Board as trustee of a new scheme consists of shares or an interest in shares, those shares are not, by reason of that vesting, to be treated as having ceased to be held by or on behalf of the same persons for the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (c) Any debit arises to be recorded in a taxpayer's imputation credit account, dividend withholding payment account, or branch equivalent tax account under section [ME 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MG 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md);—
+- (a) Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of that Act; or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account, FDP account, or branch equivalent tax account under OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of that Act;—
 
 and, for the purposes of determining the application of those sections in relation to subsequent dealings in those shares, the shares (or interest in the shares) are to be treated as having been acquired by the Board as trustee of the new scheme at the time they were acquired by the Board as trustee of the existing scheme.
 
 <details><summary>Amendment history</summary>
 
 - Clause 8 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+- Schedule 2 clause 8(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 2 clause 8(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 2 clause 8(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -607,7 +616,7 @@ and, for the purposes of determining the application of those sections in relati
 
 The vesting in accordance with an amalgamation proposal of property or liabilities of the Board as trustee of an existing scheme in the Board as trustee of a new scheme, and any other steps taken to implement that amalgamation proposal,—
 
-- (a) Are not for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to be treated as or as giving rise to a sale or other disposition, distribution, transfer, or a receipt of any property or liability of the Board in any of its capacities:
+- (a) Are not for the purposes of the Income Tax Act 2007 to be treated as or as giving rise to a sale or other disposition, distribution, transfer, or a receipt of any property or liability of the Board in any of its capacities:
 - (b) Are not, for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), to be treated as a supply of any goods and services:
 - (c) Are not, for the purposes of the [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728), to be treated as a conveyance of any property:
 - (d) Are not, for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591), to be treated as a dutiable gift.
@@ -615,6 +624,7 @@ The vesting in accordance with an amalgamation proposal of property or liabiliti
 <details><summary>Amendment history</summary>
 
 - Clause 9 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Schedule 2 clause 9(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -623,3 +633,17 @@ The vesting in accordance with an amalgamation proposal of property or liabiliti
 #### 10
 
 Nothing in clause [8](#DLM413908) or clause [9](#DLM413910) limits the generality of clause [7](#DLM413907).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the National Provident Fund Restructuring Amendment Act 1997. It incorporates all the amendments to the National Provident Fund Restructuring Amendment Act 1997 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
