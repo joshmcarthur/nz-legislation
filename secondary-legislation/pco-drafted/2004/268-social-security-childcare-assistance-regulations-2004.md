@@ -2,6 +2,7 @@
 title: "Social Security (Childcare Assistance) Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/268"
 number: "SR 2004/268"
+made: "2004-08-30"
 gazetted: "2004-09-02"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2004-09-02"
 
 # Social Security (Childcare Assistance) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Social Development.
 
@@ -557,23 +564,32 @@ rr 18, 24
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 1 | For a principal caregiver with one dependent child where household income before the deduction of income tax is: |  |  |
-|  | (a) | less than $1,200 a week | $3.40 per hour |
-|  | (b) | $1,200 or more but less than $1,300 a week | $2.36 per hour |
-|  | (c) | $1,300 or more but less than $1,400 a week | $1.31 per hour |
+|  | (a) | less than $1,200 a week | $3.51 per hour |
+|  | (b) | $1,200 or more but less than $1,300 a week | $2.44 per hour |
+|  | (c) | $1,300 or more but less than $1,400 a week | $1.35 per hour |
 |  | (d) | $1,400 or more a week | Nil |
 | 2 | For a principal caregiver with 2 dependent children where household income before the deduction of income tax is: |  |  |
-|  | (a) | less than $1,380 a week | $3.40 per hour |
-|  | (b) | $1,380 or more but less than $1,490 a week | $2.36 per hour |
-|  | (c) | $1,490 or more but less than $1,600 a week | $1.31 per hour |
+|  | (a) | less than $1,380 a week | $3.51 per hour |
+|  | (b) | $1,380 or more but less than $1,490 a week | $2.44 per hour |
+|  | (c) | $1,490 or more but less than $1,600 a week | $1.35 per hour |
 |  | (d) | $1,600 or more a week | Nil |
 | 3 | For a principal caregiver with 3 or more dependent children where household income before the deduction of income tax is: |  |  |
-|  | (a) | less than $1,540 a week | $3.40 per hour |
-|  | (b) | $1,540 or more but less than $1,670 a week | $2.36 per hour |
-|  | (c) | $1,670 or more but less than $1,800 a week | $1.31 per hour |
+|  | (a) | less than $1,540 a week | $3.51 per hour |
+|  | (b) | $1,540 or more but less than $1,670 a week | $2.44 per hour |
+|  | (c) | $1,670 or more but less than $1,800 a week | $1.35 per hour |
 |  | (d) | $1,800 or more a week | Nil |
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 1(a): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 1(b): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 1(c): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 2(a): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 2(b): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 2(c): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 3(a): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 3(b): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 3(c): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
 - This Schedule was amended, as from 1 April 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/43-social-security-childcare-assistance-amendment-regulations-2005.md) Social Security (Childcare Assistance) Amendment Regulations 2005 (SR 2005/43).
 - This Schedule was amended, as from 3 October 2005, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
 - This Schedule was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) Social Security (Childcare Assistance) Amendment Regulations 2006 (SR 2006/45).
@@ -598,3 +614,17 @@ These regulations, which come into force on 4 October 2004, provide assistance f
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 September 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Social Security (Childcare Assistance) Regulations 2004. It incorporates all the amendments to the Social Security (Childcare Assistance) Regulations 2004 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Childcare Assistance) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) (SR 2008/50)
