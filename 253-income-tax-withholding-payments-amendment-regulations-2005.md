@@ -2,6 +2,7 @@
 title: "Income Tax (Withholding Payments) Amendment Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/253"
 number: "SR 2005/253"
+made: "2005-08-29"
 gazetted: "2005-09-01"
 ---
 
@@ -9,11 +10,23 @@ gazetted: "2005-09-01"
 
 # Income Tax (Withholding Payments) Amendment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/253-income-tax-withholding-payments-amendment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/253-income-tax-withholding-payments-amendment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/253-income-tax-withholding-payments-amendment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/253/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/253-income-tax-withholding-payments-amendment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/253-income-tax-withholding-payments-amendment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/253-income-tax-withholding-payments-amendment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/253/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Inland Revenue Department.
 
-Pursuant to section [NC 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and sections [224](../../../act/public/1994/166-tax-administration-act-1994.md#DLM359307) and [225](../../../act/public/1994/166-tax-administration-act-1994.md#DLM359308) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Income Tax (Withholding Payments) Amendment Regulations 2005: revoked, on 1 April 2008, pursuant to section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
+
+Pursuant to [section NC 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [sections 224](../../../act/public/1994/166-tax-administration-act-1994.md#DLM359307) and [225](../../../act/public/1994/166-tax-administration-act-1994.md#DLM359308) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 <a id="DLM347825"></a>
 
@@ -37,9 +50,7 @@ These regulations come into force on 1 April 2006.
 
 > **specified agricultural, horticultural, or viticultural company** means a company that carries on a business that comprises or includes performing any work or rendering any service specified in clause 4A of Part A of the Schedule
 
-.
-
-(2) Subclause [(1)](#DLM347828) applies to payments made on or after 1 April 2006.
+(2) Subclause (1) applies to payments made on or after 1 April 2006.
 
 <a id="DLM347832"></a>
 
@@ -47,7 +58,7 @@ These regulations come into force on 1 April 2006.
 
 (1) Regulation [4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) of the principal regulations is amended by adding the words “or a specified agricultural, horticultural, or viticultural company”.
 
-(2) Subclause [(1)](#DLM347832) applies to payments made on or after 1 April 2006.
+(2) Subclause (1) applies to payments made on or after 1 April 2006.
 
 <a id="DLM347833"></a>
 
@@ -72,13 +83,13 @@ These regulations come into force on 1 April 2006.
 >
 > (4) For the purposes of this regulation, **relevant payment** means a payment for work done or services rendered within the class specified in clause 4A of Part A of the Schedule.
 
-(2) Subclause [(1)](#DLM347833) applies to payments made on or after 1 April 2006.
+(2) Subclause (1) applies to payments made on or after 1 April 2006.
 
 <a id="DLM347836"></a>
 
 #### 6 Schedule amended
 
-(1) The Schedule of the principal regulations is amended by inserting in Part A, after clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md), the following clause:
+(1) The Schedule of the principal regulations is amended by inserting in [Part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), after clause 4, the following clause:
 
 > |  |  |  |  |
 > | --- | --- | --- | --- |
@@ -88,7 +99,7 @@ These regulations come into force on 1 April 2006.
 > |  | (c) | the picking of fruit or grapes: |  |
 > |  | (d) | the packing of fruit or grapes | 15c per $1 |
 
-(2) Subclause [(1)](#DLM347836) applies to payments made on or after 1 April 2006.
+(2) Subclause (1) applies to payments made on or after 1 April 2006.
 
 Diane Morcom,
 
@@ -109,3 +120,15 @@ Certain information relating to payments specified in the new class must be prov
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 September 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Income Tax (Withholding Payments) Amendment Regulations 2005. It incorporates all the amendments to the Income Tax (Withholding Payments) Amendment Regulations 2005 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
