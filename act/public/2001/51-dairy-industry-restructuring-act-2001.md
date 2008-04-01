@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2007-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 26 September 2001
 
@@ -2746,7 +2746,7 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 151 Shares issued on amalgamation neither dutiable gift nor dividend
 
-(1) The receipt by a person of shares issued by new co-op on the new co-op amalgamation in respect of shares held by the person in an amalgamating co-operative dairy company is neither a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) nor a dividend for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(1) The receipt by a person of shares issued by new co-op on the new co-op amalgamation in respect of shares held by the person in an amalgamating co-operative dairy company is neither a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) nor a dividend for the purposes of the Income Tax Act 2007.
 
 (2) Neither regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) of the [Co-operative Dairy Companies Income Tax Regulations 1955](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) nor regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md) of the [Cooperative Milk Marketing Companies Income Tax Regulations 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md) applies to permit the Commissioner of Inland Revenue to deem any of the receipts referred to in subsection [(1)](#DLM109564) to be gross income other than a dividend.
 
@@ -2754,6 +2754,7 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 <details><summary>Amendment history</summary>
 
+- Section 151(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -2762,18 +2763,21 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 152 Available subscribed capital of new co-op
 
-For the purposes of the definition of the term available subscribed capital in section OB 1 of the Income Tax Act 1994, and despite anything in that definition,—
+For the purposes of the definition of the term available subscribed capital in section YA 1 of the Income Tax Act 2007, and despite anything in that definition,—
 
 - (a) new co-op is deemed to receive, on the amalgamation date, an aggregate amount of consideration in respect of the issue of its shares equal to the total available subscribed capital of the Board at that date (before the application of paragraph [(e)](#DLM109566)); and
 - (b) new co-op is deemed to receive on each 1 June after the amalgamation date, up to and including 1 June 2006, an additional aggregate amount of consideration of $140,000,000 in respect of the issue of its shares; and
-- (c) the amounts of consideration new co-op is deemed to receive under paragraphs [(a)](#DLM109566) and [(b)](#DLM109566) are in addition to any other amount of consideration taken into account before the application of this section under the definition of available subscribed capital in the Income Tax Act 1994; and
+- (c) the amounts of consideration new co-op is deemed to receive under paragraphs [(a)](#DLM109566) and [(b)](#DLM109566) are in addition to any other amount of consideration taken into account before the application of this section under the definition of available subscribed capital in the Income Tax Act 2007; and
 - (d) the total available subscribed capital of the Board referred to in paragraph [(a)](#DLM109566) includes any amount of consideration that the Board is deemed to have received by virtue of section 15ZE(2) of the Dairy Board Act 1961; and
-- (e) the Board is deemed to have no available subscribed capital for the purposes of the Income Tax Act 1994 on the amalgamation date, but is from that time onwards to have the available subscribed capital that it has according to the definition of available subscribed capital in section OB 1 of the Income Tax Act 1994 as if it had never received any consideration in respect of the issue of its shares before that time.
+- (e) the Board is deemed to have no available subscribed capital for the purposes of the Income Tax Act 2007 on the amalgamation date, but is from that time onwards to have the available subscribed capital that it has according to the definition of available subscribed capital in section YA 1 of the Income Tax Act 2007 as if it had never received any consideration in respect of the issue of its shares before that time.
 
 1961 No 5 s 15ZE(2); 1999 No 97 s 7(6)
 
 <details><summary>Amendment history</summary>
 
+- Section 152: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 152(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 152(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 152 was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
 
 </details>
@@ -2801,16 +2805,19 @@ For the purposes of the definition of the term available subscribed capital in s
 
 (1) For the purpose of subsection [(2)](#DLM109569), the holders of shares or options over shares in each company amalgamating in the new co-op amalgamation are deemed, at all times before the new co-op amalgamation, to be the same persons, holding in the same proportions, as the actual holders of shares or options over shares in new co-op immediately after the new co-op amalgamation.
 
-(2) Subsection [(1)](#DLM109569) applies for the purpose of determining the voting interest or market value interest of any person in the companies amalgamating in the new co-op amalgamation (other than Fonterra Co-operative Group Limited), in the Board, and in all companies in which new co-op has a voting interest or market value interest (determined as if sections [OD 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [OD 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) did not deem voting interests and market value interests held by new co-op not to be so held by new co-op).
+(2) Subsection [(1)](#DLM109569) applies for the purpose of determining the voting interest or market value interest of any person in the companies amalgamating in the new co-op amalgamation (other than Fonterra Co-operative Group Limited), in the Board, and in all companies in which new co-op has a voting interest or market value interest (determined as if sections YC 4 and YC 5 of the Income Tax Act 2007 did not deem voting interests and market value interests held by new co-op not to be so held by new co-op).
 
-(3) For the purposes of sections IF 4 and IF 6 and subpart [IG](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, new co-op and all the companies that amalgamate to form new co-op, and all the companies in the same group of companies as any company that amalgamates to form new co-op, including, for the avoidance of doubt, consolidated groups of companies (determined immediately before the new co-op amalgamation), are deemed to be in existence and in the same group of companies at all times before the new co-op amalgamation.
+(3) For the purposes of subpart IE of the Income Tax Act 2007 and the provisions relevant to section IA 6 of that Act, new co-op and all the companies that amalgamate to form new co-op, and all the companies in the same group of companies as any company that amalgamates to form new co-op, including, for the avoidance of doubt, consolidated groups of companies (determined immediately before the new co-op amalgamation), are deemed to be in existence and in the same group of companies at all times before the new co-op amalgamation.
 
-(4) In this section, **consolidated group**, **group of companies**, **market value interest**, and **voting interest** have the same meanings as in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(4) In this section, **consolidated group**, **group of companies**, **market value interest**, and **voting interest** have the same meanings as in the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
+- Section 154(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 154(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart IG of the Income Tax Act 2004” for the words “Part IG of the Income Tax Act 1994”.
+- Section 154(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -2821,11 +2828,11 @@ For the purposes of the definition of the term available subscribed capital in s
 
 (1) This section applies, for the purposes of the Inland Revenue Acts (within the meaning of section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)), if the Board becomes, under this Act, a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-(2) The company is not a statutory producer board for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(2) The company is not a statutory producer board for the purposes of the Income Tax Act 2007.
 
-(3) For the avoidance of doubt, and for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the unexpired portion of any amount of accrual expenditure of the Board for the tax year of the conversion is deemed to be the unexpired portion of an amount of accrual expenditure of the company for the tax year of the conversion.
+(3) For the avoidance of doubt, and for the purposes of the Income Tax Act 2007, the unexpired portion of any amount of accrual expenditure of the Board for the tax year of the conversion is deemed to be the unexpired portion of an amount of accrual expenditure of the company for the tax year of the conversion.
 
-(4) Subject to section [154](#DLM109569) and for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) the voting interests and market value interests in the Board for the period up until the conversion of the Board into a company must be calculated as if section 15ZE(3) to (5) of the Dairy Board Act 1961 had not been repealed.
+(4) Subject to section [154](#DLM109569) and for the purposes of the Income Tax Act 2007 the voting interests and market value interests in the Board for the period up until the conversion of the Board into a company must be calculated as if section 15ZE(3) to (5) of the Dairy Board Act 1961 had not been repealed.
 
 (5) Subsections [(1) to (3)](#DLM109577) apply on and after the conversion date.
 
@@ -2835,9 +2842,12 @@ For the purposes of the definition of the term available subscribed capital in s
 
 <details><summary>Amendment history</summary>
 
+- Section 155(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 155(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in all places in which it appear.
+- Section 155(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -2846,33 +2856,39 @@ For the purposes of the definition of the term available subscribed capital in s
 
 #### 156 Gift duty and taxation in respect of Livestock Improvement Corporation Limited
 
-(1) The issue of shares by LIC under section [60](#DLM109133) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) or a dividend for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(1) The issue of shares by LIC under section [60](#DLM109133) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) or a dividend for the purposes of the Income Tax Act 2007.
 
-(2) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the available subscribed capital of the shares issued under section [60](#DLM109133) is equal to the available subscribed capital of the shares which are cancelled under section [60](#DLM109133).
+(2) For the purposes of the Income Tax Act 2007, the available subscribed capital of the shares issued under section [60](#DLM109133) is equal to the available subscribed capital of the shares which are cancelled under section [60](#DLM109133).
 
-(3) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), if the constitution of LIC is altered on or after the day on which shares in LIC are issued under section [60](#DLM109133) (or with effect as at or after that date) to allow any part of the funds of LIC to be used or be available to be used for the private pecuniary profit of any shareholder (referred to in section [CW 35(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act),—
+(3) For the purposes of the Income Tax Act 2007, if the constitution of LIC is altered on or after the day on which shares in LIC are issued under section [60](#DLM109133) (or with effect as at or after that date) to allow any part of the funds of LIC to be used or be available to be used for the private pecuniary profit of any shareholder (referred to in section CW 42(5)(b) of that Act),—
 
-- (a) the income of LIC that is exempt income only by virtue of section CB 4(1)(g) of that Act immediately before the alteration that is derived in the tax year in which the alteration comes into effect is income of LIC and is not exempt income under section CB 4(1)(g) of that Act; and
+- (a) the income of LIC that is exempt income only by virtue of section CB 5(1)(g) of that Act immediately before the alteration that is derived in the tax year in which the alteration comes into effect is income of LIC and is not exempt income under section CB 5(1)(g) of that Act; and
 - (b) the assets and rights of LIC are deemed to be disposed of to a person, not being an associated person of LIC, immediately before the beginning of the tax year in which the alteration is made, and to be re-acquired by LIC from that person for a consideration equal to their market value at the beginning of that tax year; and
-- (c) the alteration of the constitution may not be treated as altering or affecting in any way the status, as exempt income, of any income of LIC that is exempt income under section [CW 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, derived before the beginning of the tax year in which the alteration comes into effect.
+- (c) the alteration of the constitution may not be treated as altering or affecting in any way the status, as exempt income, of any income of LIC that is exempt income under section CW 51 of that Act, derived before the beginning of the tax year in which the alteration comes into effect.
 
 (4) Subsection [(3)(c)](#DLM109582) does not apply if the Board retains any interest in LIC at the time that the constitution comes into effect so that any part of the funds of LIC is used or is available for use for the private pecuniary profit of the Board.
 
 (5) Subsection [(4)](#DLM109582) does not apply to an interest that the Board retains in LIC by reason of the issue of shares under section [60](#DLM109133) to a person.
 
-(6) The interpretation of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) is not affected by subsection [(3)(a)](#DLM109582), except to the extent of the effect of the application of that subsection to LIC in the circumstances indicated in that subsection.
+(6) The interpretation of the Income Tax Act 2007 is not affected by subsection [(3)(a)](#DLM109582), except to the extent of the effect of the application of that subsection to LIC in the circumstances indicated in that subsection.
 
 1999 No 97 s 37
 
 <details><summary>Amendment history</summary>
 
+- Section 156(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 156(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 156(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the expression “tax year” for the expression “income year” in all places in which it appears.
 - Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “referred to in section CW 35(5)(b) of that Act” for the words “(as defined in section CB 4(2) of that Act)”.
 - Subsection (3) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the expression “section CW 43” for the expression “section CB 4(1)(g)” in all places in which it appears.
+- Section 156(3)(a): amended, on 1 April 2008, pursuant to section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(a) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
+- Section 156(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 156(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (6) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -2881,12 +2897,12 @@ For the purposes of the definition of the term available subscribed capital in s
 
 #### 157 Taxation of The New Zealand Dairy Research Institute
 
-(1) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the company referred to in section [158(2)(a)](#DLM109597)—
+(1) For the purposes of the Income Tax Act 2007, the company referred to in section [158(2)(a)](#DLM109597)—
 
 - (a) is deemed to acquire the assets, rights, and liabilities of the charitable trust known as The New Zealand Dairy Research Institute on the amalgamation date for their market values on that date; and
 - (b) despite paragraph [(a)](#DLM109591), is deemed to be the same person as that charitable trust.
 
-(2) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), nothing effected by section [158](#DLM109597) may be treated as in any way altering or affecting the status, as exempt income under subpart [CW](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act, of any income of that charitable trust before the amalgamation date.
+(2) For the purposes of the Income Tax Act 2007, nothing effected by section [158](#DLM109597) may be treated as in any way altering or affecting the status, as exempt income under subpart CW of that Act, of any income of that charitable trust before the amalgamation date.
 
 (3) Subsection [(1)(b)](#DLM109591) also applies for the purposes of the other Inland Revenue Acts (within the meaning of section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)).
 
@@ -2894,7 +2910,9 @@ For the purposes of the definition of the term available subscribed capital in s
 
 <details><summary>Amendment history</summary>
 
+- Section 157(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 157(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2) was amended, as from 1 April 1995, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the expression “subpart CW” for the expression “section CB 4”.
 
@@ -4604,7 +4622,7 @@ Revoke regulation 42.
 
 ### 1 General
 
-This is an eprint of the Dairy Industry Restructuring Act 2001. It incorporates all the amendments to the Dairy Industry Restructuring Act 2001 as at 15 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Dairy Industry Restructuring Act 2001. It incorporates all the amendments to the Dairy Industry Restructuring Act 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4613,3 +4631,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Dairy Industry Restructuring Amendment Act 2007](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062940) (2007 No 107)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
