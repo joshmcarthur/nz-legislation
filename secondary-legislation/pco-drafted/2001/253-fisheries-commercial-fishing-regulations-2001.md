@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1053,46 +1053,62 @@ SR 1986/215 r 31
 
 (2) Subclause [(1)](#DLM77087) does not apply if—
 
-- (a) marine turtles are accidentally caught in nets; or
+- (a) marine turtles are accidentally taken; or
 - (b) an authority or permit has been given to take or possess marine turtles either—
   - (i) under section [53](../../../act/public/1953/31-wildlife-act-1953.md#DLM277890) or section [56](../../../act/public/1953/31-wildlife-act-1953.md#DLM278106) of the [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md#DLM276813); or
   - (ii) under section [14](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md#DLM146544) of the [Trade in Endangered Species Act 1989](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md#DLM145965).
 
 SR 1986/215 r 31A
 
+<details><summary>Amendment history</summary>
+
+- Regulation 45(2)(a): amended, on 1 April 2008, by [regulation 4](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164931) of the Fisheries (Commercial Fishing) Amendment Regulations 2008 (SR 2008/26).
+
+</details>
+
 <a id="DLM77088"></a>
 
-#### 46 Uninjured turtles must be immediately returned to sea
+#### 46 Uninjured turtles must be immediately returned to waters from which taken
 
-Marine turtles caught in nets by commercial fishers that are not injured must immediately be returned to the sea.
+Any marine turtle taken by a commercial fisher that is not injured must immediately be returned to the waters from which it was taken.
 
-SR 1986/215 r 31B
+<details><summary>Amendment history</summary>
+
+- Regulation 46: substituted, on 1 April 2008, by [regulation 5](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164932) of the Fisheries (Commercial Fishing) Amendment Regulations 2008 (SR 2008/26).
+
+</details>
 
 <a id="DLM77089"></a>
 
-#### 47 Injured turtles must be delivered to approved institutions for care
+#### 47 Injured turtles
 
-(1) Marine turtles caught in nets by commercial fishers that are injured, whether as a consequence of being caught or otherwise, must be delivered to the nearest institution approved for the immediate care of marine turtles by the chief executive in consultation with the Director-General of Conservation.
+Injured or drowning marine turtles must be treated in accordance with standards and specifications issued by the chief executive from time to time.
 
-(2) Despite subclause [(1)](#DLM77089), commercial fishers may return injured marine turtles to the sea if authorised to do so by the chief executive after consultation with the Director-General of Conservation.
+<details><summary>Amendment history</summary>
 
-SR 1986/215 r 31C
+- Regulation 47: substituted, on 1 April 2008, by [regulation 5](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164932) of the Fisheries (Commercial Fishing) Amendment Regulations 2008 (SR 2008/26).
+
+</details>
 
 <a id="DLM77090"></a>
 
-#### 48 Dead turtles must be offered to Museum of New Zealand Te Papa Tongarewa
+#### 48 Circulars relating to marine turtles
 
-(1) If marine turtles are caught in nets by commercial fishers and die (whether or not as a consequence of being caught), they must be offered to the Museum of New Zealand Te Papa Tongarewa.
+(1) The chief executive, by notice in the *Gazette*, may issue, amend, or revoke a circular specifying the standards and specifications that commercial fishers must comply with in handling injured or drowning marine turtles that they have accidentally taken.
 
-(2) Despite subclause [(1)](#DLM77090), commercial fishers may return dead marine turtles to the sea if authorised to do so by the chief executive.
+(2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations considered by the chief executive to be representative of the classes of persons or organisations likely to be substantially affected by the circular.
 
-SR 1986/215 r 31D
+<details><summary>Amendment history</summary>
+
+- Regulation 48: substituted, on 1 April 2008, by [regulation 5](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164932) of the Fisheries (Commercial Fishing) Amendment Regulations 2008 (SR 2008/26).
+
+</details>
 
 <a id="DLM77091"></a>
 
 #### 49 Turtle catches must be reported
 
-(1) Commercial fishers who catch marine turtles in nets, whether alive or dead, must record each catch in the vessel's log and report it in writing to the chief executive not later than 48 hours after the vessel arrives in port.
+(1) Commercial fishers who catch marine turtles, whether alive or dead, must record each catch in the vessel's log and report it in writing to the chief executive not later than 48 hours after the vessel arrives in port.
 
 (2) Every report under subclause [(1)](#DLM77091) must include—
 
@@ -1112,6 +1128,12 @@ SR 1986/215 r 31D
 - (b) be made in respect of all or some of the turtles caught by a commercial fisher on a particular day.
 
 SR 1986/215 r 31E
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(1): amended, on 1 April 2008, by [regulation 6(1)](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164936) of the Fisheries (Commercial Fishing) Amendment Regulations 2008 (SR 2008/26).
+
+</details>
 
 ### Eels
 
@@ -1628,12 +1650,21 @@ SR 1986/215 r 52
 
 #### 78 Shellfish dredge design and size
 
-Commercial fishers must not use—
+(1) Commercial fishers who fish for shellfish other than surf clams must not use—
 
 - (a) more than 1 dredge with a bar or bit that is more than 2.5 m long; or
 - (b) more than 2 dredges, either of which has a bar or bit that is more than 1.4 m long.
 
+(2) However, commercial fishers fishing for surf clams may use 1 or more dredges that have a bar or bit of any length.
+
 SR 1986/215 r 53
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78(1): amended, on 1 April 2008, by [regulation 7(1)](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164937) of the Fisheries (Commercial Fishing) Amendment Regulations 2008 (SR 2008/26).
+- Regulation 78(2): added, on 1 April 2008, by [regulation 7(2)](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164937) of the Fisheries (Commercial Fishing) Amendment Regulations 2008 (SR 2008/26).
+
+</details>
 
 ### Rock lobster pots
 
@@ -2392,12 +2423,14 @@ Date of notification in *Gazette*: 20 September 2001.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Commercial Fishing) Regulations 2001. It incorporates all the amendments to the Fisheries (Commercial Fishing) Regulations 2001 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Commercial Fishing) Regulations 2001. It incorporates all the amendments to the Fisheries (Commercial Fishing) Regulations 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Commercial Fishing) Amendment Regulations 2008](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164924) (SR 2008/26)
 
 [Fisheries (Commercial Fishing Amendment Regulations (No 2) 2007](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972162) (SR 2007/252)
