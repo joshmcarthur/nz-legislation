@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 1 April 2008
 
 **Assent:** 18 December 1986
 
@@ -227,7 +227,7 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 
 - (a) Amend Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 to the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) by including the name of the company or body corporate in that Schedule:
 - (b) Amend Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) by including the name of the company or body corporate in that Schedule:
-- (c) Amend Schedule [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) by including the name of the company or body corporate in that Schedule.
+- (c) Amend schedule 36 of the Income Tax Act 2007 by including the name of the company or body corporate in that Schedule.
 
 (3) Any Order in Council made under this section may be expressed to come into force on a date specified in the order and different dates may be specified for the coming into force of different provisions.
 
@@ -237,6 +237,7 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 
 - Section 10A was inserted, as from 10 April 1992, by section [2](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261066) State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Subsection (2)(c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 10A(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -272,9 +273,9 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 - (a) The bonds shall not confer any rights to vote at meetings of shareholders:
 - (b) The bonds shall be transferable in the manner provided by the rules:
 - (c) For the purposes of the Companies Act 1955, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), and the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
-- (d) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)—
+- (d) For the purposes of the Income Tax Act 2007—
   - (i) The bonds shall be deemed to be ordinary shares and the holder of any bonds shall be deemed to be a shareholder:
-  - (ii) Every sum distributed by a company named in Schedule [2](#DLM98602) to this Act in any manner and under any name to a holder of bonds shall be deemed to be a **dividend** for the purposes of subpart [CD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+  - (ii) Every sum distributed by a company named in Schedule [2](#DLM98602) to this Act in any manner and under any name to a holder of bonds shall be deemed to be a **dividend** for the purposes of subpart CD of the Income Tax Act 2007:
   - (iii) No deduction shall be allowed to such a company for any such distribution:
 - (e) Such other terms as are specified in the authorising resolution or as are determined by the shareholding Ministers for the company issuing the bonds.
 
@@ -283,10 +284,12 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 - Subsection (1) was amended, as from 1 April 1987, by section 4(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117) by substituting the words “any other enactment or rule of law” for the words “section 11 of this Act or any other enactment”.
 - Subsection (2)(a) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) 1994 (1994 No 16) by omitting the word “general”.
 - Subsection (2)(c) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) 1994 (1994 No 16) by inserting the words “, the Companies Act 1993,”.
+- Section 12(2)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(d) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
-- Subsection (2)(d)(ii) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section CF 2(1) of the Income Tax Act 1994” for the words “section 4(1) of the Income Tax Act 1976”.
 - Subsection (2)(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in the first place where they appear.
 - Subsection (2)(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart CD of the Income Tax Act 2004” for the words “section CF 2(1) of the Income Tax Act 1994”.
+- Section 12(2)(d)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(d)(ii) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section CF 2(1) of the Income Tax Act 1994” for the words “section 4(1) of the Income Tax Act 1976”.
 - Subsection (2)(e) was amended, as from 1 April 1987, by section 4(2) State-Owned Enterprises Amendment Act 1987 (1987 No 117) by inserting the words “or as are determined by the shareholding Ministers for the company issuing the bonds”.
 
 </details>
@@ -1734,7 +1737,7 @@ Section [33](#DLM98443)
 
 ### 1 General
 
-This is an eprint of the State-Owned Enterprises Act 1986. It incorporates all the amendments to the State-Owned Enterprises Act 1986 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the State-Owned Enterprises Act 1986. It incorporates all the amendments to the State-Owned Enterprises Act 1986 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1742,6 +1745,8 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007330): [clause 3](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981291)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+
+State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): [clause 3](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981291)
 
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md)
