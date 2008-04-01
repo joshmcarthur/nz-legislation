@@ -9,9 +9,9 @@ assent: "1979-07-05"
 
 # Public Service Investment Society Management Act (No 2) 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/9/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/9/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 5 July 1979
 
@@ -71,10 +71,11 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **Statutory manager** or **manager** in relation to any body corporate, means the manager appointed for the time being in respect of that body corporate by or under section [5](#DLM31519) of this Act; and (subject to section [5(1)](#DLM31519) of this Act) includes a deputy statutory manager; and **management** has a corresponding meaning.
 
-(2) For the purposes of section [4](#DLM31517) of this Act a company shall be deemed to be associated with another company if, under section [OD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the 2 companies are deemed to be under the control of substantially the same persons or to consist of substantially the same shareholders.
+(2) For the purposes of section [4](#DLM31517) of this Act a company shall be deemed to be associated with another company if, under section YC 1 of the Income Tax Act 2007, the 2 companies are deemed to be under the control of substantially the same persons or to consist of substantially the same shareholders.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 7 of the Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -468,12 +469,14 @@ Sections 41, 130 to 135, 152 to 162, subsections (2) and (2A) of section 354, an
 
 ### 1 General
 
-This is an eprint of the Public Service Investment Society Management Act (No 2) 1979. It incorporates all the amendments to the Public Service Investment Society Management Act (No 2) 1979 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Public Service Investment Society Management Act (No 2) 1979. It incorporates all the amendments to the Public Service Investment Society Management Act (No 2) 1979 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
