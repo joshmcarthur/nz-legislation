@@ -9,9 +9,15 @@ assent: "2007-10-17"
 
 # Health (Drinking Water) Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/92-health-drinking-water-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/92-health-drinking-water-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/92-health-drinking-water-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/92/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/92-health-drinking-water-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/92-health-drinking-water-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/92-health-drinking-water-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/92/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 17 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Health.
 
@@ -368,7 +374,7 @@ The following Part is inserted above the Part 3 heading:
 >
 > (3) A person who wishes to rely on subsection (1)(a)(ii) as a reason for not taking any step or steps to achieve a result—
 >
-> - (a) must keep a full and complete record of that person's financial position and those of any associated person (as defined in section OB 1 of the Income Tax Act 2004); and
+> - (a) must keep a full and complete record of that person's financial position and those of any associated person (as defined in section YA 1 of the Income Tax Act 2007); and
 > - (b) if a drinking-water assessor or designated officer asks why the person has failed to take that step or steps, must, as soon as practicable and in any event not more than 28 days later,—
 >   - (i) tell the assessor or officer that the step or steps are not affordable in light of the person's financial position; and
 >   - (ii) give a copy of the records referred to in paragraph (a) to the officer or assessor.
@@ -1547,6 +1553,12 @@ The following Part is inserted above the Part 3 heading:
 > - (a) supplied for food preparation use that is regulated under the Food Act 1981; or
 > - (b) that is subject to regulations or specifications made or issued under the Animal Products Act 1999 or the Wine Act 2003.
 
+<details><summary>Amendment history</summary>
+
+- Section 7: amended, on 1 April 2008, by [section 294](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172331) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM970029"></a>
 
 #### 8 Regulations as to housing improvement and overcrowding
@@ -1840,16 +1852,16 @@ Definition of **wholesome** in regulation 2: repeal and substitute:
 
 .
 
-**Legislative history**
+**Notes**
 
-21 June 2006 Introduction (Bill 52-1)
+### 1 General
 
-25 July 2006 First reading and referral to Health Committee
+This is an eprint of the Health (Drinking Water) Amendment Act 2007. It incorporates all the amendments to the Health (Drinking Water) Amendment Act 2007 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-3 August 2007 Reported from Health Committee (Bill 52-2)
+### 2 About this eprint
 
-13 September 2007 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-18 September 2007 Committee of the whole House (Bill 52-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-9 October 2007 Third reading
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 294](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172331)
