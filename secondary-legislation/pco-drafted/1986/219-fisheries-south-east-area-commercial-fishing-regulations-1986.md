@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -921,15 +921,16 @@ No commercial fisher shall use a set net in those waters lying within an area bo
 
 No commercial fisher shall use a trawl net in any of the following areas:
 
-- (a) *Pegasus Bay:* The waters of Pegasus Bay lying inside straight lines drawn from the north bank of the mouth of the Waimakariri River (at 43°23.2′S and 172°42.6′E) to Godley Head lighthouse (at 43°35.4′S and 172°48.5′E) to Beacon Rock (at 43°36.3′S and 172°51.6′E) to Wakaroa Point (at 43°37.5′S and 172°56.0′E) to Otohuao Head (at 43°38.2′S and 172°58.8′E) to Long Lookout Point (at 43°39.1′S and 173°02.9′E)to East Head at Okains Bay (at 43°41.1′S and 173°05.2′E):
+- (a) *Pegasus Bay*: the waters of Pegasus Bay lying inside straight lines drawn from the north bank of the mouth of the Waimakariri River (at 43º23.20′S and 172º42.60′E); then to Godley Head lighthouse (at 43º35.20′S and 172º48.50′E); then to Beacon Rock (at 43º36.11′S and 172º51.71′E); then to Wakaroa Point (at 43º37.32′S and 172º55.93′E); then to Otohuao Head (at 43º37.95′S and 172º58.68′E); then to Long Lookout Point (at 43º39.10′S and 173º02.90′E); then to East Head at Okains Bay (at 43º40.94′S and 173º05.27′E):
 - (b) *\[Revoked\]*
 - (c) *\[Revoked\]*
 - (d) *Wharekauri Island and Pitt Island in the Chatham Islands:* The waters of Petre Bay lying inside a straight line drawn from Somes Point (at 43°50.4′S and 176°53.2′W) to Durham Point (at 44°00.6′S and 176°41.0′W); and the waters of Hanson Bay lying inside a straight line drawn from Okawa Point (sometimes known as Waikeri Point) (at 43°46.3′S and 176°14.2′W) to Manukau Point (at 44°02.1′S and 176°19.6′W), and all those waters lying within 3 nautical miles of the mean high-water mark of the shore of Wharekauri Island and Pitt Island.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(b) and (c) was revoked by regulation 5 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/282).
 - Regulation 4 was amended, as from 1 October 2001, by regulation [4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273) by substituting the words “commercial fisher” for the words “commercial fisherman”.
+- Regulation 4(a): substituted, on 1 April 2008, by [regulation 4](../2008/30-fisheries-south-east-area-commercial-fishing-amendment-regulations-2008.md#DLM1165317) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/30).
+- Regulation 4(b) and (c) was revoked by regulation 5 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/282).
 
 </details>
 
@@ -1941,12 +1942,14 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (South-East Area Commercial Fishing) Regulations 1986 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (South-East Area Commercial Fishing) Regulations 1986 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2008](../2008/30-fisheries-south-east-area-commercial-fishing-amendment-regulations-2008.md#DLM1165310) (SR 2008/30)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972114) (SR 2007/249)
