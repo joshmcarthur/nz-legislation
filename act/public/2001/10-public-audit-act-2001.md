@@ -9,9 +9,15 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 6 April 2001
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury.
 
@@ -612,10 +618,11 @@ When appointing an auditor under section [32](#DLM88919) or section [33](#DLM889
 
 #### 43 Exemption from income tax
 
-For the purposes of sections [CW 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [CW 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the Auditor-General is a public authority.
+For the purposes of sections CW 38 and CW 39 of the Income Tax Act 2007, the Auditor-General is a public authority.
 
 <details><summary>Amendment history</summary>
 
+- Section 43: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 43 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections CW 31 and CW 32 of the Income Tax Act 2004” for the words “section CB 3 of the Income Tax Act 1994”.
 
 </details>
@@ -2284,18 +2291,16 @@ Insert in paragraph (a) of the definition of **independent auditor** in regulati
 
 Omit from regulation 19 the words “public money within the meaning of the Public Finance Act 1977”, and substitute the words “a public entity as defined in section 4 of the Public Audit Act 2001”.
 
-**Legislative history**
+**Notes**
 
-14 March 2000 Introduction (Bill 9-1)
+### 1 General
 
-28 March 2000 First reading and referral to Finance and Expenditure Committee
+This is an eprint of the Public Audit Act 2001. It incorporates all the amendments to the Public Audit Act 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-17 October 2000 Reported from Finance and Expenditure Committee (Bill 9-2)
+### 2 About this eprint
 
-28 February 2001 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-29 March 2001 Committee of the whole House (Bill 9-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-3 April 2001 Third reading
-
-6 April 2001 Royal assent
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
