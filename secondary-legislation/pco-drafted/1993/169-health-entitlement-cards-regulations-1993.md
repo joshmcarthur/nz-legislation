@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -65,10 +65,12 @@ PURSUANT to section 52 of the Health and Disability Services Act 1993, section [
 
 **Eligible**, in relation to a community services card, means eligible within the meaning of regulation [8](#DLM176710)
 
+**family assistance credit** means a credit of tax identified in Part M of the Income Tax Act 2007, excluding any family tax credit
+
 **Family credit income** means the net income of any person (or, in the case of a married or partnered person, the combined income of the person and his or her spouse or partner) that—
 
-- (a) Is calculated in accordance with section [KD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
-- (b) Includes any **subpart KD credit** and any **minimum family tax credit** (as those terms are defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) that was or is to be paid or credited to that person (or the spouse or partner, as the case may be) within the tax year to which the calculation relates:
+- (a) Is calculated in accordance with subpart MB of the Income Tax Act 2007; and
+- (b) Includes any family assistance credit and any family tax credit (as that term is defined in section YA 1 of the Income Tax Act 2007) that was or is to be paid or credited to that person (or the spouse or partner, as the case may be) within the tax year to which the calculation relates:
 
 **family income** means, as the case requires,—
 
@@ -132,24 +134,15 @@ PURSUANT to section 52 of the Health and Disability Services Act 1993, section [
 
 </details>
 
-**Net income** means net income as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and includes—
+**Net income** means net income as defined in section YA 1 of the Income Tax Act 2007; and includes—
 
 - (a) New Zealand superannuation payable under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [New Zealand Superannuation and Retirement Income Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md); and
 - (b) Income which is derived outside New Zealand; and
 - (c) 50% of any amount received by way of a pension under a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); and
-- (d) 50% of a pension or annuity to which section [EX 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies; and
+- (d) 50% of a pension or annuity to which section EX 37(2) and (3) of the Income Tax Act 2007 applies; and
 - (e) 50% of any amount received under an annuity paid on or after 1 April 1990 in respect of a policy of life insurance—
-  - (i) Offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of the term **life insurer** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)); or
-  - (ii) Offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of section [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [OE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-
-<details><summary>Amendment history</summary>
-
-- Net income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in the first place where they appear.
-- Net income: paragraph (d) of this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-- Net income: paragraph (e) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
-- Net income: paragraph (a) of this definition was amended, as from 21 April 2005, by section [9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words “New Zealand Superannuation and Retirement Income Act 2001” for the words “Social Welfare (Transitional Provisions) Act 1990”.
-
-</details>
+  - (i) Offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of the term **life insurer** in section YA 1 of the Income Tax Act 2007); or
+  - (ii) Offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007:
 
 **Ordinarily resident in New Zealand**, in relation to any person, includes a person whom the Director-General is satisfied is in the process of claiming refugee status in New Zealand; but does not include any other person—
 
@@ -158,15 +151,6 @@ PURSUANT to section 52 of the Health and Disability Services Act 1993, section [
   - (i) A visitor's permit; or
   - (ii) A temporary work permit; or
   - (iii) A permit to be in New Zealand for the purposes of study at a New Zealand school or university or other educational establishment:
-
-**Part KD credit** has the meaning given to subpart KD credit in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Part KD credit: this definition was inserted by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) with application as from 1 October 1999.
-- Part KD credit: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
 
 **partner** means, in the phrase “spouse or partner” and in related contexts, a civil union partner.
 
@@ -262,13 +246,7 @@ PURSUANT to section 52 of the Health and Disability Services Act 1993, section [
 
 </details>
 
-**tax year** has the meaning given to it by section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-<details><summary>Amendment history</summary>
-
-- tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
+**tax year** has the meaning given to it by section YA 1 of the Income Tax Act 2007.
 
 **Tertiary institution** means a tertiary provider within the meaning of regulation 2(1) of the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277)
 
@@ -284,13 +262,30 @@ PURSUANT to section 52 of the Health and Disability Services Act 1993, section [
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **family assistance credit**: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Family credit income: this definition was amended by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) by substituting the words “Part KD credit” and “family tax credit” for the words “family credit” and “guaranteed minimum family income”, with application as from 1 October 1999.
 - Family credit income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse” in both places it appears.
 - Family credit income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partnered” after the word “married”.
+- Regulation 2(1) **family credit income** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Family credit income: paragraphs (a) and (b) of this definition were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Section 2(1) **family credit income** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 302](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 2(1) **family credit income** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **family credit income** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 302](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Family credit income: paragraph (b) of this definition this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart KD credit” for the words “Part KD credit”.
 - Family credit income: paragraph (b) of this definition this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Regulation 2(1) **net income**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Net income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in the first place where they appear.
+- Net income: paragraph (a) of this definition was amended, as from 21 April 2005, by section [9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words “New Zealand Superannuation and Retirement Income Act 2001” for the words “Social Welfare (Transitional Provisions) Act 1990”.
+- Regulation 2(1) **net income** paragraph (d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Net income: paragraph (d) of this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Net income: paragraph (e) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
+- Regulation 2(1) **net income** paragraph (e)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **net income** paragraph (e)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **Part KD credit**: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Part KD credit: this definition was inserted by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) with application as from 1 October 1999.
+- Part KD credit: this definition was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Regulation 2(1) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subclause (1) was substituted, as from 1 February 1999, by regulation [2](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271471) Health Entitlement Regulations 1998 (SR 1998/459).
 - Assessable Income: this definition in the original subclause (1) was substituted, as from 1 July 1996, by regulation 2(1) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Family credit income: this definition in the original subclause (1) was inserted, as from 1 July 1996, by regulation 2(2) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Family support income: this definition in the original subclause (1) was inserted, as from 1 February 1994, by regulation 2(4) Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
@@ -311,7 +306,6 @@ PURSUANT to section 52 of the Health and Disability Services Act 1993, section [
 - Service agreement: this definition in the original subclause (1) was inserted, as from 1 July 1998, by section 5(5) Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Specified period: this definition in the original subclause (1) was inserted, as from 1 February 1994, by regulation 2(4) Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
 - Specified period: this definition in the original subclause (1) was revoked, as from 1 July 1996, by regulation 2(1) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Subclause (1) was substituted, as from 1 February 1999, by regulation [2](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271471) Health Entitlement Regulations 1998 (SR 1998/459).
 
 </details>
 
@@ -480,11 +474,11 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - (b) A child in respect of whom an orphan's benefit, an unsupported child's benefit, or a child disability allowance is payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (c) A person whose family credit income is of or less than the appropriate amount specified in subclause [(6)](#DLM176710), and who has one or more dependent children, and who—
   - (i) Is ordinarily resident in New Zealand; or
-  - (ii) Is eligible to receive a subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) credit in accordance with subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+  - (ii) Is eligible to receive a family assistance credit in accordance with subparts MA to MF and MZ of the Income Tax Act 2007:
 - (d) A person whose family income is of or less than the appropriate amount specified in subclause [(5)](#DLM176710), and who—
   - (i) Does not have any dependent children; and
   - (ii) Is ordinarily resident in New Zealand; and
-  - (iii) Is of or over the age of 16, but is not a dependent child or a person whose age would entitle another person to receive (if otherwise entitled) a subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) credit in respect of him or her; and
+  - (iii) Is of or over the age of 16, but is not a dependent child or a person whose age would entitle another person to receive (if otherwise entitled) a family assistance credit in respect of him or her; and
   - (iv) Is not a superannuitant; and
   - (v) does not receive a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); and
   - (vi) is not the spouse or partner of a person who has made an election under section [12(2)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113994) of the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or section [74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md):
@@ -498,24 +492,24 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (3) The spouse or partner of a person who is eligible for a community services card and who is ordinarily resident in New Zealand is also eligible for a community services card, unless either spouse or partner is receiving residential care disability services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
 
-(4) For the purposes of this regulation, a person is entitled to receive a subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) credit if the person—
+(4) For the purposes of this regulation, a person is entitled to receive a family assistance credit if the person—
 
-- (a) Receives fortnightly interim instalments of a subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) credit under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for a period commencing on or about the date the person applies for a community services card; or
-- (b) Received, in respect of the preceding tax year, under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), a subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) credit (for a period commencing on or after 1 July 1996).
+- (a) Receives fortnightly interim instalments of a family assistance credit under subparts MA to MF and MZ of the Income Tax Act 2007 for a period commencing on or about the date the person applies for a community services card; or
+- (b) Received, in respect of the preceding tax year, under subparts MA to MF and MZ of the Income Tax Act 2007, a family assistance credit (for a period commencing on or after 1 July 1996).
 
 (5) For the purposes of this regulation, the appropriate amount of family income is—
 
-- (a) For a single person living in shared accommodation, $21,676 per annum:
-- (b) For a single person living alone, $22,981 per annum:
-- (c) For a married or partnered person, $34,328 per annum.
+- (a) For a single person living in shared accommodation, $22,366 per annum:
+- (b) For a single person living alone, $23,712 per annum:
+- (c) For a married or partnered person, $35,420 per annum.
 
 (6) For the purposes of this regulation, the appropriate amount of family credit income is—
 
-- (a) For a 2-person family, $41,196 per annum:
-- (b) For a 3-person family, $49,364 per annum:
-- (c) For a 4-person family, $56,096 per annum:
-- (d) For a 5-person family, $62,684 per annum:
-- (e) For a family with 6 or more persons, $70,073 per annum for the first 6 people, plus a further $6,482 per annum for each additional person.
+- (a) For a 2-person family, $42,507 per annum:
+- (b) For a 3-person family, $50,934 per annum:
+- (c) For a 4-person family, $57,880 per annum:
+- (d) For a 5-person family, $64,678 per annum:
+- (e) For a family with 6 or more persons, $72,302 for the first 6 people, plus a further $6,689 per annum for each additional person.
 
 (7) For the purposes of subclause [(6)](#DLM176710) of this regulation, **family** means a group of persons who live together in the same household, being a group that comprises not less than 1 adult or more than 2 adults who care for one or more dependent children who are part of the group, and the dependent children who are part of the group.
 
@@ -533,7 +527,9 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (1) was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or partner” after “spouse”.
 - Subclause (1)(a) was amended, as from 15 April 2005, by section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by omitting “a transitional retirement benefit granted under section 7A of the Social Welfare (Transitional Provisions) Act 1990, or”.
 - Subclause (1)(a)(vii) was inserted, as from 1 April 2000, by regulation [3(1)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43).
+- Regulation 8(1)(c)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (1)(c)(ii) was amended by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) by substituting “Part KD credit” for “family tax credit” with application as from 1 October 1999.
+- Regulation 8(1)(d)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (1)(d)(iii) was amended by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) by substituting “Part KD credit” for “family credit” with application as from 1 October 1999.
 - Subclause (1)(d)(v) and (1)(d)(vi) was substituted, as from 15 April 2003, by section [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) War Pensions Amendment Act 2003 (2003 No 18).
 - Subclause (1)(d)(vi) was amended, as from 21 April 2005, by section [9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting “New Zealand Superannuation and Retirement Income Act 2001” for “New Zealand Superannuation Act 2001”.
@@ -545,12 +541,16 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (3) was amended, as from 1 January 2001, by section [111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting “funded under the New Zealand Public Health and Disability Act 2000” for “purchased by or with the assistance of a purchaser”
 - Subclause (3) was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or partner” after “spouse” in both places it appears.
 - Subclause (4) was substituted, as from 1 July 1996, by regulation 3(3) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
+- Regulation 8(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (4) was amended by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) by substituting “Part KD credit” for “family credit”, in both places where they occur, with application as from 1 October 1999.
+- Regulation 8(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 8(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (4)(b) was amended by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) by substituting “Part KD credit” for “family support credit of tax”, with application as from 1 October 1999.
 - Subclause (4)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year”.
 - Subclause (5) was substituted, as from 1 July 1996, by regulation 3(3) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Subclause (5) was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “a single” for “an unmarried” in both places they appear.
 - Subclause (5) was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or partnered” after “married”.
+- Regulation 8(5)(a): amended, on 1 April 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (5)(a) was amended, as from 1 July 1997, by regulation 4(1)(a) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$17,769” for “$17,134”.
 - Subclause (5)(a) was amended, as from 1 April 2000, by regulation [3(2)(a)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$18,586” for “$17,769”.
 - Subclause (5)(a) was amended, as from 1 April 2002, by regulation 5(1)(a) Health Entitlement Cards Amendment Regulations 2002 (SR 2002/57) by substituting “$18,924” for “$18,586”.
@@ -559,6 +559,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (5)(a) was amended, as from 1 April 2005, by regulation 3(1) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$20.275” for “$19,741”.
 - Subclause (5)(a) was amended, as from 1 April 2006, by regulation 3(1) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$20,916” for “$20,275”.
 - Subclause (5)(a) was amended, as from 1 April 2007, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$21,676” for “$20,916”.
+- Regulation 8(5)(b): amended, on 1 April 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (5)(b) was amended, as from 1 July 1997, by regulation 4(1)(b) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$18,846” for “$18,173”.
 - Subclause (5)(b) was amended, as from 1 April 2000, by regulation [3(2)(b)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$19,689” for “$18,846”.
 - Subclause (5)(b) was amended, as from 1 April 2002, by regulation 5(1)(b) Health Entitlement Cards Amendment Regulations 2002 (SR 2002/57) by substituting “$20,047” for “$19,689”.
@@ -567,6 +568,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (5)(b) was amended, as from 1 April 2005, by regulation 3(2) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$21.478” for “$20,913”.
 - Subclause (5)(b) was amended, as from 1 April 2006, by regulation 3(2) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$22,157” for “$21.478”.
 - Subclause (5)(b) was amended, as from 1 April 2007, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$22,981” for “$22,157”.
+- Regulation 8(5)(c): amended, on 1 April 2008, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (5)(c) was amended, as from 1 February 1994, by regulation 6(4) Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265) by substituting “$26,000” for “$23,000”.
 - Subclause (5)(c) was amended, as from 1 July 1997, by regulation 4(1)(c) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$28,000” for “$27,000”.
 - Subclause (5)(c) was amended, as from 1 April 2000, by regulation [3(2)(c)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$29,398” for “$28,000”.
@@ -578,6 +580,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (5)(c) was amended, as from 1 April 2007, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$34,328” for “$33,083”.
 - Subclause (6) was substituted, as from 1 February 1994, as from 1 February 1994, by regulation 6(5) Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
 - Subclause (6) was substituted, as from 1 July 1996, by regulation 3(3) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
+- Regulation 8(6)(a): amended, on 1 April 2008, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(a) was amended, as from 1 July 1997, by regulation 4(2)(a) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$28,000” for “$27,000”.
 - Subclause (6)(a) was amended, as from 1 April 2000, by regulation [3(3)(a)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$29,938” for “$28,000”.
 - Subclause (6)(a) was amended, as from 15 March 2002, by regulation 4 Health Entitlement Cards Amendment Regulations 2002 (SR 2002/57) by substituting “$29,398” for “$29,938”.
@@ -587,6 +590,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (6)(a) was amended, as from 1 April 2005, by regulation 3(4) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$33,369” for “$31,225”.
 - Subclause (6)(a) was amended, as from 1 April 2006, by regulation 3(4) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$39,633” for “$33,369”.
 - Subclause (6)(a) was amended, as from 1 April 2007, by regulation [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$41,196” for “$39,633”.
+- Regulation 8(6)(b): amended, on 1 April 2008, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(b) was amended, as from 1 July 1997, by regulation 4(2)(b) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$32,846” for “$31,673”.
 - Subclause (6)(b) was amended, as from 1 April 2000, by regulation [3(3)(b)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$34,243” for “$32,846”.
 - Subclause (6)(b) was amended, as from 1 April 2002, by regulation 5(2)(b) Health Entitlement Cards Amendment Regulations 2002 (SR 2002/57) by substituting “$34,243” for “$34,866”.
@@ -595,6 +599,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (6)(b) was amended, as from 1 April 2005, by regulation 3(5) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$39,434” for “$36,371”.
 - Subclause (6)(b) was amended, as from 1 April 2006, by regulation 3(5) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$47,085” for “$39,434”.
 - Subclause (6)(b) was amended, as from 1 April 2007, by regulation [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$49,364” for “$47,085”.
+- Regulation 8(6)(c): amended, on 1 April 2008, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(c) was amended, as from 1 July 1997, by regulation 4(2)(c) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$37,692” for “$36,346”.
 - Subclause (6)(c) was amended, as from 1 April 2000, by regulation [3(3)(c)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$39,089” for “$37,692”.
 - Subclause (6)(c) was amended, as from 1 April 2002, by regulation 5(2)(c) Health Entitlement Cards Amendment Regulations 2002 (SR 2002/57) by substituting “$39,800” for “$39,089”.
@@ -603,6 +608,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (6)(c) was amended, as from 1 April 2005, by regulation 3(6) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$45,498” for “$41,517”.
 - Subclause (6)(c) was amended, as from 1 April 2006, by regulation 3(6) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$53,138” for “$45,498”.
 - Subclause (6)(c) was amended, as from 1 April 2007, by regulation [4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$56,096” for “$53,138”.
+- Regulation 8(6)(d): amended, on 1 April 2008, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(d) was amended, as from 1 July 1997, by regulation 4(2)(d) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$42,538” for “$41,019”.
 - Subclause (6)(d) was amended, as from 1 April 2000, by regulation [3(3)(d)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$43,935” for “$42,538”.
 - Subclause (6)(d) was amended, as from 1 April 2002, by regulation 5(2)(d) Health Entitlement Cards Amendment Regulations 2002 (SR 2002/57) by substituting “$44,735” for “$43,935”.
@@ -611,6 +617,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (6)(d) was amended, as from 1 April 2005, by regulation 3(7) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$51,565” for “$46,665”.
 - Subclause (6)(d) was amended, as from 1 April 2006, by regulation 3(7) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$59,050” for “$51,565”.
 - Subclause (6)(d) was amended, as from 1 April 2007, by regulation [4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$62,684” for “$59,050”.
+- Regulation 8(6)(e): amended, on 1 April 2008, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(e) was amended, as from 1 July 1997, by regulation 4(2)(e) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$47,385” for “$45,692”.
 - Subclause (6)(e) was substituted, as from 1 February 1999, by regulation [6(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Subclause (6)(e) was amended, as from 1 April 2000, by regulation [3(3)(e)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$48,782” for “$47,385”.
@@ -1188,7 +1195,7 @@ Date of notification in *Gazette*: 17 June 1993.
 
 ### 1 General
 
-This is an eprint of the Health Entitlement Cards Regulations 1993. It incorporates all the amendments to the Health Entitlement Cards Regulations 1993 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health Entitlement Cards Regulations 1993. It incorporates all the amendments to the Health Entitlement Cards Regulations 1993 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1196,4 +1203,8 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Health Entitlement Cards Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) (SR 2008/49)
+
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 302](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
