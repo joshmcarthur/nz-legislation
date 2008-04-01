@@ -10,9 +10,9 @@ gazetted: "1991-04-11"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -539,7 +539,7 @@ In these regulations, unless the context otherwise requires,—
 | Marlin \_\_\_\_ | 1 |
 | Porbeagle shark \_\_\_\_ | 1 |
 | Quinnat salmon \_\_\_\_ | 2 |
-| Red cod \_\_\_\_ | — |
+| Red cod \_\_\_\_ | 10 |
 | Red gurnard \_\_\_\_ | — |
 | Red moki \_\_\_\_ | 15 |
 | Rig \_\_\_\_ | 5 |
@@ -598,6 +598,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 4 was substituted by regulation 3 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
 - Regulation 4 was amended, as from 1 October 1994, by regulation 3 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173) by substituting “take” for “taken”, and by inserting subcls (6).
 - Regulation 4 was substituted, as from 15 July 1999, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
+- Regulation 4(1) table Red cod: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/31-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2008 (SR 2008/31).
 - Subclause (1) was amended, as from 1 April 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/47) by omitting the item relating to “white pointer”.
 - Subclause (3A) was inserted, as from 30 June 2005, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 - Subclause (3A) was amended, as from 1 July 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/195-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/195) by inserting “or any sea perch (Jock Stewart)” after “any hapuku/bass”.
@@ -903,12 +904,14 @@ Date of notification in *Gazette*: 11 April 1991.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/31-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2008/31)
 
 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2007 (SR 2007/246)
