@@ -10,9 +10,9 @@ gazetted: "1983-07-07"
 
 # Securities Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/121/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/121/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 1 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -74,18 +74,11 @@ PURSUANT to section [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 **Associated persons** or **persons associated with each other** are—
 
-- (a) Persons who are relatives within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (a) Persons who are relatives within the meaning of the Income Tax Act 2007; or
 - (b) Persons who are partners to whom the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) applies; or
 - (c) Bodies corporate that consist substantially of the same members or shareholders or that are under the control of the same persons; or
 - (d) A body corporate and a person who has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25% or more of the voting securities of the body corporate; or
 - (e) A body corporate and a person who is a director of the body corporate:
-
-<details><summary>Amendment history</summary>
-
-- Associated persons: this definition was inserted, as from 1 October 1997, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
-- Associated persons: paragraph (a) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
 
 **Borrowing group**, in relation to an offer of debt securities, means the issuer of the securities and all guaranteeing subsidiaries at the specified date
 
@@ -632,6 +625,9 @@ and **related body corporate** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **associated persons** or **persons associated with each other** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Associated persons: this definition was inserted, as from 1 October 1997, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
+- Associated persons: paragraph (a) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subclause (6) was inserted, as from 1 October 1997, by regulation [2(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
 
 </details>
@@ -5414,12 +5410,14 @@ Date of notification in *Gazette*: 20 September 2007.
 
 ### 1 General
 
-This is an eprint of the Securities Regulations 1983. It incorporates all the amendments to the Securities Regulations 1983 as at 21 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Regulations 1983. It incorporates all the amendments to the Securities Regulations 1983 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Securities Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) (SR 2007/274)
