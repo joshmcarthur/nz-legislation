@@ -9,9 +9,21 @@ assent: "1998-12-18"
 
 # Farmers' Mutual Group Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1998/4-farmers-mutual-group-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1998/4-farmers-mutual-group-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1998/4-farmers-mutual-group-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/private/1998/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1998/4-farmers-mutual-group-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1998/4-farmers-mutual-group-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1998/4-farmers-mutual-group-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/private/1998/4/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 18 December 1998
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Farmers' Mutual Group Act 1998: repealed, on 1 April 2008, by [section 44](../2007/1-farmers-mutual-group-act-2007.md#DLM123920) of the Farmers' Mutual Group Act 2007 (2007 No 1 (P)).
+
+</details>
 
 An Act to provide for—
 
@@ -595,3 +607,17 @@ Every director of the company who fails to comply with clause [4](#DLM119341) co
 #### 17
 
 Despite The [Summary Proceedings Act 1957](../../public/1957/87-summary-proceedings-act-1957.md#DLM310742), an information for an offence against clause [16](#DLM119358) may be laid at any time within 3 years after the date of the offence.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Farmers' Mutual Group Act 1998. It incorporates all the amendments to the Farmers' Mutual Group Act 1998 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Farmers' Mutual Group Act 2007 (2007 No 1 (P)): [section 44](../2007/1-farmers-mutual-group-act-2007.md#DLM123920)
