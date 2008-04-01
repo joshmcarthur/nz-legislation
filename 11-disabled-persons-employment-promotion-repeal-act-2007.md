@@ -9,13 +9,19 @@ assent: "2007-03-27"
 
 # Disabled Persons Employment Promotion Repeal Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/11/en/2007-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/11/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 27 March 2007
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Department of Labour.
 
 <a id="DLM405997"></a>
 
@@ -93,7 +99,13 @@ Despite the repeal of the Act, an exemption granted to an organisation listed in
 
 #### 9 Exemption from income tax
 
-Despite the repeal of the Act, any nominal amounts derived by a disabled person from therapeutic activities undertaken in a sheltered workshop must continue to be treated as exempt income for the purpose of section CB 6(a)(i) of the Income Tax Act 1994 and [section CW 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+Despite the repeal of the Act, any nominal amounts derived by a disabled person from therapeutic activities undertaken in a sheltered workshop must continue to be treated as exempt income for the purpose of section CB 6(a)(i) of the Income Tax Act 1994 and [section CW 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 and [section CW 33(1)(d)](97-income-tax-act-2007.md#DLM1513240) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 1 April 2008, by [section ZA 2(1)](97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 <a id="DLM406417"></a>
 
@@ -109,10 +121,16 @@ Despite the repeal of the Act, any nominal amounts derived by a disabled person 
 
 [Section 10(1)(a)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988 (1988 No 4) is consequentially repealed.
 
-**Legislative history**
+**Notes**
 
-20 March 2007 Divided from Disabled Persons Employment Promotion (Repeal and Related Matters) Bill (Bill 138-1) as Bill 138-2A
+### 1 General
 
-21 March 2007 Third reading
+This is an eprint of the Disabled Persons Employment Promotion Repeal Act 2007. It incorporates all the amendments to the Disabled Persons Employment Promotion Repeal Act 2007 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-This Act is administered by the Department of Labour.
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
