@@ -9,9 +9,9 @@ assent: "1997-12-10"
 
 # Maori Reserved Land Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 1 April 2008
 
 **Assent:** 10 December 1997
 
@@ -389,11 +389,12 @@ If the annual rent of the lease is, at the commencement of this Act, no longer d
 
 (1) Compensation payable to a lessor or lessee under this Act must be paid by the Crown as soon as the amount of the compensation is determined in accordance with this Act.
 
-(2) Payments of compensation made under the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) are deemed, for the purposes of this section and section [30](#DLM419016) of this Act and section [CW 28(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), to be payments of compensation made under this Act.
+(2) Payments of compensation made under the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) are deemed, for the purposes of this section and section [30](#DLM419016) of this Act and section CW 34(1)(g) of the Income Tax Act 2007, to be payments of compensation made under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was inserted, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1).
+- Section 22(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section CW 28(1)(g) of the Income Tax Act 2004” for the words “section CB 5(1)(p) of the Income Tax Act 1994 (as added by section 31 of this Act)”.
 
 </details>
@@ -3533,13 +3534,15 @@ The present Government recognises that Maori for a number of years have not been
 
 ### 1 General
 
-This is an eprint of the Maori Reserved Land Amendment Act 1997. It incorporates all the amendments to the Maori Reserved Land Amendment Act 1997 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Maori Reserved Land Amendment Act 1997. It incorporates all the amendments to the Maori Reserved Land Amendment Act 1997 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
