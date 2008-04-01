@@ -9,9 +9,15 @@ assent: "2006-09-25"
 
 # Te Arawa Lakes Settlement Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2008
 
 **Assent:** 25 September 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Justice.
 
@@ -1618,7 +1624,13 @@ wholly or in part, immediately before the commencement of this Act, by the Arawa
 
 **Inland Revenue Acts** has the same meaning as in section [3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-**market value interest** and **voting interest** have the same meanings as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+**market value interest** and **voting interest** have the same meanings as in section YA 1 of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 84(2) **market value interest** and **voting interest**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
 
 ### Reporting requirements
 
@@ -2034,16 +2046,16 @@ s [71](#DLM381995)
 
 †The long form of the dual names for this lake is acknowledged as the **official** place name, but the short form of this place name is accepted as remaining in common usage and can be used in publications and databases.
 
-**Legislative history**
+**Notes**
 
-6 April 2006 Introduction (Bill 25-1)
+### 1 General
 
-4 May 2006 First reading and referral to Maori Affairs Committee
+This is an eprint of the Te Arawa Lakes Settlement Act 2006. It incorporates all the amendments to the Te Arawa Lakes Settlement Act 2006 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-4 August 2006 Reported from Maori Affairs Committee
+### 2 About this eprint
 
-30 August 2006 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-7, 12 September 2006 Committee of the whole House (Bill 25-2)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-14 September 2006 Third reading
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
