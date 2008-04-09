@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 9 April 2008
 
 **Assent:** 19 September 2001
 
@@ -6679,7 +6679,7 @@ The provisions set out in Schedule [5](#DLM106143) apply in relation to the Corp
 
 <a id="DLM103402"></a>
 
-#### 281 Disclosure of information by Corporation for benefit purposes
+#### 281 Disclosure of information by Corporation for benefit and benefit debt recovery purposes
 
 (1) In this section, unless the context otherwise requires, **benefit** has the same meaning as in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and includes—
 
@@ -6687,10 +6687,11 @@ The provisions set out in Schedule [5](#DLM106143) apply in relation to the Corp
 - (b) any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section [124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 - (c) an allowance established by regulations made under section [303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
-(2) The purpose of this section is to facilitate the disclosure of information by the Corporation to the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for the purpose of verifying—
+(2) The purpose of this section is to facilitate the disclosure of information by the Corporation to the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for all or any of the following purposes:
 
-- (a) the entitlement or eligibility of any person to or for any benefit; or
-- (b) the amount of any benefit to which any person is or was entitled or to which any person is or was eligible.
+- (a) to verify the entitlement or eligibility of any person to or for any benefit:
+- (b) to verify the amount of any benefit to which a person is or was entitled or for which a person is or was eligible:
+- (c) to enable the recovery of any debt due to the Crown in respect of any benefit.
 
 (3) For the purpose of this section, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may from time to time, in accordance with arrangements made from time to time between that chief executive and the Corporation, request the Corporation to supply, in respect of persons who are receiving compensation based on weekly earnings,—
 
@@ -6705,7 +6706,9 @@ The provisions set out in Schedule [5](#DLM106143) apply in relation to the Corp
 
 <details><summary>Amendment history</summary>
 
+- Section 281 heading: amended, on 9 April 2008, by [section 5(1)](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210502) of the Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008 (2008 No 26).
 - Subsection (1)(c) was inserted, as from 1 July 2005, by section [46](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347235) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 281(2): substituted, on 9 April 2008, by [section 5(2)](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210502) of the Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008 (2008 No 26).
 
 </details>
 
@@ -12622,13 +12625,15 @@ s [339](#DLM104119)
 
 ### 1 General
 
-This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210503) (2008 No 26)
 
 Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402): [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908)
 
