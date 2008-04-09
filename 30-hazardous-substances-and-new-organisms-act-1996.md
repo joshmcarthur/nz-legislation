@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 9 April 2008
 
 **Assent:** 10 June 1996
 
@@ -137,19 +137,21 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
-**develop**, in relation to organisms,—
+**department** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
-- (a) means—
-  - (i) genetic modification of an organism:
-  - (ii) regeneration of a new organism from biological material of the organism that cannot, without human intervention, be used to reproduce the organism:
-  - (iii) fermentation of a micro-organism that is a new organism; but
-- (b) does not include field testing
+**develop**,—
 
-<details><summary>Amendment history</summary>
-
-- develop: this definition was substituted, as from 30 October 2003, by section [4(3)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-
-</details>
+- (a) in relation to organisms other than incidentally imported new organisms,—
+  - (i) means—
+    - (A) genetic modification of an organism:
+    - (B) regeneration of a new organism from biological material of the organism that cannot, without human intervention, be used to reproduce the organism:
+    - (C) fermentation of a micro-organism that is a new organism; but
+  - (ii) does not include field testing; and
+- (b) in relation to incidentally imported new organisms,—
+  - (i) means—
+    - (A) the activities referred to in paragraph (a)(i); and
+    - (B) the deliberate isolation, aggregation, multiplication, or other use of the organism; but
+  - (ii) does not include field testing
 
 **Disposal** means,—
 
@@ -304,6 +306,12 @@ and **explosion** has a corresponding meaning
 **Import**, in relation to new organisms, has the same meaning as in section [2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
 
 **Importation**, in relation to hazardous substances, has the same meaning as in section 47 of the Customs Act 1966; and **to import**, in relation to those substances, has a corresponding meaning
+
+**incidentally imported new organism** means a new organism that is imported in or on goods, but is not—
+
+- (a) an essential or constituent part of those goods:
+- (b) imported in or on the goods with the intention of concealing the presence of the new organism:
+- (c) a genetically modified organism
 
 **Inseparable organism** means any organism which is unable to be separated from any other organism
 
@@ -605,6 +613,15 @@ and **explosion** has a corresponding meaning
 
 (2) For the purposes of paragraph (a) of the definition of the term **substance** in section [2(1)](#DLM381228) of this Act, the definition of any mixture of elements or mixture of compounds may include a range of percentages of the elements or compounds making up the substance.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **department**: inserted, on 9 April 2008, by [section 4(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2(1) **develop**: substituted, on 9 April 2008, by [section 4(1)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- develop: this definition was substituted, as from 30 October 2003, by section [4(3)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2(1) **incidentally imported new organism**: inserted, on 9 April 2008, by [section 4(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+
+</details>
+
 <a id="DLM382982"></a>
 
 #### 2A Meaning of term **new organism**
@@ -634,7 +651,8 @@ and **explosion** has a corresponding meaning
 (2A) A new organism does not cease to be a new organism because—
 
 - (a) it is subject to a conditional release approval; or
-- (b) it is a qualifying organism approved for release with controls.
+- (b) it is a qualifying organism approved for release with controls; or
+- (c) it is an incidentally imported new organism.
 
 (3) Despite the provisions of this section, an organism present in New Zealand before 29 July 1998 in contravention of the Animals Act 1967 or the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md) is a new organism.
 
@@ -646,6 +664,8 @@ and **explosion** has a corresponding meaning
 - Subsection (1)(ca) and (cb) was inserted, as from 30 October 2003, by section [5(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214994) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsection (2) was substituted, as from 30 October 2003, by section [5(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214994) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsection (2A) was inserted, as from 30 October 2003, by section [5(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214994) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2A(2A)(b): amended, on 9 April 2008, by [section 5(1)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229915) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2A(2A)(c): added, on 9 April 2008, by [section 5(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229915) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 
 </details>
 
@@ -1186,7 +1206,7 @@ The Authority must, at intervals of not more than 3 years, review the terms of r
 
 <a id="DLM383162"></a>
 
-#### 25 Prohibition of import, manufacture, development, field testing, or release
+#### 25 Restriction of import, manufacture, development, field testing, or release
 
 (1) No—
 
@@ -1195,13 +1215,20 @@ The Authority must, at intervals of not more than 3 years, review the terms of r
 
 otherwise than in accordance with an approval issued under this Act or in accordance with Parts [11 to 16](#DLM385162) of this Act.
 
+(1A) Subsection (1)(b) does not apply to—
+
+- (a) the importation of an incidentally imported new organism, if it is imported in or on goods lawfully imported under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
+- (b) the movement or use of those goods, together with any new organisms incidentally imported while they remain in or on those goods, after their importation.
+
+(1B) The department responsible for administering the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) or its agents, and any other departments recognised by the responsible Minister under [section 101(2)](../1993/95-biosecurity-act-1993.md#DLM316050) of that Act or their agents may, despite subsection (1)(b), isolate, aggregate, multiply, or use an incidentally imported new organism for the purpose of identifying, managing, or eradicating that organism.
+
 (2) No approval shall be issued to import, develop, field test, or release any new organism specified in Schedule [2](#DLM386556).
 
 (3) If an organism has a conditional release approval, no further approvals are required for the conditional release of the organism on the same conditions.
 
 (4) If an organism has an approval for importation into containment, no further approvals are required for the importation into containment of the organism.
 
-(5) The prohibition on the importation of a new organism does not apply to biological material of the organism that cannot, without human intervention, be used to reproduce the organism.
+(5) The restriction on the importation of a new organism does not apply to biological material of the organism that cannot, without human intervention, be used to reproduce the organism.
 
 (6) No person may do any of the things specified in subsection [(1)(a)](#DLM383162) or [(b)](#DLM383162) in relation to any hazardous substance or new organism that is the subject of an innovative agricultural compound application or an innovative medicine application unless the person has applied for and been granted an approval to do that thing.
 
@@ -1215,9 +1242,13 @@ otherwise than in accordance with an approval issued under this Act or in accord
 
 <details><summary>Amendment history</summary>
 
+- Section 25 heading: amended, on 9 April 2008, by [section 6(1)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229916) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 25(1A): inserted, on 9 April 2008, by [section 6(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229916) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 25(1B): inserted, on 9 April 2008, by [section 6(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229916) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Subsection (2) was amended, as from 30 October 2003, by section [12(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215407) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by substituting the expression “Schedule 2” for the words “the Second Schedule to this Act”.
 - Subsection (3) was substituted, as from 30 October 2003, by section [12(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215407) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsections (4) to (8) were inserted, as from 30 October 2003, by section [12(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215407) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(5): amended, on 9 April 2008, by [section 6(3)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229916) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 
 </details>
 
@@ -9192,12 +9223,14 @@ Section [150(2)](#DLM385161)
 
 ### 1 General
 
-This is an eprint of the Hazardous Substances and New Organisms Act 1996. It incorporates all the amendments to the Hazardous Substances and New Organisms Act 1996 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Hazardous Substances and New Organisms Act 1996. It incorporates all the amendments to the Hazardous Substances and New Organisms Act 1996 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Hazardous Substances and New Organisms Amendment Act 2008](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229902) (2008 No 22)
 
 [Hazardous Substances and New Organisms Amendment Act 2007](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968308) (2007 No 61)
