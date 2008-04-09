@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 9 April 2008
 
 **Assent:** 3 June 2004
 
@@ -3670,27 +3670,153 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 
 1954 No 51 ss 4D, 6(7), 36I(3), 36ZA; [1985 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) s [124(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
-### Disclosure of information
+### Disclosure of prisoner information
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+</details>
 
 <a id="DLM296572"></a>
 
-#### 180 Prisoner information may be disclosed for social security purposes
+#### 180 Purpose of section 180A
 
-(1) The purpose of this section is to facilitate the disclosure of information by the chief executive to the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **requesting department**), to enable the chief executive of the requesting department to exercise, in respect of any prisoner, the power conferred by section [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act (which provides for the withdrawal of a benefit during detention in a prison).
+(1) The purpose of [section 180A](#DLM1275302) is to facilitate the disclosure of information, by the chief executive to the requesting department, for the purposes of the operation of all or any of the following provisions:
 
-(2) For the purpose of this section, the chief executive of the requesting department may, from time to time, in accordance with arrangements made from time to time between the chief executive and the chief executive of the requesting department, request the chief executive to supply the information specified in subsection [(4)](#DLM296572) in respect of prisoners who are received in any prison during the period that is specified in the request.
+- (a) [section 76(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (under which a benefit is, in general, not payable in respect of any period during which a beneficiary is imprisoned or detained in, or is an escaper from, a prison, pursuant to a sentence of imprisonment):
+- (b) [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (which provide for the recovery of debts due to the Crown within the meaning of [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act):
+- (c) [section 307B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (which provides for the recovery of debts in respect of the payment to a person of allowances, student loans, or other money to which he or she was not, or is no longer, entitled):
+- (d) [regulation 28](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) of the Student Allowances Regulations 1998 (under which a student imprisoned or detained in a prison, pursuant to a sentence of imprisonment is not entitled to receive any payment under those regulations in respect of any period of any such imprisonment):
+- (e) [section 180C](#DLM1275304).
 
-(3) Every request made under subsection [(2)](#DLM296572) must be in writing.
+(2) **Requesting department**, in subsection (1) and sections  [180A](#DLM1275302) and [180C](#DLM1275304), means—
 
-(4) The information referred to in subsection [(2)](#DLM296572) is as follows:
-
-- (a) a sufficient amount of biographical information to identify the prisoner:
-- (b) the name of the prison in which the prisoner is or was detained:
-- (c) the date on which the prisoner was received in the prison.
-
-(5) On receipt of a request made under subsection [(2)](#DLM296572), the chief executive may supply the information requested to any officer or employee of the requesting department who is authorised in that behalf by the chief executive of that department.
+- (a) the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), in relation to information requested for the purposes of the operation of a provision of that Act:
+- (b) the department for the time being responsible for the administration of [Part 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, in relation to information requested for the purposes of the operation of [section 307B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, or [regulation 28](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) of the Student Allowances Regulations 1998.
 
 1954 No 51 s 36F
+
+<details><summary>Amendment history</summary>
+
+- Section 180: substituted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+</details>
+
+<a id="DLM1275302"></a>
+
+#### 180A Prisoner information may be disclosed for social assistance purposes
+
+(1) For the purpose stated in [section 180](#DLM296572), the chief executive of the requesting department may from time to time request the chief executive to supply all or any information specified in [section 180B](#DLM1275303) in respect of prisoners detained in a prison during the period specified in the request.
+
+(2) A request under subsection (1) must be made in writing and in accordance with arrangements made from time to time between—
+
+- (a) the chief executive; and
+- (b) the chief executive of the requesting department.
+
+(3) On receipt of a request made under subsection (1) the chief executive may supply the information requested to any person who is—
+
+- (a) an officer or employee of the requesting department; and
+- (b) authorised for the purpose by the chief executive of the requesting department.
+
+1954 No 51 s 36F
+
+<details><summary>Amendment history</summary>
+
+- Section 180A: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+</details>
+
+<a id="DLM1275303"></a>
+
+#### 180B Information that may be requested and disclosed
+
+The information referred to in [section 180A(1)](#DLM1275302) is, for each prisoner detained in a prison during the period specified in the request,—
+
+- (a) a sufficient amount of biographical information to identify the prisoner; and
+- (b) the name of the prison in which the prisoner is or was detained during that period; and
+- (c) details of each period of detention of the prisoner in the prison during the period specified in the request.
+
+1954 No 51 s 36F
+
+<details><summary>Amendment history</summary>
+
+- Section 180B: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+</details>
+
+<a id="DLM1275304"></a>
+
+#### 180C Social assistance may be suspended immediately if discrepancy discovered
+
+(1) The chief executive of the requesting department may suspend immediately the payment to a person of the benefits, allowances, and student loans, or any of them, payable to the person if—
+
+- (a) information has been disclosed to the requesting department under [section 180A](#DLM1275302); and
+- (b) a discrepancy relating or apparently relating to the person arises, or is identified in that information; and
+- (c) that chief executive wishes, on the basis of that discrepancy, to effect the suspension; and
+- (d) immediately after the suspension is effected, the requesting department gives the person written notice of the kind specified in [section 180D](#DLM1275317).
+
+(2) In this section and [section 180D](#DLM1275317),—
+
+**adverse action** has the same meaning as in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+
+**allowance** means an allowance established (whether established for the first time or continued) by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
+**benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+
+**discrepancy** has the same meaning as in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+
+**student loan** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992
+
+**working day** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+(3) A notice under subsection (1) may also be used to give the person concerned notice under [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 in relation to some proposed adverse action other than the suspension or suspensions concerned; but in that case that section applies to the taking of that action.
+
+(4) Subsection (1) overrides [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+(5) Nothing in this section prevents any adverse action from being taken in respect of benefits, allowances, or student loans in accordance with [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 instead of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 180C: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+</details>
+
+<a id="DLM1275317"></a>
+
+#### 180D Notice required by section 180C(1)(d)
+
+(1) A notice required by [section 180C(1)(d)](#DLM1275304)—
+
+- (a) must specify particulars of—
+  - (i) the discrepancy or discrepancies concerned; and
+  - (ii) the suspension or suspensions concerned; and
+- (b) must state that the person concerned may, after the receipt of the notice, show cause why payments of any benefit, allowance, or student loan should not have been suspended.
+
+(2) A notice required by [section 180C(1)(d)](#DLM1275304) must be delivered to the person concerned—
+
+- (a) personally; or
+- (b) by leaving it at the person’s usual or last known place of residence or business or at the address specified by the person in any application or other document received from the person; or
+- (c) by posting it in a letter addressed to the person at that place of residence or business or at that address.
+
+(3) If a notice required to be given under [section 180C(1)(d)](#DLM1275304) is sent to a person by post,—
+
+- (a) the notice must, in the absence of proof to the contrary, be taken to have been delivered to that person on the fourth day after the day on which it was posted; and
+- (b) in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
+
+<details><summary>Amendment history</summary>
+
+- Section 180D: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+</details>
+
+### Disclosure of offender information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 April 2008, by [section 6](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149913) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+</details>
 
 <a id="DLM296574"></a>
 
@@ -5727,13 +5853,15 @@ So much of the Schedule as relates to the Penal Institutions Act 1954.
 
 ### 1 General
 
-This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Corrections Act 2004 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Corrections Act 2004 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Corrections (Social Assistance) Amendment Act 2008](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149884) (2008 No 24)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
