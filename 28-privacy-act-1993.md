@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 9 April 2008
 
 **Assent:** 17 May 1993
 
@@ -2306,7 +2306,7 @@ the agency cannot reasonably be required to meet the time limit.
 
 #### 103 Notice of adverse action proposed
 
-(1) Subject to subsections [(1A) to (2A)](#DLM297962) of this section, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
+(1) Subject to subsections [(1A) to (2A)](#DLM297962) of this section and to [section 180C(1)](../2004/50-corrections-act-2004.md#DLM296572) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
 
 - (a) Unless that agency has given that individual written notice—
   - (i) Specifying particulars of the discrepancy and of the adverse action that it proposes to take; and
@@ -2365,6 +2365,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 <details><summary>Amendment history</summary>
 
+- Section 103(1): amended, on 9 April 2008, by [section 7(2)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Subsection (1) was amended, as from 30 June 1993, by section 2 Privacy Amendment Act 1993 (1993 No 59) by substituting the expression “subsections (1A) and (2)” for the expression “subsection (2)”.
 - Subsection (1) was amended, as from 1 April 2005, by section [24(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting the words “subsections (1A), (1B), and (2)” for the words “subsections (1A) and (2)”.
 - Subsection (1) was amended, as from 10 April 2006, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) Privacy Amendment Act 2006 (2006 No 11) by substituting the words “subsections (1A) to (2A)” for the words “subsections (1A), (1B), and (2)”.
@@ -3188,7 +3189,7 @@ Section [97](#DLM297916)
 | Accident Insurance Act 1998 \_\_\_\_ | Sections 370 and 371 (as saved by section [343](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104134) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)) |
 | [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | Section [78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) | Section [26A](../1977/61-citizenship-act-1977.md#DLM444014) |
-| [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) | Sections [180](../2004/50-corrections-act-2004.md#DLM296572), [181](../2004/50-corrections-act-2004.md#DLM296574), [182](../2004/50-corrections-act-2004.md#DLM296576), and [204](../2004/50-corrections-act-2004.md#DLM297127) |
+| [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) | Sections [180 to 180D](../2004/50-corrections-act-2004.md#DLM296572), [181](../2004/50-corrections-act-2004.md#DLM296574), [182](../2004/50-corrections-act-2004.md#DLM296576), and [204](../2004/50-corrections-act-2004.md#DLM297127) |
 | [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) \_\_\_\_ | Sections [280 to 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
 | [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) \_\_\_\_ | Sections [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md),  and [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
 | [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) \_\_\_\_ | Section [263A](87-electoral-act-1993.md#DLM310476) and [263B](87-electoral-act-1993.md#DLM310479) |
@@ -3212,6 +3213,7 @@ Section [97](#DLM297916)
 - The item relating to the Citizenship Act 1977 was inserted, as from 19 December 2002, by section [4](../2002/62-citizenship-amendment-act-2002.md#DLM167886) Citizenship Amendment Act 2002 (2002 No 62).
 - The item relating to the Corrections Act 2004 was inserted, as from 1 June 2005, by section [205(2)(a)](../2004/50-corrections-act-2004.md#DLM297131) Corrections Act 2004 (2004 No 50). *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Schedule 3 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 by: (1) substituting “Customs and Excise Act 1996” for “Customs Act 1966” in the first column; and; (2) substituting “Section 280” for “Section 305B” in the second column.
+- Schedule 3 Corrections Act 2004: amended, on 9 April 2008, by [section 7(3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - The item relating to the Customs and Excise Act 1996 was amended, as from 27 April 2002, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8), by substituting “Sections 280 and 280B” for “Section 280”.
 - The item relating to the Customs and Excise Act 1996 was amended, as from 10 April 2006, by section [5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) Privacy Amendment Act 2006 (2006 No 11) by substituting “Sections 280 to 280D” for “Sections 280 and 280B”.
 - The item relating to the Customs and Excise Act 1996 was amended, as from 28 March 2007, by section [43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “Sections 280 to 280D and 280H” for “Sections 280 to 280D”.
@@ -3656,13 +3658,15 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
