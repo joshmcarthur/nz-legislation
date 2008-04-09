@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 9 April 2008
 
 **Assent:** 20 October 1978
 
@@ -382,14 +382,7 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 </details>
 
-**local authority**
-
-<details><summary>Amendment history</summary>
-
-- Local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Local authority: this definition was repealed, as from 15 April 2004, by section [3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
-
-</details>
+**local authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **Manager**,—
 
@@ -704,6 +697,9 @@ and **written** has a corresponding meaning.
 - Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section FZ 2 of the Income Tax Act 1994” for the words “section 196 of the Income Tax Act 1976”.
 - Convertible note: this definition was amended, as from 15 April 2004, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the expression “section OB 1” for the expression “section FZ 2”.
 - Convertible note: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2(1) **local authority**: inserted, on 9 April 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Local authority: this definition was repealed, as from 15 April 2004, by section [3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **portfolio investment interest**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **Registrar**: amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) of the Securities Amendment Act 2007 (2007 No 79).
@@ -1028,6 +1024,19 @@ shall not constitute an offer of securities to the public.
 - (e) Housing New Zealand Corporation established by the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md); or
 - (f) *\[Repealed\]*
 
+(3A) Nothing in [sections 37](#DLM28302), [37A(1)(c)](#DLM28351) and (d) and (1A), and [39 to 44](#DLM28821) applies in respect of a debt security the issuer of which is a local authority.
+
+(3B) The exemption in subsection (3A) is subject to the conditions that—
+
+- (a) the investment statement relating to the debt securities refers to the most recent audited financial statements, and audited consolidated financial statements, for the local authority; and
+- (b) if the date of allotment of the debt securities would be more than 9 months after the balance date of the financial statements referred to in paragraph (a), the investment statement relating to the debt securities refers to interim financial statements, and interim consolidated financial statements, for the local authority that have been prepared in accordance with generally accepted accounting practice (within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002) for a period beginning on the day after that balance date and ending on a date that is not more than 9 months later; and
+- (c) it is a term of the offer of the debt securities to the public that the local authority will, upon the request of a security holder or a prospective investor for a copy of any financial statements referred to in paragraph (a) or (b), without fee, send, or cause to be sent, to that security holder or prospective investor, a copy of those statements; and
+- (d) the investment statement relating to the debt securities contains, unless the debt securities are expressly guaranteed by the Crown under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), a statement that the debt securities being offered are not guaranteed by the Crown.
+
+(3C) The conditions in subsection (3B) apply despite anything to the contrary in any regulations made under this Act.
+
+(3D) The financial statements referred to in subsection (3B)(a) and (b) must, for the purposes of this Act, be treated as forming part of the investment statement relating to the debt securities.
+
 (4) Nothing in sections [6](#DLM27561), [33(3)](#DLM28187), [37](#DLM28302), [37A](#DLM28351), [38C to 38F](#DLM28807), [39 to 44](#DLM28821), and [45 to 53](#DLM28886) of this Act shall apply in respect of an interest in a contributory mortgage that is offered to the public for subscription by a contributory mortgage broker.
 
 (4A) Nothing in [sections 33](#DLM28187), [37](#DLM28302), and [37A(1)(a)](#DLM28351) of this Act shall apply in respect of an adjustment under [section HL 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 of the portfolio investor interest of an investor by a portfolio investment entity.
@@ -1082,6 +1091,10 @@ and may in like manner vary or revoke any such exemption. Every such exemption s
 - Subsection (3)(b) was repealed, as from 1 July 1998, by section [13(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394147) Local Government Amendment Act (No 3) 1996 (1996 No 83).
 - Subsection (3)(e) was amended, as from 1 July 2001, by section [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words “Housing New Zealand Corporation” for the words “The Housing Corporation of New Zealand”.
 - Subsection (3)(f) was repealed, as from 9 October 1989, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
+- Section 5(3A): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 5(3B): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 5(3C): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 5(3D): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Subsection (4) was substituted, as from 1 September 1983, by section 5(5) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (4) was amended, as from 1 October 1997, by section [6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100) by inserting the expression “38C to 38F”. *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Section 5(4A): inserted, on 1 October 2007, by [section 233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -2241,7 +2254,7 @@ Section [37(4) to (6)](#DLM28302) does not apply to the allotment of a security 
 - (c) the issuer, if the subscriber consents in writing to the making of the relief order; or
 - (d) the issuer, if the security holder consents in writing to the making of the relief order; or
 - (e) the issuer, if—
-  - (i) the contravention of section [37](#DLM28302) was caused by a failure to comply with a condition of an exemption granted under section [5(5)](#DLM27289) or provided under section [5A](#DLM27537); and
+  - (i) the contravention of section [37](#DLM28302) was caused by a failure to comply with a condition of an exemption granted under section [5(5)](#DLM27289) or provided under section 5(3A) or [5A](#DLM27537); and
   - (ii) the issuer has given notice of that contravention to the subscriber in accordance with sections [37AE](#DLM28327) and [37AF](#DLM28329); and
   - (iii) the subscriber has not objected to the Court making a relief order by—
     - (A) notifying the issuer in writing within 30 working days after the day on which the notice is given that the subscriber objects to the making of the relief order; and
@@ -2254,6 +2267,7 @@ Section [37(4) to (6)](#DLM28302) does not apply to the allotment of a security 
 <details><summary>Amendment history</summary>
 
 - Sections 37AA to 37AL were inserted, as from 15 April 2004, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 37AC(1)(e)(i): amended, on 9 April 2008, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 
 </details>
 
@@ -2267,7 +2281,7 @@ Section [37(4) to (6)](#DLM28302) does not apply to the allotment of a security 
 - (b) a notice that contains, or has attached to it, the following is sent by the issuer to the person:
   - (i) any information that is necessary to enable a reasonable person to understand the nature and implications of the contravention that has occurred:
   - (ii) a statement to the effect that the notice concerns the legal rights of the person and that, if there is anything about the person's legal rights that the person does not understand, then the person should seek legal advice before giving their consent to the making of a relief order:
-  - (iii) any information, documents, or copies of documents required to be sent, delivered, or provided to the person in accordance with an exemption granted under section [5(5)](#DLM27289) or provided under section [5A](#DLM27537), if the contravention of section [37](#DLM28302) was caused by a failure to send, deliver, or provide that information, those documents, or those copies to the person in accordance with that exemption:
+  - (iii) any information, documents, or copies of documents required to be sent, delivered, or provided to the person in accordance with an exemption granted under section [5(5)](#DLM27289) or provided under section 5(3A) or [5A](#DLM27537), if the contravention of section [37](#DLM28302) was caused by a failure to send, deliver, or provide that information, those documents, or those copies to the person in accordance with that exemption:
   - (iv) an investment statement relating to the security, unless an exemption from section [37A(1)(a)](#DLM28351) granted or provided under section [5](#DLM27289) applies to the security or to the issuer in respect of the security (or would have applied but for a failure to comply with a condition of that exemption):
   - (v) a statement to the effect that there is a registered prospectus in relation to the security and that, at the request of the person and on payment of any prescribed fee, the issuer will send the registered prospectus to the person:
   - (vi) a statement that describes the effect of section [363](../1993/105-companies-act-1993.md#DLM323211) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as applied by section [66](#DLM29712)) in relation to that prospectus.
@@ -2282,6 +2296,7 @@ Section [37(4) to (6)](#DLM28302) does not apply to the allotment of a security 
 <details><summary>Amendment history</summary>
 
 - Sections 37AA to 37AL were inserted, as from 15 April 2004, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 37AD(1)(b)(iii): amended, on 9 April 2008, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 
 </details>
 
@@ -6353,13 +6368,15 @@ This Act is the Securities Amendment Act 2006.
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities (Local Authority Exemption) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) (2008 No 23)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
