@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 9 April 2008
 
 **Assent:** 4 June 1996
 
@@ -7312,7 +7312,7 @@ The Customs may, for the purposes of monitoring the movement of craft and person
 
 <a id="DLM379989"></a>
 
-#### 280 Supply of arrival and departure information for benefit purposes
+#### 280 Supply of arrival and departure information for benefit and benefit debt recovery purposes
 
 (1) In this section, unless the context otherwise requires, the term **benefit** has the same meaning as in section 3(1) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and includes—
 
@@ -7320,10 +7320,11 @@ The Customs may, for the purposes of monitoring the movement of craft and person
 - (b) Any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section [124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 - (c) an allowance established by regulations made under section [303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
-(2) The purpose of this section is to facilitate the exchange of information between the Customs and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for the purposes of verifying—
+(2) The purpose of this section is to facilitate the exchange of information between the Customs and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for all or any of the following purposes:
 
-- (a) The entitlement or eligibility of any individual to or for any benefit; or
-- (b) The amount of any benefit to which an individual is or was entitled or for which an individual is or was eligible.
+- (a) to verify the entitlement or eligibility of any person to or for any benefit:
+- (b) to verify the amount of any benefit to which a person is or was entitled or for which a person is or was eligible:
+- (c) to enable the recovery of any debt due to the Crown in respect of any benefit.
 
 (3) For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may from time to time, in accordance with arrangements made from time to time between that chief executive and the Chief Executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection [(5)](#DLM379989).
 
@@ -7349,7 +7350,9 @@ The Customs may, for the purposes of monitoring the movement of craft and person
 <details><summary>Amendment history</summary>
 
 - Section 280 was substituted, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 280 heading: amended, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
 - Subsection (1)(c) was inserted, as from 6 March 2007, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 280(2): substituted, on 9 April 2008, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
 
 </details>
 
@@ -9065,13 +9068,15 @@ Section [308](#DLM380210)
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Customs and Excise (Social Assistance) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) (2008 No 25)
 
 Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md)
 
