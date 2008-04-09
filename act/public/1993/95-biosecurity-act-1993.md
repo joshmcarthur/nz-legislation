@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 9 April 2008
 
 **Assent:** 26 August 1993
 
@@ -153,6 +153,8 @@ An Act to restate and reform the law relating to the exclusion, eradication, and
 - Import health standard: a new definition was inserted, as from 26 November 1997, by section [2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
+
+**incidentally imported new organism** has the same meaning as in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996
 
 **Inspector** means a person who is appointed an inspector under section [103](#DLM316059) of this Act
 
@@ -478,6 +480,7 @@ and includes an acting chief executive
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **incidentally imported new organism**: inserted, on 9 April 2008, by [section 4](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147715) of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
 - Subsection (4) was repealed, as from 8 July 2003, by section [3](../2003/38-biosecurity-amendment-act-2003.md#DLM199734) Biosecurity Amendment Act 2003 (2003 No 38).
 
 </details>
@@ -970,6 +973,8 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (1) The Director-General may, following the recommendation of a chief technical officer, issue an import health standard specifying the requirements to be met for the effective management of risks associated with the importation of risk goods before those goods may be imported, moved from a biosecurity control area or a transitional facility, or given a biosecurity clearance; and may, in a like manner, amend or revoke any import health standard so issued.
 
+(1A) An import health standard issued under this section applies to goods the importation of which involves, or might involve, an incidentally imported new organism.
+
 (2) If an import health standard requires a permit to be obtained from the Director-General before the goods can be imported, moved from a biosecurity control area or a transitional facility, or given a biosecurity clearance, the Director-General may, if he or she thinks fit, issue the permit.
 
 (3) Nothing in this Act obliges the Director-General to have an import health standard in force for goods of any kind or description if, in the Director-General's opinion, the requirements that could be imposed on the importation of those goods would not be sufficient to enable the purpose of this Part to be met if the importation of those goods were permitted.
@@ -1001,6 +1006,32 @@ and every person disembarking from the craft shall, on request by an inspector, 
 <details><summary>Amendment history</summary>
 
 - Section 22 was substituted, as from 26 November 1997, by section [13](../1997/89-biosecurity-amendment-act-1997.md#DLM415940) Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 22(1A): inserted, on 9 April 2008, by [section 5](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147718) of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
+
+</details>
+
+<a id="DLM1275012"></a>
+
+#### 22A Process for independent review panel to be established
+
+(1) The Director-General must, by notice in the *Gazette*, set out the process by which an independent review panel is to be established to review whether, in developing an import health standard, there has been sufficient regard to the scientific evidence about which a person consulted under [section 22(6)](#DLM315282) has raised a significant concern.
+
+(2) The notice required by subsection (1) must cover the following matters:
+
+- (a) the criteria for setting up an independent review panel; and
+- (b) how the Director-General will appoint an independent review panel, including the knowledge and experience required for appointees; and
+- (c) the procedures to be followed by—
+  - (i) a person eligible to seek a review under subsection (1); and
+  - (ii) an independent review panel, in undertaking its review; and
+- (d) the reporting requirements for an independent review panel.
+
+(3) The Director-General must receive any report from an independent review panel and, as soon as is reasonably practicable, determine the issue in dispute after taking into account the findings and recommendations of the independent review panel, giving reasons for that determination.
+
+(4) The Director-General must issue a notice under subsection (1) not later than 1 July 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 9 April 2008, by [section 6](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1208101) of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
 
 </details>
 
@@ -1085,6 +1116,8 @@ An inspector shall not give a biosecurity clearance for any goods unless satisfi
 
 (1) An inspector must not give a biosecurity clearance for goods that are or contain an organism specified in Schedule [2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386556) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) or for a new organism.
 
+(1A) However, subsection (1) does not prohibit an inspector from giving a biosecurity clearance for goods the importation of which involves, or might involve, an incidentally imported new organism.
+
 (2) Where any new organism is an organism for which—
 
 - (a) The Authority has given approval for importation into containment in accordance with sections [42](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383571) or [45](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221): and
@@ -1096,6 +1129,7 @@ any inspector may authorise that organism to go to that containment facility.
 <details><summary>Amendment history</summary>
 
 - Section 28 was substituted, and section 28A was inserted, as from 29 July 1998, with application to new organisms, by section [130](../1997/89-biosecurity-amendment-act-1997.md#DLM417047) Biosecurity Amendment Act 1997 (1997 No 89). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) [Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220) which brought part of Schedule [4](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386591) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) into force.
+- Section 28(1A): inserted, on 9 April 2008, by [section 7](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147719) of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
 
 </details>
 
@@ -6009,17 +6043,56 @@ Queenstown Airport
 
 Tauranga
 
+**Biosecurity Amendment Act (No 2) 2008**
+
+8 April 2008
+
+see section 2
+
+#### 1 Title
+
+This Act is the Biosecurity Amendment Act (No 2) 2008.
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 8 Validation of import health standards
+
+(1) Every import health standard issued before the commencement of this Act (including, but not limited to, the *Import Health Standard for the Importation into New Zealand of Specified Bee Products from Australia,* dated 2 August 2006) is, and has always been, as valid and effectual as if this Act had come into force on 29 July 1998.
+
+(2) However, a validation of an import health standard under subsection (1) only applies if, and to the extent that, the import health standard is invalid because it applies to goods the importation of which involves, or might involve, an incidentally imported new organism.
+
+#### 9 Suspension of power to give biosecurity clearance
+
+Despite [section 8](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147720), no biosecurity clearance may be given under [section 26](#DLM315292) of the principal Act for any goods to which the *Import Health Standard for the Importation into New Zealand of Specified Bee Products from Australia*, dated 2 August 2006 applies, until the Director-General has—
+
+- (a) received a report from an independent review panel set up in consultation with the National Beekeepers Association of New Zealand to consider the scientific evidence in dispute in relation to that import health standard; and
+- (b) determined whether any amendment to that import health standard is necessary to achieve the purpose of [Part 3](#DLM315267) of the principal Act; and
+- (c) publicly notified that determination.
+
+#### 10 Validation of biosecurity clearances, etc
+
+(1) Any biosecurity clearances or the exercise of other powers under [Part 3](#DLM315267) of the principal Act before the commencement of this Act (including, but not limited to, biosecurity clearances given in accordance with the *Import Health Standard for the Importation into New Zealand of Specified Bee Products from Australia,* dated 2 August 2006) are, and always have been, as valid and effectual as if this Act had come into force on 29 July 1998.
+
+(2) However, a validation under subsection (1) only applies to a biosecurity clearance or exercise of other power if, and to the extent that, the clearance or exercise of other powers is invalid because it applies to goods—
+
+- (a) the importation of which involves, or might involve, an incidentally imported new organism; and
+- (b) whose movement and use includes any new organisms incidentally imported while they remain in or on those goods.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Biosecurity Act 1993. It incorporates all the amendments to the Biosecurity Act 1993 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Biosecurity Act 1993. It incorporates all the amendments to the Biosecurity Act 1993 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Biosecurity Amendment Act (No 2) 2008](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147700) (2008 No 21)
 
 [Biosecurity Amendment Act 2008](../2008/6-biosecurity-amendment-act-2008.md#DLM1207800) (2008 No 6)
 
