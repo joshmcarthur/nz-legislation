@@ -10,9 +10,9 @@ gazetted: "1983-07-07"
 
 # Securities Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/121/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/121/en/2008-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 10 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -4642,27 +4642,31 @@ When deciding whether to invest, consider carefully the answers to the following
 | *Can the investment be altered?* |  |
 | *How do I cash in my investment?* |  |
 | *Who do I contact with enquiries about my investment?* |  |
-| *Is there anyone to whom I can complain f I have problems with the investment?* |  |
+| *Is there anyone to whom I can complain if I have problems with the investment?* |  |
 | *What other information can I obtain about this investment?* |  |
 
 In addition to the information in this document, important information can be found in the current registered prospectus for the investment. You are entitled to a copy of that prospectus on request.
 
-Choosing an investment adviser
+Engaging an investment adviser
 
-You have the right to request from any investment adviser a written disclosure statement stating his or her experience and qualifications to give advice. That document will tell you—
+An investment adviser must give you a written statement that contains information about the adviser and his or her ability to give advice. You are strongly encouraged to read that document and consider the information in it when deciding whether or not to engage an adviser.
 
-- • Whether the adviser gives advice only about particular types of investments; and
-- • Whether the advice is limited to the investments offered by 1 or more particular financial organisations; and
-- • Whether the adviser will receive a commission or other benefit from advising you.
+Tell the adviser what the purpose of your investment is. This is important because different investments are suitable for different purposes, and carry different levels of risk.
 
-You are strongly encouraged to request that statement. An investment adviser commits an offence if he or she does not provide you with a written disclosure statement within 5 working days of your request. You must make the request at the time the advice is given or within 1 month of receiving the advice.
+The written statement should contain important information about the adviser, including—
 
-In addition—
+- relevant experience and qualifications, and whether dispute resolution facilities are available to you; and
+- what types of investments the adviser gives advice about; and
+- whether the advice is limited to investments offered by 1 or more particular financial institutions; and
+- information that may be relevant to the adviser's character, including certain criminal convictions, bankruptcy, any adverse findings by a court against the adviser in a professional capacity, and whether the adviser has been expelled from, or prohibited from joining, a professional body; and
+- any relationships likely to give rise to a conflict of interest.
 
-- • If an investment adviser has any conviction for dishonesty or has been adjudged bankrupt, he or she must tell you this in writing; and
-- • If an investment adviser receives any money or assets on your behalf, he or she must tell you in writing the methods employed for this purpose.
+The adviser must also tell you about fees and remuneration before giving you advice about an investment. The information about fees and remuneration must include—
 
-Tell the adviser what the purpose of your investment is. This is important because different investments are suitable for different purposes.
+- the nature and level of the fees you will be charged for receiving the advice; and
+- whether the adviser will or may receive a commission or other benefit from advising you.
+
+An investment adviser commits an offence if he or she does not provide you with the information required.
 
 (2) If the investment statement relates to interests in an employer superannuation scheme (as defined in section [5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act) for which no prospectus has been prepared, a statement in the following form must be included at the end of the statement required by subclause [(1)](#DLM88005):
 
@@ -4689,6 +4693,7 @@ If, as a result of the above, no information is required to be included in the i
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3D clause 1(1): amended, on 10 April 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/65-securities-amendment-regulations-2008.md) of the Securities Amendment Regulations 2008 (SR 2008/65).
 - Subclause (2) was amended, as from 15 April 2004, by section [25(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the words “an employer superannuation scheme (as defined in section 5C of the Act)” for the words “a small employer superannuation scheme (as defined in regulation 2C)”.
 - Subclause (2) was amended, as from 15 April 2004, by section [25(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the words “However, employer superannuation schemes have been exempted from this requirement.” for the words “However, some small superannuation schemes have been exempted from this requirement on the condition that this exemption is drawn to the attention of prospective members.”.
 - Subclause (2) was amended, as from 15 April 2004, by section [25(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by inserting the words “However, every prospective member of this scheme has a right, under the Superannuation Schemes Act 1989, to request to receive certain information about the scheme (including a copy of the trust deed).” after the words “important decisions about investments.”
@@ -5375,19 +5380,13 @@ Present:<br>His Excellency the Governor-General in Council
 
 Pursuant to [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and in accordance with a recommendation of the Securities Commission, makes the following regulations.
 
-<a id="DLM972996"></a>
-
 #### 1 Title
 
 These regulations are the Securities Amendment Regulations 2007.
 
-<a id="DLM972997"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 21 September 2007.
-
-<a id="DLM973010"></a>
 
 #### 6 Application of clauses 4 to 11 of Schedule 5
 
@@ -5406,17 +5405,49 @@ Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 20 September 2007.
 
+**Securities Amendment Regulations 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 10th day of March 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and in accordance with a recommendation of the Securities Commission, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the Securities Amendment Regulations 2008.
+
+#### 2 Commencement
+
+These regulations come into force on 10 April 2008.
+
+#### 3 Application
+
+These regulations apply to investment statements dated after 10 April 2008.
+
+Diane Morcom,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 13 March 2008.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Securities Regulations 1983. It incorporates all the amendments to the Securities Regulations 1983 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Regulations 1983. It incorporates all the amendments to the Securities Regulations 1983 as at 10 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/65-securities-amendment-regulations-2008.md) (SR 2008/65)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
