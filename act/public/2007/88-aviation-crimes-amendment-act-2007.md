@@ -9,9 +9,15 @@ assent: "2007-09-25"
 
 # Aviation Crimes Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/88/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/88/en/2008-04-11B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 April 2008
 
 **Assent:** 25 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -25,9 +31,15 @@ This Act is the Aviation Crimes Amendment Act 2007.
 
 #### 2 Commencement
 
-(1) Sections [3](#DLM968766), [4(2)](#DLM968767) and [(3)](#DLM968766), [5](#DLM968776), and [6](#DLM968778) come into force on the day after the date on which this Act receives the Royal assent.
+(1) Sections [3](#DLM968766), [4(2) and (3)](#DLM968767), [5](#DLM968776), and [6](#DLM968778) come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 7 and 8 brought into force, on 11 April 2008, by the [Aviation Crimes Amendment Act 2007 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/61-aviation-crimes-amendment-act-2007-commencement-order-2008.md#DLM1195700) (SR 2008/61).
+
+</details>
 
 <a id="DLM968766"></a>
 
@@ -43,6 +55,12 @@ Sections [4 to 10](#DLM968767) amend the Aviation Crimes Act 1972.
 
 [ss 7 and 8](../1972/137-aviation-crimes-act-1972.md#DLM409116)
 
+OIC SL 2026/192 2026-07-23
+
+[Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116)
+
+Sections 4(1), 9, and 10 come into force on 23 July 2026
+
 OIC
 
 [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116)
@@ -57,19 +75,13 @@ OIC
 >
 > **in-flight security officer** has the same meaning as in section 2 of the Civil Aviation Act 199
 
-.
-
 (2) Section 2(1) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **security enhanced area** has the same meaning as in section 2 of the Civil Aviation Act 1990
 
-.
-
 (3) Section 2(1) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **sterile area** has the same meaning as in section 2 of the Civil Aviation Act 1990
-
-.
 
 <a id="DLM968776"></a>
 
@@ -257,8 +269,16 @@ The following sections are inserted after section 15:
 > - (a) the person acts in good faith; and
 > - (b) the force is reasonable.
 
-**Legislative history**
+**Notes**
 
-11 September 2007 Divided from Aviation Security Legislation Bill (Bill 110-2) by committee of the whole House as Bill 110-3A
+### 1 General
 
-18 September 2007 Third reading
+This is an eprint of the Aviation Crimes Amendment Act 2007. It incorporates all the amendments to the Aviation Crimes Amendment Act 2007 as at 11 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Aviation Crimes Amendment Act 2007 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/61-aviation-crimes-amendment-act-2007-commencement-order-2008.md#DLM1195700) (SR 2008/61)
