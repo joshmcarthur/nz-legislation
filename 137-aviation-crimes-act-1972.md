@@ -9,9 +9,9 @@ assent: "1972-10-20"
 
 # Aviation Crimes Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2007-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2008-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2007
+**Version as at:** 11 April 2008
 
 **Assent:** 20 October 1972
 
@@ -470,15 +470,19 @@ Nothing in section [8](../1961/43-crimes-act-1961.md#DLM328038) of the [Crimes A
 - (a) Pursuant to subsection [(2)](#DLM409204) of section 12 of this Act a carrier refuses to carry a person who has declined to allow himself or his baggage to be searched; and
 - (b) A member of the New Zealand Police has reasonable grounds to suspect that a crime against this Act in relation to the aircraft on which that person was to be carried has been, is being, or is likely to be, committed, whether by that person or by any other person,—
 
-the member of the Police may, without warrant, search that first-mentioned person and his baggage, and may detain him for the purposes of that search, and may take possession of any article referred to in paragraph [(a)](#DLM409174), paragraph [(b)](#DLM409174), paragraph [(c)](#DLM409174), or paragraph [(d)](#DLM409174) of section 11 of this Act found in the course of that search.
+the member of the Police may, without warrant, search that first-mentioned person and his baggage, and may detain him for the purposes of that search, and may take possession of any article referred to in paragraph (a), (b), (c), (d), or (e) of [section 11(1)](#DLM409201) found in the course of that search.
 
 (2) The refusal of any person to allow himself or his baggage to be searched pursuant to section [12](#DLM409204) of this Act shall not of itself constitute reasonable grounds for suspecting that a crime against this Act in relation to the aircraft has been, is being, or is likely to be, committed.
 
 (3) Every member of the New Zealand Police exercising the power of search conferred by subsection [(1)](#DLM409207) of this section shall identify himself to the person searched, and shall also tell him that the search is being made pursuant to that subsection. He shall also, if not in uniform and if so required, produce evidence that he is a member of the New Zealand Police.
 
+(4) With respect to a search made under subsection (1), a member of the police may use any aid or device that is reasonably necessary to facilitate the search, including (but not limited to) a dog, chemical substance, or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
+
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 11 April 2008, by [section 7(1)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968781) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Subsection (2) was amended, as from 21 November 1973, by section 2 Aviation Crimes Amendment Act 1973 (1973 No 50) by omitting the words “the term implied by subsection (1) of”.
+- Section 13(4): added, on 11 April 2008, by [section 7(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968781) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 
 </details>
 
@@ -486,13 +490,14 @@ the member of the Police may, without warrant, search that first-mentioned perso
 
 #### 14 Evidence of offences
 
-(1) Nothing found in the course of a search or examination made pursuant to section [12](#DLM409204) or section [13](#DLM409207) of this Act shall be admissible as evidence in any criminal proceedings against the person who, or whose baggage, has been searched, or, as the case may be, the consignor of any cargo that has been examined, other than proceedings in respect of a crime against this Act or the crime of treason or any crime punishable by imprisonment for life or for a term of 3 years or more, or in respect of an offence against section 16 of the Arms Act 1958 (which relates to the unlawful carriage or possession of firearms, ammunition, or explosives), or in respect of an offence against the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
+(1) Nothing found in the course of a search or examination made pursuant to section [12](#DLM409204) or section [13](#DLM409207) of this Act or [sections 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and [80C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 shall be admissible as evidence in any criminal proceedings against the person who, or whose baggage, has been searched, or, as the case may be, the consignor of any cargo that has been examined, other than proceedings in respect of a crime against this Act or the crime of treason or any crime punishable by imprisonment for life or for a term of 3 years or more, or in respect of an offence against section 16 of the Arms Act 1958 (which relates to the unlawful carriage or possession of firearms, ammunition, or explosives), or in respect of an offence against the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
 
 (2) For the purposes of this section, if any dangerous goods (as defined in section 2 of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)) are found in the course of a search or examination made under this Act, the dangerous goods must be regarded as having been detected in the exercise of the powers conferred by sections [80(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and not found under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 14 was amended, as from 1 June 1977, by substituting the words “The Misuse of Drugs Act 1975” for the words “Narcotics Act 1965” pursuant to section [39(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436572) Misuse of Drugs Act 1975 (1975 No 116).
+- Section 14(1): amended, on 11 April 2008, by [section 8](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968782) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Subsection (2) was inserted, as from 1 June 2002, by section [43](../2002/15-civil-aviation-amendment-act-2002.md#DLM143610) Civil Aviation Amendment Act 2002 (2002 No 15).
 
 </details>
@@ -606,7 +611,7 @@ Nothing in this Act shall be construed to limit or affect the operation of any p
 
 ### 1 General
 
-This is an eprint of the Aviation Crimes Act 1972. It incorporates all the amendments to the Aviation Crimes Act 1972 as at 26 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Aviation Crimes Act 1972. It incorporates all the amendments to the Aviation Crimes Act 1972 as at 11 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
