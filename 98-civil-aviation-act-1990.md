@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2008-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2008-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2008
+**Version as at:** 11 April 2008
 
 **Assent:** 8 August 1990
 
@@ -41,7 +41,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **Accident** means an occurrence that is associated with the operation of an aircraft and takes place between the time any person boards the aircraft with the intention of flight and such time as all such persons have disembarked and the engine or any propellers or rotors come to rest, being an occurrence in which—
 
@@ -471,12 +471,15 @@ In this Act, unless the context otherwise requires,—
 
 </details>
 
+(2) For the purposes of this Act, an aviation identity card issued or approved by the Director under any regulations or rules made under this Act is not an aviation document.
+
 1964 No 68 s 2; 1968 No 39 s 16(1); 1969 No 9 s 2; 1973 No 6 s 6(1); [1976 No 122](../1976/122-tokelau-amendment-act-1976.md#DLM439956) s [3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964); 1976 No 153 s 2; 1977 No 146 s 2; 1987 No 108 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 2 **security enhanced area**: inserted, on 26 September 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 2 **sterile area**: inserted, on 26 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2(2): added, on 11 April 2008, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 
 </details>
 
@@ -1020,7 +1023,7 @@ An employee of the Authority may, subject to any directions from the Director of
 
 (1) Every person who does anything for which an aviation document is required (in the succeeding provisions of this section called a participant) shall ensure that the appropriate aviation documents and all the necessary qualifications and other documents are held by that person.
 
-(2) Every participant shall comply with this Act, the relevant rules made under this Act, and the conditions attached to the relevant aviation documents.
+(2) Every participant shall comply with this Act, the relevant rules or regulations made under this Act, and the conditions attached to the relevant aviation documents.
 
 (3) Every participant shall ensure that the activities or functions for which the aviation document has been granted are carried out by the participant, and by all persons for whom the participant is responsible, safely and in accordance with the relevant prescribed safety standards and practices.
 
@@ -1032,6 +1035,7 @@ An employee of the Authority may, subject to any directions from the Director of
 
 <details><summary>Amendment history</summary>
 
+- Section 12(2): amended, on 11 April 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Subsection (4)(c) was amended, as from 28 November 1991, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) Civil Aviation Amendment Act 1991 (1991 No 116) by substituting “the conditions attached to the document” for “any relevant prescribed conditions”.
 
 </details>
@@ -9855,7 +9859,7 @@ DONE at Montreal on the 28th day of May of the year one thousand nine hundred an
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Act 1990. It incorporates all the amendments to the Civil Aviation Act 1990 as at 18 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Civil Aviation Act 1990. It incorporates all the amendments to the Civil Aviation Act 1990 as at 11 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
