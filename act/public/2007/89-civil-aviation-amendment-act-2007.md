@@ -9,9 +9,9 @@ assent: "2007-09-25"
 
 # Civil Aviation Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/89/en/2008-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/89/en/2008-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2008
+**Version as at:** 11 April 2008
 
 **Assent:** 25 September 2007
 
@@ -55,7 +55,8 @@ OIC
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 7, 9 to 11, 14(2), 15, and 19(3), and Part 2 of the Schedule brought into force, on 18 January 2008, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/404-civil-aviation-amendment-act-2007-commencement-order-2007.md) of the Civil Aviation Amendment Act 2007 Commencement Order 2007 (SR 2007404).
+- Section 2(2): sections 7, 9 to 11, 14(2), 15, and 19(3), and Part 2 of the Schedule brought into force, on 18 January 2008, by the [Civil Aviation Amendment Act 2007 Commencement Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/404-civil-aviation-amendment-act-2007-commencement-order-2007.md) (SR 2007/404).
+- Section 2(2): sections 4(4) and 5 brought into force, on 11 April 2008, by the [Civil Aviation Amendment Act 2007 Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/62-civil-aviation-amendment-act-2007-commencement-order-2008.md) (SR 2008/62).
 
 </details>
 
@@ -1014,12 +1015,14 @@ Appendix A.4(1): insert “(other than in-flight security officers authorised by
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Amendment Act 2007. It incorporates all the amendments to the Civil Aviation Amendment Act 2007 as at 18 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Civil Aviation Amendment Act 2007. It incorporates all the amendments to the Civil Aviation Amendment Act 2007 as at 11 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Civil Aviation Amendment Act 2007 Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/62-civil-aviation-amendment-act-2007-commencement-order-2008.md) (SR 2008/62)
 
 [Civil Aviation Amendment Act 2007 Commencement Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/404-civil-aviation-amendment-act-2007-commencement-order-2007.md) (SR 2007/404)
