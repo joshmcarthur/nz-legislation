@@ -10,9 +10,9 @@ gazetted: "2002-12-12"
 
 # Securities Act (Industrial and Provident Societies) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/404/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/404/en/2008-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 11 April 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -166,11 +166,13 @@ cl [4(1)](#DLM176348)
 - Combined Rural Traders Society Limited.
 - Composite Retail Society Limited.
 - Farmlands Trading Society Limited.
+- Foodstuffs (Wellington) Co-operative Society Limited.
 - Mayfield Hinds Irrigation Society Limited.
 - Rural Couriers Society Limited.
 
 <details><summary>Amendment history</summary>
 
+- Schedule Foodstuffs (Wellington) Co-operative Society Limited: inserted, on 11 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/100-securities-act-industrial-and-provident-societies-exemption-amendment-notice.md) of the Securities Act (Industrial and Provident Societies) Exemption Amendment Notice 2008 (SR 2008/100).
 - Schedule GreenFields Society Limited: revoked, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
 - Schedule Independent Timber Merchants Society Limited: revoked, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
 - Schedule Landbase Trading Society Limited: revoked, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
@@ -212,12 +214,14 @@ Date of notification in *Gazette*: 12 December 2002.
 
 ### 1 General
 
-This is an eprint of the Securities Act (Industrial and Provident Societies) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Industrial and Provident Societies) Exemption Notice 2002 as at 21 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act (Industrial and Provident Societies) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Industrial and Provident Societies) Exemption Notice 2002 as at 11 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Industrial and Provident Societies) Exemption Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/100-securities-act-industrial-and-provident-societies-exemption-amendment-notice.md) (SR 2008/100)
 
 [Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) (SR 2007/277)
