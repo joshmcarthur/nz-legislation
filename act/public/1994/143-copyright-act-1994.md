@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2008-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 12 April 2008
 
 **Assent:** 15 December 1994
 
@@ -1058,16 +1058,20 @@ Copyright, Designs and Patents Act 1988, s 21(1), (2) (UK)
 - (a) an object is presumed to be an infringing copy in the absence of evidence to the contrary; and
 - (b) the Court must not require any person to disclose any information concerning the sources of supply of the object if it appears to the Court that it is unreasonable to do so.
 
-(3) A person also infringes copyright in a film to which subsection [(6)](#DLM345951) applies if that person—
+(3) A person also infringes copyright in a film to which subsection (6) applies if that person—
 
 - (a) imports a copy of the film into New Zealand within 9 months of first being made available to the public; and
 - (b) knows or has reason to believe that the film is imported into New Zealand within 9 months of first being made available to the public; and
 - (c) is not the licensee of the copyright in New Zealand; and
 - (d) imports the film into New Zealand other than for that person's private and domestic use.
 
-(4) For the purposes of subsection [(3)](#DLM345951), a film is first made available to the public (as set out in section [23(2)](#DLM345933)) by any authorised act whether in New Zealand or elsewhere.
+(4) For the purposes of subsection (3), a film is first made available to the public (as set out in [section 23(2)](#DLM345933)) by any authorised act whether in New Zealand or elsewhere.
 
-(5) Subsection [(3)](#DLM345951) expires with the close of the period of 5 years beginning on the date of commencement of this Act.
+(5) Subsections (3) and (4) are repealed on 31 October 2013.
+
+2013-10-31
+
+repeal s35(3) and (4) [Copyright Act 1994](#DLM345633)
 
 (6) This subsection applies to the following sound recordings, films, and computer programs:
 
@@ -1080,6 +1084,9 @@ Copyright, Designs and Patents Act 1988, s 22 (UK); 1962 No 33 ss 10(2), 18(2)
 <details><summary>Amendment history</summary>
 
 - Section 35 was substituted, as from 31 October 2003, by section [4](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220357) Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111).
+- Section 35(3): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 35(4): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 35(5): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
 </details>
 
@@ -6286,12 +6293,14 @@ Section [236(3)](#DLM347117)
 
 ### 1 General
 
-This is an eprint of the Copyright Act 1994. It incorporates all the amendments to the Copyright Act 1994 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Copyright Act 1994. It incorporates all the amendments to the Copyright Act 1994 as at 12 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Copyright (New Technologies) Amendment Act 2008](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122500) (2008 No 27)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
