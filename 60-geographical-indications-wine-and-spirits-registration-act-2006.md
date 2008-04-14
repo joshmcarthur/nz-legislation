@@ -9,13 +9,19 @@ assent: "2006-11-21"
 
 # Geographical Indications (Wine and Spirits) Registration Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2006-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2008-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 April 2008
 
 **Assent:** 21 November 2006
 
-This Act is administered by the Ministry of Economic Development.
+**Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+The Geographical Indications (Wine and Spirits) Registration Act 2006 is administered by the Ministry of Economic Development.
 
 <a id="DLM390759"></a>
 
@@ -31,9 +37,15 @@ This Act is the Geographical Indications (Wine and Spirits) Registration Act 200
 
 OIC
 
-[Geographical Indications (Wine and Spirits) Registration Act 2006](#DLM390755)
+[Geographical Indications (Wine and Spirits) Registration Act 2006](#DLM390755)apart from s 62
 
 (2) One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): section 62 brought into force, on 14 April 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md#DLM1169136) of the Geographical Indications Act 1994 Repeal Order 2008 (SR 2008/64).
+
+</details>
 
 <a id="DLM390761"></a>
 
@@ -47,7 +59,7 @@ The purposes of this Act are to—
 
 - (a) contribute to the development and continual growth of, and innovation in, the wine and spirits industries in New Zealand by providing a suitable legal framework for the registration of geographical indications; and
 - (b) provide a sound trading and marketing environment that facilitates, rather than creates barriers to, the trade in wine and spirits; and
-- (c) facilitate the purposes set out in paragraphs [(a)](#DLM390762) and [(b)](#DLM390762) in a manner consistent with New Zealand's rights and obligations under the TRIPS Agreement.
+- (c) facilitate the purposes set out in paragraphs (a) and (b) in a manner consistent with New Zealand's rights and obligations under the TRIPS Agreement.
 
 <a id="DLM390763"></a>
 
@@ -57,55 +69,55 @@ In this Act, unless the context requires otherwise,—
 
 **bottled** means placed or contained in a bottle or other container used for wine or spirits
 
-**committee** means a geographical indications committee established under section [53](#DLM390882)
+**committee** means a geographical indications committee established under [section 53](#DLM390882)
 
 **country** includes a member of the World Trade Organization established by Article 1 of the WTO Agreement
 
-**Court** means the High Court
+**court** means the High Court
 
-**foreign geographical indication** has the meaning given to it in section [6(3)](#DLM390815)
+**foreign geographical indication** has the meaning given to it in [section 6(3)](#DLM390815)
 
-**foreign registered geographical indication** has the meaning given to it in section [7(3)](#DLM390819)
+**foreign registered geographical indication** has the meaning given to it in [section 7(3)](#DLM390819)
 
-**geographical indication** has the meaning given to it in section [6(1)](#DLM390815)
+**geographical indication** has the meaning given to it in [section 6(1)](#DLM390815)
 
 **international agreement** means any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a party, and any arrangement between New Zealand and any other country, concerning the protection of geographical indications
 
-**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+**ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**New Zealand Geographic Board** means the New Zealand Geographic Board established under section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) of the [New Zealand Geographic Board Act 1946](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md)
+**New Zealand Geographic Board** means the New Zealand Geographic Board established under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) of the New Zealand Geographic Board Act 1946
 
-**New Zealand geographical indication** has the meaning given to it in section [6(2)](#DLM390815)
+**New Zealand geographical indication** has the meaning given to it in [section 6(2)](#DLM390815)
 
-**New Zealand registered geographical indication** has the meaning given to it in section [7(2)](#DLM390819)
+**New Zealand registered geographical indication** has the meaning given to it in [section 7(2)](#DLM390819)
 
 **person** includes the government of a country, a corporation sole, an incorporated or unincorporated body or person, and any association or combination of individual persons or incorporated or unincorporated persons
 
-**prescribed** means prescribed by regulations made under section [57](#DLM390887)
+**prescribed** means prescribed by regulations made under [section 57](#DLM390887)
 
-**register** means the register of registered geographical indications established under section [42](#DLM390869)
+**register** means the register of registered geographical indications established under [section 42](#DLM390869)
 
-**registered geographical indication** has the meaning given to it in section [7(1)](#DLM390819)
+**registered geographical indication** has the meaning given to it in [section 7(1)](#DLM390819)
 
-**Registrar** means the Registrar of Registered Geographical Indications appointed under section [34](#DLM390859)
+**Registrar** means the Registrar of Registered Geographical Indications appointed under [section 34](#DLM390859)
 
 **spirit** means a potable alcoholic distillate, including whisky, brandy, rum, gin, and vodka, produced by distillation of fermented liquor derived from food sources, so as to have the taste, aroma, and other characteristics generally attributable to that particular spirit
 
-**Surveyor-General** means the Surveyor-General appointed under section [5](../2002/12-cadastral-survey-act-2002.md#DLM142447) of the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994)
+**Surveyor-General** means the Surveyor-General appointed under [section 5](../2002/12-cadastral-survey-act-2002.md#DLM142447) of the Cadastral Survey Act 2002
 
 **trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to the supply or acquisition of goods
 
 **TRIPS Agreement** means the Agreement on Trade-Related Aspects of Intellectual Property set out in Annex 1C to the WTO Agreement
 
-**wine** has the same meaning as grape wine in section [4(1)](../2003/114-wine-act-2003.md#DLM222454) of the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446)
+**wine** has the same meaning as **grape wine** in [section 4(1)](../2003/114-wine-act-2003.md#DLM222454) of the Wine Act 2003
 
 **working day** means a day of the week other than—
 
 - (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 - (c) a day in the period beginning with 25 December in any year and,—
-  - (i) except in section [49](#DLM390877), ending with 2 January in the following year; or
-  - (ii) in section [49](#DLM390877), ending with 15 January in the following year
+  - (i) except in [section 49](#DLM390877), ending with 2 January in the following year; or
+  - (ii) in [section 49](#DLM390877), ending with 15 January in the following year
 
 **WTO Agreement** means the World Trade Organization Agreement adopted at Marrakesh on 15 April 1994, as revised or amended from time to time.
 
@@ -135,11 +147,11 @@ This Act binds the Crown.
 
 #### 7 What is registered geographical indication?
 
-(1) A **registered geographical indication** is a geographical indication that has been registered under section [8](#DLM390824).
+(1) A **registered geographical indication** is a geographical indication that has been registered under [section 8](#DLM390824).
 
-(2) A **New Zealand registered geographical indication** is a New Zealand geographical indication that has been registered under section [8](#DLM390824).
+(2) A **New Zealand registered geographical indication** is a New Zealand geographical indication that has been registered under [section 8](#DLM390824).
 
-(3) A **foreign registered geographical indication** is a foreign geographical indication that has been registered under section [8](#DLM390824).
+(3) A **foreign registered geographical indication** is a foreign geographical indication that has been registered under [section 8](#DLM390824).
 
 ### Registration
 
@@ -149,7 +161,7 @@ This Act binds the Crown.
 
 (1) The Registrar registers a geographical indication by entering it in the register.
 
-(2) The Registrar may register a geographical indication except in the cases set out in sections [10 to 15](#DLM390827).
+(2) The Registrar may register a geographical indication except in the cases set out in [sections 10 to 15](#DLM390827).
 
 <a id="DLM390825"></a>
 
@@ -203,7 +215,7 @@ The Registrar must not register a foreign geographical indication that is not, o
 
 - (a) it is identical to a trade mark; and
 - (b) the owner of the trade mark has in good faith applied for the registration in New Zealand of the trade mark in respect of identical goods or services; and
-- (c) the trade mark's deemed date of registration (as defined in section [5](../2002/49-trade-marks-act-2002.md#DLM164249) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)), if the trade mark were to be registered, is earlier than the date of the application for registration of the geographical indication.
+- (c) the trade mark's deemed date of registration (as defined in [section 5](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002), if the trade mark were to be registered, is earlier than the date of the application for registration of the geographical indication.
 
 (3) The Registrar must not register a geographical indication if it is identical to a trade mark and rights to the trade mark have been acquired through use in New Zealand in good faith in respect of identical goods or services.
 
@@ -221,7 +233,7 @@ The Registrar must not register a foreign geographical indication that is not, o
 
 - (a) it is identical to a trade mark; and
 - (b) the owner of the trade mark has in good faith applied for the registration in New Zealand of the trade mark in respect of similar goods or services; and
-- (c) the trade mark's deemed date of registration (as defined in section [5](../2002/49-trade-marks-act-2002.md#DLM164249) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)), if the trade mark were to be registered, is earlier than the date of the application for registration of the geographical indication; and
+- (c) the trade mark's deemed date of registration (as defined in [section 5](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002), if the trade mark were to be registered, is earlier than the date of the application for registration of the geographical indication; and
 - (d) its use is likely to deceive or confuse.
 
 (3) The Registrar must not register a geographical indication if—
@@ -244,7 +256,7 @@ The Registrar must not register a foreign geographical indication that is not, o
 
 - (a) it is similar to a trade mark; and
 - (b) the owner of the trade mark has in good faith applied for the registration in New Zealand of the trade mark in respect of identical goods or services; and
-- (c) the trade mark's deemed date of registration (as defined in section [5](../2002/49-trade-marks-act-2002.md#DLM164249) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)), if the trade mark were to be registered, is earlier than the date of the application for registration of the geographical indication; and
+- (c) the trade mark's deemed date of registration (as defined in [section 5](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002), if the trade mark were to be registered, is earlier than the date of the application for registration of the geographical indication; and
 - (d) its use is likely to deceive or confuse.
 
 (3) The Registrar must not register a geographical indication if—
@@ -267,7 +279,7 @@ The Registrar must not register a foreign geographical indication that is not, o
 
 - (a) it is similar to a trade mark; and
 - (b) the owner of the trade mark has in good faith applied for the registration in New Zealand of the trade mark in respect of similar goods or services; and
-- (c) the trade mark's deemed date of registration (as defined in section [5](../2002/49-trade-marks-act-2002.md#DLM164249) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)), if the trade mark were to be registered, is earlier than the date of the application for registration of the geographical indication; and
+- (c) the trade mark's deemed date of registration (as defined in [section 5](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002), if the trade mark were to be registered, is earlier than the date of the application for registration of the geographical indication; and
 - (d) its use is likely to deceive or confuse.
 
 (3) The Registrar must not register a geographical indication if—
@@ -280,12 +292,12 @@ The Registrar must not register a foreign geographical indication that is not, o
 
 #### 18 When restrictions on registration as geographical indication do not apply in relation to trade mark
 
-(1) The restrictions in sections [14 to 17](#DLM390831) do not apply, and the Registrar may register a geographical indication that is identical or confusingly similar to a trade mark, if—
+(1) The restrictions in [sections 14 to 17](#DLM390831) do not apply, and the Registrar may register a geographical indication that is identical or confusingly similar to a trade mark, if—
 
 - (a) the owner of the trade mark has consented to its registration as a geographical indication; or
 - (b) the Registrar considers that the geographical indication may co-exist with the trade mark.
 
-(2) In making a decision under subsection [(1)(b)](#DLM390835), the Registrar must have regard to the following factors:
+(2) In making a decision under subsection (1)(b), the Registrar must have regard to the following factors:
 
 - (a) the geographical indication's history of use in good faith in New Zealand:
 - (b) recognition of the geographical indication in New Zealand as a geographical indication:
@@ -298,29 +310,29 @@ The Registrar must not register a foreign geographical indication that is not, o
 
 #### 19 Registrar may register homonymous geographical indication
 
-(1) The Registrar may register a homonymous geographical indication under section [8](#DLM390824).
+(1) The Registrar may register a homonymous geographical indication under [section 8](#DLM390824).
 
 (2) A **homonymous geographical indication** is—
 
 - (a) a geographical indication for a wine that has the same spelling as, or sounds the same as,—
   - (i) a registered geographical indication for a wine having a different geographical origin; or
-  - (ii) a geographical indication for a wine having a different geographical origin for which an application for registration under section [36](#DLM390862) has been made; or
+  - (ii) a geographical indication for a wine having a different geographical origin for which an application for registration under [section 36](#DLM390862) has been made; or
 - (b) a geographical indication for a spirit that has the same spelling as, or sounds the same as,—
   - (i) a registered geographical indication for a spirit having a different geographical origin; or
-  - (ii) a geographical indication for a spirit having a different geographical origin for which an application for registration under section [36](#DLM390862) has been made.
+  - (ii) a geographical indication for a spirit having a different geographical origin for which an application for registration under [section 36](#DLM390862) has been made.
 
 <a id="DLM390839"></a>
 
 #### 20 Registrar may impose conditions when registering homonymous geographical indication
 
-(1) For the purposes of section [19](#DLM390837), the Registrar may register the homonymous geographical indication with conditions, or alter the register under sections [46](#DLM390873) and [47](#DLM390874) to include conditions for the use of the earlier registered geographical indication, or both.
+(1) For the purposes of [section 19](#DLM390837), the Registrar may register the homonymous geographical indication with conditions, or alter the register under [sections 46](#DLM390873) and [47](#DLM390874) to include conditions for the use of the earlier registered geographical indication, or both.
 
-(2) In deciding what conditions (if any) to impose under subsection [(1)](#DLM390839), the Registrar must take into account—
+(2) In deciding what conditions (if any) to impose under subsection (1), the Registrar must take into account—
 
 - (a) the need for the equitable treatment of the producers of the wines or spirits to which the geographical indications relate; and
 - (b) the need to ensure that consumers are not misled.
 
-Restrictions on use of registered geographical indications
+### Restrictions on use of registered geographical indications
 
 <a id="DLM390840"></a>
 
@@ -362,7 +374,7 @@ A person may use a foreign registered geographical indication or indications in 
 
 #### 25 Additional rules relating to restrictions on use
 
-The restrictions in sections [21 to 24](#DLM390840) on the use of a registered geographical indication apply whether or not—
+The restrictions in [sections 21 to 24](#DLM390840) on the use of a registered geographical indication apply whether or not—
 
 - (a) the true origin of the wine or spirit is indicated; or
 - (b) the registered geographical indication is used in translation; or
@@ -372,7 +384,7 @@ The restrictions in sections [21 to 24](#DLM390840) on the use of a registered g
 
 #### 26 Use of certain information not use of registered geographical indication
 
-For the purposes of sections [21 to 25](#DLM390840), the use by a person (**A**) of any or all of the following information, in the course of trade and not in such a manner as to mislead the public, does not of itself constitute the use of a registered geographical indication in relation to a wine or spirit:
+For the purposes of [sections 21 to 25](#DLM390840), the use by a person (**A**) of any or all of the following information, in the course of trade and not in such a manner as to mislead the public, does not of itself constitute the use of a registered geographical indication in relation to a wine or spirit:
 
 - (a) A's name or the name of A's predecessor in business:
 - (b) a statement indicating the address where the wine or spirit was produced or bottled.
@@ -383,54 +395,54 @@ For the purposes of sections [21 to 25](#DLM390840), the use by a person (**A**)
 
 #### 27 Wine or spirit never in New Zealand or in transit only
 
-The restrictions on the use of a registered geographical indication in sections [21 to 24](#DLM390840) do not apply in respect of a wine or spirit that is—
+The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) do not apply in respect of a wine or spirit that is—
 
 - (a) never in New Zealand; or
-- (b) in New Zealand only for the purpose of transit from 1 country to another, neither of which is New Zealand.
+- (b) in New Zealand only for the purpose of transit from one country to another, neither of which is New Zealand.
 
 <a id="DLM390848"></a>
 
 #### 28 Bottling pre-dating registration of registered geographical indication
 
-The restrictions on the use of a registered geographical indication in sections [21 to 24](#DLM390840) do not apply in respect of a wine or spirit that was bottled or was being bottled before the registered geographical indication relating to the wine or spirit was registered under this Act.
+The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) do not apply in respect of a wine or spirit that was bottled or was being bottled before the registered geographical indication relating to the wine or spirit was registered under this Act.
 
 <a id="DLM390849"></a>
 
 #### 29 Continuous use
 
-(1) The restrictions on the use of a registered geographical indication in sections [21 to 24](#DLM390840) do not apply in respect of the continued and similar use by any New Zealand person or entity (**N**) of a term that is a registered geographical indication if N has used the term in a continuous manner in trade in relation to a wine or spirit in New Zealand—
+(1) The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) do not apply in respect of the continued and similar use by any New Zealand person or entity (**N**) of a term that is a registered geographical indication if N has used the term in a continuous manner in trade in relation to a wine or spirit in New Zealand—
 
 - (a) in good faith since before 15 April 1994; or
 - (b) for at least 10 years before 15 April 1994.
 
-(2) In subsection [(1)](#DLM390849), **New Zealand person or entity** includes—
+(2) In subsection (1), **New Zealand person or entity** includes—
 
 - (a) the Government of New Zealand:
 - (b) a New Zealand citizen:
 - (c) in the case of a natural person, a person who is ordinarily resident or domiciled in New Zealand:
 - (d) a body corporate established by or under New Zealand law:
 - (e) an unincorporated association established in New Zealand:
-- (f) an association of any of the persons or entities in paragraphs [(a) to (e)](#DLM390849).
+- (f) an association of any of the persons or entities in paragraphs (a) to (e).
 
 <a id="DLM390851"></a>
 
 #### 30 Trade mark pre-dating registration of registered geographical indication
 
-(1) The restrictions on the use of a registered geographical indication in sections [21 to 24](#DLM390840) do not apply in respect of the use of a trade mark if, before the effective date,—
+(1) The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) do not apply in respect of the use of a trade mark if, before the effective date,—
 
 - (a) the trade mark has been registered in New Zealand; or
 - (b) registration of the trade mark in New Zealand has been applied for in good faith; or
 - (c) rights to the trade mark have been acquired by use in New Zealand in good faith.
 
-(2) In subsection [(1)](#DLM390851), **effective date** means the later of 1 January 1995 and the date on which protection of the geographical indication in its country of origin began.
+(2) In subsection (1), **effective date** means the later of 1 January 1995 and the date on which protection of the geographical indication in its country of origin began.
 
 <a id="DLM390853"></a>
 
 #### 31 Use of registered geographical indication in unregistered trade mark after 5 years after adverse use generally known
 
-(1) The restrictions on the use of a registered geographical indication in sections [21 to 24](#DLM390840) cease to apply to the use not in bad faith of a registered geographical indication in an unregistered trade mark after 5 years after its adverse use became generally known in New Zealand.
+(1) The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) cease to apply to the use not in bad faith of a registered geographical indication in an unregistered trade mark after 5 years after its adverse use became generally known in New Zealand.
 
-(2) In subsection [(1)](#DLM390853), **adverse use** means use of a registered geographical indication in an unregistered trade mark in contravention of the restrictions contained in sections [21 to 24](#DLM390840).
+(2) In subsection (1), **adverse use** means use of a registered geographical indication in an unregistered trade mark in contravention of the restrictions contained in [sections 21 to 24](#DLM390840).
 
 <a id="DLM390855"></a>
 
@@ -438,15 +450,15 @@ The restrictions on the use of a registered geographical indication in sections 
 
 (1) This section applies when a registered geographical indication and an unregistered geographical indication are homonymous.
 
-(2) The restrictions on the use of a registered geographical indication in sections [21 to 24](#DLM390840) do not apply to the use of an unregistered geographical indication for a wine or spirit that originates in the geographical origin to which the unregistered geographical indication relates.
+(2) The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) do not apply to the use of an unregistered geographical indication for a wine or spirit that originates in the geographical origin to which the unregistered geographical indication relates.
 
 ### Effect of breach of restriction
 
 <a id="DLM390857"></a>
 
-#### 33 Breach of restriction on use of registered geographical indication is breach of [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
+#### 33 Breach of restriction on use of registered geographical indication is breach of Fair Trading Act 1986
 
-A person who contravenes any of sections [21 to 24](#DLM390840) contravenes section [9](../1986/121-fair-trading-act-1986.md#DLM96903) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) and the provisions of that Act apply accordingly.
+A person who contravenes any of [sections 21 to 24](#DLM390840) contravenes [section 9](../1986/121-fair-trading-act-1986.md#DLM96903) of the Fair Trading Act 1986 and the provisions of that Act apply accordingly.
 
 ### Registrar
 
@@ -456,7 +468,7 @@ A person who contravenes any of sections [21 to 24](#DLM390840) contravenes sect
 
 (1) There must be a Registrar of Registered Geographical Indications appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(2) The Registrar must be an officer or employee of the Ministry, and his or her appointment may be held either separately or in conjunction with any other office in the Ministry.
+(2) The Registrar must be an officer or employee of the ministry, and his or her appointment may be held either separately or in conjunction with any other office in the ministry.
 
 <a id="DLM390860"></a>
 
@@ -481,7 +493,7 @@ An interested person may apply in the prescribed form and on payment of the pres
 
 #### 37 Registrar must deal with application according to prescribed procedure
 
-(1) The Registrar must deal with the application according to the procedure prescribed by regulations made under section [57](#DLM390887).
+(1) The Registrar must deal with the application according to the procedure prescribed by regulations made under [section 57](#DLM390887).
 
 (2) Those regulations may include regulations for—
 
@@ -519,9 +531,9 @@ If the Registrar thinks it necessary, the Registrar may obtain advice on, and ma
 (1) The Registrar must not, without giving an interested person an opportunity of being heard, adversely exercise any discretionary or other power under this Act or regulations made under this Act in relation to—
 
 - (a) a registered geographical indication; or
-- (b) a geographical indication that is the subject of an application for registration under section [8](#DLM390824).
+- (b) a geographical indication that is the subject of an application for registration under [section 8](#DLM390824).
 
-(2) Regulations made under section [57](#DLM390887) may prescribe the procedure for the opportunity to be heard.
+(2) Regulations made under [section 57](#DLM390887) may prescribe the procedure for the opportunity to be heard.
 
 <a id="DLM390867"></a>
 
@@ -539,8 +551,8 @@ The Registrar may register a geographical indication with conditions as the Regi
 
 (2) The register must contain 2 parts, as follows:
 
-- (a) Part 1, for all registered geographical indications except those to which paragraph [(b)](#DLM390869) refers:
-- (b) Part 2, for geographical indications that have been registered in accordance with regulations made under section [57(j)](#DLM390887).
+- (a) Part 1, for all registered geographical indications except those to which paragraph (b) refers:
+- (b) Part 2, for geographical indications that have been registered in accordance with regulations made under [section 57(j)](#DLM390887).
 
 (3) The register must specify, in respect of each registered geographical indication,—
 
@@ -580,11 +592,11 @@ If satisfied that there is an obvious error in, or omission from, the register, 
 
 - (a) in the case of a foreign geographical indication, it is not, or has ceased to be, protected in its country of origin:
 - (b) it has fallen into disuse in its country of origin:
-- (c) it should not have been registered because it did not meet the requirements of the definition of a geographical indication in section [6(1)](#DLM390815):
-- (d) it should not have been registered because it fell under 1 or more of the restrictions in sections [10 to 15](#DLM390827):
+- (c) it should not have been registered because it did not meet the requirements of the definition of a geographical indication in [section 6(1)](#DLM390815):
+- (d) it should not have been registered because it fell under 1 or more of the restrictions in [sections 10 to 15](#DLM390827):
 - (e) it has become a term customary in common language as the common name for a wine or spirit in New Zealand.
 
-(2) The Registrar may remove a registered geographical indication under subsection [(1)](#DLM390872) on his or her own initiative, or on the application of any interested person.
+(2) The Registrar may remove a registered geographical indication under subsection (1) on his or her own initiative, or on the application of any interested person.
 
 (3) The Registrar may refuse an application for removal that in the Registrar's opinion is vexatious or frivolous.
 
@@ -600,7 +612,7 @@ If satisfied that there is an obvious error in, or omission from, the register, 
 
 #### 47 Procedure for removal or alteration
 
-(1) Before removing a registered geographical indication from the register or altering the register, the Registrar must follow the procedure prescribed by regulations made under section [57](#DLM390887).
+(1) Before removing a registered geographical indication from the register or altering the register, the Registrar must follow the procedure prescribed by regulations made under [section 57](#DLM390887).
 
 (2) Those regulations may include regulations for—
 
@@ -614,32 +626,32 @@ If satisfied that there is an obvious error in, or omission from, the register, 
 
 #### 48 Appeals in relation to Registrar's decisions
 
-A person who is aggrieved by a decision of the Registrar under this Act may appeal to the Court.
+A person who is aggrieved by a decision of the Registrar under this Act may appeal to the court.
 
 <a id="DLM390877"></a>
 
 #### 49 Notice of appeal
 
-Notice of an appeal under section [48](#DLM390876) must be filed in the Court and served on the Registrar within 20 working days after the date on which the decision appealed against was given.
+Notice of an appeal under [section 48](#DLM390876) must be filed in the court and served on the Registrar within 20 working days after the date on which the decision appealed against was given.
 
 <a id="DLM390878"></a>
 
 #### 50 Hearing of appeal
 
-(1) On an appeal, the Court must hear the Registrar and the parties.
+(1) On an appeal, the court must hear the Registrar and the parties.
 
-(2) An appeal must be heard only on the materials stated by the Registrar unless a party, either in the manner prescribed or by leave of the Court, brings forward further material for the consideration of the Court.
+(2) An appeal must be heard only on the materials stated by the Registrar unless a party, either in the manner prescribed or by leave of the court, brings forward further material for the consideration of the court.
 
 (3) In the case of an appeal against the acceptance of an application for registration of a geographical indication, or the registration of a geographical indication,—
 
-- (a) no further grounds are permitted by the person opposing the application or registration, other than those stated by the person opposing, except with the permission of the Court; and
-- (b) if further grounds of objection are permitted, the applicant for registration may, on giving notice as prescribed in regulations made under section [57](#DLM390887), withdraw the application without paying the costs of the person opposing.
+- (a) no further grounds are permitted by the person opposing the application or registration, other than those stated by the person opposing, except with the permission of the court; and
+- (b) if further grounds of objection are permitted, the applicant for registration may, on giving notice as prescribed in regulations made under [section 57](#DLM390887), withdraw the application without paying the costs of the person opposing.
 
 <a id="DLM390879"></a>
 
 #### 51 Determination of appeal
 
-In determining an appeal, the Court may—
+In determining an appeal, the court may—
 
 - (a) confirm, modify, or reverse the Registrar's decision or any part of it:
 - (b) exercise any of the powers that could have been exercised by the Registrar in relation to the matter to which the appeal relates.
@@ -648,7 +660,7 @@ In determining an appeal, the Court may—
 
 #### 52 Provisions pending determination of appeal
 
-The decision to which an appeal under this Act relates remains in full force pending the determination of the appeal unless the Court orders otherwise.
+The decision to which an appeal under this Act relates remains in full force pending the determination of the appeal unless the court orders otherwise.
 
 ### Geographical indications committees
 
@@ -662,7 +674,7 @@ The decision to which an appeal under this Act relates remains in full force pen
 - (b) alteration of a registered geographical indication:
 - (c) removal of a registered geographical indication from the register.
 
-(2) In deciding whether or not to establish a geographical indications committee under subsection [(1)](#DLM390882) in relation to an application for registration of a geographical indication, the Registrar must have regard to the following factors:
+(2) In deciding whether or not to establish a geographical indications committee under subsection (1) in relation to an application for registration of a geographical indication, the Registrar must have regard to the following factors:
 
 - (a) whether any person opposes or, in the opinion of the Registrar, is likely to oppose the application for registration:
 - (b) whether the application is supported by the relevant national and regional organisations representing the wine or spirits industry, as the case may be:
@@ -686,9 +698,9 @@ The decision to which an appeal under this Act relates remains in full force pen
 - (b) a member of the New Zealand Geographic Board, who is not the Surveyor-General, acting in his or her capacity as a member of that board:
 - (c) 1 or more persons who, in the Registrar's opinion, have appropriate knowledge of the wine or spirits industry, as the case may be.
 
-(3) Subsection [(2)(a)](#DLM390883) or [(b)](#DLM390883) does not apply if the matter on which the Registrar requires advice does not relate to boundaries or place names respectively.
+(3) Subsection (2)(a) or (b) does not apply if the matter on which the Registrar requires advice does not relate to boundaries or place names respectively.
 
-(4) In appointing a person under subsection [(2)(c)](#DLM390883), the Registrar must first consult the relevant national and regional organisations representing the wine or spirits industry, as the case may be.
+(4) In appointing a person under subsection (2)(c), the Registrar must first consult the relevant national and regional organisations representing the wine or spirits industry, as the case may be.
 
 (5) The Registrar may appoint as members of the committee any other persons who, in the opinion of the Registrar, have appropriate knowledge or expertise in relation to the matter to be considered by the committee.
 
@@ -744,7 +756,7 @@ Nothing in this Act affects a geographical indication that is not a registered g
 
 <a id="DLM390889"></a>
 
-#### 59 Act does not affect [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446)
+#### 59 Act does not affect Wine Act 2003
 
 Nothing in this Act affects the operation of the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446).
 
@@ -756,13 +768,13 @@ Nothing in this Act affects the operation of the New Zealand (Australia New Zeal
 
 <a id="DLM390891"></a>
 
-#### 61 Act does not limit [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
+#### 61 Act does not limit Fair Trading Act 1986
 
 Nothing in this Act limits the operation of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
 
 <a id="DLM390892"></a>
 
-#### 62 [Geographical Indications Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) repealed
+#### 62 Geographical Indications Act 1994 repealed
 
 The [Geographical Indications Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) is repealed.
 
@@ -772,11 +784,11 @@ SR 2008/64 (PCO 12921) 2008-04-14
 
 <a id="DLM390893"></a>
 
-#### 63 [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) amended
+#### 63 Trade Marks Act 2002 amended
 
-(1) Section [5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) is amended by repealing the definitions of **geographical indication**, **protected geographical indication**, and **specified goods**.
+(1) [Section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002 is amended by repealing the definitions of **geographical indication**, **protected geographical indication**, and **specified goods**.
 
-(2) Section [5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) is amended by inserting the following definition after the definition of **register**:
+(2) [Section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002 is amended by inserting the following definition after the definition of **register**:
 
 > **registered geographical indication** has the same meaning as in section 7(1) of the Geographical Indications (Wine and Spirits) Registration Act 2006
 
@@ -786,7 +798,7 @@ OIC
 
 [Section 5(1) defs](../2002/49-trade-marks-act-2002.md#DLM164249) Trade Marks Act 2002
 
-(3) Section [11](../2002/49-trade-marks-act-2002.md#DLM164450) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) is amended by inserting the following paragraph after paragraph [(a)](../2002/49-trade-marks-act-2002.md#DLM164450):
+(3) [Section 11](../2002/49-trade-marks-act-2002.md#DLM164450) of the Trade Marks Act 2002 is amended by inserting the following paragraph after paragraph (a):
 
 > - (ab) are subject to any rights arising out of a registered geographical indication; and
 
@@ -796,7 +808,7 @@ OIC
 
 [Section 11(ab)](../2002/49-trade-marks-act-2002.md#DLM164450) Trade Marks Act 2002
 
-(4) The [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) is amended by repealing section [20](../2002/49-trade-marks-act-2002.md#DLM164465) and substituting the following section:
+(4) The Trade Marks Act 2002 is amended by repealing [section 20](../2002/49-trade-marks-act-2002.md#DLM164465) and substituting the following section:
 
 > #### 20 Trade mark that contains registered geographical indication must not be registered
 >
@@ -822,7 +834,7 @@ OIC
 
 [Section 20](../2002/49-trade-marks-act-2002.md#DLM164465) Trade Marks Act 2002
 
-(5) Section [88](../2002/49-trade-marks-act-2002.md#DLM164677) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) is amended by repealing paragraph [(c)](../2002/49-trade-marks-act-2002.md#DLM164677) and substituting the following paragraph:
+(5) [Section 88](../2002/49-trade-marks-act-2002.md#DLM164677) of the Trade Marks Act 2002 is amended by repealing paragraph (c) and substituting the following paragraph:
 
 > - (c) rights under the Geographical Indications (Wine and Spirits) Registration Act 2006.
 
@@ -830,7 +842,7 @@ OIC
 
 [Section 88(c)](../2002/49-trade-marks-act-2002.md#DLM164677) Trade Marks Act 2002
 
-(6) The [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) is amended by inserting the following section after section [98](../2002/49-trade-marks-act-2002.md#DLM164694):
+(6) The Trade Marks Act 2002 is amended by inserting the following section after [section 98](../2002/49-trade-marks-act-2002.md#DLM164694):
 
 > #### 98A No infringement through use of registered geographical indication
 >
@@ -844,7 +856,7 @@ OIC
 
 #### 64 Other consequential amendments
 
-(1) Section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) of the [New Zealand Geographic Board Act 1946](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) is amended by inserting the following subsection after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md):
+(1) [Section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) of the New Zealand Geographic Board Act 1946 is amended by inserting the following subsection after subsection (1):
 
 > (1A) The Board also has the functions given to it by the Geographical Indications (Wine and Spirits) Registration Act 2006.
 
@@ -852,7 +864,7 @@ OIC
 
 [Section 8(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) New Zealand Geographic Board Act 1946
 
-(2) Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) is amended by inserting the following item in its appropriate alphabetical order:
+(2) [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975 is amended by inserting the following item in its appropriate alphabetical order:
 
 > Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006
 
@@ -862,22 +874,55 @@ OIC
 
 [Schedule 1 Part 2](../1975/9-ombudsmen-act-1975.md#DLM431204) Ombudsmen Act 1975
 
-(3) Schedule [1](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411384) of the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) is amended by omitting the item “Geographical Indications Act 1994” and substituting the item “Geographical Indications (Wine and Spirits) Registration Act 2006”.
+(3) [Schedule 1](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411384) of the Trans-Tasman Mutual Recognition Act 1997 is amended by omitting the item “Geographical Indications Act 1994” and substituting the item “Geographical Indications (Wine and Spirits) Registration Act 2006”.
 
 OIC Geographical
 
 [Schedule 1](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411384) Trans-Tasman Mutual Recognition Act 1997
 
-**Legislative history**
+**Notes**
 
-21 June 2005 Introduction (Bill 278-1)
+### 1 General
 
-13 December 2005 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a reprint of the Geographical Indications (Wine and Spirits) Registration Act 2006. The reprint incorporates all the amendments to the Geographical Indications (Wine and Spirits) Registration Act 2006 as at 14 April 2008, as specified in the list of amendments at the end of these notes.
 
-29 May 2006 Reported from Foreign Affairs, Defence and Trade Committee (Bill 278-2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-3 August 2006 Second reading
+### 2 Status of reprints
 
-7 November 2006 Committee of the whole House (Bill 278-3)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-14 November 2006 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Geographical Indications Act 1994 Repeal Order 2008 (SR 2008/64): [clause 2](../../../secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md#DLM1169136)
