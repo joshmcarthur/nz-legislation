@@ -10,7 +10,7 @@ gazetted: "2007-05-24"
 
 # Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/121/en/2008-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/121/en/2008-04-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 15 April 2008
 
@@ -76,17 +76,17 @@ These regulations, which come into force on 1 July 2007, adjust the amount speci
 
 Under section [71M(1)(a)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121714), the rate of parental leave payment payable to an employee is the lesser of—
 
-- $372.12 per week (as from 1 July 2006); and
-- the greater of—
-  - 100% of the employee's ordinary weekly pay before the commencement of the parental leave; and
-  - 100% of the employee's average weekly earnings.
+- • $372.12 per week (as from 1 July 2006); and
+- • the greater of—
+  - • 100% of the employee's ordinary weekly pay before the commencement of the parental leave; and
+  - • 100% of the employee's average weekly earnings.
 
 Under section [71M(1A)(a)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121714), the rate of parental leave payment payable to a self-employed person is the lesser of—
 
-- $372.12 per week; and
-- the greater of—
-  - 100% of the self-employed person's average weekly earnings; and
-  - the minimum amount set under section [71OA](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121731).
+- • $372.12 per week; and
+- • the greater of—
+  - • 100% of the self-employed person's average weekly earnings; and
+  - • the minimum amount set under section [71OA](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121731).
 
 The amount of $372.12 per week must be adjusted by 1 July 2007 by any percentage movement upwards in average ordinary time weekly earnings. These regulations adjust the amount to $391.28.
 
