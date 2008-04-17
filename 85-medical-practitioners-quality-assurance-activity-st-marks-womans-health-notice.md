@@ -10,7 +10,7 @@ gazetted: "2003-05-01"
 
 # Medical Practitioners (Quality Assurance Activity: St Marks Woman's Health) Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/85-medical-practitioners-quality-assurance-activity-st-marks-womans-health-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/85-medical-practitioners-quality-assurance-activity-st-marks-womans-health-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/85-medical-practitioners-quality-assurance-activity-st-marks-womans-health-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/85/en/2008-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/85-medical-practitioners-quality-assurance-activity-st-marks-womans-health-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/85-medical-practitioners-quality-assurance-activity-st-marks-womans-health-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/85-medical-practitioners-quality-assurance-activity-st-marks-womans-health-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/85/en/2008-04-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 17 April 2008
 
