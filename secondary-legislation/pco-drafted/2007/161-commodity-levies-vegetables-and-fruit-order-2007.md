@@ -2,6 +2,7 @@
 title: "Commodity Levies (Vegetables and Fruit) Order 2007"
 work: "secondary-legislation/pco-drafted/2007/161"
 number: "SR 2007/161"
+made: "2007-06-18"
 gazetted: "2007-06-21"
 ---
 
@@ -9,17 +10,27 @@ gazetted: "2007-06-21"
 
 # Commodity Levies (Vegetables and Fruit) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/161-commodity-levies-vegetables-and-fruit-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/161-commodity-levies-vegetables-and-fruit-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/161-commodity-levies-vegetables-and-fruit-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/161/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/161-commodity-levies-vegetables-and-fruit-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/161-commodity-levies-vegetables-and-fruit-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/161-commodity-levies-vegetables-and-fruit-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/161/en/2008-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered by the Ministry of Agriculture and Forestry.
+**Version as at:** 17 April 2008
 
-<a id="DLM439769"></a>
+Anand Satyanand, Governor-General
 
-## Preamble
+**Order in Council**
 
 At Wellington this 18th day of June 2007
 
-Pursuant to section [4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+The Commodity Levies (Vegetables and Fruit) Order 2007 is administered by the Ministry of Agriculture and Forestry.
+
+Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
 
 <a id="DLM439772"></a>
 
@@ -50,17 +61,17 @@ In this order, unless the context otherwise requires,—
 
 **FOB value** means, in relation to any vegetables or fruit exported from New Zealand for which a customs entry is made, the free on board value of the vegetables or fruit specified in the declaration in, attached to, or forming part of, the customs entry
 
-**fresh tomatoes** —
+**fresh tomatoes**—
 
 - (a) means tomatoes grown in New Zealand for commercial purposes; but
 - (b) excludes tomatoes grown for commercial processing
 
-**fresh vegetables** means the following vegetables grown in New Zealand for commercial purposes (including fresh-cut vegetables)
+**fresh vegetables** means the following vegetables grown in New Zealand for commercial purposes (including fresh-cut vegetables):
 
 - (a) artichokes (Globe and Jerusalem), Asian vegetables, beans (excluding field dried beans), beetroot, boxthorn, broccoli, broccoflower, Brussels sprouts, burdock, cabbage, capsicums (including chilli peppers), carrots, cauliflower, celeriac, celery, chokos, courgettes (also known as zucchinis or scallopinis), cucumbers (including gherkins), eggplant (also known as aubergine), Florence fennel, garlic, garland chrysanthemum, herbs (including basil, bay, borage, caraway, chervil, chives, coriander, dill, fennel, horseradish, lemon balm, marigold, marjoram, mint, nasturtium, oregano, parsley, rosemary, sage, savory, sorrel, tarragon, and thyme), Indian vegetables, kohlrabi, kumara, leeks, lettuces, marrows, melons (including water, green netted, honey dew, bitter, rock, white musk, and prince), okra, onions (including shallots), parsnips, peas (excluding field dried peas), puha, pumpkin, purslane, radishes (including Chinese radish and daikon), rakkyo, rhubarb, salad leaves, salsify, scorzonera, silverbeet, spinach (including water spinach), spring onions, sprouted beans and seeds, squash (excluding squash exported from New Zealand), swedes, sweetcorn (including baby corn), taro, turnips, ulluca, watercress, witloof (also known as chicory or endive), yakon, and yams; but
 - (b) excludes vegetables grown for commercial processing
 
-**fruit** means the following fruit grown in New Zealand for commercial purposes
+**fruit** means the following fruit grown in New Zealand for commercial purposes:
 
 - (a) apples, Asian pears, avocados, babacos, casanas, cherimoyas, citrus (including grapefruit, lemons, limes, mandarins, oranges, and tangelos), European pears, feijoas, guavas, kiwifruit, loquats, passionfruit, persimmons, quinces, sapotes, summerfruit (including apricots, cherries, nectarines, peaches, and plums), and tamarillos; and
 - (b) the hybrids of the fruit listed in paragraph (a); but
@@ -72,11 +83,11 @@ In this order, unless the context otherwise requires,—
 
 **HortNZ** means Horticulture New Zealand Incorporated
 
-**levy** means the levy imposed by clause [5](#DLM440012)
+**levy** means the levy imposed by [clause 5](#DLM440012)
 
 **levy year** means a period of 12 months beginning on 1 October and ending on 30 September, except that the first levy year will begin on the commencement of this order and end on 30 September 2008
 
-**mediator** means a person appointed under clause [28](#DLM440042) to resolve a dispute
+**mediator** means a person appointed under [clause 28](#DLM440042) to resolve a dispute
 
 **notional process value** means the amount of money that, in the opinion of HortNZ, the grower would have received if, immediately before the vegetables or fruit were processed, the grower had sold the vegetables or fruit to a similar processor situated in the same locality as the grower
 
@@ -113,9 +124,7 @@ This order applies to—
 
 (2) The levy is payable to HortNZ.
 
-<a id="DLM440013"></a>
-
-## Part Responsibility for payment of levy
+### Responsibility for payment of levy
 
 <a id="DLM440014"></a>
 
@@ -147,15 +156,13 @@ This order applies to—
 
 A collection agent who pays the levy may charge a collection fee of not more than 10% of the amount of levy collected (exclusive of GST) plus the GST payable on the fee by deducting the amount before paying the levy to HortNZ.
 
-<a id="DLM440017"></a>
-
-## Part Determination of levy
+### Determination of levy
 
 <a id="DLM440018"></a>
 
 #### 9 Rate of levy
 
-(1) Subject to subclause [(2)](#DLM440018), the levy on each of the vegetables and fruit listed in clause [4](#DLM440011) must be paid at a single rate.
+(1) Subject to subclause (2), the levy on each of the vegetables and fruit listed in [clause 4](#DLM440011) must be paid at a single rate.
 
 (2) The levy imposed on fresh vegetables must be paid at 2 rates, being a rate for fresh vegetables—
 
@@ -171,7 +178,7 @@ A collection agent who pays the levy may charge a collection fee of not more tha
 - (a) the commodity is exported, when the levy will be calculated as a percentage of the FOB value; or
 - (b) the commodity is processed prior to the first point of sale, when the levy will be a percentage of the notional process value that, in the opinion of HortNZ, the grower would have received for it if, immediately before it was processed, the grower had sold it to a similar processor situated in the same locality.
 
-(2) The price or value referred to in subclause [(1)](#DLM440019) is, in each case, the price or value before the deduction of any costs or charges and exclusive of GST.
+(2) The price or value referred to in subclause (1) is, in each case, the price or value before the deduction of any costs or charges and exclusive of GST.
 
 <a id="DLM440020"></a>
 
@@ -205,30 +212,28 @@ A collection agent who pays the levy may charge a collection fee of not more tha
 - (e) the potatoes levy rate must be set by a vote at the HortNZ Potato Product Group annual general meeting:
 - (f) the process vegetables levy rate must be set by a vote at the HortNZ Process Vegetable Product Group annual general meeting.
 
-(3) If the levy rates are not set under subclause [(2)](#DLM440021) before the beginning of a levy year, the levy for that year is payable at the rates last set under this clause.
+(3) If the levy rates are not set under subclause (2) before the beginning of a levy year, the levy for that year is payable at the rates last set under this clause.
 
 <a id="DLM440022"></a>
 
 #### 13 Notification of rates of levy
 
-(1) If any new levy rate set under clause [12](#DLM440021) differs from the levy rate applying in the previous year, HortNZ must notify the new levy rate, as soon as practicable after setting the rate,—
+(1) If any new levy rate set under [clause 12](#DLM440021) differs from the levy rate applying in the previous year, HortNZ must notify the new levy rate, as soon as practicable after setting the rate,—
 
 - (a) for fruit—
-  - (i) in The Orchardist ; and
+  - (i) in *The Orchardist*; and
   - (ii) in the HortNZ email newsletter; and
   - (iii) by direct mail to all fruit growers and relevant collection agents known to HortNZ; and
-  - (iv) in the *Gazette* ; and
+  - (iv) in the *Gazette*; and
 - (b) for vegetables—
-  - (i) in the Grower ; and
+  - (i) in the *Grower*; and
   - (ii) in the HortNZ email newsletter; and
   - (iii) by direct mail to all vegetable growers and relevant collection agents known to HortNZ; and
   - (iv) in the *Gazette*.
 
-(2) If The Orchardist or the Grower cease to be published, the Minister of Agriculture may, by notice in the *Gazette*, specify a publication for the time being for the purposes of this order.
+(2) If *The Orchardist* or the *Grower* cease to be published, the Minister of Agriculture may, by notice in the *Gazette*, specify a publication for the time being for the purposes of this order.
 
-<a id="DLM440023"></a>
-
-## Part Payment of levy
+### Payment of levy
 
 <a id="DLM440024"></a>
 
@@ -264,9 +269,7 @@ A collection agent who pays the levy may charge a collection fee of not more tha
 
 (2) The chief executive must pay that amount to HortNZ.
 
-<a id="DLM440028"></a>
-
-## Part Expenditure of levy money by HortNZ
+### Expenditure of levy money by HortNZ
 
 <a id="DLM440029"></a>
 
@@ -285,7 +288,7 @@ A collection agent who pays the levy may charge a collection fee of not more tha
 
 #### 19 Purposes for which levy money may be spent
 
-Subject to clause [18](#DLM440029), HortNZ may spend the levy money for any of the following general purposes, as relevant to each of the vegetables and fruit listed in clause [4](#DLM440011):
+Subject to [clause 18](#DLM440029), HortNZ may spend the levy money for any of the following general purposes, as relevant to each of the vegetables and fruit listed in [clause 4](#DLM440011):
 
 - (a) research and development:
 - (b) development of quality assurance:
@@ -319,20 +322,18 @@ HortNZ must consult on how it is to spend its levy money by consulting—
   - (i) New Zealand Asparagus Council Incorporated; and
   - (ii) New Zealand Kabocha Council Incorporated.
 
-<a id="DLM440032"></a>
-
-## Part Record-keeping requirements and confidentiality of information provided to HortNZ
+### Record-keeping requirements and confidentiality of information provided to HortNZ
 
 <a id="DLM440033"></a>
 
-#### 21 Returns must be. supplied to HortNZ
+#### 21 Returns must be supplied to HortNZ
 
 (1) A payment of levy money to HortNZ by a grower or collection agent must state—
 
-- (a) the value of and the kinds of vegetables or fruit listed in clause [4](#DLM440011) to which the payment relates; and
+- (a) the value of and the kinds of vegetables or fruit listed in [clause 4](#DLM440011) to which the payment relates; and
 - (b) in the case of a return by a collection agent, the name of the grower.
 
-(2) Growers and collection agents must, as soon as is reasonably practicable after receiving a written request from HortNZ for information required for determining the amount of levy payable, supply the information kept in accordance with clauses [22](#DLM440034) and [23](#DLM440035), as applicable, in writing to HortNZ.
+(2) Growers and collection agents must, as soon as is reasonably practicable after receiving a written request from HortNZ for information required for determining the amount of levy payable, supply the information kept in accordance with [clauses 22](#DLM440034) and [23](#DLM440035), as applicable, in writing to HortNZ.
 
 <a id="DLM440034"></a>
 
@@ -363,9 +364,9 @@ Levy collection agents must keep the following records:
 
 #### 24 Records to be kept by HortNZ
 
-HortNZ must, in each levy year, for each kind of vegetable and fruit listed in clause [4](#DLM440011), keep records of,—
+HortNZ must, in each levy year, for each kind of vegetable and fruit listed in [clause 4](#DLM440011), keep records of,—
 
-- (a) for each amount of levy paid to it in the levy year, and in relation. to each amount,—
+- (a) for each amount of levy paid to it in the levy year, and in relation to each amount,—
   - (i) the date on which each levy is received; and
   - (ii) the person who pays the levy in each case; and
 - (b) how the levy money—
@@ -379,7 +380,7 @@ HortNZ must, in each levy year, for each kind of vegetable and fruit listed in c
 
 #### 25 Records must be retained for 2 years
 
-The records made under clauses [22](#DLM440034), [23](#DLM440035), and [24](#DLM440036) must be retained for not less than 2 years from the date of the payment of the levy to which they relate.
+The records made under [clauses 22](#DLM440034), [23](#DLM440035), and [24](#DLM440036) must be retained for not less than 2 years from the date of the payment of the levy to which they relate.
 
 <a id="DLM440038"></a>
 
@@ -390,33 +391,29 @@ The records made under clauses [22](#DLM440034), [23](#DLM440035), and [24](#DLM
 - (a) under or because of this order; or
 - (b) under the Act in relation to this order.
 
-(2) Subclause [(1)](#DLM440038) does not prevent HortNZ from disclosing or using information—
+(2) Subclause (1) does not prevent HortNZ from disclosing or using information—
 
 - (a) with the consent of the levy payer and every other identifiable person to whom it relates; or
 - (b) for the purposes of collecting levy money from each levy payer or levy collector; or
 - (c) for statistical or research purposes, if the information is in a form that does not identify any individual.
 
-(3) Subclause [(1)](#DLM440038) does not affect or prevent—
+(3) Subclause (1) does not affect or prevent—
 
 - (a) the disclosure of information for the purposes of—
-  - (i) an audit conducted under section [17](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227345) of the Act; or
-  - (ii) a statement required under section [25](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227355) of the Act; or
+  - (i) an audit conducted under [section 17](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227345) of the Act; or
+  - (ii) a statement required under [section 25](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227355) of the Act; or
 - (b) the giving of evidence in any legal proceedings taken under, or in relation to, this order or, in relation to this order, under the Act; or
 - (c) the disclosure of information required by law.
 
-<a id="DLM440039"></a>
-
-## Part Payment for compliance auditing
+### Payment for compliance auditing
 
 <a id="DLM440040"></a>
 
 #### 27 Remuneration of persons conducting compliance audits
 
-A person appointed as auditor under section [15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the Act must be remunerated by HortNZ at a rate determined by the Minister of Agriculture after consultation with HortNZ.
+A person appointed as auditor under [section 15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the Act must be remunerated by HortNZ at a rate determined by the Minister of Agriculture after consultation with HortNZ.
 
-<a id="DLM440041"></a>
-
-## Part Mediation of disputes
+### Mediation of disputes
 
 <a id="DLM440042"></a>
 
@@ -432,7 +429,7 @@ A person appointed as auditor under section [15](../../../act/public/1990/127-co
 (3) The mediator's appointment ends if—
 
 - (a) the parties to the dispute resolve it by agreement; or
-- (b) the mediator resolves the dispute under clause [35](#DLM440049).
+- (b) the mediator resolves the dispute under [clause 35](#DLM440049).
 
 <a id="DLM440043"></a>
 
@@ -445,7 +442,7 @@ A person appointed as auditor under section [15](../../../act/public/1990/127-co
 - (a) fix an amount or several amounts that must be paid to the mediator as remuneration; and
 - (b) specify the amount (if any) that each party must pay.
 
-(3) Each party must pay to the mediator the amount or amounts fixed and specified under subclause [(2)](#DLM440043).
+(3) Each party must pay to the mediator the amount or amounts fixed and specified under subclause (2).
 
 <a id="DLM440044"></a>
 
@@ -461,7 +458,7 @@ A mediator must—
 
 #### 31 Conferences to be held in private
 
-Only the parties to a dispute may attend a conference with the mediator, except when clause [32](#DLM440046) applies.
+Only the parties to a dispute may attend a conference with the mediator, except when [clause 32](#DLM440046) applies.
 
 <a id="DLM440046"></a>
 
@@ -500,7 +497,7 @@ The following persons may be heard at a conference with a mediator:
 - (a) the dispute has not been resolved at a conference of the parties with the mediator; or
 - (b) the dispute appears to the mediator to be unlikely to be resolved by the parties, whether or not they confer directly.
 
-(2) A mediator who resolves a dispute under subclause [(1)](#DLM440049) must give each of the parties notice of the mediator's decision, and the reasons for the decision, in person, by mail, or by email.
+(2) A mediator who resolves a dispute under subclause (1) must give each of the parties notice of the mediator's decision, and the reasons for the decision, in person, by mail, or by email.
 
 (3) The parties must comply with the mediator's decision.
 
@@ -514,14 +511,14 @@ Each party must pay the party's own costs in relation to the mediation.
 
 #### 37 Appeal to District Court
 
-(1) A party to a dispute who is dissatisfied with the mediator's decision under clause [35](#DLM440049) may appeal to a District Court against the decision.
+(1) A party to a dispute who is dissatisfied with the mediator's decision under [clause 35](#DLM440049) may appeal to a District Court against the decision.
 
 (2) The appeal must be brought by filing a notice of appeal—
 
 - (a) within 28 days after the date on which the mediator makes the decision; or
 - (b) within any longer time that a District Court Judge allows.
 
-(3) The Registrar of the Court must—
+(3) The Registrar of the court must—
 
 - (a) fix the time and place for the hearing of the appeal; and
 - (b) notify the appellant and the other parties to the dispute of the time and place; and
@@ -543,11 +540,9 @@ Each party must pay the party's own costs in relation to the mediation.
 
 (3) Amounts of levy that became payable under the Commodity Levies (Vegetables) Order 2001 and the Commodity Levies (Orchard Fruit) Order 2001 before 23 July 2007 continue to be due and payable as if that order had not been revoked.
 
-Rebecca Kitteridge,
+Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-for Clerk of the Executive Council.
-
-<a id="DLM440054"></a>
+<a id="DLM1344100"></a>
 
 ## Explanatory note
 
@@ -555,12 +550,57 @@ for Clerk of the Executive Council.
 
 This order comes into force on 23 July 2007. It replaces the Commodity Levies (Orchard Fruit) Order 2001 and the Commodity Levies (Vegetables) Order 2001.
 
-This order imposes a levy on the vegetables and fruit described in clause [4](#DLM440011).
+This order imposes a levy on the vegetables and fruit described in [clause 4](#DLM440011).
 
 The levy is payable by growers or collection agents to Horticulture New Zealand Incorporated.
 
-The order expires 6 years after it is made, by virtue of section [13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), unless it is revoked or extended before that date.
+The order expires 6 years after it is made, by virtue of [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), unless it is revoked or extended before that date.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 June 2007.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Commodity Levies (Vegetables and Fruit) Order 2007. The reprint incorporates all the amendments to the Commodity Levies (Vegetables and Fruit) Order 2007 as at 17 April 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
