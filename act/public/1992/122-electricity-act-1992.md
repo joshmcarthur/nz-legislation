@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2008-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 19 April 2008
 
 **Assent:** 17 December 1992
 
@@ -4135,21 +4135,18 @@ shall, until the contrary is proved, and without proof of the signature appended
 
 **fixed charge** means a charge levied for each customer connection in currency per time period (for example, cents per day).
 
-**Low-use consumer** means a domestic consumer who purchases less than 8000 kWh per year in respect of any domestic premises
-
-<details><summary>Amendment history</summary>
-
-- Low-use consumer: this definition was inserted, as from 18 October 2004, by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
-
-</details>
+**low-use consumer** means a domestic consumer of a type specified in the regulations.
 
 (3) The Governor-General may, by Order in Council, make regulations—
 
 - (a) requiring electricity providers to make available to domestic consumers 1 or more tariff options that include a fixed charge for delivered electricity to domestic premises at not more than a specified amount:
+- (ab) specifying which domestic consumers are low-use consumers (these types of consumer may, for example, vary according to the particular area of New Zealand in which the domestic premises are situated, or according to whether the domestic premises are the domestic consumer’s principal place of residence):
 - (b) regulating the variable (cents per kilowatt hour) charges in those required low fixed charge tariff options to ensure that low-use consumers would pay a lower total charge on that tariff option than on any similar alternative tariff option available from that electricity provider:
 - (c) regulating other charges and other terms and conditions of the contracts to which the low fixed charge tariff options in paragraph [(a)](#DLM283703) relate, to ensure that they are not, in the opinion of the Minister, unreasonably detrimental to the interests of low-use consumers:
 - (d) setting rules as to the offering, supply, advertisement, promotion, availability, and unbundling of regulated charging options:
-- (e) specifying criteria for the Minister to exempt electricity providers, or electricity providers in relation to particular areas, from the application of the regulations if, in the opinion of the Minister, the electricity providers materially comply with the objective of this section.
+- (e) specifying criteria for the Minister to exempt electricity providers, or electricity providers in relation to particular areas, from the application of the regulations if, in the opinion of the Minister,—
+  - (i) the electricity providers materially comply with the objective of this section; or
+  - (ii) the electricity providers would incur a significant or unreasonable cost to comply with the regulations.
 
 (3A) No electricity provider that is a customer trust or a community trust may pay a low-use consumer who is on the required low fixed charge tariff option a different rebate only because the consumer is on that tariff option.
 
@@ -4178,8 +4175,12 @@ shall, until the contrary is proved, and without proof of the signature appended
 <details><summary>Amendment history</summary>
 
 - Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section [16](../2001/40-electricity-amendment-act-2001.md#DLM97453) Electricity Amendment Act 2001 (2001 No 40). *See* section [19](../2001/40-electricity-amendment-act-2001.md#DLM97741) of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section [20](../2001/40-electricity-amendment-act-2001.md#DLM97746) (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section [21](../2001/40-electricity-amendment-act-2001.md#DLM97747) (for validations of actions by persons without electricity operator status).
+- Low-use consumer: this definition was inserted, as from 18 October 2004, by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(2) **low-use consumer**: substituted, on 19 April 2008, by [section 4(1)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123251) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
 - Subsection (3)(a) was amended, as from 18 October 2004, by section [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80) by omitting the words “or proportion calculated by reference to the total charge of the average or median domestic consumer”.
+- Section 172B(3)(ab): inserted, on 19 April 2008, by [section 4(2)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123251) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
 - Subsection (3)(b) was substituted, as from 18 October 2004, by section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
+- Section 172B(3)(e): substituted, on 19 April 2008, by [section 4(3)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123251) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
 - Subsections (3A) and (3B) were inserted, as from 18 October 2004, by section [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
 - Subsection (6) was repealed, as from 18 October 2004, by section [7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
 - Subsection (7)(d) was inserted, as from 18 October 2004, by section [7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
@@ -4304,9 +4305,17 @@ shall, until the contrary is proved, and without proof of the signature appended
 - (20) providing for terms and conditions for access to electricity meters by electricity retailers:
 - (21) providing for the introduction of time-of-use meters:
 - (22) providing for terms and conditions on which electricity retailers must offer prepayment meters to domestic consumers:
+- (22A) providing for the terms and conditions on which electricity retailers must provide domestic consumers with billing and payment options (for example, smoothed payments and redirection of income):
+- (22B) providing for the terms and conditions on which electricity retailers must provide domestic consumers with information about overdue accounts and disconnection processes:
 - (23) providing for terms and conditions (including metering arrangements) for purchase by electricity retailers of surplus electricity generated by generating units that are owned or operated by a consumer and that have an electricity generating capacity of less than 40,000 kWh in any financial year, subject to the electricity retailer not incurring ongoing financial losses as a result of those terms and conditions:
 - (24) providing for the provision of information on customer accounts:
+- (24A) providing for electricity retailers to proactively provide information about a particular domestic consumer or a particular domestic consumer’s account—
+  - (a) to the consumer; and
+  - (b) with the consumer’s authorisation, to Government agencies:
 - (25) providing for minimum terms and conditions in contracts between domestic consumers and electricity retailers or electricity distributors:
+- (25A) providing for the terms and conditions on which electricity retailers may and may not disconnect prescribed classes of domestic consumers:
+- (25B) providing for the terms and conditions on which electricity retailers must reconnect a domestic consumer’s electricity after a disconnection:
+- (25C) providing for the terms and conditions for the supply of electricity or line function services to domestic consumers by electricity retailers or electricity distributors:
 - (26) providing for the use of bonds by electricity retailers and electricity distributors:
 - (27) providing for the establishment of, and participation by electricity distributors and electricity retailers in, a complaints resolution system (which may include codes of practice) for the purpose of addressing complaints by any person (including potential consumers and owners and occupiers of land) relating to electricity retailers and electricity distributors, and setting out minimum requirements in relation to that system, including—
   - (a) provision for compensation up to a maximum of $20,000 to be awarded, and other actions to be taken, by the complaints resolution agency in relation to those complaints:
@@ -4329,6 +4338,8 @@ shall, until the contrary is proved, and without proof of the signature appended
 
 (3) The Commission and the Minister must ensure, before making a recommendation for any regulations under subsection [(1)(2)](#DLM283728), that those regulations do not provide for undue discrimination between electricity generators.
 
+(3A) Subsection (1)(24A) does not override the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
 (4) In this section, unless the context otherwise requires, **terms and conditions** includes both contractual matters and other types of arrangements and requirements.
 
 <details><summary>Amendment history</summary>
@@ -4336,6 +4347,13 @@ shall, until the contrary is proved, and without proof of the signature appended
 - Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section [16](../2001/40-electricity-amendment-act-2001.md#DLM97453) Electricity Amendment Act 2001 (2001 No 40). *See* section [19](../2001/40-electricity-amendment-act-2001.md#DLM97741) of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section [20](../2001/40-electricity-amendment-act-2001.md#DLM97746) (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section [21](../2001/40-electricity-amendment-act-2001.md#DLM97747) (for validations of actions by persons without electricity operator status).
 - Sections 172D to 172F were substituted, as from 18 October 2004, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
 - Section 172D(1)(10): amended, on 20 September 2007, by [section 5](../2007/53-electricity-amendment-act-2007.md#DLM968226) of the Electricity Amendment Act 2007 (2007 No 53).
+- Section 172D(1)(22A): inserted, on 19 April 2008, by [section 5(1)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123255) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)(22B): inserted, on 19 April 2008, by [section 5(1)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123255) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)(24A): inserted, on 19 April 2008, by [section 5(2)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123255) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)(25A): inserted, on 19 April 2008, by [section 5(3)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123255) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)(25B): inserted, on 19 April 2008, by [section 5(3)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123255) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(1)(25C): inserted, on 19 April 2008, by [section 5(3)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123255) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
+- Section 172D(3A): inserted, on 19 April 2008, by [section 5(4)](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123255) of the Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008 (2008 No 29).
 
 </details>
 
@@ -6085,12 +6103,14 @@ Section [174(1)](#DLM284138)
 
 ### 1 General
 
-This is an eprint of the Electricity Act 1992. It incorporates all the amendments to the Electricity Act 1992 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Electricity Act 1992. It incorporates all the amendments to the Electricity Act 1992 as at 19 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123243) (2008 No 29)
 
 [Electricity Amendment Act 2007](../2007/53-electricity-amendment-act-2007.md#DLM968218) (2007 No 53)
