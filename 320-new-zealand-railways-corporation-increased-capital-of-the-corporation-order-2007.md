@@ -10,7 +10,7 @@ gazetted: "2007-10-25"
 
 # New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/320/en/2008-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/320/en/2008-04-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 23 April 2008
 
@@ -61,6 +61,14 @@ The [New Zealand Railways Corporation (Increased Capital of the Corporation) Ord
 [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/85-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2006.md) (SR 2006/85)
 
 Diane Morcom,<br>Clerk of the Executive Council.
+
+<a id="DLM1348500"></a>
+
+## Explanatory note
+
+*This note is not part of the order, but is intended to indicate its general effect.*
+
+This order, which comes into force on the 28th day after the date of its notification in the *Gazette*, increases the capital of the New Zealand Railways Corporation from $124,512,246 (set under the New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2006) to $135,112,246.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
