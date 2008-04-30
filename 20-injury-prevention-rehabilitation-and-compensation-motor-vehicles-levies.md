@@ -10,9 +10,9 @@ gazetted: "2007-02-22"
 
 # Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/20-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/20-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/20-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/20/en/2008-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/20-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/20-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/20-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/20/en/2008-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2008
+**Version as at:** 30 April 2008
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007 are administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007: revoked, on 30 April 2008, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) of the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008 (SR 2008/105).
+
+</details>
 
 Pursuant to [sections 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -153,49 +159,49 @@ Levies calculated by applying the rates specified in [regulation 5](#DLM426330) 
 
 ## Schedule Classifications and levies
 
-[r 4](#DLM426329), [5](#DLM426330)
+[rr 4](#DLM426329), [5](#DLM426330)
 
-| **Classification unit number** | **Classification description** | **Annual rate of motor vehicle levy** <br>**($)** | **Annual rate of Motor Vehicle Account Residual levy** <br>**($)** | **Total** <br>**($)** |
-| --- | --- | --- | --- | --- |
-| 1 | Ambulances |  |  |  |
-|  | Fire brigade vehicles |  |  |  |
-|  | Hearses |  |  |  |
-|  | Exempted vehicles |  |  |  |
-|  | Trailers |  |  |  |
-|  | Holders of trade licences for trailers/caravans | Nil | Nil | Nil |
-|  | Petrol driven— |  |  |  |
-|  | motorcars |  |  |  |
-|  | self-propelled caravans |  |  |  |
-|  | mobile cranes |  |  |  |
-|  | passenger service vehicles |  |  |  |
-|  | All petrol driven motor vehicles not classified elsewhere |  |  |  |
-|  | Holders of trade licences for vehicles not classified elsewhere | 1.71 | 109.29 | 111.00 |
-| 3 | Petrol driven— |  |  |  |
-|  | mopeds |  |  |  |
-|  | tractors |  |  |  |
-|  | veteran vehicles |  |  |  |
-|  | vintage vehicles |  |  |  |
-|  | non-registered vehicles |  |  |  |
-|  | Holders of trade licences for— |  |  |  |
-|  | mopeds |  |  |  |
-|  | motor cycles up to and including 60 cc | 0.61 | 38.25 | 38.86 |
-| 4 | Petrol driven motor cycles |  |  |  |
-|  | Holders of trade licences for motor cycles 61 cc and over | 2.56 | 163.94 | 166.50 |
-| 5 | Petrol driven goods-service vehicles | 1.71 | 109.29 | 111.00 |
-| 6 | Non-petrol driven— |  |  |  |
-|  | motorcars |  |  |  |
-|  | self-propelled caravans |  |  |  |
-|  | mobile cranes |  |  |  |
-|  | passenger service vehicles |  |  |  |
-|  | All non-petrol driven motor vehicles not classified elsewhere | 89.04 | 109.29 | 198.33 |
-| 7 | Non-petrol driven— |  |  |  |
-|  | mopeds |  |  |  |
-|  | tractors |  |  |  |
-|  | veteran vehicles |  |  |  |
-|  | vintage vehicles |  |  |  |
-|  | non-registered vehicles | 31.16 | 38.25 | 69.41 |
-| 8 | Non-petrol driven motor cycles | 112.19 | 163.94 | 276.13 |
-| 9 | Non-petrol driven goods-service vehicles | 107.74 | 109.29 | 217.03 |
+| **Classification unit number** | **Classification description** |  | **Annual rate of motor vehicle levy** <br>**($)** | **Annual rate of Motor Vehicle Account Residual levy** <br>**($)** | **Total** <br>**($)** |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Ambulances |  |  |  |  |
+|  | Fire brigade vehicles |  |  |  |  |
+|  | Hearses |  |  |  |  |
+|  | Exempted vehicles |  |  |  |  |
+|  | Trailers |  |  |  |  |
+|  | Holders of trade licences for trailers/caravans |  | Nil | Nil | Nil |
+| 2 | Petrol driven— |  |  |  |  |
+|  |  | motorcars |  |  |  |
+|  |  | self-propelled caravans |  |  |  |
+|  |  | mobile cranes |  |  |  |
+|  |  | passenger service vehicles |  |  |  |
+|  | All petrol driven motor vehicles not classified elsewhere |  |  |  |  |
+|  | Holders of trade licences for vehicles not classified elsewhere |  | 1.71 | 109.29 | 111.00 |
+| 3 | Petrol driven— |  |  |  |  |
+|  |  | mopeds |  |  |  |
+|  |  | tractors |  |  |  |
+|  |  | veteran vehicles |  |  |  |
+|  |  | vintage vehicles |  |  |  |
+|  |  | non-registered vehicles |  |  |  |
+|  | Holders of trade licences for— |  |  |  |  |
+|  |  | mopeds |  |  |  |
+|  |  | motor cycles up to and including 60 cc | 0.61 | 38.25 | 38.86 |
+| 4 | Petrol driven motor cycles |  |  |  |  |
+|  | Holders of trade licences for motor cycles 61 cc and over |  | 2.56 | 163.94 | 166.50 |
+| 5 | Petrol driven goods-service vehicles |  | 1.71 | 109.29 | 111.00 |
+| 6 | Non-petrol driven— |  |  |  |  |
+|  |  | motorcars |  |  |  |
+|  |  | self-propelled caravans |  |  |  |
+|  |  | mobile cranes |  |  |  |
+|  |  | passenger service vehicles |  |  |  |
+|  | All non-petrol driven motor vehicles not classified elsewhere |  | 89.04 | 109.29 | 198.33 |
+| 7 | Non-petrol driven— |  |  |  |  |
+|  |  | mopeds |  |  |  |
+|  |  | tractors |  |  |  |
+|  |  | veteran vehicles |  |  |  |
+|  |  | vintage vehicles |  |  |  |
+|  |  | non-registered vehicles | 31.16 | 38.25 | 69.41 |
+| 8 | Non-petrol driven motor cycles |  | 112.19 | 163.94 | 276.13 |
+| 9 | Non-petrol driven goods-service vehicles |  | 107.74 | 109.29 | 217.03 |
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -203,11 +209,43 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 22 February 2007.
 
+**Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 14th day of April 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [sections 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008.
+
+#### 2 Commencement
+
+These regulations come into force on 30 April 2008.
+
+#### 8 Revocation and saving
+
+(1) *Amendment incorporated in the principal regulations*.
+
+(2) Despite subclause (1), the [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007](#DLM426178) continue to apply to the period starting on 1 July 2007 and ending on 30 June 2008 as if they had not been revoked.
+
+Rebecca Kitteridge,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 17 April 2008.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007. The reprint incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007 as at 18 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007. The reprint incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007 as at 30 April 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -247,3 +285,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008 (SR 2008/105): [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md)
