@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2008-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 May 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -292,6 +292,13 @@ For the purposes of section [147A](https://github.com/joshmcarthur/nz-legislatio
 - (h) any compensation payment or ex gratia payment—
   - (i) made to the person, on or after 26 October 2007, by or on behalf of the Crown; and
   - (ii) made because the person is a former patient of the Lake Alice Psychiatric Hospital.
+- (i) where the person or the person's spouse or partner is a member of a specified non-KiwiSaver scheme,—
+  - (i) any contributions made to that scheme on or after 1 May 2008 by, or in respect of, the member; and
+  - (ii) any interest that the member has in that scheme on or after 1 May 2008 except—
+    - (A) a withdrawal that the member has received from the scheme:
+    - (B) a withdrawal that the member is entitled to receive from the scheme on reaching the expected time of retirement:
+    - (C) a withdrawal that the member is entitled to receive from the scheme on leaving the employment in respect of which the scheme was constituted or established, or any employment covered by the scheme, before reaching the expected time of retirement:
+    - (D) a withdrawal that the member has applied to receive from the scheme that the member is permitted to receive under the provisions of the scheme.
 
 (1A) The exemptions in subclause (1)(f) and (h) apply only in respect of the first 12 months after the payment concerned is made.
 
@@ -305,6 +312,44 @@ For the purposes of section [147A](https://github.com/joshmcarthur/nz-legislatio
   - (iii) the Crown; and
 - (b) not intended to be legally binding on the parties, but recording their intentions on a package of measures related to Vietnam veterans and other veterans.
 
+(1D) In subclause (1)(i),—
+
+**expected time of retirement** means the member's expected age or date of retirement as defined in the provisions of the scheme
+
+**permitted**, in relation to a withdrawal or proposed withdrawal, means that the withdrawal is, or the proposed withdrawal if it were provided would be, permitted under the provisions of the scheme
+
+**proposed withdrawal** means a withdrawal that has been applied for, but has not yet been approved
+
+**provision** means a provision (express or implied) of either or both of the following:
+
+- (a) the deed that established the relevant trust or (as the case may be) the Act of the Parliament of New Zealand that constituted the relevant arrangement:
+- (b) any rules of the scheme
+
+**qualifying lock-in clause** means a provision of the scheme that—
+
+- (a) prevents a member of the scheme from making or receiving a withdrawal from the scheme until either or both of the following apply to the member:
+  - (i) he or she reaches the expected time of retirement:
+  - (ii) he or she leaves before reaching the expected time of retirement—
+    - (A) the employment in respect of which the scheme was constituted or established; or
+    - (B) any employment covered by the scheme; and
+- (b) may, but need not, be, or be accompanied by another provision of the scheme that is, a standard withdrawals clause
+
+**specified non-KiwiSaver scheme** or **scheme** means a scheme that is not a KiwiSaver scheme, but—
+
+- (a) is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); and
+- (b) whose provisions include a qualifying lock-in clause
+
+**standard withdrawals clause** means a provision of the scheme that permits a member of the scheme to make or receive a withdrawal from the scheme in circumstances that are, or are essentially, the same as those specified in all or any of the following clauses of [Schedule 1](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379487) of the KiwiSaver Act 2006:
+
+- (a) [clause 8](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379497) (purchase of a first home):
+- (b) [clause 10](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379701) (significant financial hardship):
+- (c) [clause 12](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379705) (serious illness)
+
+**withdrawal**, in relation to a member,—
+
+- (a) includes any benefit (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989) provided from, and debited against the member's interest in, the scheme; but
+- (b) does not include a permitted withdrawal or permitted proposed withdrawal that is a transfer (with or without the member's consent) from the scheme to a KiwiSaver scheme or to another non-KiwiSaver scheme.
+
 (2) For the purpose of paragraph (f) of the definition of exempt assets in clause 4 of Part 2 of Schedule 27 of the Act, exempt assets include an amount of assets that represents the total increase in value of the non-exempt assets since the date of the last means assessment.
 
 (3) For the purpose of subclause [(2)](#DLM336069), non-exempt assets means the **non-exempt assets** that have earlier been determined, by a means assessment as to assets, to be equal to or less than the applicable asset threshold.
@@ -317,9 +362,11 @@ For the purposes of section [147A](https://github.com/joshmcarthur/nz-legislatio
 - Subclause (1)(f) was inserted, as from 15 December 2006, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
 - Subclause (1)(g) was inserted, as from 27 April 2007, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
 - Regulation 10(1)(h): added, on 26 October 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/323-social-security-long-term-residential-care-amendment-regulations-no-4-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2007 (SR 2007/323).
+- Regulation 10(1)(i): added, on 1 May 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/69-social-security-long-term-residential-care-amendment-regulations-no-2-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2008 (SR 2008/69).
 - Subclauses (1A) and (1B) were inserted, as from 15 December 2006, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
 - Regulation 10(1A): amended, on 26 October 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/323-social-security-long-term-residential-care-amendment-regulations-no-4-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2007 (SR 2007/323).
 - Subclause (1C) was inserted, as from 27 April 2007, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
+- Regulation 10(1D): added, on 1 May 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/69-social-security-long-term-residential-care-amendment-regulations-no-2-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2008 (SR 2008/69).
 
 </details>
 
@@ -431,13 +478,15 @@ Date of notification in *Gazette*: 30 June 2005.
 
 ### 1 General
 
-This is an eprint of the Social Security (Long-term Residential Care) Regulations 2005. It incorporates all the amendments to the Social Security (Long-term Residential Care) Regulations 2005 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security (Long-term Residential Care) Regulations 2005. It incorporates all the amendments to the Social Security (Long-term Residential Care) Regulations 2005 as at 1 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/69-social-security-long-term-residential-care-amendment-regulations-no-2-2008.md) (SR 2008/69)
 
 [Social Security (Long-term Residential Care) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/52-social-security-long-term-residential-care-amendment-regulations-2008.md) (SR 2008/52)
 
