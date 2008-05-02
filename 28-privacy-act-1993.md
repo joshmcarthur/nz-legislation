@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2008
+**Version as at:** 2 May 2008
 
 **Assent:** 17 May 1993
 
@@ -3027,73 +3027,74 @@ Sections [58](#DLM297424), [65](#DLM297438)
 
 <a id="DLM298477"></a>
 
-### 1 Public register provisions
+### Part 1 Public register provisions
 
 | Enactment | Public Register Provision |
 | --- | --- |
-| [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) \_\_\_\_ | Sections [21](../1908/40-deeds-registration-act-1908.md#DLM141180), [22](../1908/40-deeds-registration-act-1908.md#DLM141181), and [30](../1908/40-deeds-registration-act-1908.md#DLM141191) |
-| [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) \_\_\_\_ | Section [3D](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
-| [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) \_\_\_\_ | Section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
-| Occupational Therapy Act 1949 \_\_\_\_ |  |
-| Physiotherapy Act 1949 \_\_\_\_ |  |
-| Dietitians Act 1950 \_\_\_\_ |  |
-| Births and Deaths Registration Act 1951 \_\_\_\_ |  |
-| Valuation of Land Act 1951 \_\_\_\_ |  |
-| [Industrial and Provident Societies Amendment Act 1952](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266518) \_\_\_\_ |  |
-| [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) \_\_\_\_ | Sections [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |
-| [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) \_\_\_\_ | Sections [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) |
-| [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) \_\_\_\_ | Sections [25](../1953/65-designs-act-1953.md#DLM281747) and [27](../1953/65-designs-act-1953.md#DLM281749) |
-| Companies Act 1955 \_\_\_\_ | Sections 7, 105, 111, 118, 119, 128, and 200 |
-| [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) \_\_\_\_ | Section [7](../1955/92-marriage-act-1955.md#DLM292064) |
-| Electoral Act 1956 \_\_\_\_ |  |
-| Building Societies Act 1965 | [section 121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
-| Land Transfer Regulations 1966 \_\_\_\_ | Regulation 5 |
-| Medical Auxiliaries Act 1966 \_\_\_\_ |  |
-| Insolvency Act 2006 \_\_\_\_ | [Sections 62](../2006/55-insolvency-act-2006.md#DLM385948), [368](../2006/55-insolvency-act-2006.md#DLM387717) |
-| Pharmacy Act 1970 \_\_\_\_ |  |
-| [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) \_\_\_\_ |  |
-| Local Elections and Polls Act 1976 \_\_\_\_ |  |
-| Optometrists and Dispensing Opticians Act 1976 \_\_\_\_ |  |
-| [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) \_\_\_\_ | Section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) |
-| Nurses Act 1977 \_\_\_\_ |  |
-| [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) \_\_\_\_ | Section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) |
-| Psychologists Act 1981 \_\_\_\_ |  |
-| Chiropractors Act 1982 \_\_\_\_ |  |
-| Dog Control and Hydatids Act 1982 \_\_\_\_ |  |
-| [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) \_\_\_\_ | Sections [5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
-| [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) \_\_\_\_ | Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) |
-| Dental Act 1988 \_\_\_\_ |  |
-| Rating Powers Act 1988 \_\_\_\_ |  |
-| Motor Vehicle Securities Act 1989 \_\_\_\_ |  |
-| [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) \_\_\_\_ | Section [5](../1989/148-radiocommunications-act-1989.md#DLM196500), [6](../1989/148-radiocommunications-act-1989.md#DLM196502), and [28](../1989/148-radiocommunications-act-1989.md#DLM196559) |
-| [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) \_\_\_\_ | Sections [220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and [221](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) |
-| Building Act 1991 \_\_\_\_ |  |
-| [Companies Act 1993](105-companies-act-1993.md#DLM319569) \_\_\_\_ | Sections [87](105-companies-act-1993.md#DLM320447), [88](105-companies-act-1993.md#DLM320448), [189](105-companies-act-1993.md#DLM320862), and [360](105-companies-act-1993.md#DLM323203) |
-| [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) \_\_\_\_ | Sections [100](87-electoral-act-1993.md#DLM309131), [101](87-electoral-act-1993.md#DLM309133), [103](87-electoral-act-1993.md#DLM309138), [104](87-electoral-act-1993.md#DLM309140), [105](87-electoral-act-1993.md#DLM309141), [106](87-electoral-act-1993.md#DLM309142), [107](87-electoral-act-1993.md#DLM309143), [108](87-electoral-act-1993.md#DLM309144), [109](87-electoral-act-1993.md#DLM309145), [211](87-electoral-act-1993.md#DLM310313), and [212](87-electoral-act-1993.md#DLM310315) |
-| [Te Ture Whenua Maori Act 1993](4-te-ture-whenua-maori-act-1993.md#DLM289881) \_\_\_\_ | Section [263](4-te-ture-whenua-maori-act-1993.md#DLM292186) |
-| [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) \_\_\_\_ | Sections [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
-| Medical Practitioners Act 1995 \_\_\_\_ |  |
-| [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) \_\_\_\_ | Section [34](../1996/13-dog-control-act-1996.md#DLM375130) |
-| [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) \_\_\_\_ | Sections [98](../1996/88-fisheries-act-1996.md#DLM396955), [124](../1996/88-fisheries-act-1996.md#DLM397621) |
-| [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) \_\_\_\_ | Section [199](../1998/110-land-transport-act-1998.md#DLM435603) |
-| [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) \_\_\_\_ | Section [7](../1998/69-rating-valuations-act-1998.md#DLM427608) |
 | [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) \_\_\_\_ | Sections [18](../1999/93-animal-products-act-1999.md#DLM34340), [52](../1999/93-animal-products-act-1999.md#DLM34815), [73](../1999/93-animal-products-act-1999.md#DLM34895), and [112](../1999/93-animal-products-act-1999.md#DLM35711) |
-| [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) \_\_\_\_ | Sections [139](../1999/126-personal-property-securities-act-1999.md#DLM47156) and [171 to 174](../1999/126-personal-property-securities-act-1999.md#DLM47608) |
-| [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) \_\_\_\_ | Sections [38](../2001/35-local-electoral-act-2001.md#DLM94308) and [109](../2001/35-local-electoral-act-2001.md#DLM94759) |
-| [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) | Sections [16 to 19](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144839) |
-| [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) | Sections [18](../2002/40-climate-change-response-act-2002.md#DLM159540), [20](../2002/40-climate-change-response-act-2002.md#DLM159547), [26](../2002/40-climate-change-response-act-2002.md#DLM159555), [27](../2002/40-climate-change-response-act-2002.md#DLM159556), and [28](../2002/40-climate-change-response-act-2002.md#DLM159557) |
-| [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) \_\_\_\_ | Section [27](../2002/6-local-government-rating-act-2002.md#DLM132252) |
-| [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) \_\_\_\_ | Section [181](../2002/49-trade-marks-act-2002.md#DLM165221) |
-| [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) \_\_\_\_ | Sections [52](../2003/12-motor-vehicle-sales-act-2003.md#DLM188814) to [73](../2003/12-motor-vehicle-sales-act-2003.md#DLM188844) |
-| [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914) \_\_\_\_ | Part [7](../2003/17-social-workers-registration-act-2003.md#DLM190616) |
-| [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) | section [137](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204364) |
-| [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) | section [204](../2003/51-gambling-act-2003.md#DLM209389) |
-| [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) \_\_\_\_ | Sections [17](../2003/114-wine-act-2003.md#DLM222953), [47](../2003/114-wine-act-2003.md#DLM222989), and [73](../2003/114-wine-act-2003.md#DLM223223) |
+| Births and Deaths Registration Act 1951 \_\_\_\_ |  |
+| [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) \_\_\_\_ | Sections [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
+| Building Act 1991 \_\_\_\_ |  |
 | [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) | Sections [216](../2004/72-building-act-2004.md#DLM307859), [273](../2004/72-building-act-2004.md#DLM308255), and [298](../2004/72-building-act-2004.md#DLM308616) |
+| Building Societies Act 1965 | [section 121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
+| [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) | Sections [16 to 19](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144839) |
+| Chiropractors Act 1982 \_\_\_\_ |  |
 | [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) | section [29](../2004/102-civil-union-act-2004.md#DLM323445) |
-| [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) | Section [78](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305662) |
-| [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) | Section [22](../2005/126-veterinarians-act-2005.md#DLM364257) |
+| [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) | Sections [18](../2002/40-climate-change-response-act-2002.md#DLM159540), [20](../2002/40-climate-change-response-act-2002.md#DLM159547), [26](../2002/40-climate-change-response-act-2002.md#DLM159555), [27](../2002/40-climate-change-response-act-2002.md#DLM159556), and [28](../2002/40-climate-change-response-act-2002.md#DLM159557) |
+| Companies Act 1955 \_\_\_\_ | Sections 7, 105, 111, 118, 119, 128, and 200 |
+| [Companies Act 1993](105-companies-act-1993.md#DLM319569) \_\_\_\_ | Sections [87](105-companies-act-1993.md#DLM320447), [88](105-companies-act-1993.md#DLM320448), [189](105-companies-act-1993.md#DLM320862), and [360](105-companies-act-1993.md#DLM323203) |
+| [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) \_\_\_\_ | Sections [21](../1908/40-deeds-registration-act-1908.md#DLM141180), [22](../1908/40-deeds-registration-act-1908.md#DLM141181), and [30](../1908/40-deeds-registration-act-1908.md#DLM141191) |
+| Dental Act 1988 \_\_\_\_ |  |
+| [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) \_\_\_\_ | Sections [25](../1953/65-designs-act-1953.md#DLM281747) and [27](../1953/65-designs-act-1953.md#DLM281749) |
+| Dietitians Act 1950 \_\_\_\_ |  |
+| [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) \_\_\_\_ | Section [34](../1996/13-dog-control-act-1996.md#DLM375130) |
+| Dog Control and Hydatids Act 1982 \_\_\_\_ |  |
+| Electoral Act 1956 \_\_\_\_ |  |
+| [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) \_\_\_\_ | Sections [100](87-electoral-act-1993.md#DLM309131), [101](87-electoral-act-1993.md#DLM309133), [103](87-electoral-act-1993.md#DLM309138), [104](87-electoral-act-1993.md#DLM309140), [105](87-electoral-act-1993.md#DLM309141), [106](87-electoral-act-1993.md#DLM309142), [107](87-electoral-act-1993.md#DLM309143), [108](87-electoral-act-1993.md#DLM309144), [109](87-electoral-act-1993.md#DLM309145), [211](87-electoral-act-1993.md#DLM310313), and [212](87-electoral-act-1993.md#DLM310315) |
+| [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) \_\_\_\_ | Sections [98](../1996/88-fisheries-act-1996.md#DLM396955), [124](../1996/88-fisheries-act-1996.md#DLM397621) |
+| [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) \_\_\_\_ | Sections [5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
+| [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) | section [204](../2003/51-gambling-act-2003.md#DLM209389) |
+| [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) | section [137](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204364) |
+| [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) \_\_\_\_ | Section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
+| [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) \_\_\_\_ | Section [3D](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
+| [Industrial and Provident Societies Amendment Act 1952](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266518) \_\_\_\_ |  |
+| Insolvency Act 2006 \_\_\_\_ | [Sections 62](../2006/55-insolvency-act-2006.md#DLM385948), [368](../2006/55-insolvency-act-2006.md#DLM387717) |
+| [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) \_\_\_\_ | Sections [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |
+| Land Transfer Regulations 1966 \_\_\_\_ | Regulation 5 |
+| [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) \_\_\_\_ | Section [199](../1998/110-land-transport-act-1998.md#DLM435603) |
+| Limited Partnerships Act 2008 | [Section 54](../2008/1-limited-partnerships-act-2008.md#DLM1139209) |
+| Local Elections and Polls Act 1976 \_\_\_\_ |  |
+| [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) \_\_\_\_ | Sections [38](../2001/35-local-electoral-act-2001.md#DLM94308) and [109](../2001/35-local-electoral-act-2001.md#DLM94759) |
+| [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) \_\_\_\_ |  |
+| [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) \_\_\_\_ | Section [27](../2002/6-local-government-rating-act-2002.md#DLM132252) |
+| [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) \_\_\_\_ | Section [7](../1955/92-marriage-act-1955.md#DLM292064) |
+| Medical Auxiliaries Act 1966 \_\_\_\_ |  |
+| Medical Practitioners Act 1995 \_\_\_\_ |  |
+| [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) \_\_\_\_ | Sections [52](../2003/12-motor-vehicle-sales-act-2003.md#DLM188814) to [73](../2003/12-motor-vehicle-sales-act-2003.md#DLM188844) |
+| Motor Vehicle Securities Act 1989 \_\_\_\_ |  |
+| Nurses Act 1977 \_\_\_\_ |  |
+| Occupational Therapy Act 1949 \_\_\_\_ |  |
+| Optometrists and Dispensing Opticians Act 1976 \_\_\_\_ |  |
+| [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) \_\_\_\_ | Sections [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) |
+| [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) \_\_\_\_ | Sections [139](../1999/126-personal-property-securities-act-1999.md#DLM47156) and [171 to 174](../1999/126-personal-property-securities-act-1999.md#DLM47608) |
+| Pharmacy Act 1970 \_\_\_\_ |  |
+| Physiotherapy Act 1949 \_\_\_\_ |  |
+| [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) \_\_\_\_ | Section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) |
+| Psychologists Act 1981 \_\_\_\_ |  |
+| [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) \_\_\_\_ | Section [5](../1989/148-radiocommunications-act-1989.md#DLM196500), [6](../1989/148-radiocommunications-act-1989.md#DLM196502), and [28](../1989/148-radiocommunications-act-1989.md#DLM196559) |
+| Rating Powers Act 1988 \_\_\_\_ |  |
+| [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) \_\_\_\_ | Section [7](../1998/69-rating-valuations-act-1998.md#DLM427608) |
 | [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) | sections [18 to 23](../2005/38-registered-architects-act-2005.md#DLM344014) |
+| [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) \_\_\_\_ | Sections [220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and [221](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) |
+| [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) | Section [78](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305662) |
+| [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) \_\_\_\_ | Section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) |
+| [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914) \_\_\_\_ | Part [7](../2003/17-social-workers-registration-act-2003.md#DLM190616) |
+| [Te Ture Whenua Maori Act 1993](4-te-ture-whenua-maori-act-1993.md#DLM289881) \_\_\_\_ | Section [263](4-te-ture-whenua-maori-act-1993.md#DLM292186) |
+| [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) \_\_\_\_ | Section [181](../2002/49-trade-marks-act-2002.md#DLM165221) |
+| [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) \_\_\_\_ | Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) |
+| Valuation of Land Act 1951 \_\_\_\_ |  |
+| [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) | Section [22](../2005/126-veterinarians-act-2005.md#DLM364257) |
+| [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) \_\_\_\_ | Sections [17](../2003/114-wine-act-2003.md#DLM222953), [47](../2003/114-wine-act-2003.md#DLM222989), and [73](../2003/114-wine-act-2003.md#DLM223223) |
 
 <details><summary>Amendment history</summary>
 
@@ -3128,6 +3129,7 @@ Sections [58](#DLM297424), [65](#DLM297438)
 - Schedule 2 Part 1 Insolvency Act 2006: inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - The item relating to the Land Transfer Regulations 1966 was inserted, as from 19 November 1998, by clause [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - The item relating to the Land Transport Act 1998 was inserted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Schedule 2 part 1 Limited Partnerships Act 2008: inserted, on 2 May 2008, by [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295) of the Limited Partnerships Act 2008 (2008 No 1).
 - The item relating to the Local Elections and Polls Act 1976 was repealed, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35). *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
 - The item relating to the Local Electoral Act 2001 was inserted, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35). *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
 - The item relating to the Local Government Act 1974 was inserted, as from 1 July 1998, by section [16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) Local Government Amendment Act (No 3) 1996 (1996 No 83).
@@ -3173,7 +3175,7 @@ Sections [58](#DLM297424), [65](#DLM297438)
 
 <a id="DLM298747"></a>
 
-### 2 Documents deemed to be public registers
+### Part 2 Documents deemed to be public registers
 
 Documents held by local authorities and containing authorities for the carrying out of any work for or in connection with the construction, alteration, demolition, or removal of a building, where the authority was granted under any bylaw made under the authority of section [684(1)(22)](../1974/66-local-government-act-1974.md#DLM423807) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or any equivalent provision of any former enactment.
 
@@ -3658,7 +3660,7 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3667,6 +3669,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914)
+
+Limited Partnerships Act 2008 (2008 No 1): [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
