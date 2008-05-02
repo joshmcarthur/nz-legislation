@@ -9,9 +9,15 @@ assent: "1908-08-04"
 
 # Partnership Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/139-partnership-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/139-partnership-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/139/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/139-partnership-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/139-partnership-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/139/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 May 2008
 
 **Assent:** 4 August 1908
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -546,190 +552,251 @@ In settling accounts between the partners after a dissolution of partnership the
 
 ## Part 2 Special partnerships
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
 <a id="DLM172749"></a>
 
 #### 48 Part 1 not to affect special partnerships
 
-Part [1](#DLM172748) of this Act shall not affect special partnerships except in so far as the general law relating to partners is declared by the succeeding provisions hereof to be applicable to special partnerships.
+<details><summary>Amendment history</summary>
 
-1891 No 6 s 49; Limited Partnerships Act 1907, s 7 (UK)
+- Section 48: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172750"></a>
 
 #### 49 Special partnerships may be formed, except for banking and insurance
 
-Special partnerships may be formed for the transaction of agricultural, mining, mercantile, mechanical, manufacturing, or other business, by any number of persons, upon the terms and subject to the conditions and liabilities hereinafter prescribed:
+<details><summary>Amendment history</summary>
 
-Provided that nothing herein shall authorise any such partnership for the purpose either of banking or insurance.
+- Section 49: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
 
-1880 No 12 s 59; Limited Partnerships Act 1907, s 4(1) (UK)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172751"></a>
 
 #### 50 General and special partners, and their liabilities
 
-Every special partnership may consist of general partners, who shall be jointly and severally responsible as general partners are now by law, and of persons, to be called special partners, who shall contribute to the common stock specific sums in money as capital, beyond which they shall not be responsible for any debt of the partnership except in cases hereinafter provided for.
-
 1880 No 12 s 60; Limited Partnerships Act 1907, s 4(2) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 50: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
 
 <a id="DLM172752"></a>
 
 #### 51 Certificates to be signed by partners
 
-All the persons forming any special partnership shall, before commencing business, sign a certificate containing—
+<details><summary>Amendment history</summary>
 
-- (a) The style of the firm under which the partnership is to be conducted;
-- (b) The names and places of residence of all the partners, distinguishing the general from the special partners;
-- (c) The amount of capital which each special partner contributes, and also (if any) the amount contributed by the general partners to the common stock;
-- (d) The general nature of the business to be transacted;
-- (e) The principal or only place at which it is to be transacted; and
-- (f) The time when such partnership is to commence and when it is to terminate.
+- Section 51: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
 
-1880 No 12 s 61; Limited Partnerships Act 1907, s 8 (UK)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172753"></a>
 
 #### 52 Style of partnership
 
-Such style or firm shall contain the names of general partners only, or the name of one such partner, with (in either case) the addition of the words “and Company”, and the general partners only shall transact the business of the partnership.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 62
+- Section 52: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172754"></a>
 
 #### 53 When special partner deemed general partner
 
-If in carrying on such business or in any contract connected therewith the name of any special partner is used with his consent or privity, or if he personally makes any contract respecting the concerns of the partnership, he shall be deemed to be a general partner with respect to the contract or matter in which his name has been so used or as to which he so contracted.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 63; Limited Partnerships Act 1907, s 6(1) (UK)
+- Section 53: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172755"></a>
 
 #### 54 Certificates to be acknowledged and registered
 
-(1) A special partnership shall not be deemed formed until such certificate as aforesaid is acknowledged by each partner before some Justice, and registered in the office of the High Court in a book to be kept for that purpose by the Registrar of such Court, open to public inspection.
+<details><summary>Amendment history</summary>
 
-(2) Every such certificate shall be so registered at the High Court office at or nearest to the principal or only place at which the business of the partnership is to be transacted.
+- Section 54: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
 
-1880 No 12 s 64; Limited Partnerships Act 1907, ss 5, 8 (UK)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172756"></a>
 
 #### 55 False statement in certificate: partners liable as general partners
 
-If any false statement is made in any such certificate, all the persons interested in the special partnership shall be liable for all the engagements thereof as general partners:
+<details><summary>Amendment history</summary>
 
-Provided that no clerical error or matter not of substance shall be deemed false within the meaning of this section unless some person is prejudiced thereby, in which case the special partners shall be liable to the person so prejudiced.
+- Section 55: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
 
-1880 No 12 s 65
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172757"></a>
 
 #### 56 Copy of certificate to be published
 
-(1) A copy of such certificate shall be published once at least in the *Gazette* and twice in some newspaper published at the intended principal place of business of the special partnership, or at the nearest place to such place of business where a newspaper is published.
+<details><summary>Amendment history</summary>
 
-(2) If such publication is not so made, the partnership shall be deemed general.
+- Section 56: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
 
-1880 No 12 s 66
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172758"></a>
 
 #### 57 Duration of partnerships
 
-A special partnership shall not be entered into for a longer period than 7 years, but any such partnership may be renewed at the end of that period or at the termination of any shorter period for which it was formed.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 67
+- Section 57: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172759"></a>
 
 #### 58 Certificate to be signed on renewal
 
-(1) Upon every renewal or continuation beyond the time originally agreed on for the duration of a special partnership a certificate thereof shall be signed, acknowledged, registered, and published in like manner as the original certificate.
+<details><summary>Amendment history</summary>
 
-(2) Every partnership renewed or continued otherwise than in conformity with the provisions of this section shall be deemed general.
+- Section 58: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
 
-1880 No 12 s 68
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172760"></a>
 
 #### 59 Capital stock not to be withdrawn
 
-During the continuance of any special partnership no part of the certified capital thereof shall be withdrawn, nor shall any division of interest or profit be made so as to reduce such capital below the aggregate amount stated in the certificate.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 69; Limited Partnerships Act 1907, s 4(3) (UK)
+- Section 59: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172761"></a>
 
 #### 60 When special partners liable to refund capital withdrawn
 
-(1) If any part of such capital is withdrawn, or any such division is made, so that at any time during the continuance or at the termination of the special partnership the assets are insufficient to pay the partnership debts, the special partners shall be severally liable to refund every sum received by them respectively in diminution of such capital or by way of such interest or profit.
-
-(2) All such sums may be recovered as money had and received by them respectively to the use of the general partners; and may in the case of any judgment being obtained against the general partners, be recovered by the plaintiff against the special partners, or any of them, by process of execution issued under such judgment by leave of the High Court.
-
-1880 No 12 s 70
-
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 60: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM172763"></a>
 
 #### 61 Suits to be by and against general partners
 
-All suits respecting the business of any special partnership shall be prosecuted by and against the general partners only, except in the cases in which it is provided by this Act that special partners shall or may be deemed general partners, in which cases every special partner who beomes liable as a general partner may be joined or not in the action as a defendant, at the discretion of the party suing.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 71
+- Section 61: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172764"></a>
 
 #### 62 Dissolution, how effected
 
-A dissolution of a special partnership shall not take place, except by operation of law, before the time specified in the certificate, unless a notice of such dissolution is signed, acknowledged, registered, and published in like manner as the original certificate.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 72
+- Section 62: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172765"></a>
 
 #### 63 Cases not specially provided for
 
-In all cases not hereinbefore otherwise provided for all the members of a special partnership shall be subject to the liabilities and entitled to the rights of general partners.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 73
+- Section 63: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172766"></a>
 
 #### 64 Accounting
 
-The general partners shall be liable to account to each other and to the special partners for their management of the partnership concerns as other partners are by law.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 74
+- Section 64: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172767"></a>
 
 #### 65 Frauds by partners
 
-Every partner guilty of any fraud in the affairs of the partnership shall be liable civilly to the party injured to the extent of his damage, and shall also be liable to an indictment for a crime punishable by fine or imprisonment, or both, at the discretion of the Court by which he is tried.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 75
+- Section 65: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172768"></a>
 
 #### 66 Books of account to be kept, and to be open to inspection
 
-If the general partners do not at all times cause regular books of account to be kept, or do not have the same open at all reasonable times to the inspection of the special partners, such special partners shall be entitled to have the special partnership dissolved and the accounts thereof taken by the High Court.
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 76
+- Section 66: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172769"></a>
 
 #### 67 Liability of special partners if books not kept, etc
 
-If the books of any special partnership are, with the knowledge or privity of the special partners or any of them, kept incorrectly, or contain any false or deceptive entries, whereby the ascertainment of the matters mentioned in sections [59](#DLM172760) and [60](#DLM172761) hereof are or may be affected, the certified capital of such special partners or such one or more of them having such knowledge or privity shall as against creditors be deemed to have been withdrawn, and they or he shall be liable accordingly under the provisions of the said section [60](#DLM172761).
+<details><summary>Amendment history</summary>
 
-1880 No 12 s 77
+- Section 67: repealed, on 2 May 2008, by [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM172770"></a>
 
@@ -739,3 +806,37 @@ Section [1(2)](#DLM172484)
 
 - 1880, No 12—The Mercantile Law Act 1880: Sections 59 to 77.
 - 1891, No 6—The Partnership Act 1891.
+
+**Limited Partnerships Act 2008**
+
+13 March 2008
+
+see section 2
+
+#### 1 Title
+
+This Act is the Limited Partnerships Act 2008.
+
+#### 2 Commencement
+
+This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+## Part 4 Miscellaneous
+
+#### 122 Transitional provision for special partnerships
+
+[Part 2](#DLM172748) of the Partnerships Act 1908 continues to apply to a special partnership in existence on the commencement of this Act as if that Part had not been repealed, except that a special partnership must not be renewed under [section 57](#DLM172758) of that Part.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Partnership Act 1908. It incorporates all the amendments to the Partnership Act 1908 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Limited Partnerships Act 2008 (2008 No 1): [section 117](../2008/1-limited-partnerships-act-2008.md#DLM1139292)
