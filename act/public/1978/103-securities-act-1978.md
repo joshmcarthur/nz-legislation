@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2008
+**Version as at:** 2 May 2008
 
 **Assent:** 20 October 1978
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Commerce.
+The Securities Act 1978 is administered by the Ministry of Commerce.
 
 An Act to establish a Securities Commission; and to consolidate and amend the law relating to the offering of securities to the public, and to extend the application thereof
 
@@ -244,16 +244,10 @@ but does not include—
 **Director** means—
 
 - (a) In relation to a company, any person occupying the position of a director of the company by whatever name called:
-- (b) In relation to a partnership (other than a special partnership), any partner:
-- (c) In relation to a special partnership, any general partner:
-- (d) In relation to a body corporate or unincorporate, other than a company, partnership, or special partnership, any person occupying a position in the body that is comparable with that of a director of a company:
+- (b) In relation to a partnership (other than a special partnership or limited partnership), any partner:
+- (c) In relation to a special partnership or limited partnership, any general partner:
+- (d) In relation to a body corporate or unincorporate, other than a company, partnership, or special partnership or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company:
 - (e) In relation to any other person, that person:
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was substituted, as from 16 December 1982, by section 2(7) Securities Amendment Act 1982 (1982 No 147).
-
-</details>
 
 **Distribute** includes—
 
@@ -697,6 +691,10 @@ and **written** has a corresponding meaning.
 - Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section FZ 2 of the Income Tax Act 1994” for the words “section 196 of the Income Tax Act 1976”.
 - Convertible note: this definition was amended, as from 15 April 2004, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the expression “section OB 1” for the expression “section FZ 2”.
 - Convertible note: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Director: this definition was substituted, as from 16 December 1982, by section 2(7) Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) **director** paragraph (b): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) **director** paragraph (c): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) **director** paragraph (d): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **local authority**: inserted, on 9 April 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Local authority: this definition was repealed, as from 15 April 2004, by section [3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
@@ -6368,7 +6366,7 @@ This Act is the Securities Amendment Act 2006.
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -6377,6 +6375,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Securities (Local Authority Exemption) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) (2008 No 23)
+
+Limited Partnerships Act 2008 (2008 No 1): [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
