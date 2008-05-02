@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 2 May 2008
 
 **Assent:** 28 September 1993
 
@@ -11477,15 +11477,22 @@ A company must not apply to be removed from the New Zealand register under secti
 (1) There must be—
 
 - (a) A Registrar of Companies; and
-- (b) As many Deputy Registrars of Companies as may be necessary for the purposes of this Act,—
+- (b) As many Deputy Registrars of Companies as may be necessary for the purposes of this Act and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100),—
 
 each of whom must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(2) Subject to the control of the Registrar a Deputy Registrar has and may exercise the powers, duties and functions of the Registrar under this Act.
+(2) Subject to the control of the Registrar a Deputy Registrar has and may exercise the powers, duties and functions of the Registrar under this Act and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100).
 
 (3) The fact that a Deputy Registrar exercises those powers, duties, or functions is conclusive evidence of the authority to do so.
 
 (4) The person holding office as Registrar of Companies under the Companies Act 1955 and every person holding office as a Deputy Registrar of Companies under that Act, immediately before the commencement of this Act, shall be deemed to have been appointed as Registrar of Companies or as a Deputy Registrar of Companies, as the case may be, in accordance with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 357(1)(b): amended, on 2 May 2008, by [section 119(1)](../2008/1-limited-partnerships-act-2008.md#DLM1139294) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 357(2): amended, on 2 May 2008, by [section 119(2)](../2008/1-limited-partnerships-act-2008.md#DLM1139294) of the Limited Partnerships Act 2008 (2008 No 1).
+
+</details>
 
 <a id="DLM323201"></a>
 
@@ -13335,6 +13342,8 @@ A liquidator of a company has power to—
 - (d) resident withholding tax deducted by the company under the RWT rules of the Income Tax Act 2004; and
 - (e) duty payable within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
+Schedule 49 of the Income Tax Act 2007 (2007 No 97) says to amend sch 7 clause 5 paras (b) to (d) of the Companies Act. As clause 5 does not have any paragraphs, it seems likely that the amendment was supposed to be to sch 7 clause 1(5) paras (b) to (d). Entered into queries database
+
 <a id="DLM323547"></a>
 
 #### 2 Conditions to priority of payments to preferential creditors
@@ -13390,6 +13399,8 @@ If a payment has been made to a person (**A**) on account of any preferential cl
 #### 5 Priority given to person who distrains on goods
 
 If a person has distrained on goods or effects of the company during the 20 working days before the commencement of the liquidation, the preferential claims set out in this schedule are a first charge on the goods or effects so distrained, or the proceeds from their sale; but if any money is paid to a claimant under that charge, the person has the same rights of priority as that claimant.
+
+Amendments to be made by s ZA 2(1) of the ITA 2007 couldn't be made to this clause — incorrect reference (included in the QD). (CB)
 
 <details><summary>Amendment history</summary>
 
@@ -13492,17 +13503,13 @@ Nothing in this Act excludes the right of a creditor of an overseas company in r
 
 **Companies Amendment Act 2006**
 
-2006-11-07
+7 November 2006
 
 see section 2
-
-<a id="DLM387950"></a>
 
 #### 1 Title
 
 This Act is the Companies Amendment Act 2006.
-
-<a id="DLM387951"></a>
 
 #### 2 Commencement
 
@@ -13515,8 +13522,6 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 </details>
 
 ### Qualifications and supervision of liquidators
-
-<a id="DLM389241"></a>
 
 #### 24 Qualifications of liquidators
 
@@ -13532,8 +13537,6 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### Voidable transactions
 
-<a id="DLM389246"></a>
-
 #### 27 Transactions having preferential effect
 
 (1) *Amendment incorporated in the principal Act*
@@ -13548,8 +13551,6 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### Schedule 7
 
-<a id="DLM389296"></a>
-
 #### 40 Schedule 7 substituted
 
 (1) *Amendment incorporated in the principal Act*
@@ -13560,13 +13561,15 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Limited Partnerships Act 2008 (2008 No 1): [section 119](../2008/1-limited-partnerships-act-2008.md#DLM1139294)
 
 Property Law Act 2007 (2007 No 91): [sections 364(1)](../2007/91-property-law-act-2007.md#DLM969644), [370(2)](../2007/91-property-law-act-2007.md#DLM969650)
 
