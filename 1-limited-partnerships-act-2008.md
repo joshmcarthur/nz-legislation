@@ -9,13 +9,19 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2008-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 May 2008
 
 **Assent:** 13 March 2008
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+The Limited Partnerships Act 2008 is administered by the Ministry of Economic Development.
 
 <a id="DLM1184300"></a>
 
@@ -29,6 +35,12 @@ This Act is the Limited Partnerships Act 2008.
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
+<details><summary>Amendment history</summary>
+
+- Section 2: Limited Partnerships Act 2008 brought into force, on 2 May 2008, by the [Limited Partnerships Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md#DLM1218600) (SR 2008/92).
+
+</details>
+
 <a id="DLM1139108"></a>
 
 ## Part 1 Preliminary provisions
@@ -37,7 +49,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 #### 3 Purpose of Act
 
-The purpose of this Act is to repeal the special partnership provisions of the Partnership Act 1908 and to establish a modern regulatory regime for limited partnerships that—
+The purpose of this Act is to repeal the special partnership provisions of the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) and to establish a modern regulatory regime for limited partnerships that—
 
 - (a) gives the business community in New Zealand the option of a flexible and internationally recognised business structure similar to limited partnerships in use in overseas jurisdictions; and
 - (b) facilitates the development of the venture capital industry in New Zealand.
@@ -54,7 +66,7 @@ In this Act, unless the context requires otherwise,—
 
 **Court** means the High Court
 
-**Deputy Registrar** means a Deputy Registrar of Companies holding office under the Companies Act 1993
+**Deputy Registrar** means a Deputy Registrar of Companies holding office under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
 **document** means—
 
@@ -196,7 +208,7 @@ The partnership agreement of a limited partnership may contain a provision relat
 
 No act of a limited partnership and no transfer of property to or by a limited partnership is invalid merely because the limited partnership did not have the capacity, the right, or the power to do the act or to transfer or take a transfer of the property.
 
-1993 No 105[s 17(1)](../1993/105-companies-act-1993.md#DLM320119)
+1993 No 105 [s 17(1)](../1993/105-companies-act-1993.md#DLM320119)
 
 <a id="DLM1139155"></a>
 
@@ -229,7 +241,7 @@ No act of a limited partnership and no transfer of property to or by a limited p
 
 A person is not affected by, or deemed to have notice or knowledge of the contents of, the partnership agreement or any other document relating to a limited partnership merely because it may be available for inspection at an office of the limited partnership.
 
-1993 No 105[s 19](../1993/105-companies-act-1993.md#DLM320121)
+1993 No 105 [s 19](../1993/105-companies-act-1993.md#DLM320121)
 
 <a id="DLM1139157"></a>
 
@@ -258,7 +270,7 @@ A person is not affected by, or deemed to have notice or knowledge of the conten
 
 (1) Any person may be a partner of a limited partnership.
 
-(2) A partnership governed by the Partnership Act 1908 or an overseas limited partnership may be a partner of a limited partnership.
+(2) A partnership governed by the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) or an overseas limited partnership may be a partner of a limited partnership.
 
 <a id="DLM1139160"></a>
 
@@ -430,7 +442,7 @@ In any case where this Act requires something to be done by the general partner 
 The Registrar must not register a limited partnership or an overseas limited partnership with a name—
 
 - (a) the use of which would contravene an enactment; or
-- (b) that is identical to, or almost identical to, the name of a company registered under the Companies Act 1993 or another limited partnership or an overseas limited partnership registered under this Act; or
+- (b) that is identical to, or almost identical to, the name of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or another limited partnership or an overseas limited partnership registered under this Act; or
 - (c) that, in the Registrar’s opinion, is offensive.
 
 <a id="DLM1139182"></a>
@@ -681,7 +693,7 @@ As soon as practicable after registering a limited partnership, the Registrar mu
 - (a) if the Registrar considers that it is not practical to provide access to the register; or
 - (b) for any other reason that is prescribed by regulations made under this Act.
 
-(3) Nothing in subsection (2) or [section 103](#DLM1139270) precludes any person from exercising a right under the Ombudsmen Act 1975 or the Official Information Act 1982 in relation to a request for official information, but any such right is subject to [sections 57(2)](#DLM1139212) and [115](#DLM1139288).
+(3) Nothing in subsection (2) or [section 103](#DLM1139270) precludes any person from exercising a right under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) in relation to a request for official information, but any such right is subject to [sections 57(2)](#DLM1139212) and [115](#DLM1139288).
 
 <a id="DLM1139211"></a>
 
@@ -865,7 +877,7 @@ A person who searches a register for personal information for a purpose that is 
 
 (3) The change in the registered office takes effect on a date stated in the notice not being a date that is earlier than 5 working days after the notice is registered.
 
-1993 No 105[s 187](../1993/105-companies-act-1993.md#DLM320859)
+1993 No 105 [s 187](../1993/105-companies-act-1993.md#DLM320859)
 
 <a id="DLM1139226"></a>
 
@@ -990,7 +1002,7 @@ Any document may be served on a limited partnership by—
 - (b) the general partner took all reasonable and proper steps to ensure that financial statements in relation to the limited partnership were completed and signed within the time specified in subsection (1); or
 - (c) in the circumstances the general partner could not reasonably have been expected to take steps to ensure that financial statements in relation to the limited partnership were completed and signed within the time specified in subsection (1).
 
-(6) Notwithstanding anything to the contrary in the Summary Proceedings Act 1957, an information for an offence under subsection (4) may be laid at any time within 3 years after the date of the offence.
+(6) Notwithstanding anything to the contrary in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information for an offence under subsection (4) may be laid at any time within 3 years after the date of the offence.
 
 <a id="DLM1139235"></a>
 
@@ -1024,7 +1036,7 @@ Any document may be served on a limited partnership by—
 
 (9) If the general partners of a limited partnership fail to comply with subsection (1) or (2), every general partner of the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
 
-1993 No 105[s 214](../1993/105-companies-act-1993.md#DLM321131)
+1993 No 105 [s 214](../1993/105-companies-act-1993.md#DLM321131)
 
 <a id="DLM1139237"></a>
 
@@ -1039,7 +1051,7 @@ Any document may be served on a limited partnership by—
 
 (2) If this section applies, the Registrar may alter the address or addresses on the register to conform with the address or addresses contained in the annual return.
 
-1993 No 105[s 214A](../1993/105-companies-act-1993.md#DLM321133)
+1993 No 105 [s 214A](../1993/105-companies-act-1993.md#DLM321133)
 
 ### Registrar’s powers of inspection
 
@@ -1058,7 +1070,7 @@ Any document may be served on a limited partnership by—
 - (b) inspecting and taking copies of relevant documents:
 - (c) taking possession of relevant documents and retaining them for a reasonable time, for the purpose of taking copies.
 
-(3) Nothing in this section limits or affects the Tax Administration Act 1994 or the Statistics Act 1975.
+(3) Nothing in this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
 (4) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
@@ -1173,7 +1185,7 @@ The Court may, at any time, make any order it thinks fit in relation to proceedi
 - (c) make an order requiring the limited partnership or the general partners to provide information or assistance in relation to the proceedings:
 - (d) make an order directing that any amount ordered to be paid by a defendant in the proceedings must be paid, in whole or part, to former and present partners of the limited partnership instead of to the limited partnership.
 
-1993 No 105[s 167](../1993/105-companies-act-1993.md#DLM320827)
+1993 No 105 [s 167](../1993/105-companies-act-1993.md#DLM320827)
 
 <a id="DLM1139247"></a>
 
@@ -1248,7 +1260,7 @@ No proceedings brought by a partner or in which a partner intervenes, as the cas
 
 (2) In subsection (1)(c), a general partner is incapacitated if he or she is a person—
 
-- (a) who is subject to a compulsory treatment order under the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+- (a) who is subject to a compulsory treatment order under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
 - (b) who is subject to an order under [section 10(1)(i)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) or [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or
 - (c) whose property is managed by a trustee corporation under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of the Protection of Personal and Property Rights Act 1988.
 
@@ -1279,7 +1291,7 @@ For the purposes of [section 90(1)(h)](#DLM1139254), a limited partnership is un
 - (a) a company registered under that Act were references to a limited partnership:
 - (b) the board were references to the general partners:
 - (c) a director were references to a general partner:
-- (d) shareholders or persons entitled to surplus assets under the constitution of a company and the Companies Act 1993 were references to partners:
+- (d) shareholders or persons entitled to surplus assets under the constitution of a company and the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) were references to partners:
 - (e) the constitution of a company were references to the partnership agreement of a limited partnership.
 
 1908 No 89 [s 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
@@ -1310,7 +1322,7 @@ Where the Court appoints a liquidator of a limited partnership, an action or pro
 
 #### 95 Distribution of surplus assets on liquidation
 
-Notwithstanding anything in the Companies Act 1993, the surplus assets of the limited partnership (if any) after all of the limited partnership’s debts and liabilities have been paid must be divided—
+Notwithstanding anything in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the surplus assets of the limited partnership (if any) after all of the limited partnership’s debts and liabilities have been paid must be divided—
 
 - (a) in accordance with the partnership agreement; or
 - (b) if the partnership agreement does not specify how surplus assets on liquidation must be distributed, among the partners in proportion to the capital contribution of each of them.
@@ -1351,7 +1363,7 @@ On notification of the completion of the liquidation of a limited partnership, t
 
 (4) A request that a limited partnership be deregistered under this section must be accompanied by a written notice from the Commissioner of Inland Revenue stating that the Commissioner has no objection to the limited partnership being deregistered.
 
-(5) [Sections 318(5)](../1993/105-companies-act-1993.md#DLM322827), [320](../1993/105-companies-act-1993.md#DLM322841) (except subsection (2)), and [321](../1993/105-companies-act-1993.md#DLM322846) to 323 of the Companies Act 1993 apply, with such modifications as may be necessary, to the deregistration of a limited partnership under this section as if references to—
+(5) [Sections 318(5)](../1993/105-companies-act-1993.md#DLM322827), [320](../1993/105-companies-act-1993.md#DLM322841) (except subsection (2)), and [321 to 323](../1993/105-companies-act-1993.md#DLM322846) of the Companies Act 1993 apply, with such modifications as may be necessary, to the deregistration of a limited partnership under this section as if references to—
 
 - (a) a company were references to a limited partnership:
 - (b) a director were references to a general partner:
@@ -1363,7 +1375,7 @@ On notification of the completion of the liquidation of a limited partnership, t
 
 #### 99 Other provisions of Companies Act 1993 apply to deregistration of limited partnership
 
-[Sections 324](../1993/105-companies-act-1993.md#DLM322850) to 326 of the Companies Act 1993 apply, with such modifications as may be necessary, when a limited partnership has been deregistered under this Act as if references to—
+[Sections 324 to 326](../1993/105-companies-act-1993.md#DLM322850) of the Companies Act 1993 apply, with such modifications as may be necessary, when a limited partnership has been deregistered under this Act as if references to—
 
 - (a) a company were references to a limited partnership:
 - (b) a director were references to a general partner:
@@ -1394,7 +1406,7 @@ On notification of the completion of the liquidation of a limited partnership, t
 - (b) a director were references to a general partner:
 - (c) a shareholder were references to a partner:
 - (d) the New Zealand register were references to the register of limited partnerships:
-- (e) the Companies Act 1993 or regulations made under that Act were references to this Act or regulations made under this Act:
+- (e) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or regulations made under that Act were references to this Act or regulations made under this Act:
 - (f) [section 318(1)(d)](../1993/105-companies-act-1993.md#DLM322827) of the Companies Act 1993 were references to [section 98(2)](#DLM1139262) of this Act.
 
 <a id="DLM1139268"></a>
@@ -1494,7 +1506,7 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 
 (2) This section is subject to [section 34](#DLM1139181).
 
-1993 No 105[s 337(1)](../1993/105-companies-act-1993.md#DLM322869), (3)
+1993 No 105 [s 337(1)](../1993/105-companies-act-1993.md#DLM322869), (3)
 
 <a id="DLM1139279"></a>
 
@@ -1577,23 +1589,23 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 
 #### 114 Liquidation of overseas limited partnership
 
-(1) Subject to subsection (3), [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (except [sections 241(1)](../1993/105-companies-act-1993.md#DLM321678) to (4), [268](../1993/105-companies-act-1993.md#DLM321932), and [313(4)](../1993/105-companies-act-1993.md#DLM322809)) applies, with such modifications as may be necessary, in relation to the liquidation of the assets in New Zealand of an overseas limited partnership and as if references to—
+(1) Subject to subsection (3), [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (except [sections 241(1) to (4)](../1993/105-companies-act-1993.md#DLM321678), [268](../1993/105-companies-act-1993.md#DLM321932), and [313(4)](../1993/105-companies-act-1993.md#DLM322809)) applies, with such modifications as may be necessary, in relation to the liquidation of the assets in New Zealand of an overseas limited partnership and as if references to—
 
 - (a) a company registered under that Act were references to an overseas limited partnership:
 - (b) a director were references to a general partner:
-- (c) shareholders or persons entitled to surplus assets under the constitution of a company and the Companies Act 1993 were references to partners:
+- (c) shareholders or persons entitled to surplus assets under the constitution of a company and the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) were references to partners:
 - (d) references to removal from the New Zealand register were references to ceasing to carry on business in New Zealand.
 
 (2) An application may be made to the Court for the liquidation of an overseas limited partnership whether or not the overseas limited partnership—
 
 - (a) is registered under this Act; or
 - (b) has given public notice of an intention to cease to carry on business in New Zealand in accordance with [section 113(1)(a)](#DLM1139283); or
-- (c) has given notice to the Registrar of the date on which it will cease to carry on business in New Zealand in accordance with section 113(1)(b); or
+- (c) has given notice to the Registrar of the date on which it will cease to carry on business in New Zealand in accordance with [section 113(1)(b)](#DLM1139283); or
 - (d) has been dissolved, or otherwise ceased to exist as a limited partnership, under or by virtue of the laws of any other country.
 
 (3) [Section 257](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993 applies to the liquidation of an overseas limited partnership, but instead of making the statement required by section 257(1)(a)(ii)(C), the liquidator must state that the overseas limited partnership has ceased to carry on business in New Zealand and is ready to be removed from the register established under [section 54(1)(b)](#DLM1139209).
 
-(4) Nothing in the Companies Act 1993 as applied to overseas limited partnerships by this section excludes the right of a creditor of an overseas limited partnership to which a liquidator has been appointed—
+(4) Nothing in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM320499) as applied to overseas limited partnerships by this section excludes the right of a creditor of an overseas limited partnership to which a liquidator has been appointed—
 
 - (a) to bring proceedings outside New Zealand against the overseas limited partnership or its general partners in relation to a debt not claimed in the liquidation, or to the balance of a debt remaining unpaid after the completion of the liquidation; or
 - (b) to bring an action in New Zealand in relation to the balance of a debt remaining unpaid after the completion of the liquidation.
@@ -1612,12 +1624,12 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 
 (1) The Registrar must treat limited partner information as confidential and must not make it available to a member of the public.
 
-(2) The Official Information Act 1982 does not apply to limited partner information.
+(2) The [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) does not apply to limited partner information.
 
 (3) In this section, **limited partner information** means—
 
 - (a) any information relating to limited partners prescribed under [section 52(1)(b)](#DLM1139206); and
-- (b) the information referred to in section 52(1)(e); and
+- (b) the information referred to in [section 52(1)(e)](#DLM1139206); and
 - (c) the information referred to in [section 57(1)(g)](#DLM1139212); and
 - (d) any details relating to a limited partner notified under [section 59(1)](#DLM1139214); and
 - (e) the information referred to in [section 76(2)(g)](#DLM1139235) and (h).
@@ -1634,7 +1646,7 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 - (b) prescribing reasons for refusal by the Registrar under [section 55(2)](#DLM1139210) of access to the registers:
 - (c) prescribing any further information that must be entered on the register of limited partnerships (*see* [section 57(1)(i)](#DLM1139212)) or the register of overseas limited partnerships (*see* section 57(3)(g)):
 - (d) regulating the search of the registers (*see* [section 64(1)](#DLM1139220)):
-- (e) prescribing any further search criteria under section 64(2)(i):
+- (e) prescribing any further search criteria under [section 64(2)(i)](#DLM1139220):
 - (f) prescribing fees to be paid under this Act or regulations made under this Act, and the method of their payment:
 - (g) prescribing the form for notice to the Registrar of—
   - (i) change of registered office:
@@ -1649,7 +1661,7 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 
 #### 117 Part 2 of Partnership Act 1908 repealed
 
-Part 2 of the Partnership Act 1908 is repealed.
+[Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) of the Partnership Act 1908 is repealed.
 
 OIC 2008-05-02
 
@@ -1661,13 +1673,13 @@ OIC 2008-05-02
 
 The following orders are revoked:
 
-- (a) Partnerships (Architects) Order 1972 (SR 1972/81):
+- (a) [Partnerships (Architects) Order 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1972/81-partnerships-architects-order-1972.md) (SR 1972/81):
 
   OIC 2008-05-02
 
   [Partnerships (Architects) Order 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1972/81-partnerships-architects-order-1972.md)
 
-- (b) Partnerships (Law Practitioners) Order 1982 (SR 1982/120).
+- (b) [Partnerships (Law Practitioners) Order 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/120-partnerships-law-practitioners-order-1982.md) (SR 1982/120).
 
   OIC 2008-05-02
 
@@ -1763,20 +1775,49 @@ The following is the list of activities that do not constitute taking part in th
 - (p) acting as a director or employee of, or contractor to, any person in which the limited partnership has an interest:
 - (q) bringing a derivative action on behalf of the limited partnership in accordance with this Act.
 
-**Legislative history**
+**Notes**
 
-2007-08-07 Introduction (Bill 140–1)
+### 1 General
 
-2007-08-21 First reading and referral to Commerce Committee
+This is a reprint of the Limited Partnerships Act 2008. The reprint incorporates all the amendments to the Limited Partnerships Act 2008 as at 2 May 2008, as specified in the list of amendments at the end of these notes.
 
-2007-12-04 Reported from Commerce Committee (Bill 140–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2008-03-05 Second reading
+### 2 Status of reprints
 
-2008-03-06 Divided from Limited Partnerships Bill (Bill 140–2) by committee of the whole House as Bill 140–3
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2008-03-11 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2008-03-13 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Ministry of Economic Development.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Limited Partnerships Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md#DLM1218600) (SR 2008/92)
