@@ -9,9 +9,15 @@ assent: "1993-09-28"
 
 # Financial Reporting Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 May 2008
 
 **Assent:** 28 September 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -83,17 +89,11 @@ as the case may be, and includes an overseas company
 **Director** means,—
 
 - (a) In relation to a company, a person occupying the position of a director of the company by whatever name called:
-- (b) In relation to a partnership (other than a special partnership), a partner:
-- (c) In relation to a special partnership, any general partner:
-- (d) In relation to a body corporate or unincorporate, other than a company or a partnership or a special partnership, a person occupying a position in the body that is comparable with that of a director of a company:
+- (b) In relation to a partnership (other than a special partnership or limited partnership), a partner:
+- (c) In relation to a special partnership or limited partnership, any general partner:
+- (d) In relation to a body corporate or unincorporate, other than a company or a partnership or a special partnership or limited partnership, a person occupying a position in the body that is comparable with that of a director of a company:
 - (e) In relation to a unit trust (within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)), the manager of the unit trust and, where the manager is a company, every director of that company:
 - (f) In relation to any other person, that person:
-
-<details><summary>Amendment history</summary>
-
-- Director: paragraph (e) of this definition was substituted, as from 1 October 1997, by section [2](../1996/103-financial-reporting-amendment-act-no-2-1996.md#DLM406388) Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
-
-</details>
 
 **Entity** means—
 
@@ -229,6 +229,15 @@ and includes a preference share, company stock, and any renewal or variation of 
 - (b) In the case of any other reporting entity, the office of the appropriate Deputy Registrar of Companies or District Registrar of Companies or Assistant Registrar of Companies is situated—
 
 the financial statements or group financial statements may be delivered on the next working day.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **director** paragraph (b): amended, on 2 May 2008, by [section 121(1)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) **director** paragraph (c): amended, on 2 May 2008, by [section 121(1)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) **director** paragraph (d): amended, on 2 May 2008, by [section 121(1)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Director: paragraph (e) of this definition was substituted, as from 1 October 1997, by section [2](../1996/103-financial-reporting-amendment-act-no-2-1996.md#DLM406388) Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
+
+</details>
 
 <a id="DLM324886"></a>
 
@@ -1794,3 +1803,17 @@ Section [49](#DLM325176)
 - Schedule 2 was amended, as from 1 October 1997, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) Unit Trusts Amendment Act 1996 by omitting the item relating to s 11 Unit Trusts Act 1960.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Financial Reporting Act 1993. It incorporates all the amendments to the Financial Reporting Act 1993 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Limited Partnerships Act 2008 (2008 No 1): [section 121(1)](../2008/1-limited-partnerships-act-2008.md#DLM1183103)
