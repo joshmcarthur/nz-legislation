@@ -9,9 +9,9 @@ assent: "1988-12-21"
 
 # Securities Markets Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 2 May 2008
 
 **Assent:** 21 December 1988
 
@@ -149,9 +149,9 @@ This Act is administered in the Ministry of Commerce.
 **director** means—
 
 - (a) in relation to a company, any person occupying the position of a director of the company by whatever name called:
-- (b) in relation to a partnership (other than a special partnership), any partner:
-- (c) in relation to a special partnership, any general partner:
-- (d) in relation to a body corporate or unincorporate, other than a company, partnership, or special partnership, any person occupying a position in the body that is comparable with that of a director of a company:
+- (b) in relation to a partnership (other than a special partnership or limited partnership), any partner:
+- (c) in relation to a special partnership or limited partnership, any general partner:
+- (d) in relation to a body corporate or unincorporate, other than a company, partnership, or special partnership or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company:
 - (e) in relation to any other person, that person
 
 **directors' and officers' disclosure obligation** means any of [sections 19T](#DLM140926) to [19V](#DLM140930) and any regulations with which those sections require compliance
@@ -375,6 +375,9 @@ This Act is administered in the Ministry of Commerce.
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 29 February 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 2(1) **director** paragraph (b): amended, on 2 May 2008, by [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) **director** paragraph (c): amended, on 2 May 2008, by [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) **director** paragraph (d): amended, on 2 May 2008, by [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Subsections (2) and (3) were inserted, as from 1 December 2002, by section [5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
@@ -3313,7 +3316,7 @@ If a direction is given under section [36ZO](#DLM141730), the Commission—
   - (ii) the terms of the direction; and
   - (iii) the reasons for its opinion; and
 - (b) must give those persons an opportunity to be heard and represented by counsel at a meeting of the Commission after the direction is given; and
-- (c) may also give notice to any other person of the matters in paragraph
+- (c) may also give notice to any other person of the matters in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
@@ -6084,13 +6087,15 @@ This Act is the Securities Markets Amendment Act 2006.
 
 ### 1 General
 
-This is an eprint of the Securities Markets Act 1988. It incorporates all the amendments to the Securities Markets Act 1988 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Markets Act 1988. It incorporates all the amendments to the Securities Markets Act 1988 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Limited Partnerships Act 2008 (2008 No 1): [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103)
 
 [Securities Markets Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md#DLM1061112) (SR 2007/367)
 
