@@ -9,9 +9,15 @@ assent: "1987-04-21"
 
 # Immigration Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/74-immigration-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/74-immigration-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/74/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/74-immigration-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/74-immigration-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/74/en/2008-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 May 2008
 
 **Assent:** 21 April 1987
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Labour
 
@@ -7500,7 +7506,7 @@ In any proceedings or process of a kind referred to in section [141B(2)](#DLM114
 - (g) Resists or intentionally obstructs any visa officer or immigration officer or member of the Police in the exercise of the powers of that officer or member under this Act; or
 - (h) Not being a visa officer or an immigration officer or a refugee status officer, personates or pretends to be a visa officer or immigration officer or refugee status officer; or
 - (i) For the purpose of encouraging, inducing, deterring, or preventing immigration to New Zealand of any person or class of persons, publishes, disseminates, or causes or procures the publication of any information or representations knowing that the information is, or the representations are, false or misleading; or
-- (j) wilfully misleads any person or acts negligently or unprofessionally (including charging excessively) while assisting a person, for financial reward, in any application for a permit or visa, or in any expression of interest in residence under section [13D](#DLM109790), or in any proceedings before the Removal Review Authority or the Residence Review Board, or in any claim for refugee status.
+- (j) *\[Repealed\]*
 
 (2) Every person commits an offence against this Act who, not being a visa officer, an immigration officer, or a refugee status officer,—
 
@@ -7532,6 +7538,7 @@ In any proceedings or process of a kind referred to in section [141B(2)](#DLM114
 - Subsection (1)(h) was amended, as from 1 October 1999, by section [50(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) Immigration Amendment Act 1999 (1999 No 16) by inserting “or a refugee status officer”.
 - Subsection (1)(h) was amended, as from 1 October 1999, by section [50(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) Immigration Amendment Act 1999 (1999 No 16) by inserting “or refugee status officer”.
 - Subsection (1)(i) was amended, as from 1 October 1999, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) Immigration Amendment Act 1999 (1999 No 16) by inserting the expression “; or”.
+- Section 142(1)(j): repealed, on 4 May 2008, by [section 95](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407614) of the Immigration Advisers Licensing Act 2007 (2007 No 15).
 - Subsection (1)(j) was inserted, as from 1 October 1999, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) Immigration Amendment Act 1999 (1999 No 16).
 - Subsection (1)(j) was substituted, as from 9 September 2003, by section [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/47-immigration-amendment-act-no-2-2003.md) Immigration Amendment Act (No 2) 2003 (2003 No 47).
 - Subsections (2) and (3) were inserted, as from 18 June 2002, by section [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/22-immigration-amendment-act-2002.md) Immigration Amendment Act 2002 (2002 No 22).
@@ -9367,3 +9374,17 @@ The Secretary-General of the United Nations shall inform the States referred to 
 #### Article XI Deposit in the archives of the Secretariat of the United Nations
 
 A copy of the present Protocol, of which the Chinese, English, French, Russian and Spanish texts are equally authentic, signed by the President of the General Assembly and by the Secretary-General of the United Nations, shall be deposited in the archives of the Secretariat of the United Nations. The Secretary-General will transmit certified copies thereof to all States Members of the United Nations and to the other States referred to in Article [V](#DLM115108) above.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Immigration Act 1987. It incorporates all the amendments to the Immigration Act 1987 as at 4 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Immigration Advisers Licensing Act 2007 (2007 No 15): [section 95](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407614)
