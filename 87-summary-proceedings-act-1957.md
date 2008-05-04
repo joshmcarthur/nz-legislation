@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 4 May 2008
 
 **Assent:** 24 October 1957
 
@@ -7485,6 +7485,11 @@ Section [6](#DLM311147)
 |  | 142(1)(eb) | Assisting person to enter New Zealand unlawfully |
 |  | 142(1)(ec) | Assisting completion of arrival card in false or misleading manner |
 |  | 142(2) | Modifying form after completion and signing |
+| Immigration Advisers Licensing Act 2007 | [63(1)(a)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407372) | Provision of immigration advice unless licensed or exempt |
+| [64(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407373) | Holding out as immigration adviser unless licensed or exempt |  |
+| [65(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407374) | Holding out as licensed immigration adviser |  |
+| [67(1)(a)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407376) | Asking for or receiving fee or reward for immigration advice when neither licensed nor exempt |  |
+| [68(1)(a)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407377) | Employing or contracting unlicensed or non-exempt person as immigration adviser. |  |
 | Insolvency Act 2006 | [419 to 428](../2006/55-insolvency-act-2006.md#DLM387797), [430](../2006/55-insolvency-act-2006.md#DLM387824) | Offences by bankrupt |
 | The [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) | 28 | Unauthorised making or disclosure of records. |
 | The [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) | 20 | Unauthorised making or disclosure of records |
@@ -7647,6 +7652,7 @@ Section [6](#DLM311147)
 - The reference to the Hospitals Act 1957 was inserted by section 4(3) Hospitals Amendment Act 1980 (1980 No 25). This reference was repealed by section 32 Hospitals Amendment Act 1993 (1993 No 26).
 - The reference to the Human Assisted Reproductive Technology Act 2004 (2004 No 92) was inserted, as from 22 November 2004, by section [87](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319830) Human Assisted Reproductive Technology Act 2004 (2004 No 92)
 - The reference to the Immigration Act 1987 (1987 No 74) was inserted by section [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/22-immigration-amendment-act-2002.md) of the Immigration Amendment Act 2002 (2002 No. 22).
+- Schedule 1 Part 2 Immigration Advisers Licensing Act 2007: inserted, on 4 May 2008, by [section 97](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407617) of the Immigration Advisers Licensing Act 2007 (2007 No 15).
 - Schedule 1 Part 2 Insolvency Act 1967: repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Schedule 1 Part 2 Insolvency Act 2006: inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - The reference to the Intelligence and Security Committee Act 1996 was inserted, as from 2 July 1996, by section [20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) of that Act.
@@ -8099,7 +8105,7 @@ Section [214(1)](#DLM314306)
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 4 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -8112,6 +8118,8 @@ This eprint has not been officialised. For more information about officialisatio
 Electoral Finance Act 2007 (2007 No 111): [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
+
+Immigration Advisers Licensing Act 2007 (2007 No 15): [section 97](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407617)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
