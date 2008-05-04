@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2008
+**Version as at:** 4 May 2008
 
 **Assent:** 17 May 1993
 
@@ -3055,6 +3055,7 @@ Sections [58](#DLM297424), [65](#DLM297438)
 | [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) \_\_\_\_ | Sections [5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
 | [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) | section [204](../2003/51-gambling-act-2003.md#DLM209389) |
 | [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) | section [137](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204364) |
+| Immigration Advisers Licensing Act 2007 | [section 77](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407389) |
 | [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) \_\_\_\_ | Section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
 | [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) \_\_\_\_ | Section [3D](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
 | [Industrial and Provident Societies Amendment Act 1952](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266518) \_\_\_\_ |  |
@@ -3124,12 +3125,13 @@ Sections [58](#DLM297424), [65](#DLM297438)
 - The item relating to the Fisheries Act 1996 was inserted, as from 1 October 2001, by section [316](../1996/88-fisheries-act-1996.md#DLM399975) (Schedule 12, Part 4) Fisheries Act 1996 (1996 No 88). *See* clause [2(4)](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
 - The item relating to the Gambling Act 2003 was inserted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
 - The item relating to the Health Practitioners Competence Assurance Act 2003 was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Schedule 2 Part 1 Immigration Advisers Licensing Act 2007: inserted, on 4 May 2008, by [section 96](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407615) of the Immigration Advisers Licensing Act 2007 (2007 No 15).
 - The item relating to the Industrial and Provident Societies Amendment Act 1952 was repealed, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115737) [Personal Property Securities Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115732) (SR 2002/63).
 - Schedule 2 Part 1 Insolvency Act 1967: repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Schedule 2 Part 1 Insolvency Act 2006: inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - The item relating to the Land Transfer Regulations 1966 was inserted, as from 19 November 1998, by clause [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - The item relating to the Land Transport Act 1998 was inserted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
-- Schedule 2 part 1 Limited Partnerships Act 2008: inserted, on 2 May 2008, by [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295) of the Limited Partnerships Act 2008 (2008 No 1).
+- Schedule 2 Part 1 Limited Partnerships Act 2008: inserted, on 2 May 2008, by [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295) of the Limited Partnerships Act 2008 (2008 No 1).
 - The item relating to the Local Elections and Polls Act 1976 was repealed, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35). *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
 - The item relating to the Local Electoral Act 2001 was inserted, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35). *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
 - The item relating to the Local Government Act 1974 was inserted, as from 1 July 1998, by section [16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) Local Government Amendment Act (No 3) 1996 (1996 No 83).
@@ -3660,7 +3662,7 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 4 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3679,6 +3681,8 @@ Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 Building Societies Amendment Act 2007 (2007 No 43): [section 8(2)](../2007/43-building-societies-amendment-act-2007.md#DLM968068)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
+
+Immigration Advisers Licensing Act 2007 (2007 No 15): [section 96](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407615)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
