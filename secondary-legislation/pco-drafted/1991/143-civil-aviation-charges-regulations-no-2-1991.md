@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2007-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2008-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2007
+**Version as at:** 8 May 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -594,15 +594,6 @@ Regs [4](#DLM148383), [10](#DLM148394)
 
 ### Section A: Fees and charges for personnel licensing
 
-<details><summary>Amendment history</summary>
-
-- Schedule, Section A, Part 1, was amended by regulation 10(1) Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221) by adding the items under the heading “Licensing administration fees”.
-- Schedule, Section A, Part 3 was amended by regulation 10(2) Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221) by adding the items under the heading “Other medical fees—”.
-- Schedule, Sections A, and C were substituted, as from 11 July 1997, by clause [5(1)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) and [(2)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) Civil Aviation Charges Amendment Regulations 1997 (SR 1997/106).
-- Schedule, Section A was amended, as from 20 April 2006, by regulation [4](../2006/63-civil-aviation-charges-amendment-regulations-2006.md#DLM372684) Civil Aviation Charges Amendment Regulations 2006 (SR 2006/63) by substituting the items relating to flight testing and examinations.
-
-</details>
-
 | Matters in respect of which fees are payable | Fee |
 | --- | --- |
 |  | $ |
@@ -611,6 +602,10 @@ Regs [4](#DLM148383), [10](#DLM148394)
 | A minimum fee of $133 is payable on application for issue of certificate of approval \_\_\_\_ | 133 per person hour |
 | Renewal of, or amendment to, certificate of approval \_\_\_\_ | 133 per person hour |
 | Monitoring of, or carrying out checks in relation to, certificate of approval holder | 133 per person hour |
+| Level 6 proficiency demonstration for proficient English speakers | 99 |
+| Review of level 6 proficiency demonstration for proficient English speakers | 52 |
+| Formal language evaluation for applicants whose native language is not English | 246 |
+| Review of formal language evaluation for applicants whose native language is not English | 79 |
 | **Air traffic service personnel licences and ratings (Part 65 of the Civil Aviation Rules)—** |  |
 | Air traffic trainee licence \_\_\_\_ | 50 |
 | Air traffic controller licence \_\_\_\_ | 60 |
@@ -627,6 +622,7 @@ Regs [4](#DLM148383), [10](#DLM148394)
 | Exchange aircraft maintenance engineer licence (old type to lifetime equivalent) \_\_\_\_ | 80 |
 | **Flight crew licensing (Part 61 of the Civil Aviation Rules)—** |  |
 | Private pilot licence \_\_\_\_ | 55 |
+| Recreational pilot licence | 55 |
 | Commercial pilot licence \_\_\_\_ | 60 |
 | Airline transport pilot licence \_\_\_\_ | 60 |
 | Cadet flight engineer licence \_\_\_\_ | 50 |
@@ -714,6 +710,20 @@ Regs [4](#DLM148383), [10](#DLM148394)
 | Aviation Medical Assessor upgrade — Grade 2 to Grade 1 \_\_\_\_ | 55 |
 | **Trans-Tasman Mutual Recognition Agreement—** |  |
 | Registration of licensees recognised under the Agreement \_\_\_\_ | 25 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Section A Level 6 proficiency demonstration for proficient English speakers: inserted, on 8 May 2008, by [regulation 4](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249007) of the Civil Aviation Charges Amendment Regulations 2008 (SR 2008/99).
+- Schedule Section A Review of level 6 proficiency demonstration for proficient English speakers: inserted, on 8 May 2008, by [regulation 4](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249007) of the Civil Aviation Charges Amendment Regulations 2008 (SR 2008/99).
+- Schedule Section A Formal language evaluation for applicants whose native language is not English: inserted, on 8 May 2008, by [regulation 4](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249007) of the Civil Aviation Charges Amendment Regulations 2008 (SR 2008/99).
+- Schedule Section A Review of formal language evaluation for applicants whose native language is not English: inserted, on 8 May 2008, by [regulation 4](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249007) of the Civil Aviation Charges Amendment Regulations 2008 (SR 2008/99).
+- Schedule Section A Recreational pilot licence: inserted, on 8 May 2008, by [regulation 4](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249007) of the Civil Aviation Charges Amendment Regulations 2008 (SR 2008/99).
+- Schedule, Section A was amended, as from 20 April 2006, by regulation [4](../2006/63-civil-aviation-charges-amendment-regulations-2006.md#DLM372684) Civil Aviation Charges Amendment Regulations 2006 (SR 2006/63) by substituting the items relating to flight testing and examinations.
+- Schedule, Section A, Part 1, was amended by regulation 10(1) Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221) by adding the items under the heading “Licensing administration fees”.
+- Schedule, Section A, Part 3 was amended by regulation 10(2) Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221) by adding the items under the heading “Other medical fees—”.
+- Schedule, Sections A, and C were substituted, as from 11 July 1997, by clause [5(1)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) and [(2)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) Civil Aviation Charges Amendment Regulations 1997 (SR 1997/106).
+
+</details>
 
 <a id="DLM148655"></a>
 
@@ -1114,12 +1124,14 @@ Date of notification in *Gazette*: 1 August 1991.
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Charges Regulations (No 2) 1991. It incorporates all the amendments to the Civil Aviation Charges Regulations (No 2) 1991 as at 13 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Civil Aviation Charges Regulations (No 2) 1991. It incorporates all the amendments to the Civil Aviation Charges Regulations (No 2) 1991 as at 8 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Civil Aviation Charges Amendment Regulations 2008](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249000) (SR 2008/99)
 
 [Civil Aviation Charges Amendment Regulations (No 2) 2007](../2007/347-civil-aviation-charges-amendment-regulations-no-2-2007.md#DLM1002300) (SR 2007/347)
