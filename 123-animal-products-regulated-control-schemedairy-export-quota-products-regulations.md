@@ -10,7 +10,7 @@ gazetted: "2008-05-22"
 
 # Animal Products (Regulated Control Scheme—Dairy Export Quota Products) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/123/en/2008-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/123/en/2008-05-19B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +20,7 @@ At Wellington this 19th day of May 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [sections 38](../../../act/public/1999/93-animal-products-act-1999.md#DLM34391) and [166(1)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, His Excellency the Governor-General, on the recommendation of the Minister given in accordance with [section 39](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of the Animal Products Act 1999, and acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 38](../../../act/public/1999/93-animal-products-act-1999.md#DLM34391) and [166(1)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), His Excellency the Governor-General, on the recommendation of the Minister given in accordance with [section 39](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of the Animal Products Act 1999, and acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -106,7 +106,7 @@ This scheme applies to and imposes obligations on—
 
 **processing** means the activity of dairy processing (within the meaning of [section 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Act) of dairy material or products intended for export to a designated market
 
-**recognised laboratory** means a laboratory recognised as an agency under [section 103](../../../act/public/1999/93-animal-products-act-1999.md#DLM35263) of the Act for the purposes of these regulations
+**recognised laboratory** means a laboratory recognised as an agency under [section 103](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715469) of the Act for the purposes of these regulations
 
 **scheme**, or **regulated control scheme**, means these regulations and any associated specifications, specified requirements, and determinations given or made by the Director-General
 
@@ -135,7 +135,7 @@ This scheme applies to and imposes obligations on—
 (2) A quota compliance programme—
 
 - (a) may be developed by the applicant for approval, having regard to the particular circumstances and processes of the applicant; or
-- (b) may be based on a template or model that has been specified by the Director-General by notice under [section 16](../../../act/public/1999/93-animal-products-act-1999.md#DLM34325) of the Act for the purposes of this scheme.
+- (b) may be based on a template or model that has been specified by the Director-General by notice under [section 167](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Act for the purposes of this scheme.
 
 <a id="DLM1317643"></a>
 
