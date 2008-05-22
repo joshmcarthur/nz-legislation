@@ -10,9 +10,9 @@ gazetted: "1989-10-31"
 
 # Transport Services Licensing Regulations 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/313/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/313/en/2008-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 22 May 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -153,18 +153,13 @@ Terms defined in the Act have the meanings so defined.
 
 #### 7A Annual licence monitoring fees
 
-(1) Each holder of a rail service licence must pay to the Director the appropriate annual licence monitoring fee set out in Schedule [2](#DLM133370).
-
-(2) For the purposes of Schedule [2](#DLM133370), the **route kilometres** in relation to a railway network is the total length in kilometres of the railway lines that comprise the network, measured from terminus to terminus, including branch lines, but not including passing loops or sidings.
-
-(3) The annual licence monitoring fees prescribed by this regulation are due and payable on 31 March each year in respect of the following 12-month period.
-
 <details><summary>Amendment history</summary>
 
-- This regulation was inserted, as from 4 August 1997, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/120-transport-services-licensing-amendment-regulations-1997.md) Transport Services Licensing Amendment Regulations 1997 (SR 1997/120).
-- Regulation 7A was substituted, and regulation [7B](#DLM133356) was inserted, as from 15 January 1998, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/365-transport-services-licensing-amendment-regulations-no-2-1997.md) Transport Services Licensing Amendment Regulations (No 2) 1997 (SR 1997/365).
+- Regulation 7A: revoked, on 22 May 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/109-transport-services-licensing-amendment-regulations-2008.md) of the Transport Services Licensing Amendment Regulations 2008 (SR 2008/109).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM133356"></a>
 
@@ -182,15 +177,13 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 #### 8 Rail services
 
-(1) The Driving Creek Railway of Coromandel is hereby declared to be a rail service.
-
-(2) The Whangaparaoa Narrow Gauge Railroad of Auckland is hereby declared to be a rail service.
-
 <details><summary>Amendment history</summary>
 
-- Regulations 8 and 9 were inserted by regulation 3 Transport Services Licensing Regulations 1989, Amendment No 1 (SR 1993/151).
+- Regulation 8: revoked, on 22 May 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/109-transport-services-licensing-amendment-regulations-2008.md) of the Transport Services Licensing Amendment Regulations 2008 (SR 2008/109).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM133360"></a>
 
@@ -211,9 +204,7 @@ For the purposes of clause [5](https://github.com/joshmcarthur/nz-legislation/bl
 - (i) The removal of vehicles by New Zealand Defence Force tow trucks at the request of an officer of the Ministry of Transport or a constable or a traffic officer who is a non-sworn member of the Police:
 - (j) Routine towing services by New Zealand Defence Force tow trucks in areas where there is no commercial tow operator nearby:
 - (k) The hiring of light trailers:
-- (l) Any rail service operated by a mining or forestry business and used in the course of mining or forestry operations that—
-  - (i) Carries employees or freight but does not carry members of the public; and
-  - (ii) Is subject to any regulations made under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+- (l) *\[Revoked\]*
 - (m) Fast food outlet delivery services using any private motorcar or private motorcycle
 
 <details><summary>Amendment history</summary>
@@ -221,6 +212,7 @@ For the purposes of clause [5](https://github.com/joshmcarthur/nz-legislation/bl
 - Regulations 8 and 9 were inserted by regulation 3 Transport Services Licensing Regulations 1989, Amendment No 1 (SR 1993/151).
 - Regulation 9(b): revoked, on 1 October 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) of the Transport Services Licensing Amendment Regulations 2007 (SR 2007/233).
 - Paragraph (e) was amended, as 15 December 2003, by section [145](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188945) Motor Vehicle Sales Act 2003 (2003 No 12) by substituting the words “registered traders” for the words “licensed motor vehicle dealers”.
+- Regulation 9(l): revoked, on 22 May 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/109-transport-services-licensing-amendment-regulations-2008.md) of the Transport Services Licensing Amendment Regulations 2008 (SR 2008/109).
 - Regulation 9(m) was inserted, as from 27 April 1995, by regulation 2 Transport Services Licensing Regulations 1989, Amendment No 2 (SR 1995/67).
 
 </details>
@@ -243,7 +235,6 @@ For the purposes of clause [5](https://github.com/joshmcarthur/nz-legislation/bl
 | Land Transport Act 1998, [s 30K](../../../act/public/1998/110-land-transport-act-1998.md#DLM434603) | For every application for a transport service licence (other than a rail service licence)— |  | Applicant |
 |  | (a) processing fee | 440.00 |  |
 |  | (b) vetting fee payable for each person specified in application as person to have control of service | 28.20 |  |
-| Railways Act 2005, [s 16(1)](../../../act/public/2005/37-railways-act-2005.md#DLM342279) | For every application for a rail service licence | 117.00 | Applicant |
 | Land Transport Act 1998, [s 30P(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434608) | For every application to be an approved taxi organisation— |  | Applicant |
 |  | (a) processing fee | 3,678.15 |  |
 |  | (b) vetting fee payable for each person specified in application as a responsible officer or person to have control of the organisation | 28.20 |  |
@@ -251,6 +242,12 @@ For the purposes of clause [5](https://github.com/joshmcarthur/nz-legislation/bl
 |  | (a) processing fee | No fee |  |
 |  | (b) vetting fee payable for each new person notified | 28.20 |  |
 | Land Transport Act 1998, [s 167(1)(j)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) | For every non-standard approval required under a rule, where a fixed fee is not appropriate due to the size or variability of the matter in respect of which approval is sought | 115.73 per hour | Applicant |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Railways Act 2005: revoked, on 22 May 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/109-transport-services-licensing-amendment-regulations-2008.md) of the Transport Services Licensing Amendment Regulations 2008 (SR 2008/109).
+
+</details>
 
 <a id="DLM133370"></a>
 
@@ -260,24 +257,10 @@ Reg [7A](#DLM133353)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: revoked, on 22 May 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/109-transport-services-licensing-amendment-regulations-2008.md) of the Transport Services Licensing Amendment Regulations 2008 (SR 2008/109).
 - The original Schedule was substituted, and Schedule 2 was inserted, as from 15 January 1998, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/365-transport-services-licensing-amendment-regulations-no-2-1997.md) Transport Services Licensing Amendment Regulations (No 2) 1997 (SR 1997/365).
 
 </details>
-
-| Rail service operated under rail service licences |  | Annual Licence Monitoring Fee $ |
-| --- | --- | --- |
-| 1. | Carrying 30 001 or more passengers per annum using motorised power on a railway network of less than 40 route kilometres | 2,269 |
-| 2. | Carrying at least 10 001 but not more than 30 000 passengers per annum using motorised power on a railway network of less than 40 route kilometres | 1,119 |
-| 3. | Carrying at least 1 but not more than 10 000 passengers per annum using motorised power on a railway network of less than 40 route kilometres | 596 |
-| 4. | Carrying passengers using motorised power on a railway network of 40 route kilometres or more where the licensee's approved safety system relates only to the rail service vehicles operated | 1,119 |
-| 5. | Carrying passengers using un-motorised power | 233 |
-| 6. | Operating a rail service vehicle or vehicles carrying no passengers (except an operation referred to in item 7, 8, 9, 10, or 11) | 233 |
-| 7. | Operating a rail service vehicle or vehicles from 3 or more industrial sites | 2,269 |
-| 8. | Operating a rail service vehicle or vehicles from 2 industrial sites | 1,119 |
-| 9. | Operating a rail service vehicle or vehicles from 1 industrial site | 596 |
-| 10. | Operating a rail service vehicle exceeding 500 hp at an industrial site | 2,269 |
-| 11. | Operating a rail service or rail services on a railway network of 40 route kilometres or more where the licensee's approved safety system relates to the rail service vehicles operated and the operation of a network of railway lines | 57.50 per route |
-|  |  | kilometre, up to a maximum of 300,000 |
 
 MARIE SHROFF,
 
@@ -304,12 +287,14 @@ Date of notification in *Gazette*: 31 October 1989.
 
 ### 1 General
 
-This is an eprint of the Transport Services Licensing Regulations 1989. It incorporates all the amendments to the Transport Services Licensing Regulations 1989 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Transport Services Licensing Regulations 1989. It incorporates all the amendments to the Transport Services Licensing Regulations 1989 as at 22 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Transport Services Licensing Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/109-transport-services-licensing-amendment-regulations-2008.md) (SR 2008/109)
 
 [Transport Services Licensing Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) (SR 2007/233)
