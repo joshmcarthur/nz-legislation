@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993/Maori Land Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 23 May 2008
 
 **Assent:** 21 March 1993
 
@@ -691,13 +691,25 @@ Notwithstanding anything to the contrary in the [District Courts Act 1947](https
 
 #### 21 Power of Court to grant relief against forfeiture
 
-The Court may exercise with respect to Maori freehold land all of the powers conferred on the High Court by sections [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) and [119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).
+The Court may exercise with respect to Maori freehold land all of the powers conferred on the High Court by [sections 253 to 260](../2007/91-property-law-act-2007.md#DLM969460) of the Property Law Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM290553"></a>
 
 #### 22 Power of Court to grant relief against refusal to grant renewal
 
-The Court may exercise with respect to Maori freehold land all of the powers conferred on the High Court by section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).
+The Court may exercise with respect to Maori freehold land all of the powers conferred on the High Court by [section 264](../2007/91-property-law-act-2007.md#DLM969472) of the Property Law Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM290554"></a>
 
@@ -715,24 +727,25 @@ The Court has the same jurisdiction as that of the High Court to grant and enfor
 
 #### 23 Power of Court to authorise entry for erecting or repairing buildings, etc
 
-The Court may exercise with respect to Maori freehold land all of the powers conferred on the District Court by subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of section 128 of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).
+The Court may exercise with respect to Maori freehold land all of the powers conferred on a court by [subpart 1](../2007/91-property-law-act-2007.md#DLM969558) of Part 6 of the Property Law Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM290557"></a>
 
-#### 24 Power of Court to grant relief in cases of encroachment
+#### 24 Power of Court to grant relief if building is on wrong land or encroachment exists
 
-(1) Subject to the provisions of this section, the Court may exercise with respect to Maori freehold land all of the powers conferred on the High Court—
+The Court may exercise with respect to Maori freehold land all of the powers conferred on a court by [subpart 2](../2007/91-property-law-act-2007.md#DLM969562) of Part 6 of the Property Law Act 2007.
 
-- (a) By subsections [(1) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of section 129 of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); and
-- (b) By subsections [(1) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of section 129A of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).
+<details><summary>Amendment history</summary>
 
-(2) Instead of awarding damages to the owner of the land encroached or wrongly built upon, the Court may, in its discretion, award to the owner such portion of the encroaching owner's land or of the original land as in the Court's opinion will be reasonable recompense to the owner whose land has been encroached or wrongly built upon, and the Court may make a vesting order accordingly.
+- Section 24: substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
-(3) An order may be made under this section notwithstanding that the encroachment took place before the commencement of this Act.
-
-(4) Nothing in subsections [(1) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of section 129A of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (as applied by subsection [(1)(b)](#DLM290557) of this section) restricts the operation of subsections [(1) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of section 129 of that Act (as applied by subsection [(1)(a)](#DLM290557) of this section).
-
-1953 No 94 s 453A; [1959 No 90](../1959/90-maori-purposes-act-1959.md#DLM323845) s [27](../1959/90-maori-purposes-act-1959.md#DLM323895); [1963 No 123](../1963/123-maori-purposes-act-1963.md#DLM349925) s [13(1)-(2)](../1963/123-maori-purposes-act-1963.md#DLM349943)
+</details>
 
 <a id="DLM290558"></a>
 
@@ -3061,9 +3074,15 @@ The High Court may, in respect of any estate of which a grant of administration 
 
 (2) Where any term referred to in paragraph [(a)](#DLM291233) or paragraph [(b)](#DLM291233) of subsection (1) of this section appears in a will of a Maori who died on or after the 1st day of April 1968 but before the 24th day of October 1969 (being the date of the commencement of subsections [(1) to (3)](../1969/127-maori-purposes-act-1969.md#DLM394002) of section 4 of the [Maori Purposes Act 1969](../1969/127-maori-purposes-act-1969.md#DLM393392)), that term shall be construed in the same manner as it would have been had the person who made the will not been Maori.
 
-(3) Sections [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) and [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) shall be read subject to the provisions of this section.
+(3) [Section 65](../2007/91-property-law-act-2007.md#DLM969221) of the Property Law Act 2007 shall be read subject to the provisions of this section.
 
 1953 No 94 s 115(1), (2), (3); 1967 No 124 ss 87(2), 88(2); [1969 No 127](../1969/127-maori-purposes-act-1969.md#DLM393392) s [4](../1969/127-maori-purposes-act-1969.md#DLM394002)
+
+<details><summary>Amendment history</summary>
+
+- Section 107(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 ### Distribution of estates
 
@@ -6460,7 +6479,7 @@ Members of the committee of management of a Maori incorporation shall be entitle
 
 #### 276 Accounts and statement of financial position
 
-(1) Every Maori incorporation shall cause to be kept proper books of account in which shall be kept full, true, and complete accounts of the affairs and transactions of the incorporaton.
+(1) Every Maori incorporation shall cause to be kept proper books of account in which shall be kept full, true, and complete accounts of the affairs and transactions of the incorporation.
 
 (2) The committee of management of every Maori incorporation shall, within 18 months after the making of the order of incorporation, and subsequently at least once in every calendar year, submit to a general meeting of shareholders a statement of financial performance made up to a date not earlier than 6 months before the meeting, together with a statement of financial position as at the date to which the statement of financial performance is made up.
 
@@ -6484,7 +6503,8 @@ Members of the committee of management of a Maori incorporation shall be entitle
 
 <details><summary>Amendment history</summary>
 
-- Section 276 was amended, as from 1 October 1997, pursuant to section [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17) by substituting “statement of financial position” for “balance sheet” wherever they occur.
+- Section 276 was amended, as from 1 October 1997, pursuant to section [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17) by substituting “statement of financial position” for “balance sheet” wherever it occurs.
+- Section 276(1): amended, on 23 May 2008, by [section 5](../2008/35-te-ture-whenua-maori-amendment-act-2008.md#DLM1297560) of Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
 - Subsections (2), (3) and (4) were amended, as from 13 December 2006, by section [14](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398295) Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76) by substituting “statement of financial performance” for “profit and loss account”.
 - Subsection (7) was substituted, as from 1 July 2002, by section [39](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144324) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
 - Subsection (8) was inserted, as from 1 July 2002, by section [39](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144324) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
@@ -6498,6 +6518,8 @@ Members of the committee of management of a Maori incorporation shall be entitle
 (1) The shareholders of a Maori incorporation (except the Maori incorporations referred to in subsection [(1A)](#DLM292515)) shall, at each annual general meeting, appoint an auditor or auditors to hold office from the conclusion of that meeting until the conclusion of the next annual general meeting.
 
 (1A) This section does not apply to a Maori incorporation that had gross revenue of $25,000 or less for its most recently completed financial year unless the shareholders of that Maori incorporation resolve by special resolution that the accounts of the Maori incorporation should be audited under this section.
+
+Officialisers note — this subsection was inserted by s 40(2) of Te Ture Whenua Maori Amendment Act 2002, and inserted again (identically) by s 6 of Te Ture Whenua Maori Amendment Act 2008.
 
 (2) At any annual general meeting a retiring auditor, however appointed, shall be reappointed without any resolution being passed unless—
 
@@ -6531,6 +6553,7 @@ Members of the committee of management of a Maori incorporation shall be entitle
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 1 July 2002, by section [40(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144325) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words “(except the Maori incorporations referred to in subsection (1A))” after the words “Maori incorporation”.
+- Section 277(1A): inserted, on 23 May 2008, by [section 6](../2008/35-te-ture-whenua-maori-amendment-act-2008.md#DLM1297561) of Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
 - Subsection (1A) was inserted, as from 1 July 2002, by section [40(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144325) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
 - Subsection (4) was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Subsection (4) was amended, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)” for the words “member of the New Zealand Society of Accountants”.
@@ -8419,12 +8442,16 @@ Section [362(2)](#DLM293026)
 
 ### 1 General
 
-This is an eprint of the Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to the Te Ture Whenua Maori Act 1993/Maori Land Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to Te Ture Whenua Maori Act 1993/Maori Land Act 1993 as at 23 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Te Ture Whenua Maori Amendment Act 2008](../2008/35-te-ture-whenua-maori-amendment-act-2008.md#DLM1297552) (2008 No 35)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
