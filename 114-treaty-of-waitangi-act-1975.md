@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 23 May 2008
 
 **Assent:** 10 October 1975
 
@@ -91,7 +91,7 @@ This Act shall bind the Crown.
 (2) The Tribunal shall consist of—
 
 - (a) A Judge or retired Judge of the High Court or the Chief Judge of the Maori Land Court; and the Judge is both a member of the Tribunal and its Chairperson, and is appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice:
-- (b) Not less than 2 other members and not more than 16 other members to be appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice.
+- (b) Not less than 2 other members and not more than 20 other members to be appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice.
 
 (2A) In considering the suitability of persons for appointment to the Tribunal, the Minister of Maori Affairs—
 
@@ -115,6 +115,7 @@ This Act shall bind the Crown.
 - Subsection (2) was substituted, as from 6 January 1986, by section 2(1) Treaty of Waitangi Amendment Act 1985 (1985 No 148).
 - Subsection (2) was substituted, as from 1 January 1989, by section 2(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233). *See* section 10(1) and (2) Treaty of Waitangi Amendment Act 1988 (1988 No 233) for the transitional provisions.
 - Subsection (2)(a) was substituted, as from 11 December 1998, by section [2(1)](../1998/113-treaty-of-waitangi-amendment-act-1998.md#DLM18053) Treaty of Waitangi Amendment Act 1998 (1998 No 113). *See* section [5](../1998/113-treaty-of-waitangi-amendment-act-1998.md#DLM18056) of that Act as to the continuation in office of the Chairperson of the Tribunal.
+- Section 4(2)(b): amended, on 23 May 2008, by [section 4](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297531) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
 - Subsection (2A) was inserted, as from 6 January 1986, by section 2(1) Treaty of Waitangi Amendment Act 1985 (1985 No 148).
 - Subsection (2A) was substituted, as from 1 January 1989, by section 2(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233). *See* section 10(1) and (2) Treaty of Waitangi Amendment Act 1988 (1988 No 233) for the transitional provisions.
 - Subsections (2B) and (2C) were inserted, as from 11 December 1998, by section [2(2)](../1998/113-treaty-of-waitangi-amendment-act-1998.md#DLM18053) Treaty of Waitangi Amendment Act 1998 (1998 No 113).
@@ -221,117 +222,58 @@ and that the ordinance or Act, or the regulations, order, proclamation, notice, 
 - (b) The Deed of Settlement between the Crown and Maori dated the 23rd day of September 1992; or
 - (c) Any enactment, to the extent that it relates to such commercial fishing or commercial fisheries.
 
-(8) Notwithstanding anything in this Act or in any other Act or rule of law, as from the commencement of this subsection, the Tribunal shall not have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of,—
+(8) Despite anything in this Act or in any other Act or rule of law,—
 
-- (a) Any or all of the Raupatu claims, as defined in sections [7](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370508) and [8](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370553) of the [Waikato Raupatu Claims Settlement Act 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892) ; or
-- (b) The deed of settlement, as defined in section [7](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370508) of the [Waikato Raupatu Claims Settlement Act 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892) ; or
-- (c) The benefits provided to Waikato under that deed of settlement or the [Waikato Raupatu Claims Settlement Act 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892).
+- (a) the jurisdiction of the Tribunal is subject to the enactments listed in [Schedule 3](#DLM1347539); and
+- (b) without limiting paragraph (a), the Tribunal does not have jurisdiction, in relation to licensed land (within the meaning of the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768)) in the takiwā of Ngāi Tahu Whānui, to make a recommendation for compensation or for the return of the land to Māori ownership.
 
-(9) Despite anything in this Act or in any other Act or rule of law, on and from the settlement date, the Tribunal does not have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of,—
+(9) *\[Repealed\]*
 
-- (a) Any or all of the Ngai Tahu claims, as defined in section [10](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429634) of the [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) ; or
-- (b) The deed of settlement, as defined in section [8](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429208) of the [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) ; or
-- (c) The benefits provided to Ngai Tahu under that deed of settlement or the [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) ; or
-- (d) The [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089).
+(10) *\[Repealed\]*
 
-(10) Subsection [(9)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089).
+(11) *\[Repealed\]*
 
-(11) Without limiting subsection [(9)](#DLM435515), the Tribunal does not have jurisdiction, in relation to licensed land (within the meaning of the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) ) in the takiwa of Ngai Tahu Whanui, to make a recommendation for compensation or for the return to Maori ownership of the land.
+(12) *\[Repealed\]*
 
-(12) In this section, **settlement date** has the meaning given to it in section [8](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429208) of the [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089).
+(13) *\[Repealed\]*
 
-(13) Despite anything in this Act or in any other Act or rule of law, on and from the commencement of the [Ngati Turangitukua Claims Settlement Act 1999](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44401), the Tribunal does not have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of,—
+(14) *\[Repealed\]*
 
-- (a) Any or all of the Ngati Turangitukua claims, as defined in section [8](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44466) of the [Ngati Turangitukua Claims Settlement Act 1999](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44401) ; or
-- (b) The deed of settlement or ancillary claims deed, as defined in section [7](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44417) of the [Ngati Turangitukua Claims Settlement Act 1999](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44401) ; or
-- (c) The redress provided to Ngati Turangitukua under the deed of settlement, the ancillary claims deed, or the [Ngati Turangitukua Claims Settlement Act 1999](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44401) ; or
-- (d) The [Ngati Turangitukua Claims Settlement Act 1999](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44401).
+(15) *\[Repealed\]*
 
-(14) Subsection [(13)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement, the ancillary claims deed, or the [Ngati Turangitukua Claims Settlement Act 1999](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44401).
+(16) *\[Repealed\]*
 
-(15) Despite anything in this Act or in any other Act or rule of law, on and from the settlement date (as defined in section [9](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79589) of the [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573)), the Tribunal does not have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of,—
+(17) *\[Repealed\]*
 
-- (a) any or all of the Pouakani boundary claims and the Pouakani historical claims, as defined in section [9](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79589) of the [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573); or
-- (b) the validity of the deed of settlement, as defined in section [9](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79589) of the [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573); or
-- (c) the adequacy of the redress provided to the Pouakani governance entity and others under the deed of settlement or the [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573); or
-- (d) the [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573).
+(18) *\[Repealed\]*
 
-(16) Subsection [(15)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573).
+(19) *\[Repealed\]*
 
-(17) Despite anything in this Act or in any other Act or rule of law, on and from the settlement date (as defined in section 12 of the [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882)), the Tribunal does not have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of,—
+(20) *\[Repealed\]*
 
-- (a) any or all of Te Uri o Hau historical claims, as defined in section [15](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155541) of [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882); or
-- (b) the deed of settlement, as defined in section 12 of [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882); or
-- (c) the redress provided to Te Uri o Hau governance entity (as defined in section 12 of [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882)) and others under the deed of settlement or [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882); or
-- (d) [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882).
+(21) *\[Repealed\]*
 
-(18) Subsection [(17)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882).
+(22) *\[Repealed\]*
 
-(19) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section [12](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192711) of the [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292)), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
+(23) *\[Repealed\]*
 
-- (a) any or all of the Ngati Ruanui historical claims, as defined in section [14](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193032) of the [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292); or
-- (b) the deed of settlement, as defined in section [12](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192711) of the [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292); or
-- (c) the redress provided under the deed of settlement or under the [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292); or
-- (d) the [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292).
+(24) *\[Repealed\]*
 
-(20) Subsection [(19)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292).
+(25) *\[Repealed\]*
 
-(21) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section [9](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233730) of the [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714)), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
+(26) *\[Repealed\]*
 
-- (a) any or all of the Ngati Tama historical claims, as defined in section [11](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233947) of the [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714); or
-- (b) the deed of settlement, as defined in section [9](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233730) of the [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714); or
-- (c) the redress provided to the governance entity (as defined in section [9](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233730) of the [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714)) under the deed of settlement or under the [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714); or
-- (d) the [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714).
+(27) *\[Repealed\]*
 
-(22) Subsection [(21)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or enforcement of the deed of settlement or the [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714).
+(28) *\[Repealed\]*
 
-(23) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section [12](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338908) of the [Ngati Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760)), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
+(29) *\[Repealed\]*
 
-- (a) all or any of the Ngati Awa historical claims, as defined in section [14](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339346) of the [Ngati Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760); or
-- (b) the Pukaahu historical claims, the Rangitaiki 60C historical claims, or the Waiohau historical claims, as defined in section [162](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340169) of the [Ngati Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760); or
-- (c) the Ngati Awa deed of settlement, as defined in section [12](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338908) of the [Ngati Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760); or
-- (d) the ancillary deeds of settlement, as defined in section [161](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340146) of the [Ngati Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760); or
-- (e) the redress provided under the Ngati Awa deed of settlement, under the ancillary deeds of settlement, or under the [Ngati Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760); or
-- (f) the [Ngati Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760).
+(30) *\[Repealed\]*
 
-(24) Subsection [(23)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the Ngati Awa deed of settlement, the ancillary deeds of settlement, or the [Ngati Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760).
+(31) *\[Repealed\]*
 
-(25) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section [12](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349753) of the [Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701)), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
-
-- (a) any or all of the Ngati Tuwharetoa (Bay of Plenty) historical claims, as defined in section [14](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350058) of the [Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701); or
-- (b) the deed of settlement, as defined in section [12](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349753) of the [Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701); or
-- (c) the redress provided to the governance entity (as defined in section [12](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349753) of the [Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701)) under the deed of settlement or under the [Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701); or
-- (d) the [Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701).
-
-(26) Subsection [(25)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or enforcement of the deed of settlement or the [Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701).
-
-(27) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section [12](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359251) of the [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210)), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
-
-- (a) any or all of the **Ngaa Rauru Kiitahi historical claims**, as defined in section [14](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359563) of the [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210); or
-- (b) the deed of settlement, as defined in section [12](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359251) of the [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210); or
-- (c) the redress provided to the governance entity (as defined in section [12](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359251) of the [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210)); or
-- (d) the [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210).
-
-(28) Subsection [(27)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210).
-
-(29) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section [11](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381617) of the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397)), the Tribunal does not have jurisdiction (including, but not limited to, jurisdiction to inquire or further inquire into, or make a finding or recommendation) in respect of—
-
-- (a) any or all of the Te Arawa lakes historical claims, as defined in section [13](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381857) of the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397); or
-- (b) any or all of the Te Arawa lakes remaining annuity issues, as defined in section [14](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381860) of the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397); or
-- (c) the deed of settlement, as defined in section [11](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381617) of the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397); or
-- (d) the redress provided under the deed of settlement or under the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397); or
-- (e) the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397).
-
-(30) Subsection [(29)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397).
-
-(31) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section [12](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391132) of the [Ngati Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105)), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
-
-- (a) any or all of the Ngati Mutunga historical claims, as defined in section [14](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391594) of the [Ngati Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105); or
-- (b) the deed of settlement, as defined in section [12](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391132) of the [Ngati Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105); or
-- (c) the redress provided to the trustees, as defined in section [12](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391132) of the [Ngati Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105), under the deed of settlement or under the [Ngati Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105); or
-- (d) the [Ngati Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105).
-
-(32) Subsection [(31)](#DLM435515) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the [Ngati Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105).
+(32) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -340,18 +282,31 @@ and that the ordinance or Act, or the regulations, order, proclamation, notice, 
 - Subsection (4A) was inserted, as from 20 August 1993, by section 3 Treaty of Waitangi Amendment Act 1993 (1993 No 92).
 - Subsection (6) was substituted, as from 6 January 1986, by section 3(2) Treaty of Waitangi Amendment Act 1985 (1985 No 148).
 - Subsection (7) was inserted, as from 23 December 1992, by section [40](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281822) Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121).
-- Subsection (8) was inserted, as from 15 November 1995, by section [30](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370608) Waikato Raupatu Claims Settlement Act 1995 (1995 No 58). *See* regulation [2](../../../secondary-legislation/pco-drafted/1995/247-waikato-raupatu-claims-settlement-act-commencement-order-1995.md#DLM207182) [Waikato Raupatu Claims Settlement Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/247-waikato-raupatu-claims-settlement-act-commencement-order-1995.md#DLM207177) (SR 1995/247).
-- Subsections (9) to (12) were inserted, as from 1 October 1998, by section [462](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430673) Ngai Tahu Claims Settlement Act 1998 (1998 No 97). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261589) [Ngai Tahu Claims Settlement Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261584) (SR 1998/295).
-- Subsections (13) and (14) were inserted, as from 15 October 1999, by section [10](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44476) Ngati Turangitukua Claims Settlement Act 1999 (1999 No 118).
-- Subsections (15) and (16) were inserted, as from 1 March 2001, by section [13](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79841) Pouakani Claims Settlement Act 2000 (2000 No 90). *See* clause [2](../../../secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md#DLM21610) [Pouakani Claims Settlement Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md#DLM21605) (SR 2001/19).
-- Subsections (17) and (18) were inserted, as from 18 October 2002, by section [18](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155546) Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
-- Subsections (19) and (20) were inserted, as from 6 May 2003, by section [16](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193044) Ngati Ruanui Claims Settlement Act 2003 (2003 No 20).
-- Subsections (21) and (22) were inserted, as from 26 November 2003, by section [13](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233960) Ngati Tama Claims Settlement Act 2003 (2003 No 126).
-- Subsections (23) and (24) were inserted, as from 25 March 2005, by section [16](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339355) Ngati Awa Claims Settlement Act 2005 (2005 No 28).
-- Subsections (25) and (26) were inserted, as from 24 May 2005, by section [16](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350066) Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72).
-- Subsections (27) and (28) were inserted, as from 28 June 2005, by section [16](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359570) Ngaa Rauru Claims Settlement Act 2005 (2005 No 84).
-- Subsections (29) and (30) were inserted, as from 26 September 2006, by section [16](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381865) Te Arawa Lakes Settlement Act 2006 (2006 No 43).
-- Subsections (31) and (32) were inserted, as from 22 November 2006, by section [16](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391701) Ngati Mutunga Claims Settlement Act 2006 (2006 No 61).
+- Section 6(8): substituted, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(9): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(10): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(11): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(12): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(13): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(14): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(15): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(16): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(17): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(18): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(19): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(20): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(21): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(22): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(23): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(24): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(25): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(26): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(27): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(28): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(29): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(30): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(31): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(32): repealed, on 23 May 2008, by [section 5](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297532) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
 
 </details>
 
@@ -1483,16 +1438,54 @@ The person to whom a claim is referred under clause [9A](#DLM435891) of this Sch
 
 The Tribunal shall have a seal which shall be appended to all reports and recommendations made by it.
 
+<a id="DLM1347539"></a>
+
+## Schedule 3 Enactments to which jurisdiction of Tribunal is subject
+
+[s 6(8)(a)](#DLM435515)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: added, on 23 May 2008, by [section 6](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297533) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+
+</details>
+
+Ngaa Rauru Kiitahi Claims Settlement Act 2005, [section 15(3)](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359568) and (4).
+
+Ngāi Tahu Claims Settlement Act 1998, [section 461(3)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430672) and (4).
+
+Ngāti Awa Claims Settlement Act 2005, [section 15(3)](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339353) and (4).
+
+Ngāti Mutunga Claims Settlement Act 2006, [section 15(2)](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391599) and (3).
+
+Ngati Ruanui Claims Settlement Act 2003, [section 15(3)](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193042) and (4).
+
+Ngati Tama Claims Settlement Act 2003, [section 12(3)](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233958) and (4).
+
+Ngāti Tūrangitukua Claims Settlement Act 1999, [section 9(3)](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44475) and (4).
+
+Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, [section 15(3)](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350064) and (4).
+
+Pouakani Claims Settlement Act 2000, [section 12(3)](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79840) and (4).
+
+Te Arawa Lakes Settlement Act 2006, [section 15(4)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381863) and (5).
+
+Te Uri o Hau Claims Settlement Act 2002, [section 17(3)](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155545) and (4).
+
+Waikato Raupatu Claims Settlement Act 1995, [section 9(2)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370556).
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Treaty of Waitangi Act 1975. It incorporates all the amendments to the Treaty of Waitangi Act 1975 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Treaty of Waitangi Act 1975. It incorporates all the amendments to the Treaty of Waitangi Act 1975 as at 23 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Treaty of Waitangi Amendment Act 2008](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297524) (2008 No 34)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
