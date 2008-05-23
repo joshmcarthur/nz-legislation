@@ -9,9 +9,15 @@ assent: "1955-10-20"
 
 # Maori Trust Boards Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 May 2008
 
 **Assent:** 20 October 1955
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in Te Puni Kokiri
 
@@ -29,7 +35,9 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
+
+**adult beneficiary** means a beneficiary who is 18 years of age or over
 
 **Beneficiary** means any person for whose benefit the assets of a Board are administered under this Act
 
@@ -40,6 +48,15 @@ In this Act, unless the context otherwise requires,—
 **Maori Trust Board** or **Board** means any Maori Trust Board referred to in Part [1](#DLM289332) of this Act; and includes any body that is declared by any enactment to be a Maori Trust Board within the meaning of this Act
 
 **Minister** means the Minister of Maori Affairs.
+
+(2) The definition of **adult beneficiary** applies to a Maori Trust Board in relation to the first election conducted under [Part 3](#DLM289581) after the commencement of this subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **adult beneficiary**: inserted, on 23 May 2008, by [section 4(1)](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297507) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
+- Section 2(2): added, on 23 May 2008, by [section 4(2)](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297507) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
+
+</details>
 
 <a id="DLM289332"></a>
 
@@ -250,22 +267,21 @@ Whereas the [Urewera Lands Act 1921-22](../1921/55-urewera-lands-act-192122.md#D
 
 #### 10 Tuwharetoa Maori Trust Board
 
-(1) The body corporate constituted by section [16](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202970) of the [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921) under the name of the Tuwharetoa Trust Board and continued in existence by section [55](../1931/32-native-purposes-act-1931.md#DLM210619) of the [Maori Purposes Act 1931](../1931/32-native-purposes-act-1931.md#DLM210308) shall continue to exist and shall henceforth be known as the Tuwharetoa Maori Trust Board.
+(1) The body corporate constituted by section [16](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202970) of the [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921) under the name of the Tuwharetoa Trust Board and continued in existence by section [55](../1931/32-native-purposes-act-1931.md#DLM210619) of the [Maori Purposes Act 1931](../1931/32-native-purposes-act-1931.md#DLM210308) shall continue to exist and shall henceforth be known as the Tuwharetoa Maori Trust Board (the **Board**).
 
-(2) There shall, without further appropriation than this section, be paid out of public money to the Board on the 1st day of April in each year, the sum of $9,000.
+(2) Without further appropriation than this section, the sum of $1,500,000, or a greater or lesser sum that is agreed between the Crown and the Board, in accordance with the deed defined in subsection (3), must be paid out of public money to the Board on the first day of July in each year.
 
-(3) There shall, from time to time, be paid to the Board:
-
-- (a) Half the total amount of all fees over and above the sum of $6,000 received for licences issued during the preceding financial year for fishing or in respect of boats or vessels in the district constituted under section [14](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921);
-- (b) Half the amount of the revenue received for camp sites located upon the rights of way created under the said section [14](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952); and
-- (c) Half the amount of all fines and penalties recovered for breaches or infringements of the Fisheries Act 1908, or of the Harbours Act 1950, or of section [14](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921), or of any regulations under any of those Acts, committed within the district constituted under the said section [14](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952).
+(3) In subsection (2), **deed** means the deed entered into on 10 September 2007 by Her Majesty the Queen in right of New Zealand acting by and through the Minister of Conservation (the **Crown**) and the Board established under subsection (1).
 
 (4) The beneficiaries of the Board are hereby declared to be the members of the Tuwharetoa tribe and their descendants.
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 23 May 2008, by [section 5(1)](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297511) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
+- Section 10(2): substituted, on 23 May 2008, by [section 5(2)](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297511) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
 - In subsection (2) the expression “$9 000” was substituted for the expression “three thousand pounds” by section [8(1)(d)](../1977/103-maori-purposes-act-1977.md#DLM9059) of the Maori Purposes Act 1977.
 - Subsection (2) was amended by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “public money” for the words “the Consolidated Account”.
+- Section 10(3): substituted, on 23 May 2008, by [section 5(2)](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297511) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
 - In subsection (3)(a) the word “the” has been inserted before the reference to the Maori Land Amendment and Maori Land Claims Adjustment Act 1926, in order to correct an obvious omission from the original statute.
 
 </details>
@@ -580,13 +596,14 @@ whether or not any such grants or payments are of a direct or indirect benefit t
 
 (1) Any Board may from time to time, in its discretion, execute under its seal a declaration of trust declaring that it shall stand possessed of any of its property, whether real or personal, upon trust for charitable purposes.
 
-(2) Any income derived by the Board from any property to which the declaration relates shall be applied for such purposes referred to in section [24](#DLM289516) or section [24A](#DLM289518) of this Act as may be specified in the declaration of trust; and, for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), any such income shall be deemed to be income derived by trustees in trust for charitable purposes.
+(2) Any income derived by the Board from any property to which the declaration relates shall be applied for such purposes referred to in section [24](#DLM289516) or section [24A](#DLM289518) of this Act as may be specified in the declaration of trust; and, for the purposes of the Income Tax Act 2007, any such income shall be deemed to be income derived by trustees in trust for charitable purposes.
 
 (3) No declaration of trust under this section shall have any force or effect unless it has been approved by the Commissioner of Inland Revenue.
 
 <details><summary>Amendment history</summary>
 
 - Section 24B was inserted by section 3(1) of the Maori Trust Boards Amendment Act 1962. *See* section 3(2) of that Act
+- Section 24B(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
@@ -917,7 +934,7 @@ Nothing in the Maori Affairs Act 1953 shall prevent the alienation, assignment, 
 
 #### 41A Payments to Maori Trust Boards by Crown not to constitute income for taxation purposes
 
-(1) No money paid to a Maori Trust Board from public money pursuant to any provision contained in Part [1](#DLM289332) of this Act, and no money so paid under the corresponding provisions of any Act repealed by this Act, shall, for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), or the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or any other enactment, be deemed to be income of that Board.
+(1) No money paid to a Maori Trust Board from public money pursuant to any provision contained in Part [1](#DLM289332) of this Act, and no money so paid under the corresponding provisions of any Act repealed by this Act, shall, for the purposes of the Income Tax Act 2007, or the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or any other enactment, be deemed to be income of that Board.
 
 (2) The provisions of subsection [(1)](#DLM289575) of this section shall apply to all money paid or payable to the Tuwharetoa Maori Trust Board pursuant to section [10](#DLM289378) of this Act.
 
@@ -925,6 +942,7 @@ Nothing in the Maori Affairs Act 1953 shall prevent the alienation, assignment, 
 
 - Section 41A was inserted by section [14](../1957/81-maori-purposes-act-1957.md#DLM310740) Maori Purposes Act 1957.
 - The Social Security Act 1964 has been substituted for the repealed Social Security Act 1938.
+- Section 41A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1), as amended by section 4(4) Public Revenues Amendment Act 1963 and section 114(6) Public Finance Act 1977, was amended by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “public money” for the words “the Consolidated Account”..
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
@@ -1194,3 +1212,19 @@ Section [57(1)](#DLM289714)
 - 1950, No 98—The Maori Purposes Act 1950: Section 62.
 - 1951, No 75—The [Maori Purposes Act 1951](../1951/75-maori-purposes-act-1951.md#DLM264192): Section [5](../1951/75-maori-purposes-act-1951.md#DLM264504).
 - 1953, No 112—The [Maori Purposes Act 1953](../1953/112-maori-purposes-act-1953.md#DLM283859): Sections [21](../1953/112-maori-purposes-act-1953.md#DLM283888), [24(1)](../1953/112-maori-purposes-act-1953.md#DLM283893), and [28](../1953/112-maori-purposes-act-1953.md#DLM284300).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maori Trust Boards Act 1955. It incorporates all the amendments to the Maori Trust Boards Act 1955 as at 23 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Maori Trust Boards Amendment Act 2008](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297500) (2008 No 33)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
