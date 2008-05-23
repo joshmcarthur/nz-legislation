@@ -9,9 +9,9 @@ assent: "1998-10-01"
 
 # Ngai Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 23 May 2008
 
 **Assent:** 1 October 1998
 
@@ -200,6 +200,12 @@ BE IT THEREFORE ENACTED by the Parliament of New Zealand as follows:
 (3) The Prime Minister must not recommend the making of an Order in Council to bring this Act into force unless the Prime Minister has been advised by Te Runanga o Ngai Tahu in writing that this Act is acceptable to Te Runanga o Ngai Tahu.
 
 (4) Once the Prime Minister receives written advice from Te Runanga o Ngai Tahu that this Act is acceptable to Te Runanga o Ngai Tahu, within 20 business days of receiving that advice, the Prime Minister must recommend to the Governor-General in Executive Council that an Order in Council be made to bring this Act into force, and the Order in Council must be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): Ngai Tahu Claims Settlement Act 1998 brought into force, on 1 October 1998, by the [Ngai Tahu Claims Settlement Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261584) (SR 1998/295).
+
+</details>
 
 <a id="DLM429200"></a>
 
@@ -6265,20 +6271,13 @@ The date on which the matters provided for in this Part take effect is the settl
 
 #### 462 Jurisdiction of Tribunal to consider claims
 
-Section [6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) is amended by adding the following subsections:
+<details><summary>Amendment history</summary>
 
-> (9) Despite anything in this Act or in any other Act or rule of law, on and from the settlement date, the Tribunal does not have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of,—
->
-> - (a) Any or all of the Ngai Tahu claims, as defined in section 9 of the Ngai Tahu Claims Settlement Act 1998; or
-> - (b) The deed of settlement, as defined in section 8 of the Ngai Tahu Claims Settlement Act 1998; or
-> - (c) The benefits provided to Ngai Tahu under that deed of settlement or the Ngai Tahu Claims Settlement Act 1998; or
-> - (d) The Ngai Tahu Claims Settlement Act 1998.
->
-> (10) Subsection (9) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the Ngai Tahu Claims Settlement Act 1998.
->
-> (11) Without limiting subsection (9), the Tribunal does not have jurisdiction, in relation to licensed land (within the meaning of the Crown Forest Assets Act 1989) in the takiwa of Ngai Tahu Whanui, to make a recommendation for compensation or for the return to Maori ownership of the land.
->
-> (12) In this section, **settlement date** has the meaning given to it in section 8 of the Ngai Tahu Claims Settlement Act 1998.
+- Section 462: repealed, on 23 May 2008, by [section 7](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297534) of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM430675"></a>
 
@@ -12446,12 +12445,14 @@ Sections [446](#DLM430625), [447](#DLM430638), [450](#DLM430643), [453](#DLM4306
 
 ### 1 General
 
-This is an eprint of the Ngai Tahu Claims Settlement Act 1998. It incorporates all the amendments to the Ngai Tahu Claims Settlement Act 1998 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ngai Tahu Claims Settlement Act 1998. It incorporates all the amendments to the Ngai Tahu Claims Settlement Act 1998 as at 23 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Treaty of Waitangi Amendment Act 2008 (2008 No 34): [section 7](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297534)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
