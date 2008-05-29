@@ -9,11 +9,17 @@ assent: "2007-12-19"
 
 # Taxation (KiwiSaver) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/110-taxation-kiwisaver-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/110-taxation-kiwisaver-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/110-taxation-kiwisaver-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/110/en/2008-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/110-taxation-kiwisaver-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/110-taxation-kiwisaver-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/110-taxation-kiwisaver-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/110/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 May 2008
 
 **Assent:** 19 December 2007
 
-This Act is administered by the Inland Revenue Department.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+The Taxation (KiwiSaver) Act 2007 is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -39,9 +45,15 @@ This Act is the Taxation (KiwiSaver) Act 2007.
 
 (6) Section [137](#DLM1107440) is treated as coming into force on 1 November 2007.
 
-(7) Sections [5](#DLM1107132), [10](#DLM1107145), [11](#DLM1107162), [12(2)(a)](#DLM1107163), [(c) to (f)](#DLM1107163), [(3)](#DLM1107163), [(5)](#DLM1107163), [(6)](#DLM1107163), [(8)](#DLM1107163), and [(9)](#DLM1107163), [14](#DLM1107177), [16](#DLM1107179), [18(3)](#DLM1107181), [17](#DLM1107180), [19](#DLM1107182), [22](#DLM1107185), [27(1)](#DLM1107191), [(2)](#DLM1107191), [(3)](#DLM1107191), [(5)](#DLM1107191), [(6)](#DLM1107191), [(7)](#DLM1107191), [(9)](#DLM1107191), [(10)](#DLM1107191), [(12)](#DLM1107191), [(13)(b)](#DLM1107191), and [(14)](#DLM1107191), [29](#DLM1107214), [30](#DLM1107215), [33](#DLM1107219), [34(2)](#DLM1107220), [36(2)](#DLM1107222), [38(2)](#DLM1107226), [50](#DLM1107246), [57](#DLM1107255), [60](#DLM1107259), [61](#DLM1107261), [62](#DLM1107262), [63(2)](#DLM1107264) and [(3)](#DLM1107264), [65](#DLM1107266), [69](#DLM1107297), [71(1)](#DLM1107300), [75](#DLM1107306), [76](#DLM1107308), [78(2)](#DLM1107311), [79 to 82](#DLM1107312), [84](#DLM1107317), [85](#DLM1107318), [86](#DLM1107319), [87](#DLM1107322), [93(1)](#DLM1107329), [(2)](#DLM1107126), [(3)](#DLM1107128), and [(5)](#DLM1107132), [94](#DLM1107331), [102(3)](#DLM1107341) and [(9)](#DLM1107341), [103](#DLM1107342), [110(2)](#DLM1107363), and [122 to 136](#DLM1107387) come into force on 1 April 2008.
+(7) Sections [5](#DLM1107132), [10](#DLM1107145), [11](#DLM1107162), [12(2)(a)](#DLM1107163), [(c) to (f)](#DLM1107163), [(3)](#DLM1107163), [(5)](#DLM1107163), [(6)](#DLM1107163), [(8)](#DLM1107163), and [(9)](#DLM1107163), [14](#DLM1107177), [16](#DLM1107179), [18(3)](#DLM1107181), [17](#DLM1107180), [19](#DLM1107182), [22](#DLM1107185), [27(1)](#DLM1107191), [(2)](#DLM1107191), [(3)](#DLM1107191), [(5)](#DLM1107191), [(6)](#DLM1107191), [(7)](#DLM1107191), [(9)](#DLM1107191), [(10)](#DLM1107191), [(12)](#DLM1107191), [(13)(b)](#DLM1107191), and [(14)](#DLM1107191), [29](#DLM1107214), [30](#DLM1107215), [33](#DLM1107219), [34(2)](#DLM1107220), [36(2)](#DLM1107222), [38(2)](#DLM1107226), [50](#DLM1107246), [57](#DLM1107255), [60](#DLM1107259), [61](#DLM1107261), [62](#DLM1107262), [63(2)](#DLM1107264) and [(3)](#DLM1107264), [65](#DLM1107266), [69](#DLM1107297), [71(1)](#DLM1107300), [75](#DLM1107306), [76](#DLM1107308), [78(2)](#DLM1107311), [79 to 82](#DLM1107312), [84](#DLM1107317), [85](#DLM1107318), [86](#DLM1107319), [87](#DLM1107322), [93(1)](#DLM1107329), [(2)](#DLM1107126), [(3)](#DLM1107128), and [(5)](#DLM1107132), [102(3)](#DLM1107341) and [(9)](#DLM1107341), [103](#DLM1107342), [110(2)](#DLM1107363), and [122 to 136](#DLM1107387) come into force on 1 April 2008.
 
 (8) Sections [15](#DLM1107178), [20](#DLM1107183), [21](#DLM1107184), [23 to 25](#DLM1107186), [56(2)](#DLM1107254), [66](#DLM1107291), [91](#DLM1107327), [92(3)](#DLM1107328), [94](#DLM1107331), and [111(2)](#DLM1107369) come into force on 1 April 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(7): amended (with effect from 19 December 2007), on 29 May 2008, by [section 59(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328115) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1107127"></a>
 
@@ -120,13 +132,13 @@ Section KJ 3 is replaced by the following:
 >
 > (2) For the purposes of subsection (1), an amount is calculated using the following formula:
 >
-> ![Image](110-taxation-kiwisaver-act-2007/act_nzl_pub.2007_110_bdy_sg.1_s.kj_3_ssg.30_ss.2_eqn.31_gph.32_v1.jpg)
+> ![First formula](110-taxation-kiwisaver-act-2007/act_nzl_pub.2007_110_bdy_sg.1_s.kj_3_ssg.30_ss.2_eqn.31_gph.32_v1.jpg)
 >
 > **Second formula**
 >
 > (3) For the purposes of subsection (1)(b), the amount of the tax credit for the member credit year is calculated using the following formula:
 >
-> ![Image](110-taxation-kiwisaver-act-2007/act_nzl_pub.2007_110_bdy_sg.1_s.kj_3_ssg.33_ss.3_eqn.34_gph.37_v1.jpg)
+> ![Second formula](110-taxation-kiwisaver-act-2007/act_nzl_pub.2007_110_bdy_sg.1_s.kj_3_ssg.33_ss.3_eqn.34_gph.37_v1.jpg)
 >
 > **Definition of items in formulas**
 >
@@ -2027,9 +2039,9 @@ Regulation 6 is replaced by the following:
 
 <a id="DLM1107374"></a>
 
-#### 114 Regulation 7 repealed
+#### 114 Regulation 7 revoked
 
-Regulation 7 is repealed.
+Regulation 7 is revoked.
 
 <a id="DLM1107375"></a>
 
@@ -2117,11 +2129,11 @@ Sections [123 to 137](#DLM1107388) amend the Income Tax Act 2007.
 
 2007-11-01
 
-s 137 of the Income Tax Act 2007
+[Income Tax Act 2007](97-income-tax-act-2007.md#DLM1523401)
 
 2008-04-01
 
-ss 123–136 of the Income Tax Act 2007
+[Income Tax Act 2007](97-income-tax-act-2007.md#DLM1512300)
 
 <a id="DLM1107388"></a>
 
@@ -2262,7 +2274,7 @@ Section MK 4 is replaced by the following:
 >
 > (4) The part-year maximum amount referred to in subsection (3) is calculated using the formula—
 >
-> ![Image](110-taxation-kiwisaver-act-2007/act_nzl_pub.2007_110_bdy_sg.28_s.mk_4_ssg.32_ss.4_eqn.33_gph.34_v1.jpg)
+> ![Part-year equivalents: maximum amount](110-taxation-kiwisaver-act-2007/act_nzl_pub.2007_110_bdy_sg.28_s.mk_4_ssg.32_ss.4_eqn.33_gph.34_v1.jpg)
 >
 > **Definition of item in formula**
 >
@@ -2592,6 +2604,16 @@ s [136](#DLM1107439)
 >
 > - (9) The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
 
-**Legislative history**
+**Notes**
 
-11 December 2007 Divided from the Taxation (Annual Rates, Business Taxation, KiwiSaver, and Remedial Matters) Bill (Bill 119-2), third reading
+### 1 General
+
+This is an eprint of the Taxation (KiwiSaver) Act 2007. It incorporates all the amendments to the Taxation (KiwiSaver) Act 2007 as at 29 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 59(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328115)
