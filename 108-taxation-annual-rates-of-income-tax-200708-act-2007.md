@@ -9,9 +9,9 @@ assent: "2007-12-19"
 
 # Taxation (Annual Rates of Income Tax 2007–08) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/108/en/2008-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/108/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2008
+**Version as at:** 29 May 2008
 
 **Assent:** 19 December 2007
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Taxation (Annual Rates of Income Tax 2007–08) Act 2007 is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Taxation (Annual Rates of Income Tax 2007–08) Act 2007: repealed, on 29 May 2008, by [section 61(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328119) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1092804"></a>
 
@@ -51,7 +57,7 @@ This Act comes into force on the day on which it receives the Royal assent.
 
 ### 1 General
 
-This is a reprint of the Taxation (Annual Rates of Income Tax 2007–08) Act 2007. The reprint incorporates all the amendments to the Taxation (Annual Rates of Income Tax 2007–08) Act 2007 as at 28 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taxation (Annual Rates of Income Tax 2007–08) Act 2007. The reprint incorporates all the amendments to the Taxation (Annual Rates of Income Tax 2007–08) Act 2007 as at 29 May 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -91,3 +97,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 61(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328119)
