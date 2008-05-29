@@ -9,7 +9,7 @@ assent: "2007-12-19"
 
 # Taxation (Business Taxation and Remedial Matters) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 29 May 2008
 
@@ -162,7 +162,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) a date to be fixed by the Governor-General by Order in Council:
 - (b) 1 April 2009.
 
-OIC SR 2008/242 2008-08-01
+OIC SR 2008/242 2008-08-08
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
