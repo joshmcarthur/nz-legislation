@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 29 May 2008
 
 **Assent:** 20 December 1994
 
@@ -2987,7 +2987,7 @@ A person who meets the requirements of [section 15T](#DLM1247665) may apply unde
 
 - (a) in determining whether a non-resident is controlled by a New Zealand resident—
   - (i) anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident is treated as being held by the New Zealand resident; and
-  - (ii) a person is treated as being associated with the New Zealand resident if the person and the New Zealand resident are associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if “relative” had the meaning set out in paragraph (b) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act; and
+  - (ii) a person is treated as being associated with the New Zealand resident if the person and the New Zealand resident are associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if “relative? had the meaning set out in paragraph (b) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act; and
 - (b) a law of a foreign country that relates to the secrecy of information must be ignored.
 
 (1D) If information in writing is required, or books and documents must be produced, the Commissioner may require that the information be furnished, or the books and documents be produced, to a particular office of the Department.
@@ -4552,6 +4552,8 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 (4) A portfolio tax rate entity must at least once in each tax year give a notice to an investor in the entity requesting that the investor provide the entity with the investor's prescribed investor rate.
 
+(5) A portfolio tax rate entity must, as soon as practicable after an investor joins, give a notice to the investor requesting that the investor provide the entity with the investor's tax file number.
+
 <details><summary>Amendment history</summary>
 
 - Section 31B: inserted, on 1 October 2007, by [section 180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -4565,6 +4567,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 31B(3)(a): amended, on 1 October 2007, by [section 52(4)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 31B(3)(b): amended, on 1 October 2007, by [section 52(5)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 31B(4): amended, on 1 October 2007, by [section 52(6)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(5): added, on 29 May 2008, by [section 54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -5068,16 +5071,22 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
   - (ii) income that is subject to the PAYE rules and to a student loan repayment deduction under sections [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), in relation to which the person's obligations under those rules are not met; and
   - (iii) Income from employment from which the earner premium or earner levy is not withheld or deducted correctly; and
   - (iv) interest or a dividend that is resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under [section 25(7)](#DLM350728)), from which RWT has been withheld at a rate other than that specified in—
-    - (A) schedule 1, part D, table 1, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $38,000 but not more than $60,000; or
-    - (B) schedule 1, part D, table 1, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $60,000; and
+    - (AA) schedule 1, part D, table 2, row 1, 2 or 3 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
+    - (A) schedule 1, part D, table 2, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $40,000 but not more than $60,000; or
+    - (BA) schedule 1, part D, table 2, row 3, 4, or 5 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+    - (B) schedule 1, part D, table 2, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
   - (v) Income from employment being extra emoluments from which tax has been withheld at a rate other than that specified in—
-    - (A) schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $60,000; or
-    - (B) schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000; and
+    - (AA) schedule 2, part B, table 1, row 1 or 2 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
+    - (A) schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $40,000 but not more than $60,000; or
+    - (BA) schedule 2, part B, table 1, row 2 or 3 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+    - (B) schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
   - (vi) Income from employment being secondary employment earnings from which tax has been withheld at a rate other than that specified in—
-    - (A) schedule 2, part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $60,000; or
-    - (B) schedule 2, part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000; and
-  - (via) Dividends if that person's annual gross income is more than $60,000; and
-  - (vib) taxable Maori authority distributions if the person's annual gross income is more than $38,000; and
+    - (AA) schedule 2, part A, clause 4 or 5 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
+    - (A) schedule 2, part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $40,000 but not more than $60,000; or
+    - (BA) schedule 2, part A, clause 5 or 6 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+    - (B) schedule 2, part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
+  - (via) Dividends if that person's annual gross income is more than $70,000; and
+  - (vib) taxable Maori authority distributions if the person's annual gross income is more than $40,000; and
   - (vii) interest, dividends, or taxable Maori authority distributions, if the person is required to pay financial support in the tax year under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
   - (viii) interest, dividends, or taxable Maori authority distributions, if the person has an IRD loan balance (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)), other than a balance of nil on the last day of the tax year, and income that is more than the student loan repayment threshold (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)) for that tax year; and
   - (ix) Salary or wages from employment as an election day worker, if the worker has used the “EDW” tax code; and
@@ -5157,20 +5166,36 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(iv): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsections (1)(b)(iv) was substituted by section [16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
 - Subsection (1)(b)(iv) was amended by section [126(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356046) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting “Interest or a dividend that is resident withholding income under section NF 2(1A)(b) of the Income Tax Act 2004” for “Interest”.
+- Section 33A(1)(b)(iv)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 56(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(iv)(A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 14, clause 1(b) of the Income Tax Act 2004” for “Schedule 14, clause 1(b)”.
+- Section 33A(1)(b)(iv)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(c)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 56(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(iv)(B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 14, clause 1(a) or (e) of the Income Tax Act 2004” for “Schedule 14, clause 1(a) or clause 1(e)”.
 - Subsection (1)(b)(v) was substituted by section [16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
+- Section 33A(1)(b)(v)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(e)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(f)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(v)(A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 19, clause 8(b) of the Income Tax Act 2004” for “Schedule 19, clause 8(b)”.
+- Section 33A(1)(b)(v)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(g)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(h)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(v)(B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 19, clause 8(c) of the Income Tax Act 2004” for “Schedule 19, clause 8(c)”.
 - Subsection (1)(b)(vi) was substituted by section [16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
+- Section 33A(1)(b)(vi)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(i)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vi)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(j)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(vi)(A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 19, clause 5A of the Income Tax Act 2004” for “Schedule 19, clause 5A”.
+- Section 33A(1)(b)(vi)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(k)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vi)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(l)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(vi)(B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 19, clause 5B of the Income Tax Act 2004” for “Schedule 19, clause 5B”.
 - Subsection (1)(b)(via) was inserted by section [16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
+- Section 33A(1)(b)(via): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(m)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(vib) was inserted by section [90(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
+- Section 33A(1)(b)(vib): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(n)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended by section [90(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting “interest, dividends, or taxable Maori authority distributions” for “interest or dividends” with application as from the 2004–05 income year.
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
 - Subsection (1)(b)(ixa) was inserted by section [61(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70820) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 April 1999.
@@ -21603,7 +21628,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 Skeleton Tax Administration Act 1994
 
-remove text from subprovs (1)-(3) once this amendment has been compiled — replace with “amendment incorporated in principal act”
+remove text from subprovs (1)-(3) once this amendment has been compiled — replace with “amendment incorporated in principal act?
 
 (2) In section 33A(1)(a)(iv), “(iiib)” is replaced by “(iiic)”.
 
@@ -21901,13 +21926,15 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 29 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 10(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032), [54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109)
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): [sections 28](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) and [29](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185184)
 
