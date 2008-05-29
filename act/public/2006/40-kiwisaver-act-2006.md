@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 29 May 2008
 
 **Assent:** 6 September 2006
 
@@ -263,10 +263,8 @@ This Act is the KiwiSaver Act 2006.
 
 - (a) it excludes—
   - (i) salary or wages described in sections RD 5(4), (6)(b), and (6)(c) and RD 68 of the Income Tax Act 2007; and
+  - (ib) allowances paid in place of a benefit under section CE 1(c) of that Act; and
   - (ii) payments that are income under section CF (1)(b) to (e), (g), or (h) of that Act; and
-
-    Link CF(1)(b) to CF 1(1)(b) when ITA 2007 is in the database. Note in QD.
-
   - (iii) expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
   - (iv) for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee's gross base salary or wages by the relevant complying superannuation fund; and
   - (v) for the purposes of [subpart 3A](#DLM1233468) of Part 3 of this Act,—
@@ -330,6 +328,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (a): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 27(13)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **salary or wages** paragraph (a)(ib): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **SSCWT rules**: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -5593,13 +5592,15 @@ Section [183D(2)](../1994/166-tax-administration-act-1994.md#DLM358762): repeal 
 
 ### 1 General
 
-This is an eprint of the KiwiSaver Act 2006. It incorporates all the amendments to the KiwiSaver Act 2006 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the KiwiSaver Act 2006. It incorporates all the amendments to the KiwiSaver Act 2006 as at 29 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113)
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 27 to 103](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191)
 
