@@ -9,9 +9,15 @@ assent: "2007-12-19"
 
 # Taxation (Business Taxation and Remedial Matters) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 May 2008
 
 **Assent:** 19 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -139,13 +145,13 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
-(20) Sections [191](#DLM1172148), [193(2)](#DLM1172152) and [(3)](#DLM1172152), [194(2)](#DLM1172153) and [(3)](#DLM1172153), [196(3)](#DLM1172155) and [(5)](#DLM1172155), [201](#DLM1172164), [203(2)](#DLM1172166), [204(1)](#DLM1172168), [205](#DLM1172169), [206(2)](#DLM1172171) and [(3)](#DLM1172171), [207(1)](#DLM1172173), [(3)](#DLM1172173), [(4)](#DLM1172173), [(7)](#DLM1172173), and [(10)](#DLM1172173), [208(2)](#DLM1172174), [211](#DLM1172179), [212](#DLM1172180), [213](#DLM1172181), [214](#DLM1172182), [215](#DLM1172183), [216](#DLM1172184), [217](#DLM1172185), [218](#DLM1172186), [219](#DLM1172187), [222](#DLM1172190), [223](#DLM1172191), [224(2)](#DLM1172194), [(3)](#DLM1172194), and [(5)](#DLM1172194), [227(2)](#DLM1172199), [228(2)](#DLM1172200), [231(2) to (4)](#DLM1172205), [241(2)](#DLM1172217), [242](#DLM1172218), [243](#DLM1172221), [244](#DLM1172224), [250(1) to (3)](#DLM1172232), [251](#DLM1172236), [252(1)](#DLM1172237), [(3)](#DLM1172237), and [(4)](#DLM1172237), [253](#DLM1172238), [254](#DLM1172239), [255](#DLM1172240), [257](#DLM1172248), [259](#DLM1172250), [260](#DLM1172251), [261](#DLM1172252), [262(2)](#DLM1172254), [263](#DLM1172255), [264](#DLM1172256), [265](#DLM1172257), [266](#DLM1172258), [267](#DLM1172259), [269(2)](#DLM1172266) and [(4)](#DLM1172266), [272(2)](#DLM1172270), [278](#DLM1172283), [279(2)](#DLM1172284), [290](#DLM1172304), [294](#DLM1172331), [307 to 318](#DLM1172356), [321 to 328](#DLM1172381), [330 to 342](#DLM1172400), [344 to 437](#DLM1172433), [438(1)](#DLM1172636), [439 to 538](#DLM1172654), [540 to 549](#DLM1172919), [550(2) to (41)](#DLM1172953) and [(43) to (68)](#DLM1172953), [551 to 553](#DLM1173053), [554(1)](#DLM1173056) and [(2)](#DLM1173056), and [555 to 562](#DLM1173060) come into force on 1 April 2008.
+(20) Sections [191](#DLM1172148), [193(2)](#DLM1172152) and [(3)](#DLM1172152), [194(2)](#DLM1172153) and [(3)](#DLM1172153), [196(3)](#DLM1172155) and [(5)](#DLM1172155), [201](#DLM1172164), [203(2)](#DLM1172166), [204(1)](#DLM1172168), [205](#DLM1172169), [206(2)](#DLM1172171) and [(3)](#DLM1172171), [207(1)](#DLM1172173), [(3)](#DLM1172173), [(4)](#DLM1172173), [(7)](#DLM1172173), and [(10)](#DLM1172173), [208(2)](#DLM1172174), [211](#DLM1172179), [212](#DLM1172180), [213](#DLM1172181), [214](#DLM1172182), [215](#DLM1172183), [216](#DLM1172184), [217](#DLM1172185), [218](#DLM1172186), [219](#DLM1172187), [222](#DLM1172190), [223](#DLM1172191), [224(2)](#DLM1172194), [(3)](#DLM1172194), and [(5)](#DLM1172194), [227(2)](#DLM1172199), [228(2)](#DLM1172200), [231(2) to (4)](#DLM1172205), [241(2)](#DLM1172217), [242](#DLM1172218), [243](#DLM1172221), [244](#DLM1172224), [250(1) to (3)](#DLM1172232), [251](#DLM1172236), [252(1)](#DLM1172237), [(3)](#DLM1172237), and [(4)](#DLM1172237), [253](#DLM1172238), [254](#DLM1172239), [255](#DLM1172240), [257](#DLM1172248), [259](#DLM1172250), [260](#DLM1172251), [261](#DLM1172252), [262(2)](#DLM1172254), [263](#DLM1172255), [264](#DLM1172256), [265](#DLM1172257), [266](#DLM1172258), [267](#DLM1172259), [269(2)](#DLM1172266) and [(4)](#DLM1172266), [272(2)](#DLM1172270), [278](#DLM1172283), [279(2)](#DLM1172284), [290](#DLM1172304), [294](#DLM1172331), [307 to 318](#DLM1172356), [321 to 328](#DLM1172381), [330 to 342](#DLM1172400), [344 to 437](#DLM1172433), [438(1)](#DLM1172636), [439 to 538](#DLM1172654), [540 to 549](#DLM1172919), [550(2) to (41)](#DLM1172953) and [(43) to (68)](#DLM1172953), [551 to 553](#DLM1173053), [554(1)](#DLM1173056) and [(2)](#DLM1173056), [554(3)](#DLM1173056), and [555 to 562](#DLM1173060) come into force on 1 April 2008.
 
 2008-04-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443) [Health (Drinking Water) Amendment Act 2007](92-health-drinking-water-amendment-act-2007.md#DLM969834) Income Tax Act 2007
 
-(21) Sections [14](#DLM1171726), [15](#DLM1171730), [21](#DLM1171740), [36](#DLM1171771), [37](#DLM1171772), [137](#DLM1171982), [182(32)](#DLM1172067), [183](#DLM1172135), [197(1) to (3)](#DLM1172156), [198](#DLM1172157), [303](#DLM1172348), [319](#DLM1172377), [320](#DLM1172380), [329](#DLM1172397), [343](#DLM1172426), [438(2)](#DLM1172636), [539](#DLM1172918), [550(42)](#DLM1172953), and [554(3)](#DLM1173056) come into force on 1 July 2008.
+(21) Sections [14](#DLM1171726), [15](#DLM1171730), [21](#DLM1171740), [36](#DLM1171771), [37](#DLM1171772), [137](#DLM1171982), [182(32)](#DLM1172067), [183](#DLM1172135), [197(1) to (3)](#DLM1172156), [198](#DLM1172157), [303](#DLM1172348), [319](#DLM1172377), [320](#DLM1172380), [329](#DLM1172397), [343](#DLM1172426), [438(2)](#DLM1172636), [539](#DLM1172918), [550(42)](#DLM1172953), and come into force on 1 July 2008.
 
 2008-07-01
 
@@ -156,7 +162,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) a date to be fixed by the Governor-General by Order in Council:
 - (b) 1 April 2009.
 
-OIC or date below, whichever is earlier 2009-04-01
+OIC SR 2008/242 2008-08-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
@@ -168,6 +174,13 @@ OIC or date below, whichever is earlier 2009-04-01
 OIC or date below, whichever is earlier 2010-04-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+
+<details><summary>Amendment history</summary>
+
+- Section 2(20): amended (with effect from 19 December 2007), on 29 May 2008, by [section 60(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 2(21): amended (with effect from 19 December 2007), on 29 May 2008, by [section 60(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1171706"></a>
 
@@ -12248,6 +12261,16 @@ In the Income Tax Act 2007, the reference to the title of schedule 1 “Basic ta
 | RE 19(2) | RF 9(3)(c) | RG 4(2)(d)(i) |
 | RG 6(3)(b) | RM 21(2) | YA 1: **basic tax rate** |
 
-**Legislative history**
+**Notes**
 
-11 December 2007 Divided from Taxation (Annual Rates, Business Taxation, KiwiSaver, and Remedial Matters) Bill Bill 119-2), third reading
+### 1 General
+
+This is an eprint of the Taxation (Business Taxation and Remedial Matters) Act 2007. It incorporates all the amendments to the Taxation (Business Taxation and Remedial Matters) Act 2007 as at 29 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 25 February 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 60(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117)
