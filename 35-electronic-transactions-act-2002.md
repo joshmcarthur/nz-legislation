@@ -9,9 +9,15 @@ assent: "2002-10-17"
 
 # Electronic Transactions Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2008-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 June 2008
 
 **Assent:** 17 October 2002
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -535,32 +541,34 @@ s [14(2)(b)](#DLM154825), [(c)](#DLM154825), [(d)](#DLM154825), and [(e)](#DLM15
 | **Citizenship Regulations 1978** (SR 1978/181) |  |
 | **[Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md#DLM116636)** (SR 2002/73) | Regulation [10](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md#DLM116661) |
 | **[Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)** (1990 No 98) | Section [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |
+| **Corrections Regulations 2005** (SR 2005/53) | [Regulation 133](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md#DLM317002) |
 | **[Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)** (1997 No 85) | Sections [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [29(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), and [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) |
 | **[Criminal Justice Regulations 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/232-criminal-justice-regulations-1985.md)** (SR 1985/232) |  |
-| **Dental Act 1988** (1988 No 150) | Sections 37(2) and (6) and 38(4) |
-| **Dietitians Act 1950** (1950 No 44) | Section 23(6) |
 | **[Disabled Persons Community Welfare Act 1975](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789)** (1975 No 122) | Section [25F(4)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437129) |
 | **[Door to Door Sales Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md)** (1967 No 126) | Section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) |
 | **[Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)** (1996 No 88) | Part [VIII](../1996/88-fisheries-act-1996.md#DLM401151) |
-| **[Health Act 1956](../1956/65-health-act-1956.md#DLM305839)** (1956 No 65) | Section [89](../1956/65-health-act-1956.md#DLM307285) |
-| **[Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md)** (1964 No 19) | Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) |
-| **Medical Practitioners Act 1995** (1995 No 95) | Sections 80(1), (2), and (5) and 81(4) |
 | **[Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM95667)** (SR 1984/143) | Regulations [41](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96538) and [42](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96539) |
-| **[Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)** (1992 No 46) | Sections [31](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263058), [59 to 61](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263449), and [64](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263458) |
 | **[Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069)** (1978 No 65) | Section [13C](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23477) |
-| **Occupational Therapy Act 1949** (1949 No 9) | Section 23(6) |
 | **[Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432)** (1992 No 92) | Section [12](../1992/92-passports-act-1992.md#DLM278019) |
-| **Penal Institutions Regulations 2000** (SR 2000/81) | Regulation 161 |
-| **Pharmacy Act 1970** (1970 No 143) | Sections 26(1) and (4) and 26A(4) |
-| **Physiotherapy Act 1949** (1949 No 8) | Section 22(6) |
-| **[Tuberculosis Act 1948](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md)** (1948 No 36) | Sections [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md) |
-| **[Venereal Diseases Regulations 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/215-venereal-diseases-regulations-1982.md)** (SR 1982/215) | Regulations [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/215-venereal-diseases-regulations-1982.md) and [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/215-venereal-diseases-regulations-1982.md) |
 
 <details><summary>Amendment history</summary>
 
 - The item relating to the Citizenship Regulations 1978 was omitted, as from 21 November 2003, by clause [3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 - The item relating to the Citizenship Regulations 2002 was inserted, as from 21 November 2003, by clause [3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+- Schedule Part 2 Corrections Regulations 2005: inserted, on 6 June 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - The item relating to the Criminal Justice Regulations 1985 was omitted, as from 21 November 2003, by clause [3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+- Schedule Part 2 Dental Act 1988: repealed, on 6 June 2008, by [clause 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Dieticians Act 1950: repealed, on 6 June 2008, by [clause 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Health Act 1956: repealed, on 6 June 2008, by [clause 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Human Tissue Act 1964: repealed, on 6 June 2008, by [clause 4(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Medical Practitioners Act 1995: repealed, on 6 June 2008, by [clause 4(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Mental Health (Compulsory Assessment and Treatment) Act 1992: repealed, on 6 June 2008, by [clause 4(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Occupational Therapy Act 1949: repealed, on 6 June 2008, by [clause 4(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Penal Institutions Regulations 2000: repealed, on 6 June 2008, by [clause 4(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Pharmacy Act 1970: repealed, on 6 June 2008, by [clause 4(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Physiotherapy Act 1949: repealed, on 6 June 2008, by [clause 4(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Tuberculosis Act 1948: repealed, on 6 June 2008, by [clause 4(1)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 2 Venereal Diseases Regulations 1982: repealed, on 6 June 2008, by [clause 4(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
 </details>
 
@@ -578,14 +586,22 @@ Provisions of enactments that relate to the following:
 - (f) wills, codicils, or other testamentary instruments:
 - (g) negotiable instruments:
 - (h) bills of lading:
-- (i) instruments or any other documents presented to, deposited with, entered on the register or filed by, the Registrar-General of Land or the Registrar of Deeds:
-- (j) notices or certificates required to be given to a patient or proposed patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or the [Mental Health (Forms) Regulations 1992](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167619) or regulation [2](../../../secondary-legislation/pco-drafted/1958/54-health-infirm-and-neglected-persons-regulations-1958.md#DLM12186) of the [Health (Infirm and Neglected Persons) Regulations 1958](../../../secondary-legislation/pco-drafted/1958/54-health-infirm-and-neglected-persons-regulations-1958.md#DLM12181) regarding assessments, treatments, alterations to treatments, or any review process:
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
 - (k) requirements to produce or serve a warrant or other document that authorises—
   - (i) entry on premises; or
   - (ii) the search of any person, place, or thing; or
   - (iii) the seizure of any thing:
 - (l) information required in respect of any goods or services by a consumer information standard or a product safety standard or a services safety standard prescribed under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
-- (m) instruments or any other documents lodged with the Registrar of Ships in respect of the New Zealand Register of Ships established under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026).
+- (m) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3 item (i): repealed, on 6 June 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 3 item (j): repealed, on 6 June 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 3 item (m): repealed, on 6 June 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+</details>
 
 <a id="DLM154875"></a>
 
@@ -606,7 +622,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - (10) the Catch History Review Committee established under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (11) *\[Repealed\]*
 - (l2) Land Valuation Tribunals established under the [Land Valuation Proceedings Act 1948](../1948/50-land-valuation-court-act-1948.md#DLM249212):
-- (13) Motor Vehicle Disputes Tribunals established under the Motor Vehicle Dealers Act 1975:
+- (13) Motor Vehicle Disputes Tribunals established under the [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103):
 - (14) the Refugee Status Appeals Authority and the Removal Review Authority continued by, and the Residence Review Board established under, the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
 - (15) the Social Security Appeal Authority and the Benefits Review Committees established under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and any Appeal Board appointed under section [53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (16) the Student Allowance Appeal Authority established under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
@@ -614,14 +630,14 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - (18) the Tenancy Tribunal constituted under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277):
 - (19) the Environment Court continued by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (20) the Waitangi Tribunal established under the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367):
-- (21) the Dental Technicians Board and the Dental Council of New Zealand continued by, the Dentists Disciplinary Tribunal, the Clinical Dental Technicians Disciplinary Tribunal, and the Dental Technicians Disciplinary Tribunal constituted under, and Complaints Assessment Committees appointed under, the Dental Act 1988:
-- (22) the Dietitians Board continued by, and the Penal Cases Committee appointed under, the Dietitians Act 1950:
-- (23) the Medical Laboratory Technologists Board, the Medical Radiation Technologists Board, and the Podiatrists Board, continued by the Medical Auxiliaries Act 1966:
-- (24) the Medical Council of New Zealand continued by, the Medical Practitioners Disciplinary Tribunal constituted under, and Complaints Assessment Committees appointed under, the Medical Practitioners Act 1995:
-- (25) the Nursing Council of New Zealand continued by, and the Preliminary Proceedings Committee appointed under, the Nurses Act 1977:
-- (26) the Opticians Board continued by, and the Penal Cases Committee appointed under, the Optometrists and Dispensing Opticians Act 1976:
-- (27) the Pharmaceutical Society of New Zealand continued by, and the Disciplinary Committee of the Pharmaceutical Society of New Zealand appointed under, the Pharmacy Act 1970:
-- (28) the Physiotherapy Board continued by, and the Director of Proceedings, as defined in, the Physiotherapy Act 1949:
+- (21) Review Tribunals established under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+- (22) *\[Repealed\]*
+- (23) *\[Repealed\]*
+- (24) *\[Repealed\]*
+- (25) *\[Repealed\]*
+- (26) *\[Repealed\]*
+- (27) *\[Repealed\]*
+- (28) *\[Repealed\]*
 - (29) the Plumbers, Gasfitters, and Drainlayers Board constituted under the [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md):
 - (30) the Psychologists Board continued by, and Complaints Assessment Committees established under, the Psychologists Act 1981.
 
@@ -629,17 +645,30 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 - Item 1A of Part 4 was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Item 11 of Part 4 was omitted, as from 21 November 2003, by clause [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+- Schedule Part 4 item 13: substituted, on 6 June 2008, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - Item 14 of Part 4 was amended, as from 9 September 2003, by section [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/47-immigration-amendment-act-no-2-2003.md) Immigration Amendment Act (No 2) 2003 (2003 No 47) by substituting the words “Residence Review Board” for the words “Residence Appeal Authority”.
 - Item 17 of Part 4 was omitted, as from 21 November 2003, by clause [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+- Schedule Part 4 item 21: substituted, on 6 June 2008, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 4 item 22: repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 4 item 23: repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 4 item 24: repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 4 item 25: repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 4 item 26: repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 4 item 27: repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+- Schedule Part 4 item 28: repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
 </details>
 
-**Legislative history**
+**Notes**
 
-31 October 2000 Introduction (Bill 74-1)
+### 1 General
 
-9 November 2000 First reading and referral to Commerce Committee
+This is an eprint of the Electronic Transactions Act 2002. It incorporates all the amendments to the Electronic Transactions Act 2002 as at 6 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-19 June 2001 Reported from Commerce Committee (Bill 74-2)
+### 2 About this eprint
 
-8 October 2002 Second reading, committee of the whole House, third reading.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Electronic Transactions (Amendments to Schedule) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) (SR 2008/113)
