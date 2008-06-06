@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2007-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2008-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2007
+**Version as at:** 6 June 2008
 
 **Assent:** 29 November 1988
 
@@ -830,6 +830,12 @@ Section [3](#DLM137062)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 6 June 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359906) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
+- Schedule 1: amended, on 6 June 2008, by [clause 4(a)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
+- Schedule 1: amended, on 6 June 2008, by [clause 4(b)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
+- Schedule 1: amended, on 6 June 2008, by [clause 4(c)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
+- Schedule 1: amended, on 6 June 2008, by [clause 4(d)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
+- Schedule 1: amended, on 6 June 2008, by [clause 4(e)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
 - Schedule 1: amended, on 15 November 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/315-tariff-concession-amendment-order-no-2-2007.md#DLM974177) of the Tariff (Concession) Amendment Order (No 2) 2007 (SR 2007/315).
 - Schedule 1: amended, on 1 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/224-tariff-concession-amendment-order-2007.md#DLM445305) of the Tariff (Concession) Amendment Order 2007 (SR 2007/224).
 
@@ -872,13 +878,15 @@ Section [18(2)](#DLM137536)
 
 ### 1 General
 
-This is an eprint of the Tariff Act 1988. It incorporates all the amendments to the Tariff Act 1988 as at 15 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 31 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tariff Act 1988. It incorporates all the amendments to the Tariff Act 1988 as at 6 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 31 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Tariff (Concession Reference Number 80) Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359900) (SR 2008/154)
 
 [Tariff (Concession) Amendment Order (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/315-tariff-concession-amendment-order-no-2-2007.md#DLM974169) (SR 2007/315)
 
