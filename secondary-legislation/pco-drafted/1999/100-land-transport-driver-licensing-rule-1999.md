@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2008-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 16 June 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -454,13 +454,15 @@ The statement of the extent of the consultation that has been carried out in rel
 - (d) The requirements in clause [17](#DLM281351) that an applicant for a restricted licence of a particular class must hold, and have held for at least 6 months, a learner licence of that class:
 - (e) The requirements in clause [19](#DLM281356) that an applicant for a full licence must hold, and have held, an appropriate learner licence or restricted licence for a particular time.
 
-(3) Clause [16(1)(b)](#DLM281347) does not apply to an apprentice, technician, or mechanic in the motor trade when that person is driving, in the course of that person's employment, a motor vehicle that is owned by, or is in the custody of, that person's employer.
+(3) [Clause 16(1)(b)](#DLM281347), (c)(i), and (d)(i) do not apply to an apprentice, technician, or mechanic in the motor trade when that person is driving, in the course of that person's employment, a motor vehicle that is owned by, or is in the custody of, that person's employer.
 
-(4) Clause [16(1)(b)](#DLM281347) does not apply to a person who is driving a motor vehicle that is clearly marked as being used for driving instruction.
+(4) [Clause 16(1)(b)](#DLM281347), (c)(i), and (d)(i) do not apply to a person who is driving a motor vehicle that is clearly marked as being used for driving instruction.
 
 <details><summary>Amendment history</summary>
 
 - Subclause (2)(aa) was inserted, as from 1 June 2006, by clause [6](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375691) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 5(3): amended, on 16 June 2008, by [clause 6(1)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317909) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+- Clause 5(4): amended, on 16 June 2008, by [clause 6(2)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317909) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
 </details>
 
@@ -692,7 +694,8 @@ A person is entitled to be issued with a learner licence of the class specified 
 - (b) in the case of a Class 1L licence, where the holder is driving a car, the holder must display on the vehicle an “L” plate as specified in clause [66](#DLM281586):
 - (c) in the case of a Class 1L or Class 6L licence, where the holder is riding a moped, the holder—
   - (i) must display on the vehicle an “L” plate as specified in clause [66](#DLM281586); and
-  - (ii) must not drive between the hours of 10 pm and 5 am:
+  - (ii) must not drive between the hours of 10 pm and 5 am; and
+  - (iii) must not carry another person on the moped or in a sidecar attached to the moped:
 - (d) in the case of a Class 6L licence, where the holder is riding a motorcycle, the holder—
   - (i) must display on the vehicle an “L” plate as specified in clause [66](#DLM281586); and
   - (ii) must not—
@@ -706,6 +709,8 @@ A person is entitled to be issued with a learner licence of the class specified 
 <details><summary>Amendment history</summary>
 
 - Subclause (1)(b) and (c) were substituted, as from 1 June 2006, by clause [9](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375694) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 16(1)(c)(ii): amended, on 16 June 2008, by [clause 7(1)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317910) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+- Clause 16(1)(c)(iii): added, on 16 June 2008, by [clause 7(2)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317910) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Subclause (1)(d) was inserted, as from 1 June 2006, by clause [9](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375694) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 
 </details>
@@ -741,7 +746,10 @@ A person is entitled to be issued with a restricted licence of the class specifi
 - (a) In the case of a Class 1R licence, the holder—
   - (i) Must not carry any passenger, other than the holder's spouse or partner or a dependant, unless the holder is accompanied by a person described in subclause [(2)](#DLM281353); and
   - (ii) Must not drive between the hours of 10 pm and 5 am unless the holder is accompanied by a person described in subclause [(2)](#DLM281353); and
-- (b) In the case of a Class 6R licence, the holder must comply with the conditions applying to the holder of a Class 6L licence under clause [16](#DLM281347), except clause [16(1)(b)](#DLM281347) and clause [16(1)(c)(ii)](#DLM281347).
+- (b) in the case of a Class 6R licence, the holder must not—
+  - (i) drive between the hours of 10 pm and 5 am; or
+  - (ii) drive a motorcycle that has a total piston displacement exceeding 250 cm³; or
+  - (iii) carry another person on a moped or motorcycle or in a sidecar attached to a moped or motorcycle.
 
 (2) A person referred to in subparagraphs [(i)](#DLM281353) and [(ii)](#DLM281353) of subclause (1)(a) is a person who—
 
@@ -754,6 +762,7 @@ A person is entitled to be issued with a restricted licence of the class specifi
 <details><summary>Amendment history</summary>
 
 - Subclause (1)(a)(i) was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse”.
+- Clause 18(1)(b): substituted, on 16 June 2008, by [clause 8](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317911) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
 </details>
 
@@ -935,7 +944,7 @@ The holder of a driving instructor endorsement must—
 
 **security guard** has the meaning given to it in section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the [Private Investigators and Security Guards Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
 
-**security officer** means a person employed under section 36I of the Penal Institutions Act 1954.
+**security officer** means a person appointed or engaged under [section 17](../../../act/public/2004/50-corrections-act-2004.md#DLM295415) of the Corrections Act 2004.
 
 <details><summary>Amendment history</summary>
 
@@ -944,6 +953,7 @@ The holder of a driving instructor endorsement must—
 - Subclause (2)(f) was substituted, as from 1 June 2006, by clause [12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (2)(g) and (h) were inserted, as from 1 June 2006, by clause [12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (3) was inserted, as from 1 June 2006, by clause [12(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 26(3) **security officer**: substituted, on 16 June 2008, by [clause 9](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317912) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
 </details>
 
@@ -1436,7 +1446,13 @@ A theory test must be conducted by a licensing agent or a testing officer.
 
 #### 50 Practical driving test not to be completed using certain vehicles
 
-No practical driving test may be taken on a moped, all-terrain vehicle, or special-type vehicle.
+No practical driving test may be taken on a moped, all-terrain vehicle, tractor, or special-type vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Clause 50: amended, on 16 June 2008, by [clause 10](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317916) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+
+</details>
 
 <a id="DLM281552"></a>
 
@@ -1893,7 +1909,9 @@ A driver licence (other than a temporary driver licence) must have the following
 
 (4) A condition imposed under subclause [(3)](#DLM281902) continues in force until the person to whom it applies complies with subclause [(2)(f)(i)(B)](#DLM281902) or subclause [(2)(f)(ii)](#DLM281902).
 
-(5) If a person to whom subclause [(2)(g)](#DLM281902) applies complies with subclause [(2)(g)(i)](#DLM281902), the person's driver licence may be reinstated subject to the conditions specified in clause [16(1)(b)](#DLM281347) and [(c)](#DLM281347).
+(5) If a person to whom subclause [(2)(g)](#DLM281902) applies complies with subclause [(2)(g)(i)](#DLM281902), the person's driver licence may be reinstated subject to the conditions specified in [clause 16(1)(c)](#DLM281347) and (d).
+
+I put “clause” inside the \<insertwords\> tags so as to link the whole phrase, not just “16(1)(c)” (SH).
 
 (6) The conditions imposed under subclause [(5)](#DLM281902) continue in force until the person to whom they apply complies with subclause [(2)(g)(ii)](#DLM281902).
 
@@ -1903,6 +1921,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - Subclause (2)(d) was substituted, as from 4 December 2006, by clause [11(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Subclause (2)(f)(i)(B) was amended, as from 4 December 2006, by clause [11(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152) by omitting the expression “, 49,”.
 - Subclause (2)(g)(ii) was amended, as from 4 December 2006, by clause [11(3)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152) by substituting the expression “(5), or (5A)” for the expression “or (5)”.
+- Clause 67A(5): amended, on 16 June 2008, by [clause 11](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317917) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
 </details>
 
@@ -2337,7 +2356,7 @@ If a driver licence expires during the period while the licence is suspended, or
 - (a) A valid and current driver licence or permit issued overseas to the person, after the person has produced proof of the person's driving competence, by an overseas authority, or an agent of that authority, authorised to issue a driver licence or permit; or
 - (b) A valid and current international driving permit as specified in Annex 10 to the United Nations Convention on Road Traffic signed at Geneva on 19 September 1949 or Annex 7 to the United Nations Convention on Road Traffic signed at Vienna on 8 November 1968 and issued overseas in accordance with the provisions of the appropriate convention.
 
-(1A) Subclause [(1)](#DLM281967) does not apply unless—
+(1A) Subclause (1)(a) does not apply unless—
 
 - (a) the overseas driver licence or permit is written in English; or
 - (b) the person who holds the overseas driver licence or permit also carries an accurate English translation of the licence or permit.
@@ -2361,6 +2380,7 @@ If a driver licence expires during the period while the licence is suspended, or
 - Subclause (1)(a) was amended, as from 1 June 2006, by clause [34(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by inserting the word “overseas” after the word “issued”.
 - Subclause (1)(b) was amended, as from 1 June 2006, by clause [34(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by inserting the words “and current” after the word “valid”.
 - Subclause (1)(b) was amended, as from 1 June 2006, by clause [34(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by inserting the word “overseas” after the word “issued”.
+- Clause 88(1A): amended, on 16 June 2008, by [clause 12](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317918) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Subclause (2)(a) was substituted, as from 1 June 2006, by clause [34(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (2)(c) was amended, as from 1 June 2006, by clause [34(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by inserting the words “overseas driver” before the word “licence” in the second place it occurs.
 - Subclause (2)(c) was amended, as from 1 June 2006, by clause [34(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by adding the expression “; or”.
@@ -3490,12 +3510,14 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the Land Transport (Driver Licensing) Rule 1999 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the Land Transport (Driver Licensing) Rule 1999 as at 16 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Driver Licensing) Amendment Rule 2008](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317900) (SR 2008/119)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
