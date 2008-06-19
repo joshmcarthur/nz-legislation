@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2008-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2008-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 March 2008
+**Version as at:** 19 June 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -784,7 +784,6 @@ r [34](#DLM341947)
 
 - Asteron Life Limited
 - Citicorp Services Limited
-- HSBC Nominees (New Zealand) Limited
 - Munich Reinsurance Company Limited
 - National Mutual Life Association of Australasia Limited
 - Vero Insurance New Zealand Limited
@@ -795,6 +794,7 @@ r [34](#DLM341947)
 - “Australia Reinsurance Company Limited”: this item was omitted, as from 1 September 2006, by regulation [15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - “Citicorp New Zealand Limited”: this item was omitted, as from 1 September 2006, by regulation [15(2)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - “Citicorp Services Limited”: this item was inserted, as from 1 September 2006, by regulation [15(2)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Schedule 3 HSBC Nominees (New Zealand) Limited: omitted, on 19 June 2008, by [regulation 4](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325807) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
 - “J. P. Morgan Securities New Zealand Limited”: this item was omitted, as from 1 September 2006, by regulation [15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - “The Colonial Mutual Life Assurance Society Limited”: this item was omitted, as from 1 September 2006, by regulation [15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - “The New Zealand Refining Nominees Limited”: this item was omitted, as from 1 September 2006, by regulation [15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
@@ -805,15 +805,19 @@ r [34](#DLM341947)
 
 ## Schedule 4 New Zealand controlled persons
 
-rr 34, 35
+[rr 34](#DLM341947), [35](#DLM341948)
 
-- Fisher & Paykel Appliances Holdings Ltd
 - Fulton Hogan Ltd
 - Guinness Peat Group PLC
 - Infrastructure & Utilities NZ Limited
+- TrustPower Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Fisher & Paykel Appliances Holdings Ltd: omitted, on 19 June 2008, by [regulation 5(1)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
+- Schedule 4 Infrastructure & Utilities NZ Limited: omitted, on 19 June 2008, by [regulation 5(2)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
+- Schedule 4 Infratil Limited: inserted, on 19 June 2008, by [regulation 5(2)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
+- Schedule 4 TrustPower Limited: added, on 19 June 2008, by [regulation 5(3)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
 - “Waste Management N.Z. Limited”: this item was omitted, as from 1 September 2006, by regulation [16](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404367) Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 
 </details>
@@ -915,12 +919,14 @@ Date of notification in *Gazette*: 4 March 2008.
 
 ### 1 General
 
-This is an eprint of the Overseas Investment Regulations 2005. It incorporates all the amendments to the Overseas Investment Regulations 2005 as at 4 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Overseas Investment Regulations 2005. It incorporates all the amendments to the Overseas Investment Regulations 2005 as at 19 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Overseas Investment Amendment Regulations (No 2) 2008](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325800) (SR 2008/120)
 
 [Overseas Investment Amendment Regulations 2008](../2008/48-overseas-investment-amendment-regulations-2008.md#DLM1181200) (SR 2008/48)
