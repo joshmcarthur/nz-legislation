@@ -9,9 +9,15 @@ assent: "1987-12-16"
 
 # Auckland Domain Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1987/7-auckland-domain-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1987/7-auckland-domain-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1987/7-auckland-domain-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/local/1987/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1987/7-auckland-domain-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1987/7-auckland-domain-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1987/7-auckland-domain-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/local/1987/7/en/2008-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 June 2008
 
 **Assent:** 16 December 1987
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to consolidate and amend the law relating to the control, management, and use of the Auckland Domain in the district of the Auckland City Council
 
@@ -94,14 +100,24 @@ In furtherance of the Council's obligation to make the Domain available as a pla
 (1) Notwithstanding anything in any other enactment, the Council is hereby empowered to grant—
 
 - (a) To the Auckland Bowling Club (Incorporated) a further lease of the land occupied by it of the land first described in section [6(3)](../../public/1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM430412) of the [Reserves and Other Lands Disposal Act 1974](../../public/1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM425998), the term of such lease to commence on the expiry of the current lease, and to be for a term or terms not exceeding in the aggregate 21 years:
-- (b) To the Auckland Lawn Tennis Association (Incorporated) a further lease of the land occupied by it of the land secondly described in section [6(3)](../../public/1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM430412) of the [Reserves and Other Lands Disposal Act 1974](../../public/1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM425998), the term of such lease to commence on the expiry of the current lease, and to be for a term or terms not exceeding in the aggregate 21 years:
+- (b) to Auckland Tennis Incorporated a further lease of the land described in [Schedule 1A](#DLM78180), the term of the lease to commence on the expiry or earlier termination of the current lease, and to be for a term or terms not exceeding in the aggregate 21 years:
 - (c) To the Auckland Rugby League (Incorporated) a further lease of the land occupied by it of the land thirdly described in section [6(3)](../../public/1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM430412) of the [Reserves and Other Lands Disposal Act 1974](../../public/1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM425998), the term of such lease to commence on the expiry of the current lease, and to be for a term or terms not exceeding in the aggregate 21 years:
 - (d) To the Parnell Lawn Tennis Club (Incorporated) a lease of the land thirdly described in Schedule [1](#DLM78189) to this Act for a term or terms not exceeding in the aggregate 21 years from the date of the commencement of this Act, and upon such terms and conditions as the Council thinks fit, but excluding payment of compensation for improvements on the expiration of any such lease:
 - (e) A lease of the land secondly described in Schedule [1](#DLM78189) to this Act for a term or terms not exceeding in the aggregate 21 years from the date of commencement of this Act, and upon such terms and conditions as the Council thinks fit.
 
-(2) Each of the leases referred to in subsection [(1)](#DLM78180) of this section may at the discretion of the Council, and at the request of the lessee, be renewed for a further period not exceeding in the aggregate 21 years, upon such terms and conditions as the Council thinks fit.
+(2) Each of the leases referred to in subsection (1)(a), (c), (d), and (e) of this section may at the discretion of the Council, and at the request of the lessee, be renewed for a further period not exceeding in the aggregate 21 years, upon such terms and conditions as the Council thinks fit.
+
+(2A) Despite any other enactment, on the expiry or earlier termination of the lease referred to in subsection (1)(b) the Council may, at its discretion and at the request of Auckland Tennis Incorporated, enter into a further lease of the land described in [Schedule 1A](#DLM78180) with Auckland Tennis Incorporated for a term or terms not exceeding in the aggregate 50 years, on any terms and conditions that the Council thinks fit, including without limitation the right to permit Auckland Tennis Incorporated to grant a sublease on terms acceptable to the Council.
 
 (3) Except as provided in this section, the Council shall not have power to grant a lease or leases of any other part or parts of the Domain.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(b): substituted, on 24 June 2008, by [section 5(1)](../2008/3-auckland-domain-auckland-tennis-amendment-act-2008.md#DLM1137928) of the Auckland Domain (Auckland Tennis) Amendment Act 2008 (2008 No 3 (L)).
+- Section 7(2): amended, on 24 June 2008, by [section 5(2)](../2008/3-auckland-domain-auckland-tennis-amendment-act-2008.md#DLM1137928) of the Auckland Domain (Auckland Tennis) Amendment Act 2008 (2008 No 3 (L)).
+- Section 7(2A): inserted, on 24 June 2008, by [section 5(3)](../2008/3-auckland-domain-auckland-tennis-amendment-act-2008.md#DLM1137928) of the Auckland Domain (Auckland Tennis) Amendment Act 2008 (2008 No 3 (L)).
+
+</details>
 
 <a id="DLM78181"></a>
 
@@ -192,6 +208,22 @@ ALL that piece of land containing 382 square metres, more or less, being part Au
 
 ALL that piece of land containing 6078 square metres, more or less, being part Auckland Domain, situated in Block VIII, Rangitoto Survey District. Part Certificate of title 37A/190 (North Auckland Registry). (Shown marked C on SO Plan 61334).
 
+<a id="DLM1391205"></a>
+
+## Schedule 1A Land leased to Auckland Tennis Incorporated
+
+[s 7](#DLM78180)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 24 June 2008, by [section 7](../2008/3-auckland-domain-auckland-tennis-amendment-act-2008.md#DLM1320601) of the Auckland Domain (Auckland Tennis) Amendment Act 2008 (2008 No 3 (L)).
+
+</details>
+
+| **Description** | **Area** | **Computer freehold register** |
+| --- | --- | --- |
+| Section 1 SO 393472, being Part Auckland Domain | 1.3801 hectares | Part NA 75C/138 |
+
 <a id="DLM78193"></a>
 
 ## Schedule 2 Enactments repealed
@@ -210,3 +242,17 @@ Section [15](#DLM78188)
 - 1952, No 69—The [Reserves and Other Lands Disposal Act 1952](../../public/1952/69-reserves-and-other-lands-disposal-act-1952.md#DLM274869): Section [27](../../public/1952/69-reserves-and-other-lands-disposal-act-1952.md#DLM275603).
 - 1969, No 131—The [Reserves and Other Lands Disposal Act 1969](../../public/1969/131-reserves-and-other-lands-disposal-act-1969.md#DLM394023): Section [9](../../public/1969/131-reserves-and-other-lands-disposal-act-1969.md#DLM394039).
 - 1986, No 6 (Local)—The Auckland Domain Vesting Amendment Act 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland Domain Act 1987. It incorporates all the amendments to the Auckland Domain Act 1987 as at 24 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Auckland Domain (Auckland Tennis) Amendment Act 2008](../2008/3-auckland-domain-auckland-tennis-amendment-act-2008.md#DLM1137919) (2008 No 3 (L))
