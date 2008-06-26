@@ -9,9 +9,15 @@ assent: "1981-10-23"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 June 2008
 
 **Assent:** 23 October 1981
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -105,6 +111,11 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 </details>
 
+**spraycan** means a container (made of any material or materials) that—
+
+- (a) contains paint, dye, ink, or some other pigment; and
+- (b) is so designed that the pigment it contains can be propelled from it (whether by a compressed or liquefied gas, or by mechanical means)
+
 **Traffic officer** means a traffic officer who is an officer of the Ministry of Transport or of a local authority; and includes any other person whose appointment as a traffic officer has been approved by the Minister of Transport
 
 **Unlawful weapon**
@@ -120,6 +131,12 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 (3) When it is provided in this Act that any person is liable to any punishment for doing or omitting to do any act, every person doing or omitting to do that act is, subject to the provisions of this Act, guilty of an offence.
 
 1927 No 35 ss 2, 40; 1954 No 51 s 2; 1955 No 21 s 2; 1955 No 85 s 6; 1955 No 98 s 2; [1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [2](../1961/43-crimes-act-1961.md#DLM327394); [1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1978 No 34 s 2; [1979 No 59](../1979/59-local-government-amendment-act-1979.md#DLM34653) s [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **spraycan**: inserted, on 26 June 2008, by [section 5(2)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151817) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+
+</details>
 
 <a id="DLM53397"></a>
 
@@ -433,6 +450,33 @@ Every person is liable to a fine not exceeding $2,000 who, being a parent or gua
 
 </details>
 
+<a id="DLM1405201"></a>
+
+#### 11A Graffiti vandalism, tagging, defacing, etc
+
+A person is liable to a community-based sentence (within the meaning of [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) or a fine not exceeding $2,000, or to both, if he or she damages or defaces any building, structure, road, tree, property, or other thing by writing, drawing, painting, spraying, or etching on it, or otherwise marking it,—
+
+- (a) without lawful authority; and
+- (b) without the consent of the occupier or owner or other person in lawful control.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 26 June 2008, by [section 4(1)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151814) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+
+</details>
+
+<a id="DLM1405202"></a>
+
+#### 11B Possession of graffiti implements
+
+A person is liable to a sentence of community work or a fine not exceeding $500, or to both, if without reasonable excuse he or she has in his or her possession a thing capable of being used to commit an offence against [section 11A](#DLM1405201) in circumstances in which it can reasonably be inferred that he or she intends to use it to commit such an offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 11B: inserted, on 26 June 2008, by [section 4(1)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151814) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+
+</details>
+
 <a id="DLM53541"></a>
 
 #### 12 Acts endangering safety
@@ -492,6 +536,53 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 <details><summary>Amendment history</summary>
 
 - Section 14 was amended, as from 1 January 1998, by section [7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression “$2,000” for the expression “$1,000”.
+
+</details>
+
+### Spraycans
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 June 2008, by [section 5(1)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151817) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+
+</details>
+
+<a id="DLM1405210"></a>
+
+#### 14A Sale of spraycans to people under 18 prohibited
+
+(1) A person who sells a spraycan to a person under the age of 18 years is liable to a fine not exceeding $1,500.
+
+(2) In any proceedings for an offence against subsection (1) in respect of selling a spraycan to a person (the **buyer**), it is a defence if the defendant proves that—
+
+- (a) the defendant is—
+  - (i) a Board (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989), or an employee of a Board; or
+  - (ii) the governing body of a tertiary education provider (within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989), or an employee of a tertiary education provider; and
+- (b) when the spraycan was sold, the buyer was enrolled at a school or institution managed by the Board or tertiary education provider; and
+- (c) the spraycan was sold to the buyer to enable him or her to undertake the work of his or her course at the school or institution, or to complete an assignment or project for the school or institution.
+
+(3) In any proceedings for an offence against subsection (1) in respect of selling a spraycan to a person (the **buyer**), it is a defence if the defendant proves that,—
+
+- (a) before or at the time of the sale of the spraycan, there was produced to the defendant a document purporting to be an evidence of age document; and
+- (b) the defendant believed on reasonable grounds that the document—
+  - (i) was in fact an evidence of age document; and
+  - (ii) related to the buyer; and
+  - (iii) indicated that the buyer was of or over the age of 18 years.
+
+(4) For the purposes of subsection (3), **evidence of age document** means a document that—
+
+- (a) contains—
+  - (i) a photograph of the person to whom it is issued; and
+  - (ii) information enabling the person's age to be determined; and
+- (b) is—
+  - (i) a New Zealand passport; or
+  - (ii) an overseas passport; or
+  - (iii) a driver licence issued under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); or
+  - (iv) a document of the kind described in [section 2A(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 26 June 2008, by [section 5(1)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151817) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 
 </details>
 
@@ -884,18 +975,20 @@ Every person is liable to a fine not exceeding $500 who (not being a member of t
 
 <a id="DLM53700"></a>
 
-#### 33 Billsticking, defacing, etc
+#### 33 Billsticking
 
 Every person is liable to a fine not exceeding $200 who, without the consent of the owner or occupier,—
 
 - (a) Affixes any placard, banner, poster, or other material bearing any writing or pictorial representation to any structure, or to or from any tree; or
-- (b) Writes, paints, sprays, or etches on, or otherwise marks, any structure.
+- (b) *\[Repealed\]*
 
 1927 No 35 s 3(y); 1967 No 154 s 2(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 33 was amended, as from 1 January 1998, by section [7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression “$200” for the expression “$100”.
+- Section 33 heading: amended, on 26 June 2008, by [section 4(2)(a)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151814) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+- Section 33(b): repealed, on 26 June 2008, by [section 4(2)(b)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151814) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 
 </details>
 
@@ -1430,3 +1523,17 @@ Section [2(1)](#DLM53353)
 | 10 | Aiding offences against corresponding law of another country |
 | 11 | Theft, etc, of controlled drugs |
 | 12 | Use of premises or vehicle |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Summary Offences Act 1981. It incorporates all the amendments to the Summary Offences Act 1981 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151800) (2008 No 43)
