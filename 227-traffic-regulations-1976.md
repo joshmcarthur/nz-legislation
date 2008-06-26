@@ -2,6 +2,7 @@
 title: "Traffic Regulations 1976"
 work: "secondary-legislation/pco-drafted/1976/227"
 number: "SR 1976/227"
+made: "1976-08-09"
 gazetted: "1976-08-12"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1976-08-12"
 
 # Traffic Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 June 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Transport.
 
@@ -1115,30 +1122,14 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 #### 29 Noise
 
-(1) *\[Revoked\]*
-
-(2) Notwithstanding the provisions of subclause [(1)](#DLM51042) of this regulation, after a date to be fixed by the Authority by notice in the *Gazette*, no person shall introduce, manufacture, or sell for first registration in New Zealand a motor vehicle the noise output of which when tested by a method approved by the Director, exceeds the levels specified in Schedule [1](#DLM52466) to these regulations.
-
-(3) For the purposes of subclause [(2)](#DLM51042) of this regulation, the Method for the Measurement of Noise Emitted by Motor Vehicles published by the British Standards Institution, British Standard 3425, or ISO Recommendation R 362, Measurement of Noise Emitted by Vehicles, shall be deemed to be an approved method of test.
-
-(4) Where a motor vehicle to which subclause [(2)](#DLM51042) of this regulation applies is modified, in a way that could affect the noise output of the vehicle, subsequent to being introduced, manufactured, or sold for first registration in New Zealand, a sworn member of the Police or a traffic officer may require that vehicle to be tested for noise output and direct that the motor vehicle shall not be operated until it complies with the levels set out in Schedule [1](#DLM52466) to these regulations.
-
-(5) *\[Revoked\]*
-
-(6) *\[Revoked\]*
-
-(7) The Director may from time to time, by notice in the *Gazette* and on such terms and conditions as he thinks fit, exempt any specified motor vehicle or motor vehicles or class or classes of motor vehicles from any or all of the requirements of this regulation.
-
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”, and amended without authority by substituting the word “Director” for the word “Secretary”.
-- Subclause (3) was amended by regulation 6(1) Traffic Regulations 1976, Amendment No 23 (SR 1992/184), by substituting the words “an approved” for the words “the approved”.
-- Subclause (4) was amended by regulation 6(2) Traffic Regulations 1976, Amendment No 23 (SR 1992/184), by substituting the words “a sworn member of the Police or a traffic officer” for the words “a traffic officer or any officer authorised for the purposes of section 143 of the Act”.
-- Subclause (5) was amended by regulation 7(1) Traffic Regulations 1976, Amendment No 4 (SR 1980/31), and by regulation 5(2) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the words “subclauses (3) to (6)” for the words “subclauses (3) to (5)”.
-- Subclause (7) was inserted, as from 20 August 1993, by regulation 7(2) Traffic Regulations 1976, Amendment No 4 (SR 1980/31), and was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
+- Regulation 29: revoked, on 26 June 2008, by [regulation 4](../2008/133-traffic-amendment-regulations-2008.md#DLM1341007) of the Traffic Amendment Regulations 2008 (SR 2008/133).
 - Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM51049"></a>
 
@@ -2066,33 +2057,13 @@ SR 1956/217, reg 44; SR 1964/85, reg 12
 
 #### 73 Windscreens and other glazing
 
-(1) *\[Revoked\]*
-
-(2) *\[Revoked\]*
-
-(2A) *\[Revoked\]*
-
-(3) *\[Revoked\]*
-
-(4) *\[Revoked\]*
-
-(5) *\[Revoked\]*
-
-(6) *\[Revoked\]*
-
-SR 1956/217, reg 46; SR 1967/28, reg 15(1); SR 1975/195, reg 2
-
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (4) were amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the references to “moped” for references to “power cycle”.
-- Subclauses (1) and (2) were revoked, as from 25 October 1999, by regulation [2(1)](../1999/315-traffic-amendment-regulations-no-4-1999.md#DLM295061) Traffic Amendment Regulations (No 4) 1999 (SR 1999/315).
-- Subclause (2A) was inserted, as from 1 September 1999, by regulation [7](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290131) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-- Subclauses (2A) and (3) were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
-- Subclause (5) proviso was inserted by regulation 17 Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Subclause (6) was inserted, as from 14 March 1984, by regulation 6 Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
-- Subclauses (4), (5), and (6) were revoked, as from 1 January 1997, by regulation 6 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
+- Regulation 73: revoked, on 26 June 2008, by [regulation 4](../2008/133-traffic-amendment-regulations-2008.md#DLM1341007) of the Traffic Amendment Regulations 2008 (SR 2008/133).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM51608"></a>
 
@@ -2770,41 +2741,25 @@ SR 1956/217, reg 25A; SR 1960/27, reg 2(1)
 
 #### 90R Interpretation
 
-(1) In this Part **rule** means Land Transport Rule: Vehicle Standards Compliance 2002 (35001/1).
-
-(2) In this Part, unless the context otherwise requires,—
-
-- (a) terms defined in the rule have the meanings given to them in the rule:
-- (b) terms defined in both the rule and in these regulations have the meanings given to them in the rule.
-
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulation 90R was amended, as from 29 July 1995, by section [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44) by substituting the words “vehicle inspection certificates” for the words “vehicle identification certificates”.
-- Regulation 90R was substituted, as from 1 April 2006, by regulation [4](../2006/35-traffic-amendment-regulations-2006.md#DLM368799) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90R: revoked, on 26 June 2008, by [regulation 4](../2008/133-traffic-amendment-regulations-2008.md#DLM1341007) of the Traffic Amendment Regulations 2008 (SR 2008/133).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM52002"></a>
 
 #### 90S Vehicle identification numbers
 
-(1) This regulation applies to vehicles that—
-
-- (a) were manufactured in New Zealand after 1 February 1994:
-- (b) entered New Zealand after 1 February 1994:
-- (c) were first registered or re-registered in New Zealand after 1 April 1994.
-
-(2) Every motor vehicle referred to in subclause [(1)](#DLM52002) must have a valid vehicle identification number affixed.
-
-(3) Subclause [(1)(b)](#DLM52002) does not include a vehicle referred to in paragraph 6.1(h) of the rule.
-
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulation 90S was substituted, as from 1 April 2006, by regulation [4](../2006/35-traffic-amendment-regulations-2006.md#DLM368799) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90S: revoked, on 26 June 2008, by [regulation 4](../2008/133-traffic-amendment-regulations-2008.md#DLM1341007) of the Traffic Amendment Regulations 2008 (SR 2008/133).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM52005"></a>
 
@@ -2942,23 +2897,13 @@ SR 1956/217, reg 25A; SR 1960/27, reg 2(1)
 
 #### 90ZD Offences
 
-Every person commits an offence against these regulations who—
-
-- (a) Removes, erases, alters, defaces, obscures, destroys, or obliterates a vehicle identification number; or
-- (b) affixes to any motor vehicle a vehicle identification number that has not been assigned to that vehicle; or
-- (c) sells, or offers for sale, any motor vehicle that—
-  - (i) is required by regulation [90S](#DLM52002) to have a valid vehicle identification number affixed; and
-  - (ii) does not have a valid vehicle identification number affixed; or
-- (d) Removes, erases, alters, defaces, obscures, destroys, or obliterates a motor vehicle chassis or engine number; or
-- (e) Affixes to any motor vehicle chassis or engine a chassis or engine number that has not been lawfully assigned to that vehicle or engine; or
-- (f) Sells or offers for sale any motor vehicle, or any motor vehicle engine on which an engine number had formerly been affixed, that does not have an engine or chassis number or on which the number has been removed, erased, altered, defaced, obscured, destroyed, or obliterated.
-
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Paragraphs (b) and (c) were substituted, as from 1 April 2006, by regulation [6](../2006/35-traffic-amendment-regulations-2006.md#DLM369304) Traffic Amendment Regulations 2006 (SR 2006/35). *See* regulation [7](../2006/35-traffic-amendment-regulations-2006.md#DLM369305) of those Regulations as to the savings provision.
+- Regulation 90ZD: revoked, on 26 June 2008, by [regulation 4](../2008/133-traffic-amendment-regulations-2008.md#DLM1341007) of the Traffic Amendment Regulations 2008 (SR 2008/133).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM52040"></a>
 
@@ -4203,3 +4148,17 @@ The various signs are no longer described by diagrams in the regulations themsel
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in Gazette: 12 August 1976.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Traffic Regulations 1976. It incorporates all the amendments to the Traffic Regulations 1976 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Traffic Amendment Regulations 2008](../2008/133-traffic-amendment-regulations-2008.md#DLM1341000) (SR 2008/133)
