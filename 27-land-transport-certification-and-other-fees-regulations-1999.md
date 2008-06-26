@@ -2,6 +2,7 @@
 title: "Land Transport (Certification and Other Fees) Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/27"
 number: "SR 1999/27"
+made: "1999-02-02"
 gazetted: "1999-02-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1999-02-04"
 
 # Land Transport (Certification and Other Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/27/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/27/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 June 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Transport.
 
@@ -223,6 +230,22 @@ A certifier or certifying organisation must pay to the Director, in respect of e
 
 </details>
 
+<a id="DLM1392602"></a>
+
+#### 8B Fees payable for purposes of Land Transport Rule: Frontal Impact 2001
+
+(1) The fee payable for the identification of a vehicle as an immigrant's vehicle under clause 3 of Schedule 1 of the Land Transport Rule: Frontal Impact 2001 is $50.
+
+(2) The fee payable for an application to obtain a special interest vehicle permit under clause 3 of Schedule 2 of the Land Transport Rule: Frontal Impact 2001 is $150.
+
+No links as rule deemed leg — not in database (SH)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8B: inserted, on 26 June 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/131-land-transport-certification-and-other-fees-amendment-regulations-2008.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2008 (SR 2008/131).
+
+</details>
+
 <a id="DLM275435"></a>
 
 #### 9 Fees to be inclusive of GST
@@ -258,3 +281,17 @@ The fees prescribed by these regulations are similar to those currently prescrib
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 February 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport (Certification and Other Fees) Regulations 1999. It incorporates all the amendments to the Land Transport (Certification and Other Fees) Regulations 1999 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Certification and Other Fees) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/131-land-transport-certification-and-other-fees-amendment-regulations-2008.md) (SR 2008/131)
