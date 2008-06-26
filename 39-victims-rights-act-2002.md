@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 26 June 2008
 
 **Assent:** 17 October 2002
 
@@ -310,6 +310,18 @@ Information required to be given under section [11](#DLM157864) or section [12](
 - (b) that the evidential value of the information (if any) outweighs any prejudice to the victim's interests, or any harm to the victim, that is likely to be caused by the giving of the information.
 
 1987 No 173 s 9
+
+<a id="DLM1404700"></a>
+
+#### 16A Criminal proceedings to which section 16 does not apply
+
+Nothing in [section 16](#DLM157872) applies to a criminal proceeding if it is necessary to disclose the information in the charge in order to ensure that the defendant is fully and fairly informed of the nature of the charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 26 June 2008, by [section 4](../2008/42-victims-rights-amendment-act-2008.md#DLM1379807) of the Victims' Rights Amendment Act 2008 (2008 No 42).
+
+</details>
 
 ### Victim impact statements
 
@@ -1164,13 +1176,15 @@ Repeal paragraph (a) of the definition of **victim** in section [4(1)](9-sentenc
 
 ### 1 General
 
-This is an eprint of the Victims' Rights Act 2002. It incorporates all the amendments to the Victims' Rights Act 2002 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Victims' Rights Act 2002. It incorporates all the amendments to the Victims' Rights Act 2002 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Victims' Rights Amendment Act 2008](../2008/42-victims-rights-amendment-act-2008.md#DLM1379800) (2008 No 42)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
