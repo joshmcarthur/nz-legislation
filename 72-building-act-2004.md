@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2008-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2008
+**Version as at:** 26 June 2008
 
 **Assent:** 24 August 2004
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Development of Building and Housing.
+This Act is administered in the Department of Building and Housing.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -8557,7 +8557,7 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 - (a) begins on the date of commencement of Part [2](#DLM306332); and
 - (b) ends on the earlier of—
   - (i) the date on which an application for registration by the territorial authority under section [191](#DLM307390) is granted or refused; or
-  - (ii) 30 June 2008
+  - (ii) 31 March 2009
 
 (3A) A territorial authority that is registered under [section 191](#DLM307390) must, until the time specified in subsection (3B), act as a building consent authority in relation to a dam within the territorial authority's district.
 
@@ -8583,6 +8583,7 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 - Section 450 heading: amended, on 29 August 2007, by [section 5(4)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Building (Consent Authorities) Amendment Act 2007 (2007 No 34).
 - Section 450(2): repealed, on 29 August 2007, by [section 5(5)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the  Building (Consent Authorities) Amendment Act 2007 (2007 No 34).
+- Section 450(3)(b)(ii): amended, on 26 June 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/147-building-building-consent-authority-transition-order-2008.md#DLM1319306) of the Building (Building Consent Authority Transition) Order 2008 (SR 2008/147).
 - Section 450(3)(b)(ii): amended, on 29 August 2007, by [section 5(1)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Building (Consent Authorities) Amendment Act 2007 (2007 No 34).
 - Section 450(3A): added, on 29 August 2007, by [section 5(2)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Privacy Amendment Act (No 2) 2007 (2007 No 34).
 - Section 450(3B): added, on 29 August 2007, by [section 5(2)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Privacy Amendment Act (No 2) 2007 (2007 No 34).
@@ -9701,13 +9702,15 @@ A territorial authority that issues a project information memorandum need not co
 
 ### 1 General
 
-This is an eprint of the Building Act 2004. It incorporates all the amendments to the Building Act 2004 as at 15 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Building Act 2004. It incorporates all the amendments to the Building Act 2004 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Building (Building Consent Authority Transition) Order 2008](../../../secondary-legislation/pco-drafted/2008/147-building-building-consent-authority-transition-order-2008.md#DLM1319300) (SR 2008/147)
 
 [Building Amendment Act 2008](../2008/4-building-amendment-act-2008.md#DLM1149738) (2008 No 4)
 
