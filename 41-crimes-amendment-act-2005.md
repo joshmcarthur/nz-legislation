@@ -9,9 +9,15 @@ assent: "2005-04-20"
 
 # Crimes Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/41-crimes-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/41-crimes-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/41/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 June 2008
 
 **Assent:** 20 April 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -517,6 +523,18 @@ The principal Act is amended by repealing sections [208 to 210](../1961/43-crime
 
 The enactments specified in Schedule [1](#DLM346423) are amended in the manner indicated in that schedule.
 
+OIC
+
+[Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056)
+
+See section 2(2) — no OIC to date.
+
+2011-08-17
+
+[Crimes Amendment Act 2005](#DLM346154)
+
+In regard to section 101C of the Extradition Act 1999. Because this section is still to be brought into force by OIC, it is still required to be amended here by the amendments shown in s 8 of the Adoption Amendment Act 2011 (2011 No 60). Show as beieng “Pursuant to”. GM
+
 <a id="DLM346420"></a>
 
 #### 11 Consequential repeals
@@ -531,7 +549,13 @@ The enactments specified in Schedule [2](#DLM346448) are repealed.
 
 (2) Every enactment amended or repealed by section [10](#DLM346419) or section [11](#DLM346420) applies to an act or omission occurring before the commencement of those sections as if those sections had not been enacted.
 
-(3) Subsections [(1)](#DLM346421) and [(2)](#DLM346421) are subject to section [13](#DLM346422).
+(3) Subsections (1) and (2) are subject to [section 13](#DLM346422), the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md), and the [Summary Proceedings Amendment Act (No 2) 2008](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379706).
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3): amended, on 26 June 2008, by [section 18(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378665) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
 
 <a id="DLM346422"></a>
 
@@ -915,12 +939,16 @@ Sections [3 to 5](../1986/33-homosexual-law-reform-act-1986.md#DLM93158).
 
 So much of the Schedule as relates to the principal Act.
 
-**Legislative history**
+**Notes**
 
-9 December 2003 Introduction (Bill 104-1)
+### 1 General
 
-2 March 2004 First reading and referral to Law and Order Committee
+This is an eprint of the Crimes Amendment Act 2005. It incorporates all the amendments to the Crimes Amendment Act 2005 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-26 October 2004 Reported from Law and Order Committee (Bill 104-2)
+### 2 About this eprint
 
-12 April 2005 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Crimes Amendment Act (No 2) 2008 (2008 No 37): [section 18(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378665)
