@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 26 June 2008
 
 **Assent:** 1 November 1961
 
@@ -9678,11 +9678,15 @@ Where any accused person is not defended by counsel, then, on the completion of 
 
 #### 367 Evidence and addresses
 
-(1) Upon the trial of any accused person, counsel for the prosecution may open his case and after such opening (if any) shall be entitled to examine such witnesses as he thinks fit; and the accused person, whether he is defended by counsel or not, shall be allowed at the end of the case for the prosecution, if he thinks fit, to open his case, and after such opening (if any) shall be entitled to examine such witnesses as he thinks fit.
+(1) Upon the trial of any accused person, counsel for the prosecution may open his case and after such opening (if any) shall be entitled to call such witnesses as he thinks fit; and the accused person, whether he is defended by counsel or not, shall be allowed at the end of the case for the prosecution, if he thinks fit, to open his case, and after such opening (if any) shall be entitled to call such witnesses as he thinks fit.
 
 (1A) Without limiting subsection [(1)](#DLM331744), the Court may give an accused person leave to make an opening statement, after any opening by the prosecution and before any evidence is adduced, for the purposes only of identifying the issue or issues at the trial.
 
 (1B) Nothing in an opening statement made under subsection [(1A)](#DLM331744) limits the rights of an accused person to raise any other issue or issues at the trial.
+
+(1C) The Court may give an accused person (whether defended by counsel or not) leave to call 1 or more expert witnesses immediately after counsel for the prosecution has called 1 or more expert witnesses.
+
+(1D) Leave under subsection (1C) overrides subsection (1), but does not affect the calling of expert or other witnesses who are not the subject of the leave, or prevent cross-examination or re-examination of any expert witness.
 
 (2) When all the evidence (including any evidence given on cross-examination, re-examination, or in rebuttal) is concluded, counsel for the prosecution may make a closing address to the jury.
 
@@ -9691,7 +9695,10 @@ Where any accused person is not defended by counsel, then, on the completion of 
 <details><summary>Amendment history</summary>
 
 - Section 367 was substituted, as from 1 January 1967, by section 6 Crimes Amendment Act 1966 (1966 No 98).
+- Section 367(1): amended, on 26 June 2008, by [section 5(1)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378605) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsections (1A) and (1B) were inserted, as from 14 November 2000, by section [3](../2000/57-crimes-amendment-act-2000.md#DLM75792) Crimes Amendment Act 2000 (2000 No 57).
+- Section 367(1C): inserted, on 26 June 2008, by [section 5(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378605) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+- Section 367(1D): inserted, on 26 June 2008, by [section 5(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378605) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
 
@@ -9998,6 +10005,217 @@ The Attorney-General may at any time after any person has been committed for tri
 
 </details>
 
+### Retrials of previously acquitted persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1399224"></a>
+
+#### 378A Order for retrial may be granted if acquittal tainted
+
+(1) In this section,—
+
+**acquittal**—
+
+- (a) includes—
+  - (i) the dismissal of an information on the merits; and
+  - (ii) a discharge under [section 347](#DLM331477) or [369A](#DLM331754); and
+  - (iii) the setting aside of a conviction on appeal, without an order for a retrial; and
+  - (iv) the quashing of a count under [section 345(4)](#DLM331460) or (5); but
+- (b) does not include a discharge without conviction
+
+**acquitted person** means a person who has previously been acquitted of a specified offence, and who has, since that acquittal, been convicted of an administration of justice offence
+
+**administration of justice offence** means an offence against any of [sections 101](#DLM328744), [104](#DLM328751), [109](#DLM328796), [113](#DLM329001), [116](#DLM329005), and [117](#DLM329007)
+
+**prosecution** means—
+
+- (a) an informant acting with the prior consent of the Solicitor-General; or
+- (b) the Solicitor-General
+
+**retrial** includes, in relation to any summary proceedings that led to an acquittal, a rehearing of those proceedings
+
+**specified offence**, in relation to an acquitted person,—
+
+- (a) means an offence that is punishable by a term of imprisonment and for which the person has previously been acquitted; and
+- (b) includes any offence for which the person may not be tried because of that acquittal.
+
+(2) The High Court may, on the application of the prosecution made in accordance with rules of Court, order that an acquitted person be retried for a specified offence, if the High Court is satisfied that—
+
+- (a) it is more likely than not that the commission of the administration of justice offence was a significant contributing factor in the person's acquittal for the specified offence; and
+- (b) no appeal or application in relation to the administration of justice offence is pending before any court; and
+- (c) the retrial is in the interests of justice.
+
+(3) In determining whether the retrial sought by the prosecution is in the interests of justice, the High Court is to have particular regard to the following matters:
+
+- (a) the length of time since the acquitted person is alleged to have committed the specified offence:
+- (b) whether the prosecution acted with reasonable speed since discovering evidence of the administration of justice offence:
+- (c) the interests of any victim of the specified offence alleged to have been committed:
+- (d) whether the retrial for which leave is sought can be conducted fairly.
+
+(4) If the prosecution makes an application under this section,—
+
+- (a) the prosecution must take all reasonable steps to serve a copy of the application on the acquitted person, and must file in the office of the Court notice that the copy has been served or that a copy has not been served but all reasonable steps to do so have been taken:
+- (b) the defendant is entitled to be heard at the hearing of the application, which must not be held less than 14 days after notice is filed in the office of the Court under paragraph (a):
+- (c) if the application is granted, and the acquitted person is again acquitted at the retrial, the prosecution may not make any further application for an order for the retrial of the acquitted person for the specified offence that was the subject of the application.
+
+(5) This section does not apply if the acquitted person was acquitted of the specified offence before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 378A: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1399237"></a>
+
+#### 378B Meaning of terms used in sections 378C and 378D
+
+(1) In [sections 378C](#DLM1399246) and [378D](#DLM1399247),—
+
+**acquittal**—
+
+- (a) includes—
+  - (i) a discharge under [section 347](#DLM331477) or [369A](#DLM331754); and
+  - (ii) the setting aside of a conviction on appeal, without an order for retrial; and
+  - (iii) the quashing of a count under [section 345(4)](#DLM331460) or (5); but
+- (b) does not include a discharge without conviction
+
+**acquitted person** means a person who has previously been acquitted of a specified serious offence
+
+**specified serious offence**, in relation to an acquitted person,—
+
+- (a) means an offence that is punishable by a term of imprisonment of 14 years or more and for which the person has previously been acquitted; and
+- (b) includes any offence for which the person may not be tried because of that acquittal.
+
+(2) For the purposes of [sections 378C](#DLM1399246) and [378D](#DLM1399247), evidence is **new** if—
+
+- (a) it was not given in the proceedings that resulted in the acquittal of the acquitted person; and
+- (b) it could not, with the exercise of reasonable diligence, have been given in those proceedings.
+
+(3) For the purposes of [sections 378C](#DLM1399246) and [378D](#DLM1399247), evidence is **compelling** if—
+
+- (a) it is a reliable and substantial addition to the evidence given in the proceedings that resulted in the acquittal of the acquitted person; and
+- (b) it implicates the acquitted person with a high degree of probability in the commission of the specified serious offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 378B: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1399246"></a>
+
+#### 378C Consent of Solicitor-General required in certain circumstances for exercise of powers in relation to acquitted person
+
+(1) Subsection (2) applies if a member of the police has good cause to suspect that information obtained, or likely to be obtained as a result of an investigation, will tend to implicate an acquitted person in the commission of a specified serious offence.
+
+(2) If this subsection applies, a member of the police may exercise any of the powers referred to in subsection (3) in the course of a further investigation of whether the acquitted person has committed a specified serious offence only if a member of the police first obtains the consent of the Solicitor-General.
+
+(3) The powers in respect of which subsection (2) applies are the following:
+
+- (a) questioning the acquitted person or any other person:
+- (b) searching the acquitted person or any other person:
+- (c) searching any premises or vehicles:
+- (d) seizing any thing:
+- (e) taking fingerprints or samples:
+- (f) conducting or commissioning forensic tests or analyses.
+
+(4) The acquitted person does not need to be notified of any proposal to seek the Solicitor-General's consent under subsection (2) or of the fact that the consent is being, or has been, sought.
+
+(5) The Solicitor-General may consent under subsection (2) only if he or she has reasonable grounds to believe that there is, or that a further investigation is likely to reveal, or confirm the existence of, new and compelling evidence to implicate the acquitted person in the commission of the specified serious offence.
+
+(6) This section does not prevent a member of the police from taking any action if—
+
+- (a) the action is necessary as a matter of urgency to prevent substantial prejudice to an investigation or to the administration of justice; and
+- (b) it is not reasonably practicable to obtain the consent of the Solicitor-General; and
+- (c) the Solicitor-General's consent is sought as soon as reasonably practicable after the action is taken.
+
+<details><summary>Amendment history</summary>
+
+- Section 378C: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1399247"></a>
+
+#### 378D Order for retrial may be granted by Court of Appeal if new and compelling evidence discovered
+
+(1) The Court of Appeal may, on the application of the Solicitor-General made in accordance with rules of Court, order that an acquitted person be retried for a specified serious offence, if the Court of Appeal is satisfied that—
+
+- (a) there is new and compelling evidence to implicate the acquitted person in the commission of the specified serious offence; and
+- (b) a further trial of the acquitted person is in the interests of justice.
+
+(2) In determining whether a retrial of the acquitted person is in the interests of justice, the Court of Appeal is to have particular regard to the following matters:
+
+- (a) whether before or during the proceedings that led to the acquittal of the acquitted person for the specified serious offence all reasonable efforts were made to obtain and present all relevant evidence then available:
+- (b) the length of time since the acquitted person is alleged to have committed the specified serious offence:
+- (c) whether the police and the Solicitor-General acted with reasonable speed in making the application after obtaining new evidence against the acquitted person:
+- (d) the interests of any victim of the specified serious offence alleged to have been committed:
+- (e) whether the retrial for which leave is sought can be conducted fairly.
+
+(3) The Court of Appeal may, if it thinks it just to do so, exclude from its consideration any evidence against the acquitted person that has been obtained in contravention of [section 378C](#DLM1399246).
+
+(4) The Solicitor-General may apply under this section only if satisfied of the matters stated in subsection (1)(a) and (b).
+
+(5) If the Solicitor-General makes an application under this section,—
+
+- (a) the Solicitor-General must take all reasonable steps to serve a copy of the application on the acquitted person, and must file in the office of the Court notice that the copy has been served or that a copy has not been served but all reasonable steps to do so have been taken:
+- (b) the defendant is entitled to be heard at the hearing of the application, which must not be held less than 14 days after notice is filed in the office of the Court under paragraph (a):
+- (c) if the application is granted, and the acquitted person is again acquitted, the Solicitor-General may not make any further application for an order for the retrial of the person for the specified serious offence that was the subject of the application.
+
+(6) This section does not apply if the acquitted person was acquitted of the specified serious offence before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 378D: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1399248"></a>
+
+#### 378E Orders to safeguard fairness of retrial
+
+(1) An order for a retrial under [section 378A](#DLM1399224) or [378D](#DLM1399247) may be granted subject to—
+
+- (a) any conditions that the court considers are required to safeguard the fairness of the retrial:
+- (b) any other directions as to the conduct of the retrial.
+
+(2) A court may, if it considers that the interests of justice so require, exclude any person from the hearing of an application under [section 378A](#DLM1399224) or [378D](#DLM1399247), or forbid any report or account of any evidence given or referred to at such a hearing or prohibit the publication of the name of the acquitted person or of any other person connected with a retrial for which leave is sought or has been granted.
+
+(3) For the purposes of subsection (2), [sections 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, so far as they are applicable, apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 378E: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1399249"></a>
+
+#### 378F Effect of order for retrial
+
+(1) If an order for a retrial is granted under [section 378A](#DLM1399224) or [378D](#DLM1399247),—
+
+- (a) the order of the Court must be certified by the Judge or, as the case requires, the presiding Judge to the Registrar of the Court before which the person was tried, and the order must be carried into effect:
+- (b) the acquitted person may be arrested or summoned to appear before a court:
+- (c) the retrial must be conducted in the same manner as a retrial ordered following a successful appeal by a defendant against conviction:
+- (d) the provisions of any enactment that enable a defendant who successfully appeals against conviction but in respect of whom a retrial is ordered, to be arrested, summoned to appear, remanded in custody, or released on bail, pending his or her retrial, apply with any necessary modifications to the acquitted person.
+
+(2) Subsection (1) overrides [sections 357 to 359](#DLM331707) and any other enactment or rule of law.
+
+(3) In this section, **retrial** includes, in relation to summary proceedings that led to an acquittal, a rehearing of those proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 378F: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
 <a id="DLM331790"></a>
 
 ## Part 13 Appeals
@@ -10051,6 +10269,7 @@ In this Part of this Act, unless the context otherwise requires,—
 - (e) Against the granting of leave on an application under section [109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) relating to the identity of a witness, or against the refusal of a Judge to grant such leave:
 - (f) Against the making of an anonymity order under sections [112](../2006/69-evidence-act-2006.md#DLM393949) and [113](../2006/69-evidence-act-2006.md#DLM393950) of the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462), or against the refusal of a Judge to make an anonymity order under that section.
 - (g) against the making of an order under section [44](../2006/69-evidence-act-2006.md#DLM393635) of the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) relating to the cross examination of a complainant, or against the refusal to make such an order.
+- (ga) against the making of an order under [section 378A](#DLM1399224) for a person to be retried or against the refusal to make such an order:
 
 (2) At any time before the trial, the accused person, with the leave of the court appealed to, may appeal to the Court of Appeal or the Supreme Court—
 
@@ -10083,6 +10302,7 @@ In this Part of this Act, unless the context otherwise requires,—
 - Subsection (1)(f) was amended, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “sections 112 and 113 of the Evidence Act 2006” for “section 13C of the Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
 - Subsection (1)(g) was inserted, as from 14 November 2000, by section [4(2)](../2000/57-crimes-amendment-act-2000.md#DLM75793) Crimes Amendment Act 2000 (2000 No 57).
 - Subsection (1)(g) was amended, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “section 44 of the Evidence Act 2006” for “section 23A of the Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+- Section 379A(1)(ga): inserted, on 26 June 2008, by [section 7](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378636) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsection (2) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting “court appealed to, may appeal to the Court of Appeal or the Supreme Court” for “Court of Appeal, may appeal to that Court”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (2)(b) was amended, as from 1 May 1981, by section 15(d) Crimes Amendment Act (No 2) 1980 (1980 No 85) by substituting “a refusal” for “the refusal of the High Court”.
 - Subsection (3) was amended, as from 1 April 1968, by section [14(1)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070) Costs in Criminal Cases Act 1967 (1967 No 129) by omitting “and that the Court may also make such order as to the costs of the appeal as to that Court seems just”.
@@ -10090,6 +10310,20 @@ In this Part of this Act, unless the context otherwise requires,—
 - Subsection (3) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (5) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting “to the Court of Appeal” after “appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (6) was inserted, as from 1 January 1981, by section 3(3) Crimes Amendment Act 1980 (1980 No 63).
+
+</details>
+
+<a id="DLM1402126"></a>
+
+#### 379AB Appeal against decision of Court of Appeal on appeal against certain orders
+
+(1) With the leave of the Supreme Court, an accused person may appeal to the Supreme Court against a decision of the Court of Appeal on appeal under [section 379A(1)](#DLM331903) or (2).
+
+(2) With the leave of the Supreme Court, the Solicitor-General may appeal to the Supreme Court against a decision of the Court of Appeal on appeal under [section 379A(1)](#DLM331903).
+
+<details><summary>Amendment history</summary>
+
+- Section 379AB: inserted, on 26 June 2008, by [section 8](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378652) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
 
@@ -10224,6 +10458,30 @@ In this Part of this Act, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM1402130"></a>
+
+#### 381A Question of law arising out of discharge under section 347 or stay of prosecution may be referred to Court of Appeal
+
+(1) A Judge who directs that an accused be discharged under [section 347](#DLM331477) or for any reason that a prosecution be stayed may, on the application of the prosecutor, refer for the opinion of the Court of Appeal any question of law arising out of that direction.
+
+(2) The prosecutor must apply as soon as reasonably practicable after the Judge gives his or her reasons for the direction, and in no case later than 10 days after the reasons for the direction are given.
+
+(3) When a question is referred to the Court of Appeal, the accused who has been discharged or whose prosecution has been stayed is subject to again being arrested or summoned to appear if the Court of Appeal orders a new trial.
+
+(4) The Judge who refers a question to the Court of Appeal must approve and sign the form of the question.
+
+(5) If the Judge refuses to refer a question to the Court of Appeal, the prosecutor may apply to the Court of Appeal for leave to appeal against that refusal.
+
+(6) The Court of Appeal may, on considering any evidence it requires, grant or refuse leave.
+
+(7) If leave to appeal is granted, a case must be stated for the opinion of the Court of Appeal as if the question had been referred under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 381A: inserted, on 26 June 2008, by [section 9](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378637) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
 <a id="DLM331951"></a>
 
 #### 382 Powers of Court of Appeal where appeal is on question of law
@@ -10233,7 +10491,7 @@ In this Part of this Act, unless the context otherwise requires,—
 (2) Upon the hearing of any appeal under the foregoing provisions of this Part of this Act, other than section [379A](#DLM331903), the Court of Appeal may—
 
 - (a) Confirm the ruling appealed from; or
-- (b) If of opinion that the ruling was erroneous, and that there has been a mistrial in consequence, direct a new trial; or
+- (b) If of opinion that the ruling was erroneous, and that there has been a mistrial or that the accused has been wrongly discharged or that the prosecution has been wrongly stayed in consequence, direct a new trial; or
 - (c) If it considers the sentence erroneous or the arrest of judgment erroneous, pass such a sentence as ought to have been passed, or set aside any sentence passed by the Court below, and remit the case to the Court below with a direction to pass the proper sentence; or
 - (d) If of opinion, where the accused has been convicted, that the ruling was erroneous, and that the accused ought to have been acquitted, order that the conviction be set aside, which order shall be deemed to be an acquittal; or
 - (e) In any case, whether the appeal is on behalf of the prosecutor or of the accused, direct a new trial; or
@@ -10254,6 +10512,7 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 - Subsection (2) was amended, as from 1 January 1967, by section 8(4) Crimes Amendment Act 1966 (1966 No 98) by inserting the expression “, other than section 379A,”.
 - Subsection (2) was amended, as from 1 December 1991, by section 11 Crimes Amendment Act 1991 (1991 No 106) by inserting the expression “or section 379B”.
 - Subsection (2) was amended, as from 1 January 2001, by section [74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38) by omitting the expression “or section 379B”. *See* section [75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 382(2)(b): amended, on 26 June 2008, by [section 10](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378639) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
 
@@ -10269,11 +10528,15 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 - (b) The sentence passed on the conviction (unless the sentence is one fixed by law); or
 - (c) Both.
 
+(1A) Any person sentenced under [section 28F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to a term of imprisonment or to a fine that exceeds the maximum term of imprisonment or the maximum fine that may be imposed by a District Court under [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957 (which is a term of imprisonment not exceeding 5 years or a fine not exceeding $10,000 or both), may appeal to the Court of Appeal against that sentence.
+
 (2) The Solicitor-General, with the leave of the court appealed to, may appeal to the Court of Appeal or the Supreme Court against the sentence passed on the conviction of any person on indictment, unless the sentence is one fixed by law.
 
-(3) Every appeal under subsection [(2)](#DLM331956) of this section against a sentence of detention which is not heard before the date on which the person convicted has completed serving that sentence shall lapse on that date, and thereupon the appeal shall be deemed to have been dismissed by the court concerned for non-prosecution.
+(2A) The Solicitor-General, with the leave of the Court of Appeal, may appeal to the Court of Appeal against a sentence imposed under [section 28F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 if the sentence appealed against is a term of imprisonment or a fine that exceeds the maximum term of imprisonment or the maximum fine that may be imposed by a District Court under [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957 (which is a term of imprisonment not exceeding 5 years or a fine not exceeding $10,000 or both).
 
-(4) For the purposes of an appeal under subsection [(2)](#DLM331956) of this section, the term **sentence** shall include any method of disposing of a case following conviction.
+(3) Every appeal under subsection (2) or (2A) against a sentence of detention which is not heard before the date on which the person convicted has completed serving that sentence shall lapse on that date, and thereupon the appeal shall be deemed to have been dismissed by the court concerned for non-prosecution.
+
+(4) For the purposes of an appeal under subsection (2) or (2A), the term **sentence** shall include any method of disposing of a case following conviction.
 
 1945 No 23 s 3
 
@@ -10281,11 +10544,15 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 
 - Subsection (1) was substituted, as from 15 August 1991, by section 2 Crimes Amendment Act 1991 (1991 No 63).
 - Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting the words “or, with the leave of the Supreme Court, to the Supreme Court” after the words “the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 383(1A): inserted, on 26 June 2008, by [section 11(1)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378640) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsection (2) was inserted, as from 1 January 1967, by section 9(1) Crimes Amendment Act 1966 (1966 No 98).
 - Subsection (2) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “court appealed to, may appeal to the Court of Appeal or the Supreme Court” for the words “Court of Appeal, may appeal to the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 383(2A): inserted, on 26 June 2008, by [section 11(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378640) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsection (3) was inserted, as from 1 January 1967, by section 9(1) Crimes Amendment Act 1966 (1966 No 98).
+- Section 383(3): amended, on 26 June 2008, by [section 11(3)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378640) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsection (3) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “court concerned” for the words “Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (4) was inserted, as from 1 January 1967, by section 9(1) Crimes Amendment Act 1966 (1966 No 98).
+- Section 383(4): amended, on 26 June 2008, by [section 11(3)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378640) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
 
@@ -10334,6 +10601,30 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 
 </details>
 
+<a id="DLM1402138"></a>
+
+#### 384A Jurisdiction in certain cases where appeals lie to different Courts
+
+(1) This section applies if—
+
+- (a) a person to whom [section 383(1)](#DLM331956) or (1A) applies also has a right of appeal (a **related right of appeal**) to the High Court against conviction or sentence in respect of—
+  - (i) an offence arising from the same incident or series of incidents as the conviction or sentence to which the right of appeal under [section 383(1)](#DLM331956) or (1A) relates; or
+  - (ii) an offence for which the person was sentenced on the same occasion as the imposition of the sentence to which the right of appeal under [section 383(1)](#DLM331956) or (1A) relates:
+- (b) the Solicitor-General has a right of appeal under [section 383(2)](#DLM331956) or (2A) against a sentence imposed on a person against whom the informant also has a right of appeal (a **related right of appeal**) to the High Court in respect of the sentence imposed on that person for—
+  - (i) an offence arising from the same incident or series of incidents as the sentence to which the right of appeal under [section 383(2)](#DLM331956) or (2A) relates; or
+  - (ii) an offence for which the person was sentenced on the same occasion as the imposition of the sentence to which the right of appeal under [section 383(2)](#DLM331956) or (2A) relates.
+
+(2) If this section applies, and any person or, as the case may be, the Solicitor-General appeals to the Court of Appeal under [section 383](#DLM331956) or [384](#DLM331967),—
+
+- (a) all other appeals by the person or the Solicitor-General arising from the exercise of a related right of appeal must also be heard and determined in the Court of Appeal instead of the High Court, unless one or more of those appeals is to the Supreme Court; and
+- (b) the provisions of this Part apply to those appeals with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 384A: inserted, on 26 June 2008, by [section 12](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378641) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
 <a id="DLM331971"></a>
 
 #### 385 Determination of appeals in ordinary cases
@@ -10361,7 +10652,13 @@ Provided that the Court of Appeal or the Supreme Court may, notwithstanding that
 - (a) an appeal to the Supreme Court or the Court of Appeal against sentence:
 - (b) an appeal to the Supreme Court against a decision of the Court of Appeal on appeal under section [383](#DLM331956) against sentence.
 
-(3) On any appeal to which subsection [(2A)](#DLM331971) applies, the Court of Appeal or the Supreme Court, if it thinks that a different sentence should have been passed, shall either quash the sentence passed and pass such other sentence warranted in law (whether more or less severe) in substitution therefor as the Court thinks ought to have been passed or vary, within the limits warranted in law, the sentence or any part of it or any condition imposed in it; and in any other case the Court shall dismiss the appeal.
+(3) On any appeal to which subsection (2A) applies, the Court of Appeal or the Supreme Court must—
+
+- (a) dismiss the appeal; or
+- (b) if it thinks that a different sentence should have been passed,—
+  - (i) quash the sentence and replace it with another sentence warranted in law (whether more or less severe) that the Court thinks ought to have been passed; or
+  - (ii) vary, within the limits warranted in law, the sentence or any part of it or any condition imposed in it; or
+- (c) remit the case to the Court that imposed the sentence with a direction that such Court take an action of the kind described in paragraph (b)(i) or (ii) in accordance with any directions given by the Court of Appeal or the Supreme Court as the case may be.
 
 1945 No 23 s 4
 
@@ -10372,6 +10669,7 @@ Provided that the Court of Appeal or the Supreme Court may, notwithstanding that
 - Subsection (1) proviso was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting the words “or the Supreme Court” after the words “Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (2) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “or the Supreme Court must, if it allows an appeal to which subsection (1AA) applies” for the words “shall, if it allows an appeal against conviction”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (2A) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 385(3): substituted, on 26 June 2008, by [section 13](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378645) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsection (3) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting the words “to which subsection (2A) applies, the Court of Appeal or the Supreme Court” for the words “against sentence the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 
 </details>
@@ -10669,7 +10967,7 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 (2) The power of the Court of Appeal to pass any sentence under this Act may be exercised, notwithstanding that the appellant is for any reason not present.
 
-(3) Subsections [(1) to (2)](#DLM332127) do not apply to—
+(3) Subsections (1A) and (2) do not apply to—
 
 - (a) an appeal to the Supreme Court; or
 - (b) an application for leave to appeal to the Supreme Court.
@@ -10681,6 +10979,7 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 - The heading to section 395 was amended, as from 10 December 2001, by section [9(1)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119963) Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92) by adding the words “, and restriction on attendance”. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95705) [Crimes (Criminal Appeals) Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95700) (SR 2001/370). *See* section [12](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119966) of that Act as to transitional provisions.
 - Subsection (1) was substituted, and subsection (1A) was inserted, as from 10 December 2001, by section [9(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119963) Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92) by adding the words “and restriction on attendance”. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95705) [Crimes (Criminal Appeals) Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95700) (SR 2001/370). *See* section [12](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119966) of that Act as to transitional provisions.
 - Subsection (3) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 395(3): amended, on 26 June 2008, by [section 14](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378646) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
 
@@ -10719,7 +11018,7 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 #### 398 Judgment of Court of Appeal
 
-(1) Unless the Court of Appeal directs to the contrary in cases where, in the opinion of the Court, the question is a question of law on which it would be convenient that separate judgments should be pronounced by the members of the Court, the judgment of the Court of Appeal on any appeal or motion under this Act, and the opinion of the Court of Appeal on any point referred to it or question of law reserved under this Act, shall be pronounced by the presiding Judge or such other member of the Court hearing the case as the presiding Judge directs, and no judgment with respect to the determination of any question shall be separately pronounced by any other member of the Court.
+(1) *\[Repealed\]*
 
 (2) Every judgment of the Court of Appeal on an appeal or application under this Part (other than one relating to a preliminary or incidental matter) must be accompanied by reasons.
 
@@ -10727,6 +11026,7 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 <details><summary>Amendment history</summary>
 
+- Section 398(1): repealed, on 26 June 2008, by [section 15](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378647) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsection (2) was inserted, as from 10 December 2001, by section [10](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119964) Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92). *See* section [12](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119966) of that Act as to transitional provisions. *See* sections [13 to 16](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119968) for validation of determinations made before the [Crimes (Criminal Appeals) Amendment Act 2001](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119947) (2001 No 92) comes into force.
 
 </details>
@@ -10933,13 +11233,14 @@ No civil remedy for any act or omission shall be suspended by reason that such a
 
 Nothing in this Act shall affect the prerogative of mercy, but the Governor-General in Council, on the consideration of any application for the exercise of the mercy of the Crown having reference to the conviction of any person by any Court or to the sentence (other than a sentence fixed by law) passed on any person, may at any time if he thinks fit, whether or not that person has appealed or had the right to appeal against the conviction or sentence, either—
 
-- (a) Refer the question of the conviction or sentence to the Court of Appeal or, where the person was convicted or sentenced by a District Court acting in its summary jurisdiction or under section [28F(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), to the High Court, and the question so referred shall then be heard and determined by the Court to which it is referred as in the case of an appeal by that person against conviction or sentence or both, as the case may require; or
+- (a) Refer the question of the conviction or sentence to the Court of Appeal or, where the person was convicted or sentenced by a District Court acting in its summary jurisdiction or under [section 28F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, to the High Court, and the question so referred shall then be heard and determined by the Court to which it is referred as in the case of an appeal by that person against conviction or sentence or both, as the case may require; or
 - (b) If he desires the assistance of the Court of Appeal on any point arising in the case with a view to the determination of the application, refer that point to the Court of Appeal for its opinion thereon, and the Court shall consider the point so referred and furnish the Governor-General with its opinion thereon accordingly.
 
 1945 No 23 s 17
 
 <details><summary>Amendment history</summary>
 
+- Section 406(a): amended, on 26 June 2008, by [section 16](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378648) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Paragraph (a) was amended, as from 1 April 1980, pursuant to section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125) by substituting the words “District Court” for the words “Magistrate's Court”.
 - Paragraph (a) was amended by section 22 Crimes Amendment Act (No 2) 1980 (1980 No 85) by inserting the words “acting in its summary jurisdiction or under section 28F(2) of the District Courts Act 1947”.
 
@@ -11056,6 +11357,57 @@ shall, unless the context otherwise requires, be read as a reference to a crime 
 (1) As from the commencement of this Act the enactments specified in Schedule [4](#DLM332442) to this Act shall cease to have effect as part of the law of New Zealand.
 
 (2) The enactments specified in Schedule [5](#DLM332444) to this Act are hereby repealed.
+
+<a id="DLM1402155"></a>
+
+#### 413 Enactment creating offence is repealed and replaced or consolidated
+
+[Section 414](#DLM1402156) applies if—
+
+- (a) an enactment that forms a part of this Act and that creates an offence is repealed and is replaced by, or is consolidated in, a new enactment, whether in the same or a different form; and
+  - (i) proceedings are commenced for an offence contrary to the repealed enactment in reliance on [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999; or
+  - (ii) proceedings are commenced for an offence contrary to the new enactment; or
+  - (iii) proceedings are commenced for an offence contrary to the repealed enactment in reliance on [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 and, in the alternative, for an offence contrary to the new enactment; and
+- (b) the date of the act or omission by the defendant constituting the alleged offence cannot be established with sufficient certainty to determine whether it occurred before the repeal of the repealed enactment or after the commencement of the new enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 413: added, on 26 June 2008, by [section 17](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378660) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1402156"></a>
+
+#### 414 Repealed enactment continues to have effect
+
+(1) The repealed enactment referred to in [section 413(a)](#DLM1402155) continues to have effect for the purposes of the proceedings.
+
+(2) The defendant may be found guilty or convicted of the offence created by the repealed enactment if the defendant’s act or omission—
+
+- (a) would have constituted an offence under both the repealed enactment and the new enactment referred to in [section 413(a)](#DLM1402155); and
+- (b) occurred on a date that cannot be established with certainty but that is established to have occurred either after the commencement of the repealed enactment and before its repeal or after the commencement of the new enactment and before its repeal.
+
+(3) If subsection (1) applies, the defendant is entitled to raise any defence to the repealed enactment that the defendant would be entitled to raise under the new enactment, if that defence is relevant to the repealed enactment.
+
+(4) A defendant found guilty or convicted, in accordance with this section, of an offence created by the repealed enactment is liable to a maximum penalty which is the lesser of that prescribed for the offence of which the defendant is found guilty or convicted and that prescribed for the corresponding offence created under the new enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 414: added, on 26 June 2008, by [section 17](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378660) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1402157"></a>
+
+#### 415 Inconsistency with other enactment or rule of law
+
+If [sections 413](#DLM1402155) and [414](#DLM1402156) are inconsistent with any other enactment or rule of law, sections 413 and 414 prevail over that enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 415: added, on 26 June 2008, by [section 17](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378660) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
 
 <a id="DLM332404"></a>
 
@@ -11346,17 +11698,58 @@ s [312D(1)](#DLM330958)
 
 </details>
 
+**Crimes Amendment Act (No 2) 2008**
+
+2008-06-25
+
+see section 2
+
+<a id="DLM1402168"></a>
+
+#### 1 Title
+
+This Act is the Crimes Amendment Act (No 2) 2008.
+
+<a id="DLM1402169"></a>
+
+#### 2 Commencement
+
+(1) [Section 4](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<a id="DLM1402171"></a>
+
+#### 5 Evidence and addresses
+
+(1) *Amendment incorporated in the principal Act*.
+
+(2) *Amendment incorporated in the principal Act*.
+
+(3) This section applies in respect of an accused person only if—
+
+- (a) the accused person is committed for trial on or after the date on which this section comes into force; or
+- (b) the accused person is committed for trial before the date on which this section comes into force and the trial has not commenced before that date.
+
+<a id="DLM1402174"></a>
+
+#### 19 Transitional provision
+
+Despite [section 384A](#DLM1402138) of the Crimes Act 1961, every appeal filed before the commencement of that section must be heard and determined as if section 384A had not been enacted.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Crimes Amendment Act (No 2) 2008](../2008/37-crimes-amendment-act-no-2-2008.md#DLM999000) (2008 No 37)
 
 [Crimes Amendment Act 2008](../2008/8-crimes-amendment-act-2008.md#DLM1209100) (2008 No 8)
 
