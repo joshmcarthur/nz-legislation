@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Gas (Levy of Industry Participants) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/139-gas-levy-of-industry-participants-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/139-gas-levy-of-industry-participants-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/139-gas-levy-of-industry-participants-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/139/en/2008-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/139-gas-levy-of-industry-participants-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/139-gas-levy-of-industry-participants-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/139-gas-levy-of-industry-participants-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/139/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 April 2008
+**Version as at:** 26 June 2008
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Gas (Levy of Industry Participants) Regulations 2007 are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Gas (Levy of Industry Participants) Regulations 2007: revoked, on 26 June 2008, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/139-gas-levy-of-industry-participants-regulations-2008.md) of the Gas (Levy of Industry Participants) Regulations 2008 (SR 2008/139).
+
+</details>
 
 Pursuant to [sections 43ZZE](../../../act/public/1992/124-gas-act-1992.md#DLM286278) and [54](../../../act/public/1992/124-gas-act-1992.md#DLM286529) of the Gas Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy (made in accordance with [section 43ZZD](../../../act/public/1992/124-gas-act-1992.md#DLM286276) of that Act), makes the following regulations.
 
@@ -198,25 +204,6 @@ The Gas (Levy of Industry Participants) Regulations 2006 (SR 2006/167) are conse
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1347000"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, impose levies on gas industry participants for the costs of performing the Gas Industry Company Limited's functions, powers, and duties under the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411) and of collecting the levy money, as specified in section [43ZZC](../../../act/public/1992/124-gas-act-1992.md#DLM286274) of that Act.
-
-Basically, the 2007/08 levies payable are—
-
-- a wholesale gas levy of 1.93 cents for every gigajoule of gas purchased directly from gas producers, calculated monthly on the basis of the buyer's purchases in the previous month and payable monthly:
-- a retail gas levy of 68.17 cents per month (being the annual levy rate of $8.18 per year divided by 12) for each installation control point (**ICP**) for each retail customer with whom the retailer had a contract or arrangement to supply gas on the last day of the previous month, payable monthly.
-
-The levies are similar to the 2006/07 levies. The principal differences are—
-
-- the levy rate for the wholesale gas levy is increased from 1.78 cents per gigajoule to 1.93 cents per gigajoule. This levy is now calculated on the basis of total gas volumes purchased in the previous month instead of total gas volumes purchased in the quarter before the previous quarter:
-- the levy rate for the retail gas levy is increased from 52.50 cents per ICP per month for each retail customer to 68.17 cents per ICP per month for each retail customer:
-- the day on which the additional levy for late payment becomes due and payable is the tenth working day, instead of the tenth day, after the date on which the industry participant is notified that an additional levy is payable.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 31 May 2007.
@@ -225,7 +212,7 @@ Date of notification in *Gazette*: 31 May 2007.
 
 ### 1 General
 
-This is a reprint of the Gas (Levy of Industry Participants) Regulations 2007. The reprint incorporates all the amendments to the Gas (Levy of Industry Participants) Regulations 2007 as at 16 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gas (Levy of Industry Participants) Regulations 2007. The reprint incorporates all the amendments to the Gas (Levy of Industry Participants) Regulations 2007 as at 26 June 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -265,3 +252,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Gas (Levy of Industry Participants) Regulations 2008 (SR 2008/139): [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/139-gas-levy-of-industry-participants-regulations-2008.md)
