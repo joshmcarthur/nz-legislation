@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 May 2008
+**Version as at:** 26 June 2008
 
 **Assent:** 24 October 1957
 
@@ -2073,6 +2073,15 @@ This case is one where you have a choice of being tried here in this Court or of
 
 (5) Where a defendant who is charged with a summary offence elects under this section to be tried by a jury, the proceedings shall continue as if the offence were an indictable offence not punishable summarily, and, if he is committed for trial or for sentence, he may be dealt with accordingly.
 
+(5A) If a defendant who is an individual is present in Court and deliberately refuses to elect to be tried either by a jury or the Court, or fails to make an election, after being addressed in the manner provided in subsection (2) and being warned, after refusing or failing to make an election, of the consequences of failing to make an election,—
+
+- (a) the Court must, unless it considers that the defendant may be under a disability, order—
+  - (i) that the defendant be tried by the Court instead of by a jury; or
+  - (ii) if any defendant who is a co-accused is to be tried by a jury, that the defendant be tried by a jury instead of the Court; and
+- (b) an order of the Court under paragraph (a) is to be treated subsequently as an election by the defendant to be tried by the Court or, as the case requires, a jury.
+
+(5B) Subsection (5A) is subject to subsection (7).
+
 (6) A defendant who has elected under this section to be tried by a jury may, by leave of the Court at any time before he is committed for trial or for sentence, withdraw his election, and thereupon the Court may, notwithstanding anything in section [153A](#DLM313162) or section [168](#DLM313513) of this Act, deal summarily with the case in all respects as if no such election had been made, and the foregoing provisions of this section shall no longer apply:
 
 Provided that where the Court is presided over by 2 or more Justices or one or more Community Magistrates and the defendant has pleaded guilty to an offence which the Court does not have jurisdiction to deal with summarily by reason of its constitution, the Court shall record the plea and shall adjourn the proceedings for the defendant to be sentenced or otherwise dealt with by a Court presided over by a District Court Judge.
@@ -2090,6 +2099,8 @@ Provided that, if it thinks fit, the Court may, if the defendant is not personal
 - Subsection (1A) was inserted, as from 1 November 1998, by section [10(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428852) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Subsection (2) was substituted by section 10 Summary Proceedings Amendment Act 1973 (1973 No 117), and the words “in the High Court” (as amended by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Subsection (2) was amended, as from 1 November 1998, by section [10(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428852) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the words “or section 66A(1)”.
+- Section 66(5A): inserted, on 26 June 2008, by [section 8](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 66(5B): inserted, on 26 June 2008, by [section 8](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (6) was amended by section [20(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442162) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words “section 153A or”.
 - Subsection (6) was amended, as from 20 May 1981, by section 8(2) Summary Proceedings Amendment Act 1980 (1980 No 84) by omitting the words “to the High Court” (as amended by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 - The proviso to subsection (6) was inserted, as from 16 October 1964, by section 5(1) Summary Proceedings Amendment Act 1964 (1964 No 22).
@@ -4210,6 +4221,8 @@ Provided that, if the District Court refuses to grant leave to appeal to the Hig
 
 (2) In the case of a conviction, the appeal may be against the conviction and the sentence passed on the conviction, or against the conviction only, or against the sentence only; and, in the case of an order for the payment of money, the appeal may be against the order and the amount of the sum ordered to be paid, or only against the amount of the sum ordered to be paid.
 
+(2A) A person sentenced under [section 28F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to a term of imprisonment or to a fine that does not exceed the maximum term of imprisonment or the maximum fine that may be imposed by a District Court under [section 7](#DLM311150) may appeal to the High Court against the sentence.
+
 (3) No appeal against conviction shall be brought until the person convicted has been sentenced or otherwise dealt with.
 
 (4) Every appeal under this section, or under any of sections [115A to 115DA](#DLM312678), is a general appeal.
@@ -4219,6 +4232,7 @@ Provided that, if the District Court refuses to grant leave to appeal to the Hig
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was substituted, as from 3 June 1998, by section [2(1)](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426862) Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 115(2A): inserted, on 26 June 2008, by [section 9](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379717) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (4) amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by inserting the words “or under section 115A of this Act”, and by section [12(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442153) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words “or section 115B”, and by section 2(2) Summary Proceedings Amendment Act 1985 (1985 No 191) by inserting the words “or section 115C”, and, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act 1987 (1987 No 172) by inserting the words “or section 115D”.
 - Subsection (4) was substituted, as from 3 June 1998, by section [2(2)](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426862) Summary Proceedings Amendment Act 1998 (1998 No 61).
 
@@ -4229,6 +4243,8 @@ Provided that, if the District Court refuses to grant leave to appeal to the Hig
 #### 115A Informant's right of appeal against sentence
 
 (1) Where on the determination by a District Court of any information the defendant is convicted and sentenced, the informant may appeal to the High Court against the sentence passed on the conviction, unless the sentence is one fixed by law.
+
+(1A) The informant may appeal to the High Court against a sentence imposed under [section 28F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 if the sentence appealed against is a term of imprisonment or a fine that does not exceed the maximum term of imprisonment or the maximum fine that may be imposed by a District Court under [section 7](#DLM311150) (which is a term of imprisonment not exceeding 5 years or a fine not exceeding $10,000, or both).
 
 (2) No appeal shall be brought under this section unless the consent of the Solicitor-General has first been obtained and is lodged with the notice of appeal:
 
@@ -4247,6 +4263,7 @@ Provided that any document evidencing the Solicitor-General's consent may be sig
 <details><summary>Amendment history</summary>
 
 - Section 115A was inserted by section 5(1) Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115A(1A): inserted, on 26 June 2008, by [section 10](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379718) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (2) proviso was inserted by section 13 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Subsection (2A) was inserted, as from 18 October 2002, by section [32](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157113) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Subsection (3) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
@@ -4308,6 +4325,18 @@ An informant may appeal to the High Court against an order for the payment of co
 <details><summary>Amendment history</summary>
 
 - Section 115DA was inserted, as from 3 June 1998, by section [3](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426863) Summary Proceedings Amendment Act 1998 (1998 No 61).
+
+</details>
+
+<a id="DLM1405449"></a>
+
+#### 115DB Rights of appeal subject to Crimes Act 1961
+
+[Sections 115 to 115DA](#DLM312674) are subject to [section 384A](../1961/43-crimes-act-1961.md#DLM1402138) of the Crimes Act 1961.
+
+<details><summary>Amendment history</summary>
+
+- Section 115DB: inserted, on 26 June 2008, by [section 11](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379719) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -5203,11 +5232,11 @@ Section [46](#DLM311662), with the necessary modifications, applies with respect
 (6) If the defendant pleads guilty, then, subject to section [66(6)](#DLM311786) of this Act,—
 
 - (a) Where—
-  - (i) The offence is an indictable offence referred to in section [6(2)](#DLM311147) of this Act; or
-  - (ii) The offence is an indictable offence described in any of the enactments referred to in Schedule [1](#DLM314307) to this Act; or
-  - (iii) The defendant elected under section [66](#DLM311786) of this Act to be tried by a jury; or
-  - (iv) The offence is an indictable offence referred to in Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Schedule 1A to the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); or
-  - (v) The offence is an indictable offence referred to in Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Schedule 1A to the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md),—
+  - (i) the defendant elected under [section 66](#DLM311786) to be tried by a jury; or
+  - (ii) the offence is an indictable offence under any enactment (other than an offence referred to in Part 2 of Schedule 1A of the District Courts Act 1947); or
+  - (iii) the offence is an offence to which [section 28A(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), (e), or (f) of the District Courts Act 1947 applies,—
+  - (iv) *\[Repealed\]*
+  - (v) *\[Repealed\]*
 
   the Court shall record the plea and adjourn the proceedings for the sentencing of the defendant in accordance with section [28F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and section [47](#DLM311682) of this Act and section [50](../2000/38-bail-act-2000.md#DLM68990) of the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) shall apply on every such adjournment; or
 
@@ -5228,6 +5257,11 @@ Section [46](#DLM311662), with the necessary modifications, applies with respect
 - The original subsection (6) was substituted by section 10 Summary Proceedings Amendment Act 1980 (1980 No 84). It was amended by section [150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) and section 6(1) Summary Proceedings Amendment Act 1991 (1991 No 62) by omitting the words “and section 39D of the Criminal Justice Act 1954” and by inserting the words “or where the offence is an indictable offence referred to in Part 1 of Schedule IA to the District Courts Act 1947”, respectively.
 - Subsection (6) was substituted, as from 2 September 1996, by section [3](../1996/146-summary-proceedings-amendment-act-no-2-1996.md#DLM407207) Summary Proceedings Amendment Act (No 2) 1996 (1996 No 146).
 - Subsection (6) was amended, as from 1 January 2001, by section [74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38), by inserting, after the expression “section 47 of this Act”, the expression “and section 50 of the Bail Act 2000”. *See* section [75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 153A(6)(a)(i): substituted, on 26 June 2008, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 153A(6)(a)(ii): substituted, on 26 June 2008, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 153A(6)(a)(iii): substituted, on 26 June 2008, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 153A(6)(a)(iv): repealed, on 26 June 2008, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 153A(6)(a)(v): repealed, on 26 June 2008, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 - Subsection (6A) was inserted by section 10 Summary Proceedings Amendment Act 1980 (1980 No 84), and amended by section [150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting the words “section 142 of the Criminal Justice Act 1985” for the words “section 47 of the Criminal Justice Act 1954”.
 - Subsection (6B) was inserted, as from 1 December 1991, by section 18 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
 - Subsection (6B) was substituted, as from 30 June 1998, by section [31(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427969) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
@@ -5535,7 +5569,7 @@ Dated this  \_\_\_\_  day of 19 \_\_\_\_ .
 
 (1) Subject to subsection [(2)](#DLM313533), the Court to which a defendant must be committed for trial under section [168](#DLM313513) or section [172](#DLM313572) is as follows:
 
-- (a) In respect of any offence that a District Court has jurisdiction to try by virtue of any of paragraphs [(a) to (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of section 28A(1) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), either—
+- (a) In respect of any offence that a District Court has jurisdiction to try by virtue of any of paragraphs (a), (b), and (d) to (f) of [section 28A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, either—
   - (i) The District Court exercising that jurisdiction nearest to the committing Court; or
   - (ii) Such other District Court exercising that jurisdiction as may be specified in regulations made under this Act as being a Court to which the defendant may be committed for trial (even if not nearest to the committing Court):
 - (b) In respect of any other offence, either—
@@ -5562,6 +5596,7 @@ the Court to which a defendant must be committed for trial under section [168](#
 - Section 168A was substituted, as from 11 June 1985, by section 2 Summary Proceedings Amendment Act (No 3) 1985 (1985 No 99).
 - Section 168A was substituted, and sections 168AA and 168AB were inserted, as from 1 October 1991, by section 8(1) Summary Proceedings Amendment Act 1991 (1991 No 62).
 - Subsections (1) and (2) were substituted, as from 3 June 1998, by section [4](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426864) Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 168A(1)(a): amended, on 26 June 2008, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 
 </details>
 
@@ -5569,7 +5604,7 @@ the Court to which a defendant must be committed for trial under section [168](#
 
 #### 168AA High Court Judge to determine Court of trial in certain cases
 
-(1) This section applies to every case in which a defendant is committed to the High Court for trial for any offence referred to in Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Schedule 1A to the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(1) This section applies to every case in which a defendant is committed to the High Court for trial for any offence referred to in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Schedule 1A to the District Courts Act 1947.
 
 (2) In each case to which this section applies, a Judge of the High Court shall determine on the papers whether it is more appropriate for the trial to be held in a District Court; and, if the Judge determines that the trial would be more appropriately held in a District Court, the Judge shall, by order, transfer the case to the District Court exercising jurisdiction under Part [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) nearest to the committing Court. No party to the proceedings shall be entitled to be heard by, or to make submissions to, the Judge under this subsection.
 
@@ -5587,6 +5622,7 @@ the Court to which a defendant must be committed for trial under section [168](#
 <details><summary>Amendment history</summary>
 
 - Section 168A was substituted, and sections 168AA and 168AB were inserted, as from 1 October 1991, by section 8(1) Summary Proceedings Amendment Act 1991 (1991 No 62).
+- Section 168AA(1): amended, on 26 June 2008, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 - Subsection (5) was inserted, as from 11 December 1997, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) Evidence (Witness Anonymity) Amendment Act 1997 (1997 No 103).
 - Subsection (5) was amended, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “section 112 of the Evidence Act 2006” for “section 13C of the Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
 
@@ -7198,6 +7234,8 @@ Except as expressly provided in the [Children, Young Persons, and Their Families
 - (e) Prescribing the procedure for the taking of the evidence of witnesses under sections [31](#DLM311612), [32](#DLM311616), and [174](#DLM313579) of this Act, including provisions for requiring the attendance of witnesses, the answering of questions, and the production of documents:
 - (ea) Prescribing the factors to be taken into account in deciding, for the purposes of Part [3](#DLM311863) of this Act, whether or not a defendant has or has had sufficient means to pay a sum adjudged to be paid by a conviction:
 - (eb) Providing for information about proceedings under this Act to be transferred between courts, where that information is relevant to proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077), including (without limitation) provision for such information to be transferred between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising original jurisdiction and courts exercising appellate jurisdiction:
+- (ec) amending [Schedule 1](#DLM314307) by adding offences to, or removing offences from, Part 1 or Part 2 of that schedule:
+- (ed) prescribing transitional arrangements for the trial and sentencing of persons charged with offences that are added to or removed from Part 1 or Part 2 of [Schedule 1](#DLM314307)
 - (f) Providing for any other matters in respect of which regulations are contemplated under this Act.
 
 (3) *\[Repealed\]*
@@ -7211,6 +7249,8 @@ Except as expressly provided in the [Children, Young Persons, and Their Families
 - Subsection (2)(ea) was inserted, as from 23 November 1973, by section 25 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Subsection (2)(eb) was inserted, as from 1 July 1996, by section 5 Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/147-summary-proceedings-amendment-act-commencement-order-no-2-1996.md#DLM212166) [Summary Proceedings Amendment Act Commencement Order (No 2) 1996](../../../secondary-legislation/pco-drafted/1996/147-summary-proceedings-amendment-act-commencement-order-no-2-1996.md#DLM212161) (SR 1996/147).
 - Subsection (2)(eb) was amended, as from 1 January 1998, by section [44](../1997/92-harassment-act-1997.md#DLM417798) Harassment Act 1997 (1997 No 92) by inserting the words “or the Harassment Act 1997”.
+- Section 212(2)(ec): inserted, on 26 June 2008, by [section 13](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380026) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 212(2)(ed): inserted, on 26 June 2008, by [section 13](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380026) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (3) was repealed, as from 19 December 1989, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
@@ -7249,6 +7289,7 @@ Section [6](#DLM311147)
 | 86 | Unlawful assembly |
 | 87 | Riot |
 | 91 | Forcible entry and detainer |
+| 98A | Participation in organised criminal group |
 | *Part 6—Crimes Affecting the Administration of Law and Justice* |  |
 | 107 | Contravention of statute |
 | 110, 111 | Making false oath or statement or declaration |
@@ -7261,17 +7302,16 @@ Section [6](#DLM311147)
 | *Part 7—Crimes Against Religion, Morality, and Public Welfare* |  |
 | 124 | Distribution or exhibition of indecent matter |
 | 125, 126 | Indecent acts |
+| 129A(2) | Inducing indecent act by threat |
 | 130(2) | Incest |
 | 131(1) | Sexual connection with dependent family member |
 | 131(2) | Attempted sexual connection with dependent family member |
 | 131(3) | Indecent act with dependent family member |
 | 131B(1) | Meeting young person under 16 following sexual grooming, etc |
-| 132(2) | Attempted sexual connection with child under 12 |
-| 132(3) | Indecent act on child under 12 |
 | 134(1) | Sexual connection with young person under 16 |
 | 134(2) | Attempted sexual connection with young person under 16 |
 | 134(3) | Indecent act on young person under 16 |
-| 135(1) | Indecent assault |
+| 135 | Indecent assault |
 | 138(1) | Exploitative sexual connection with person with significant impairment |
 | 138(2) | Attempted exploitative sexual connection with person with significant impairment |
 | 138(4) | Exploitative indecent act with person with significant impairment |
@@ -7312,27 +7352,33 @@ Section [6](#DLM311147)
 | 216B | Prohibition on use of listening devices |
 | 216C | Prohibition on disclosure of private communications unlawfully intercepted |
 | 216D | Prohibition on dealing with listening device |
+| 216F | Unlawful disclosure |
 | 216H | Prohibition on making intimate visual recording |
 | 216I | Prohibition on possessing intimate visual recording in certain circumstances |
 | 216J | Prohibition on publishing, importing, exporting, or selling intimate visual recording |
 | *Part 10—Crimes against rights of property* |  |
-| 219 | Theft or stealing |
+| 219, 223(a) to (c) | Theft or stealing |
+| 220, 223(a) to (c) | Theft by person in special relationship |
+| 221, 223(a) to (c) | Theft of animals |
 | 226 | Conversion of vehicle or other conveyance |
 | 227 | Being in possession of instrument for conversion |
 | 228 | Dishonestly taking or using document |
 | 229 | Criminal breach of trust |
 | 230 | Taking, obtaining, or copying trade secrets |
 | 231 | Burglary |
+| 232(2) | Aggravated burglary |
 | 233 | Being disguised or in possession of instrument for burglary |
 | 234 | Robbery |
 | 236(2) | Assault with intent to rob |
-| 239 | Demanding with intent to steal, etc |
-| 240 | Obtaining by deception |
+| 239(2) | Demanding with intent to steal, etc |
+| 240, 241(a) and (b) | Obtaining by deception |
 | 242 | False statement by promoter, etc |
 | 243 | Money laundering |
-| 246 | Receiving |
+| 246, 247(a) and (b) | Receiving |
 | 249 | Accessing computer system for dishonest purpose |
 | 250 | Damaging or interfering with computer system |
+| 251 | Making, selling, or distributing, or possessing software for committing crime |
+| 252 | Accessing computer system without authorisation |
 | 256 | Forgery |
 | 257 | Using forged documents |
 | 258 | Altering, concealing, destroying, or reproducing document with intent to deceive |
@@ -7346,8 +7392,7 @@ Section [6](#DLM311147)
 | 266 | Offences involving coinage |
 | 267(2) and (3) | Arson |
 | 268 | Attempted arson |
-| 269 | Intentional damage |
-| 270 | Endangering transport |
+| 269(2) and (3) | Intentional damage |
 | 271 | Waste or diversion of electricity, gas, or water |
 | 272 | Providing explosive to commit crime |
 | *Part 11—Threatening, Conspiring, and Attempting to Commit Offences* |  |
@@ -7358,7 +7403,25 @@ Section [6](#DLM311147)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 section 98A: item inserted, on 26 June 2008, by [section 14(1)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 129A(2): item inserted, on 26 June 2008, by [section 14(2)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 132(2): item omitted, on 26 June 2008, by [section 14(2)(b)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 132(3): item omitted, on 26 June 2008, by [section 14(2)(b)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 135: item amended, on 26 June 2008, by [section 14(2)(c)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 216F: item inserted, on 26 June 2008, by [section 14(3)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 219: item omitted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 219, 223(a) to (c): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 220, 223(a) to (c): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 221, 223(a) to (c): item inserted, on 26 June 2008, by [section 14(4)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 232(2): item inserted, on 26 June 2008, by [section 14(4)(b)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 1 section 236(2): item substituted, on 27 March 2008, by [section 4(1)](../2008/18-summary-proceedings-amendment-act-2008.md#DLM1208907) of the Summary Proceedings Amendment Act 2008 (2008 No 18).
+- Schedule 1 Part 1 section 239(2): item amended, on 26 June 2008, by [section 14(4)(d)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 240, 241(a) and (b): item amended, on 26 June 2008, by [section 14(4)(e)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 246, 247(a) and (b): item amended, on 26 June 2008, by [section 14(4)(f)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 251: item inserted, on 26 June 2008, by [section 14(4)(g)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 252: item inserted, on 26 June 2008, by [section 14(4)(g)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 269(2) and (3): item amended, on 26 June 2008, by [section 14(4)(h)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 1 section 270: item omitted, on 26 June 2008, by [section 14(4)(i)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Part 1 was amended, as from 1 October 2003, by section [34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
 - Part 1 was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting in the item relating to section 119 of the Crimes Act 1961 the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Part 1 was amended, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41) by substituting the items relating to sections 130 to 142 of the Crimes Act 1961.
@@ -7389,6 +7452,7 @@ Section [6](#DLM311147)
 |  | 54 | Use or attempted use of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive to resist or prevent an arrest or commit offence |
 |  | 55 | Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent. |
 | The [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) | 38 | Misappropriation, or falsifying accounts |
+| The Aviation Crimes Act 1972 | [11](../1972/137-aviation-crimes-act-1972.md#DLM409201) | Taking firearms, explosives, etc, on to aircraft |
 | The Bankruptcy Act 1908 |  |  |
 | [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) | 154(f), (g), (h), (i), (j), (k), (l), (m) | Offences relating to dealings with goods in contravention of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) and failure to comply with specified provisions of that Act |
 | The Births and Deaths Registration Act 1951 | 48 | Making false statement |
@@ -7404,6 +7468,8 @@ Section [6](#DLM311147)
 | The [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) | 30 | Offence to issue licence or solemnise civil union contrary to Act |
 |  | 31 | Offence to purport to solemnise civil union |
 |  | 32 | Offences in connection with false statements relating to civil union |
+| The Citizens Initiated Referenda Act 1993 | [43(4)(a)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680) | Making false returns |
+|  | [43(4)(b)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680) | Illegal practice regarding returns |
 | The Commerce Act 1975 | 81F | Offences in relation to monopolies, mergers, and takeovers |
 |  | 81H(4) | Contravention of order restraining proposed transaction or sale of assets |
 | The Companies Act 1955 | 188A | Certain persons prohibited from managing companies |
@@ -7430,7 +7496,18 @@ Section [6](#DLM311147)
 | The [Compulsory Retirement Savings Scheme Referendum Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) | 54 | Voting papers |
 | Copyright Act 1964 |  |  |
 | [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) | 131 | Offences relating to making or dealing with infringing objects |
+| Corporations (Investigation and Management) Act 1989 | [9](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144907) | Information offences |
+|  | [17](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144917) | Hindering inspection |
+|  | [20(1)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144921) | Hindering investigation |
+|  | [20(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144921) | Information offences |
+|  | [23](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144925) | Information offences |
+|  | [35(1)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144938) | Contravening Registrar |
+|  | [35(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144938) | Obstruction |
+|  | [36](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144939) | Unauthorised disclosure |
+|  | [43](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144953) | Unauthorised removal of assets |
+|  | [68](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145326) | Destroying, altering, or concealing records |
 | The Cornish Companies Management Act 1974 |  |  |
+| The Coroners Act 1988 | [43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) | False statement |
 | [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) | [103(2)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) | Dealing with land without leave of the High Court |
 | [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) | 77(2) | Offences in respect of DNA profile databank |
 | [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | 182 | Unauthorised access to or improper use of Customs computerised entry processing system |
@@ -7485,11 +7562,13 @@ Section [6](#DLM311147)
 |  | 142(1)(eb) | Assisting person to enter New Zealand unlawfully |
 |  | 142(1)(ec) | Assisting completion of arrival card in false or misleading manner |
 |  | 142(2) | Modifying form after completion and signing |
+| The Industrial and Provident Societies Act 1908 | [15(c)(iii)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144633) | False declaration |
 | Immigration Advisers Licensing Act 2007 | [63(1)(a)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407372) | Provision of immigration advice unless licensed or exempt |
 | [64(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407373) | Holding out as immigration adviser unless licensed or exempt |  |
 | [65(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407374) | Holding out as licensed immigration adviser |  |
 | [67(1)(a)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407376) | Asking for or receiving fee or reward for immigration advice when neither licensed nor exempt |  |
 | [68(1)(a)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407377) | Employing or contracting unlicensed or non-exempt person as immigration adviser. |  |
+| Insolvency Act 1967 | [128A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) | Offence by undischarged bankrupt |
 | Insolvency Act 2006 | [419 to 428](../2006/55-insolvency-act-2006.md#DLM387797), [430](../2006/55-insolvency-act-2006.md#DLM387824) | Offences by bankrupt |
 | The [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) | 28 | Unauthorised making or disclosure of records. |
 | The [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) | 20 | Unauthorised making or disclosure of records |
@@ -7497,6 +7576,7 @@ Section [6](#DLM311147)
 | The [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) | 82 | Wilful damage to works |
 | The [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | 225 | Fraudulently procuring certificate of title, etc |
 |  | 226 | Forging seal of Registrar, etc |
+|  | [228A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | Fraudulent removal of records |
 | The [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | 32(4) | Driving while disqualified or contrary to limited licence or while licence suspended or revoked |
 |  | 36(1) | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed |
 |  | 36A(1) (a) and (2) | Operating a motor vehicle in a race or unnecessary exhibition of speed or acceleration in contravention of section [22A(1)](../1998/110-land-transport-act-1998.md#DLM434542), and by that act or omission causing an injury to or the death of another person |
@@ -7509,6 +7589,7 @@ Section [6](#DLM311147)
 |  | 62(1) | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section [61](../1998/110-land-transport-act-1998.md#DLM434807)) |
 | The Licensing Act 1908 |  |  |
 | The Local Elections and Polls Act 1976 |  |  |
+| The Life Insurance Act 1908 | [29](../1908/105-life-insurance-act-1908.md#DLM169793) | Falsifying statements, etc |
 | The [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) | 123 and 124 | Offences in respect of official documents and voting offences |
 | The [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) |  |  |
 | The [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) | 232(2) | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
@@ -7549,10 +7630,12 @@ Section [6](#DLM311147)
 | The [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) | 58 | Contravention of restraining orders |
 |  | 84 | Dealings with forfeited property. |
 | The [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) | 23 | Offence to breach prohibitions on use in prostitution of persons under 18 years |
+| The Protection of Personal and Property Rights Act 1988 | [45(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) | False statement |
 | The [Public Service Investment Society Management Act (No 2) 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) | 22 | Destroying or altering records |
 | The [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) | 59 | Rendering false account |
 | The [Referenda (Postal Voting) Act 2000](../2000/48-referenda-postal-voting-act-2000.md#DLM73880) | 68(2) | Voting papers |
-| The [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |  |  |
+| The Reserve Bank of New Zealand Act 1989 | [29](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200017) | Making or issuing of other bank notes or coins |
+|  | [176](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202416) | Offence against Act |
 | [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) | 106 | Giving false evidence |
 | The Sales Tax Act 1974 |  |  |
 | [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) | 60C | offence of contravening management banning order |
@@ -7567,6 +7650,14 @@ Section [6](#DLM311147)
 |  | [43M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | offence of contravening investment adviser or broker banning order |
 |  | [43N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | persons automatically banned from investment adviser or broker activities |
 |  | [43T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | offence of contravening order to preserve assets |
+| The Secret Commissions Act 1910 | [3](../1910/40-secret-commissions-act-1910.md#DLM177655) | Gifts to agent without consent of principal an offence |
+|  | [4](../1910/40-secret-commissions-act-1910.md#DLM177657) | Acceptance of such gifts by agent an offence |
+|  | [5](../1910/40-secret-commissions-act-1910.md#DLM177658) | Duty of agent to disclose pecuniary interest in contract |
+|  | [6](../1910/40-secret-commissions-act-1910.md#DLM177660) | Giving false receipt, invoice, etc, to agent an offence |
+|  | [7](../1910/40-secret-commissions-act-1910.md#DLM177661) | Delivery of false receipt, etc, to principal an offence |
+|  | [8](../1910/40-secret-commissions-act-1910.md#DLM177662) | Receiving secret reward for procuring contracts an offence |
+|  | [9](../1910/40-secret-commissions-act-1910.md#DLM177663) | Aiding and abetting offences |
+|  | [10](../1910/40-secret-commissions-act-1910.md#DLM177664) | Offences by person acting on behalf of agents |
 | The [Serious Fraud Office Act 1990](../1990/51-serious-fraud-office-act-1990.md#DLM210989) | 45 | Offences as to obstructing investigation, etc |
 |  | 46 | Offence to destroy, alter, or conceal records, etc |
 | The Shipping and Seamen Act 1952 |  |  |
@@ -7587,6 +7678,7 @@ Section [6](#DLM311147)
 |  | 45(1) | Unlawful possession of specimen of endangered or threatened species |
 | The Trade Marks Act 1953 |  |  |
 | [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) | 120 to 124 | Offences relating to counterfeiting or falsely using registered trade marks |
+| The Trade Unions Act 1908 | [29](../1908/196-trade-unions-act-1908.md#DLM175755) | Circulating false copies of rules, etc |
 | The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) |  |  |
 | The [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) | 20 | Destroying or altering records |
 | The Veterinary Surgeons Act 1956 | 22 | Offences as to registration |
@@ -7604,6 +7696,7 @@ Section [6](#DLM311147)
 - The reference to the Area Health Boards Act 1983 (1983 No 134) was inserted by section 5(2) Area Health Boards Amendment Act 1986 (1986 No 16). This reference was impliedly repealed by section [23(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295157) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - The reference to the Arms Act 1958 was substituted for the previous reference (as inserted by section 10 Arms Amendment Act 1974) by section 18(1) Arms Amendment Act 1976, and substituted by a reference to the Arms Act 1983 (1983 No 44) by section [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of that Act.
 - The reference to the Arms Act 1983 was amended, as from 1 August 1987, by section 7 Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172) by inserting references to sections 45(1) and 46(1) Arms Act 1983.
+- Schedule 1 Part 2 Aviation Crimes Act 1972: inserted, on 26 June 2008, by [section 14(5)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to the Bankruptcy Act 1908 was inserted by section 3(2)(a) Summary Proceedings Amendment Act 1961 (1961 No 44). This reference was repealed by section [170(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) Insolvency Act 1967 (1967 No 54).
 - The reference to the Biosecurity Act 1993 was inserted, as from 26 November 1997, by section [127(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417042) Biosecurity Amendment Act 1997 (1997 No 89).
 - The reference to the Building Societies Act 1965 (1965 No 22) was inserted by section [134](../1965/22-building-societies-act-1965.md#DLM372502) of that Act, and amended section [41(3)](../1987/175-building-societies-amendment-act-1987.md#DLM124106) Building Societies Amendment Act 1987 (1987 No 175) by omitting as much as relates to sections 30, 64 and 70.
@@ -7612,6 +7705,7 @@ Section [6](#DLM311147)
 - The reference to the Casino Control Act 1990 (1990 No 62) was repealed, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
 - The reference to the Chateau Companies Act 1977 (1977 No 4) was inserted by section [19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md) of that Act.
 - The reference to the Chattels Transfer Act 1924 was omitted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act as to the transitional provisions.
+- Schedule 1 Part 2 Citizens Initiated Referenda Act 1993: inserted, on 26 June 2008, by [section 14(5)(b)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The item relating to the Citizenship Act 1977 was inserted, as from 21 April 2005, by section [16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) Citizenship Amendment Act 2005 (2005 No 43).
 - The item relating to the Civil Union Act 2004 was inserted, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102).
 - The reference to the Commerce Act 1975 was substituted for the previous reference (as inserted by section 133(1) of that Act) by section 23(2) Commerce Amendment Act 1976.
@@ -7623,6 +7717,10 @@ Section [6](#DLM311147)
 - The reference to the Copyright Act 1962 was inserted by section 68(3) of that Act. It was omitted, as from 1 January 1995, by section [236(2)](../1994/143-copyright-act-1994.md#DLM347117) Copyright Act 1994 (1994 No 143).
 - The reference to the Copyright Act 1994 was inserted, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49). *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
 - The reference to the Cornish Companies Management Act 1974 (1974 No 27) was inserted by section 22(3) of that Act. This reference was impliedly repealed by section [2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/25-cornish-companies-management-act-repeal-act-1994.md) Cornish Companies Management Repeal Act 1994 (1994 No 25).
+- Schedule 1 Part 2 Coroners Act 1988: inserted, on 26 June 2008, by [section 14(5)(c)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 2 Corporations (Investigation and Management) Act 1989: inserted, on 22 March 1989, pursuant to [section 73](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145341) of the Corporations (Investigation and Management) Act 1989 (1989 No 11).
+- Schedule 1 Part 2 Corporations (Investigation and Management) Act 1989: item repealed, on 26 June 2008, by [section 14(5)(c)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Schedule 1 Part 2 Corporations (Investigation and Management) Act 1989: items inserted, on 26 June 2008, by [section 14(5)(c)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to the Credit Contracts and Consumer Finance Act 2003 was inserted by section [103(4)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* section [2(2)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211517) of that Act as to this amendment coming into force: (a) for the purpose of applying to buy-back transactions, as from 14 October 2003; and (b) for all other purposes, as from 1 April 2005.
 - The reference to the Criminal Investigations (Blood Samples) Act 1995 was inserted, as from 12 August 1996, by section [82](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369871) Criminal Investigations (Blood Samples) Act 1995 (1995 No 55). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/189-criminal-investigations-blood-samples-act-commencement-order-1996.md#DLM216647) [Criminal Investigations (Blood Samples) Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/189-criminal-investigations-blood-samples-act-commencement-order-1996.md#DLM216642) (SR 1996/189).
 - The reference to the Criminal Investigations (Blood Samples) Act 1995 was amended, as from 15 April 2004, by section [53](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222180) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word “Bodily” for the word “Blood”. *See* clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
@@ -7652,14 +7750,17 @@ Section [6](#DLM311147)
 - The reference to the Hospitals Act 1957 was inserted by section 4(3) Hospitals Amendment Act 1980 (1980 No 25). This reference was repealed by section 32 Hospitals Amendment Act 1993 (1993 No 26).
 - The reference to the Human Assisted Reproductive Technology Act 2004 (2004 No 92) was inserted, as from 22 November 2004, by section [87](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319830) Human Assisted Reproductive Technology Act 2004 (2004 No 92)
 - The reference to the Immigration Act 1987 (1987 No 74) was inserted by section [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/22-immigration-amendment-act-2002.md) of the Immigration Amendment Act 2002 (2002 No. 22).
+- Schedule 1 Part 2 Industrial and Provident Societies Act 1908: inserted, on 26 June 2008, by [section 14(5)(e)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Schedule 1 Part 2 Immigration Advisers Licensing Act 2007: inserted, on 4 May 2008, by [section 97](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407617) of the Immigration Advisers Licensing Act 2007 (2007 No 15).
 - Schedule 1 Part 2 Insolvency Act 1967: repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Schedule 1 Part 2 Insolvency Act 2006: inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - The reference to the Intelligence and Security Committee Act 1996 was inserted, as from 2 July 1996, by section [20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) of that Act.
 - The reference to the Land Agents Act 1953 was impliedly repealed by section [84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) Real Estate Agents Act 1976 (1976 No 9).
+- Schedule 1 Part 2 Land Transfer Act 1952: item inserted, on 26 June 2008, by [section 14(5)(g)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to the Land Transport Act 1998 was inserted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - The reference to the Land Transport Act 1998 was amended, as from 2 May 2003, by section [11](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by inserting references to s 36A(1)(a) and (2) and s 36A(1)(c) and (2).
 - The reference to the Licensing Act 1908 was repealed by section 301(1) Sale of Liquor Act 1962.
+- Schedule 1 Part 2 Life Insurance Act 1908: inserted, on 26 June 2008, by [section 14(5)(h)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to section 56(2) and (4) Local Elections and Polls Act 1966 was substituted for a reference to section 53(1) and (2) of the repealed Local Elections and Polls Act 1953.
 - The reference to sections 56(2) and (4) Local Elections and Polls Act 1976 was substituted, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35) for a reference to sections 123 and 124 Local Electoral Act 2001. *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
 - The reference to the Local Government Act 1974 was inserted by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
@@ -7690,16 +7791,19 @@ Section [6](#DLM311147)
 - A reference to the Post Office Act 1959 was inserted, as from 1 January 1960, by section 237(2) of that Act. This reference was repealed, as from 1 April 1998, by section [62(1)](../1998/2-postal-services-act-1998.md#DLM423785) Postal Services Act 1998 (1998 No 2). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245759) [Postal Services Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245754) (SR 1998/49).
 - The reference to the Proceeds of Crime Act 1991 (1991 No 120) was inserted by section [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of that Act.
 - The reference to the Prostitution Reform Act 2003 was inserted, as from 28 August 2003, by section [50(1)](../2003/28-prostitution-reform-act-2003.md#DLM198311) Prostitution Reform Act 2003 (2003 No 28). *See* section [51](../2003/28-prostitution-reform-act-2003.md#DLM198312) of that Act as to the transitional provisions for past offences.
+- Schedule 1 Part 2 Protection of Personal and Property Rights Act 1988: inserted, on 26 June 2008, by [section 14(5)(i)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9) was substituted for the previous reference (as inserted by section 16(3) of the Public Service Investment Society Management Act 1979) by section [22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) of the first-mentioned Act.
 - The reference to section 59 Real Estate Agents Act 1976 (1976 No 9) was substituted for a reference to section 22 of the repealed Land Agents Act 1953.
 - The reference to the Referenda (Postal Voting) Act 2000 was inserted, as from 15 November 2000, by section [81](../2000/48-referenda-postal-voting-act-2000.md#DLM74677) of that Act.
 - The reference to the Reserve Bank of New Zealand Act 1964 was substituted for the former reference (as inserted by section 52(3) of that Act) by section 4(2) of the Reserve Bank of New Zealand Amendment Act 1968.
 - The reference to the Reserve Bank of New Zealand Act 1989 was inserted, as from 24 March 1995, by section 14 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Schedule 1 Part 2 Reserve Bank of New Zealand Act 1989: inserted, on 26 June 2008, by [section 14(5)(j)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to the Reserve Bank of New Zealand Act 1989 was repealed, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - The reference to the Residential Tenancies Act 1986 (1986 No 120 was inserted by section [144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of that Act.
 - The reference to section 68 of the Sales Tax Act 1974 has been substituted for section 46 of the Sales Tax Act 1932-33.
 - The reference to the Securities Act 1978 was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
-- Schedule 1 Part 2 **Securities Markets Act 1988**: inserted, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Schedule 1 Part 2 Securities Markets Act 1988: inserted, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Schedule 1 Part 2 Secret Commissions Act 1910: inserted, on 26 June 2008, by [section 14(5)(j)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to the Serious Fraud Office Act 1990 (1990 No 51) was inserted by section [54](../1990/51-serious-fraud-office-act-1990.md#DLM211498) of that Act.
 - The reference to section 195 Shipping and Seamen Act 1952 (1952 No 49), was inserted by section 4(4) Shipping and Seamen Amendment Act 1965, substituted by section 29(2) Shipping and Seamen Amendment Act 1987 (1987 No 184), and parts omitted by (as from 29 October 1992) section [88(3)](../1992/89-ship-registration-act-1992.md#DLM276674) Ship Registration Act 1992 (1992 No 89).
 - The reference to the Stock Act 1908 was inserted by section 4(2) Stock Amendment Act 1959. The reference to the 1908 Act and a reference to the Stock Amendment Act 1956 were omitted by section 108(2)(a) Animals Act 1967 (1967 No 50).
@@ -7709,6 +7813,7 @@ Section [6](#DLM311147)
 - The reference to the Trade in Endangered Species Act 1989 (1989 No 18) was inserted by section 13 Trade in Endangered Species Amendment Act 1991 (1991 No 100).
 - The reference to the Trade Marks Act 1953 was omitted, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49). *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
 - The reference to the Trade Marks Act 2002 was inserted, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49). *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+- Schedule 1 Part 2 Trade Unions Act 1908: inserted, on 26 June 2008, by [section 14(5)(j)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - A reference to the Transport Act 1962 (1962 No 135) was substituted for the former reference (as substituted by section [201(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962) by section 6(2) Transport Amendment Act 1970 (1970 No 136), and the words “breath-alcohol or” were inserted, as from 1 December 1978, in the item relating to section 55(2) by section 8(7) Transport Amendment Act (No 3) 1978 (1978 No 46), and the reference to section 56(1A) was inserted by section 6(5) Transport Amendment Act 1974 (1974 No 61).
 - A reference to the Transport Act 1962 was repealed, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - The reference to the Trustee Companies Management Act 1975 (1975 No 25) was inserted by section [20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) of that Act.
@@ -8101,17 +8206,60 @@ Section [214(1)](#DLM314306)
 
 </details>
 
+**Summary Proceedings Amendment Act (No 2) 2008**
+
+2008-06-25
+
+see section 2
+
+<a id="DLM1408034"></a>
+
+#### 1 Title
+
+This Act is the Summary Proceedings Amendment Act (No 2) 2008.
+
+<a id="DLM1408035"></a>
+
+#### 2 Commencement
+
+(1) This Act (other than this section and [sections 3](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379712), [8 to 11](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716), [13](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380026), and [14](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027)) comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+(2) This section and [sections 3](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379712), [8 to 11](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716), [13](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380026), and [14](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) come into force on the day after the date on which this Act receives the Royal assent.
+
+<a id="DLM1408044"></a>
+
+#### 20 Transitional provision
+
+(1) If, before the commencement of [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of this Act, an information has been laid indictably or a defendant has elected trial by jury under [section 66](#DLM311786), the preliminary hearing must proceed as if this Act had not been passed.
+
+(2) Despite subsection (1), proceedings against a defendant who has elected trial by jury under [section 66](#DLM311786) or in respect of whom an information has been laid indictably, must be conducted in accordance with the principal Act as amended by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of this Act if,—
+
+- (a) before the preliminary hearing has begun, the defendant named in the information absconds and he or she is not located until more than 1 month after the commencement of this Act; or
+- (b) after the commencement of [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of this Act,—
+  - (i) the information or one of the informations is withdrawn and another information is substituted; or
+  - (ii) an additional information, arising from the same transaction, or set of circumstances, or incident, or series of incidents, is laid; or
+  - (iii) an information is laid against another person, charging him or her with an offence arising from the same transaction, or set of circumstances, or incident, or series of incidents, specified in the first information, and the prosecutor wishes the charges against both defendants to be heard together.
+
+(3) No hearing or other proceeding is invalid only because—
+
+- (a) it was conducted in accordance with subsection (1) when it ought to have been conducted in accordance with subsection (2); or
+- (b) it was conducted in accordance with subsection (2) when it ought to have been conducted in accordance with subsection (1).
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 4 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Summary Proceedings Amendment Act (No 2) 2008](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379706) (2008 No 41)
+
+District Courts Amendment Act (No 2) 2008 (2008 No 39): [section 4(3)-(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md)
 
 [Summary Proceedings Amendment Act 2008](../2008/18-summary-proceedings-amendment-act-2008.md#DLM1208900) (2008 No 18)
 
