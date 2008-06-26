@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2008-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 January 2008
+**Version as at:** 26 June 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -252,7 +252,6 @@ rr [3](#DLM280128), [4](#DLM280135)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 *Land Transport Act 1998*: inserted, on 1 October 2007, by [regulation 7(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - The Provisions, brief descriptions, penalties and infringement fees relating to Passenger Service Vehicles 1999 (31001) were inserted, as from 1 September 1999, by clause 2 Land Transport (Offences and Penalties) Amendment Regulations 1999 (SR 1999/241).
 - The Provisions, brief descriptions, penalties and infringement fees relating to Glazing 1999 (32012/1) were substituted for the references to Glazing 1996 (32012), as from 25 October 1999, by clause 2 Land Transport (Offences and Penalties) Amendment Regulations (No 2) 1999.
 - Schedule 1 was substituted as from 25 January 2001, by regulation [4](../2000/285-land-transport-offences-and-penalties-amendment-regulations-2000.md#DLM18267) Land Transport (Offences and Penalties) Amendment Regulations 2000 (SR 2000/283).
@@ -273,14 +272,20 @@ rr [3](#DLM280128), [4](#DLM280135)
 - The Provision relating to Dangerous Goods 2005 (45001/1) was amended, as from 27 June 2005, by regulation [4(1)(j)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by omitting the word “service” from the item relating to section 10.5(b)(ii) in the second column.
 - The Provision relating to Dangerous Goods 2005 (45001/1) was amended, as from 27 June 2005, by regulation [4(1)(k)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by substituting the item relating to section 10.5(b)(iii).
 - The Provision relating to Dangerous Goods 2005 (45001/1) was amended, as from 27 June 2005, by regulation [4(1)(l)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by omitting the word “service” from the item relating to section 10.5(b)(iv) in the second column.
-- The Provision relating to Land Transport (Road User) Rule 2004 (61001) was amended, as from 27 June 2005, by regulation [4(2)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by substituting, from the fifth column of the item relating to section 6.4(4), the expression “60” for the expression “150”.
+- Schedule 1 *Frontal Impact 2001 (32006/1)*: amended, on 26 June 2008, by [regulation 4(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 1 *Land Transport Act 1998*: inserted, on 1 October 2007, by [regulation 7(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 4(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 4(3)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 4(4)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 1 October 2007, by [regulation 7(2)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 1 October 2007, by [regulation 7(3)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- The Provision relating to Land Transport (Road User) Rule 2004 (61001) was amended, as from 27 June 2005, by regulation [4(2)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by substituting, from the fifth column of the item relating to section 6.4(4), the expression “60” for the expression “150”.
 - The provision relating to clause 7.4(1) of Land Transport (Road User) Rule 2004 (61001) was amended, as from 16 January 2006, by section [95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “250” for the expression “150”.
 - Schedule 1 *Operator Licensing 2007 (81001)*: inserted, on 1 October 2007, by [regulation 7(4)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - The provision relating to Vehicle Exhaust Emissions 2006 (33001/1) was inserted, as from 2 November 2006, by regulation [4](../2006/308-land-transport-offences-and-penalties-amendment-regulations-2006.md#DLM412135) Land Transport (Offences and Penalties) Amendment Regulations 2006 (SR 2006/308).
 - The provision relating to Heavy-vehicle Brakes 2006 (32015) was inserted, as from 1 March 2007, by regulation [4(1)](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425807) Land Transport (Offences and Penalties) Amendment Regulations 2007 (SR 2007/6) above the heading “*Interior Impact 2001 (32002/1):*”.
 - The provision relating to Traffic Control Devices 2004 (54002) was amended, as from 1 March 2007, by regulation [4(2)](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425807) Land Transport (Offences and Penalties) Amendment Regulations 2007 (SR 2007/6) by inserting the item relating to “13.6A” after the item “13.4” under the heading “*Traffic Control Devices 2004 (54002):*”.
+- Schedule 1 *Vehicle Standards Compliance 2002 (35001/1)*: amended, on 26 June 2008, by [regulation 4(5)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1 *Vehicle Standards Compliance 2002 (35001/1)*: amended, on 1 October 2007, by [regulation 7(5)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1 *Work Time and Logbooks 2007 (62001)*: added, on 1 October 2007, by [regulation 7(5)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 
@@ -356,6 +361,7 @@ rr [3](#DLM280128), [4](#DLM280135)
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
+| 4.7 | Responsibilities in relation to declarations | 2,000 | 2,000 | – | – |
 | *Glazing. Windscreen Wipe and Wash, and Mirrors 1999 (32012/1):* |  |  |  |  |  |
 | 7.1 | Responsibilities of operators | 500 | 500 | 150 | 150 |
 | 7.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
@@ -495,6 +501,7 @@ rr [3](#DLM280128), [4](#DLM280135)
 | 6.3(1) | Park, etc, vehicle on bend, etc | 1,000 | 1,000 | 40 | 40 |
 | 6.3(2) | Unauthorised parking, etc, on or within 6 m of intersection | 1,000 | 1,000 | 60 | 60 |
 | 6.4(1) | Park contrary to traffic sign, etc | - | 1,000 | as per scale set out in Schedule [1B](#DLM280197) | as per scale set out in Schedule [1B](#DLM280197) |
+| 6.4(1A) | Park, etc, in parking area reserved for disabled persons | 1,000 | 1,000 | 150 | 150 |
 | 6.4(4) | Park, etc, on broken yellow lines | 1,000 | 1,000 | 60 | 60 |
 | 6.5(1) | Park, etc, vehicle on pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
 | 6.5(2)(a) | Park, etc, vehicle within 6 m of driver's approach to pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
@@ -525,8 +532,8 @@ rr [3](#DLM280128), [4](#DLM280135)
 | 7.3(3) | Operate vehicle with insecure load | 1,000 | - | 600 | - |
 | 7.3(4) | Operate vehicle with load dragging on roadway | 1,000 | - | 600 | - |
 | 7.3(5) | Tow caravan with occupant | 1,000 | - | 150 | - |
-| 7.4(1) | Operate vehicle that creates excessive noise | 1,000 | - | 250 | - |
-| 7.4(2) | Create excessive noise within or on vehicle | 1,000 | - | 250 | - |
+| 7.4(1) | Operate vehicle that creates excessive noise | 1,000 | - | 50 | - |
+| 7.4(2) | Create excessive noise within or on vehicle | 1,000 | - | 50 | - |
 | 7.4(5)(a) | Unreasonable use of warning device | 1,000 | - | 150 | - |
 | 7.4(5)(b) | Make unreasonably loud noise from warning device | 1,000 | - | 150 | - |
 | 7.4(6) | Operate siren on emergency vehicle not readily identifiable as such | 1,000 | - | 150 | - |
@@ -536,8 +543,8 @@ rr [3](#DLM280128), [4](#DLM280135)
 | 7.8 | Driver fails to ensure passenger aged 8-14 wears seat belt | 1,000 | - | 150 | - |
 | 7.9 | Driver permits unrestrained passenger under 15 in front seat | 1,000 | - | 150 | - |
 | 7.10 | Fail to wear seat belt | 1,000 | - | 150 | - |
-| 7.12(1) | Drive or ride all terrain vehicle, motorcycle, or moped without securely fastened approved helmet | 1,000 | - | 150 | - |
-| 7.12(7) | Drive or ride all terrain vehicle, motorcycle, or moped with damaged, etc, safety helmet | 1,000 | - | 150 | - |
+| 7.12(1) | Drive or ride all terrain vehicle, motorcycle, or moped without securely fastened approved helmet | 1,000 | - | 50 | - |
+| 7.12(7) | Drive or ride all terrain vehicle, motorcycle, or moped with damaged, etc, safety helmet | 1,000 | - | 50 | - |
 | 7.15 | Fail to produce safety helmet for inspection | 1,000 | - | 150 | - |
 | 7.16(2) | Fail to remove dangerous substance from road | 1,000 | - | 280 | - |
 | 7.16(3) | Fail to report dangerous substance on road | 1,000 | - | 280 | - |
@@ -872,9 +879,9 @@ rr [3](#DLM280128), [4](#DLM280135)
 | 10.5 | Responsibilities of operators | 500 | 500 | 200 | 200 |
 | 10.6 | Responsibilities of operators | 500 | 500 | 200 | 200 |
 | 10.7 | Responsibilities of operators | 500 | 500 | 200 | 200 |
-| 11.8(1) | Removal, erasure, or alteration of VIN, chassis number, or engine number | 1,000 | 1,000 | 200 | 200 |
-| 11.8(3) | Affixing of VIN not assigned to vehicle | 1,000 | 1,000 | 200 | 200 |
-| 11.8(4) | Selling vehicle required to have VIN without VIN or with VIN removed, erased, or altered | 1,000 | 1,000 | 200 | 200 |
+| 11.8(1) | Removal, erasure, or alteration of VIN, chassis number, or engine number | 1,000 | 1,000 |  |  |
+| 11.8(3) | Affixing of VIN not assigned to vehicle | 1,000 | 1,000 |  |  |
+| 11.8(4) | Selling vehicle required to have VIN without VIN or with VIN removed, erased, or altered | 1,000 | 1,000 |  |  |
 | *Work Time and Logbooks 2007 (62001)* |  |  |  |  |  |
 | 1.3(2) | Driver must carry exemption document and produce without delay on demand by enforcement officer. | 1,000 | 5,000 | 200 | 1,000 |
 | 2.1(4) | Taxi driver must not drive during rest break | 2,000 | 10,000 | 400 | 2,000 |
@@ -1162,8 +1169,10 @@ Reg [6](#DLM280152)
 |  |  | . . . |  |  |
 |  |  | . . . |  |  |
 |  |  | 7.1(2) | Driver permits riding dangerously | 20 |
-|  |  | 7.4(1) | Operate vehicle that creates excessive noise | 10 |
-|  |  | 7.4(2) | Create excessive noise within or on vehicle | 10 |
+|  |  | 7.4(1) | Operate vehicle that creates excessive noise | 25 |
+|  |  | 7.4(2) | Create excessive noise within or on vehicle | 25 |
+|  |  | 7.12(1) | Drive or ride all terrain vehicle, motorcycle, or moped without securely fastened approved helmet | 25 |
+|  |  | 7.12(7) | Drive or ride all terrain vehicle, motorcycle, or moped with damaged, etc, safety helmet | 25 |
 |  |  | 9.1(2) | Driver fails to give way to rail vehicle approaching level crossing | 20 |
 |  |  | 9.1(4) | Drive etc, cycle, vehicle, or animal across level crossing when risk of collision with rail vehicle | 20 |
 |  |  | 9.2(1)(a) | Fail to comply with stop sign at level crossing | 20 |
@@ -1180,6 +1189,8 @@ Reg [6](#DLM280152)
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 1 *Land Transport Act 1998*: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 5(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
+- Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 5(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340813) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 1 October 2007, by [regulation 8(2)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 2 Part 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 1 October 2007, by [regulation 8(3)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 2 Part 1 *Work Time and Logbooks 2007 (62001)*: added, on 1 October 2007, by [regulation 8(4)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
@@ -1441,13 +1452,15 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the Land Transport (Offences and Penalties) Regulations 1999 as at 3 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the Land Transport (Offences and Penalties) Regulations 1999 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2008](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340800) (SR 2008/132)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061370) (SR 2007/376)
 
