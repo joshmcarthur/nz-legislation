@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 26 June 2008
 
 **Assent:** 24 October 1947
 
@@ -385,7 +385,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 <details><summary>Amendment history</summary>
 
 - Subsections (1) and (2) were amended, as from 1 April 1980, pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125) by substituting “Judge” for “Magistrate”.
-- Subsection (1A) was inserted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
+- Section 7(1A): inserted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Subsection (2) was amended, as from 6 March 2007, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/1-district-courts-amendment-act-2007.md) District Courts Amendment Act 2007 (2007 No 1) by substituting “70” for “68”.
 
 </details>
@@ -1024,30 +1024,30 @@ Provided that the days appointed for regular sittings shall be subject to the ap
 
 <a id="DLM243274"></a>
 
-#### 28A Extent of jurisdiction under Part [2A](#DLM243272) of this Act
+#### 28A Extent of jurisdiction under Part 2A of this Act
 
-(1) A Court that is sitting at a city, borough, or place appointed under section [4(2A)](#DLM242938) of this Act and is presided over by a trial Judge shall have jurisdiction under this Part of this Act in respect of the following offences:
+(1) A Court that is sitting at a place appointed under [section 4(2A)](#DLM242938) and is presided over by a trial Judge has jurisdiction under this Part in respect of the following offences:
 
-- (a) The indictable offences referred to in section [6(2)](../1957/87-summary-proceedings-act-1957.md#DLM311147) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
-- (b) The indictable offences described in the enactments referred to in Schedule [1](../1957/87-summary-proceedings-act-1957.md#DLM314307) to that Act:
-- (c) Any offence for which the accused elects under section [66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of that Act to be tried by a jury:
-- (d) The indictable offences referred to in Part [1](#DLM244492) of Schedule 1A to this Act:
-- (e) The indictable offences referred to in Part [2](#DLM244497) of Schedule 1A to this Act (including any offence against section [128](../1961/43-crimes-act-1961.md#DLM329051) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) arising out of an act or omission occurring before 1 February 1986), in any case where—
-  - (i) The proceedings are transferred to the Court under section [168AA](../1957/87-summary-proceedings-act-1957.md#DLM313538) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
-  - (ii) A person pleads guilty under section [153A](../1957/87-summary-proceedings-act-1957.md#DLM313162) or section [168](../1957/87-summary-proceedings-act-1957.md#DLM313513) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), before or during the preliminary hearing, to any such offence:
-- (f) Conspiring to commit any indictable offence referred to in Part [1](#DLM244492) or Part [2](#DLM244497) of Schedule 1A to this Act:
-- (g) Attempting to commit any indictable offence referred to in Part [1](#DLM244492) or Part [2](#DLM244497) of Schedule 1A to this Act, or inciting or counselling or attempting to procure any person to commit any such offence which is not committed:
-- (h) Being an accessory after the fact to any indictable offence referred to in Part [1](#DLM244492) or Part [2](#DLM244497) of Schedule 1A to this Act.
+- (a) any offence for which the accused elects under [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957 to be tried by a jury:
+- (b) all indictable offences under any enactment (other than the offences referred to in [Parts 1 and 2](#DLM244490) of Schedule 1A):
+- (c) the indictable offences referred to in [Part 1](#DLM244490) of Schedule 1A, in any case where—
+  - (i) the proceedings are transferred to the Court under [section 168AA](../1957/87-summary-proceedings-act-1957.md#DLM313538) of the Summary Proceedings Act 1957; or
+  - (ii) a person pleads guilty under [section 153A](../1957/87-summary-proceedings-act-1957.md#DLM313162) or [168](../1957/87-summary-proceedings-act-1957.md#DLM313513) of the Summary Proceedings Act 1957, before he or she is committed for trial or sentence for any such offence:
+- (d) conspiring to commit an indictable offence to which paragraph (b) or (c) applies:
+- (e) attempting to commit an indictable offence to which paragraph (b) or (c) applies, or inciting or counselling or attempting to procure any person to commit any such offence, which is not committed:
+- (f) being an accessory after the fact to any indictable offence to which paragraph (b) or (c) applies.
 
-(2) Notwithstanding anything in any of paragraphs [(d)](#DLM243274), [(f)](#DLM243274), [(g)](#DLM243274), and [(h)](#DLM243274) of subsection (1) of this section, a Court shall not have jurisdiction under this Part of this Act to try a person charged with an offence against any of sections [109](../1961/43-crimes-act-1961.md#DLM328796), [113](../1961/43-crimes-act-1961.md#DLM329001), [115](../1961/43-crimes-act-1961.md#DLM329003), [116](../1961/43-crimes-act-1961.md#DLM329005), and [117](../1961/43-crimes-act-1961.md#DLM329007) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) if the charge relates to proceedings that were held in the High Court.
+(2) Notwithstanding anything in any of paragraphs (c) to (f) of subsection (1) of this section, a Court shall not have jurisdiction under this Part of this Act to try a person charged with an offence against any of sections [109](../1961/43-crimes-act-1961.md#DLM328796), [113](../1961/43-crimes-act-1961.md#DLM329001), [115](../1961/43-crimes-act-1961.md#DLM329003), [116](../1961/43-crimes-act-1961.md#DLM329005), and [117](../1961/43-crimes-act-1961.md#DLM329007) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) if the charge relates to proceedings that were held in the High Court.
 
 <details><summary>Amendment history</summary>
 
 - Part 2A (comprising sections 28A to 28J) was inserted, as from 1 May 1981, by section 9 District Courts Amendment Act 1980 (1980 No 83).
 - Section 28A was substituted, as from 1 October 1991, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) District Courts Amendment Act 1991 (1991 No 61).
+- Section 28A(1): substituted, on 26 June 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 - Subsection (1)(e) was substituted, as from 2 September 1996, by section 4 District Courts Amendment Act 1996 (1996 No 119).
 - Subsection (1)(e) was amended, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41) by inserting the words “(including any offence against section 128 of the Crimes Act 1961 arising out of an act or omission occurring before 1 February 1986)” after the words “this Act”.
 - Subsection (1)(f) to (h) was inserted, as from 1 March 1996, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/65-district-courts-amendment-act-1995.md) District Courts Amendment Act 1995 (1995 No 65). See section 2(3) of that Act as to the transitional provisions. *See* regulation [2](../../../secondary-legislation/pco-drafted/1996/3-district-courts-amendment-act-commencement-order-1996.md#DLM207780) [District Courts Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/3-district-courts-amendment-act-commencement-order-1996.md#DLM207775) (SR 1996/3).
+- Section 28A(2): amended, on 26 June 2008, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 - Subsection (2) was amended, as from 1 March 1996, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/65-district-courts-amendment-act-1995.md) District Courts Amendment Act 1995 (1995 No 65) by substituting the words “any of paragraphs (d), (f), (g), and (h) of subsection (1)” for the expression “subsection (1)(d)”.
 
 </details>
@@ -1141,12 +1141,10 @@ No trial Judge shall conduct the trial of any person under this Part of this Act
 
 (3) This subsection applies to any case where—
 
-- (a) A person pleads guilty under section [153A](../1957/87-summary-proceedings-act-1957.md#DLM313162) or section [168](../1957/87-summary-proceedings-act-1957.md#DLM313513) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), before or during the preliminary hearing, to—
-  - (i) Any indictable offence triable summarily described in section [6(2)](../1957/87-summary-proceedings-act-1957.md#DLM311147) of that Act; or
-  - (ii) Any indictable offence triable summarily described in Schedule [1](../1957/87-summary-proceedings-act-1957.md#DLM314307) to that Act; or
-  - (iii) Any offence for which the accused elects trial by jury under section [66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of that Act; or
-  - (iv) Any indictable offence referred to in Part [1](#DLM244492) of Schedule 1A to this Act; or
-  - (v) Any indictable offence referred to in Part [2](#DLM244497) of Schedule 1A to this Act; and
+- (a) a person pleads guilty under [section 153A](../1957/87-summary-proceedings-act-1957.md#DLM313162) or [168](../1957/87-summary-proceedings-act-1957.md#DLM313513) of the Summary Proceedings Act 1957, before or during the preliminary hearing, to—
+  - (i) any offence for which the accused elects trial by jury under [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957; or
+  - (ii) any indictable offence under any enactment (other than the offences referred to in [Part 2](#DLM244490) of Schedule 1A); or
+  - (iii) any offence to which [section 28A(1)(d)](#DLM243274), (e), or (f) applies; and
 - (b) The Court accepts jurisdiction.
 
 (4) In any case to which subsection [(3)](#DLM243295) of this section applies,—
@@ -1160,7 +1158,9 @@ No trial Judge shall conduct the trial of any person under this Part of this Act
 
 - Part 2A (comprising sections 28A to 28J) was inserted, as from 1 May 1981, by section 9 District Courts Amendment Act 1980 (1980 No 83).
 - Section 28F was substituted, as from 1 October 1991, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) District Courts Amendment Act 1991 (1991 No 61).
-- Subsections (3) and (4) were substituted, as from 2 September 1996, by section 5 District Courts Amendment Act 1996 (1996 No 119).
+- Subsection (3) was substituted, as from 2 September 1996, by section 5 District Courts Amendment Act 1996 (1996 No 119).
+- Section 28F(3)(a): substituted, on 26 June 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Subsection (4) was substituted, as from 2 September 1996, by section 5 District Courts Amendment Act 1996 (1996 No 119).
 
 </details>
 
@@ -1182,18 +1182,24 @@ Notwithstanding section [28F](#DLM243295) of this Act, in any case to which that
 
 (1) This section applies in any case where a sentence is imposed under section [28F(4)](#DLM243295) of this Act.
 
-(2) Where this section applies, then,—
+(2) If this section applies, then,—
 
-- (a) In any case where the sentence imposed exceeds the maximum term of imprisonment or the maximum fine that may be imposed by a District Court under section [7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), the person sentenced, and the Solicitor-General with the leave of the Court of Appeal, may appeal to the Court of Appeal against the sentence as if the sentence had been imposed by the High Court after the person's conviction in the High Court, and, in any such case,—
-  - (i) Notice of any appeal under this paragraph shall be given in accordance with section [388](../1961/43-crimes-act-1961.md#DLM331990) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); and
-  - (ii) The provisions of section [388](../1961/43-crimes-act-1961.md#DLM331990) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and the other provisions of that Act, with any necessary modifications, shall apply accordingly as if the appeal were one to which section [388](../1961/43-crimes-act-1961.md#DLM331990) of that Act relates:
-- (b) In any other case, the person sentenced, and the prosecutor with the consent of the Solicitor-General given under section [115A(2)](../1957/87-summary-proceedings-act-1957.md#DLM312678) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), may appeal against the sentence, and Part [4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), with any necessary modifications, shall apply.
+- (a) in any case where the sentence imposed exceeds the maximum term of imprisonment or the maximum fine that may be imposed by a District Court Judge under [section 7](../1957/87-summary-proceedings-act-1957.md#DLM311150) of the Summary Proceedings Act 1957 (which is a term of imprisonment not exceeding 5 years or a fine not exceeding $10,000 or both),—
+  - (i) the person sentenced may appeal to the Court of Appeal under [section 383(1A)](../1961/43-crimes-act-1961.md#DLM331956) of the Crimes Act 1961; and
+  - (ii) the Solicitor-General may appeal, with the leave of the Court of Appeal, to the Court of Appeal under [section 383(2A)](../1961/43-crimes-act-1961.md#DLM331956) of the Crimes Act 1961; and
+- (b) in any other case,—
+  - (i) the person sentenced may appeal to the High Court under [section 115(2A)](../1957/87-summary-proceedings-act-1957.md#DLM312674) of the Summary Proceedings Act 1957; and
+  - (ii) the informant, with the consent of the Solicitor-General given under [section 115A(2)](../1957/87-summary-proceedings-act-1957.md#DLM312674) of the Summary Proceedings Act 1957, may appeal against the sentence to the High Court under section 115A(1A) of the Summary Proceedings Act 1957.
+
+(2A) This section is subject to [section 384A](../1961/43-crimes-act-1961.md#DLM1402138) of the Crimes Act 1961.
 
 <details><summary>Amendment history</summary>
 
 - Part 2A (comprising sections 28A to 28J) was inserted, as from 1 May 1981, by section 9 District Courts Amendment Act 1980 (1980 No 83).
 - Section 28H was amended, as from 18 December 1992, by section 2 District Courts Amendment Act (No 3) 1992 (1992 No 138) by substituting the expression “section 28F(4)” for the expression “section 28F(2)”.
 - Section 28H was substituted, as from 2 September 1996, by section 6 District Courts Amendment Act 1996 (1996 No 119).
+- Section 28H(2): substituted, on 26 June 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 28H(2A): added, on 26 June 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 
 </details>
 
@@ -3822,6 +3828,8 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
   - (i) for the recovery of the fee after the expiry of the period of postponement; and
   - (ii) for restrictions to apply (after the expiry of the period of postponement and so long as the fee remains unpaid) on the steps that may be taken in the proceedings in respect of which the fee is payable:
 - (be) providing for the manner in which an application for the exercise of a power specified in paragraph [(ba)](#DLM244478) or paragraph [(bc)](#DLM244478) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Department for Courts:
+- (bf) amending [Schedule 1A](#DLM244490) by adding offences to, or removing offences from, Part 1 or Part 2 of that schedule:
+- (bg) prescribing transitional arrangements for the trial and sentencing of persons charged with offences that are added to or removed from [Part 1](#DLM244490) or [Part 2](#DLM244490) of Schedule 1A:
 - (c) Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 (2) No fee is payable for an application for the exercise of a power specified in subsection [(1)(ba)](#DLM244478) or [(bc)](#DLM244478).
@@ -3830,6 +3838,8 @@ No privilege shall be allowed to any solicitor to exempt him from the jurisdicti
 
 - Section 123 was substituted, as from 31 August 1999, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/89-district-courts-amendment-act-no-2-1999.md) District Courts Amendment Act (No 2) 1999 (1999 No 89).
 - Subsection (1)(ba) to (be) and subsection (2) were inserted, as from 9 October 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/82-district-courts-amendment-act-2001.md) District Courts Amendment Act 2001.
+- Section 123(1)(bf): inserted, on 26 June 2008, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 123(1)(bg): inserted, on 26 June 2008, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 
 </details>
 
@@ -3905,146 +3915,273 @@ Section [28](#DLM243270)
 
 <a id="DLM244490"></a>
 
-## Schedule 1A
+## Schedule 1A Offences triable in either District Court or High Court and offences triable only in High Court
 
-Section [28A](#DLM243274)
+[ss 28A(1)](#DLM243274), [28F(3)](#DLM243295)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A was inserted, as from 1 October 1991, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) District Courts Amendment Act 1991 (1991 No 61).
+- Schedule 1A: substituted, on 26 June 2008, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 
 </details>
 
-<a id="DLM244492"></a>
+<a id="DLM1404528"></a>
 
-### Part 1
+### Part 1 Offences triable in either District Court or High Court (middle band offences)
 
-| Section of [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) | Offence |
+<a id="DLM1404529"></a>
+
+##### *Part A—Offences against Crimes Act 1961*
+
+| **Section** | **Offence** |
 | --- | --- |
-|  | *Part [5](../1961/43-crimes-act-1961.md#DLM328518)—Crimes Against Public Order* |
-| [80](../1961/43-crimes-act-1961.md#DLM328548) \_\_\_\_ | Oath to commit offence |
-| [90](../1961/43-crimes-act-1961.md#DLM328567) \_\_\_\_ | Riotous damage |
-|  | *Part [6](../1961/43-crimes-act-1961.md#DLM328728)—Crimes Affecting the Administration of Law and Justice* |
-| [104](../1961/43-crimes-act-1961.md#DLM328751) \_\_\_\_ | Corruption and bribery of law enforcement officer |
-| [105](../1961/43-crimes-act-1961.md#DLM328753) \_\_\_\_ | Corruption and bribery of official |
-| [105A](../1961/43-crimes-act-1961.md#DLM328755) \_\_\_\_ | Corrupt use of official information |
-| [105B](../1961/43-crimes-act-1961.md#DLM328758) | Use or disclosure of personal information disclosed in breach of section [105A](../1961/43-crimes-act-1961.md#DLM328755) |
-| [109](../1961/43-crimes-act-1961.md#DLM328796) \_\_\_\_ | Perjury |
-| [113](../1961/43-crimes-act-1961.md#DLM329001) \_\_\_\_ | Fabricating evidence |
-| [115](../1961/43-crimes-act-1961.md#DLM329003) \_\_\_\_ | Conspiring to bring false accusation |
-| [116](../1961/43-crimes-act-1961.md#DLM329005) \_\_\_\_ | Conspiring to defeat justice |
-| [117](../1961/43-crimes-act-1961.md#DLM329007) \_\_\_\_ | Corrupting juries and witnesses |
-|  | *Part [7](../1961/43-crimes-act-1961.md#DLM329034)—Crimes against Religion, Morality, and Public Welfare* |
-| [123](../1961/43-crimes-act-1961.md#DLM329036) \_\_\_\_ | Blasphemous libel |
-| [142](../1961/43-crimes-act-1961.md#DLM329251) \_\_\_\_ |  |
-| [142A](../1961/43-crimes-act-1961.md#DLM329256) \_\_\_\_ | Compelling indecent act with animal |
-| [143](../1961/43-crimes-act-1961.md#DLM329260) \_\_\_\_ | Bestiality |
-|  | *Part [8](../1961/43-crimes-act-1961.md#DLM329288)—Crimes Against the Person* |
-| [197](../1961/43-crimes-act-1961.md#DLM329386) \_\_\_\_ | Disabling |
-| [204](../1961/43-crimes-act-1961.md#DLM329731) \_\_\_\_ | Impeding rescue |
-|  | *Part [9](../1961/43-crimes-act-1961.md#DLM329788)—Crimes Against Reputation* |
-| [215](../1961/43-crimes-act-1961.md#DLM329798) \_\_\_\_ | Criminal libel |
-| [216](../1961/43-crimes-act-1961.md#DLM329800) \_\_\_\_ | Criminal slander |
-|  | *Part [10](../1961/43-crimes-act-1961.md#DLM329883)—crimes against rights of property* |
-| [232](../1961/43-crimes-act-1961.md#DLM330245) \_\_\_\_ | Aggravated burglary |
-| 235(1)(b) \_\_\_\_ | Aggravated robbery |
-| [236(1)(c)](../1961/43-crimes-act-1961.md#DLM330259) \_\_\_\_ | Assault with intent to rob |
-| [239(1)](../1961/43-crimes-act-1961.md#DLM330270) \_\_\_\_ | Demanding with intent to steal |
-| [267](../1961/43-crimes-act-1961.md#DLM330497) \_\_\_\_ | Arson |
-| [269](../1961/43-crimes-act-1961.md#DLM330702) \_\_\_\_ | Intentional damage |
+| Section 104 | Corruption and bribery of law enforcement officer |
+| Section 105 | Corruption and bribery of official |
+| Section 105A | Corrupt use of official information |
+| Section 105B | Use or disclosure of personal information disclosed in breach of section 105A |
+| Section 105C | Bribery of foreign public official |
+| Section 105D | Bribery outside New Zealand of foreign public official |
+| Section 128‡ | Sexual violation |
+| Section 128\* | Rape |
+| Sections 128, 128B | Sexual violation |
+| Section 129‡ | Attempt to commit sexual violation |
+| Section 129(1) | Attempted sexual violation |
+| Section 129(2) | Attempted assault with intent to commit sexual violation |
+| Section 129A‡ | Inducing sexual connection by coercion |
+| Section 129A(1) | Inducing sexual connection by threat |
+| Section 132(1)‡ | Sexual intercourse with girl under 12 |
+| Section 132(1) | Sexual connection with child under 12 |
+| Section 132(2) | Attempted sexual connection with child under 12 |
+| Section 132(3) | Indecent act on child under 12 |
+| Section 142‡ | Anal intercourse |
+| Section 142\*\* | Sodomy |
+| Section 142A | Compelling indecent act with animal |
+| Section 144A | Sexual conduct with children outside New Zealand |
+| Section 144C | Organising or promoting child sex tours |
+| Section 188 | Wounding with intent |
+| Section 191 | Aggravated wounding or injury |
+| Section 198 | Discharging firearm or doing dangerous act with intent |
+| Section 198A(1) | Using firearm against law enforcement officer, etc |
+| Section 199 | Acid throwing |
+| Section 200(1) | Poisoning with intent |
+| Section 201 | Infecting with disease |
+| Section 203(1)† | Endangering transport |
+| Section 204 | Impeding rescue |
+| Section 208‡ | Abduction of woman or girl |
+| Section 208 | Abduction for purposes of marriage or sexual connection |
+| Section 209 | Kidnapping |
+| Section 232(1) | Aggravated burglary |
+| Section 235(1)(a) and (c)† | Aggravated robbery (causing grievous bodily harm) |
+| Section 235 | Aggravated robbery |
+| Section 235(1)(b)† | Aggravated robbery (with other person or persons) |
+| Section 236(1) | Assault with intent to rob |
+| Section 239(1) | Demanding with intent to steal, etc |
+| Section 240A† | Aggravated burglary |
+| Section 267(1) | Arson |
+| Section 269(1) | Intentional damage |
+| Section 270 | Endangering transport |
+| Section 294† | Arson |
+| Section 298(1)† | Wilful damage |
+| \*as it read before 1 February 1986 |  |
+| \*\*as it read before 8 August 1986 |  |
+| †as it read before 1 October 2003 |  |
+| ‡as it read before 20 May 2005 |  |
 
-<details><summary>Amendment history</summary>
+<a id="DLM1404531"></a>
 
-- Part 1 of this Schedule was amended, as from 1 September 1993, by section 5(2) Crimes Amendment Act 1993 (1993 No 46) by inserting the item relating to s 105B of the Crimes Act 1961.
-- Part 1 was amended, as from 1 October 2003, by section [34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
-- The item relating to section 142 of the Crimes Act 1961 was repealed, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41).
-- Schedule 1A Part 1 items 82–85: repealed, on 1 January 2008, by [section 6(2)](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981011) of the Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96).
+##### *Part B—Offences against Misuse of Drugs Act 1975*
 
-</details>
-
-<a id="DLM244497"></a>
-
-### Part 2
-
-<a id="DLM244498"></a>
-
-###### Part A. Offences against the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
-
-| Section of Act | Offence |
+| **Section** | **Offence** |
 | --- | --- |
-|  | *Part [7](../1961/43-crimes-act-1961.md#DLM329034)—Crimes Against Religion, Morality, and Public Welfare* |
-|  |  |
-| 128B | Sexual violation |
-| 129(1) | Attempted sexual violation |
-| 129(2) | Assault with intent to commit sexual violation |
-|  |  |
-|  |  |
-| [132(1)](../1961/43-crimes-act-1961.md#DLM329203) \_\_\_\_ | Sexual connection with child under 12 |
-| [144A](../1961/43-crimes-act-1961.md#DLM329264) \_\_\_\_ | Sexual conduct with children outside New Zealand |
-| [144C](../1961/43-crimes-act-1961.md#DLM329270) \_\_\_\_ | Organising or promoting child sex tours |
-|  | *Part [8](../1961/43-crimes-act-1961.md#DLM329288)—Crimes Against the Person* |
-| [188](../1961/43-crimes-act-1961.md#DLM329371) \_\_\_\_ | Wounding with intent |
-| [191](../1961/43-crimes-act-1961.md#DLM329378) \_\_\_\_ | Aggravated wounding or injury |
-| [198](../1961/43-crimes-act-1961.md#DLM329389) \_\_\_\_ | Discharging firearm or doing dangerous act with intent |
-| [198A(1)](../1961/43-crimes-act-1961.md#DLM329392) \_\_\_\_ | Using firearm against law enforcement officer |
-| [199](../1961/43-crimes-act-1961.md#DLM329398) \_\_\_\_ | Acid throwing |
-| [200(1)](../1961/43-crimes-act-1961.md#DLM329701) \_\_\_\_ | Poisoning with intent |
-| [201](../1961/43-crimes-act-1961.md#DLM329704) \_\_\_\_ | Infecting with disease |
-| [203(1)](../1961/43-crimes-act-1961.md#DLM329729) \_\_\_\_ | Endangering transport |
-| [208](../1961/43-crimes-act-1961.md#DLM329771) \_\_\_\_ | Abduction for purposes of marriage or sexual connection |
-| [209](../1961/43-crimes-act-1961.md#DLM329775) \_\_\_\_ | Kidnapping |
-|  | *Part [10](../1961/43-crimes-act-1961.md#DLM329883)—Crimes against rights of property* |
-| 235(1)(a) and (c) \_\_\_\_ | Aggravated robbery |
-| [236(1)(a)](../1961/43-crimes-act-1961.md#DLM330259) and [(b)](../1961/43-crimes-act-1961.md#DLM330259) \_\_\_\_ | Assault with intent to rob |
+| Section 6 | Dealing with controlled drugs (but only where the charge relates to a class B controlled drug) |
+| Section 12C | Commission of offences outside New Zealand (other than offences against subsection (1)(a)) |
 
-<details><summary>Amendment history</summary>
+<a id="DLM1404533"></a>
 
-- Part 2 was amended, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41) by substituting the items relating to ss 128 to 132(1) of the Crimes Act 1961.
-- Schedule 1A Part 2 Part A section 132(2): item revoked, on 27 March 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/10-district-courts-amendment-act-2008.md) of the District Courts Amendment Act 2008 (2008 No 10).
-- Schedule 1A Part 2 Part A section 132(3): item revoked, on 27 March 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/10-district-courts-amendment-act-2008.md) of the District Courts Amendment Act 2008 (2008 No 10).
-- Part 2 was amended, as from 1 September 1995, by section 9 Crimes Amendment Act 1995 (1995 No 49) by inserting the items relating to ss 144A and 144C of the Crimes Act 1961.
-- Part 2 was amended, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41) by substituting the items relating to s 208 of the Crimes Act 1961.
-- Part 2 was amended, as from 1 October 2003, by section [34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
+##### *Part C—Offences against Prostitution Reform Act 2003*
 
-</details>
+| **Section** | **Offence** |
+| --- | --- |
+| Section 16 | Inducing or compelling persons to provide commercial sexual services or earnings from prostitution |
 
-<a id="DLM244604"></a>
+<a id="DLM1404535"></a>
 
-###### Part AB. Offences against the [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814)
+##### *Part D—Offences against Securities Act 1978*
 
 |  |  |
 | --- | --- |
-| Section of Act | Offence |
-| [16](../2003/28-prostitution-reform-act-2003.md#DLM197866) | Inducing or compelling persons to provide commercial sexual services or earnings from prostitution |
+| **Section** | **Offence** |
+| Section 58 | Misstatement in advertisement or registered prospectus |
 
-<details><summary>Amendment history</summary>
+<a id="DLM1404537"></a>
 
-- Part AB was inserted, as from 28 June 2003, by section [50(1)](../2003/28-prostitution-reform-act-2003.md#DLM198311) Prostitution Reform Act 2003 (2003 No 28). *See* section [51](../2003/28-prostitution-reform-act-2003.md#DLM198312) of that Act as to the transitional provisions for past offences.
+### Part 2 Offences triable only in High Court
 
-</details>
+<a id="DLM1404538"></a>
 
-<a id="DLM244607"></a>
+##### *Part A—Offences against Crimes Act 1961*
 
-###### Part B. Offences against the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)
-
-| Section of Act | Offence |
+| **Section** | **Offence** |
 | --- | --- |
-| [6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) \_\_\_\_ | Dealing with controlled drugs, but only where the charge relates to a class B controlled drug |
-| [12C](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) | Commission of offences outside New Zealand, other than offences against subsection [(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404). |
+| Section 68(1) | Party to murder outside New Zealand |
+| Section 68(2) | Inciting murder outside New Zealand (not committed) |
+| Section 69(1) | Party to any other crime outside New Zealand |
+| Section 69(2) | Inciting treason outside New Zealand (not committed) |
+| Section 69(3) | Aiding and abetting crime outside New Zealand |
+| Section 73 | Treason (or conspiracy to commit treason) |
+| Section 74(3) | Attempted treason |
+| Section 76 | Accessory to, or failure to prevent, treason |
+| Section 77 | Inciting to mutiny |
+| Section 78 | Espionage |
+| Section 79(1) | Sabotage |
+| Section 92(1) | Piracy |
+| Sections 93, 94 | Piratical acts |
+| Section 95 | Attempts to commit piracy |
+| Section 96 | Conspiring to commit piracy |
+| Section 97 | Accessory after the fact to piracy |
+| Section 98(1) | Dealing in slaves |
+| Section 98C | Smuggling migrants |
+| Section 98D | Trafficking in people by means of coercion or deception |
+| Section 100 | Judicial corruption |
+| Section 101 | Bribery of judicial officer, etc |
+| Section 102 | Corruption and bribery of Minister of the Crown |
+| Section 103 | Corruption and bribery of member of Parliament |
+| Section 172 | Murder |
+| Section 173 | Attempted murder |
+| Section 174 | Attempting to procure murder (not committed) |
+| Section 175 | Conspiracy to murder |
+| Section 176 | Accessory after the fact to murder |
+| Section 177 | Manslaughter |
+| Section 178 | Infanticide |
+| Section 179 | Aiding and abetting suicide |
+| Section 180(2) | Surviving party of suicide pact |
+| Section 182 | Killing unborn child |
+| Section 183(1) | Procuring abortion |
+| Section 237 | Blackmail |
+| Section 238(1)† | Extortion by certain threats |
+| Section 301† | Wrecking |
+| †as it read before 1 October 2003 |  |
 
-<details><summary>Amendment history</summary>
+<a id="DLM1404540"></a>
 
-- Part B was amended, as from 12 May 1998, by section [13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) Misuse of Drugs Amendment Act 1998 (1998 No 14) by inserting the item relating to s 12C.
+##### *Part B—Offences against Anti-Personnel Mines Prohibition Act 1998*
 
-</details>
-
-<a id="DLM244610"></a>
-
-###### Part C. Offences against the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
-
-| Section of Act | Offence |
+| **Section** | **Offence** |
 | --- | --- |
-| [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) \_\_\_\_ | Mis-statement in advertisement or registered prospectus |
+| Section 7 | Using, etc, an anti-personnel mine |
+
+<a id="DLM1404542"></a>
+
+##### *Part C—Offences against Aviation Crimes Act 1972*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 3 | Hijacking |
+| Section 5 | Other crimes relating to aircraft |
+| Section 5A | Crimes relating to international airports |
+
+<a id="DLM1404544"></a>
+
+##### *Part D—Offences against Chemical Weapons (Prohibition) Act 1996*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 6 | Chemical weapons |
+| Section 8 | Riot control agents |
+
+<a id="DLM1404546"></a>
+
+##### *Part E—Offences against Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 3 | Crimes against persons |
+| Section 4 | Crimes against premises or vehicles |
+| Section 5 | Threats against persons |
+| Section 6 | Threats against premises or vehicles |
+| Section 8(1) | Hostage-taking |
+
+<a id="DLM1404548"></a>
+
+##### *Part F—Crimes against Crimes of Torture Act 1989*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 3 | Acts of torture |
+
+<a id="DLM1404550"></a>
+
+##### *Part G—Crimes against Geneva Conventions Act 1958*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 3(4) | Grave breaches of Conventions or First Protocol |
+
+<a id="DLM1404552"></a>
+
+##### *Part H—Crimes against Judicature Act 1908*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 56C(2) | Contempt of Court |
+| Section 56O | Contempt of Federal Court of Australia |
+
+<a id="DLM1404554"></a>
+
+##### *Part I—Offences against Maritime Crimes Act 1999*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 4(1)(a)–(h) | Crimes relating to ships |
+| Section 4(2)(a), (b) | Crimes relating to ships |
+| Section 4(3)(a), (b) | Crimes relating to ships |
+| Section 5(1)(a)–(e) | Crimes relating to fixed platforms |
+| Section 5(2)(a), (b) | Crimes relating to fixed platforms |
+| Section 5(3)(a), (b) | Crimes relating to fixed platforms |
+
+<a id="DLM1404556"></a>
+
+##### *Part J—Crimes against Misuse of Drugs Act 1975*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 6(2)(a) | Dealing with controlled drugs (Class A) |
+| Section 6(2A)(a) | Conspiring to deal with controlled drugs (Class A) |
+| Section 10(1) | Aiding offences against law of another country |
+
+<a id="DLM1404558"></a>
+
+##### *Part K—Crimes against New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Sections 5–8, 14 | Offences against Act |
+
+<a id="DLM1404560"></a>
+
+##### *Part L—Crimes against Nuclear-Test-Ban Act 1999*
+
+| **Section** | **Offence** |
+| --- | --- |
+| Section 5 | Nuclear explosions prohibited |
+
+<a id="DLM1404562"></a>
+
+##### *Part M—Terrorism Suppression Act 2002*
+
+|  |  |
+| --- | --- |
+| **Section** | **Offence** |
+| Section 7(1) | Terrorist bombing |
+| Section 8(1), (2A) | Financing of terrorism |
+| Section 9(1) | Prohibition on dealing with property of, or derived or generated from property of, terrorist and associated entities |
+| Section 10(1) | Prohibition on making property, or financial or related services, available to terrorist and associated entities |
+| Section 12(1) | Recruiting members of terrorist groups |
+| Section 13(1) | Participating in terrorist groups |
+| Section 13A | Harbouring or concealing terrorists |
+| Section 13B | Offences involving use and movement of unmarked plastic explosives |
+| Section 13C | Offences involving physical protection of nuclear material |
+| Section 13D | Importation, acquisition, etc, of radioactive material |
 
 <a id="DLM244612"></a>
 
@@ -4074,17 +4211,50 @@ Section [125](#DLM244486)
 
 1945, No 45—The [Finance Act (No 2) 1945](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/45-finance-act-no-2-1945.md): Section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/45-finance-act-no-2-1945.md).
 
+**District Courts Amendment Act (No 2) 2008**
+
+2008-06-25
+
+see section 2
+
+<a id="DLM1404567"></a>
+
+#### 1 Title
+
+This Act is the District Courts Amendment Act (No 2) 2008.
+
+<a id="DLM1404568"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM1404569"></a>
+
+#### 9 Transitional provision
+
+(1) Subsection (2) applies to any offence that—
+
+- (a) before the commencement of the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md), could be tried by a Court presided over by a trial Judge; but
+- (b) after the commencement of the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md), cannot be tried by a Court presided over by a trial Judge or can only be so tried after transfer to the Court by the High Court under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+
+(2) If a defendant is committed for trial before the commencement of the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) in respect of an offence to which this subsection applies, and the committal was to the District Court, that Court may try the offence, despite that Act.
+
+(3) This section does not affect the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in respect of any transitional matter related to the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) not provided for in this section.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) (2008 No 39)
 
 [District Courts Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/10-district-courts-amendment-act-2008.md) (2008 No 10)
 
