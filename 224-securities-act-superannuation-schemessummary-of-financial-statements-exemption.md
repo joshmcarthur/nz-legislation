@@ -10,7 +10,13 @@ gazetted: "2006-08-24"
 
 # Securities Act (Superannuation Schemes—Summary of Financial Statements) Exemption Notice 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/224-securities-act-superannuation-schemessummary-of-financial-statements-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/224-securities-act-superannuation-schemessummary-of-financial-statements-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/224-securities-act-superannuation-schemessummary-of-financial-statements-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/224/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/224-securities-act-superannuation-schemessummary-of-financial-statements-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/224-securities-act-superannuation-schemessummary-of-financial-statements-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/224-securities-act-superannuation-schemessummary-of-financial-statements-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/224/en/2008-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 June 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered by the Securities Commission.
 
@@ -32,11 +38,17 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 30 June 2008.
+This notice expires on the close of 30 September 2012.
 
-2008-07-01
+2012-10-01
 
 [Securities Act (Superannuation Schemes—Summary of Financial Statements) Exemption Notice 2006](#DLM401897)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 27 June 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/160-securities-act-superannuation-schemessummary-of-financial-statements-exemption.md) of the Securities Act (Superannuation Schemes—Summary of Financial Statements) Exemption Amendment Notice 2008 (SR 2008/160).
+
+</details>
 
 <a id="DLM402404"></a>
 
@@ -52,7 +64,7 @@ This notice expires on the close of 30 June 2008.
 
 **Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md).
 
-(2) Any term or expression that is defined in the Act or theRegulations and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
+(2) Any term or expression that is defined in the Act or the Regulations and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
 
 <a id="DLM402413"></a>
 
@@ -97,3 +109,17 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 August 2006.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Superannuation Schemes—Summary of Financial Statements) Exemption Notice 2006. It incorporates all the amendments to the Securities Act (Superannuation Schemes—Summary of Financial Statements) Exemption Notice 2006 as at 27 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Superannuation Schemes—Summary of Financial Statements) Exemption Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/160-securities-act-superannuation-schemessummary-of-financial-statements-exemption.md) (SR 2008/160)
