@@ -10,9 +10,9 @@ gazetted: "2007-10-25"
 
 # New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/320/en/2008-04-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/320/en/2008-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2008
+**Version as at:** 27 June 2008
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007 is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007: revoked, on 27 June 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/166-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2008.md) of the New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2008 (SR 2008/166).
+
+</details>
 
 Pursuant to [section 36(3)](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57677) of the New Zealand Railways Corporation Act 1981, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance after a recommendation from the New Zealand Railways Corporation, makes the following order.
 
@@ -62,14 +68,6 @@ The [New Zealand Railways Corporation (Increased Capital of the Corporation) Ord
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1348500"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on the 28th day after the date of its notification in the *Gazette*, increases the capital of the New Zealand Railways Corporation from $124,512,246 (set under the New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2006) to $135,112,246.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 25 October 2007.
@@ -78,7 +76,7 @@ Date of notification in *Gazette*: 25 October 2007.
 
 ### 1 General
 
-This is a reprint of the New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007. The reprint incorporates all the amendments to the New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007 as at 23 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007. The reprint incorporates all the amendments to the New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007 as at 27 June 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -118,3 +116,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2008 (SR 2008/166): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/166-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2008.md)
