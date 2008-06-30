@@ -9,9 +9,9 @@ assent: "2007-08-17"
 
 # Imprest Supply (Second for 2007/08) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/32-imprest-supply-second-for-2007-08-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/32-imprest-supply-second-for-2007-08-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/32-imprest-supply-second-for-2007-08-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/32/en/2008-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/32-imprest-supply-second-for-2007-08-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/32-imprest-supply-second-for-2007-08-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/32-imprest-supply-second-for-2007-08-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/32/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 May 2008
+**Version as at:** 30 June 2008
 
 **Assent:** 17 August 2007
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Imprest Supply (Second for 2007/08) Act 2007 is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (Second for 2007/08) Act 2007: expired, on 30 June 2008, by [section 3](#DLM411958).
+
+</details>
 
 <a id="DLM411956"></a>
 
@@ -115,7 +121,7 @@ The purposes of this Act are—
 
 ### 1 General
 
-This is a reprint of the Imprest Supply (Second for 2007/08) Act 2007. The reprint incorporates all the amendments to the Imprest Supply (Second for 2007/08) Act 2007 as at 9 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Imprest Supply (Second for 2007/08) Act 2007. The reprint incorporates all the amendments to the Imprest Supply (Second for 2007/08) Act 2007 as at 30 June 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
