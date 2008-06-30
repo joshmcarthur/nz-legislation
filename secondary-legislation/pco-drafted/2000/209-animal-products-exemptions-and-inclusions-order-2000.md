@@ -2,6 +2,7 @@
 title: "Animal Products (Exemptions and Inclusions) Order 2000"
 work: "secondary-legislation/pco-drafted/2000/209"
 number: "SR 2000/209"
+made: "2000-10-16"
 gazetted: "2000-10-19"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2000-10-19"
 
 # Animal Products (Exemptions and Inclusions) Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Agriculture and Forestry.
 
@@ -54,6 +61,14 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 <details><summary>Amendment history</summary>
 
 - ice cream: this definition was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+
+</details>
+
+**petfood** means any material prepared and traded as food for cats or dogs, and includes any such product intended for cats or dogs but fed to other pets or captive animals.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **petfood**: added, on 30 June 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2008 (SR 2008/63).
 
 </details>
 
@@ -128,26 +143,29 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 <a id="DLM9837"></a>
 
-#### 7 Agricultural compounds and veterinary medicines covered by [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576)
+#### 7 Agricultural compounds and veterinary medicines covered by Agricultural Compounds and Veterinary Medicines Act 1997
 
-(1) Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the secondary processing of animal products or processing of dairy material, being products or material that are, or are being processed to become or form part of, an agricultural compound or veterinary medicine that is subject to the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576).
+(1) [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the secondary processing of animal products or the processing of dairy material if the products or material are, or are being processed to become or form part of, an agricultural compound or veterinary medicine that is subject to the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576), except as provided in subclauses (3) to (5).
 
-(2) The exemption under subclause [(1)](#DLM9837) includes the secondary processing of animal products or processing of dairy material, being products or material that are, or are intended to become or form part of,—
+(2) The exemption in this clause includes the secondary processing of animal products or the processing of dairy material if the products or material are, or are intended to become or form part of,—
 
-- (a) a substance or compound that, under regulations made under section [75(1)(a)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576), may be imported, manufactured, sold, or used as an agricultural compound without registration under that Act; or
-- (b) a substance or compound that, under regulations made under section [75(1)(b)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of that Act, must be notified to the Director-General before importation, manufacture, sale, or use as an agricultural compound.
+- (a) a substance or compound that, under regulations made under [section 75(1)(a)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of the Agricultural Compounds and Veterinary Medicines Act 1997, may be imported, manufactured, sold, or used as an agricultural compound without registration under that Act; or
+- (b) a substance or compound that, under regulations made under [section 75(1)(b)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of that Act must be notified to the Director-General before importation, manufacture, sale, or use as an agricultural compound.
 
-(3) The exemption in this clause does not obviate the need for compliance with provisions of Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act if the agricultural compound or veterinary medicine is intended for export in circumstances that would require an official assurance to be issued, and the official assurance may only be issued on the basis of compliance with those provisions.
+(3) The exemption in this clause does not obviate the need for compliance with any applicable requirements of [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act if the agricultural compound or veterinary medicine (including any petfood within this description) is intended for export in circumstances that would require an official assurance to be issued, and the official assurance may only be issued on the basis of compliance with those requirements.
 
-(3A) The exemption in this clause does not obviate the need for a risk management programme in respect of rendering operations or blood-drying operations that require a risk management programme under clause [20](#DLM9887).
+(4) The exemption in this clause does not obviate the need for a risk management programme in respect of rendering operations or blood-drying operations that require a risk management programme under [clause 20](#DLM9887).
 
-(4) This clause applies on and after the date of commencement of the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576).
+(5) The exemption in this clause does not obviate the need to comply with any applicable requirements of [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act in relation to petfood that is raw meat or other animal material or animal product that results from the death of the source animal unless—
+
+- (a) the raw meat or animal material or animal product has been rendered; or
+- (b) the raw meat or animal material or animal product—
+  - (i) is acquired in a ready-for-sale state; and
+  - (ii) has been subject to primary processing in accordance with a registered risk management programme by an earlier processor.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27) by inserting the words “or processing of dairy material, being products or material” after the words “animal products”.
-- Subclause (2) was amended, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27) by inserting the words “or processing of dairy material, being products or material” after the words “animal products”.
-- Subclause (3A) was inserted, as from 20 November 2001, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/336-animal-products-exemptions-and-inclusions-amendment-order-no-2-2001.md) Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2001 (SR 2001/336).
+- Clause 7: substituted, on 30 June 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2008 (SR 2008/63).
 
 </details>
 
@@ -178,9 +196,12 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 
 (2) The exemption in this clause does not apply to the processing of ice cream.
 
+(3) The exemption in this clause does not obviate the need for compliance with any applicable provisions of [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act if the product or material to which this clause applies is intended for export in circumstances that would require an official assurance to be issued, and the official assurance may be issued only on the basis of compliance with those provisions.
+
 <details><summary>Amendment history</summary>
 
 - Clause 7B was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 7B(3): added, on 30 June 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2008 (SR 2008/63).
 
 </details>
 
@@ -637,3 +658,17 @@ This order, which is made under sections [9](../../../act/public/1999/93-animal-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 19 October 2000.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Animal Products (Exemptions and Inclusions) Order 2000. It incorporates all the amendments to the Animal Products (Exemptions and Inclusions) Order 2000 as at 30 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Animal Products (Exemptions and Inclusions) Amendment Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) (SR 2008/63)
