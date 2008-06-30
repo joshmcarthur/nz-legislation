@@ -10,9 +10,9 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2007-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2007
+**Version as at:** 30 June 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -211,7 +211,7 @@ In this building code unless the context otherwise requires, words shall have th
 
 **Amenity** means an attribute of a *building* which contributes to the health, physical independence, and well being of the *building's* users but which is not associated with disease or a specific illness.
 
-**approved temperature data** means the temperature data contained in A I Tomlinson and J Sansom, Temperature Normals for New Zealand for the period 1961 to 1990 (NIWA, ISBN 0478083343)
+**approved temperature data** means the temperature data contained in A I Tomlinson and J Sansom, *Temperature Normals for New Zealand for the period 1961 to 1990* (NIWA, ISBN 0478083343)
 
 **Building** has the meaning ascribed to it by section 3 of the Act as follows
 
@@ -400,7 +400,7 @@ meaning of *building*—
 - (a) the value of 12; and
 - (b) the sum of all the heating degrees (calculated using the approved temperature data) for all of the heating months of the year
 
-**heating energy**, in relation to a *building*, means the energy from a *network utility operator* or a depletable resource (expressed in kilowatt-hours, and calculated using the Building Research Association of New Zealand's *ALF 3*, The 'Annual Loss Factor Method', A design tool for energy efficient houses (3rd edition, April 2000) or some other method that can be correlated with that manual) needed to maintain the building at all times within a year at a constant internal temperature under the following standard conditions
+**heating energy**, in relation to a *building*, means the energy from a *network utility operator* or a depletable resource (expressed in kilowatt-hours, and calculated using the Building Research Association of New Zealand's *ALF 3*, *The “Annual Loss Factor Method”, A design tool for energy efficient houses* (3rd edition, April 2000) or some other method that can be correlated with that manual) needed to maintain the building at all times within a year at a constant internal temperature under the following standard conditions
 
 - (a) a continuous temperature of 20°C throughout the building:
 - (b) an air change rate of 1 change per hour or the actual air leakage rate, whichever is the greater:
@@ -1739,11 +1739,11 @@ and includes any road.
 | **H1.3.1** The *building* envelope enclosing spaces where the temperature or humidity (or both) are modified must be constructed to— |  |
 | (a) provide *adequate thermal resistance*; and |  |
 | (b) limit uncontrollable airflow. |  |
-| **H1.3.2A** *Buildings* must be constructed to ensure that,— | Performance H1.3.2A applies only to *Housing*. |
-| (a) if they are *buildings* in *climate zone 3*, their *building performance index* does not exceed 1.55; and |  |
-| (b) if they are *buildings* in *climate zone 1* or in *climate zone 2* and are in a warm location, their old measure *building performance index* does not exceed 0.13; and |  |
-| (c) if they are *buildings* in *climate zone 1* or *climate zone 2* and are in a *cool location*, their *old measure building performance index* does not exceed 0.12. |  |
-| **H1.3.2B** For the purposes of performance H1.3.2A, a *building* partly in *climate zone 3* and partly in *climate zone 2* must be treated as if it were a building in *climate zone 2*. |  |
+| **H1.3.2C** *Buildings* must be constructed to ensure that,— | Performance H1.3.2C applies only to *Housing*. |
+| (a) if they are *buildings* in *climate zone 2* or *climate zone 3*, their *building performance index* does not exceed 1.55; and |  |
+| (b) if they are *buildings* in *climate zone 1* and are in a *warm location*, their *old measure building performance index* does not exceed 0.13; and |  |
+| (c) if they are *buildings* in *climate zone 1* and are in a *cool location*, their *old measure building performance index* does not exceed 0.12. |  |
+| **H1.3.2D** For the purpose of performance H1.3.2C, a *building* partly in *climate zone 2* and partly in *climate zone 1* must be treated as if it were a building in *climate zone 1*. |  |
 | **H1.3.3** Account must be taken of physical conditions likely to affect energy performance of *buildings*, including— |  |
 | (a) the thermal mass of *building elements*; and |  |
 | (b) the building orientation and shape; and |  |
@@ -1761,9 +1761,11 @@ and includes any road.
 <details><summary>Amendment history</summary>
 
 - Clause H1 was substituted, as from 29 December 2000, by regulation 5 Building Amendment Regulations 2000 (SR 2000/119).
-- Schedule 1 clause H1.3.2: revoked, on 31 October 2007, by [regulation 5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359) of the Building Amendment Regulations (No 2) 2007 (2007/226).
-- Schedule 1 clause H1.3.2A: inserted, on 31 October 2007, by [regulation 5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359) of the Building Amendment Regulations (No 2) 2007 (2007/226).
-- Schedule 1 clause H1.3.2B: inserted, on 31 October 2007, by [regulation 5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359) of the Building Amendment Regulations (No 2) 2007 (2007/226).
+- Schedule 1 clause H1.3.2: revoked, on 31 October 2007, by [regulation 5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2A: revoked, on 31 October 2007, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2B: revoked, on 31 October 2007, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2C: inserted, on 31 October 2007, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2D: inserted, on 31 October 2007, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 
 </details>
 
@@ -1798,13 +1800,9 @@ The Right Hon. Helen Clark presiding in Council
 
 Pursuant to [section 400](../../../act/public/2004/72-building-act-2004.md#DLM309067) of the Building Act 2004, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister (as defined by [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of that Act) made, as required by [section 403(2)](../../../act/public/2004/72-building-act-2004.md#DLM309071) of that Act, after he or she became satisfied that the chief executive (as so defined) has consulted in accordance with [section 403(3)](../../../act/public/2004/72-building-act-2004.md#DLM309071) and [(4)](../../../act/public/2004/72-building-act-2004.md#DLM309071) of that Act, makes the following regulations.
 
-<a id="DLM445327"></a>
-
 #### 1 Title
 
 These regulations are the Building Amendment Regulations (No 2) 2007.
-
-<a id="DLM445328"></a>
 
 #### 2 Commencement
 
@@ -1813,8 +1811,6 @@ These regulations are the Building Amendment Regulations (No 2) 2007.
 (2) Regulation [6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) comes into force on 30 June 2008.
 
 (3) Regulation [7](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) comes into force on 30 September 2008.
-
-<a id="DLM445365"></a>
 
 #### 8 Saving: building work not affected by amendments
 
@@ -1844,7 +1840,7 @@ Date of notification in *Gazette*: 16 August 2007.
 
 ### 1 General
 
-This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the Building Regulations 1992 as at 31 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the Building Regulations 1992 as at 30 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1852,4 +1848,4 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Building Amendment Regulations (No 2) 2007 (SR 2007/226): [regulations 4](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330), [5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359), [8](#DLM445365)
+[Building Amendment Regulations (No 2) 2007](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445321) (SR 2007/226)
