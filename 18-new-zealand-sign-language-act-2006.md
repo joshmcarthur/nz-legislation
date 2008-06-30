@@ -9,13 +9,19 @@ assent: "2006-04-10"
 
 # New Zealand Sign Language Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/18/en/2006-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/18/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2008
 
 **Assent:** 10 April 2006
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+The New Zealand Sign Language Act 2006 is administered by the Ministry of Social Development.
 
 <a id="DLM372757"></a>
 
@@ -55,7 +61,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the distinct linguistic and cultural group of people who are deaf and who use New Zealand Sign Language as their first or preferred language; and
 - (b) people who are deaf and who identify with the group of people referred to in paragraph (a)
 
-**government department** means a Government Department named in Part I of the First Schedule of the Ombudsmen Act 1975
+**government department** means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975
 
 **interpretation**, in relation to New Zealand Sign Language, means—
 
@@ -64,11 +70,11 @@ In this Act, unless the context otherwise requires,—
 
 **legal proceedings** means—
 
-- (a) proceedings before any court or tribunal named in the Schedule; and
+- (a) proceedings before any court or tribunal named in the [Schedule](#DLM372793); and
 - (b) proceedings before any coroner; and
 - (c) proceedings before—
-  - (i) a Commission of Inquiry under the Commissions of Inquiry Act 1908; or
-  - (ii) a tribunal or other body having, by or pursuant to an enactment, the powers or any of the powers of a Commission of Inquiry under the Commissions of Inquiry Act 1908,—
+  - (i) a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); or
+  - (ii) a tribunal or other body having, by or pursuant to an enactment, the powers or any of the powers of a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130),—
 
 that is required to inquire into and report upon any matter of particular interest to the Deaf community
 
@@ -83,7 +89,7 @@ that is required to inquire into and report upon any matter of particular intere
 - (a) the written expression in English or Maori or both of messages expressed in New Zealand Sign Language; and
 - (b) the signed expression in New Zealand Sign Language of words written in English or Maori or both.
 
-1987 No 176 s 2
+1987 No 176 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md)
 
 <a id="DLM372779"></a>
 
@@ -103,13 +109,13 @@ This Act binds the Crown.
 
 New Zealand Sign Language is declared to be an official language of New Zealand.
 
-1987 No 176 s 3
+1987 No 176 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md)
 
 <a id="DLM372783"></a>
 
 #### 7 Right to use New Zealand Sign Language in legal proceedings
 
-(1) In any legal proceedings, any of the following persons may use New Zealand Sign Language, where the person’s first or preferred language is NZSL:
+(1) In any legal proceedings, any of the following persons may use New Zealand Sign Language, where the person's first or preferred language is NZSL:
 
 - (a) any member of the court, tribunal, or body before which the proceedings are being conducted:
 - (b) any party or witness:
@@ -129,20 +135,20 @@ New Zealand Sign Language is declared to be an official language of New Zealand.
 
 (6) Any such regulations or rules of court or other appropriate rules of procedure may make failure to give the required notice a relevant consideration in relation to an award of costs, but no person may be denied the right to use NZSL in any legal proceedings because of any such failure.
 
-1987 No 176 s 4
+1987 No 176 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md)
 
 <a id="DLM372784"></a>
 
 #### 8 Effect of recognition
 
-(1) Subject to section 7, section 6 does not create any legally enforceable rights.
+(1) Subject to [section 7](#DLM372783), [section 6](#DLM372782) does not create any legally enforceable rights.
 
-(2) Nothing in section 6 or section 7—
+(2) Nothing in [section 6](#DLM372782) or [section 7](#DLM372783)—
 
 - (a) affects any right that any person has, otherwise than by virtue of those sections, to seek, receive, or impart any communication in NZSL; or
 - (b) affects the right of any other linguistic community in New Zealand or the right of any person to use the language of that community or person.
 
-1987 No 176 s 5
+1987 No 176 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md)
 
 ### Principles to guide government departments
 
@@ -164,9 +170,9 @@ New Zealand Sign Language is declared to be an official language of New Zealand.
 
 #### 10 Reporting
 
-(1) The Minister may from time to time report on the progress being made in implementing the principles set out in section 9.
+(1) The Minister may from time to time report on the progress being made in implementing the principles set out in [section 9](#DLM372786).
 
-(2) A report under subsection (1) may be included in any report made under section 8(4) of the New Zealand Public Health and Disability Act 2000 on the progress being made in implementing the New Zealand Disability Strategy.
+(2) A report under subsection (1) may be included in any report made under [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 on the progress being made in implementing the New Zealand Disability Strategy.
 
 ### Miscellaneous provisions
 
@@ -187,7 +193,7 @@ New Zealand Sign Language is declared to be an official language of New Zealand.
 
 #### 12 New Zealand Bill of Rights Act 1990 not affected
 
-Nothing in this Act affects the New Zealand Bill of Rights Act 1990.
+Nothing in this Act affects the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
 ### Regulations
 
@@ -206,58 +212,68 @@ Nothing in this Act affects the New Zealand Bill of Rights Act 1990.
 
 ## Schedule Courts and tribunals before which New Zealand Sign Language may be used
 
-s 4
+[s 4](#DLM372761)
 
-**A. Courts**
+- *A. Courts*
+- The Supreme Court
+- The Court of Appeal
+- The High Court
+- District courts
+- The Employment Court
+- Family courts
+- Youth courts
+- The Maori Land Court
+- The Maori Appellate Court
+- The Environment Court
+- *B. Tribunals*
+- The Waitangi Tribunal
+- The Employment Relations Authority
+- The Human Rights Review Tribunal
+- The Motor Vehicle Disputes Tribunals established under [section 82(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188856) of the Motor Vehicle Sales Act 2003
+- The Tenancy Tribunal
+- Disputes Tribunals established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)
 
-The Supreme Court
+**Notes**
 
-The Court of Appeal
+### 1 General
 
-The High Court
+This is a reprint of the New Zealand Sign Language Act 2006. The reprint incorporates all the amendments to the New Zealand Sign Language Act 2006 as at 30 June 2008, as specified in the list of amendments at the end of these notes.
 
-District Courts
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-The Employment Court
+### 2 Status of reprints
 
-Family Courts
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Youth Courts
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-The Maori Land Court
+### 3 How reprints are prepared
 
-The Maori Appellate Court
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
 
-The Environment Court
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-**B. Tribunals**
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
-The Waitangi Tribunal
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
-The Employment Relations Authority
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
-The Human Rights Review Tribunal
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-The Motor Vehicle Disputes Tribunals established under section 82(1) of the Motor Vehicle Sales Act 2003
-
-The Tenancy Tribunal
-
-Disputes Tribunals established under the Disputes Tribunals Act 1988
-
-**Legislative history**
-
-7 April 2004 Introduction (Bill 124–1)
-
-22 June 2004 First reading and referral to Justice and Electoral Committee
-
-18 July 2005 Reported from Justice and Electoral Committee (Bill 124–2)
-
-23 February 2006 Second reading
-
-23 March 2006 Committee of the whole House (Bill 124–3)
-
-6 April 2006 Third reading
-
-10 April 2006 Royal assent
-
-This Act is administered by the Ministry of Social Development.
+### 5 List of amendments incorporated in this reprint (most recent first)
