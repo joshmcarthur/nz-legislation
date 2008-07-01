@@ -10,9 +10,9 @@ gazetted: "2007-06-26"
 
 # Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/170-taupo-district-trout-fishery-licences-fees-and-forms-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/170-taupo-district-trout-fishery-licences-fees-and-forms-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/170-taupo-district-trout-fishery-licences-fees-and-forms-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/170/en/2008-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/170-taupo-district-trout-fishery-licences-fees-and-forms-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/170-taupo-district-trout-fishery-licences-fees-and-forms-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/170-taupo-district-trout-fishery-licences-fees-and-forms-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/170/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2008
+**Version as at:** 1 July 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -20,7 +20,13 @@ A general outline of these changes is set out in the notes at the end of this re
 
 The Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007 is administered by the Department of Conservation.
 
-Pursuant to [sections 48A(2A)](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the Conservation Act 1987 and [section 14(11)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926, the Minister of Conservation, with the concurrence of the Tuwharetoa Maori Trust Board, gives the following notice.
+<details><summary>Amendment history</summary>
+
+- Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007: revoked, on 1 July 2008, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/177-taupo-district-trout-fishery-licences-fees-and-forms-notice-2008.md) of the Taupo District Trout Fishery Licences, Fees, and Forms Notice 2008 (SR 2008/177).
+
+</details>
+
+Pursuant to [sections 48A(2A)](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) and [section 14(11)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921), the Minister of Conservation, with the concurrence of the Tuwharetoa Maori Trust Board, gives the following notice.
 
 **Notice**
 
@@ -121,7 +127,7 @@ The Taupo District Trout Fishery Licences, Fees, and Forms Notice 2006 (SR 2006/
 
 ## Schedule Licence fees payable for taking trout in Taupo District
 
-[cls 5-8](#DLM440638)
+[cls 5–8](#DLM440638)
 
 |  |  |
 | --- | --- |
@@ -139,22 +145,6 @@ Dated at Wellington this 21st day of June 2007.
 
 Chris Carter,<br>Minister of Conservation.
 
-<a id="DLM1301806"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on 1 July 2007,—
-
-- fixes the forms and classes of fishing licences within the Taupo District:
-- fixes the scope and effect of those classes of licences:
-- fixes the fees payable for fishing licences in the Taupo District.
-
-These fees have been set to recover the costs of management of the Taupo Fishery.
-
-This notice revokes the Taupo District Trout Fishery Licences, Fees, and Forms Notice 2006. It increases the fee for an adult's whole-season licence.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 June 2007.
@@ -163,7 +153,7 @@ Date of notification in *Gazette*: 26 June 2007.
 
 ### 1 General
 
-This is a reprint of the Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007. The reprint incorporates all the amendments to the Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007 as at 1 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007. The reprint incorporates all the amendments to the Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007 as at 1 July 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -203,3 +193,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taupo District Trout Fishery Licences, Fees, and Forms Notice 2008 (SR 2008/177): [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/177-taupo-district-trout-fishery-licences-fees-and-forms-notice-2008.md)
