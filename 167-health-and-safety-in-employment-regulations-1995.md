@@ -2,6 +2,7 @@
 title: "Health and Safety in Employment Regulations 1995"
 work: "secondary-legislation/pco-drafted/1995/167"
 number: "SR 1995/167"
+made: "1995-08-21"
 gazetted: "1995-08-24"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1995-08-24"
 
 # Health and Safety in Employment Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Labour.
 
@@ -197,7 +204,13 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
-**Wholesome**, in relation to water, means complying with the standards set out in the document published by the Ministry of Health in 1995 entitled “Drinking-Water Standards for New Zealand 1995”.
+**wholesome**, in relation to water, means complying with the drinking-water standards issued or adopted under [section 69O](../../../act/public/1956/65-health-act-1956.md#DLM1410272) of the Health Act 1956
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **wholesome**: substituted, on 1 July 2008, by [section 19](../../../act/public/2007/92-health-drinking-water-amendment-act-2007.md#DLM970058) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+
+</details>
 
 <a id="DLM202723"></a>
 
@@ -1411,3 +1424,17 @@ These regulations come into force on 2 October 1995.
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 August 1995.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Health and Safety in Employment Regulations 1995. It incorporates all the amendments to the Health and Safety in Employment Regulations 1995 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../../../act/public/2007/92-health-drinking-water-amendment-act-2007.md#DLM970058)
