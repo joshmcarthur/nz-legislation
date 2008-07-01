@@ -2,6 +2,7 @@
 title: "Agricultural Compounds and Veterinary Medicines (Fees and Charges) Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/135"
 number: "SR 2002/135"
+made: "2002-05-27"
 gazetted: "2002-05-30"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2002-05-30"
 
 # Agricultural Compounds and Veterinary Medicines (Fees and Charges) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/135-agricultural-compounds-and-veterinary-medicines-fees-and-charges-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/135-agricultural-compounds-and-veterinary-medicines-fees-and-charges-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/135-agricultural-compounds-and-veterinary-medicines-fees-and-charges-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/135/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/135-agricultural-compounds-and-veterinary-medicines-fees-and-charges-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/135-agricultural-compounds-and-veterinary-medicines-fees-and-charges-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/135-agricultural-compounds-and-veterinary-medicines-fees-and-charges-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/135/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Forestry.
 
@@ -54,9 +61,15 @@ In these regulations, unless the context otherwise requires,—
 
 (2) The fees and charges are inclusive of goods and services tax.
 
-(3) A fee or charge that is payable annually must be paid in every year by 1 July.
+(3) A fee or charge that is payable annually must be paid in every year by 1 October.
 
 (4) A fee or charge that is expressed to be per hour applies also for part of an hour.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(3): amended, on 1 July 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/122-agricultural-compounds-and-veterinary-medicines-fees-and-charges-amendment.md) of the Agricultural Compounds and Veterinary Medicines (Fees and Charges) Amendment Regulations 2008 (SR 2008/122).
+
+</details>
 
 <a id="DLM127811"></a>
 
@@ -66,56 +79,52 @@ The Agricultural Compounds and Veterinary Medicines (Fees) Regulations 2001 (SR 
 
 <a id="DLM127812"></a>
 
-## Schedule Fees and charges payable under [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576)
+## Schedule Fees and charges payable under Agricultural Compounds and Veterinary Medicines Act 1997
 
 r [4](#DLM127810)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: substituted, on 1 July 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/122-agricultural-compounds-and-veterinary-medicines-fees-and-charges-amendment.md) of the Agricultural Compounds and Veterinary Medicines (Fees and Charges) Amendment Regulations 2008 (SR 2008/122).
+
+</details>
+
 <a id="DLM127813"></a>
 
-### 1 Fees and charges payable for setting standards
+### Part 1 Fees and charges payable for setting standards
 
-|  |  |  |
-| --- | --- | --- |
 | **Function, power, or duty for which fee or charge payable** | **Fee or charge** | **Fee or charge payable by** |
-| For setting standards to identify and evaluate risks and benefits under section [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Act | $243 for a registered trade name product intended for use on food animals or food crops | Payable by—<br>- (a) the applicant to register the trade name product:<br>- (b) the registrant annually after the year of registration |
-|  | $164.25 for a registered trade name product intended for use on non-food animals or non-food crops | Payable by—<br>- (a) the applicant to register the trade name product:<br>- (b) the registrant annually after the year of registration |
-|  | $243 for a product of an agricultural compound listed in Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) and intended for use on food animals or food crops | Payable by the importer or manufacturer when a report must be supplied under regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) of the [Agricultural Compounds and Veterinary Medicines Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) |
-|  | $164.25 for a product of an agricultural compound listed in Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) and intended for use on non-food animals or non-food crops | Payable by the importer or manufacturer when a report must be supplied under regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) of the [Agricultural Compounds and Veterinary Medicines Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) |
-| For participating in national and international forums, having regard to New Zealand's international obligations, assurances, and reputation in identifying risks and benefits under section [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Act | $13.57 for a registered trade name product | Payable by—<br>- (a) the applicant to register the trade name product:<br>- (b) the registrant annually after the year of registration |
+| --- | --- | --- |
+| For—<br>- (a) setting standards to identify and evaluate risks and benefits under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Act; and<br>- (b) participating in national and international forums, having regard to New Zealand's international obligations, assurances, and reputation in identifying risks and benefits under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Act | $545.62 | Payable annually by each—<br>- (a) registrant:<br>- (b) person who holds an exemption under [section 8C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100249) of the Act:<br>- (c) person who has obtained approval of an operating plan:<br>- (d) recognised person |
 
 <a id="DLM127815"></a>
 
-### 2 Fees and charges payable for compliance and monitoring
+### Part 2 Fees and charges payable for compliance and monitoring
 
-|  |  |  |
-| --- | --- | --- |
 | **Function, power, or duty for which fee or charge payable** | **Fee or charge** | **Fee or charge payable by** |
-| For an application for an inspector to give authority or clearance under section [5](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415063) or section [6](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415064) of the Act | $57.38 per hour | Payable by the importer |
-| For monitoring compliance with the Act and regulations made under the Act | $78.19 for a registered trade name product | Payable by the registrant—<br>- (a) on the registration of the trade name product; and<br>- (b) annually after the year of registration |
-|  | $78.19 for a product of an agricultural compound listed in Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) | Payable by the importer or manufacturer when a report must be supplied under regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) of the [Agriculture Compounds and Veterinary Medicines Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) |
-| For monitoring compliance with conditions imposed (whether on the registrant, manufacturer, seller, purchaser, or user) under the Act or regulations made under the Act | $121.50 per hour plus actual cost of disbursements | Payable by the person to whom the conditions apply |
-| For inspection for the purpose of enforcing provisions of the Act or regulations made under the Act | $121.50 per hour plus actual cost of disbursements | Payable by the person being inspected |
+| --- | --- | --- |
+| For an application for an inspector to give authority or clearance under [section 5](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415063) or [6](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415064) of the Act | $100 per hour plus actual cost of disbursements | Payable by the importer |
+| For monitoring compliance with conditions imposed (whether on the registrant, importer, manufacturer, seller, purchaser, or user) under the Act or regulations made under the Act | $149.60 per hour plus actual cost of disbursements | Payable by the person to whom the conditions apply |
+| For inspection for the purpose of enforcing provisions of the Act or regulations made under the Act | $149.60 per hour plus actual cost of disbursements | Payable by the person being inspected |
+| For the recall of an agricultural compound under [section 35G](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101363) of the Act | $149.60 per hour plus actual cost of disbursements | Payable by the person holding the agricultural compound |
 
 <a id="DLM127817"></a>
 
-### 3 Fees and charges payable for applications, accreditations, and registers
+### Part 3 Fees and charges payable for applications, accreditations, and registers
 
-|  |  |  |
-| --- | --- | --- |
 | **Function, power, or duty for which fee or charge payable** | **Fee or charge** | **Fee or charge payable by** |
-| For responding to enquiries about form and content of applications under section [10](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415072) of the Act | $121.50 per hour plus actual cost of disbursements | Payable by the enquirer |
-| For considering applications for waiver of notice under section [15](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415079) of the Act | $121.50 per hour plus actual cost of disbursements | Payable by the applicant |
-| For assessing whether an application to register a trade name product complies with section [10](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415072) of the Act | $364.50 plus actual cost of disbursements | Payable by the applicant |
-| For considering an application to register a trade name product or to vary 1 or more conditions on a registered trade name product | $121.50 per hour plus actual cost of disbursements | Payable by the applicant |
-| For considering an application for approval of, amendment to, or revocation of a code of practice under section [28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act | $121.50 per hour plus actual cost of disbursements | Payable by the applicant |
-| For considering an application to be appointed as an accredited person under section [62](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415141) of the Act— |  |  |
-| (a) as a data or risk assessor: | $121.50 per hour | Payable by the applicant |
-| (b) as an auditor of systems or facilities | $121.50 per hour | Payable by the applicant |
+| --- | --- | --- |
+| For responding to enquiries about form and content of applications under [section 10](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415072) of the Act | $149.60 per hour plus actual cost of disbursements | Payable by the enquirer |
+| For considering applications for waiver of notice under [section 15](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415079) of the Act | $149.60 per hour plus actual cost of disbursements | Payable by the applicant |
+| For assessing whether an application to register a trade name product complies with [section 10](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415072) of the Act | $545.62 plus actual cost of disbursements | Payable by the applicant |
+| For considering an application to register a trade name product or to vary 1 or more conditions on a registered trade name product | $149.60 per hour plus actual cost of disbursements | Payable by the applicant |
+| For considering an application for approval of, amendment to, or revocation of an operating plan under [section 28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act | $149.60 per hour plus actual cost of disbursements | Payable by the applicant |
+| For recognising a person under [section 62](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415141) of the Act | $149.60 per hour | Payable by the recognised person |
 | For registering a trade name product in the register of trade name products or for varying 1 or more conditions on a registered trade name product | $486 | Payable on application by the applicant |
-| For specifying in the register of registered trade name products a product listed in Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) | $121.50 | Payable by the importer or manufacturer when the first report must be supplied under regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) of the [Agricultural Compounds and Veterinary Medicines Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) |
-| For maintaining the register of registered trade name products | $121.50 for a registered trade name product | Payable annually by the registrant after the year of registration |
-|  | $60.75 for a product of an agricultural compound listed in Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) | Payable by the importer or manufacturer when the subsequent reports must be supplied under regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) of the [Agricultural Compounds and Veterinary Medicines Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) |
-| For inspecting the register of registered trade name | $121.50 per hour for each inspection | Payable at completion of the inspection by the person inspecting the register |
+| For inspecting the register of registered trade names | $149.60 per hour for each inspection | Payable at completion of the inspection by the person inspecting the register |
+| For considering whether to approve under [section 8C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100249) of the Act the importation, manufacture, sale, or use of an agricultural compound without registration | $149.60 per hour plus actual cost of disbursements | Payable by the person seeking the approval |
+| For suspension under [section 30A](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101343) of the Act of the registration of a trade name product registered under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act | $149.60 per hour plus actual cost of disbursements | Payable by the registrant |
+| For considering whether to issue a certificate of compliance under [section 35A](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101356) of the Act | $149.60 per hour plus actual cost of disbursements | Payable by the applicant |
 
 Diane Wilderspin,
 
@@ -132,3 +141,17 @@ These regulations, which come into force on 1 July 2002, prescribe new fees and 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 May 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Agricultural Compounds and Veterinary Medicines (Fees and Charges) Regulations 2002. It incorporates all the amendments to the Agricultural Compounds and Veterinary Medicines (Fees and Charges) Regulations 2002 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Agricultural Compounds and Veterinary Medicines (Fees and Charges) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/122-agricultural-compounds-and-veterinary-medicines-fees-and-charges-amendment.md) (SR 2008/122)
