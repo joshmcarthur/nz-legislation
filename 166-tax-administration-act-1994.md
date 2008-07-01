@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2008
+**Version as at:** 1 July 2008
 
 **Assent:** 20 December 1994
 
@@ -4746,6 +4746,8 @@ A share user under a share-lending arrangement who pays a replacement payment to
   - (ii) whose annual gross income for the tax year in which they last filed a return of income is more than $2,000,000:
 - (j) a person in an accounting year who reasonably believes their annual gross income for the tax year that corresponds to the next accounting year will be more than $2,000,000:
 - (k) a person who derives in a tax year an amount that is exempt income under sections CW 38(2), CW 39(2), CW 40 to CW 52, and CW 63 of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
+- (kb) a Board of Trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+- (kc) a tertiary education institution that is established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (l) a person to whom section DV 8 of the Income Tax Act 2007 applies and who would, but for that section, have net income of an amount less than the amount set out in the section for their most recently ended accounting year.
 
 (3) The person must apply in writing to the Commissioner, and the application must—
@@ -4760,6 +4762,8 @@ A share user under a share-lending arrangement who pays a replacement payment to
 <details><summary>Amendment history</summary>
 
 - Section 32E: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 32E(2)(kb): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(2)(kc): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -5063,8 +5067,8 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
   - (ii) Interest or a dividend that is subject to the RWT rules; or
   - (iii) Interest or a dividend that does not have a New Zealand source; or
   - (iiib) a taxable Maori authority distribution; or
-  - (iiic) *\[Not-in-force\]*
-  - (iv) a source or sources other than those listed in subparagraphs [(i) to (iiib)](#DLM351039) and the total amount derived is $200 or less; and
+  - (iiic) a personal service rehabilitation payment for a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
+  - (iv) a source or sources other than those listed in subparagraphs (i) to (iiic) and the total amount derived is $200 or less; and
   - (iv) *\[Repealed\]*
 - (b) Derives a total of $200 or less of—
   - (i) income that is subject to the PAYE rules in relation to which the person's obligations under those rules are not met; and
@@ -5110,7 +5114,9 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - (c) Is not a cash basis person; or
 - (cb) *\[Repealed\]*
 - (d) received total income of more than $200 that included—
-  - (i) a schedular payment, not being an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
+  - (i) a schedular payment, if it is not—
+    - (A) an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
+    - (B) income that is a personal service rehabilitation payment for a claimantunder the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
   - (ii) beneficiary income; or
 - (d) *\[Repealed\]*
 - (db) *\[Repealed\]*
@@ -5155,7 +5161,9 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Subsection (1)(a) (the part before subpara (i)) was amended, as from 1 April 2005, by section [183](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401602) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “assessable income” for “gross income”.
 - Subsection (1)(a)(iii) was amended by section [75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting “or” for “and” with application as from the 2002-03 income year.
 - Subsection (1)(a)(iiib) was inserted by section [107(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2004-05 income year.
+- Section 33A(1)(a)(iiic): inserted, on 1 July 2008, by [section 197(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(a)(iv) was inserted by section [75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2002-03 income year.
+- Section 33A(1)(a)(iv): amended, on 1 July 2008, by [section 197(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(a)(iv), as inserted by section 75(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002, was amended by section [107(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting “subparagraphs (i) to (iiib)” for “subparagraphs (i) to (iii)” with application as from the 2004-05 income year.
 - A second subsection (1)(a)(iv) was inserted, as from 26 March 2003, by section [90(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004-05 income year.
 - Subsection (1)(a)(iv), as inserted by section 90(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003, was repealed by section [107(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2004-05 income year.
@@ -5229,6 +5237,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 -
 - Second subsection (2)(d) was repealed by section [107(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2002-03 income year.
 - Subsection (2)(d) was substituted by section [75(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2001-02 income year.
+- Section 33A(2)(d)(i): substituted, on 1 July 2008, by [section 197(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(2)(db): repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(db): inserted, on 19 December 2007, by [section 197(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - First section 33A(2)(e): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -5283,6 +5292,25 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM1412108"></a>
+
+#### 33C Return not required for certain providers of personal services
+
+A natural person who derives income in an income year for providing personal services to a person who is a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is not required to furnish a return of income for the corresponding tax year if—
+
+- (a) a personal service rehabilitation payment is made for the claimant and for the personal services; and
+- (b) the taxable income of the person does not exceed $14,000 for the tax year; and
+- (c) tax is withheld at the rate of 15% or 12.5% from the personal service rehabilitation payment; and
+- (d) the person is not required to furnish a return of income under [section 33A(1)](#DLM351039) for the tax year, ignoring for the purposes of that section income from providing personal services for which personal service rehabilitation payments are made.
+
+<details><summary>Amendment history</summary>
+
+- Section 33C: inserted, on 1 July 2008, by [section 198](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172157) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33C(b): amended, on 1 July 2008, by [section 11(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33C(c): amended, on 1 July 2008, by [section 11(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM351124"></a>
 
@@ -21618,27 +21646,11 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 #### 197 Annual returns of income not required
 
-(1) After section 33A(1)(a)(iiib), the following is inserted:
+(1) *Amendment incorporated in the principal Act*
 
-> - (iiic) a personal service rehabilitation payment for a claimant under the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+(2) *Amendment incorporated in the principal Act*
 
-.
-
-2008-07-01
-
-Skeleton Tax Administration Act 1994
-
-remove text from subprovs (1)-(3) once this amendment has been compiled — replace with “amendment incorporated in principal act?
-
-(2) In section 33A(1)(a)(iv), “(iiib)” is replaced by “(iiic)”.
-
-(3) Section 33A(2)(d)(i) is replaced by the following:
-
-> - (i) a schedular payment, if it is not—
->   - (A) an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
->   - (B) income that is a personal service rehabilitation payment for a claimantunder the Injury Prevention, Rehabilitation, and Compensation Act 2001:
-
-.
+(3) *Amendment incorporated in the principal Act*
 
 (4) *Amendment incorporated in the principal Act*
 
@@ -21926,7 +21938,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 29 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -21934,7 +21946,7 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 10(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032), [54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109)
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 10(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032), [11(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033), [54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107), [55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109)
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): [sections 28](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) and [29](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185184)
 
