@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 1 July 2008
 
 **Assent:** 26 July 1989
 
@@ -5056,20 +5056,21 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 | Name or description of organisation | SOI<br>139 | Annual report<br>150 | SSP<br>153 | Securities<br>161 | Borrowing<br>162 | Guarantees<br>163 | Derivatives<br>164 | Surplus<br>165 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
-| Asia New Zealand Foundation |  |  | ✓ |  |  |  |  |  |
-| New Zealand Fish and Game Council and Fish and Game Councils |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| Leadership Development Centre Trust |  |  | ✓ |  |  |  |  |  |
+| Asia New Zealand Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Leadership Development Centre Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Game Bird Habitat Trust Board |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
 | New Zealand Lottery Grants Board |  |  |  |  |  |  |  |  |
-| New Zealand Game Bird Habitat Trust Board |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| New Zealand Government Property Corporation |  |  |  |  |  |  |  | ✓ |
 | Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |
-| Pacific Co-operation Foundation |  |  | ✓ |  |  |  |  |  |
-| Pacific Island Business Development Trust |  |  | ✓ |  |  |  |  |  |
-| Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| Reserves Boards as defined in section 2 of the Reserves Act 1977 |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| Pacific Co-operation Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Pacific Island Business Development Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Research and Education Advanced Network New Zealand Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| Reserves Boards as defined in section 2 of the Reserves Act 1977 |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Road Safety Trust |  |  |  |  |  |  |  |  |
-| Sentencing Council |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Transferee companies under the New Zealand Railways Corporation Restructuring Act 1990 in which the Crown holds 50% or more of the issued ordinary shares | ✓ | ✓ |  |  |  |  |  |  |
+| Sentencing Council |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
+| Transferee companies under the New Zealand Railways Corporation Restructuring Act 1990 in which the Crown holds 50% or more of the issued ordinary shares | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5121,11 +5122,12 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 - Land Transport New Zealand: this item was inserted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Land Transport Safety Authority of New Zealand: inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
 - Land Transport Safety Authority of New Zealand: this item was omitted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-- Legal Services Agency: this item was substituted for the item “Legal Services Board”, as from 1 February 2001, by section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
 - Learning Media Limited: inserted, as from 25 June 1993, section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) Education Amendment Act 1993 (1993 No 51).
+- Legal Services Agency: this item was substituted for the item “Legal Services Board”, as from 1 February 2001, by section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
 - Management Development Centre Trust: inserted, as from 24 November 1994, by clause [2](../../../secondary-legislation/pco-drafted/1994/235-public-finance-crown-entities-order-1994.md#DLM196828) Public Finance (Crown Entities) Order 1994 (SR 1994/235).
 - Maritime Safety Authority of New Zealand: inserted, as from 20 August 1993, section 20(1) Maritime Transport Act 1993 (1993 No 89).
 - Mental Health Commission: inserted, as from 1 April 1998, by section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) Mental Health Commission Act 1998 (1998 No 5).
+- Schedule 4 National Pacific Radio Trust: inserted, on 1 July 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374406) of the Public Finance (National Pacific Radio Trust) Order 2008 (SR 2008/167).
 - New Zealand Antarctic Institute: inserted, as from 1 July 1996, by section [18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) New Zealand Antarctic Institute Act 1996 (1996 No 38).
 - New Zealand Blood Service: inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - New Zealand Fish and Game Council: inserted, as from 25 November 1994, by section 4 Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
@@ -5428,12 +5430,14 @@ Section [16](#DLM161621)
 
 ### 1 General
 
-This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Public Finance Act 1989 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Public Finance Act 1989 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Public Finance (National Pacific Radio Trust) Order 2008](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374400) (SR 2008/167)
 
 Sentencing Council Act 2007 (2007 No 25): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md)
