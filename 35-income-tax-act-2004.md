@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2008
 
 **Assent:** 7 May 2004
 
@@ -4207,11 +4207,31 @@ amountemployeeemployerincomepay
 
 ### Tax credits
 
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 July 2008, by [section 14](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171726) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM247602"></a>
 
-#### CE 12 Tax credits under section LD 1B added to caregiver's income
+#### CE 12 Tax credits under section LD 1B added to provider's income
 
-*\[Not-in-force\]*
+**When this section applies**
+
+(1) This section applies when a person is allowed under section LD 1B (Tax deductions from certain accident compensation payments: credit allowed to provider) a credit against the person's income tax liability in an income year.
+
+**Income**
+
+(2) An amount equal to the credit is income of the person in the income year, if the amount is not income under any other provision.
+
+income, income year, payment
+
+<details><summary>Amendment history</summary>
+
+- Section CE 12: added, on 1 July 2008, by [section 14](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171726) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM247603"></a>
 
@@ -4250,13 +4270,8 @@ amountemployeeemployerincomepay
   - (v) continued compensation under section 138; or
 - (d) a payment under the Accident Insurance Act 1998 of weekly compensation that is not recovered or recoverable:
 - (e) a payment under a policy of personal accident or sickness insurance under section 188(1)(a) of the Accident Insurance Act 1998 (as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000) of compensation for loss of earnings or loss of potential earning capacity as it relates to workrelated personal injury:
-- (f) a payment under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) by the Corporation of weekly compensation that is not recovered or recoverable under section [248](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103114) of that Act
-
-<details><summary>Amendment history</summary>
-
-- accident compensation payment: paragraphs (a), (b), (d), and (e) of this definition were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
-
-</details>
+- (f) a payment under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) by the Corporation of weekly compensation that is not recovered or recoverable under section [248](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103114) of that Act:
+- (g) a personal service rehabilitation payment for a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 **education grant** means a basic grant or an independent circumstances grant under regulations made under section [303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -4272,13 +4287,17 @@ amountemployeeemployerincomepay
 
 </details>
 
-accident compensation paymentamount, chief executive of the department currently responsible for administering the Social Security Act 1964education grantincome, income-tested benefitliving alone paymentNew Zealand superannuationpension, veteran's pensionyear
+accident compensation paymentamount, chief executive of the department currently responsible for administering the Social Security Act 1964education grantincome, income-tested benefitliving alone paymentNew Zealand superannuationpension, personal service rehabilitation payment, veteran's pensionyear
 
 1994 No 164 s CC 1
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) to (g) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
+- accident compensation payment: paragraphs (a), (b), (d), and (e) of this definition were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+- Section CF 1(2) **accident compensation payment** paragraph (f): amended, on 1 July 2008, by [section 15(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171730) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CF 1(2) **accident compensation payment** paragraph (g): added, on 1 July 2008, by [section 15(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171730) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CF 1 list of defined terms **personal service rehabilitation payment**: inserted, on 1 July 2008, by [section 15(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171730) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -7650,9 +7669,20 @@ accident insurance contractexempt incomefriendly societyinterestleasepayment rel
 
 <a id="DLM248959"></a>
 
-#### CW 28B Payment to claimant of certain accident compensation payments
+#### CW 28B Payment of certain accident compensation payments
 
-*\[Not-in-force\]*
+The amount paid to a person (the **claimant**) for an income year as a personal service rehabilitation payment for the person under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is exempt income of the claimant if—
+
+- (a) the claimant pays an amount to another person for providing a key aspect of social rehabilitation referred to in the definition of personal service rehabilitation payment in [section OB 1](#DLM1278801); and
+- (b) the amount paid by the claimant for a key aspect of social rehabilitation for the income year is equal to or more than the amount of personal service rehabilitation payments, after any deduction of tax under this Act, paid to the claimant for the year.
+
+exempt income, income year, payment, personal service rehabilitation payment
+
+<details><summary>Amendment history</summary>
+
+- Section CW 28B: inserted, on 1 July 2008, by [section 21](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171740) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM248960"></a>
 
@@ -7806,7 +7836,7 @@ amountassociated personcharitable purpose, council-controlled organisationexempt
 
 **Exclusion: trustees, society, or institution not registered**
 
-(1B) *\[Not-in-force\]*
+(1B) This section does not apply to an amount of income if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
 
 **Exclusion: business income**
 
@@ -7826,6 +7856,8 @@ amountbusinesscharitable purpose, council-controlled organisationexempt incomein
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
+- Section CW 34(1B) heading: inserted, on 1 July 2008, by [section 65](../2005/39-charities-act-2005.md#DLM345502) of the Charities Act 2005 (2005 No 39).
+- Section CW 34(1B): inserted, on 1 July 2008, by [section 65](../2005/39-charities-act-2005.md#DLM345502) of the Charities Act 2005 (2005 No 39).
 - Section CW 34(3): substituted (with effect from 1 April 2005), on 19 December 2007, by [section 23](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171745) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -7839,7 +7871,7 @@ amountbusinesscharitable purpose, council-controlled organisationexempt incomein
 (1) Income derived directly or indirectly from a business carried on by, or for, or for the benefit of a trust, society, or institution of a kind referred to in section [CW 34(1)](#DLM248976) is exempt income if—
 
 - (a) the trust, society, or institution carries out its charitable purposes in New Zealand; and
-- (ab) *\[Not-in-force\]*
+- (ab) the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, registered as a charitable entity; and.
 - (b) no person with some control over the business is able to direct or divert, to their own benefit or advantage, an amount derived from the business.
 
 Subsections [(3) to (8)](#DLM248979) expand on this subsection.
@@ -7924,6 +7956,7 @@ amountassociated personbusinesscharitable purposecompany, council-controlled org
 
 <details><summary>Amendment history</summary>
 
+- Section CW 35(1)(ab): inserted, on 1 July 2008, by [section 66](../2005/39-charities-act-2005.md#DLM345503) of the Charities Act 2005 (2005 No 39).
 - Section CW 35(2): substituted (with effect from 1 April 2005), on 19 December 2007, by [section 24](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171746) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (8)(a), (b)(ix), and (c) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
 - Subsection (8)(b)(i) to (viii) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
@@ -7953,15 +7986,24 @@ amountassociated personbusinesscharitable purposecompany, council-controlled org
 
 **Registration as charitable entity not required until end of income year that follows income year in which deceased died**
 
-(4) *\[Not-in-force\]*
+(4) An amount of income derived by a deceased's executor or administrator that is derived during the period beginning on the deceased's date of death and ending at the end of the income year that follows the income year in which the deceased died is not prevented from being exempt income under this section merely because the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
 
-(5) *\[Not-in-force\]*
+(5) For the purposes of subsection (4), until the end of the income year that follows the income year in which the deceased died, the requirements in [sections CW 34](#DLM248976) and [CW 35](#DLM248979) for the trustee or trustees of the trust, the society, or the institution to be registered as a charitable entity must be disregarded when applying those sections for the purposes of this section.
 
-(6) *\[Not-in-force\]*
+(6) This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
 
 amountbusinessdistributionexempt incomeincomeNew Zealand
 
 1994 No 164 s CB 4(1)(d)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 36(4) heading: added, on 1 July 2008, by [section 67](../2005/39-charities-act-2005.md#DLM345504) of the Charities Act 2005 (2005 No 39).
+- Section CW 36(4): added, on 1 July 2008, by [section 67](../2005/39-charities-act-2005.md#DLM345504) of the Charities Act 2005 (2005 No 39).
+- Section CW 36(5): added, on 1 July 2008, by [section 67](../2005/39-charities-act-2005.md#DLM345504) of the Charities Act 2005 (2005 No 39).
+- Section CW 36(6): added, on 1 July 2008, by [section 67](../2005/39-charities-act-2005.md#DLM345504) of the Charities Act 2005 (2005 No 39).
+
+</details>
 
 <a id="DLM248986"></a>
 
@@ -13354,7 +13396,13 @@ amountbusinessbusiness purposesbusiness useCommissionerdeductionincome yearmotor
 
 <a id="DLM251874"></a>
 
-### Subpart DF Government grants
+### Subpart DF Government grants and compensation
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2008, by [section 36](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171771) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM251875"></a>
 
@@ -13458,9 +13506,43 @@ grant-related suspensory loan
 
 <a id="DLM251883"></a>
 
-#### DF 4 Payment for attendant care by claimant receiving type of accident compensation payments
+#### DF 4 Payment by claimant receiving personal service rehabilitation payment
 
-*\[Not-in-force\]*
+**When this section applies**
+
+(1) This section applies when a person (the **claimant**) is paid a personal service rehabilitation payment for the claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) for an income year, and the amount of the payment is assessable income.
+
+**Deduction**
+
+(2) The claimant is allowed a deduction for the income year of the amount given by subsection (3).
+
+**Formula**
+
+(3) The amount of the deduction allowed under subsection (2) is calculated using the following formula:
+
+|  |
+| --- |
+| amount paid |
+| 1 – tax rate. |
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **amount paid** is the amount paid by the claimant for an income year for a key aspect of social rehabilitation referred to in the definition of personal service rehabilitation payment in [section OB 1](#DLM1278801), to the extent to which the amount is less than the amount of personal service rehabilitation payments, after any deduction of tax under this Act, paid to the claimant for the income year:
+- (b) **tax rate** is the rate at which tax is deducted under this Act from personal service rehabilitation payments for the income year.
+
+**Link with subpart DA**
+
+(5) This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2). The other general limitations still apply.
+
+assessable income, capital limitation, general limitation, general permission, income year, payment, personal service rehabilitation payment, private limitation
+
+<details><summary>Amendment history</summary>
+
+- Section DF 4: added, on 1 July 2008, by [section 37](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171772) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM251884"></a>
 
@@ -47931,6 +48013,66 @@ the employer and the employee, or the PAYE intermediary and the employee, are jo
 
 </details>
 
+<a id="DLM1419974"></a>
+
+#### LD 1B Tax deductions from certain accident compensation payments: credit allowed to provider
+
+(1) This section applies if—
+
+- (a) a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)—
+  - (i) is paid a personal service rehabilitation payment for the claimant for a period, for a key aspect of social rehabilitation referred to in the definition of **personal service rehabilitation payment** in [section OB 1](#DLM1278801) (the **key aspect of social rehabilitation**); and
+  - (ii) pays another person for providing a key aspect of social rehabilitation to the claimant for a period; or
+- (b) the Accident Compensation Corporation pays another person a personal service rehabilitation payment for the claimant for a period, for providing a key aspect of social rehabilitation to the claimant for the period.
+
+(2) The person (the **provider**) is allowed a credit against the provider's income tax liability for the tax year corresponding to the provider's income year that includes the period.
+
+(3) The amount of the credit allowed under subsection (2) is calculated using the following formula:
+
+|  |
+| --- |
+| amount received × tax rate |
+| 1 – tax rate. |
+
+(4) In the formula,—
+
+- (a) **amount received** is the amount paid to the provider for providing a key aspect of social rehabilitation to the claimant for the period, to the extent to which the amount is equal to or less than the amount of the personal service rehabilitation payment for a key aspect of social rehabilitation for the claimant for the period, after any deduction of tax under this Act:
+- (b) **tax rate** is the rate at which tax is deducted from a personal service rehabilitation payment for a key aspect of social rehabilitation for the period.
+
+<details><summary>Amendment history</summary>
+
+- Section LD 1B: inserted, on 1 July 2008, by [section 137](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171982) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM1419981"></a>
+
+#### LD 1C Tax deductions from certain accident compensation payments: credit allowed to claimant
+
+(1) This section applies if—
+
+- (a) a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is paid a personal service rehabilitation payment for the claimant for a period, for a key aspect of social rehabilitation referred to in the definition of **personal service rehabilitation payment** in [section OB 1](#DLM1278801) (the **key aspect of social rehabilitation**); and
+- (b) the claimant pays another person (the **provider**) for providing a key aspect of social rehabilitation to the claimant for the period; and
+- (c) the amount paid to the provider is less than the amount of personal service rehabilitation payment for the claimant for the period, after any deduction of tax under this Act.
+
+(2) The tax credits under [section LD 1(2)](#DLM266347) for the tax deductions relating to the amount are limited to the amount calculated using the following formula:
+
+|  |  |
+| --- | --- |
+| total tax deductions – | amount paid × tax rate |
+| 1 – tax rate. |  |
+
+(3) In the formula,—
+
+- (a) **total tax deductions** is the total of deductions of tax for the personal service rehabilitation payment paid to the claimant for the period:
+- (b) **amount paid** is the amount paid to the provider, described in subsections (1)(b) and (c):
+- (c) **tax rate** is the rate at which tax is deducted from the personal service rehabilitation payment paid to the claimant for the period.
+
+<details><summary>Amendment history</summary>
+
+- Section LD 1C: inserted, on 1 July 2008, by [section 137](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171982) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM266355"></a>
 
 #### LD 2 Non-resident withholding tax: credit allowed
@@ -63875,6 +64017,8 @@ where—
 
 **registered** is defined in section [HC 1(12)](#DLM263920) (Special partnerships) for the purposes of that section
 
+**registered as a charitable entity** means registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367).
+
 **registered bank** means a registered bank as defined in section [2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
 
 <details><summary>Amendment history</summary>
@@ -65540,6 +65684,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **NZIAS 41**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(30)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **old company tax rate**: inserted (with effect from 1 October 2007), on 19 December 2007, by [section 182(31)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **PAYE period**: substituted, on 1 April 2008, by [section 12(8)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 **personal service rehabilitation payment**: inserted, on 1 July 2008, by [section 182(32)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **petroleum mining operations**: substituted (with effect from 1 April 2005), on 19 December 2007, by [section 182(33)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **portfolio allocation period**: inserted, on 1 October 2007, by [section 155(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 **portfoilio calculation period**: inserted, on 1 October 2007, by [section 155(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -65616,6 +65761,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **refundable credit** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(45)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **refundable credit** paragraph (e): added (with effect from 1 April 2007), on 19 December 2007, by [section 182(45)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **refundable rebate**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(46)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **registered as a charitable entity**: inserted, on 1 July 2008, by [section 68](../2005/39-charities-act-2005.md#DLM345505) of the Charities Act 2005 (2005 No 39).
 - Section OB 1 **resident**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(47)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **residual income tax**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(48)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **residual income tax** paragraph (jb): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(48)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -65654,9 +65800,9 @@ short-term agreement for the sale and purchase of property or services means an 
 
 <a id="DLM1281490"></a>
 
-#### OB 2 Meaning of source deduction payment: shareholder employees of close companies
+#### OB 2 Meaning of source deduction payment
 
-(1) In this Act, except as provided in subsection [(2)](#DLM1281490), source deduction payment means a payment by way of salary or wages, an extra pay, or a withholding payment, but does not include an amount attributed in accordance with section [GC 14D](#DLM263171).
+(1) In this Act, except as provided in subsection [(2)](#DLM1281490), source deduction payment means a payment by way of salary or wages, an extra pay, or a withholding payment, but does not include an amount attributed in accordance with [GC 14D](#DLM263171), or a personal services rehabilitation payment for a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (2) If a taxpayer is a shareholder in and an employee of a close company and in the taxpayer's tax year (or in the taxpayer's corresponding accounting year)—
 
@@ -65671,6 +65817,13 @@ for the purposes of this Act, except the FBT rules,—
 - (d) if the taxpayer so chooses, all assessable income that the taxpayer derives from the company in that tax year (or corresponding accounting year) as an employee of the company is deemed to be assessable income derived otherwise than from source deduction payments.
 
 1994 No 164 s OB 2
+
+<details><summary>Amendment history</summary>
+
+- Section OB 2 heading: substituted, on 1 July 2008, by [section 183(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172135) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 2(1): amended, on 1 July 2008, by [section 183(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172135) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM1281491"></a>
 
@@ -79522,21 +79675,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (31) *Amendment incorporated in the principal Act.*
 
-(32) After the definition of **personal property lease payment**, the following is inserted:
-
-> **personal service rehabilitation payment**, for a person, means an amount paid for the benefit of the person—
->
-> - (a) under section 81(3) of the Injury Prevention, Rehabilitation, and Compensation Act 2001; and
-> - (b) by the Accident Compensation Corporation or an employer that is an accredited employer as defined in section 181 of that Act; and
-> - (c) in providing to the person a key aspect of social rehabilitation referred to in—
->   - (i) section 81(1)(b), (c), (e), or (g) (relating to attendant care, child care, home help, and training for independence) of that Act:
->   - (ii) section 81(1)(h) (relating to transport for independence) of that Act to the extent given by paragraph (a)(i) of the definition of **transport for independence** in schedule 1, clause 12 of that Act
-
-.
-
-2008-07-01
-
-Skeleton
+(32) *Amendment incorporated in the principal Act.*
 
 (33) *Amendment incorporated in the principal Act.*
 
@@ -79607,7 +79746,7 @@ Skeleton
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -79634,3 +79773,5 @@ Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [Part 1](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368809)
+
+Charities Act 2005 (2005 No 39): [sections 65–68](../2005/39-charities-act-2005.md#DLM345502)
