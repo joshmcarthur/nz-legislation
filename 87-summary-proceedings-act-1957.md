@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2008
+**Version as at:** 1 July 2008
 
 **Assent:** 24 October 1957
 
@@ -7549,6 +7549,8 @@ Section [6](#DLM311147)
 | The Friendly Societies Act 1909 | 75 | Wrongful supply of rules of society or branch |
 | The [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) | 353 | Offences involving counterfeit chips |
 | The Harbours Act 1950 |  |  |
+| Health Act 1956 | [69ZZR(1)](../1956/65-health-act-1956.md#DLM1410338) | Offences against sections in [Part 2A](../1956/65-health-act-1956.md#DLM1409671) |
+|  | [69ZZT](../1956/65-health-act-1956.md#DLM1410340) | Offences involving deception |
 | [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240) | 8(1) | Taking an action described in Schedule [1](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319832) |
 |  | 8(2) | Importing or exporting an in vitro gamete, any kind of in vitro embryo or in vitro foetus, or in vitro being formed by an action described in Schedule [1](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319832) |
 |  | 8(3) | Possessing a gamete, any kind of embryo or foetus, or being formed by an action described in Schedule [1](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319832) |
@@ -7747,6 +7749,7 @@ Section [6](#DLM311147)
 - Schedule 1 Part 2 Gambling Act 2003 section 351: item repealed, on 27 March 2008, by [section 4(2)](../2008/18-summary-proceedings-amendment-act-2008.md#DLM1208907) of the Summary Proceedings Amendment Act 2008 (2008 No 18).
 - The reference to the Harbours Act 1950 was impliedly repealed by section [10](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23547) Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - The reference to the Hauraki Plains Act 1926 was repealed by section [14(15)](../1961/128-reserves-and-other-lands-disposal-act-1961.md#DLM338443) Reserves and Other Lands Disposal Act 1961 (1961 No 128).
+- Schedule 1 Part 2 Health Act 1956: inserted, on 1 July 2008, by [section 19](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970058) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - The reference to the Hospitals Act 1957 was inserted by section 4(3) Hospitals Amendment Act 1980 (1980 No 25). This reference was repealed by section 32 Hospitals Amendment Act 1993 (1993 No 26).
 - The reference to the Human Assisted Reproductive Technology Act 2004 (2004 No 92) was inserted, as from 22 November 2004, by section [87](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319830) Human Assisted Reproductive Technology Act 2004 (2004 No 92)
 - The reference to the Immigration Act 1987 (1987 No 74) was inserted by section [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/22-immigration-amendment-act-2002.md) of the Immigration Amendment Act 2002 (2002 No. 22).
@@ -8249,11 +8252,11 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2008.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
@@ -8264,6 +8267,8 @@ District Courts Amendment Act (No 2) 2008 (2008 No 39): [section 4(3)-(5)](https
 [Summary Proceedings Amendment Act 2008](../2008/18-summary-proceedings-amendment-act-2008.md#DLM1208900) (2008 No 18)
 
 Electoral Finance Act 2007 (2007 No 111): [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970058)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
