@@ -10,9 +10,21 @@ gazetted: "2007-12-13"
 
 # Local Government Elected Members Determination (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/391-local-government-elected-members-determination-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/391-local-government-elected-members-determination-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/391-local-government-elected-members-determination-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/391/en/2007-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/391-local-government-elected-members-determination-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/391-local-government-elected-members-determination-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/391-local-government-elected-members-determination-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/391/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to clause 6 of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002 and to the Remuneration Authority Act 1977, the Remuneration Authority makes the following determination (to which is appended an Explanatory Memorandum).
+**Version as at:** 1 July 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+Pursuant to clause 6 of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an Explanatory Memorandum).
+
+<details><summary>Amendment history</summary>
+
+- Local Government Elected Members Determination (No 2) 2007: expired, on 1 July 2008, by [clause 3](#DLM1025006).
+
+</details>
 
 **Determination**
 
@@ -27,6 +39,8 @@ This determination is the Local Government Elected Members Determination (No 2) 
 #### 2 Commencement
 
 This determination comes into force, in respect of each of the local authorities and community boards specified in the schedules, on the day on which the successful candidates in the 2007 local body elections come into office under [section 115](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94769) of the Local Electoral Act 2001.
+
+No history note needed for commencement — too problematic, and is explained in the clause. Amdts should also be history-noted without date if they have same commencement clause. (CE)
 
 <a id="DLM1025006"></a>
 
@@ -46,11 +60,11 @@ In this determination, unless the context otherwise requires,—
 
 **Act** means the Local Government Act 2002
 
-**city council** means a city council named in Part 2 of [Schedule 2](../../../act/public/2002/84-local-government-act-2002.md#DLM174258) of the Act
+**city council** means a city council named in [Part 2](../../../act/public/2002/84-local-government-act-2002.md#DLM174261) of Schedule 2 of the Act
 
 **community board** means a community board established under [section 49](../../../act/public/2002/84-local-government-act-2002.md#DLM171868) of the Act
 
-**district council** means a district council named in Part 2 of [Schedule 2](../../../act/public/2002/84-local-government-act-2002.md#DLM174258) of the Act
+**district council** means a district council named in [Part 2](../../../act/public/2002/84-local-government-act-2002.md#DLM174261) of Schedule 2  of the Act
 
 **expenses rules** means a local authority's rules for paying expenses to a member that have been approved by the Remuneration Authority
 
@@ -62,7 +76,7 @@ In this determination, unless the context otherwise requires,—
 - (b) in relation to a district council or city council, as the case may be, a mayor or other member of the district council or city council:
 - (c) in relation to a community board, a chairperson or other member of the community board
 
-**regional council** means a regional council named in Part 1 of [Schedule 2](../../../act/public/2002/84-local-government-act-2002.md#DLM174258) of the Act.
+**regional council** means a regional council named in [Part 1](../../../act/public/2002/84-local-government-act-2002.md#DLM174259) of Schedule 2 of the Act.
 
 ### Regional councils
 
@@ -72,7 +86,7 @@ In this determination, unless the context otherwise requires,—
 
 (1) Subject to the other provisions of this determination, the remuneration, expenses, and allowances payable to the members of a regional council are—
 
-- (a) those set out in Schedule 1; and
+- (a) those set out in [Schedule 1](#DLM1025044); and
 - (b) actual and reasonable expenses and allowances as outlined in council policy and as formally approved by the Remuneration Authority, but subject to the provisions of this determination; and
 - (c) resource consent hearing fees payable in accordance with this determination.
 
@@ -108,7 +122,7 @@ In this determination, unless the context otherwise requires,—
 - (a) a hearing arising from a resource consent application under [section 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991; or
 - (b) a hearing arising from a notice of requirement given under [section 168](../../../act/public/1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991; or
 - (c) a formal pre-hearing meeting held as a preliminary step before a hearing referred to in paragraph (a) or (b); or
-- (d) a hearing relating to a private change to a district or regional plan or policy statement initiated under clause 21 of [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991; or
+- (d) a hearing relating to a private change to a district or regional plan or policy statement initiated under [clause 21](../../../act/public/1991/69-resource-management-act-1991.md#DLM241515) of Schedule 1 of the Resource Management Act 1991; or
 - (e) a mediation hearing in the Environment Court as part of an appeal from a decision of a local authority; or
 - (f) a hearing on an objection against a charge fixed by the local authority under [section 36](../../../act/public/1991/69-resource-management-act-1991.md#DLM233023) of the Resource Management Act 1991.
 
@@ -141,7 +155,7 @@ In this determination, unless the context otherwise requires,—
 
 #### 9 Amount of resource consent hearing fee
 
-(1) Subject to clause 10, a member who acts as the chairperson of a resource consent hearing is entitled to be paid a fee of $85 per hour of hearing time.
+(1) Subject to [clause 10](#DLM1025036), a member who acts as the chairperson of a resource consent hearing is entitled to be paid a fee of $85 per hour of hearing time.
 
 (2) A member who is not the chairperson of a resource consent hearing is entitled to be paid a fee of $68 per hour of hearing time.
 
@@ -208,6 +222,18 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 (3) Between the commencement of this determination and the dates on which remuneration, expenses, and allowances are payable under this determination, members of a regional council, district council, city council, or community board must be paid remuneration, expenses, and allowances as if this determination had not yet come into force.
 
+<a id="DLM1173833"></a>
+
+#### 16 Amendment of interim determination
+
+This determination amends the Local Government Elected Members (Interim) Determination 2007 to the extent that this determination supersedes that determination.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16: added, on 22 February 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/20-local-government-elected-members-determination-no-2-2007-amendment.md) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination 2008 (SR 2008/20).
+
+</details>
+
 <a id="DLM1025044"></a>
 
 ## Schedule 1 Remuneration, expenses, and allowances of elected members of regional councils
@@ -218,7 +244,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 ##### **Auckland Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 151,518 | 25 October 2007 |
 | Deputy Council Chair | 46,300 | 25 October 2007 |
@@ -243,7 +269,7 @@ N/A
 
 ##### **Bay of Plenty Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br> **($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 119,443 | 31 October 2007 |
 | Deputy Chair | 48,500 | 31 October 2007 |
@@ -268,7 +294,7 @@ Full private use
 
 ##### **Canterbury Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 128,448 | 24 October 2007 |
 | Deputy Chair | 52,600 | 24 October 2007 |
@@ -279,7 +305,7 @@ Full private use
 | Councillor | 43,149 | 21 October 2007 |
 | Councillor (elected unopposed) (1) | 43,149 | 13 October 2007 |
 
-| **Office** | **Annual allowance ($)** | **Effective from** |
+| **Office** | **Annual allowance**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Councillor members of Hearings Committees for Variation 1 and 2 of the Natural Resources Regional Plan Chapters 4–8 (2) | 8,400 | 21 October 2007 |
 
@@ -299,9 +325,9 @@ Full private use
 
 ##### **Hawke's Bay Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
-| Chair | 105,271 | 30 October 2007 |
+| Chair | 101,486 | 30 October 2007 |
 | Deputy Chair and Chair, Hearings Committee | 45,573 | 30 October 2007 |
 | Committee Chair (4) | 45,573 | 2 November 2007 |
 | Councillor | 41,074 | 19 October 2007 |
@@ -323,7 +349,7 @@ N/A
 
 ##### **Manawatu—Wanganui Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 106,905 | 30 October 2007 |
 | Chair—Environment Committee | 47,218 | 30 October 2007 |
@@ -352,9 +378,9 @@ Full private use
 
 ##### **Northland Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
-| Chair | 95,553 | 31 October 2007 |
+| Chair | 95,101 | 10 March 2008 |
 | Deputy Council Chair | 55,000 | 31 October 2007 |
 | Committee Chair (4) | 52,194 | 21 November 2007 |
 | Councillor | 37,000 | 21 October 2007 |
@@ -375,7 +401,7 @@ Full private use
 
 ##### **Otago Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 106,843 | 25 October 2007 |
 | Deputy Chair | 51,290 | 25 October 2007 |
@@ -398,7 +424,7 @@ Full private use
 
 ##### **Southland Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 82,019 | 31 October 2007 |
 | Council Deputy Chair and Chair, Consents Committee | 35,115 | 31 October 2007 |
@@ -423,9 +449,9 @@ N/A
 
 ##### **Taranaki Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
-| Chair | 82,203 | 31 October 2007 |
+| Chair | 77,416 | 21 November 2007 |
 | Deputy Chair | 35,969 | 31 October 2007 |
 | Committee Chair (2) | 35,969 | 7 November 2007 |
 | Councillor | 25,108 | 19 October 2007 |
@@ -447,7 +473,7 @@ N/A
 
 ##### **Waikato Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 124,266 | 31 October 2007 |
 | Deputy Chair | 60,465 | 31 October 2007 |
@@ -472,7 +498,7 @@ Full private use
 
 ##### **Wellington Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 131,300 | 30 October 2007 |
 | Deputy Chair | 70,355 | 30 October 2007 |
@@ -496,7 +522,7 @@ Full private use
 
 ##### **West Coast Regional Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 59,000 | 25 October 2007 |
 | Deputy Chair | 29,500 | 25 October 2007 |
@@ -514,6 +540,14 @@ N/A
 
 N/A
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 **Hawke's Bay Regional Council**: amended, on 27 June 2008, by [clause 4(1)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391007) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+- Schedule 1 **Northland Regional Council**: amended, on 27 June 2008, by [clause 4(2)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391007) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+- Schedule 1 **Taranaki Regional Council**: amended, on 27 June 2008, by [clause 4(3)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391007) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+
+</details>
+
 <a id="DLM1025094"></a>
 
 ## Schedule 2 Remuneration, expenses, and allowances of elected members of district councils, city councils, and community boards
@@ -526,7 +560,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 ##### **Ashburton District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 67,920 | 13 October 2007 |
 | Deputy Mayor | 23,600 | 25 October 2007 |
@@ -552,7 +586,7 @@ N/A
 
 |  |  |  |
 | --- | --- | --- |
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | Chair | 5,746 | 29 October 2007 |
 | Member | 1,642 | 18 October 2007 |
 
@@ -560,7 +594,7 @@ N/A
 
 ##### **Central Hawke's Bay District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 60,483 | 20 October 2007 |
 | Deputy Mayor | 27,781 | 1 November 2007 |
@@ -583,7 +617,7 @@ N/A
 
 ##### **Chatham Islands Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 39,500 | 19 October 2007 |
 | Deputy Mayor | 11,400 | 25 October 2007 |
@@ -605,7 +639,7 @@ N/A
 
 ##### **Clutha District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 68,075 | 13 October 2007 |
 | Deputy Mayor | 14,500 | 25 October 2007 |
@@ -618,7 +652,7 @@ N/A
 | **Meeting fees** | **Description** |
 | $180 | Per meeting, in accordance with Council policy as approved by the Remuneration Authority |
 
-The maximum amount of meeting fees payable in accordance with this schedule to all elected councillors in respect of the period from 25 October 2007 to 30 June 2008 must not exceed $52,000.
+The maximum amount of meeting fees payable in accordance with this schedule to all elected councillors in respect of the period from 25 October 2007 to 30 June 2008 must not exceed $64,690.
 
 <a id="DLM1025212"></a>
 
@@ -630,7 +664,7 @@ N/A
 
 ##### *Lawrence/Tuapeka Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 7,250 | 14 November 2007 |
 | Member | 3,625 | 21 October 2007 |
@@ -640,7 +674,7 @@ N/A
 
 ##### *West Otago Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 7,250 | 13 November 2007 |
 | Member | 3,625 | 21 October 2007 |
@@ -650,7 +684,7 @@ N/A
 
 ##### **Dunedin City Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 120,452 | 23 October 2007 |
 | Deputy Mayor | 59,663 | 29 October 2007 |
@@ -674,7 +708,7 @@ Full private use
 
 ##### *Chalmers Community Board* *Mosgiel Taieri Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 16,000 | 7 November 2007 |
 | Deputy Chair | 9,000 | 7 November 2007 |
@@ -684,7 +718,7 @@ Full private use
 
 ##### *Otago Peninsula Community Board* *Strath Taieri Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 16,000 | 1 November 2007 |
 | Deputy Chair | 9,000 | 1 November 2007 |
@@ -694,7 +728,7 @@ Full private use
 
 ##### *Saddle Hill Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 16,000 | 8 November 2007 |
 | Deputy Chair | 9,000 | 8 November 2007 |
@@ -704,7 +738,7 @@ Full private use
 
 ##### *Waikouaiti Coast Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 16,000 | 31 October 2007 |
 | Deputy Chair | 9,000 | 31 October 2007 |
@@ -714,7 +748,7 @@ Full private use
 
 ##### **Grey District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 56,940 | 13 October 2007 |
 | Deputy Mayor | 21,076 | 25 October 2007 |
@@ -737,9 +771,9 @@ N/A
 
 ##### **Hamilton City Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
-| Mayor | 116,439 | 22 October 2007 |
+| Mayor | 116,232 | 14 December 2007 |
 | Deputy Mayor | 69,937 | 2 November 2007 |
 | Chair, major committee (4) | 69,937 | 2 November 2007 |
 | Chair, minor committee (1) | 66,437 | 2 November 2007 |
@@ -761,7 +795,7 @@ Full private use
 
 ##### **Hastings District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 91,347 | 20 October 2007 |
 | Deputy Mayor | 47,872 | 30 October 2007 |
@@ -787,7 +821,7 @@ Private use
 
 ##### *Hastings District Rural Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 12,341 | 30 October 2007 |
 | Member | 5,366 | 20 October 2007 |
@@ -796,7 +830,7 @@ Private use
 
 ##### **Hauraki District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 58,278 | 20 October 2007 |
 | Deputy Mayor | 23,667 | 31 October 2007 |
@@ -821,7 +855,7 @@ Full private use
 
 ##### **Hurunui District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 57,007 | 13 October 2007 |
 | Deputy Mayor | 20,803 | 31 October 2007 |
@@ -845,7 +879,7 @@ N/A
 
 ##### *Hanmer Springs Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 7,500 | 12 November 2007 |
 | Member | 3,625 | 25 October 2007 |
@@ -854,7 +888,7 @@ N/A
 
 ##### **Invercargill City Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 77,486 | 19 October 2007 |
 | Committee Chair (4) | 43,292 | 30 October 2007 |
@@ -877,7 +911,7 @@ Full private use
 
 ##### *Bluff Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 14,546 | 31 October 2007 |
 | Member | 4,066 | 19 October 2007 |
@@ -886,7 +920,7 @@ Full private use
 
 ##### **Kawerau District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 47,902 | 24 October 2007 |
 | Deputy Mayor | 19,256 | 30 October 2007 |
@@ -909,7 +943,7 @@ N/A
 
 ##### **Manawatu District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 69,808 | 25 October 2007 |
 | Deputy Mayor | 32,216 | 25 October 2007 |
@@ -932,7 +966,7 @@ Mayoral use only
 
 ##### **Marlborough District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 86,990 | 20 October 2007 |
 | Deputy Mayor | 34,687 | 31 October 2007 |
@@ -956,7 +990,7 @@ Full private use
 
 ##### **Masterton District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 65,294 | 20 October 2007 |
 | Deputy Mayor | 25,000 | 31 October 2007 |
@@ -980,9 +1014,10 @@ N/A
 
 ##### **Nelson City Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
-| Mayor | 88,327 | 21 October 2007 |
+| Mayor | 88,746 | 21 October 2007 |
+|  | 88,001 | 6 December 2007 |
 | Deputy Mayor | 37,061 | 30 October 2007 |
 | Committee Chair (3) | 37,061 | 30 October 2007 |
 | Councillor | 29,561 | 21 October 2007 |
@@ -1004,7 +1039,7 @@ Full private use
 
 ##### **North Shore City Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 142,130 | 20 October 2007 |
 | Deputy Mayor and Chair, Contract Management Committee | 74,064 | 25 October 2007 |
@@ -1028,7 +1063,7 @@ Full private use
 
 ##### *Albany Community Board* *East Coast Bays Community Board* *Glenfield Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 22,960 | 12 November 2007 |
 | Member | 14,360 | 20 October 2007 |
@@ -1037,7 +1072,7 @@ Full private use
 
 ##### *Birkenhead–Northcote Community Board* *Devonport Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 22,960 | 13 November 2007 |
 | Member | 14,360 | 20 October 2007 |
@@ -1046,7 +1081,7 @@ Full private use
 
 ##### *Takapuna Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 22,960 | 14 November 2007 |
 | Member | 14,360 | 20 October 2007 |
@@ -1055,7 +1090,7 @@ Full private use
 
 ##### **Palmerston North City Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 90,223 | 20 October 2007 |
 | Deputy Mayor | 39,464 | 5 November 2007 |
@@ -1077,7 +1112,7 @@ Full private use
 
 ##### **Rangitikei District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 64,031 | 25 October 2007 |
 | Deputy Mayor | 20,040 | 25 October 2007 |
@@ -1100,7 +1135,7 @@ N/A
 
 ##### *Ratana Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary**<br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 2,305 | Date of appointment |
 | Member | 1,904 | 13 October 2007 |
@@ -1109,7 +1144,7 @@ N/A
 
 ##### *Taihape Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 3,457 | Date of appointment |
 | Member | 2,856 | 13 October 2007 |
@@ -1118,7 +1153,7 @@ N/A
 
 ##### **Rodney District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 105,682 | 21 October 2007 |
 | Deputy Mayor | 59,646 | 25 October 2007 |
@@ -1141,7 +1176,7 @@ Full private use
 
 ##### **Rotorua District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 90,874 | 20 October 2007 |
 | Deputy Mayor | 46,410 | 30 October 2007 |
@@ -1164,7 +1199,7 @@ Private use
 
 ##### *Rotorua Lakes Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 7,500 | 2 November 2007 |
 | Member (elected unopposed) (4) | 5,000 | 13 October 2007 |
@@ -1173,7 +1208,7 @@ Private use
 
 ##### **Selwyn District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 74,836 | 25 October 2007 |
 | Deputy Mayor | 30,400 | 25 October 2007 |
@@ -1195,7 +1230,7 @@ N/A
 
 ##### *Malvern Area Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 9,600 | 29 October 2007 |
 | Member | 6,466 | 25 October 2007 |
@@ -1204,7 +1239,7 @@ N/A
 
 ##### *Selwyn Central Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 8,347 | 5 November 2007 |
 | Member | 6,847 | 25 October 2007 |
@@ -1213,7 +1248,7 @@ N/A
 
 ##### **Stratford District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 52,577 | 18 October 2007 |
 | Deputy Mayor | 25,658 | 30 October 2007 |
@@ -1235,7 +1270,7 @@ N/A
 
 ##### **Tasman District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 89,111 | 21 October 2007 |
 | Committee Chair (4) | 35,679 | 31 October 2007 |
@@ -1258,7 +1293,7 @@ Full private use
 
 ##### *Golden Bay Community Board* *Motueka Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 10,704 | 13 November 2007 |
 | Member | 5,352 | 21 October 2007 |
@@ -1267,20 +1302,20 @@ Full private use
 
 ##### **Taupo District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
-| Mayor | 78,556 | 20 October 2007 |
+| Mayor | 73,883 | 11 February 2008 |
 | Deputy Mayor | 23,913 | 23 October 2007 |
 | Chair, Regulatory and Hearings Committee and Chair, Turangi/Tongariro Community Board | 35,913 | 1 November 2007 |
-| Chair, Taupo/Kaingaroa–<br>Mangakino/Poukani<br> Committee | 23,913 | 6 November 2007 |
+| Chair, Taupo/Kaingaroa–Mangakino/Poukani Committee | 23,913 | 6 November 2007 |
 | Councillor | 19,337 | 20 October 2007 |
 
 |  |  |
 | --- | --- |
 | **Meeting fees** | **Description** |
-| $100 | Per meeting, in accordance with Council policy as approved by the Remuneration Authority |
+| $130 | Per meeting, in accordance with Council policy as approved by the Remuneration Authority |
 
-The maximum amount of meeting fees payable in accordance with this schedule to all elected councillors in respect of the period from 23 October 2007 to 30 June 2008 must not exceed $54,000.
+The maximum amount of meeting fees payable in accordance with this schedule to all elected councillors in respect of the period from 23 October 2007 to 30 June 2008 must not exceed $63,400.
 
 <a id="DLM1025432"></a>
 
@@ -1292,7 +1327,7 @@ N/A
 
 ##### *Turangi/Tongariro Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | Nil\* |  |
 | Member | 10,000 | 20 October 2007 |
@@ -1302,7 +1337,7 @@ N/A
 
 ##### **Timaru District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 74,677 | 20 October 2007 |
 | Deputy Mayor | 35,750 | 30 October 2007 |
@@ -1327,7 +1362,7 @@ Full private use
 
 ##### *Geraldine Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 7,550 | 7 November 2007 |
 | Member | 3,500 | 20 October 2007 |
@@ -1336,7 +1371,7 @@ Full private use
 
 ##### *Pleasant Point Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | Nil\* |  |
 | Member | 3,500 | 20 October 2007 |
@@ -1346,7 +1381,7 @@ Full private use
 
 ##### *Temuka Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 7,550 | 5 November 2007 |
 | Member (elected unopposed) (4) | 3,500 | 13 October 2007 |
@@ -1355,7 +1390,7 @@ Full private use
 
 ##### **Waimate District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 52,366 | 18 October 2007 |
 | Deputy Mayor | 18,570 | 23 October 2007 |
@@ -1379,7 +1414,7 @@ N/A
 
 ##### **Waitomo District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 55,394 | 21 October 2007 |
 | Deputy Mayor | 29,203 | 30 October 2007 |
@@ -1401,7 +1436,7 @@ N/A
 
 ##### **Wellington City Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 146,178 | 20 October 2007 |
 | Deputy Mayor | 100,400 | 30 October 2007 |
@@ -1426,7 +1461,7 @@ Mayoral use only
 
 ##### *Makara/Ohariu Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 12,800 | 15 November 2007 |
 | Member | 5,000 | 20 October 2007 |
@@ -1435,7 +1470,7 @@ Mayoral use only
 
 ##### *Tawa Community Board*
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Chair | 20,000 | 8 November 2007 |
 | Member | 8,000 | 20 October 2007 |
@@ -1444,7 +1479,7 @@ Mayoral use only
 
 ##### **Westland District Council**
 
-| **Office** | **Annual salary ($)** | **Effective from** |
+| **Office** | **Annual salary** <br>**($)** | **Effective from** |
 | --- | --- | --- |
 | Mayor | 52,748 | 13 October 2007 |
 | Deputy Mayor | 16,700 | 25 October 2007 |
@@ -1464,15 +1499,26 @@ The maximum amount of meeting fees payable in accordance with this schedule to a
 
 N/A
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 **Clutha District Council**: amended (with effect from 23 October 2007), on 27 June 2008, by [clause 6(1)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391014) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+- Schedule 2 **Hamilton City Council**: amended, on 27 June 2008, by [clause 5(1)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391010) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+- Schedule 2 **Nelson City Council**: amended, on 27 June 2008, by [clause 5(2)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391010) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+- Schedule 2 **Taupo District Council**: amended, on 27 June 2008, by [clause 5(3)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391010) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+- Schedule 2 **Taupo District Council**: amended (with effect from 23 October 2007), on 27 June 2008, by [clause 6(2)(a)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391014) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+- Schedule 2 **Taupo District Council**: amended (with effect from 23 October 2007), on 27 June 2008, by [clause 6(2)(b)](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391014) of the Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008 (SR 2008/176).
+
+</details>
+
 Dated at Wellington this 11th day of December 2007.
 
-David Oughton, Chairperson.
+David Oughton, <br>Chairperson.
 
-A Foulkes, Member.
+A Foulkes, <br>Member.
 
-M Wintringham, Member.
+M Wintringham, <br>Member.
 
-<a id="DLM1025466"></a>
+<a id="DLM1232007"></a>
 
 ## Explanatory memorandum
 
@@ -1489,6 +1535,57 @@ The effective dates for the payment of salaries reflect 1 or more of the followi
 - any increase or reduction in the number of community boards:
 - in the case of chairs and mayors, changes to the provision of vehicles or to the use of vehicles provided.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 13 December 2007.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members Determination (No 2) 2007. The reprint incorporates all the amendments to the Local Government Elected Members Determination (No 2) 2007 as at 1 July 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members Determination (No 2) 2007 Amendment Determination (No 2) 2008](../2008/176-local-government-elected-members-determination-no-2-2007-amendment.md#DLM1391000) (SR 2008/176)
+
+[Local Government Elected Members Determination (No 2) 2007 Amendment Determination 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/20-local-government-elected-members-determination-no-2-2007-amendment.md) (SR 2008/20)
+
+Local Government Elected Members Determination (No 2) 2007 (SR 2007/391): [clause 3](#DLM1025006)
