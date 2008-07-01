@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2007-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2007
+**Version as at:** 1 July 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -157,6 +157,14 @@ Every Customs controlled area licence granted under the Act shall be in form [2]
 (3) Where a licence is granted subject to the payment by the licensee of the prescribed annual licence fee, the prescribed annual licence fee, apportioned on a monthly basis for periods of less than 12 months, shall be paid within 5 working days after the date on which notice is given of the decision to grant the licence.
 
 (4) In any circumstance where a licence for a Customs controlled area is revoked or surrendered under the Act, the whole or part of the annual licence fee may be refunded, remitted, or waived by the Chief Executive.
+
+(5) Where alternative amounts are shown in [Schedule 1](#DLM221604) for a fee payable in respect of any Customs controlled area, the fee is the lower amount if the total gross revenues obtained by the licensee, in the most recently completed fiscal year, from the sale of dutiable goods held in the Customs controlled area or areas did not exceed $200,000; in all other cases the fee is the higher amount.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(5): added, on 1 July 2008, by [regulation 4](../2008/140-customs-and-excise-fees-amendment-regulations-2008.md#DLM1341407) of the Customs and Excise (Fees) Amendment Regulations 2008 (SR 2008/140).
+
+</details>
 
 <a id="DLM220054"></a>
 
@@ -562,7 +570,7 @@ An entry of goods to which section [39(1)](https://github.com/joshmcarthur/nz-le
 
 #### 24A Import entry transaction fee
 
-(1) The following persons must pay an import entry transaction fee of $22:
+(1) The following persons must pay an import entry transaction fee of $24.75:
 
 - (a) every person who makes an import entry under section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to goods on which the total duty payable is $50 or more:
 - (b) every person who lodges a document under regulation [25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $50 or more:
@@ -596,8 +604,9 @@ An entry of goods to which section [39(1)](https://github.com/joshmcarthur/nz-le
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24A was inserted, as from 1 December 2002, by regulation [3](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166762) Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 - Regulation 24A was substituted, as from 1 December 2004, by regulation [4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 24A(1): amended, on 1 July 2008, by [regulation 4](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057207) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
+- Regulation 24A was inserted, as from 1 December 2002, by regulation [3](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166762) Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 
 </details>
 
@@ -667,8 +676,8 @@ The time within which entry of goods to which section [49(1)](https://github.com
 
 (1) Every person who makes an export entry under section [49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must,—
 
-- (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $4; or
-- (b) in any other case, pay an export entry transaction fee of $5.75.
+- (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $10; or
+- (b) in any other case, pay an export entry transaction fee of $14.25.
 
 (2) The export entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
@@ -690,6 +699,8 @@ The time within which entry of goods to which section [49(1)](https://github.com
 <details><summary>Amendment history</summary>
 
 - Regulation 28A was inserted, as from 1 December 2004, by regulation [5](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294610) Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 28A(1)(a): amended, on 1 July 2008, by [regulation 5(1)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057208) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
+- Regulation 28A(1)(b): amended, on 1 July 2008, by [regulation 5(2)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057208) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
 
 </details>
 
@@ -749,8 +760,8 @@ An entry of goods for export under section [49(1)](https://github.com/joshmcarth
 
 (3) The outward cargo transaction fee is,—
 
-- (a) if a document described in subclause [(2)](#DLM220516) relates to cargo carried on a ship or boat, $11.25; or
-- (b) if a document described in subclause [(2)](#DLM220516) relates to cargo carried on an aircraft, $3.75.
+- (a) if a document described in subclause [(2)](#DLM220516) relates to cargo carried on a ship or boat, $22.50; or
+- (b) if a document described in subclause [(2)](#DLM220516) relates to cargo carried on an aircraft, $7.50.
 
 (4) The outward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
@@ -772,6 +783,8 @@ An entry of goods for export under section [49(1)](https://github.com/joshmcarth
 <details><summary>Amendment history</summary>
 
 - Regulation 29A was inserted, as from 1 December 2004, by regulation [6](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294613) Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 29A(3)(a): amended, on 1 July 2008, by [regulation 6(1)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057209) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
+- Regulation 29A(3)(b): amended, on 1 July 2008, by [regulation 6(2)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057209) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
 
 </details>
 
@@ -3253,14 +3266,36 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 ## Schedule 1 Annual licence fees for Customs controlled areas
 
-Reg [10](#DLM220053)
+r [10](#DLM220053)
 
-| Customs controlled area | Annual licence fee (footnote: The fees prescribed in this Schedule are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).) |
-| --- | --- |
-| Customs controlled area licensed for the purpose specified in section [10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act | $675 |
-| Customs controlled area licensed for the purpose specified in section [10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act | $2812.50 |
-| Customs controlled area licensed for the purpose specified in regulation [6(b)](#DLM220047) of these regulations | $2812.50 |
-| Customs controlled area licensed for the purpose specified in section [10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and the purpose specified in regulation [6(b)](#DLM220047) of these regulations | $2812.50 |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: substituted, on 1 July 2008, by [regulation 5](../2008/140-customs-and-excise-fees-amendment-regulations-2008.md#DLM1341408) of the Customs and Excise (Fees) Amendment Regulations 2008 (SR 2008/140).
+
+</details>
+
+| **Customs controlled area** |  |  | **Annual licence fee\* ($)** |
+| --- | --- | --- | --- |
+| Customs controlled area licensed for the purpose specified in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act |  |  | 675.00 |
+| Customs controlled area licensed for the purpose specified in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act: |  |  |  |
+| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,812.50 |
+| (b) | where a licence is already held: |  |  |
+|  | (i) | higher | 2,812.50 |
+|  | (ii) | lower | 450.00 |
+| Customs controlled area licensed for the purpose specified in [regulation 6(b)](#DLM220047): |  |  |  |
+| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,812.50 |
+| (b) | where a licence is already held: |  |  |
+|  | (i) | higher | 2,812.50 |
+|  | (ii) | lower | 450.00 |
+| Customs controlled area licensed for the purpose specified in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and for the purpose specified in [regulation 6(b)](#DLM220047): |  |  |  |
+| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,812.50 |
+| (b) | where a licence is already held: |  |  |
+|  | (i) | higher | 2,812.50 |
+|  | (ii) | lower | 450.00 |
+
+|  |
+| --- |
+| \*The fees prescribed in this schedule are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034). |
 
 <a id="DLM221607"></a>
 
@@ -4742,12 +4777,16 @@ Date of notification in *Gazette*: 22 August 1996.
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Regulations 1996. It incorporates all the amendments to the Customs and Excise Regulations 1996 as at 13 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Regulations 1996. It incorporates all the amendments to the Customs and Excise Regulations 1996 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Customs and Excise (Fees) Amendment Regulations 2008](../2008/140-customs-and-excise-fees-amendment-regulations-2008.md#DLM1341400) (SR 2008/140)
+
+[Customs and Excise Amendment Regulations 2008](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057200) (SR 2008/118)
 
 [Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034928) (SR 2007/346)
