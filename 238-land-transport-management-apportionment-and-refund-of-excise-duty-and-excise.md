@@ -2,6 +2,7 @@
 title: "Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/238"
 number: "SR 2004/238"
+made: "2004-08-09"
 gazetted: "2004-08-12"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2004-08-12"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Transport.
 
@@ -75,13 +82,14 @@ These regulations come into force on 9 September 2004.
 
 (2) The amounts referred to in subclause [(1)](#DLM276796) are as follows:
 
-- (a) 23.816 cents of the excise duty and excise-equivalent duty received in respect of each litre of motor spirits:
+- (a) 42.524 cents of the excise duty and excise-equivalent duty received in respect of each litre of motor spirits:
 - (b) 10.4 cents of the excise duty and excise-equivalent duty received in respect of each litre of liquefied petroleum gas:
 - (c) $3.17 of the excise duty and excise-equivalent duty received in respect of each gigajoule of compressed natural gas.
 
 <details><summary>Amendment history</summary>
 
 - Subclause (1) was amended, as from 1 April 2005, by regulation [3(a)](../2005/40-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM314725) Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2005 (SR 2005/40) by substituting “a Crown Bank Account” for “the Crown Bank Account”.
+- Regulation 4(2)(a): amended, on 1 July 2008, by [regulation 4](../2008/170-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM1390407) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2008 (SR 2008/170).
 - Subclause (2)(a) was amended, as from 1 October 2004, by regulation [3](325-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM290038) Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2004 (SR 2004/325) by substituting “17.492 cents” for “17.725 cents”.
 - Subclause (2)(a) was amended, as from 1 April 2005, by regulation [3(b)](../2005/40-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM314725) Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2005 (SR 2005/40) by substituting “22.492 cents” for “17.492 cents”.
 - Subclause (2)(a) was amended, as from 1 April 2006, by regulation [3](../2006/32-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM368775) Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2006 (SR 2006/32) by substituting “23.200 cents” for “22.492 cents”.
@@ -125,12 +133,13 @@ These regulations come into force on 9 September 2004.
 
 Refunds of excise duty, excise-equivalent duty, and goods and services tax to which persons are entitled under regulation [5](#DLM277702) are payable at the following rates:
 
-- (a) in respect of motor spins, at time rate of 26.793 cents per litre:
+- (a) in respect of motor spins, at time rate of 47.8395 cents per litre:
 - (b) in respect of liquefied petroleum gas, at the rate of 11.7 cents per litre:
 - (c) in respect of compressed natural gas, at the rate of $3.57 per gigajoule.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(a): amended, on 1 July 2008, by [regulation 5](../2008/170-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM1390408) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2008 (SR 2008/170).
 - Paragraph (a) was amended, as from 1 October 2004, by regulation [4](325-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM290039) Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2004 (SR 2004/325) by substituting “19.679 cents” for “19.941 cents”.
 - Paragraph (a) was amended, as from 1 April 2005, by regulation [4](../2005/40-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM314726) Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2005 (SR 2005/40) by substituting “25.304 cents” for “19.679 cents”.
 - Paragraph (a) was amended, as from 1 April 2006, by regulation [4](../2006/32-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM368776) Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2006 (SR 2006/32) by substituting “26.100 cents” for “25.304 cents”.
@@ -317,3 +326,17 @@ The only substantive change is that references to excise-equivalent duty are inc
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 12 August 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. It incorporates all the amendments to the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2008](../2008/170-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM1390400) (SR 2008/170)
