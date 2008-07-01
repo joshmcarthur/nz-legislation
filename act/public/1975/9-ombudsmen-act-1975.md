@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 1 July 2008
 
 **Assent:** 26 June 1975
 
@@ -1043,6 +1043,7 @@ Section [13](#DLM431123)
 - Crown Research Institutes
 - District Health Boards
 - District Health Boards New Zealand Incorporated
+- Drinking-water assessors appointed under [section 69ZK](../1956/65-health-act-1956.md#DLM1410296) of the Health Act 1956
 - Drug Free Sport New Zealand
 - The Earthquake Commission
 - The Electoral Commission
@@ -1212,6 +1213,7 @@ Section [13](#DLM431123)
 - District Health Boards New Zealand Incorporated: this item was inserted, as from 3 September 2007, by clause [3](../../../secondary-legislation/pco-drafted/2007/191-ombudsmen-act-schedule-1-order-no-2-2007.md#DLM442446) Ombudsmen Act (Schedule 1) Order (No 2) 2007 (SR 2007/191).
 - District Legal Services Committees: this item was inserted, as from 1 February 1992, by section 159(1) Legal Services Act 1991 (1991 No 71).
 - District Legal Services Committees: this item was omitted, as from 1 February 2001, by section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
+- Schedule 1 Part 2 Drinking-water assessors: inserted, on 1 July 2008, by [section 19](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970058) of the Health (Drinking Water) Amendment Act 2007 (SR 2007/92).
 - Drug Free Sport New Zealand: this item was inserted, as from 1 July 2007, by section [61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) Sports Anti-Doping Act 2006 (2006 No 58).
 - Early Childhood Development Unit Board, Parent Advocacy Council, Special Education Service Board, and Teacher Registration Board: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
 - Early Childhood Development Board: this item was substituted for Early Childhood Development Unit Board, as from 1 August 2000, by clause [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
@@ -1588,13 +1590,15 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970058)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
