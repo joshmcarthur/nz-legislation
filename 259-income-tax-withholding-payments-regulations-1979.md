@@ -10,9 +10,9 @@ gazetted: "1979-12-06"
 
 # Income Tax (Withholding Payments) Regulations 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/259/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/259/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -528,6 +528,21 @@ The Income Tax (Withholding Payments) Regulations 1975 and the Income Tax (Withh
 
 </details>
 
+<a id="DLM1412703"></a>
+
+### Part F
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part F: added, on 1 July 2008, by [section 303](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172348) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+|  |  |
+| --- | --- |
+| **Class of payment** | **Rate of tax deduction** |
+| A personal service rehabilitation payment for a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) | 15c per $1 |
+
 <a id="DLM68053"></a>
 
 ## Explanatory note
@@ -688,12 +703,14 @@ commencement of this Act, Commissioner, taxation law
 
 ### 1 General
 
-This is an eprint of the Income Tax (Withholding Payments) Regulations 1979. It incorporates all the amendments to the Income Tax (Withholding Payments) Regulations 1979 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax (Withholding Payments) Regulations 1979. It incorporates all the amendments to the Income Tax (Withholding Payments) Regulations 1979 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 303](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172348)
 
 Income Tax Act 2007 (2007 No 97) section ZA 1(1)
