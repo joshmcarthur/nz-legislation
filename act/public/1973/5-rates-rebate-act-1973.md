@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2008
 
 **Assent:** 13 June 1973
 
@@ -215,8 +215,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 - (a) So much of the rates payable for that rating year in respect of the property as represents—
   - (i) Two-thirds of the amount by which those rates exceed $160, reduced by
-  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $20,000, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
-- (b) $500,—
+  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $21,180, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
+- (b) $530,—
 
 whichever amount is the less.
 
@@ -229,11 +229,13 @@ whichever amount is the less.
 - Subsection (1) (as variously amended by Rates Rebate Order 1975 (SR 1974/67), Rates Rebate Order 1975 (SR 1975/40) and Rates Rebate Order 1976 (SR 1976/89)) was substituted, as from 1 April 1979, by section [3(1)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21213) Rates Rebate Amendment Act 1978 (1978 No 35).
 - Subsection (1) was amended, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “A ratepayer who, at the commencement of a rating year was the ratepayer of a residential property is entitled, on application in that year” for the words “Any ratepayer who, at the commencement of the rating year in respect of which the application is made, was the occupier of any residential property shall be entitled, on making application therefore in accordance with this Act”. *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
 - Subsection (1)(a)(i) was amended by regulation 2 Rates Rebate Order 1981 (SR 1981/109) by substituting the expression “$120” for the expression “$100”. This amount was increased to “$160”, as from 6 May 1982, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) Rates Rebate Order 1982 (SR 1982/100). *See* regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) of those regulations.
+- Section 3(1)(a)(ii): amended, on 1 July 2008, by [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/155-rates-rebate-specified-amounts-order-2008.md) of the Rates Rebate (Specified Amounts) Order 2008 (SR 2008/155).
 - Subsection (1)(a)(ii) was amended by regulation 3 Rates Rebate Order 1981 (SR 1981/109) by substituting the expression “$5,700” for the expression “$4,850”. This amount was increased to “$6,527” by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/98-rates-rebate-order-1985.md) Rates Rebate Order 1985 (SR 1985/98) and further increased to “$7,400”, as from 5 October 1990, by regulation 2 Rates Rebate Order 1990 (SR 1990/275). *See*, as from 16 December 1989, section 41(1) Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).
 - Subsection (1)(a)(ii) was amended, as from 1 July 1994, by section [3](../1994/58-rates-rebate-amendment-act-1994.md#DLM332318) Rates Rebate Amendment Act 1994 (1994 No 58) by substituting the words “preceding income year” for the words “immediately preceding rating year”. *See* section 2(2) Rates Rebate Amendment Act 1974 (1974 No 58), which states that any application for a rates rebate in respect of rates for the rating year commencing 1 July 1993 or any earlier year shall be dealt with as if section 2(1) and sections 3 and 4 of that Act had not been enacted.
 - Subsection (1)(a)(ii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (1)(a)(ii) was amended, as from 1 July 2006, by clause [3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) Rates Rebate Order 2006 (SR 2006/60) by substituting the expression “$20,000” for the expression “$7,400”.
 - Subsection (1)(a)(ii) was amended, as from 1 July 2006, by clause [3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) Rates Rebate Order 2006 (SR 2006/60) by substituting the expression “$500” for the expression “$156”.
+- Section 3(1)(b): amended, on 1 July 2008, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/155-rates-rebate-specified-amounts-order-2008.md) of the Rates Rebate (Specified Amounts) Order 2008 (SR 2008/155).
 - Subsection (1)(b) was amended, as from 1 July 2006, by clause [3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) Rates Rebate Order 2006 (SR 2006/60) by substituting the expression “$500” for the expression “$200”.
 - Subsection (1A) was inserted, as from 1 April 1974, by section 3 Rates Rebate Amendment Act 1974 (1974 No 29).
 - Subsection (1A) was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
@@ -510,13 +512,15 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 
 ### 1 General
 
-This is an eprint of the Rates Rebate Act 1973. It incorporates all the amendments to the Rates Rebate Act 1973 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Rates Rebate Act 1973. It incorporates all the amendments to the Rates Rebate Act 1973 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Rates Rebate (Specified Amounts) Order 2008 (SR 2008/155): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/155-rates-rebate-specified-amounts-order-2008.md)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339)
 
