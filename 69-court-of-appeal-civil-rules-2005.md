@@ -10,17 +10,27 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Silvia Cartwright, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These rules are administered in the Ministry of Justice.
+At Wellington this 21st day of March 2005
 
-Pursuant to section [51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These rules are administered by the Ministry of Justice.
+
+Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+
+**Rules**
 
 <a id="DLM319749"></a>
 
@@ -65,14 +75,14 @@ These rules come into force on 1 May 2005.
 
 **working day** means a day that is not—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's Birthday, or Waitangi Day; or
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, or Waitangi Day; or
 - (b) a day in the period commencing on 25 December in one year and ending on 15 January in the next year.
 
 (2) In any judgment, order, direction, or other document forming part of any proceeding, unless the context otherwise requires,—
 
 **month** means a calendar month
 
-**working day** has the meaning given by subclause [(1)](#DLM319752).
+**working day** has the meaning given by subclause (1).
 
 <a id="DLM319776"></a>
 
@@ -92,9 +102,9 @@ SR 1997/180 r 3
 
 (2) The Court may extend or shorten the time appointed by these rules, or fixed by any order, for doing any act or taking any proceeding or any step in a proceeding on any terms that the Court thinks just.
 
-(3) The Court may exercise a power conferred by subclause [(2)](#DLM319777)
+(3) The Court may exercise a power conferred by subclause (2)—
 
-- (a) whether on application by a party or on the Court's own initiative; and
+- (a) whether on application by a party or on the Court’s own initiative; and
 - (b) whether for reasons of urgency or for any other reason; and
 - (c) in the case of an extension of the time referred to in that subclause, whether before or after that time has expired.
 
@@ -102,7 +112,7 @@ SR 1997/180 r 3
 
 (5) The Court may give directions to determine the form of documents to be filed in proceedings.
 
-SR 1997/180 r 25; SR 2004/199 r [5](../2004/199-supreme-court-rules-2004.md#DLM270838)
+SR 1997/180 r 25; SR 2004/199 [r 5](../2004/199-supreme-court-rules-2004.md#DLM270838)
 
 <a id="DLM319778"></a>
 
@@ -117,9 +127,9 @@ SR 1997/180 r 25; SR 2004/199 r [5](../2004/199-supreme-court-rules-2004.md#DLM2
 - (a) direct a party to remedy the non-compliance; and
 - (b) if a party was not present or represented in Court when the direction was given, direct the Registrar to transmit its direction to the party.
 
-(4) Subclause [(2)](#DLM319778) is subject to subclause [(1)](#DLM319778).
+(4) Subclause (2) is subject to subclause (1).
 
-SR 1997/180 r 27; SR 2004/199 r [6](../2004/199-supreme-court-rules-2004.md#DLM270839)
+SR 1997/180 r 27; SR 2004/199 [r 6](../2004/199-supreme-court-rules-2004.md#DLM270839)
 
 <a id="DLM319779"></a>
 
@@ -132,9 +142,9 @@ SR 1997/180 r 27; SR 2004/199 r [6](../2004/199-supreme-court-rules-2004.md#DLM2
 
 (2) A Judge may, on application, review any decision of the Registrar under these rules.
 
-(3) An application under subclause [(2)](#DLM319779) must be made within 10 working days after the Registrar's decision.
+(3) An application under subclause (2) must be made within 10 working days after the Registrar’s decision.
 
-SR 2004/199 r [7](../2004/199-supreme-court-rules-2004.md#DLM270840)
+SR 2004/199 [r 7](../2004/199-supreme-court-rules-2004.md#DLM270840)
 
 <details><summary>Amendment history</summary>
 
@@ -146,11 +156,11 @@ SR 2004/199 r [7](../2004/199-supreme-court-rules-2004.md#DLM270840)
 
 #### 7A Judges to be identified
 
-Every judgment, minute, or direction must identify on the face of it the Judge or Judges who made the decision or minute or gave the direction
+Every judgment, minute, or direction must identify on the face of it the Judge or Judges who made the decision or minute or gave the direction.
 
 <details><summary>Amendment history</summary>
 
-- Rule 7A was inserted, as from 7 August 2006, by rule [4](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395683) Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
+- Rule 7A: inserted, on 7 August 2006, by [rule 4](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395683) of the Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
 
 </details>
 
@@ -165,10 +175,10 @@ Every judgment, minute, or direction must identify on the face of it the Judge o
 
 (2) The Court or the Registrar may correct the judgment or order or the reasons for the judgment or order on—
 
-- (a) the Court's or Registrar's own initiative; or
+- (a) the Court’s or Registrar’s own initiative; or
 - (b) an interlocutory application made for that purpose.
 
-(3) The Registrar may correct the judgment or order or the reasons for the judgment or order in accordance with subclause [(2)](#DLM319782) only if the judgment or order in question was made by the Registrar.
+(3) The Registrar may correct the judgment or order or the reasons for the judgment or order in accordance with subclause (2) only if the judgment or order in question was made by the Registrar.
 
 <a id="DLM319783"></a>
 
@@ -176,8 +186,8 @@ Every judgment, minute, or direction must identify on the face of it the Judge o
 
 (1) The first page of each document filed in the Registry must have a heading comprising—
 
-- (a) the words “In the Court of Appeal of New Zealand” ; and
-- (b) the name of each appellant, followed by the word “Appellant” ; and
+- (a) the words “In the Court of Appeal of New Zealand”; and
+- (b) the name of each appellant, followed by the word “Appellant”; and
 - (c) the name of each respondent, followed by the word “Respondent”.
 
 (2) Every document must be in legible type of not less than 12 point size.
@@ -187,7 +197,7 @@ Every judgment, minute, or direction must identify on the face of it the Judge o
 - (a) at least one quarter of the width of the paper; and
 - (b) on the left-hand side of the page (unless the page is on the reverse side of the paper, in which case the margin must be on the right-hand side of the page).
 
-SR 1997/180 r 15; SR 2004/199 r [8](../2004/199-supreme-court-rules-2004.md#DLM270841)
+SR 1997/180 r 15; SR 2004/199 [r 8](../2004/199-supreme-court-rules-2004.md#DLM270841)
 
 <a id="DLM319784"></a>
 
@@ -219,13 +229,13 @@ SR 1997/180 r 15; SR 2004/199 r [8](../2004/199-supreme-court-rules-2004.md#DLM2
 
 (6) However, if the document is received by the relevant fax or email system on a day that is not a working day or at a time that is not between 9 am and 5 pm, the document is filed or served at 9 am on the first working day after that receipt.
 
-(7) Despite subclauses [(1)](#DLM319784) and [(2)](#DLM319784),—
+(7) Despite subclauses (1) and (2),—
 
-- (a) an application for leave to appeal or a notice of appeal must be filed in accordance with rules [16(1)(a)](#DLM319797), [31(1)(a)](#DLM320318), or [32(1)(a)](#DLM320319); and
-- (b) a bundle of authorities must be filed in accordance with rule [24(4)](#DLM320306) or rule [42(4)](#DLM320331); and
-- (c) a bundle of authorities must be served in accordance with rule [24(5)](#DLM320306) or rule [42(5)](#DLM320331).
+- (a) an application for leave to appeal or a notice of appeal must be filed in accordance with [rules 16(1)(a)](#DLM319797), [31(1)(a)](#DLM320318), or [32(1)(a)](#DLM320319); and
+- (b) a bundle of authorities must be filed in accordance with [rule 24(4)](#DLM320306) or [rule 42(4)](#DLM320331); and
+- (c) a bundle of authorities must be served in accordance with [rule 24(5)](#DLM320306) or [rule 42(5)](#DLM320331).
 
-SR 2004/199 r [10](../2004/199-supreme-court-rules-2004.md#DLM270843)
+SR 2004/199 [r 10](../2004/199-supreme-court-rules-2004.md#DLM270843)
 
 <a id="DLM319785"></a>
 
@@ -238,7 +248,7 @@ SR 2004/199 r [10](../2004/199-supreme-court-rules-2004.md#DLM270843)
 (3) Affidavits in the Court of Appeal may be sworn before—
 
 - (a) the Registrar; or
-- (b) any of the persons authorised to take affidavits under rule [521](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (b) any of the persons authorised to take affidavits under [rule 521](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
 
 SR 1997/180 r 16
 
@@ -246,7 +256,7 @@ SR 1997/180 r 16
 
 #### 12 Stay of proceedings and execution
 
-(1) None of the matters referred to in subclause [(2)](#DLM319786) operate as—
+(1) None of the matters referred to in subclause (2) operate as—
 
 - (a) a stay of a proceeding in which a decision was given; or
 - (b) a stay of execution of that decision.
@@ -262,18 +272,18 @@ SR 1997/180 r 16
 - (a) order a stay of the proceeding in which the decision was given or a stay of the execution of the decision; or
 - (b) grant any interim relief.
 
-(4) An order or a grant under subclause [(3)](#DLM319786) may—
+(4) An order or a grant under subclause (3) may—
 
 - (a) relate to execution of the whole or part of the decision or to a particular form of execution:
 - (b) be subject to any conditions that the court appealed from or the Court thinks fit, including conditions relating to security for costs.
 
-(5) If the court appealed from refuses to make an order under subclause [(3)](#DLM319786), the Court may, on application, make an order under that subclause.
+(5) If the court appealed from refuses to make an order under subclause (3), the Court may, on application, make an order under that subclause.
 
-(6) If the court appealed from makes an order under subclause [(3)](#DLM319786), the Court may, on application, vary or rescind that order.
+(6) If the court appealed from makes an order under subclause (3), the Court may, on application, vary or rescind that order.
 
 (7) The Court may, at any time, vary or rescind an order made by it under this rule.
 
-SR 1997/180 r 9; SR 2004/199 r [30](../2004/199-supreme-court-rules-2004.md#DLM270867)
+SR 1997/180 r 9; SR 2004/199 [r 30](../2004/199-supreme-court-rules-2004.md#DLM270867)
 
 <a id="DLM319787"></a>
 
@@ -289,11 +299,11 @@ SR 1997/180 r 9; SR 2004/199 r [30](../2004/199-supreme-court-rules-2004.md#DLM2
 
 (2) *\[Revoked\]*
 
-(3) In this Part, leave includes special leave.
+(3) In this Part, **leave** includes special leave.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was revoked, as from 7 August 2006, by rule [5](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395685) Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
+- Rule 13(2): revoked, on 7 August 2006, by [rule 5](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395685) of the Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
 
 </details>
 
@@ -303,28 +313,34 @@ SR 1997/180 r 9; SR 2004/199 r [30](../2004/199-supreme-court-rules-2004.md#DLM2
 
 #### 14 Time for making application for leave
 
-(1) If an enactment provides that an appeal against a decision may not be brought to the Court without leave of the Court, an application for that leave must be made to the Court within 20 working days after the decision is given.
+(1) Whenever an enactment provides that the Court may grant leave to appeal against a decision, an application for that leave must be made to the Court within the appropriate period specified in subclause (2).
 
-(2) If an enactment provides that the Court may grant leave to appeal to the Court against a decision after the court appealed from refuses leave, an application for the Court's leave must be made within 20 working days after that refusal.
+(2) The appropriate period is,—
 
-(3) For the purposes of subclauses [(1)](#DLM319792) and [(2)](#DLM319792), a period begins when the decision to which it relates is given, whether or not—
+- (a) where leave may be given only by the Court, 20 working days after the decision is given:
+- (b) where the Court may give leave only if the court appealed from refuses leave, 20 working days after that refusal:
+- (c) where the Court or the court appealed from may give leave, 20 working days after the decision is given or, as the case requires, 20 working days after the court appealed from refuses leave.
+
+(3) For the purposes of subclauses (1) and (2), a period begins when the decision to which it relates is given, whether or not—
 
 - (a) reasons for the decision are then given or are given later; or
 - (b) formal steps, such as entering or sealing the decision, are necessary or are taken after the decision is given.
 
-(4) A respondent who wishes to cross-appeal must apply for leave to cross-appeal within 10 working days after the date on which a copy of the appellant's application for leave is served on the respondent.
+(4) A respondent who wishes to cross-appeal must apply for leave to cross-appeal within 10 working days after the date on which a copy of the appellant’s application for leave is served on the respondent.
 
 (5) *\[Revoked\]*
 
-(6) This rule does not apply to an application for special leave to appeal out of time under rule [29(4)](#DLM320316).
+(6) This rule does not apply to an application for an extension of time under [rule 29A.](#DLM1409910)
 
-SR 1997/180 r 5; SR 2004/199 r [11](../2004/199-supreme-court-rules-2004.md#DLM270845)
+SR 1997/180 r 5; SR 2004/199 [r 11](../2004/199-supreme-court-rules-2004.md#DLM270845)
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 7 August 2006, by rule [6(1)](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395686) Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
-- Subclause (3) was substituted, as from 7 August 2006, by rule [6(2)](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395686) Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
-- Subclause (5) was revoked, as from 7 August 2006, by rule [6(3)](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395686) Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
+- Rule 14(1): substituted, on 1 July 2008, by [rule 4(1)](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341107) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 14(2): substituted, on 1 July 2008, by [rule 4(1)](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341107) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 14(3): substituted, on 7 August 2006, by [rule 6(2)](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395686) of the Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
+- Rule 14(5): revoked, on 7 August 2006, by [rule 6(3)](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395686) of the Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
+- Rule 14(6): substituted, on 1 July 2008, by [rule 4(2)](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341107) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
 
 </details>
 
@@ -332,7 +348,13 @@ SR 1997/180 r 5; SR 2004/199 r [11](../2004/199-supreme-court-rules-2004.md#DLM2
 
 #### 15 Form of application for leave
 
-An application for leave to appeal or cross-appeal must be in form [1](#DLM320354) of the Schedule or in a form to similar effect.
+An application for leave to appeal or cross-appeal must be in [form 1](#DLM320354) of Schedule 1 or in a form to similar effect.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15: amended, on 1 July 2008, by [rule 11](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341133) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
 
 <a id="DLM319797"></a>
 
@@ -349,7 +371,7 @@ An application for leave to appeal or cross-appeal must be in form [1](#DLM32035
 
 (3) The Registrar must promptly transmit a copy of the application to the Registrar of the court appealed from.
 
-SR 2004/199 r [13](../2004/199-supreme-court-rules-2004.md#DLM270847)
+SR 2004/199 [r 13](../2004/199-supreme-court-rules-2004.md#DLM270847)
 
 <a id="DLM319798"></a>
 
@@ -363,7 +385,7 @@ SR 2004/199 r [13](../2004/199-supreme-court-rules-2004.md#DLM270847)
 
 (2) If the appeal relates only to a part of the decision concerned, that part must be identified in the application.
 
-SR 2004/199 r [15](../2004/199-supreme-court-rules-2004.md#DLM270849)
+SR 2004/199 [r 15](../2004/199-supreme-court-rules-2004.md#DLM270849)
 
 <a id="DLM319799"></a>
 
@@ -374,14 +396,14 @@ SR 2004/199 r [15](../2004/199-supreme-court-rules-2004.md#DLM270849)
 - (a) a copy of the decision to which the appeal relates; and
 - (b) a copy of any separate reasons for the decision (if available); and
 - (c) if that decision was given on appeal, a copy of every decision previously given in the proceeding on matters of relevance to the appeal; and
-- (d) a copy of any separate reasons for every decision referred to in paragraph [(c)](#DLM319799); and
+- (d) a copy of any separate reasons for every decision referred to in paragraph (c); and
 - (e) any affidavit relevant to the application.
 
-(2) The documents referred to in subclause [(1)(a) to (d)](#DLM319799) need not be served.
+(2) The documents referred to in subclause (1)(a) to (d) need not be served.
 
-(3) The applicant must serve an affidavit filed under subclause [(1)(e)](#DLM319799).
+(3) The applicant must serve an affidavit filed under subclause (1)(e).
 
-SR 2004/199 r [16](../2004/199-supreme-court-rules-2004.md#DLM270850)
+SR 2004/199 [r 16](../2004/199-supreme-court-rules-2004.md#DLM270850)
 
 <a id="DLM320300"></a>
 
@@ -389,11 +411,11 @@ SR 2004/199 r [16](../2004/199-supreme-court-rules-2004.md#DLM270850)
 
 (1) A party may amend an application for leave only with the leave of the Court.
 
-(2) In seeking leave to amend the application for leave under subclause [(1)](#DLM320300), the party must, unless the Court otherwise directs, submit a draft of the application that sets out all the proposed grounds and incorporates the amendments sought.
+(2) In seeking leave to amend the application for leave under subclause (1), the party must, unless the Court otherwise directs, submit a draft of the application that sets out all the proposed grounds and incorporates the amendments sought.
 
 (3) At any time before giving leave to appeal, the Court may grant the party leave to amend the application for leave.
 
-SR 2004/199 r [21](../2004/199-supreme-court-rules-2004.md#DLM270855)
+SR 2004/199 [r 21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 
 ### Applications for leave opposed by respondent
 
@@ -401,10 +423,10 @@ SR 2004/199 r [21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 
 #### 20 Respondent opposes application for leave
 
-(1) If the respondent opposes the application for leave to appeal, the respondent must, within the time specified in subclause [(2)](#DLM320302), file and serve—
+(1) If the respondent opposes the application for leave to appeal, the respondent must, within the time specified in subclause (2), file and serve—
 
 - (a) a memorandum setting out why the Court should not give leave; and
-- (b) any affidavit relevant to the respondent's opposition to the application.
+- (b) any affidavit relevant to the respondent’s opposition to the application.
 
 (2) The time is 10 working days after the date on which a copy of the application for leave is served on the respondent.
 
@@ -414,7 +436,7 @@ SR 2004/199 r [21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 
 The Registrar must, after consultation with the parties, promptly allocate a hearing date for the application for leave to appeal.
 
-SR 2004/199 r [22](../2004/199-supreme-court-rules-2004.md#DLM270856)
+SR 2004/199 [r 22](../2004/199-supreme-court-rules-2004.md#DLM270856)
 
 <a id="DLM320304"></a>
 
@@ -422,15 +444,21 @@ SR 2004/199 r [22](../2004/199-supreme-court-rules-2004.md#DLM270856)
 
 (1) The applicant must prepare the case for the application for leave to appeal.
 
-(2) The case must comprise all documents filed under rules [16](#DLM319797), [18](#DLM319799), and [20](#DLM320302).
+(2) The case must comprise all documents filed under [rules 16](#DLM319797), [18](#DLM319799), and [20](#DLM320302).
 
 (3) The applicant may not include in the case any document that is not relevant to the grounds to be argued on the application for leave.
 
-(4) Rule [40(3) to (8)](#DLM320329) applies, with all necessary modifications, to the case.
+(4) Subject to subclause (3), [rules 40(3) to (5)](#DLM320329), [40B](#DLM1231847), [40C](#DLM1231850), and [40D](#DLM1231851) apply, with all necessary modifications, to the case.
 
-(5) The applicant must file in the Registry 4 copies of the case at the same time as the applicant files the applicant's written submissions under rule [23](#DLM320305).
+(5) The applicant must file in the Registry 4 copies of the case at the same time as the applicant files the applicant’s written submissions under [rule 23](#DLM320305).
 
-(6) The applicant must serve a copy of the case at the same time as the applicant serves the applicant's written submissions.
+(6) The applicant must serve a copy of the case at the same time as the applicant serves the applicant’s written submissions.
+
+<details><summary>Amendment history</summary>
+
+- Rule 22(4): substituted, on 1 July 2008, by [rule 5](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341108) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
 
 <a id="DLM320305"></a>
 
@@ -438,31 +466,31 @@ SR 2004/199 r [22](../2004/199-supreme-court-rules-2004.md#DLM270856)
 
 (1) The applicant must, within 20 working days after filing the application for leave to appeal,—
 
-- (a) file in the Registry 4 copies of the applicant's written submissions in support of the application; and
+- (a) file in the Registry 4 copies of the applicant’s written submissions in support of the application; and
 - (b) serve a copy of those written submissions on the other party.
 
-(2) The applicant's written submissions under subclause [(1)](#DLM320305)
+(2) The applicant’s written submissions under subclause (1)—
 
-- (a) be contained in a document of not more than 10 pages, using 1.5 line spacing; and
+- (a) must be contained in a document of not more than 10 pages, using 1.5 line spacing; and
 - (b) must set out clearly and succinctly—
   - (i) a narrative of the facts of the case relevant to the appeal:
   - (ii) the points of law or fact involved:
   - (iii) the decision to be appealed against:
   - (iv) the reason why the Court should give leave to appeal.
 
-(3) A party who wishes to make written submissions in response to the applicant's written submissions must, within 15 working days after the date of service under subclause [(1)(b)](#DLM320305),—
+(3) A party who wishes to make written submissions in response to the applicant’s written submissions must, within 15 working days after the date of service under subclause (1)(b),—
 
-- (a) file in the Registry 4 copies of that party's written submissions; and
+- (a) file in the Registry 4 copies of that party’s written submissions; and
 - (b) serve a copy of those written submissions on the applicant.
 
-(4) The written submissions referred to in subclause [(3)](#DLM320305)—
+(4) The written submissions referred to in subclause (3)—
 
-- (a) be contained in a document of not more than 10 pages, using 1.5 line spacing; and
+- (a) must be contained in a document of not more than 10 pages, using 1.5 line spacing; and
 - (b) must set out clearly and succinctly the reasons that support the arguments advanced in response.
 
 (5) This rule is subject to any contrary direction given by the Court in a particular case.
 
-SR 2004/199 r [20](../2004/199-supreme-court-rules-2004.md#DLM270854)
+SR 2004/199 [r 20](../2004/199-supreme-court-rules-2004.md#DLM270854)
 
 <details><summary>Amendment history</summary>
 
@@ -475,29 +503,29 @@ SR 2004/199 r [20](../2004/199-supreme-court-rules-2004.md#DLM270854)
 
 #### 24 Bundle of authorities
 
-(1) The applicant must, not later than 5 working days before the hearing date allocated under rule [21](#DLM320303),—
+(1) The applicant must, not later than 5 working days before the hearing date allocated under [rule 21](#DLM320303),—
 
-- (a) file in the Registry 4 copies of a bundle of authorities that consists only of the authorities that the applicant considers essential to the applicant's argument in support of the application for leave; and
+- (a) file in the Registry 4 copies of a bundle of authorities that consists only of the authorities that the applicant considers essential to the applicant’s argument in support of the application for leave; and
 - (b) serve a copy of the bundle on the other party.
 
-(2) If any authorities that the respondent considers essential to the respondent's argument in relation to any application for leave are not included in the bundle filed under subclause [(1)](#DLM320306), the respondent must, not later than 3 working days before the date allocated for the hearing of the application,—
+(2) If any authorities that the respondent considers essential to the respondent’s argument in relation to any application for leave are not included in the bundle filed under subclause (1), the respondent must, not later than 3 working days before the date allocated for the hearing of the application,—
 
 - (a) file in the Registry 4 copies of a bundle of those authorities; and
 - (b) serve a copy of the bundle on the other party.
 
 (3) If an official report (for example, NZLR, CLR, AC, SCR) of a case is available, that report is to be used for the bundle of authorities.
 
-(4) A bundle of authorities under subclause [(1)](#DLM320306) or subclause [(2)](#DLM320306) must be filed in the Registry—
+(4) A bundle of authorities under subclause (1) or subclause (2) must be filed in the Registry—
 
 - (a) by delivering it to the Registry by hand; or
 - (b) by sending it to the Registry by mail to a postal address published by the Registrar.
 
-(5) A bundle of authorities under subclause [(1)](#DLM320306) or subclause [(2)](#DLM320306) must be served—
+(5) A bundle of authorities under subclause (1) or subclause (2) must be served—
 
-- (a) by delivering it by hand to the other party's address for service; or
+- (a) by delivering it by hand to the other party’s address for service; or
 - (b) by sending it by mail to the postal address supplied by the other party for the purposes of the appeal.
 
-SR 2004/199 r [23](../2004/199-supreme-court-rules-2004.md#DLM270857)
+SR 2004/199 [r 23](../2004/199-supreme-court-rules-2004.md#DLM270857)
 
 <a id="DLM320307"></a>
 
@@ -505,18 +533,18 @@ SR 2004/199 r [23](../2004/199-supreme-court-rules-2004.md#DLM270857)
 
 (1) Oral submissions made at the hearing of an application for leave to appeal may not exceed—
 
-- (a) 15 minutes, in the case of the applicant's opening submission:
-- (b) 15 minutes, in the case of the respondent's submission:
-- (c) 5 minutes, in the case of the applicant's submission in reply.
+- (a) 15 minutes, in the case of the applicant’s opening submission:
+- (b) 15 minutes, in the case of the respondent’s submission:
+- (c) 5 minutes, in the case of the applicant’s submission in reply.
 
 (2) In determining the application for leave, the Court must consider—
 
 - (a) the written submissions before it; and
 - (b) the matters raised at the hearing.
 
-(3) Subclause [(1)](#DLM320307) is subject to any contrary direction given in a particular case by a Judge.
+(3) Subclause (1) is subject to any contrary direction given in a particular case by a Judge.
 
-SR 2004/199 r [24](../2004/199-supreme-court-rules-2004.md#DLM270858)
+SR 2004/199 [r 24](../2004/199-supreme-court-rules-2004.md#DLM270858)
 
 ### Applications for leave where respondent consents
 
@@ -524,28 +552,28 @@ SR 2004/199 r [24](../2004/199-supreme-court-rules-2004.md#DLM270858)
 
 #### 26 Respondent consents to application for leave
 
-(1) If the respondent consents to the application for leave to appeal, the respondent must, within the time specified in subclause [(2)](#DLM320309), file and serve a memorandum notifying that consent.
+(1) If the respondent consents to the application for leave to appeal, the respondent must, within the time specified in subclause (2), file and serve a memorandum notifying that consent.
 
 (2) The time is 10 working days after the date on which the copy of the application for leave is served on the respondent.
 
-(3) The Registrar must promptly submit the application for leave and the memorandum referred to in subclause [(1)](#DLM320309) to a Judge for directions on how the application is to be dealt with.
+(3) The Registrar must promptly submit the application for leave and the memorandum referred to in subclause (1) to a Judge for directions on how the application is to be dealt with.
 
 (4) The Judge may give a direction that—
 
-- (a) modifies, or dispenses with, any of the steps for an application for leave that are set out in rules [22 to 25](#DLM320304); and
+- (a) modifies, or dispenses with, any of the steps for an application for leave that are set out in [rules 22 to 25](#DLM320304); and
 - (b) the application for leave is—
   - (i) to be heard orally; or
   - (ii) to be determined by the Court on the papers.
 
-(5) If the Judge gives a direction under subclause [(4)(b)(i)](#DLM320309) that the application for leave is to be heard orally,—
+(5) If the Judge gives a direction under subclause (4)(b)(i) that the application for leave is to be heard orally,—
 
-- (a) rule [21](#DLM320303) applies; and
-- (b) rules [22 to 25](#DLM320304) apply subject to any directions given by the Judge under subclause [(4)(a)](#DLM320309).
+- (a) [rule 21](#DLM320303) applies; and
+- (b) [rules 22 to 25](#DLM320304) apply subject to any directions given by the Judge under subclause (4)(a).
 
-(6) If the Judge gives a direction under subclause [(4)(b)(ii)](#DLM320309) that the application for leave is to be determined by the Court on the papers,—
+(6) If the Judge gives a direction under subclause (4)(b)(ii) that the application for leave is to be determined by the Court on the papers,—
 
 - (a) the Court may consider and determine the application for leave in any manner it thinks fit; and
-- (b) rules [22](#DLM320304) and [23](#DLM320305) apply subject to any directions given by the Judge under subclause [(4)(a)](#DLM320309).
+- (b) [rules 22](#DLM320304) and [23](#DLM320305) apply subject to any directions given by the Judge under subclause (4)(a).
 
 ### Determination of applications for leave
 
@@ -582,7 +610,7 @@ SR 2004/199 r [24](../2004/199-supreme-court-rules-2004.md#DLM270858)
 This Part applies to—
 
 - (a) appeals to the Court as of right; and
-- (b) appeals to the Court where 'leave to appeal has been given, except where these rules provide otherwise.
+- (b) appeals to the Court where leave to appeal has been given, except where these rules provide otherwise.
 
 ### Commencement of appeals
 
@@ -599,18 +627,50 @@ This Part applies to—
 
 (2) A party who is entitled to bring a cross-appeal to the Court as of right and who wishes to bring the cross-appeal must bring the cross-appeal within 10 working days after the date on which a copy of the notice of appeal is served on the party.
 
-(3) For the purposes of subclause [(1)](#DLM320316), the date of the decision is the date on which the decision is given,—
+(3) For the purposes of subclause (1), the date of the decision is the date on which the decision is given,—
 
 - (a) whether reasons for the decision are then given or are given later; or
 - (b) whether or not formal steps, such as entering or sealing the decision, are necessary or are taken after the decision is given.
 
-(4) A party may, after the appeal period prescribed in an enactment or the period prescribed by subclause [(1)](#DLM320316) or subclause [(2)](#DLM320316) has expired, apply for special leave to appeal out of time in accordance with Part [2](#DLM319787) if it wishes to have the period extended.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Rule 29(4): revoked, on 1 July 2008, by [rule 6](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341109) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409910"></a>
+
+#### 29A Extension of time for appealing
+
+(1) If the appeal period prescribed by an enactment or the period prescribed by [rule 29(1) or (2)](#DLM320316) has expired, a party who wishes to appeal may apply for an extension of time in which to appeal.
+
+(2) If the other party consents to an extension of time and signifies that consent on an application to extend time, the Court or a Judge may—
+
+- (a) grant an extension of time in which to appeal; or
+- (b) direct that the application be dealt with as if it were an application for leave to appeal under [Part 2](#DLM319787) to which consent has been given in terms of [rule 26](#DLM320309).
+
+(3) If the Court or a Judge grants an extension of time under subclause (2)(a), the party wishing to appeal must bring the appeal—
+
+- (a) within the time specified by the Court or the Judge when granting the extension; or
+- (b) if no time is specified by the Court or the Judge, within 20 working days after the day of the decision granting the extension of time.
+
+(4) If the other party does not consent to an extension of time, the party wishing to appeal must apply under [Part 2](#DLM319787) for an extension of time in which to appeal.
+
+(5) An application under subclause (4) must be made and treated as if it were an application under [Part 2](#DLM319787) for leave to appeal, and Part 2 applies with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Rule 29A: inserted, on 1 July 2008, by [rule 7](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341110) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
 
 <a id="DLM320317"></a>
 
 #### 30 Form of appeal
 
-(1) A notice of appeal or cross-appeal must be in form [2](#DLM320357) of the Schedule or in a form to similar effect.
+(1) A notice of appeal or cross-appeal must be in [form 2](#DLM320357) of Schedule 1 or in a form to similar effect.
 
 (2) If a notice of appeal or cross-appeal is defective, a Judge may require the party who has filed the notice to remedy the defect within a specified period of not less than 10 working days.
 
@@ -618,6 +678,7 @@ This Part applies to—
 
 <details><summary>Amendment history</summary>
 
+- Rule 30(1): amended, on 1 July 2008, by [rule 11](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341133) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
 - Rule 30(2): added, on 1 April 2008, by [rule 6](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157209) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
 - Rule 30(3): added, on 1 April 2008, by [rule 6](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157209) of the Court of Appeal (Civil) Amendment Rules 2008 (SR 2008/17).
 
@@ -643,7 +704,7 @@ This Part applies to—
 
 (4) If the appeal relates only to a part of the decision concerned, that part must be identified in the notice of appeal.
 
-(5) A notice of appeal is not required if the proceeding is a case stated under the authority of an enactment or is a proceeding removed from the High Court under section [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(5) A notice of appeal is not required if the proceeding is a case stated under the authority of an enactment or is a proceeding removed from the High Court under [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
 
 SR 1997/180 r 7
 
@@ -673,11 +734,11 @@ SR 1997/180 r 8
 
 #### 33 Respondent who intends to support decision appealed against on other ground
 
-(1) If the respondent intends to support the decision appealed against on a ground other than the one upon which it was based, the respondent must, within the time specified in subclause [(2)](#DLM320320), file and serve a memorandum setting out the ground upon which the respondent intends to support the decision appealed against.
+(1) If the respondent intends to support the decision appealed against on a ground other than the one upon which it was based, the respondent must, within the time specified in subclause (2), file and serve a memorandum setting out the ground upon which the respondent intends to support the decision appealed against.
 
-(2) The time is 10 working days after the date on which the appellant's notice of appeal is served on the respondent.
+(2) The time is 10 working days after the date on which the appellant’s notice of appeal is served on the respondent.
 
-(3) If the respondent brings a cross-appeal, the memorandum referred to in subclause [(1)](#DLM320320) may be included in the notice of cross-appeal.
+(3) If the respondent brings a cross-appeal, the memorandum referred to in subclause (1) may be included in the notice of cross-appeal.
 
 <a id="DLM320321"></a>
 
@@ -687,10 +748,10 @@ SR 1997/180 r 8
 
 (2) However, the grounds of appeal may be amended only by leave of the Court if—
 
-- (a) the Registrar has allocated a hearing date under rule [38](#DLM320327); or
+- (a) the Registrar has allocated a hearing date under [rule 38](#DLM320327); or
 - (b) the appeal to the Court has been brought by leave.
 
-(3) The leave of the Court to amend the grounds of appeal is not required under subclause [(2)](#DLM320321) if the other party consents to the amendment of those grounds.
+(3) The leave of the Court to amend the grounds of appeal is not required under subclause (2) if the other party consents to the amendment of those grounds.
 
 ### Steps to be taken before hearing
 
@@ -700,22 +761,22 @@ SR 1997/180 r 8
 
 (1) This rule applies to every appeal except—
 
-- (a) an appeal to which rule [36](#DLM320325) applies; and
-- (b) an appeal where the Court has fixed security for costs under rule [27(2)(a)](#DLM320311).
+- (a) an appeal to which [rule 36](#DLM320325) applies; and
+- (b) an appeal where the Court has fixed security for costs under [rule 27(2)(a)](#DLM320311).
 
-(2) The appellant in an appeal to which this rule applies must, within the time specified in subclause [(3)](#DLM320323), pay to the Registrar security for the respondent's costs in the Court.
+(2) The appellant in an appeal to which this rule applies must, within the time specified in subclause (3), pay to the Registrar security for the respondent’s costs in the Court.
 
 (3) The time is 20 working days after the notice of appeal has been filed in the Registry.
 
 (4) If there is more than 1 respondent, each of them is entitled to security for their costs in the Court (unless they have the same solicitor, in which case they must be treated, for the purposes of calculating the amount of security, as a single respondent).
 
-(5) The amount of security payable under subclause [(2)](#DLM320323) is—
+(5) The amount of security payable under subclause (2) is—
 
 2 × a
 
 where—
 
-- (a) is the daily recovery rate for category 3 proceedings that is specified in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (a) is the daily recovery rate for category 3 proceedings that is specified in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
 
 (6) However, the Registrar may, on application, if satisfied that the circumstances warrant it, make an order—
 
@@ -724,7 +785,7 @@ where—
 - (c) dispensing with security:
 - (d) deferring the date by which security must be paid.
 
-(7) An application under subclause [(6)](#DLM320323)—
+(7) An application under subclause (6)—
 
 - (a) must be made and served within 20 working days after the notice of appeal has been filed in the Registry; and
 - (b) may be made on an informal basis.
@@ -732,9 +793,9 @@ where—
 (8) The Registrar must notify the respondent as soon as—
 
 - (a) the appellant pays security:
-- (b) an order is made under subclause [(6)](#DLM320323).
+- (b) an order is made under subclause (6).
 
-(9) If a respondent has brought a cross-appeal, this rule and rules [36](#DLM320325) and [37](#DLM320326) must be read as if references to—
+(9) If a respondent has brought a cross-appeal, this rule and [rules 36](#DLM320325) and [37](#DLM320326) must be read as if references to—
 
 - (a) an appellant were references to that respondent; and
 - (b) the appeal were references to the cross-appeal; and
@@ -748,18 +809,18 @@ SR 1997/180 r 11
 
 (1) This rule applies to every appeal in which the appellant has applied for, or been granted, legal aid at the time the appeal is brought.
 
-(2) An appellant who has been granted legal aid at the time the appeal is brought does not need to pay security for the respondent's costs in the Court.
+(2) An appellant who has been granted legal aid at the time the appeal is brought does not need to pay security for the respondent’s costs in the Court.
 
-(3) An appellant whose application for legal aid has not been determined at the time the appeal is brought does not need to pay security for the respondent's costs in the Court while that application is pending.
+(3) An appellant whose application for legal aid has not been determined at the time the appeal is brought does not need to pay security for the respondent’s costs in the Court while that application is pending.
 
 (4) As soon as the application is determined, the appellant must promptly give the Registrar and the respondent written advice of the outcome.
 
-(5) If the application is granted, the appellant does not need to pay security for the respondent's costs in the Court.
+(5) If the application is granted, the appellant does not need to pay security for the respondent’s costs in the Court.
 
-(6) If the application is declined, rule [35](#DLM320323) applies to the appeal with the following (and any other necessary) modifications:
+(6) If the application is declined, [rule 35](#DLM320323) applies to the appeal with the following (and any other necessary) modifications:
 
-- (a) the time specified in rule [35(3)](#DLM320323) within which the appellant must pay to the Registrar security for the respondent's costs in the Court is 20 working days after the date on which the appellant's application for legal aid is declined; and
-- (b) the time specified in rule [35(7)(a)](#DLM320323) within which an application to the Registrar may be made for the making of an order under rule [35(6)](#DLM320323) is 20 working days after the date on which the appellant's application for legal aid is declined.
+- (a) the time specified in [rule 35(3)](#DLM320323) within which the appellant must pay to the Registrar security for the respondent’s costs in the Court is 20 working days after the date on which the appellant’s application for legal aid is declined; and
+- (b) the time specified in [rule 35(7)(a)](#DLM320323) within which an application to the Registrar may be made for the making of an order under [rule 35(6)](#DLM320323) is 20 working days after the date on which the appellant’s application for legal aid is declined.
 
 <a id="DLM320326"></a>
 
@@ -767,7 +828,7 @@ SR 1997/180 r 11
 
 (1) The Court may, on application, make an order striking out an appeal if security for costs is not paid by the time payment is due.
 
-(2) The appellant may not apply for the allocation of a hearing date under rule [38(1)](#DLM320327) if the appellant is in default of any obligation to pay security for costs.
+(2) The appellant may not apply for the allocation of a hearing date under [rule 38(1)](#DLM320327) if the appellant is in default of any obligation to pay security for costs.
 
 <a id="DLM320327"></a>
 
@@ -775,9 +836,9 @@ SR 1997/180 r 11
 
 (1) A party may, at any time, apply to the Registrar for the allocation of a hearing date.
 
-(2) Subclause [(1)](#DLM320327) is subject to rule [37(2)](#DLM320326).
+(2) Subclause (1) is subject to [rule 37(2)](#DLM320326).
 
-(3) The party applying to the Registrar for the allocation of a hearing date (the applicant) must, at the same time, supply to the Registrar—
+(3) The party applying to the Registrar for the allocation of a hearing date (**the applicant**) must, at the same time, supply to the Registrar—
 
 - (a) a copy of the decision appealed against, unless the case on appeal has already been filed or is being simultaneously filed; and
 - (b) written advice of the estimated time of hearing, which must be expressed as follows:
@@ -789,20 +850,20 @@ SR 1997/180 r 11
 
 (4) The applicant must promptly serve the other party with a copy of—
 
-- (a) the application under subclause [(1)](#DLM320327); and
-- (b) any advice or request under subclause [(3)(b)](#DLM320327) or [(c)](#DLM320327).
+- (a) the application under subclause (1); and
+- (b) any advice or request under subclause (3)(b) or (c).
 
 (5) The Registrar must—
 
 - (a) after consultation with the parties, allocate a hearing date; and
 - (b) give the parties written notification of that hearing date; and
-- (c) if a request was made under subclause [(3)(c)](#DLM320327), advise whether the request was granted.
+- (c) if a request was made under subclause (3)(c), advise whether the request was granted.
 
-(6) If an appeal is to be heard by a Court of 5 Judges, rules [40(1)](#DLM320329), [41(1)](#DLM320330), and [42(1)](#DLM320331) and [(2)](#DLM320331) must be read as if the references to 4 copies were references to 6 copies.
+(6) If an appeal is to be heard by a Court of 5 Judges, [rules 40(1)](#DLM320329), [41(1)](#DLM320330), and [42(1) and (2)](#DLM320331) must be read as if the references to 4 copies were references to 6 copies.
 
-(7) This rule is subject to rule [43](#DLM320333).
+(7) This rule is subject to [rule 43](#DLM320333).
 
-SR 1997/180 r 12: SR 2004/199 r [32](../2004/199-supreme-court-rules-2004.md#DLM270870)
+SR 1997/180 r 12; SR 2004/199 [r 32](../2004/199-supreme-court-rules-2004.md#DLM270870)
 
 <a id="DLM320328"></a>
 
@@ -816,7 +877,7 @@ SR 1997/180 r 12: SR 2004/199 r [32](../2004/199-supreme-court-rules-2004.md#DLM
 
 (4) If the parties do not agree on whether a document should be excluded, the document must be included but the fact of the disagreement must be noted and may be taken into account for the purpose of fixing costs.
 
-SR 2004/199 r [34](../2004/199-supreme-court-rules-2004.md#DLM270872)
+SR 2004/199 [r 34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 
 <a id="DLM320329"></a>
 
@@ -952,27 +1013,27 @@ SR 2004/199 r [34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 
 #### 41 Written submissions on appeals
 
-(1) Each party to an appeal must file in the Registry 4 copies of the party's written submissions, which must be contained in a document of not more than 30 pages, using 1.5 line spacing, that sets out—
+(1) Each party to an appeal must file in the Registry 4 copies of the party’s written submissions, which must be contained in a document of not more than 30 pages, using 1.5 line spacing, that sets out—
 
 - (a) at the beginning of the document, a summary of the argument; and
 - (b) a narrative of facts relevant to the issues on appeal; and
 - (c) the party’s submissions, including submissions as to costs; and
 - (d) at the end of the document, a list of authorities to be cited by the party.
 
-(2) The appellant's written submissions must, whenever appropriate, be accompanied by a chronology; but if counsel are unable to agree on the chronology, the respondent must include, with the respondent's written submissions, a memorandum detailing areas of disagreement.
+(2) The appellant’s written submissions must, whenever appropriate, be accompanied by a chronology; but if counsel are unable to agree on the chronology, the respondent must include, with the respondent’s written submissions, a memorandum detailing areas of disagreement.
 
-(3) The appellant's written submissions must be filed and served on the other party not later than 20 working days before the date allocated for the hearing of the appeal.
+(3) The appellant’s written submissions must be filed and served on the other party not later than 20 working days before the date allocated for the hearing of the appeal.
 
-(4) The respondent's written submissions must be filed and served on the other party not later than 10 working days before the date allocated for the hearing of the appeal.
+(4) The respondent’s written submissions must be filed and served on the other party not later than 10 working days before the date allocated for the hearing of the appeal.
 
 (5) In any case where a respondent has brought a cross-appeal—
 
-- (a) the respondent is to be treated as the appellant for the purposes of subclause [(3)](#DLM320330); and
-- (b) the appellant is to be treated as the respondent for the purposes of subclause [(4)](#DLM320330).
+- (a) the respondent is to be treated as the appellant for the purposes of subclause (3); and
+- (b) the appellant is to be treated as the respondent for the purposes of subclause (4).
 
 (6) This rule is subject to any contrary direction given by the Court in a particular case.
 
-SR 2004/199 r [36](../2004/199-supreme-court-rules-2004.md#DLM270874)
+SR 2004/199 [r 36](../2004/199-supreme-court-rules-2004.md#DLM270874)
 
 <details><summary>Amendment history</summary>
 
@@ -985,29 +1046,29 @@ SR 2004/199 r [36](../2004/199-supreme-court-rules-2004.md#DLM270874)
 
 #### 42 Bundle of authorities
 
-(1) The appellant must, at the time of filing the appellant's written submissions under rule [41(1)](#DLM320330),—
+(1) The appellant must, at the time of filing the appellant’s written submissions under [rule 41(1)](#DLM320330),—
 
-- (a) file in the Registry 4 copies of a bundle of authorities that consists only of the authorities that the appellant considers essential to the appellant's case; and
+- (a) file in the Registry 4 copies of a bundle of authorities that consists only of the authorities that the appellant considers essential to the appellant’s case; and
 - (b) serve a copy of the bundle on the other party.
 
-(2) If any authorities that the respondent considers essential to the respondent's case are not included in the bundle filed under subclause [(1)](#DLM320331), the respondent must, at the time of filing the respondent's written submissions under rule [41(4)](#DLM320330),—
+(2) If any authorities that the respondent considers essential to the respondent’s case are not included in the bundle filed under subclause (1), the respondent must, at the time of filing the respondent’s written submissions under [rule 41(4)](#DLM320330),—
 
 - (a) file in the Registry 4 copies of a bundle of those authorities; and
 - (b) serve a copy of the bundle on the other party.
 
 (3) If an official report (for example, NZLR, CLR, AC, SCR) of a case is available, that report is to be used for the bundle of authorities.
 
-(4) A bundle of authorities under subclause [(1)](#DLM320331) or subclause [(2)](#DLM320331) must be filed in the Registry—
+(4) A bundle of authorities under subclause (1) or subclause (2) must be filed in the Registry—
 
 - (a) by delivering it to the Registry by hand; or
 - (b) by sending it to the Registry by mail to a postal address published by the Registrar.
 
-(5) A bundle of authorities under subclause [(1)](#DLM320331) or subclause [(2)](#DLM320331) must be served—
+(5) A bundle of authorities under subclause (1) or subclause (2) must be served—
 
-- (a) by delivering it by hand to the other party's address for service; or
+- (a) by delivering it by hand to the other party’s address for service; or
 - (b) by sending it by mail to the postal address supplied by the other party for the purposes of the appeal.
 
-SR 2004/199 r [37](../2004/199-supreme-court-rules-2004.md#DLM270875)
+SR 2004/199 [r 37](../2004/199-supreme-court-rules-2004.md#DLM270875)
 
 <a id="DLM1231862"></a>
 
@@ -1037,14 +1098,14 @@ SR 2004/199 r [37](../2004/199-supreme-court-rules-2004.md#DLM270875)
 
 (2) The Court, on application, may—
 
-- (a) grant an extension of the period referred to in subclause [(1)](#DLM320333); and
+- (a) grant an extension of the period referred to in subclause (1); and
 - (b) grant 1 or more further extensions of any extended period.
 
 (3) An application for the grant of an extension may be made before the expiry of the period to which the application relates or within 3 months after that expiry; but no extension may be granted on an application that is made later than 3 months after that expiry.
 
-(4) This rule overrides rules [5(2)](#DLM319777) and [6](#DLM319778).
+(4) This rule overrides [rules 5(2)](#DLM319777) and [6](#DLM319778).
 
-SR 1997/180 r 10; SR 2004/199 r [38](../2004/199-supreme-court-rules-2004.md#DLM270877)
+SR 1997/180 r 10; SR 2004/199 [r 38](../2004/199-supreme-court-rules-2004.md#DLM270877)
 
 <a id="DLM320334"></a>
 
@@ -1058,11 +1119,11 @@ SR 1997/180 r 10; SR 2004/199 r [38](../2004/199-supreme-court-rules-2004.md#DLM
 (2) The notice must be signed by—
 
 - (a) the party personally; or
-- (b) the party's solicitor or counsel.
+- (b) the party’s solicitor or counsel.
 
 (3) The abandonment of an appeal does not affect the power of the Court to make any order as to costs in respect of the appeal.
 
-SR 2004/199 r [39](../2004/199-supreme-court-rules-2004.md#DLM270878)
+SR 2004/199 [r 39](../2004/199-supreme-court-rules-2004.md#DLM270878)
 
 ### Matters of evidence and information
 
@@ -1074,11 +1135,11 @@ SR 2004/199 r [39](../2004/199-supreme-court-rules-2004.md#DLM270878)
 
 - (a) oral examination in Court; or
 - (b) affidavit; or
-- (c) depositions taken before an examiner or examiners in accordance with rules [369 to 376](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (c) depositions taken before an examiner or examiners in accordance with [rules 369 to 376](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
 
 (2) The parties and their counsel are entitled to be present at, and take part in, the examination of a witness.
 
-SR 1997/180 r 24; SR 2004/199 r [40](../2004/199-supreme-court-rules-2004.md#DLM270880)
+SR 1997/180 r 24; SR 2004/199 [r 40](../2004/199-supreme-court-rules-2004.md#DLM270880)
 
 <a id="DLM320337"></a>
 
@@ -1093,12 +1154,12 @@ SR 1997/180 r 24; SR 2004/199 r [40](../2004/199-supreme-court-rules-2004.md#DLM
 - (a) to the parties unless the Court otherwise directs; and
 - (b) to any other person on the direction of the Court.
 
-(4) To enable the Judge or presiding officer to prepare the report, the Registrar must provide the Judge or presiding officer with any document concerning the proceeding and in the Registrar's possession if—
+(4) To enable the Judge or presiding officer to prepare the report, the Registrar must provide the Judge or presiding officer with any document concerning the proceeding and in the Registrar’s possession if—
 
 - (a) the Judge or presiding officer requests the document; or
 - (b) the Court directs the Registrar to provide the document.
 
-SR 2004/199 r [41](../2004/199-supreme-court-rules-2004.md#DLM270881)
+SR 2004/199 [r 41](../2004/199-supreme-court-rules-2004.md#DLM270881)
 
 <a id="DLM320338"></a>
 
@@ -1155,7 +1216,7 @@ SR 1997/180 r 19
 - (a) in open Court; or
 - (b) through the Registrar.
 
-(4) If subclause [(3)(a)](#DLM320341) applies,—
+(4) If subclause (3)(a) applies,—
 
 - (a) a Judge who was a member of the Court that heard the appeal must nominate and record on the judgment a date and time when the judgment will be delivered (**delivery time**):
 - (b) as soon as the Registrar is informed of the delivery time, the Registrar must attempt to notify the parties, by telephone or otherwise, of the fact that the Court intends to deliver the judgment in open Court and of the delivery time:
@@ -1163,7 +1224,7 @@ SR 1997/180 r 19
 - (d) the parties do not need to appear or be represented when the judgment is delivered:
 - (e) the judgment is given when it is delivered in open Court.
 
-(5) If subclause [(3)(b)](#DLM320341) applies,—
+(5) If subclause (3)(b) applies,—
 
 - (a) a Judge who was a member of the Court that heard the appeal must nominate and record on the judgment a date and time when the judgment will be delivered (**delivery time**):
 - (b) as soon as the Registrar is informed of the delivery time, the Registrar must attempt to notify the parties, by telephone or otherwise, of the fact that the Court intends to deliver the judgment through the Registrar and of the delivery time:
@@ -1174,9 +1235,9 @@ SR 1997/180 r 19
 - (a) send to the party immediately after the delivery time or, in the case of a judgment delivered orally, as soon as practicable after the judgment is transcribed, a copy of the judgment by email or facsimile or post; or
 - (b) make a copy of the judgment available for collecting from the Registry immediately after the delivery time or, in the case of a judgment delivered orally, as soon as practicable after the judgment is transcribed.
 
-(7) If a party who has given an address for service does not make a request under subclause [(6)](#DLM320341), the Registrar must immediately after the delivery time, or in the case of a judgment delivered orally as soon as practicable after the judgment is transcribed, post a copy of the judgment to that party.
+(7) If a party who has given an address for service does not make a request under subclause (6), the Registrar must immediately after the delivery time, or in the case of a judgment delivered orally as soon as practicable after the judgment is transcribed, post a copy of the judgment to that party.
 
-(8) A failure by the Registrar to comply with subclause [4(b)](#DLM320341), [5(b)](#DLM320341), [(6)](#DLM320341), or [(7)](#DLM320341) does not affect the validity of the judgment or its delivery time.
+(8) A failure by the Registrar to comply with subclause (4)(b), (5)(b), (6), or (7) does not affect the validity of the judgment or its delivery time.
 
 (9) A copy of the judgment signed by at least 1 Judge who was a member of the Court that heard the appeal must be retained by the Registry.
 
@@ -1184,7 +1245,7 @@ SR 1997/180 r 19
 
 <details><summary>Amendment history</summary>
 
-- Rule 49 was substituted, as from 7 August 2006, by rule [7](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395687) Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
+- Rule 49: substituted, on 7 August 2006, by [rule 7](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395687) of the Court of Appeal (Civil) Amendment Rules 2006 (SR 2006/181).
 
 </details>
 
@@ -1194,7 +1255,7 @@ SR 1997/180 r 19
 
 The Registrar must, promptly after the result of an appeal is known, notify that result to the Registrar of the court appealed from and to the Registrar of any other court or tribunal that determined a matter in the proceeding.
 
-SR 1997/180 r 23; SR 2004/199 r [43](../2004/199-supreme-court-rules-2004.md#DLM270884)
+SR 1997/180 r 23; SR 2004/199 [r 43](../2004/199-supreme-court-rules-2004.md#DLM270884)
 
 <a id="DLM320346"></a>
 
@@ -1202,21 +1263,27 @@ SR 1997/180 r 23; SR 2004/199 r [43](../2004/199-supreme-court-rules-2004.md#DLM
 
 (1) Every judgment must be drawn up in a form approved by the Registrar, who must seal it with the seal of the Court.
 
-(2) Form [3](#DLM320359) of the Schedule may be used.
+(2) [Form 3](#DLM320359) of Schedule 1 may be used.
 
 (3) A judgment may be sealed—
 
 - (a) in accordance with a direction given by the Court relating to the sealing of the judgment; or
 - (b) if no direction is given, at any time after the judgment has been given.
 
-(4) Despite subclause [(3)(b)](#DLM320346), a judgment may not be sealed, except with the leave of the Court, if there is an existing application for the recall or reopening of the judgment that has not been determined.
+(4) Despite subclause (3)(b), a judgment may not be sealed, except with the leave of the Court, if there is an existing application for the recall or reopening of the judgment that has not been determined.
 
 (5) A sealed judgment must state—
 
-- (a) the date on which, in accordance with rule [49](#DLM320341), the judgment is given; and
+- (a) the date on which, in accordance with [rule 49](#DLM320341), the judgment is given; and
 - (b) the date on which it is sealed.
 
 (6) Neither the parties nor their representatives have a right to appear before the Court on an application for the recall or reopening of a judgment, but the Court may, if it thinks fit, authorise the parties, their representatives, or both, to appear.
+
+<details><summary>Amendment history</summary>
+
+- Rule 51(2): amended, on 1 July 2008, by [rule 11](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341133) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
 
 <a id="DLM320347"></a>
 
@@ -1230,43 +1297,259 @@ SR 1997/180 r 23; SR 2004/199 r [43](../2004/199-supreme-court-rules-2004.md#DLM
 
 (4) In this rule—
 
-- (a) subclause [(2)](#DLM320347) overrides subclause [(1)](#DLM320347):
-- (b) subclause [(3)](#DLM320347) overrides subclause [(2)](#DLM320347).
+- (a) subclause (2) overrides subclause (1):
+- (b) subclause (3) overrides subclause (2).
 
 <a id="DLM320348"></a>
 
-#### 53 Costs and disbursements
+#### 53 Costs at discretion of Court
 
-(1) The Court may, in its discretion, make any orders that seem just concerning the whole or any part of the costs and disbursements of—
+The Court may, in its discretion, make any orders that seem just concerning the whole or any part of the costs and disbursements of—
 
 - (a) an appeal; or
-- (b) an application for leave to bring an appeal.
+- (b) an application for leave to appeal.
 
-(2) The Court may order that the costs and disbursements awarded to any party be taxed as between party and party or as between solicitor and client.
+<details><summary>Amendment history</summary>
 
-(3) The Court may order that the costs and disbursements be charged upon or paid out of any fund, estate, or assets before the Court.
+- Rule 53: substituted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
 
-(4) If the Court orders a party to pay another party (party B) usual disbursements, the order—
+</details>
+
+<a id="DLM1409919"></a>
+
+#### 53A Principles applying to determination of costs
+
+Subject to the overriding discretion conferred on the Court by [rule 53](#DLM320348), in making awards of costs the Court should normally be guided by the following general principles:
+
+- (a) the party who fails with respect to an appeal should pay costs to the party who succeeds:
+- (b) an award of costs should reflect the complexity and significance of the appeal:
+- (c) costs should be assessed by applying the appropriate daily recovery rate to the time considered reasonable for each step reasonably required in relation to the appeal:
+- (d) an appropriate daily recovery rate should normally be two-thirds of the daily rate considered reasonable in relation to the appeal:
+- (e) what is an appropriate daily recovery rate and what is a reasonable time should not depend on the skill or experience of the actual solicitor or counsel involved, or on the time actually spent by the solicitor or counsel involved, or on the costs actually incurred by the party claiming costs:
+- (f) an award of costs should not exceed the costs incurred by the party claiming costs:
+- (g) so far as possible, the determination of costs should be predictable and expeditious.
+
+1908 No 89 Schedule 2 [r 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 53A: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409920"></a>
+
+#### 53B Categorisation of appeals
+
+(1) For the purposes of [rule 53A(b)](#DLM1409919), appeals may be classified as falling within one of the following 2 categories:
+
+- (a) standard appeals, which are appeals of average complexity requiring counsel of skill and experience considered average in the Court of Appeal:
+- (b) complex appeals, which are appeals that because of their complexity or significance require senior counsel.
+
+(2) The Court or a Judge may at any time determine in advance the applicable category in relation to an appeal.
+
+1908 No 89 Schedule 2 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 53B: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409921"></a>
+
+#### 53C Appropriate daily recovery rates
+
+(1) For the purposes of [rule 53A(c)](#DLM1409919), the following are the appropriate daily recovery rates for the categories of appeal referred to in [rule 53B](#DLM1409920):
+
+- (a) for a standard appeal, the current rate for a category 2 proceeding in the High Court, as set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules:
+- (b) for a complex appeal, the current rate for a category 3 proceeding in the High Court, as set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules, together with any uplift of up to 50% that the Court considers appropriate.
+
+(2) If the rate for a category 2 or 3 proceeding in the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is altered by amendment to the High Court Rules, the new rate applies under these rules on and from the date the alteration comes into force.
+
+(3) The appropriate daily recovery rates are calculated, in accordance with the principle referred to in [rule 53A(d)](#DLM1409919), on the basis of being two-thirds of the actual daily rates referred to in that paragraph.
+
+1908 No 89 Schedule 2 [r 48A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 53C: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409922"></a>
+
+#### 53D Determination of reasonable time
+
+(1) For the purposes of [rule 53A(c)](#DLM1409919), a reasonable time for a step in an appeal is—
+
+- (a) the time specified for it in [Schedule 2](#DLM1411321); or
+- (b) the time assessed as likely to be required for the particular step, if [Schedule 2](#DLM1411321) does not apply.
+
+(2) A determination of what is a reasonable time for a step under subclause (1)(a) must be made by reference—
+
+- (a) to band A, if a normal amount of time for the particular step is considered reasonable; or
+- (b) to band B, if a comparatively large amount of time for the particular step is considered reasonable.
+
+1908 No 89 Schedule 2 [r 48B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 53D: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409923"></a>
+
+#### 53E Increased costs and indemnity costs
+
+(1) Despite [rules 53A to 53D](#DLM1409919), the Court may make an order—
+
+- (a) increasing costs otherwise payable under those rules (**increased costs**); or
+- (b) that the costs payable are the actual costs and disbursements reasonably incurred by a party (**indemnity costs**).
+
+(2) The Court may order a party to pay increased costs if—
+
+- (a) the nature of the appeal or the step in it is such that the time required by the party claiming costs would substantially exceed the time allocated under band B; or
+- (b) the party opposing costs has contributed unnecessarily to the time or expense of the appeal or step in it by—
+  - (i) failing to comply with these rules or a direction of the Court; or
+  - (ii) taking or pursuing an unnecessary step or an argument that lacks merit; or
+  - (iii) failing, without reasonable justification, to accept a legal argument; or
+  - (iv) failing, without reasonable justification, to accept an offer to settle or dispose of the appeal; or
+- (c) the appeal concerned a matter of public interest and it was reasonably necessary for the party claiming costs to bring the appeal or participate in the appeal in the interests of the public or a section of the public; or
+- (d) some other reason exists which justifies the Court making an order for increased costs despite the principle that the determination of costs should be predictable and expeditious.
+
+(3) The Court may order a party to pay indemnity costs if—
+
+- (a) the party has acted vexatiously, frivolously, improperly, or unnecessarily in commencing, continuing, or defending an appeal or a step in an appeal; or
+- (b) the party has ignored or disobeyed an order or direction of the Court or breached an undertaking given to the Court or another party; or
+- (c) costs are payable from a fund, the party claiming costs is a necessary party to the appeal affecting the fund, and the party claiming costs has acted reasonably in the appeal; or
+- (d) the person in whose favour the order of costs is made was not a party to the appeal and has acted reasonably in relation to it; or
+- (e) the party claiming costs is entitled to indemnity costs under a contract or deed; or
+- (f) some other reason exists which justifies the Court making an order for indemnity costs despite the principle that the determination of costs should be predictable and expeditious.
+
+(4) If the Court makes an order that a party pay indemnity costs, it may order that the costs be subject to taxation (a **taxation order**).
+
+(5) If the Court makes a taxation order, the taxation must be carried out by the Registrar.
+
+(6) [Rules 54 to 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules apply to any such taxation, with all necessary modifications.
+
+1908 No 89 Schedule 2 [r 48C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 53E: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409927"></a>
+
+#### 53F Refusal of, or reduction in, costs
+
+Despite [rules 53A to 53D](#DLM1409919), the Court may refuse to make an order for costs or may reduce the costs otherwise payable under those rules if—
+
+- (a) the nature of the appeal or the step in the appeal is such that the time required by the party claiming costs will be substantially less than the time allocated under band A; or
+- (b) the property or interests at stake in the appeal were of exceptionally low value; or
+- (c) the issues at stake were of little significance; or
+- (d) although the party claiming costs has succeeded overall, that party has failed in relation to an issue which significantly increased the costs of the party opposing costs; or
+- (e) the appeal concerned a matter of public interest and the party opposing costs acted reasonably in the conduct of the appeal; or
+- (f) the party claiming costs has contributed unnecessarily to the time or expense of the appeal or step in it by—
+  - (i) failing to comply with these rules or a direction of the Court; or
+  - (ii) taking or pursuing an unnecessary step or an argument that lacks merit; or
+  - (iii) failing, without reasonable justification, to accept a legal argument; or
+  - (iv) failing, without reasonable justification, to accept an offer to settle or dispose of the appeal; or
+- (g) some other reason exists which justifies the Court refusing costs or reducing costs despite the principle that the determination of costs should be predictable and expeditious.
+
+1908 No 89 Schedule 2 [r 48D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 53F: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409928"></a>
+
+#### 53G Principles applying to costs on application for leave to appeal
+
+(1) If the Court refuses to give leave to appeal, the applicant will normally be liable for costs in accordance with the principle stated in [rule 53A(a)](#DLM1409919).
+
+(2) If the need for an application for leave to appeal arises from a default on the applicant’s part, the respondent will normally be entitled to costs with respect to the application at the time it is determined, unless the respondent’s opposition to it was in the circumstances unreasonable, in which case there will normally be no order as to costs.
+
+(3) If the need for an application for leave to appeal does not arise from a default on the applicant’s part and the Court gives leave to appeal, the Court will normally reserve costs pending the outcome of the appeal.
+
+(4) If the Court gives leave to appeal but the appeal is subsequently dismissed, the respondent will normally be entitled to costs with respect to the application for leave to appeal (if reserved).
+
+(5) The following provisions apply where an appeal is allowed following a determination by the Court to give leave and to reserve costs with respect to the application for leave to appeal (the **application**):
+
+- (a) if the respondent consented to the application, the respondent will normally be entitled to costs with respect to the application:
+- (b) if the respondent opposed the application, there will normally be no award of costs with respect to the application, unless the respondent’s opposition was in the circumstances unreasonable, in which case the respondent will normally be liable for costs with respect to the application.
+
+(6) In this rule, an **application for leave to appeal** includes an application for an extension of time under [rule 29A](#DLM1409910).
+
+<details><summary>Amendment history</summary>
+
+- Rule 53G: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409931"></a>
+
+#### 53H Disbursements
+
+(1) The Court may direct the Registrar to exercise the Court’s powers to order a party (**party A**) to pay another party (**party B**) disbursements.
+
+(2) If the Court orders party A to pay party B usual disbursements, the order—
 
 - (a) encompasses—
-  - (i) party B's disbursements as defined in rule [48H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules; and
-  - (ii) party B's counsel's reasonable travelling and accommodation expenses; and
-- (b) of itself empowers the Registrar to fix the types and amounts of disbursements if the parties are unable to agree on them.
+  - (i) party B’s disbursements as defined in [rule 48H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules; and
+  - (ii) party B’s counsel’s reasonable travelling and accommodation expenses; and
+- (b) is taken to empower the Registrar to fix the types and amounts of disbursements if the parties are unable to agree on them.
 
-SR 1997/180 r 21; SR 2004/199 r [44](../2004/199-supreme-court-rules-2004.md#DLM270885)
+<details><summary>Amendment history</summary>
+
+- Rule 53H: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409934"></a>
+
+#### 53I Joint and several liability for costs
+
+The liability of each of 2 or more parties ordered to pay costs is joint and several, unless the Court otherwise directs.
+
+1908 No 89 Schedule 2 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 53I: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
+
+<a id="DLM1409935"></a>
+
+#### 53J Costs in court appealed from
+
+Nothing in [rules 53 to 53I](#DLM320348) affects the Court’s powers with respect to quashing or varying any orders for costs made in the court appealed from.
+
+<details><summary>Amendment history</summary>
+
+- Rule 53J: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+
+</details>
 
 <a id="DLM320349"></a>
 
 #### 54 Repayment of judgment sum and interest
 
-(1) If an appellant has, in accordance with a judgment of a court appealed from, paid a judgment debt and any interest payable on that debt, and the appellant successfully appeals from that judgment, the Court may make the orders described in subclause [(2)](#DLM320349).
+(1) If an appellant has, in accordance with a judgment of a court appealed from, paid a judgment debt and any interest payable on that debt, and the appellant successfully appeals from that judgment, the Court may make the orders described in subclause (2).
 
 (2) The Court may, in its discretion, make any orders that seem just concerning—
 
 - (a) the repayment of the amount paid by the appellant; and
 - (b) the payment of interest to the appellant on the amount paid by the appellant under the judgment during the period commencing on the date of the payment and ending with the date of the repayment.
 
-SR 1997/180 r 22; SR 2004/199 r [45](../2004/199-supreme-court-rules-2004.md#DLM270887)
+SR 1997/180 r 22; SR 2004/199 [r 45](../2004/199-supreme-court-rules-2004.md#DLM270887)
 
 <a id="DLM320350"></a>
 
@@ -1287,118 +1570,259 @@ The Court of Appeal (Civil) Rules 1997 are revoked.
 - (a) all existing proceedings; and
 - (b) all proceedings brought on or after the date of commencement of these rules.
 
-(2) Despite subclause [(1)(a)](#DLM320352), these rules do not apply to an existing proceeding if the Registrar or a Judge, on an application made in accordance with subclause [(4)](#DLM320352), considers that the application of these rules to the proceeding, or to any particular matter or step in the proceeding, would lead to an unjust result.
+(2) Despite subclause (1)(a), these rules do not apply to an existing proceeding if the Registrar or a Judge, on an application made in accordance with subclause (4), considers that the application of these rules to the proceeding, or to any particular matter or step in the proceeding, would lead to an unjust result.
 
 (3) If these rules do not apply to an existing proceeding, the Court of Appeal (Civil) Rules 1997 (as in force immediately before the commencement of these rules) apply—
 
-- (a) despite their revocation by rule [55](#DLM320351); and
+- (a) despite their revocation by [rule 55](#DLM320351); and
 - (b) as if these rules had not been made.
 
-(4) An application under subclause [(2)](#DLM320352) may be made on an informal basis.
+(4) An application under subclause (2) may be made on an informal basis.
 
-(5) In this rule, existing proceeding means a proceeding brought before the date of commencement of these rules.
+(5) In this rule, **existing proceeding** means a proceeding brought before the date of commencement of these rules.
 
 <a id="DLM320353"></a>
 
-## Schedule Forms
+## Schedule 1 Forms
 
-r [15](#DLM319796), [30](#DLM320317), [51](#DLM320346)
+[rr 15](#DLM319796), [30](#DLM320317), [51](#DLM320346)
 
 <a id="DLM320354"></a>
 
 ### 1 Application for leave to bring civil appeal
 
-r [15](#DLM319796)
+[r 15](#DLM319796)
 
-![Image](69-court-of-appeal-civil-rules-2005/reg_nzl_pub.2005_069_end_sch_frm.1_gph.29_v1.jpg)
+(Standard heading—see [rule 9](#DLM319783))
 
-![Image](69-court-of-appeal-civil-rules-2005/reg_nzl_pub.2005_069_end_sch_frm.1_gph.30_v1.jpg)
+I, \[*full name*\], the applicant, give notice that I am applying for \[*special*\] leave to appeal to the Court against \[*state particulars of the decision against which you wish to appeal, including the date on which, and the court where, it was given*\].
+
+I am seeking to appeal against \[*state whether you wish to appeal against all or part of the decision; if just part, identify that part*\].I am making my application for \[*special*\] leave under section \[*number*\] of the \[*name*\] Act \[*year*\].
+
+\*I applied for leave to appeal to the Court of Appeal in the \[*name*\] Court, but that application was declined on \[*date*\].
+
+The specific grounds of my appeal are \[*state grounds*\].
+
+The Court of Appeal should grant me leave to appeal because \[*state reasons*\].
+
+The judgment I seek from the Court of Appeal, if leave is granted, is \[*specify the form of judgment you seek*\].
+
+I rely on the following affidavit(s) in support of my application for leave:
+
+- \[*list deponents, and the date on which each swore his or her affidavit*\].
+
+\*I am legally aided.
+
+\*I am not legally aided.
+
+\*I have applied for legal aid.
+
+|  |
+| --- |
+| \*Insert whichever is applicable. |
+
+**Dated** this \[*date*\] day of \[*month*\] \[*year*\].
+
+\_\_\_\_ <br>Signature of appellant or<br>appellant’s solicitor or<br>counsel
+
+My address for service is \[*insert address*\]:
+
+\_\_\_\_
+
+###### Notes
+
+- (1) In the case of an application for leave to cross-appeal, modify this form as appropriate.
+- (2) An application for leave must be accompanied by—
+  - (a) a copy of the decision to which the appeal relates; and
+  - (b) a copy of any separate reasons for the decision (if available); and
+  - (c) if that decision was given on appeal, a copy of every decision previously given in the proceeding on matters of relevance to the appeal; and
+  - (d) a copy of any separate reasons for every decision referred to in paragraph (c); and
+  - (e) any affidavit relevant to the application.
 
 <a id="DLM320357"></a>
 
 ### 2 Notice of appeal
 
-r [30](#DLM320317)
+[r 30](#DLM320317)
 
-![Image](69-court-of-appeal-civil-rules-2005/reg_nzl_pub.2005_069_end_sch_frm.2_gph.31_v1.jpg)
+(Standard heading—see [rule 9](#DLM319783))
+
+I, \[*full name*\], the appellant in the proceeding identified above, give notice that I am appealing to the Court against \[*state particulars of the decision against which you wish to appeal, including the date on which, and the court where, it was given; if that decision was given on appeal, also state particulars of every decision previously given in the proceeding on matters relevant to that appeal, and the date on which, and the court where, the decision (or each decision) was given*\].
+
+- (1) What are the specific grounds of your appeal?
+
+  \[*If your appeal is brought by leave and the court giving leave has set out the grounds of, or questions on, appeal, those grounds or questions must be specified.*\]
+
+- (2) What judgment do you seek from the Court of Appeal?
+
+\*I am bringing this appeal pursuant to leave to appeal given by the \[*name of court*\] on \[*date*\].
+
+\*I am legally aided.
+
+\*I am not legally aided.
+
+\*I have applied for legal aid.
+
+|  |
+| --- |
+| \*Insert as applicable. |
+
+**Dated** this \[*date*\] day of \[*month*\] \[*year*\].
+
+\_\_\_\_ <br>Signature of appellant or<br>appellant’s solicitor or<br>counsel
+
+My address for service is \[*insert address*\]:
+
+\_\_\_\_
+
+###### Notes
+
+- (1) In the case of a cross-appeal, modify this form as appropriate.
+- (2) If the appeal or cross-appeal relates only to a part of the decision appealed against, that part must be identified in this notice: see [rules 31(4)](#DLM320318) and [32(4)](#DLM320319).
+- (3) If you have applied for legal aid for this appeal, you must promptly give the Registrar written notice of the outcome of the application for legal aid.
 
 <a id="DLM320359"></a>
 
 ### 3 Judgment for sealing
 
-r [51](#DLM320346)
+[r 51](#DLM320346)
 
-![Image](69-court-of-appeal-civil-rules-2005/reg_nzl_pub.2005_069_end_sch_frm.3_gph.32_v1.jpg)
+(Standard heading—see [rule 9](#DLM319783))
 
-Rebecca Kitteridge,
+At \[*time*\] on \[*date*\], the Court of Appeal of New Zealand, comprising the Honourable Justice \[*name*\], the Honourable Justice \[*name*\], and the Honourable Justice \[*name*\], delivered a judgment on an appeal from a decision of \[*court appealed from*\] given on \[*date of decision appealed against*\].
 
-Acting for Clerk of the Executive Council.
+The Court of Appeal determined:
 
-<a id="DLM320362"></a>
+\[*state the terms of the judgment*\]
 
-## Explanatory note
+\_\_\_\_ <br>(Deputy) Registrar
 
-*This note is not part of the rules, but is intended to indicate their general effect.*
+Sealed on \[*date*\]:
 
-These rules, which come into force on 1 May 2005, set out the rules of procedure of the Court of Appeal in civil proceedings and replace the Court of Appeal (Civil) Rules 1997.
+<a id="DLM1411321"></a>
 
-Most of the provisions of these rules are in substantially the same terms as the [Supreme Court Rules 2004](../2004/199-supreme-court-rules-2004.md#DLM270804), except that those rules govern both civil and criminal proceedings in the Supreme Court. These rules do not apply to proceedings to which the [Court of Appeal (Criminal) Rules 2001](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) apply.
+## Schedule 2 Time allocations
 
-The key features of these rules are—
+[r 53D](#DLM1409922)
 
-Preliminary and general matters:
+<details><summary>Amendment history</summary>
 
-- • the Court of Appeal may, in relation to any matter that arises in a proceeding, give any directions that seem necessary for the just and expeditious resolution of the matter. Any matters not covered by these rules are to be disposed of as nearly as practicable in accordance with the provisions of these rules affecting any similar matter or, in the absence of any such provisions, in the manner that the Court thinks best able to promote the ends of justice. The Court may also extend or shorten the time appointed by these rules, or fixed by any order, for doing any act or taking any proceeding or any step in a proceeding on any terms that the Court thinks just (rule [5](#DLM319777)):
-- • a Judge of the Court may exercise a power conferred on the Court by these rules to give a direction or to decide a matter (except the determination of an application for leave to appeal or an appeal) and may, on application, review any decision of the Registrar of the Court under these rules (rule [7](#DLM319779)):
-- • documents may be served on a party at the address for service notified in the proceeding in the court appealed from or for the purposes of the appeal or, if the party has supplied the appropriate information for the purpose, by post, fax, or email (rule [10](#DLM319784))
+- Schedule 2: added, on 1 July 2008, by [rule 10](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341132) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
 
-Applications for leave to appeal:
+</details>
 
-- • an application for leave to appeal to the Court must be made within 20 working days after the decision to be appealed is given and applications for leave to cross-appeal to the Court must be made within 10 working days after a copy of the application for leave is served on the respondent (rule [14](#DLM319792)):
-- • an application for leave to appeal must state the specific grounds of the appeal, why the Court should give leave, and the judgment that the applicant seeks for the appeal (rule [17](#DLM319798)):
-- • if the respondent opposes the application for leave to appeal, the Registrar must allocate a hearing date for the application in consultation with the parties (rule [21](#DLM320303)):
-- • the case for the application for leave to appeal must be prepared by the applicant and filed in the Registry of the Court and served on the respondent within 20 working days after filing the application for leave (rule [22](#DLM320304)):
-- • any written submissions by the applicant for leave to appeal must be filed in the Registry of the Court within 20 working days after filing the application for leave. Any written submissions in response must be filed by a party in the Registry of the Court within 15 working days after service of the applicant's submissions on the party (rule [23](#DLM320305)):
-- • the applicant must, not later than 5 working days before the hearing date, file a bundle of authorities that consists of the authorities that the applicant considers essential. If that bundle omits any authorities that the respondent considers essential, the respondent must, not later than 3 working days before the hearing date, file the respondent's bundle of authorities (rule [24](#DLM320306)):
-- • if the respondent consents to the application for leave, the Registrar must promptly submit the application to a Judge for directions on how the application is to be dealt with. The Judge may give a direction that modifies, or dispenses with, any of the steps described above for an application for leave. The Judge may also give a direction that the application is to be heard orally or is to be determined by the Court on the papers (rule [26](#DLM320309)):
-- • the Court may give or refuse to give leave to appeal. If the Court gives leave to appeal, it may make the leave subject to any conditions that it considers appropriate, including conditions relating to security for costs (rule [27](#DLM320311)):
+| **Steps** |  |  | **Allocated days or part days**<br>**A** | **B** |
+| --- | --- | --- | --- | --- |
+| *Applications for leave to appeal*\* |  |  |  |  |
+| 1 | Commencement of application for leave to appeal |  | 1.0 | 1.5 |
+| 2 | Commencement of application for leave to cross-appeal |  | 0.4 | 0.6 |
+| 3 | Preparation of memorandum of opposition to item 1 or 2 |  | 0.2 | 0.5 |
+| 4 | Preparation for hearing of defended application |  | 1.0 | 2.0 |
+| 5 | Appearance at hearing of defended application |  | Appearance in Court measured in half days |  |
+| 6 | Second and subsequent counsel if allowed by Court |  | 50% of allowance for appearance for principal counsel |  |
+| *Applications for extension of time where application granted under [rule 29A(2)(a)](#DLM1409910)* |  |  |  |  |
+| 7 | Preparation of application |  | 0.2 | 0.5 |
+| 8 | Consent to application |  | 0.2 | 0.2 |
+| *Appeals* |  |  |  |  |
+| 9 | Commencement of appeal— |  |  |  |
+|  | (a) | as of right | 1.5 | 2.0 |
+|  | (b) | following giving of leave | 0.5 | 0.5 |
+| 10 | Preparation of case on appeal |  | 1.0 | 2.0 |
+| 11 | Preparation for and attendance at pre-hearing or case management conference |  | 0.3 | 0.3 |
+| 12 | Preparation for hearing of appeal |  | 3.0 | 6.0 |
+| 13 | Appearance at hearing of appeal |  | Appearance in Court measured in days |  |
+| 14 | Second and subsequent counsel if allowed by Court |  | 50% of allowance for appearance for principal counsel |  |
+| \*Including applications for extension of time not granted under [rule 29A(2)(a)](#DLM1409910) |  |  |  |  |
 
-Appeals:
-
-- • any appeals to the Court as of right must be brought within 20 working days after the date of the decision appealed against and any appeals where leave to appeal or cross-appeal has been given by the court appealed from or by the Court must be brought within the time specified by that court or by the Court or, if no time was specified, within 20 working days after the date of the decision giving leave. Any cross-appeals to the Court as of right must be brought within 10 working days after a copy of the notice of appeal is served on the party (rule [29](#DLM320316)):
-- • a respondent who intends to support the decision appealed against on a ground other than the one on which the decision was based must file and serve a memorandum setting out the ground. The memorandum must be filed and served within 10 working days after the date on which the appellant's notice of appeal is served on the respondent (rule [33](#DLM320320)):
-- • within 20 working days after the notice of appeal is filed, the appellant must pay to the Registrar security for the respondent's costs in the Court. The amount of the security is fixed in accordance with a formula based on the daily recovery rate for category 3 proceedings that is specified in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules. However, the Registrar may, on application, make an order that increases or reduces the amount of security or that dispenses with security or defers the date by which security must be paid (rule [35](#DLM320323)):
-- • an appellant who has applied for, or been granted, legal aid at the time the appeal is brought does not need to pay security for the respondent's costs in the Court if, at that time, the application for legal aid is still pending or the application has been granted. If the appellant's application for legal aid is declined, the appellant must pay security for the respondent's costs in the Court, except that security must be paid within 20 working days after the date on which the application is declined (rule [36](#DLM320325)):
-- • if security for costs is not paid by the time payment is due, the Court may make an order striking out an appeal and the appellant may not apply for a hearing date to be allocated (rule [37](#DLM320326)):
-- • the appellant must prepare the case on appeal in consultation with the respondent and must file the case in the Registry of the Court not later than 30 working days before the hearing date or within 6 months after the appeal is brought, whichever is the earlier. If a case on appeal was prepared for the hearing of an application for leave, that case may be reused for the hearing of the appeal if the Registrar so approves, subject to any directions and conditions that the Registrar or a Judge may impose (rules [39](#DLM320328) and [40](#DLM320329)):
-- • before the appeal is heard, each party must file written submissions not exceeding 30 pages. The appellant must, when filing the appellant's written submissions, also file a bundle of the authorities that the appellant considers essential. If that bundle omits any authorities that the respondent considers essential, the respondent must, when filing the respondent's written submissions, also file a bundle of those authorities (rules [41](#DLM320330) and [42](#DLM320331)):
-- • an appeal is treated as abandoned if the appellant does not apply for a hearing date and file the case on appeal within 6 months after the appeal is brought. The Court may, on application, extend the period or any previously extended period. However, no extension may be granted on an application that is made later than 3 months after the expiry of the relevant period (rule [43](#DLM320333)):
-
-Determination of appeals:
-
-- • appeals are to be by way of rehearing (rule [47](#DLM320339)):
-- • the Court may give any judgment and make any order which ought to have been given or made, and make any further or other orders that the case may require (rule [48](#DLM320340)):
-- • the Court may, in its discretion, make any orders that seem just concerning the whole or any part of the costs and disbursements of an appeal or an application for leave to appeal (rule [53](#DLM320348)):
-
-Revocation and transitional provision:
-
-- • the Court of Appeal (Civil) Rules 1997 are revoked (rule [55](#DLM320351)):
-- • the new rules apply to proceedings brought before or after the date of commencement of these rules unless, in the case of proceedings brought before that date, the Registrar or a Judge, on application, considers that the application of these rules to the proceeding, or to any particular matter or step in the proceeding, would lead to an unjust result. If these rules do not apply to any proceedings brought before the date of commencement of these rules, the Court of Appeal (Civil) Rules 1997 (as in force immediately before that date) apply despite their revocation and as if these rules had not been made (rule [56](#DLM320352)).
+Rebecca Kitteridge,<br>Acting for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 March 2005.
 
+**Court of Appeal (Civil) Amendment Rules (No 2) 2008**
+
+Anand Satyanand, Governor-General
+
+At Wellington this 26th day of May 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+
+### **Rules**
+
+<a id="DLM1411332"></a>
+
+#### 1 Title
+
+These rules are the Court of Appeal (Civil) Amendment Rules (No 2) 2008.
+
+<a id="DLM1411333"></a>
+
+#### 2 Commencement
+
+These rules come into force on 1 July 2008.
+
+<a id="DLM1411334"></a>
+
+#### 9 Transitional provision
+
+(1) [Rules 53 to 53J](#DLM320348) of the principal rules as substituted by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of these rules apply to any costs determination made after the commencement of these rules, regardless of whether the step in respect of which costs are determined occurred before that commencement.
+
+(2) Despite subclause (1), if after the commencement of these rules the Court makes an order as to costs in respect of an appeal wholly heard before that commencement, the order must be made as if [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) had not been made.
+
+Martin Bell,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 29 May 2008.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Court of Appeal (Civil) Rules 2005. It incorporates all the amendments to the Court of Appeal (Civil) Rules 2005 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Court of Appeal (Civil) Rules 2005. The reprint incorporates all the amendments to the rules as at 1 July 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court of Appeal (Civil) Amendment Rules (No 2) 2008](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341100) (SR 2008/141)
 
 [Court of Appeal (Civil) Amendment Rules 2008](../2008/17-court-of-appeal-civil-amendment-rules-2008.md#DLM1157200) (SR 2008/17)
+
+[Court of Appeal (Civil) Amendment Rules 2006](../2006/181-court-of-appeal-civil-amendment-rules-2006.md#DLM395674) (SR 2006/181)
