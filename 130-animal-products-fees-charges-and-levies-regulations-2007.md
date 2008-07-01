@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2008-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2008
+**Version as at:** 1 July 2008
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 The Animal Products (Fees, Charges, and Levies) Regulations 2007 are administered by the Ministry of Agriculture and Forestry.
 
-Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -148,9 +148,9 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 9 | Annual listing fee under [section 65L](../../../act/public/1999/93-animal-products-act-1999.md#DLM34875) | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 10 | Application under [section 75](../../../act/public/1999/93-animal-products-act-1999.md#DLM34897) for listing as homekill or recreational catch service provider | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 11 | Annual listing fee under [section 77](../../../act/public/1999/93-animal-products-act-1999.md#DLM34899) | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
-| 12 | Application under [section 102](../../../act/public/1999/93-animal-products-act-1999.md#DLM35259) for recognition or accreditation | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
-| 13 | Annual recognition or accreditation fee under [section 108](../../../act/public/1999/93-animal-products-act-1999.md#DLM35291) | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
-| 14 | Application for provision under [section 111](../../../act/public/1999/93-animal-products-act-1999.md#DLM35708) of substituted notice of recognition or accreditation | $40 |
+| 12 | Application under [section 102](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715468) for recognition or accreditation | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
+| 13 | Annual recognition or accreditation fee under [section 108](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715475) | $137.25<br>plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
+| 14 | Application for provision under [section 111](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715478) of substituted notice of recognition or accreditation | $40 |
 | 15 | Issue of official assurance under [section 63](../../../act/public/1999/93-animal-products-act-1999.md#DLM34846) | $36 |
 | 16 | Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) if replacement assurance demanded by importing country | $1,000 |
 | 17 | Issue, on request, of statement of New Zealand standard under [section 83](../../../act/public/1999/93-animal-products-act-1999.md#DLM35217) | $25 |
@@ -165,7 +165,7 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 26 | Application to list a limited processing vessel | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | 27 | Annual limited processing vessel listing fee | $137.25 |
 | 28 | Application for approval of MAF Devices (brands/seals) made under Animal Products (Export Requirements for Branding, Marking and Security Devices) Notice 2006 made under [section 167](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
-| 29 | Application for recognition or accreditation under [section 100](../../../act/public/1999/93-animal-products-act-1999.md#DLM35252) | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
+| 29 | Application for recognition or accreditation under [section 100](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715461) | $137.25 per application plus assessment charge on hourly basis specified in [Part 2](#DLM437413) |
 | \*Fee exclusive of any applicable costs payable under [Parts 3](#DLM437415), [4](#DLM437416), and [5](#DLM437417). |  |  |
 
 <a id="DLM437413"></a>
@@ -226,10 +226,17 @@ where—
 
 **appropriate percentage** is—
 
-- (a) for packhouses (being businesses that process or pack animal products intended for export but that do not carry out any other type of processing), 33%:
+- (a) *\[Revoked\]*
 - (b) for industry users of a class for which Ministry Verification Agency use of the electronic certification system is not required, 55%:
-- (c) for industry users of a class for which Ministry Verification Agency approvals apply to less than 16% of the industry user's export certificates, 55%:
+- (c) *\[Revoked\]*
 - (d) for all other industry users, 100%.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6 clause 1 **appropriate percentage** paragraph (a): revoked, on 1 July 2008, by [regulation 4(1)](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341207) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008 (SR 2008/137).
+- Schedule 1 Part 6 clause 1 **appropriate percentage** paragraph (c): revoked, on 1 July 2008, by [regulation 4(1)](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341207) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008 (SR 2008/137).
+
+</details>
 
 <a id="DLM1369001"></a>
 
@@ -257,128 +264,137 @@ This Part applies to all users of the electronic certification system.
 
 <a id="DLM437426"></a>
 
-### Part 7 MAF verification charges
+### Part 7 NZFSA verification charges
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7: substituted, on 1 July 2008, by [regulation 4(2)](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341207) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008 (SR 2008/137).
+
+</details>
 
 <a id="DLM1369005"></a>
 
 ###### Notes
 
-- (1) The charges set out in this Part apply where any verification function under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) is carried out by an officer or employee of the Ministry.
-- (2) The charges set out in this Part that are determined on an hourly basis are exclusive of goods and services tax, and goods and services tax on these charges will be added to the total invoice.
-- (3) In this Part,—
+<a id="DLM1409003"></a>
 
-  **after-hours callout charges** refer to charges payable for hours where a veterinary or non-veterinary verifier performs verification functions at any place or premises outside normal agreed hours of work, and are chargeable for those hours in substitution for any establishment or circuit charges
+#### 1
 
-  **breakfast shift** refers to the situation where the verification functions carried out by a verifier in any day are commenced before 6 am
+The charges set out in this Part apply where any verification function under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) is carried out by an officer or employee of the Authority.
 
-  **circuit charges** refer to charges payable in respect of any place or premises where the verification functions are performed by Ministry verifiers who are not permanently or semi-permanently based at the place or premises
+<a id="DLM1409004"></a>
 
-  **double time** refers to overtime hours worked by a verifier for which the verifier is entitled, by his or her employment contract, to double time rates
+#### 2
 
-  **establishment charges** refer to charges payable in respect of any place or premises where the verification functions are performed by Ministry verifiers who are permanently or semi-permanently based at the place or premises
+The charges set out in this Part that are determined on an hourly basis are exclusive of goods and services tax, and goods and services tax on these charges will be added to the total invoice.
 
-  **non-veterinary verifier** means a verifier who is not a veterinarian registered under the [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363858)
+<a id="DLM1409005"></a>
 
-  **penal rate 0.5** means the rate per hour of the first 3 hours of penal time worked by an employee during the period between—
+#### 3
 
-  - (a) midnight at the end of Friday; and
-  - (b) midday Saturday
+In this Part,—
 
-  **penal rate 1.0** means the rate for every hour of penal time worked by an employee other than hours to which penal rate 0.5 applies
+**after-hours callout charges** refer to charges payable for hours where a veterinary or non-veterinary verifier performs verification functions at any place or premises outside normal agreed hours of work, and are chargeable for those hours in substitution for any establishment or circuit charges
 
-  **penal time** refers to hours worked by a verifier for which the verifier is entitled, by his or her contract of employment, to penal rates, being hours (other than overtime) worked within a 40-hour week on a Saturday, Sunday, or statutory holiday
+**Authority** means the New Zealand Food Safety Authority
 
-  **reserve rate** refers to the rate for hours worked by a reserve verifier
+**breakfast shift** refers to the situation where the verification functions carried out by a verifier in any day are commenced before 6 am
 
-  **reserve verifier** means a temporary veterinary verifier or supervising veterinary verifier who undertakes the work of an establishment verifier while that verifier is on annual leave or is otherwise absent on a temporary basis
+**circuit charges** refer to charges payable in respect of any place or premises where the verification functions are performed by Authority verifiers who are not permanently or semi-permanently based at the place or premises
 
-  **shift rates** refers to the rates applicable to the case where a verifier is entitled, by his or her employment contract, to extra remunerations for working shifts
+**disestablishment charges** means the charges payable in respect of the disestablishment of the position of a veterinary verifier due to the closure of an operator's premises or the reduction of operations at those premises
 
-  **supervising veterinary verifier** means a veterinary verifier who has prime responsibility for the verification function at a place or premises
+**double time** refers to overtime hours worked by a verifier for which the verifier is entitled, by his or her employment contract, to double time rates
 
-  **time and a half**, or **1½ time**, refers to overtime hours worked by a verifier for which the verifier is entitled, by his or her employment contract, to time and a half rates
+**establishment charges** refer to charges payable in respect of any place or premises where the verification functions are performed by Authority verifiers who are permanently or semi-permanently based at the place or premises
 
-  **veterinary verifier** means a verifier who is a veterinarian registered under the [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363858).
+**non-veterinary verifier** means a verifier who is not a veterinarian registered under the [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363858)
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **1** | **Establishment charge** |  |  |  |
-|  |  |  |  |  |
-| A | *Basic hourly charge on export and game sectors* |  |  |  |
-|  | For each hour normal time (but not penal time hours or 1½ or double time hours) spent by a verifier in verification functions |  | $30.23 |  |
-|  |  |  |  |  |
-| B | *Hourly charges for verifiers* |  |  |  |
-| (1) | Veterinary verifier— |  |  |  |
-|  | (a) | non-shift rates: |  |  |
-|  |  | per hour | $63.05 |  |
-|  |  | per hour at 1½ time | $70.51 |  |
-|  |  | per hour at double time | $94.02 |  |
-|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of— |  |
-|  |  |  | (i) | $30.00 per shift per verifier for evening shift |
-|  |  |  | (ii) | $41.00 per shift per verifier for night shift |
-|  | (c) | penal rates | the relevant rates specified in paragraphs (a) and (b), plus an additional rate of— |  |
-|  |  |  | (i) | $23.97 per hour per verifier for penal time worked at penal rate 0.5 |
-|  |  |  | (ii) | $47.94 per hour per verifier for penal time worked at penal rate 1.0 |
-|  | (d) | reserve rate | $47.94 per hour for each hour worked by a reserve verifier |  |
-| (2) | Supervising veterinary verifier— |  |  |  |
-|  | (a) | non-shift rates: |  |  |
-|  |  | per hour | $67.04 |  |
-|  |  | per hour at 1½ time | $76.52 |  |
-|  |  | per hour at double time | $102.03 |  |
-|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of— |  |
-|  |  |  | (i) | $30 per shift per verifier for evening shift |
-|  |  |  | (ii) | $41 per shift per verifier for night shift |
-|  | (c) | penal rates | the relevant rates specified in paragraphs (a) and (b), plus an additional rate of— |  |
-|  |  |  | (i) | $25.76 per hour per verifier for penal time worked at penal rate 0.5 |
-|  |  |  | (ii) | $51.52 per hour per verifier for penal time worked at penal rate 1.0 |
-|  | (d) | reserve rate | $51.52 per hour for each hour worked by a reserve verifier |  |
-|  |  |  |  |  |
-| **2** | **Circuit charge** |  |  |  |
-|  |  |  |  |  |
-| A | *Basic hourly charge on primary processors who slaughter or dress animals other than fish* |  |  |  |
-|  | Charge for each hour spent by a verifier in verification function for animals other than fish |  | $20.82 per hour |  |
-|  |  |  |  |  |
-| B | *Basic hourly charge on secondary processors (other than processors of fish and operators of coolstores or other storage premises)* |  |  |  |
-|  | Charge for each hour spent by a verifier in verification function |  | $20.82 per hour |  |
-|  |  |  |  |  |
-| C | *Annual charge for coolstores or other storage premises, and for processors of fish* (to be pro-rated on a monthly basis where verification contract for less than a full year) |  |  |  |
-|  | (a) | coolstores or other storage premises, per coolstore or other premises | $980.00 per annum |  |
-|  | (b) | primary processing (including on a fishing vessel) of fish other than bivalve molluscan shellfish | $489.00 per annum |  |
-|  | (c) | primary processing of bivalve molluscan shellfish | $1,379.00 per annum |  |
-|  |  |  |  |  |
-| D | *Monthly charge for fishing vessels* |  |  |  |
-|  | Charge per vessel (in addition to any relevant charge under item C) |  | $18.50 per annum |  |
-|  |  |  |  |  |
-| E | *Hourly charges for verifiers*  (for all verification activities) |  |  |  |
-| (1) | non-veterinary verifier: |  |  |  |
-|  | (a) | non-penal rates: |  |  |
-|  |  | per hour (excluding seafood and coolstore premises) | $83.49 |  |
-|  |  | per hour for seafood and coolstore premises | $81.91 |  |
-|  |  | per hour at 1½ time | $107.02 |  |
-|  |  | per hour at double time | $142.70 |  |
-|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of— |  |
-|  |  |  | (i) | $35.67 per hour per verifier for penal time worked at penal rate 0.5 |
-|  |  |  | (ii) | $71.35 per hour per verifier for penal time worked at penal rate 1.0 |
-|  |  |  |  |  |
-| (2) | veterinary verifier: |  |  |  |
-|  | (a) | non-penal rates |  |  |
-|  |  | per hour (excluding seafood and coolstore premises) | $83.49 |  |
-|  |  | per hour for seafood and coolstore premises | $81.91 |  |
-|  |  | per hour at 1½ time | $107.02 |  |
-|  |  | per hour at double time | $142.70 |  |
-|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of— |  |
-|  |  |  | (i) | $35.67 per hour per verifier for penal time worked at penal rate 0.5 |
-|  |  |  | (ii) | $71.35 per hour per verifier for penal time worked at penal rate 1.0 |
-|  |  |  |  |  |
-| **3** | **After-hours callout charge** |  |  |  |
-|  |  |  |  |  |
-| A | *Minimum charge* |  |  |  |
-|  | Minimum charge for any individual after-hours callout, however long |  | charge for 3 hours at the relevant rate under item B (plus flat rate $8.70 breakfast shift charge, if applicable) |  |
-|  |  |  |  |  |
-| B | *Hourly charges for verifiers* |  |  |  |
-|  | (a) | per hour | $75.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |  |
-|  | (b) | per hour at 1½ time | $125.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |  |
-|  | (c) | per hour at double time | $150.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |  |
+**penal rate 0.5** means the rate per hour of the first 3 hours of penal time worked by an employee during the period between—
+
+- (a) midnight at the end of Friday; and
+- (b) midday Saturday
+
+**penal rate 1.0** means the rate for every hour of penal time worked by an employee other than hours to which penal rate 0.5 applies
+
+**penal time** refers to hours worked by a verifier for which the verifier is entitled, by his or her contract of employment, to penal rates, being hours (other than overtime) worked within a 40-hour week on a Saturday, Sunday, or statutory holiday
+
+**reserve rate** refers to the rate for hours worked by a reserve verifier
+
+**reserve verifier** means a temporary veterinary verifier or supervising veterinary verifier who undertakes the work of an establishment verifier while that verifier is on annual leave or is otherwise absent on a temporary basis
+
+**shift rates** refers to the rates applicable to the case where a verifier is entitled, by his or her employment contract, to extra remunerations for working shifts
+
+**supervising veterinary verifier** means a veterinary verifier who has prime responsibility for the verification functions at a place or premises
+
+**time and a half**, or **1 1/2 time**, refers to overtime hours worked by a verifier for which the verifier is entitled, by his or her employment contract, to time and a half rates
+
+**veterinary verifier** means a verifier who is a veterinarian registered under the [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363858).
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **1** | **Establishment charge** |  |  |
+| A | *Basic hourly charge on export and game sectors* |  |  |
+|  | For each hour normal time (but not penal time hours or 1 1/2 or double time hours) spent by a verifier in verification functions |  | $36.84 |
+| B | *Hourly charges for verifiers* |  |  |
+|  | Veterinary verifier— |  |  |
+|  | (a) | non-shift rates— |  |
+|  |  | per hour | $65.41 |
+|  |  | per hour at 1 1/2 time | $79.82 |
+|  |  | per hour at double time | $106.43 |
+|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $30.00 per shift per verifier for evening shift<br>- (ii) $41.00 per shift per verifier for night shift |
+|  | (c) | penal rates | the relevant rates specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $26.61 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $53.22 per hour per verifier for penal time worked at penal rate 1.0 |
+|  | (d) | reserve rate | $53.22 per hour for each hour worked by a reserve verifier |
+| (2) | Supervising veterinary verifier— |  |  |
+|  | (a) | non-shift rates— |  |
+|  |  | per hour | $69.76 |
+|  |  | per hour at 1 1/2 time | $86.36 |
+|  |  | per hour at double time | $115.14 |
+|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $30.00 per shift per verifier for evening shift<br>- (ii) $41.00 per shift per verifier for night shift |
+|  | (c) | penal rates | the relevant rate specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $28.79 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $57.57 per hour per verifier for penal time worked at penal rate 1.0 |
+|  | (d) | reserve rate | $57.57 per hour for each hour worked by a reserve verifer |
+|  |  |  |  |
+| **2** | **Circuit charge** |  |  |
+| A | *Basic hourly charge on primary processors who slaughter or dress animals other than fish* |  |  |
+|  | Charge for each hour spent by a verifier in verification function for animals other than fish |  | $24.13 per hour |
+| B | *Basic hourly charge on secondary processors (other than processors of fish and operators of coolstores or other storage premises)* |  |  |
+|  | Charge for each hour spent by a verifier in verification function |  | $24.13 per hour |
+| C | *Annual charge for coolstores or other storage premises, and for processors of fish* |  |  |
+|  | (to be pro-rated on a monthly basis where verification contract for less than a full year) |  |  |
+|  | (a) | coolstores or other storage premises, per coolstore or other premises | $1,078.00 per annum |
+|  | (b) | primary processing (including on a fishing vessel) of fish other than bivalve molluscan shellfish | $538.00 per annum |
+|  | (c) | primary processing of bivalve molluscan shellfish | $1,517.00 |
+| D | *Monthly charge for fishing vessels* |  |  |
+|  | Charge per vessel (in addition to any relevant charge under item C) |  | $20.35 |
+| E | *Hourly charges for verifiers* |  |  |
+|  | (for all verification activities) |  |  |
+| (1) | non-veterinary verifier— |  |  |
+|  | (a) | non-penal rates— |  |
+|  |  | per hour (excluding seafood and coolstore premises) | $87.25 |
+|  |  | per hour for seafood and coolstores premises | $87.25 |
+|  |  | per hour at 1 1/2 time | $121.61 |
+|  |  | per hour at double time | $162.15 |
+|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $55.69 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $81.07 per hour per verifier for penal time worked at penal rate 1.0 |
+| (2) | veterinary verifier— |  |  |
+|  | (a) | non-penal rates— |  |
+|  |  | per hour (excluding seafood and coolstore premises) | $87.25 |
+|  |  | per hour for seafood and coolstores premises | $87.25 |
+|  |  | per hour at 1 1/2 time | $121.61 |
+|  |  | per hour at double time | $162.15 |
+|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $55.69 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $81.07 per hour per verifier for penal time worked at penal rate 1.0 |
+| **3** | **After-hours callout charge** |  |  |
+| A | *Minimum charge* |  |  |
+|  | Minimum charge for any individual after-hours callout, however long |  | charge for 3 hours at the relevant rate under item B (plus flat rate $8.70 breakfast shift charge, if applicable) |
+| B | *Hourly charges for verifiers* |  |  |
+|  | (a) | per hour | $75.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |
+|  | (b) | per hour at 1 1/2 time | $125.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |
+|  | (c) | per hour at double time | $150.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |
+| **4** | **Disestablishment charges** |  |  |
+| A | *Where veterinary verifier employed by operator for less than 12 months* |  |  |
+|  | Either—<br>- (a) the actual cost of transfer or relocation; or<br>- (b) the actual cost of retraining; or<br>- (c) the actual cost of the matters specified in paragraphs (a) and (b), if both are applicable; or<br>- (d) the lesser of—<br>- (i) the actual cost of redundancy; or<br>- (ii) the amount derived by multiplying the total ordinary pay during the period employed by 0.04165—<br>but in no case is the charge under paragraph (a), (b), (c), or (d) to exceed $55,000. |  |  |
+| B | *Where veterinary verifier employed by operator for 12 months or more* |  |  |
+|  | Either—<br>- (a) the actual cost of transfer or relocation; or<br>- (b) the actual cost of retraining; or<br>- (c) the actual cost of the matters specified in paragraphs (a) and (b), if both are applicable; or<br>- (d) the lesser of—<br>- (i) the actual cost of redundancy; or<br>- (ii) an amount calculated using the following formula:<br>(a × 0.08) + (a × 0.04)(b – 1) + (a × c × 0.0333) + (da)<br>where—<br>*a* is the veterinary verifier's total ordinary pay for the immediately preceding 12 months<br>*b* is the lesser of 19 or the number of completed years of employment with the operator<br>*c* is any completed months of employment in respect of an additional period of employment with the operator of less than 12 months<br>*d* is—<br>- (0.10) if the period of employment completed is 1 year or more but not more than 3 years<br>- (0.20) if the period of employment completed is more than 3 years but not more than 5 years<br>- (0.29165) if the period of employment completed is more than 5 years<br>but in no case is the charge under paragraph (a), (b), (c), or (d) to exceed $55,000. |  |  |
+|  |  |  |  |
 
 <a id="DLM437459"></a>
 
@@ -459,17 +475,18 @@ The levies per head set out in [clause 1](#DLM1369007) are exclusive of goods an
 |  | Other species (other than fish) |  | $0.20 per head | $0.20 per head |
 |  |  |  |  |  |
 | 2 | *Annual levies for fish* |  |  |  |
-|  | (a) | primary processors of fish other than bivalve molluscan shellfish |  | $4,540 per annum |
-|  | (b) | primary processors of bivalve molluscan shellfish |  | $11,007 per annum |
+|  | (a) | primary processors of fish other than bivalve molluscan shellfish |  | $0.42 per tonne of fish (other than bivalve molluscan shellfish) processed (if an operator processes only for consumption in New Zealand); or |
+|  |  |  |  | $0.82 per tonne of fish (other than bivalve molluscan shellfish) processed (if an operator processes wholly or partly for export) |
+|  | (b) | primary processors of bivalve molluscan shellfish |  | $3.88 per tonne of bivalve molluscan shellfish processed (if an operator processes only for consumption in New Zealand); or |
+|  |  |  |  | $5.65 per tonne of bivalve molluscan shellfish processed (if an operator processes wholly or partly for export) |
 |  |  |  |  |  |
 | 3 | *Annual levy for coolstores and other storage premises* |  |  |  |
 |  | Operator of a coolstore or other storage premises, per coolstore or other premises |  |  | $190 per annum |
 |  |  |  |  |  |
-| 4 | *Monthly levy for fishing vessels* |  |  |  |
-|  | Fishing vessel operating under risk management programme or under regulated control scheme set out in [Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001](../2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM91158) |  |  | $378 per month |
+| 4 | *\[Revoked\]* |  |  |  |
 |  |  |  |  |  |
 | 5 | *Annual levy for primary or secondary animal processing premises or places that do not include animal slaughter* |  |  |  |
-|  | (a) | annual levy for bee products | $258 per annum for all processors |  |
+|  | (a) | annual levy for bee products | $258 per annum\* | $577.50 per annum<sup>1</sup> |
 |  | (b) | annual levy for egg products | $191 per annum for all processors |  |
 |  | (c) | annual levy for animal feed processors | $326 per annum\* | $769 per annum<sup>1</sup> |
 |  | (d) | annual levy for dual operator butchers | $222 per annum for all processors |  |
@@ -478,20 +495,15 @@ The levies per head set out in [clause 1](#DLM1369007) are exclusive of goods an
 |  | (g) | annual levy for primary or secondary processors (processing animal material or animal product not covered under paragraph (a) to (f) | $954 per annum\* | $1,054 per annum<sup>1</sup> |
 | \*Operators that process only for consumption within New Zealand. <sup>1</sup>Operators that process wholly or partly for export. |  |  |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: substituted, on 1 July 2008, by [regulation 5(1)](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341209) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008 (SR 2008/137).
+- Schedule 2 clause 4: revoked, on 1 July 2008, by [regulation 5(2)](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341209) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008 (SR 2008/137).
+- Schedule 2 clause 5(a): substituted, on 1 July 2008, by [regulation 5(3)](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341209) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008 (SR 2008/137).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM1303460"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2007, revise the fees and charges payable under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501).
-
-Among other things, the regulations—
-
-- increase the base hourly rate for approvals, accreditations, and registrations to $137.25 (GST inclusive); and
-- in relation to some levies, provide different rates of levy based on whether some or all animals or products are for export or all animals or products are for consumption within New Zealand.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -501,7 +513,7 @@ Date of notification in *Gazette*: 31 May 2007.
 
 ### 1 General
 
-This is a reprint of the Animal Products (Fees, Charges, and Levies) Regulations 2007. The reprint incorporates all the amendments to the Animal Products (Fees, Charges, and Levies) Regulations 2007 as at 17 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products (Fees, Charges, and Levies) Regulations 2007. The reprint incorporates all the amendments to the Animal Products (Fees, Charges, and Levies) Regulations 2007 as at 1 July 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -541,3 +553,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2008](../2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md#DLM1341200) (SR 2008/137)
