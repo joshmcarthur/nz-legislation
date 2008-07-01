@@ -2,6 +2,7 @@
 title: "Dairy Industry (IMA Certification) Regulations 2000"
 work: "secondary-legislation/pco-drafted/2000/116"
 number: "SR 2000/116"
+made: "2000-06-26"
 gazetted: "2000-06-29"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2000-06-29"
 
 # Dairy Industry (IMA Certification) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/116/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/116/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Dairy Industry (IMA Certification) Regulations 2000: revoked, on 1 July 2008, by [regulation 20](../2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md#DLM1317654) of the Animal Products (Regulated Control Scheme—Dairy Export Quota Products) Regulations 2008 (SR 2008/123).
+
+</details>
 
 PURSUANT to section 32 of the Dairy Industry Act 1952, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -320,3 +333,51 @@ The fees are inclusive of goods and services tax.
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 29 June 2000.
+
+**Animal Products (Regulated Control Scheme—Dairy Export Quota Products) Regulations 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 19th day of May 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [sections 38](../../../act/public/1999/93-animal-products-act-1999.md#DLM34391) and [166(1)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, His Excellency the Governor-General, on the recommendation of the Minister given in accordance with [section 39](../../../act/public/1999/93-animal-products-act-1999.md#DLM34393) of the Animal Products Act 1999, and acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the Animal Products (Regulated Control Scheme—Dairy Export Quota Products) Regulations 2008.
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2008.
+
+## Part 3 Miscellaneous provisions
+
+#### 21 Transitional provisions and savings
+
+(1) Any dairy quota compliance programme approved under the [Dairy Industry (IMA Certification) Regulations 2000](#DLM5648) (being an approval current immediately before the revocation of those regulations) is to be treated as if it had been approved under [Part 2](../2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md#DLM1317640) of these regulations.
+
+(2) The Director-General must review any dairy quota compliance programme to which subclause (1) applies within 1 year after the commencement of these regulations.
+
+Martin Bell,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 22 May 2008.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Dairy Industry (IMA Certification) Regulations 2000. It incorporates all the amendments to the Dairy Industry (IMA Certification) Regulations 2000 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Animal Products (Regulated Control Scheme—Dairy Export Quota Products) Regulations 2008 (SR 2008/123): [regulation 20](../2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md#DLM1317654)
