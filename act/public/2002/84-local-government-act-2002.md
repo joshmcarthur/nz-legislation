@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2008
 
 **Assent:** 24 December 2002
 
@@ -4009,9 +4009,12 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 
 (2) Restriction of the water supply under subsection [(1)](#DLM173490) must not create unsanitary conditions in, or associated with, the land or building.
 
+(3) Restriction of the water supply under subsection (1) is subject to [section 69S](../1956/65-health-act-1956.md#DLM1410277) of the Health Act 1956.
+
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(ba) was substituted, as from 28 June 2006, by section [21](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373952) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Section 193(3): added, on 1 July 2008, by [section 16](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970053) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 </details>
 
@@ -4019,10 +4022,13 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 
 #### 194 Power to stop water services
 
-A local government organisation may stop water services temporarily if that is necessary to enable the local government organisation—
+<details><summary>Amendment history</summary>
 
-- (a) to undertake repairs to any part of a water service:
-- (b) to respond appropriately to a situation or an event that is or may become a nuisance or danger to public health.
+- Section 194: repealed, on 1 July 2008, by [section 17](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970054) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+
+</details>
+
+*\[Repealed\]*
 
 ### Discharge of sewage and trade wastes
 
@@ -16740,15 +16746,17 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+
+Health (Drinking Water) Amendment Act 2007 (2007 No 92): [sections 16](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970053) and [17](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970054)
 
 [Local Government Act 2002 Amendment Act 2007](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968402) (2007 No 69)
 
