@@ -9,9 +9,15 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2008
 
 **Assent:** 17 July 1987
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act was administered in the Department of Internal Affairs
 
@@ -995,6 +1001,11 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
   - (i) Is known to the territorial authority; but
   - (ii) Is not apparent from the district scheme under the Town and Country Planning Act 1977 or a district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) Information on private and public stormwater and sewerage drains as shown in the territorial authority's records:
+- (ba) any information that has been notified to the territorial authority by a drinking-water supplier under [section 69ZH](../1956/65-health-act-1956.md#DLM1410292) of the Health Act 1956:
+- (bb) information on—
+  - (i) whether the land is supplied with drinking water and if so, whether the supplier is the owner of the land or a networked supplier:
+  - (ii) if the land is supplied with drinking water by a networked supplier, any conditions that are applicable to that supply:
+  - (iii) if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
 - (c) Information relating to any rates owing in relation to the land:
 - (d) Information concerning any consent, certificate, notice, order, or requisition affecting the land or any building on the land previously issued by the territorial authority (whether under the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or any other Act):
 - (e) Information concerning any certificate issued by a building certifier pursuant to the Building Act 1991 or the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
@@ -1014,6 +1025,8 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 <details><summary>Amendment history</summary>
 
 - Section 44A and heading “Land information memoranda” were inserted, as from 1 December 1992, by section 2 Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
+- Section 44A(2)(ba): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)(bb): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Subsection (2)(d) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by inserting the words “, the Building Act 2004,” after the words “Building Act 1991”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - Subsection (2)(e) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by inserting the words “or the Building Act 2004”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - Subsection (2)(ea) was inserted, as from 1 April 2007, by section [127(5)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84). *See* sections [128 to 160](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
@@ -1584,3 +1597,17 @@ Section [58(2)](#DLM123615)
 | The Public Bodies Meetings Order 1971 | 1971/113 |
 | The Public Bodies Meetings Order 1976 | 1976/94 |
 | The Public Bodies Meetings Order 1979 | 1979/215 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Government Official Information and Meetings Act 1987. It incorporates all the amendments to the Local Government Official Information and Meetings Act 1987 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056)
