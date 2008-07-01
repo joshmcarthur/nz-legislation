@@ -2,6 +2,7 @@
 title: "Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2007"
 work: "secondary-legislation/pco-drafted/2007/123"
 number: "SR 2007/123"
+made: "2007-05-21"
 gazetted: "2007-05-24"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2007-05-24"
 
 # Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/123-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/123-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/123-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/123/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/123-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/123-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/123-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/123/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2007: revoked, on 1 July 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) of the Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124).
+
+</details>
 
 <a id="DLM436810"></a>
 
@@ -214,3 +227,17 @@ This order, which comes into force on 1 July 2007, adjusts the excise and excise
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 May 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2007. It incorporates all the amendments to the Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2007 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md)
