@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2008
+**Version as at:** 1 July 2008
 
 **Assent:** 1 November 2007
 
@@ -4172,19 +4172,25 @@ amount , employee , employer , income , pay
 
 <a id="DLM1512815"></a>
 
-#### CE 12 Tax credits added to caregiver’s income
+#### CE 12 Tax credits for personal service rehabilitation payments
 
 **When this section applies**
 
-(1) This section applies when a person has under [section LB 6](#DLM1517925) (Tax credits for caregivers) a tax credit for an accident compensation payment for attendant care, as described in paragraph (g) of the definition of **accident compensation payment** in [section CF 1(2)](#DLM1512819) (Benefits, pensions, compensation, and government grants) for a period in an income year.
+(1) This section applies when a person has a tax credit in a tax year under [section LB 7](#DLM1777050) (Tax credits related to personal service rehabilitation payments: providers).
 
 **Income**
 
-(2) An amount equal to the tax credit is income of the person in the income year.
+(2) An amount equal to the credit is income of the person in the corresponding income year.
 
-accident compensation payment , income , income year , pay
+amount, corresponding income year, , income, income year, personal service rehabilitation payment, , tax credit, tax year
 
 2004 No 35 s CE 12
+
+<details><summary>Amendment history</summary>
+
+- Section CE 12: substituted, on 1 July 2008, by section 319 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM1512818"></a>
 
@@ -4224,7 +4230,7 @@ accident compensation payment , income , income year , pay
 - (d) a payment under the Accident Insurance Act 1998 of weekly compensation that is not recovered or recoverable:
 - (e) a payment under a policy of personal accident or sickness insurance under section 188(1)(a) of the Accident Insurance Act 1998, as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000, of compensation for loss of earnings or loss of potential earning capacity as it relates to work-related personal injury:
 - (f) a payment under the Injury Prevention, Rehabilitation, and Compensation Act 2001 by the Corporation of weekly compensation that is not recovered or recoverable under section 248 of that Act:
-- (g) a payment under section 81(1)(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation, as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act
+- (g) a personal service rehabilitation payment for a person under the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
 **education grant** means a basic grant or an independent circumstances grant under regulations made under section 303 of the Education Act 1989
 
@@ -4233,9 +4239,16 @@ accident compensation payment , income , income year , pay
 - (a) includes a gratuitous payment made to a person in return for services that the person, or their parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant, provided to the payer when the payment would not have been made if the services had not been provided; and
 - (b) does not include a payment made to the person because of, and within 1 year after, the death of that parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant.
 
-accident compensation payment , amount , chief executive of the administering department , education grant , income , income-tested benefit , living alone payment , New Zealand superannuation , pay , pension , veteran’s pension , year
+accident compensation payment , amount , chief executive of the administering department , education grant , income , income-tested benefit , living alone payment , New Zealand superannuation , pay , pension, personal service rehabilitation payment , veteran’s pension , year
 
 2004 No 35 s CF 1
+
+<details><summary>Amendment history</summary>
+
+- Section CF 1(2)(g): substituted, on 1 July 2008, by section 320(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CF 1 list of defined terms **personal service rehabilitation payment**: inserted, on 1 July 2008, by section 320(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM1512827"></a>
 
@@ -7810,19 +7823,23 @@ accident insurance contract , exempt income , friendly society , interest , leas
 
 <a id="DLM1513252"></a>
 
-#### CW 35 Payment to claimant of certain accident compensation payments
+#### CW 35 Personal service rehabilitation payments
 
-**When this section applies**
+An amount paid to a person for an income year as a personal service rehabilitation payment is exempt income of the person if—
 
-(1) This section applies when a person receives a payment referred to in paragraph (g) of the definition of the term **accident compensation payment** in [section CF 1(2)](#DLM1512819) (Benefits, pensions, compensation, and government grants).
+- (a) they are paid the amount under the Injury Prevention, Rehabilitation, and Compensation Act 2001; and
+- (b) they pay an amount to another person for providing them in the income year a key aspect of social rehabilitation referred to in the definition of **personal service rehabilitation payment**; and
+- (c) the amount paid is equal to or more than the amount of personal service rehabilitation payment for the income year after taking into account any amount of tax withheld.
 
-**Exempt income**
-
-(2) The payment is exempt income of the person if the total amount of payments referred to in subsection (1) paid for the income year to the person is equal to or less than the total amount of payments paid for the income year by the person for attendant care, as defined in schedule 1, clause 12 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
-
-accident compensation payment , exempt income , income year , pay
+amount, , amount of tax, exempt income, income year, pay, personal service rehabilitation payment
 
 2004 No 35 s CW 28B
+
+<details><summary>Amendment history</summary>
+
+- Section CW 35: substituted, on 1 July 2008, by section 329 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM1513255"></a>
 
@@ -7963,7 +7980,7 @@ amount , associated person , charitable purpose , council-controlled organisatio
 
 **Exclusion: trustees, society, or institution not registered**
 
-(2) This section does not apply to an amount of income if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
+(2) This section does not apply to an amount of income if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, a tax charity.
 
 **Exclusion: business income**
 
@@ -7976,13 +7993,29 @@ amount , associated person , charitable purpose , council-controlled organisatio
 - (a) a council-controlled organisation, other than a council-controlled organisation operating a hospital as a charitable activity:
 - (b) a local authority from a council-controlled organisation, other than from a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority.
 
-amount , business , charitable purpose , council-controlled organisation , exempt income , income , local authority , registered as a charitable entity , trustee
+**Definition**
+
+(5) In this section and [sections CW 42](#DLM1513271) and [CW 43](#DLM1513273), **tax charity** means,—
+
+- (a) a trustee or trustees of a trust, a society, or an institution, registered as a charitable entity under the Charities Act 2005:
+- (b) a trustee or trustee of a trust, a society, or an institution (the **entity**), that––
+  - (i) has started, before 1 July 2008, to take reasonable steps in the process of preparing an application for registering the entity as a charitable entity under the Charities Act 2005; and
+  - (ii) intends to complete the process of preparing an application described in subparagraph (i); and
+  - (iii) has not been notified by the Commissioner that the entity is not a tax charity:
+- (c) a trustee or trustee of a trust, a society, or an institution, that is or are non-resident and carrying out its or their charitable purposes outside New Zealand, and which is approved as a tax charity by the Commissioner in circumstances where registration as a charitable entity under the Charities Act 2005 is unavailable.
+
+amount , business , charitable purpose , council-controlled organisation , exempt income , income , local authority, tax charity, trustee
 
 2004 No 35 s CW 34
 
 <details><summary>Amendment history</summary>
 
+- Section CW 41(2): amended, on 1 July 2008, by section 20(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41(4): substituted, on 1 April 2008, by section 331 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 41(5) heading: added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(5): added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41 list of defined terms **registered as a charitable entity**: repealed, on 1 July 2008, by section 20(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41 list of defined terms **tax charity**: inserted, on 1 July 2008, by section 20(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -7995,7 +8028,7 @@ amount , business , charitable purpose , council-controlled organisation , exemp
 (1) Income derived directly or indirectly from a business carried on by, or for, or for the benefit of a trust, society, or institution of a kind referred to in [section CW 41(1)](#DLM1513269) is exempt income if—
 
 - (a) the trust, society, or institution carries out its charitable purposes in New Zealand; and
-- (b) the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, registered as a charitable entity; and
+- (b) the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, a tax charity; and
 - (c) no person with some control over the business is able to direct or divert, to their own benefit or advantage, an amount derived from the business. Subsections (3) to (8) expand on this subsection.
 
 **Exclusion**
@@ -8072,13 +8105,15 @@ amount , business , charitable purpose , council-controlled organisation , exemp
 
 (9) If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection (1)(b), the amount is trustee income.
 
-amount , associated person , business , charitable purpose , company , council-controlled organisation , director , exempt income , income , income year , interest , local authority , money lent , New Zealand , pay , shareholder , statutory trustee company , trustee , trustee income
+amount , associated person , business , charitable purpose , company , council-controlled organisation , director , exempt income , income , income year , interest , local authority , money lent , New Zealand , pay , shareholder , statutory trustee company, tax charity, trustee , trustee income
 
 2004 No 35 s CW 35
 
 <details><summary>Amendment history</summary>
 
+- Section CW 42(1)(b): amended, on 1 July 2008, by section 21(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 42 list of defined terms **tax charity**: inserted, on 1 July 2008, by section 21(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -8104,19 +8139,29 @@ amount , associated person , business , charitable purpose , company , council-c
 
 **Timing of registration as charitable entity**
 
-(4) An amount of income derived by a deceased’s executor or administrator that is derived during the period beginning on the deceased’s date of death and ending at the end of the income year that follows the income year in which the deceased died is not prevented from being exempt income under this section merely because the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
+(4) An amount of income derived by a deceased’s executor or administrator that is derived during the period beginning on the deceased’s date of death and ending at the end of the income year that follows the income year in which the deceased died is not prevented from being exempt income under this section merely because the trustee or trustees of the trust, the society, or the institution is not, or are not, a tax charity.
 
 **Requirements of sections [CW 41](#DLM1513269) and CW 42 disregarded**
 
-(5) For the purposes of subsection (4), until the end of the income year that follows the income year in which the deceased died, the requirements of sections [CW 41](#DLM1513269) and CW 42 for the trustee or trustees of the trust, the society, or the institution to be registered as a charitable entity must be disregarded when applying those sections for the purposes of this section.
+(5) For the purposes of subsection (4), until the end of the income year that follows the income year in which the deceased died, the requirements of sections [CW 41](#DLM1513269) and CW 42 for the trustee or trustees of the trust, the society, or the institution to be a tax charity must be disregarded when applying those sections for the purposes of this section.
 
 **Amounts derived after end of certain period**
 
-(6) This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
+(6) This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, a tax charity.
 
-amount , business , distribution , exempt income , income , New Zealand , registered as a charitable entity
+amount , business , distribution , exempt income , income , New Zealand, , tax charity
 
 2004 No 35 s CW 36
+
+<details><summary>Amendment history</summary>
+
+- Section CW 43(4): amended, on 1 July 2008, by section 22(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43(5): amended, on 1 July 2008, by section 22(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43(6): amended, on 1 July 2008, by section 22(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43 list of defined terms **registered as a charitable entity**: repealed, on 1 July 2008, by section 22(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43 list of defined terms **tax charity**: inserted, on 1 July 2008, by section 22(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1513275"></a>
 
@@ -8288,6 +8333,20 @@ A distribution from a Maori authority to a member, to the extent to which it is 
 exempt income , income , Maori authority , member
 
 2004 No 35 s HI 5(1)
+
+<a id="DLM1777033"></a>
+
+#### CW 55BA Tertiary education institutions
+
+An amount of income derived by a tertiary education institution that is established under Part 14 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual is exempt income.
+
+exempt income, income
+
+<details><summary>Amendment history</summary>
+
+- Section CW 55BA: inserted, on 1 July 2008, by section 23 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 ### Partners and partnerships
 
@@ -13542,23 +13601,41 @@ grant-related suspensory loan , pay
 
 <a id="DLM1513890"></a>
 
-#### DF 4 Accident compensation payment for attendant care
+#### DF 4 Payments for social rehabilitation
 
 **When this section applies**
 
-(1) This section applies when a person receives an accident compensation payment for attendant care as described in paragraph (g) of the definition of that term in section CF 1(2) (Benefits, pensions, compensation, and government grants) that is assessable income of the person.
+(1) This section applies when a person is paid under the Injury Prevention, Rehabilitation, and Compensation Act 2001 a personal service rehabilitation payment for an income year and the amount is assessable income of the person.
 
 **Deduction**
 
-(2) The person is allowed a deduction for the amount paid to a caregiver for attendant care.
+(2) The person is allowed a deduction for an amount calculated using the formula—
 
-**Link with subpart [DA](#DLM1513554)**
+|  |
+| --- |
+| amount paid |
+| 1 – tax rate. |
 
-(3) This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2). The other general limitations still apply.
+**Definitions of items in formula**
 
-accident compensation payment , assessable income , capital limitation , general limitation , general permission , income year , pay , private limitation
+(3) In the formula,—
+
+- (a) **amount paid** is the amount paid by the person for a key aspect of social rehabilitation provided to them for the income year, to the extent to which the amount is less than the amount of personal service rehabilitation payment paid to them for the income year after taking into account any amount of tax withheld:
+- (b) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part H, [clause 1](#DLM1523308) (Rates of tax for schedular payments).
+
+**Link with subpart DA**
+
+(4) This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2). The other general limitations still apply.
+
+amount, amount of tax, , assessable income, capital limitation, general limitation, general permission, income year, pay, personal service rehabilitation payment, private limitation, tax
 
 2004 No 35 s DF 4
+
+<details><summary>Amendment history</summary>
+
+- Section DF 4: substituted, on 1 July 2008, by section 343 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM1513892"></a>
 
@@ -49978,6 +50055,88 @@ amount , excluded income , income , income year , non-resident , NRWT , pay , re
 
 </details>
 
+<a id="DLM1777050"></a>
+
+#### LB 7 Tax credits related to personal service rehabilitation payments: providers
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person—
+  - (i) is paid under the Injury Prevention, Rehabilitation, and Compensation Act 2001 a personal service rehabilitation payment for a period for a key aspect of social rehabilitation referred to in the definition of **personal service rehabilitation payment**; and
+  - (ii) pays another person (a **provider**) for providing the key aspect to them for the period; or
+- (b) the Accident Compensation Corporation pays a provider a personal service rehabilitation payment for a period for providing a key aspect of social rehabilitation to the person.
+
+**Tax credit**
+
+(2) The provider has a tax credit for the tax year corresponding to the income year in which the period falls.
+
+**Amount**
+
+(3) The amount of the tax credit is calculated using the formula—
+
+|  |
+| --- |
+| amount paid × tax rate |
+| 1 – tax rate |
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **amount paid** is the amount paid to the provider for providing a key aspect of social rehabilitation to the person for the period, to the extent to which the amount is equal to or less than the amount of the personal service rehabilitation payment for the period after taking into account any amount of tax withheld:
+- (b) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part H, [clause 1](#DLM1523308) (Rates of tax for schedular payments).
+
+amount, amount of tax, income year, pay, personal service rehabilitation payment, tax credit, tax year
+
+2004 No 35 s LD 1B
+
+<details><summary>Amendment history</summary>
+
+- Section LB 7: added, on 1 July 2008, by section 438(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM1777057"></a>
+
+#### LB 8 Tax credits related to personal service rehabilitation payments: payers
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person is paid under the Injury Prevention, Rehabilitation, and Compensation Act 2001 a personal service rehabilitation payment for a period for a key aspect of social rehabilitation referred to in the definition of **personal service rehabilitation payment** ; and
+- (b) the person pays another person (the **provider**) for providing the key aspect to them for the period; and
+- (c) the amount paid to the provider is less than the amount of the personal service rehabilitation payment to the person for the period after taking into account any amount of tax withheld.
+
+**Tax credit**
+
+(2) The person has a tax credit for the tax year corresponding to the income year in which the period falls to the extent of the amount calculated using the formula—
+
+|  |  |
+| --- | --- |
+| total tax withheld — | amount paid × tax rate |
+| 1 – tax rate |  |
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **total tax withheld** is the total amount of tax withheld from the personal service rehabilitation payment paid to the person for the period:
+- (b) **amount paid** is the amount paid to the provider:
+- (c) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part H, clause 1 (Rates of tax for schedular payments).
+
+amount, amount of tax, income year, pay, personal service rehabilitation payment, tax credit, tax year
+
+2004 No 35 s LD 1C
+
+<details><summary>Amendment history</summary>
+
+- Section LB 8: added, on 1 July 2008, by section 438(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM1517928"></a>
 
 ### Subpart LC Tax credits for natural persons
@@ -50497,12 +50656,21 @@ absentee , company , income tax , Maori authority , public authority , trustee
 
 - (a) a society, institution, association, organisation, or trust that is not carried on for the private pecuniary profit of an individual, and whose funds are applied wholly or mainly to charitable, benevolent, philanthropic, or cultural purposes within New Zealand:
 - (b) a public institution maintained exclusively for any 1 or more of the purposes within New Zealand set out in paragraph (a):
+- (bb) a Board of Trustees that is constituted under Part 9 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+- (bc) a tertiary education institution that is established under Part 14 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (c) a fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a), by a society, institution, association, organisation, or trust that is not carried on for the private pecuniary profit of an individual:
 - (d) a public fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a).
 
 charitable or other public benefit , charitable purpose , gift , New Zealand , pay
 
 2004 No 35 s KC 5(1)(aa)–(cp), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section LD 3(2)(bb): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LD 3(2)(bc): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1518025"></a>
 
@@ -69565,7 +69733,8 @@ employer , PAYE income payment , PAYE rules
   - (iii) a schedular payment, *see*[section RD 8](#DLM1519955):
 - (b) does not include—
   - (i) an amount attributed under [section GB 29](#DLM1516979) (Attribution rule: calculation):
-  - (ii) an amount paid to a shareholder-employee in the circumstances set out in subsection (2).
+  - (ii) an amount paid to a shareholder-employee in the circumstances set out in subsection (2):
+  - (iii) a personal service rehabilitation payment under the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
 **When subsections (3) and (4) apply: close companies**
 
@@ -69591,6 +69760,13 @@ employer , PAYE income payment , PAYE rules
 amount , annual gross income , close company , Commissioner , employee , extra pay , income , income year , pay , pay period , PAYE income payment , PAYE rules , salary or wages , schedular payment , shareholder-employee , tax year
 
 2004 No 35 ss [NC 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), OB 2
+
+<details><summary>Amendment history</summary>
+
+- Section RD 3(1)(b)(ii): amended, on 1 July 2008, by section 539 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 3(1)(b)(iii): added, on 1 July 2008, by section 539 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM1519944"></a>
 
@@ -77992,6 +78168,12 @@ In this Act, unless the context requires otherwise,—
 - (c) a portfolio defined benefit fund:
 - (d) portfolio investment-linked life fund
 
+**portfolio investment-linked life fund** means a separate identifiable fund forming part of a life insurer, that—
+
+- (a) holds investments subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund; and
+- (b) has become a portfolio investment entity under [section HL 13](#DLM1517530) (Becoming portfolio investment entity); and
+- (c) has not ceased to be a portfolio investment entity under [section HL 15](#DLM1517535) (Ceasing to be portfolio investment entity)
+
 **portfolio investor allocated income** is defined in [section HL 26](#DLM1517585) (Portfolio investor allocated income and portfolio investor allocated loss)
 
 **portfolio investor allocated loss** is defined in [section HL 26](#DLM1517585) (Portfolio investor allocated income and portfolio investor allocated loss)
@@ -78292,8 +78474,6 @@ In this Act, unless the context requires otherwise,—
 - (bb) a tax credit under [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
 - (c) a tax credit under subpart [LO](#DLM1518260) (Tax credits for Maori authority credits):
 - (d) a tax credit under [section HL 22(5)](#DLM1517576) (Payments of tax by portfolio tax rate entity making no election)
-
-**registered as a charitable entity** means registered as a charitable entity under the Charities Act 2005
 
 **registered bank** means a registered bank as defined in section 2 of the Reserve Bank of New Zealand Act 1989
 
@@ -78967,6 +79147,8 @@ In this Act, unless the context requires otherwise,—
 
 **tax-base property** is defined in [section FC 1(2)](#DLM1516374) (What this subpart does) for the purposes of subpart [FC](#DLM1516372) (Distribution, transmission, and gifts of property)
 
+**tax charity** is defined in [section CW 41(5)](#DLM1513269) for the purposes of that section and [sections CW 42](#DLM1513271) and [CW 43](#DLM1513273)
+
 **tax code**, for an employee, means the employee’s tax code under section 24B of the Tax Administration Act 1994
 
 **tax credit**—
@@ -79396,6 +79578,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **portfolio entity investment**: amended, on 1 April 2008, by section 550(40) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **portfolio investment entity** paragraph (c): amended, on 1 April 2008, by section 550(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **portfolio investment entity** paragraph (d): inserted, on 1 April 2008, by section 550(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **portfolio investment-linked life fund**: inserted, on 1 July 2008, by section 550(42) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **portfolio investor class**: substituted, on 1 April 2008, by section 550(43) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **portfolio investor exit period** paragraph (b)(ii): substituted, on 1 April 2008, by section 550(44) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **portfolio investor rate**: substituted, on 1 April 2008, by section 550(45) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79414,6 +79597,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **redundancy payment**: inserted, on 1 April 2008, by section 550(51) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **refundable tax credit** paragraph (a): amended, on 1 April 2008, by section 550(52) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **refundable tax credit** paragraph (bb): inserted, on 1 April 2008, by section 550(52) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by section 48(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **relative** paragraph (a): amended, on 1 April 2008, by section 23(12) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **reporting standard**: amended, on 1 April 2008, by section 550(53) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **research**: amended, on 1 April 2008, by section 550(54) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79433,6 +79617,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by section 550(61) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **superannuation scheme** paragraph (ii): repealed, on 1 April 2008, by section 135(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **systematic, investigative, and experimental activities**: inserted, on 1 April 2008, by section 550(62) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **tax charity**: inserted, on 1 July 2008, by section 48(5) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **technology**: inserted, on 1 April 2008, by section 550(63) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **tertiary institution**: inserted, on 1 April 2008, by section 550(64) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **Tokelau International Trust Fund**: inserted, on 1 April 2008, by section 550(65) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -95777,13 +95962,9 @@ In this Part, other than sections 4 and 9,—
 
 (3) *Amendments incorporated in the principal Act.*
 
-(4) The definition of **registered as a charitable entity** is repealed.
+(4) *Amendments incorporated in the principal Act.*
 
-(5) After the definition of **tax-base property**, the following is inserted:
-
-> **tax charity** is defined in section CW 41(5) for the purposes of that section and sections CW 42 and CW 43
-
-.
+(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (2) and (3)(a) apply for the 2008–09 income year and later income years.
 
@@ -95799,7 +95980,7 @@ In this Part, other than sections 4 and 9,—
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 29 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
