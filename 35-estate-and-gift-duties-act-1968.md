@@ -9,9 +9,9 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2008
 
 **Assent:** 25 November 1968
 
@@ -1681,7 +1681,7 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 
 #### 73 Exemption for gifts to charities and certain bodies
 
-(1) Any gift creating a charitable trust, or establishing any society or institution exclusively for charitable purposes, or any gift in aid of any such trust, society, or institution, shall not constitute a dutiable gift.
+(1) Any gift creating a charitable trust, or establishing any society or institution exclusively for charitable purposes, or any gift in aid of any such trust, society, or institution, shall not constitute a dutiable gift if, at the time that the gift is made, the society, institution, or trustees of the trust is or are a **tax charity**, as that term is defined under section CW 41(5) of the Income Tax Act 2007
 
 (2) Without limiting the provisions of subsection [(1)](#DLM387126) of this section, the following classes of gifts shall not constitute dutiable gifts:
 
@@ -1697,6 +1697,8 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - (h) Any gift to the New Zealand Council for Educational Research for the purposes of the [New Zealand Council for Educational Research Act 1972](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407019):
 - (i) *\[Repealed\]*
 - (j) Any gift to the Queen Elizabeth the Second National Trust for the purposes of the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800).
+- (jb) any gift to a Board of Trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+- (jc) any gift to a tertiary education institution that is established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (k) Any gift made by a local authority under section [225C(d)](../1974/66-local-government-act-1974.md#DLM419677) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) to a community trust established in accordance with section [225D](../1974/66-local-government-act-1974.md#DLM419681) of that Act where that gift constitutes—
   - (i) The proceeds of the sale of shares or equity securities referred to in section [225C](../1974/66-local-government-act-1974.md#DLM419677) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); or
   - (ii) Any income derived from or capital gain arising on such proceeds, if that income or gain is paid to the community trust before a date set by the Governor-General by Order in Council for the purposes of this paragraph either in relation to that community trust or to community trusts generally.
@@ -1711,6 +1713,8 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 
 <details><summary>Amendment history</summary>
 
+- Section 73(1): amended, on 1 July 2008, by [section 57(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(1): amended, on 1 July 2008, by [section 72](../2005/39-charities-act-2005.md#DLM345515) of the  Charities Act 2005 (2005 No 39).
 - The reference to the Historic Places Act 1993 in subsection (2)(a) replaced a reference to the Historic Places Act 1980, which previously replaced a reference to the Historic Places Act 1954.
 - Subsection (2)(b) was amended, as from 1 April 1976, by section [23(a)](../1975/41-antiquities-act-1975.md#DLM432533) Antiquities Act 1975 (1975 No 41) by substituting “antiquity” for “historic article”.
 - Subsection (2)(b) was amended, as from 1 April 1976, by section [23(b)](../1975/41-antiquities-act-1975.md#DLM432533) Antiquities Act 1975 (1975 No 41) by substituting “Antiquities Act 1975” for “Historic Articles Act 1962”.
@@ -1730,6 +1734,8 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - Subsection (2)(h) was inserted, as from 1 January 1973, by section [34(3)](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407085) New Zealand Council for Education Research Act 1972 (1972 No 35).
 - Subsection (2)(i) was inserted, as from 16 November 1973, by section 34(3) Recreation and Sport Act 1973 (1973 No 36), and repealed, as from 1 April 1987, by section [40(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 - Subsection (2)(j) was inserted, as from 21 December 1977, by section [30(4)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9027) Queen Elizabeth the Second National Trust Act 1977 (1977 No 102).
+- Section 73(2)(jb): inserted, on 1 July 2008, by [section 57(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(2)(jc): inserted, on 1 July 2008, by [section 57(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (2)(k) was inserted, with application in respect of gifts made as from 10 April 1995, by section 2 Estate and Gift Duties Amendment Act 1995 (1995 No 23).
 - Subsection (2)(ka) was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Subsection (2)(l) was inserted, as from 1 July 1996, by section [18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) New Zealand Antarctic Institute Act 1996 (1996 No 38).
@@ -3067,14 +3073,18 @@ Section [100](#DLM387465)
 
 ### 1 General
 
-This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Estate and Gift Duties Act 1968 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Estate and Gift Duties Act 1968 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 57](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 269](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+
+Charities Act 2005 (2005 No 39): [section 72](../2005/39-charities-act-2005.md#DLM345515)
