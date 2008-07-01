@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2008
+**Version as at:** 1 July 2008
 
 **Assent:** 19 September 2001
 
@@ -10103,11 +10103,11 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 (3) The minimum weekly earnings are—
 
 - (a) for a person under 18 years of age, the amount as at 1 July each year which is the greater of—
-  - (i) the minimum weekly wage for a person under the age of 18 years under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092); or
+  - (i) the minimum weekly wage under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) for a person aged 18 years or older to whom [section 4(1)(c)](../1983/115-minimum-wage-act-1983.md#DLM74414) of that Act does not apply; or
   - (ii) 125% of the rate for a single person under the age of 18 years of invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) the higher of the amounts calculated under subparagraphs [(i)](#DLM104874) and [(ii)](#DLM104874) as at 1 July in the preceding year.
-- (b) for a person over 18 years of age, the amount as at 1 July each year which is the greater of—
-  - (i) the minimum weekly wage for a person over the age of 18 years under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092); or
+- (b) for a person 18 years of age or over, the amount as at 1 July each year which is the greater of—
+  - (i) the minimum weekly wage under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) for a person aged 18 years or older to whom [section 4(1)(c)](../1983/115-minimum-wage-act-1983.md#DLM74414) of that Act does not apply; or
   - (ii) 125% of the rate for a single person over the age of 18 years of invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) the higher of the amounts calculated under subparagraphs [(i)](#DLM104874) and [(ii)](#DLM104874) as at 1 July in the preceding year.
 
@@ -10129,6 +10129,9 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - Subclause (1)(a)(i) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “section 168B” for “section 202”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
 - Subclause (3) was substituted, as from 1 July 2005, by section [60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 42(3)(a)(i): substituted, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 42(3)(b): amended, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 42(3)(b)(i): substituted, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subclauses (4) to (6) were repealed, as from 1 July 2005, by section [60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
 </details>
@@ -12625,16 +12628,18 @@ s [339](#DLM104119)
 
 ### 1 General
 
-This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106382) (2008 No 46)
 
 [Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210503) (2008 No 26)
 
 Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402): [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
