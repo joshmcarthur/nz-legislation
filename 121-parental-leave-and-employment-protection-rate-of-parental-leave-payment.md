@@ -10,9 +10,9 @@ gazetted: "2007-05-24"
 
 # Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/121/en/2008-04-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/121/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 April 2008
+**Version as at:** 1 July 2008
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007 are administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007: revoked, on 1 July 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/136-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2008 (SR 2008/136).
+
+</details>
 
 Pursuant to [section 73](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) of the Parental Leave and Employment Protection Act 1987, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -66,34 +72,6 @@ For the purposes of [section 71M(1A)(b)(ii)](../../../act/public/1987/129-parent
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1348700"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2007, adjust the amount specified in section [71M(1)(a)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121714) and [(1A)(a)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121714) of the [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) (the **Act**).
-
-Under section [71M(1)(a)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121714), the rate of parental leave payment payable to an employee is the lesser of—
-
-- • $372.12 per week (as from 1 July 2006); and
-- • the greater of—
-  - • 100% of the employee's ordinary weekly pay before the commencement of the parental leave; and
-  - • 100% of the employee's average weekly earnings.
-
-Under section [71M(1A)(a)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121714), the rate of parental leave payment payable to a self-employed person is the lesser of—
-
-- • $372.12 per week; and
-- • the greater of—
-  - • 100% of the self-employed person's average weekly earnings; and
-  - • the minimum amount set under section [71OA](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121731).
-
-The amount of $372.12 per week must be adjusted by 1 July 2007 by any percentage movement upwards in average ordinary time weekly earnings. These regulations adjust the amount to $391.28.
-
-These regulations also set, for the purposes of section [71M(1A)(b)(ii)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121714) of the Act, the minimum amount payable to a self-employed person. The amount is set at $112.50 per week.
-
-The amounts apply to parental leave payments payable on and after 1 July 2007.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 May 2007.
@@ -102,7 +80,7 @@ Date of notification in *Gazette*: 24 May 2007.
 
 ### 1 General
 
-This is a reprint of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007. The reprint incorporates all the amendments to the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007 as at 15 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007. The reprint incorporates all the amendments to the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007 as at 1 July 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -142,3 +120,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2008 (SR 2008/136): [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/136-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md)
