@@ -10,9 +10,9 @@ gazetted: "2008-02-21"
 
 # Local Government Elected Members Determination 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/19-local-government-elected-members-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/19-local-government-elected-members-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/19-local-government-elected-members-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/19/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/19-local-government-elected-members-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/19-local-government-elected-members-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/19-local-government-elected-members-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/19/en/2008-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 4 July 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -358,7 +358,7 @@ The council salary and any meeting fees allocated to councillors who have been a
 
 | **Office** | **Annual salary ($)** | **Effective from** |
 | --- | --- | --- |
-| Mayor | 156,590 | 23 October 2007 |
+| Mayor | 152,219 | 7 March 2008 |
 | Deputy Mayor | 96,400 | 24 October 2007 |
 | Councillor | 83,500 | 23 October 2007 |
 
@@ -753,9 +753,12 @@ The council salary and any meeting fees allocated to councillors who have been a
 | **Meeting fees** | **Description** |
 | $255 | Per half day, for Chair of Environmental Hearings Committee in accordance with Council policy as approved by the Remuneration Authority |
 | $204 | Per half day, for members of Environmental Hearings Committee in accordance with Council policy as approved by the Remuneration Authority |
-| The maximum amount of meeting fees payable in accordance with this schedule to all members of the Environmental Hearings Committee in respect of the period from 22 October 2007 to 30 June 2008 must not exceed $10,500. |  |
-| **Mayoral car** |  |
-| Full private use |  |
+| The maximum amount of meeting fees payable in accordance with this schedule to all members of the Environmental Hearings Committee in respect of the period from 22 October 2007 to 30 June 2008 must not exceed $21,500. |  |
+
+|  |
+| --- |
+| **Mayoral car** |
+| Full private use |
 
 |  |
 | --- |
@@ -1006,7 +1009,7 @@ The council salary and any meeting fees allocated to councillors who have been a
 
 | **Office** | **Annual salary ($)** | **Effective from** |
 | --- | --- | --- |
-| Mayor | 78,234 | 25 October 2007 |
+| Mayor | 77,777 | 13 March 2008 |
 | Deputy Mayor | 34,909 | 31 October 2007 |
 | Committee Chair (2) | 31,169 | 31 October 2007 |
 | Councillor | 24,935 | 25 October 2007 |
@@ -1390,7 +1393,7 @@ The council salary and any meeting fees allocated to councillors who have been a
 
 | **Office** | **Annual salary ($)** | **Effective from** |
 | --- | --- | --- |
-| Mayor | 79,930 | 18 October 2007 |
+| Mayor | 79,930 | 13 October 2007 |
 | Deputy Mayor | 31,954 | 23 October 2007 |
 | Committee Chair (5) | 26,000 | 23 October 2007 |
 | Councillor | 21,000 | 18 October 2007 |
@@ -1418,7 +1421,7 @@ The council salary and any meeting fees allocated to councillors who have been a
 
 | **Office** | **Annual salary ($)** | **Effective from** |
 | --- | --- | --- |
-| Chair | 5,500 | 6 November 2007 |
+| Chair | 6,250 | 6 November 2007 |
 | Member | 2,550 | 18 October 2007 |
 | Member (elected unopposed) (4) | 2,550 | 13 October 2007 |
 
@@ -1513,7 +1516,7 @@ The council salary and any meeting fees allocated to councillors who have been a
 
 | **Office** | **Annual salary ($)** | **Effective from** |
 | --- | --- | --- |
-| Mayor | 132,995 | 21 October 2007 |
+| Mayor | 133,422 | 5 February 2008 |
 | Deputy Mayor | 77,434 | 31 October 2007 |
 | Chair, Major Committee (5) | 68,000 | 31 October 2007 |
 | Chair, Minor Committee (1) | 65,000 | 31 October 2007 |
@@ -1607,12 +1610,10 @@ The council salary and any meeting fees allocated to councillors who have been a
 
 | **Office** | **Annual salary ($)** | **Effective from** |
 | --- | --- | --- |
-| Mayor | 76,046 | 18 October 2007 |
 | Mayor | 75,900 | 30 October 2007 |
-| Deputy Mayor | 38,701 | 29 October 2007 |
-| Committee Chair (7) | 30,000 | 29 October 2007 |
-| Deputy Committee Chair (3) | 23,400 | 29 October 2007 |
-| Councillor | 18,000 | 18 October 2007 |
+| Deputy Mayor/Chair, Finance and Infrastructure Committee | 45,000 | 26 February 2008 |
+| Chair, Community Development Committee | 36,000 | 26 February 2008 |
+| Councillor | 27,300 | 26 February 2008 |
 
 |  |
 | --- |
@@ -1639,8 +1640,8 @@ The council salary and any meeting fees allocated to councillors who have been a
 | Mayor | 77,258 | 21 October 2007 |
 | Deputy Mayor | 36,293 | 15 November 2007 |
 | Committee Chair (6) | 28,209 | 22 November 2007 |
-| Councillor | 27,389 | 21 October 2007 |
-| Councillor (elected unopposed) (1) | 27,389 | 13 October 2007 |
+| Councillor | $22,389 | 21 October 2007 |
+| Councillor (elected unopposed) (1) | $22,389 | 13 October 2007 |
 
 |  |
 | --- |
@@ -1685,6 +1686,19 @@ The council salary and any meeting fees allocated to councillors who have been a
 | **Mayoral car** |
 | N/A |
 
+<details><summary>Amendment history</summary>
+
+- Schedule **Christchurch City Council**: amended, on 4 July 2008, by [clause 4(1)](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403207) of the Local Government Elected Members Determination 2008 Amendment Determination 2008 (SR 2008/180).
+- Schedule **Manukau City Council**: amended (with effect from 21 October 2007), on 4 July 2008, by [clause 4(2)](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403207) of the Local Government Elected Members Determination 2008 Amendment Determination 2008 (SR 2008/180).
+- Schedule **Porirua City Council**: amended, on 4 July 2008, by [clause 4(3)](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403207) of the Local Government Elected Members Determination 2008 Amendment Determination 2008 (SR 2008/180).
+- Schedule **Waikato District Council**: amended, on 4 July 2008, by [clause 4(4)](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403207) of the Local Government Elected Members Determination 2008 Amendment Determination 2008 (SR 2008/180).
+- Schedule **Ngaruawahia Community Board**: amended, on 4 July 2008, by [clause 4(5)](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403207) of the Local Government Elected Members Determination 2008 Amendment Determination 2008 (SR 2008/180).
+- Schedule **Waitakere City Council**: amended, on 4 July 2008, by [clause 4(6)](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403207) of the Local Government Elected Members Determination 2008 Amendment Determination 2008 (SR 2008/180).
+- Schedule **Wanganui District Council**: substituted, on 4 July 2008, by [clause 4(7)](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403207) of the Local Government Elected Members Determination 2008 Amendment Determination 2008 (SR 2008/180).
+- Schedule **Western Bay of Plenty District Council**: amended, on 4 July 2008, by [clause 4(8)](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403207) of the Local Government Elected Members Determination 2008 Amendment Determination 2008 (SR 2008/180).
+
+</details>
+
 Dated at Wellington this 19th day of February 2008.
 
 David Oughton,<br>Chairman.
@@ -1718,7 +1732,7 @@ Date of notification in *Gazette*: 21 February 2008.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members Determination 2008. The reprint incorporates all the amendments to the Local Government Elected Members Determination 2008 as at 1 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members Determination 2008. The reprint incorporates all the amendments to the Local Government Elected Members Determination 2008 as at 4 July 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1758,3 +1772,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members Determination 2008 Amendment Determination 2008](180-local-government-elected-members-determination-2008-amendment-determination-2008.md#DLM1403200) (SR 2008/180)
