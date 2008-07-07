@@ -1,0 +1,1167 @@
+---
+title: "Education (Early Childhood Services) Regulations 2008"
+work: "secondary-legislation/pco-drafted/2008/204"
+number: "SR 2008/204"
+made: "2008-07-07"
+gazetted: "2008-07-10"
+---
+
+<a id="DLM1412500"></a>
+
+# Education (Early Childhood Services) Regulations 2008
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2008-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 7th day of July 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 317](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM1412504"></a>
+
+#### 1 Title
+
+These regulations are the Education (Early Childhood Services) Regulations 2008.
+
+<a id="DLM1412505"></a>
+
+#### 2 Commencement
+
+(1) [Regulation 41](#DLM1412606) comes into force on the day after the date on which the making of these regulations is notified in the *Gazette*.
+
+(2) The rest of these regulations come into force on 1 December 2008.
+
+<a id="DLM1412506"></a>
+
+#### 3 Interpretation
+
+In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**all-day licence** means a licence to operate a service that allows a child attending the service to attend for more than 4 hours (in total) on each day the service operates
+
+**centre** means an early childhood education and care centre within the meaning of [section 310](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**children**, in relation to an early childhood service, means the children attending or participating in the service; and **child** has a corresponding meaning
+
+**contact person** means a person, nominated by a service provider to represent its management, who—
+
+- (a) is able to respond to the Secretary as soon as practicable on any issue relating to licensing; and
+- (b) has authority to act on behalf of the service provider when dealing with the Secretary; and
+- (c) resides locally
+
+**early childhood service** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**educator**, in relation to a licensed home-based education and care service, means the person who—
+
+- (a) provides education and care and comfort directly to children in his or her care; and
+- (b) attends to the health and safety of those children
+
+**existing service** means an early childhood service in respect of which a licence is deemed to have been issued under [section 319K(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**licence** means a licence granted under these regulations
+
+**licensed early childhood service** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**licensed home-based education and care service** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**licensed hospital-based education and care service** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**licensed service provider** means the holder of a licence; and, in relation to a licensed early childhood service, means the holder of a licence in relation to that service
+
+**limited attendance centre** means a centre licensed to operate subject to limited attendance conditions
+
+**limited attendance conditions**, in relation to a centre, means the following:
+
+- (a) a condition that no child attend that centre for more than 2 hours on each day the centre is open and for more than 6 hours during any week:
+- (b) a condition that the centre operate only between the hours of 6 am and 7 pm:
+- (c) a condition that a parent or caregiver of a child attending that centre—
+  - (i) be in close proximity to the child during the period of attendance; and
+  - (ii) be able to be contacted during the period of attendance and to resume responsibility for the child at short notice
+
+**limited attendance conditions licence** means a licence to operate a centre subject to limited attendance conditions
+
+**mixed licence** means a licence to operate a service—
+
+- (a) that allows a child attending the service to attend—
+  - (i) for more than 4 hours (in total) on those days the service operates in accordance with the requirements of an all-day licence; and
+  - (ii) for 4 hours or less (in total) on those days the service operates in accordance with the requirements of a sessional licence; and
+- (b) requires the service to comply with the requirements of—
+  - (i) an all-day licence, on days when a child may attend for more than 4 hours (in total); and
+  - (ii) a sessional licence, on days when a child may attend for 4 hours or less (in total)
+
+**new service** means an early childhood service that is not an existing service
+
+**person responsible** means,—
+
+- (a) in relation to a licensed centre (other than a limited attendance centre), 1 or more persons nominated for the purpose by the service provider; being persons who are directly involved in, and primarily responsible for, the day-to-day education and care, comfort, and health and safety of the children; and
+- (b) in relation to a licensed hospital-based education and care service, the person who—
+  - (i) has primary responsibility for—
+    - (A) the education of children participating in the service; and
+    - (B) ensuring supervision of children in the activity room used as part of the service; and
+  - (ii) supports the health and safety and care of the children; and
+- (c) in relation to a licensed home-based education and care service, the co-ordinator who has primary responsibility for—
+  - (i) overseeing the education and care, comfort, and health and safety of the children; and
+  - (ii) without limiting subparagraph (i), providing professional leadership and support to educators within the service
+
+**recognised qualification** means,—
+
+- (a) in relation to a licensed service that is teacher led, an early childhood teaching qualification recognised by the New Zealand Teachers Council for registration purposes:
+- (b) in relation to any other licensed service or any other licensed service of a kind specified by the Secretary, a qualification held by an adult providing education and care as part of that service which is recognised by the Secretary as a qualification for this purpose by notice in the *Gazette*
+
+**Secretary** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**service provider** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**sessional licence** means a licence to operate a service that limits the hours during which every child attending the service can attend to no more than 4 hours (in total) on each day the service operates
+
+**supervisor**, in relation to a limited attendance centre, means the person in charge of the day to day supervision of the children at the centre.
+
+<a id="DLM1412556"></a>
+
+#### 4 Application of these regulations to existing early childhood services
+
+These regulations do not apply in respect of any early childhood service deemed to be licensed under [section 319K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act while it is deemed to be licensed under either of those provisions, except—
+
+- (a) in respect of an application for a licence to operate such a service that is required to be made under these regulations; and
+- (b) otherwise to the extent provided in the Act.
+
+<a id="DLM1412557"></a>
+
+## Part 1 Licensing
+
+<a id="DLM1412558"></a>
+
+#### 5 Applications for licences
+
+Every application for a licence must be made, on a form provided by the Secretary for the purpose,—
+
+- (a) by the service provider, where the service provider is 1 individual person; and
+- (b) by 1 individual person on behalf of the service provider, where the service provider is a body corporate or body of persons.
+
+<a id="DLM1412559"></a>
+
+#### 6 What details must be included in applications
+
+(1) Every application for a licence must indicate whether a licence is sought—
+
+- (a) to operate an early childhood education and care centre (**centre**); or
+- (b) to provide a home-based education and care service; or
+- (c) to provide a hospital-based education and care service.
+
+(2) Every application for a licence must nominate a contact person.
+
+(3) Every application for a licence must be accompanied by evidence satisfactory to the Secretary that—
+
+- (a) the service is likely to comply with the relevant provisions of [Part 2](#DLM1412603); and
+- (b) the individual who is the applicant and every other person described in [regulation 5(b)](#DLM1412558) (ie, every other person who comes within the definition of service provider) is a fit and proper person to be involved in the management of the service.
+
+<a id="DLM1412561"></a>
+
+#### 7 Applicant must make statutory declaration
+
+Every application must be accompanied by a declaration made by the applicant setting out, in the manner provided in the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in relation to the applicant and every other person described in [regulation 5(b)](#DLM1412558),—
+
+- (a) any previous conviction for any offence involving harm to children, violence, or fraud:
+- (b) any history of health problems that may affect the service provider’s ability to comply with—
+  - (i) any conditions of a licence that is issued; or
+  - (ii) any obligations under these regulations:
+- (c) any sum of money (other than a student loan within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992) owed, or previously owed, to the Crown by—
+  - (i) each of those persons, in connection with the provision or receipt of educational services; or
+  - (ii) any body corporate in which any of those persons were involved in the management, in connection with the provision or receipt of educational services:
+- (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
+- (e) any prohibition issued under any enactment on acting as a company director:
+- (f) any previous involvement in the provision of education and care services in respect of which—
+  - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act has been refused; or
+  - (ii) a licence issued under any of those regulations has been suspended or cancelled:
+- (g) any other matter the Secretary considers relevant and in respect of which the Secretary requires a declaration.
+
+<a id="DLM1412562"></a>
+
+#### 8 Fit and proper persons
+
+For the purpose of determining whether the individual who is the applicant and every other person described in [regulation 5(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service provider, the Secretary may have regard, in relation to all those persons, to all or any of the following matters:
+
+- (a) any previous conviction for any offence involving harm to children, violence, or fraud:
+- (b) any history of health problems that may affect the service provider’s ability to comply with—
+  - (i) any conditions of a licence that is issued; or
+  - (ii) any obligations under these regulations:
+- (c) any sum of money (other than a student loan within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992) owed, or previously owed, to the Crown by—
+  - (i) each of those persons, in connection with the provision or receipt of educational services; or
+  - (ii) any body corporate in which any of those persons were involved in the management, in connection with the provision or receipt of educational services:
+- (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
+- (e) any prohibition issued under any enactment on acting as a company director:
+- (f) any previous involvement in the provision of education and care services in respect of which—
+  - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act has been refused; or
+  - (ii) a licence issued under any of these regulations has been suspended or cancelled:
+- (g) any other matter that the Secretary considers relevant.
+
+### Additional requirements where application relates to certain kinds of licence
+
+<a id="DLM1412564"></a>
+
+#### 9 Additional requirements where application relates to centre
+
+(1) Every application for a licence to operate a centre must also be accompanied by—
+
+- (a) a floor plan of the buildings concerned and a site plan of the premises concerned, showing dimensions and clearly indicating the uses to which each part of the buildings and the entire premises (whether indoor or outdoor) will be put; and
+- (b) evidence satisfactory to the Secretary that the centre complies with the premises and facilities standard set out in [regulation 45](#DLM1412618) or [51](#DLM1412625) (whichever is applicable) and is suitable for use as a centre; and
+- (c) a copy of an operative evacuation scheme for public safety that meets the requirements of [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) of the Fire Safety and Evacuation of Buildings Regulations 2006; and
+- (d) evidence that the premises comply with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) in respect of their use as a centre; and
+- (e) if the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) applies, evidence that the premises comply with that Act in respect of their use as a centre and, if applicable, a copy of—
+  - (i) a compliance schedule required under [section 100](../../../act/public/2004/72-building-act-2004.md#DLM306860) of the Building Act 2004; and
+  - (ii) a current building warrant of fitness issued under [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act (if required); and
+- (f) an indication of whether the centre is intended to operate subject to limited attendance conditions.
+
+(2) Every application for a licence in relation to a new centre must be accompanied by a report from the Director-General of Health or a person nominated by the Director-General of Health for that purpose, assessing whether—
+
+- (a) relevant aspects of the premises and facilities standard set out in [regulation 45](#DLM1412618) or [51](#DLM1412625) (whichever is applicable) and relevant aspects of the health and safety practices standard set out in [regulation 46](#DLM1412619) or [52](#DLM1412626) (whichever is applicable) are, or are likely to be, complied with; and
+- (b) the premises and facilities to be used by the centre are suitable for use as a centre.
+
+<a id="DLM1412565"></a>
+
+#### 10 Additional requirements where application relates to home-based service
+
+Every application for a licence to operate a home-based education and care service must be accompanied by the full address of each of the premises to be used for the provision of the service.
+
+### Probationary licences
+
+<a id="DLM1412567"></a>
+
+#### 11 Grant of probationary licence
+
+(1) Subject to [regulations 12](#DLM1412568) and [15](#DLM1412573), the Secretary must grant a probationary licence for any early childhood service that is not a licensed early childhood service if, and only if, satisfied on reasonable grounds that—
+
+- (a) the service complies with the qualifications, ratios, and service-size standard set out in [regulation 44](#DLM1412611) or the ratios, supervision, and service-size standard set out in [regulation 50](#DLM1412624) (whichever is applicable) and the premises and facilities standard set out in [regulation 45](#DLM1412618) or [51](#DLM1412625) (whichever is applicable), and if the service is a centre, that the premises and facilities to be used are suitable for use as a centre; and
+- (b) having regard to the information provided by the applicant, the service is likely to comply with the curriculum standard set out in [regulation 43](#DLM1412610) or [49](#DLM1412623) (whichever is applicable), the health and safety practices standard set out in [regulation 46](#DLM1412619) or [52](#DLM1412626) (whichever is applicable), and the governance, management, and administration standard set out in [regulation 47](#DLM1412620) or the management and administration standard set out in [regulation 53](#DLM1412627) (whichever is applicable); and
+- (c) the applicant and every other person described in [regulation 5(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service provider; and
+- (d) if [regulation 9](#DLM1412564) or [10](#DLM1412565) applies, the application complies with it.
+
+(2) If satisfied that the information contained in the application is complete, the Secretary must take all reasonably practicable steps to ensure that the decision to grant or refuse to grant a probationary licence in respect of the early childhood service is made within 30 working days.
+
+(3) Unless earlier cancelled or suspended, every probationary licence remains in force for a period specified in the licence (not exceeding 12 months from the date of issue), and then expires.
+
+(4) At any time before the probationary licence expires, the Secretary may, on the application of the licensed service provider, grant a full licence.
+
+<a id="DLM1412568"></a>
+
+#### 12 Probationary licence not to follow transitional licence or full licence
+
+The Secretary must not grant a probationary licence to an early childhood service if—
+
+- (a) a transitional licence or full licence for that service is still in force; or
+- (b) the licence most recently in force in respect of that service was a transitional licence or full licence.
+
+### Full licence
+
+<a id="DLM1412570"></a>
+
+#### 13 Grant of full licence
+
+Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence for an early childhood service if, and only if, satisfied on reasonable grounds that—
+
+- (a) the service provider complies with the curriculum standard set out in [regulation 43](#DLM1412610) or [49](#DLM1412623) (whichever is applicable), the qualifications, ratios, and service-size standard set out in [regulation 44](#DLM1412611) or the ratios, supervision, and service-size standard set out in [regulation 50](#DLM1412624) (whichever is applicable), the health and safety practices standard set out in [regulation 46](#DLM1412619) or [52](#DLM1412626) (whichever is applicable), and the governance, management, and administration standard set out in [regulation 47](#DLM1412620) or the management and administration standard set out in [regulation 53](#DLM1412627) (whichever is applicable); and
+- (b) the premises and facilities provided by the service provider—
+  - (i) comply with the premises and facilities standard set out in [regulation 45](#DLM1412618) or [51](#DLM1412625) (whichever is applicable); and
+  - (ii) are suitable for use; and
+- (c) the applicant and every other person described in [regulation 5(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service.
+
+<a id="DLM1412571"></a>
+
+#### 14 Duration of full licence
+
+(1) Subject to [regulation 37(3)](#DLM1412600), every full licence remains in force until the date of expiry specified in the licence.
+
+(2) The date referred to in subclause (1) must not be later than the expiry of 6 years after—
+
+- (a) the date of issue of the full licence; or
+- (b) if the licence holder previously held a probationary or transitional licence, the date of issue of whichever of those licences was previously held.
+
+### Provisional licences
+
+<a id="DLM1412573"></a>
+
+#### 15 Secretary may reclassify licence as provisional licence
+
+(1) The Secretary may, by written notice to the service provider for a licensed service, reclassify a probationary licence or a full licence as a provisional licence, if satisfied that—
+
+- (a) the early childhood service for which the licence was issued does not comply with these regulations; or
+- (b) the early childhood service for which the licence was issued does not comply with all the conditions subject to which its licence was issued; or
+- (c) a complaint has been lodged against the service provider alleging non-compliance with these regulations, and the Secretary considers that the complaint warrants investigation; or
+- (d) within a reasonable time after getting a written direction from the Secretary under these regulations, the service provider for a licensed early childhood service has not complied with it.
+
+(2) If the Secretary reclassifies a licence under subclause (1),—
+
+- (a) the service provider must give the Secretary the licence immediately on receipt of the notice from the Secretary under subclause (1) (except where the reclassification is in respect of a suspended licence); and
+- (b) the Secretary must immediately forward to the service provider a provisional licence.
+
+(3) A written notice of reclassification may be given under subclause (1) at any time until the licence being reclassified has expired (including during any period while the licence remains in force after an application for renewing that licence has been made under [regulation 37](#DLM1412600)).
+
+(4) This regulation and [regulations 16](#DLM1412574) and [17](#DLM1412575) do not apply in respect of any transitional licence referred to in [section 319K(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+
+<a id="DLM1412574"></a>
+
+#### 16 Conditions of provisional licence
+
+(1) A provisional licence must—
+
+- (a) specify the conditions that must be complied with for the revocation of the provisional licence and the return of the probationary licence or full licence, as the case may be; and
+- (b) specify for each condition the date by which the condition must be complied with.
+
+(2) A date specified under subclause (1)(b) will usually be a date not more than 3 months after the day on which the notice under [regulation 15(1)](#DLM1412573) was given to the service provider.
+
+(3) The Secretary may, at any time until the last permitted date for extension, extend a date specified under subclause (1)(b) by specifying a later date.
+
+(4) A date specified under subclause (1)(b) or (3) may not be later than 12 months after the date on which the notice under [regulation 15(1)](#DLM1412573) was given to the service provider.
+
+(5) This regulation does not limit the powers of the Secretary to suspend a licence under [regulation 30(1)](#DLM1412592).
+
+<a id="DLM1412575"></a>
+
+#### 17 Duration of provisional licence
+
+(1) A provisional licence remains in force until the Secretary either—
+
+- (a) revokes the provisional licence and returns the centre’s full or probationary licence, or issues a full licence, under subclause (2); or
+- (b) cancels the centre’s provisional licence under subclause (4).
+
+(2) The Secretary must revoke a provisional licence and, subject to subclause (3), return a full or probationary licence, or instead issue a full licence, if—
+
+- (a) he or she is satisfied that every condition specified under [regulation 16(1)(a)](#DLM1412574) has either—
+  - (i) been complied with by the date specified for compliance; or
+  - (ii) no longer needs to be complied with; and
+- (b) the provisional licence has not been cancelled.
+
+(3) For the purposes of subclause (2), if a full or probationary licence expires before a provisional licence is revoked under that subclause, the Secretary must issue a new full licence, which is deemed to have taken effect on the day after the date of expiry of the previous licence.
+
+(4) The Secretary must cancel a provisional licence by written notice to the service provider if he or she is satisfied that—
+
+- (a) any condition specified under [regulation 16(1)(a)](#DLM1412574) has not been complied with by the date specified for compliance; and
+- (b) compliance with the condition is still required.
+
+### Temporary relocation licence
+
+<a id="DLM1412577"></a>
+
+#### 18 Grant of temporary relocation licence
+
+(1) The Secretary may grant a temporary relocation licence for any licensed early childhood service (other than a home-based education and care service) if, and only if,—
+
+- (a) the service provider needs to temporarily relocate the service to other premises (whether because of renovations to the premises usually occupied or otherwise); and
+- (b) the new premises either—
+  - (i) comply with the premises and facilities standard set out in [regulation 45](#DLM1412618) or [51](#DLM1412625) (whichever is applicable); or
+  - (ii) do not comply with that standard but are likely to comply with any condition imposed by the Secretary under subclause (2).
+
+(2) The Secretary may impose any condition he or she considers appropriate in respect of a temporary relocation licence (including conditions of varying duration in relation to different conditions).
+
+(3) Unless earlier cancelled or suspended, every temporary relocation licence remains in force for the period specified in the licence (being a date no later than 10 months from the date of issue of that licence).
+
+(4) While any temporary relocation licence remains in force, any other licence held by the service provider in respect of that service is not in force.
+
+### Transitional licence
+
+<a id="DLM1412579"></a>
+
+#### 19 Grant of transitional licence
+
+A transitional licence referred to in [section 319K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act must be in the form set out in these regulations and [regulations 21](#DLM1412582) to [36](#DLM1412599) apply accordingly.
+
+### General
+
+<a id="DLM1412581"></a>
+
+#### 20 Consents under Resource Management Act 1991
+
+The Secretary must not grant any licence for an early childhood education and care centre unless satisfied that the use of the premises in respect of their use as a centre complies with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
+
+<a id="DLM1412582"></a>
+
+#### 21 Kinds of licence
+
+Every licence must be—
+
+- (a) a licence to operate a centre; or
+- (b) a licence to provide a home-based education and care service; or
+- (c) a licence to provide a hospital-based education and care service.
+
+<a id="DLM1412583"></a>
+
+#### 22 Classes of licence, conditions, and other matters
+
+(1) Every licence must be—
+
+- (a) a probationary licence granted under [regulation 11](#DLM1412567); or
+- (b) a full licence granted under [regulation 13](#DLM1412570); or
+- (c) a full or probationary licence that has been reclassified as a provisional licence under [regulation 15](#DLM1412573); or
+- (d) a transitional licence referred to in [section 319K(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (e) a temporary relocation licence granted under [regulation 18](#DLM1412577).
+
+(2) Every licence for a centre or a hospital-based education and care service must be—
+
+- (a) an all-day licence; or
+- (b) a sessional licence; or
+- (c) a mixed licence; or
+- (d) a limited attendance conditions licence.
+
+(3) Every licence for a centre (other than a limited attendance centre) must authorise the provision of education and care that is—
+
+- (a) teacher led; or
+- (b) parent led; or
+- (c) both teacher led and parent led during any week but only 1 kind on any 1 day.
+
+(4) A licence for a home-based education and care service or a hospital-based education and care service may only authorise the provision of teacher led education and care.
+
+(5) Every licence may be subject to any special conditions imposed by the Secretary—
+
+- (a) that are designed to ensure that the service provider complies with any relevant requirements or conditions imposed by or under any other enactment:
+- (b) limiting the numbers of children, or of children of particular ages, that may attend or participate in the service during all or any specified times:
+- (c) imposing additional requirements about the supervision to be provided to children attending or participating in the service.
+
+<a id="DLM1412584"></a>
+
+#### 23 Limitation on mixed ages in centres and hospital-based services
+
+(1) This regulation applies in respect of—
+
+- (a) early childhood education and care centres (other than limited attendance centres); and
+- (b) hospital-based education and care services.
+
+(2) If children aged under 2 years and 2 years or over attend the same centre or participate in the same hospital-based education and care service, no more than 25 children may attend at the same time without the Secretary’s approval.
+
+(3) The Secretary may not approve, for any centre or hospital-based education and care service intending to have a mixture of children aged under 2 years and 2 years or over, a maximum roll over 25, unless satisfied that the service is or will be so organised that all children will be adequately cared for.
+
+(4) The Secretary may at any time, by notice in writing to the service provider, withdraw or amend an approval given under subclause (2) if satisfied that it is necessary to do so to ensure that all children will be adequately cared for.
+
+(5) A notice issued under subclause (4) comes into force on a date specified in the notice (being a date that is at least 21 days after the notice is given).
+
+<a id="DLM1412585"></a>
+
+#### 24 Issue of licences
+
+(1) Subject to subclause (2) and [regulations 26](#DLM1412587), [27](#DLM1412588), and [28](#DLM1412589), licences may be in any form the Secretary thinks fit.
+
+(2) Every licence must state—
+
+- (a) the full name of the service provider operating the early childhood service for which the licence is issued and the name of the service:
+- (b) the full name of the contact person:
+- (c) if it is a probationary licence, the fact that it is a probationary licence and its expiry date:
+- (d) if it is a provisional licence, the fact that it is a provisional licence, and the conditions that must be satisfied, and the dates by which they must be satisfied, before a full licence or probationary licence, as the case requires, may be returned:
+- (e) if it is a full licence, the fact that it is a full licence, and the date of its expiry:
+- (f) if it is a transitional licence, the fact that it is a transitional licence, the conditions of the licence, and the date of its expiry:
+- (g) if it is a temporary relocation licence, the fact that it is a temporary relocation licence, the conditions of the licence, and the date of its expiry:
+- (h) whether the licence has been granted for a centre, home-based education and care service, or hospital-based education and care service:
+- (i) the maximum numbers of children in respect of which the service is to operate:
+- (j) the date of issue of the licence:
+- (k) any special conditions of the licence.
+
+<a id="DLM1412586"></a>
+
+#### 25 Fees
+
+The Secretary may not issue any licence unless the service provider has paid the Secretary the prescribed fee (if any).
+
+<a id="DLM1412587"></a>
+
+#### 26 Additional requirements relating to licences for centre
+
+(1) Every licence for a centre must state—
+
+- (a) whether the licence authorises the provision of education and care that is teacher led or parent led or a mixture of both, or is a licence to operate subject to limited attendance conditions (limited attendance conditions licence):
+- (b) whether it is an all-day licence, sessional licence, or mixed licence, or limited attendance conditions licence:
+- (c) the premises for which the licence is granted:
+- (d) the maximum number of children who may attend the centre at any one time, which,—
+  - (i) in the case of a centre other than a centre licensed to operate subject to limited attendance conditions, may not exceed—
+    - (A) 50 children, if all the children who may attend the centre at any one time are 2 years or over:
+    - (B) 25 children, if all the children who may attend the centre at any one time are under 2 years:
+    - (C) 25 children, if children of mixed ages may attend the centre at any one time, unless a higher maximum number (not exceeding 50 children) is authorised by the Secretary under [regulation 23(2)](#DLM1412584); and
+  - (ii) in the case of a centre licensed to operate subject to limited attendance conditions, may not exceed 16 children:
+- (e) that—
+  - (i) no children under 2 years may attend the centre; or
+  - (ii) no children 2 years or over may attend the centre; or
+  - (iii) children of mixed ages may attend the centre:
+- (f) the hours and days the service is authorised to be provided.
+
+(2) Every licence for a centre relates only to the licensed service provider named in the licence and to the premises for which it has been issued.
+
+(3) Nothing in subclause (1)(d) and (e) limits or affects the power of the Secretary to attach to a licence (under [regulation 22(5)](#DLM1412583)) conditions relating to the maximum numbers of children or of children of particular ages who may attend a centre at any one time.
+
+(4) The service provider for a centre must ensure that at all times the numbers and ages of children comply with—
+
+- (a) the maximum numbers stated in the centre’s licence under subclause (1)(d) and (e); and
+- (b) any relevant special conditions attached to the licence under [regulation 22(5)](#DLM1412583).
+
+<a id="DLM1412588"></a>
+
+#### 27 Additional requirements relating to licences for hospital-based education and care service
+
+(1) Every licence for a hospital-based education and care service must state—
+
+- (a) the hospital for which the licence is granted:
+- (b) the hours and days of intended operation:
+- (c) whether it is an all-day, sessional, or mixed licence:
+- (d) the maximum number of children who may attend the service at any one time, which may not exceed—
+  - (i) 50 children, if all the children who may attend the service at any one time are 2 years or over:
+  - (ii) 25 children, if all the children who may attend the service at any one time are under 2 years:
+  - (iii) 25 children, if children of mixed ages may attend the service at any one time, unless a higher maximum number (not exceeding 50 children) is authorised by the Secretary under [regulation 23(2)](#DLM1412584):
+- (e) that—
+  - (i) no children under 2 years may attend the service; or
+  - (ii) no children 2 years or over may attend the service; or
+  - (iii) children of mixed ages may attend the service.
+
+(2) Every licence for a hospital-based education and care service relates only to the licensed service provider named in the licence and to the hospital for which it has been issued.
+
+(3) Nothing in subclause (1)(d) and (e) limits or affects the power of the Secretary to attach to a licence (under [regulation 22(5)](#DLM1412583)) conditions relating to the maximum numbers of children or of children of particular ages who may participate in the service at any one time.
+
+(4) The service provider for a licensed hospital-based education and care service must ensure that at all times the numbers and ages of children comply with—
+
+- (a) the maximum numbers stated in the services’s licence under subclause (1)(d) and (e); and
+- (b) any relevant special conditions attached to the licence under [regulation 22(5)](#DLM1412583).
+
+<a id="DLM1412589"></a>
+
+#### 28 Additional requirements for licensed home-based education and care service
+
+(1) A service provider who operates a licensed home-based education and care service must—
+
+- (a) maintain a list of the homes used in connection with the service and make it available on request to the Secretary; and
+- (b) ensure that the requirements of these regulations are being complied with in respect of each home used in connection with the service; and
+- (c) ensure that he, she, or it can cease to provide the service at any home in respect of which the requirements of these regulations are not being satisfied; and
+- (d) ensure that he, she, or it has access to all premises while children are participating in the service at those premises.
+
+(2) The person responsible for a licensed home-based education and care service must—
+
+- (a) contact each educator engaged in the service at least once per fortnight; and
+- (b) visit each educator engaged in the service at least once per month; and
+- (c) take all reasonable steps each month to observe each child participating in the service while that child is receiving education and care.
+
+(3) Subclause (2) does not apply in respect of a home-based education and care service during any period when the service is closed for a fortnight or longer.
+
+<a id="DLM1412590"></a>
+
+#### 29 Effect of licence
+
+(1) The holder of a licence issued under these regulations is the service provider (whether or not the application is made by the service provider in person or another person or persons on behalf of the service provider).
+
+(2) A licence to operate a centre or to provide hospital-based education and care is a licence that applies in respect of the premises or hospital identified in the licence.
+
+(3) A licence to provide home-based education and care—
+
+- (a) must authorise the provision of education and care at 1 or more premises; but
+- (b) need not identify any particular premises at which the education and care is to be provided.
+
+### Suspension of licences
+
+<a id="DLM1412592"></a>
+
+#### 30 Suspension of licences
+
+(1) The Secretary may, by written notice to the licensed service provider, suspend the service’s licence, if satisfied on reasonable grounds that—
+
+- (a) it is not in the interests of the children attending or participating in the service for the service to continue to operate; or
+- (b) the service provider has—
+  - (i) physically ill-treated a child; or
+  - (ii) in guiding or controlling a child, subjected the child to solitary confinement or deprived the child of food, drink, warmth, shelter, mobility, or protection or failed to ensure that the child is not ill-treated; or
+  - (iii) failed to prevent a person reasonably suspected of doing anything referred to in subparagraph (i) or (ii) from having contact with the children or, if necessary, to exclude that person from the service; or
+- (c) the service provider has failed to take all reasonable steps to ensure that children participating in the service do not come into contact with any member of staff or any other person involved in the provision of the service who is suffering from a disease or condition—
+  - (i) capable of being passed on to children; and
+  - (ii) likely to have a detrimental effect on children if passed on to them.
+
+(2) If satisfied that a licensed early childhood service is no longer under the control of its licensed service provider, the Secretary may, by written notice to the licensed service provider, suspend the service’s licence.
+
+(3) If satisfied that the service provider for a licensed early childhood service has not given the service’s licence to the Secretary after it has been reclassified as a provisional licence (as required by [regulation 15(2)(a)](#DLM1412573)), the Secretary may, by written notice to the service provider, suspend the service’s licence.
+
+<a id="DLM1412593"></a>
+
+#### 31 Effect and consequences of suspension
+
+(1) A suspension under [regulation 30(1)](#DLM1412592) takes effect on a day specified in the notice effecting it, and may be immediate.
+
+(2) A suspension under [regulation 30(2)](#DLM1412592) or (3) takes effect on a day (at least 21 days after the day on which the notice effecting it is given) specified in that notice.
+
+(3) A notice suspending a licence must specify the conditions under which the suspension will be revoked.
+
+(4) A person who has custody of a licence and becomes aware that it has been suspended under [regulation 30](#DLM1412592) must give it to the Secretary.
+
+(5) If the Secretary is satisfied that the conditions specified in the notice suspending a licence have been complied with, or no longer need to be complied with, and the licence has not been cancelled, the Secretary must either—
+
+- (a) revoke the suspension and (if the Secretary has custody of the licence) return the licence to the service provider; or
+- (b) revoke the suspension and reclassify the licence as a provisional licence under [regulation 15](#DLM1412573).
+
+### Cancellation
+
+<a id="DLM1412595"></a>
+
+#### 32 Cancellation of licences
+
+(1) Subject to subclause (2), the Secretary must, by notice in the *Gazette*, cancel the licence for an early childhood service if the Secretary is satisfied that—
+
+- (a) in the case of a centre, children have attended the centre while its licence is suspended; or
+- (b) a reasonable time has passed since the suspension of the service’s licence, and the conditions specified in the notice effecting the suspension have not been complied with; or
+- (c) the service provider operating the service has been convicted of an offence against these regulations or an offence involving harm to children, violence, or fraud; or
+- (d) the service—
+  - (i) has permanently ceased to operate; or
+  - (ii) has ceased to be an early childhood service; or
+  - (iii) if applicable, has ceased to operate in the premises specified in the licence and has not been issued with a temporary relocation licence.
+
+(2) The Secretary may not cancel a licence under subclause (1) unless—
+
+- (a) the Secretary has taken all reasonable steps to give the licensed service provider for the licensed early childhood service concerned notice of the Secretary’s intention to do so; and
+- (b) either—
+  - (i) the Secretary has not been able to do so; or
+  - (ii) the Secretary has taken into account all representations received from the service provider within a reasonable time of the service provider being given notice.
+
+(3) A person who has custody of a licence and becomes aware that it has been cancelled under this regulation must give it to the Secretary.
+
+(4) This regulation and [regulations 30](#DLM1412592) and [31](#DLM1412593) do not apply in respect of any transitional licence referred to in [section 319K(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+
+<a id="DLM1412596"></a>
+
+#### 33 Amendment of licences
+
+(1) The service provider for a licensed early childhood service must apply to the Secretary for an amendment to the licence if—
+
+- (a) the service provider wants to make any alterations to the service that would affect the conditions of the licence; or
+- (b) the service provider wants to make any changes to the operation of the service that would make any matter specified in the licence incorrect; or
+- (c) there is a change in the identity of the service provider operating the licensed early childhood service.
+
+(2) If subclause (1) applies, the Secretary must review the licence and, as seems appropriate, confirm it, suspend or cancel it, or amend any of the particulars specified in it.
+
+(3) The service provider who operates a licensed early childhood service must apply to the Secretary for an amendment to the licence if—
+
+- (a) the person named in the licence as the contact person ceases to represent the service provider in relation to the service; or
+- (b) the licensed service provider wants any new person to become the contact person.
+
+(4) If subclause (1)(c) applies, and the Secretary is satisfied that any proposed person is a fit and proper person (within the meaning of [regulation 8](#DLM1412562)) to hold a licence, the Secretary must review the licence and, as seems appropriate, confirm the licence, suspend or cancel it under these regulations, or amend any of the particulars specified in it.
+
+(5) A licence may not—
+
+- (a) be amended under this regulation to authorise the service provider to move to new premises; or
+- (b) in the case of a licence to operate a centre subject to limited attendance conditions, be amended to remove those limited attendance conditions; or
+- (c) in the case of a licence to operate a centre that is not subject to limited attendance conditions, be amended to impose limited attendance conditions; or
+- (d) in the case of a transitional licence, be cancelled under this regulation.
+
+<a id="DLM1412597"></a>
+
+#### 34 Changes to centre status requires new licence
+
+(1) If a holder of a licence to operate a centre subject to limited attendance conditions wishes to operate the centre without those conditions, the holder must apply for a new licence in the manner provided in [regulations 5](#DLM1412558) to [7](#DLM1412561) and (if applicable) [regulation 9](#DLM1412564).
+
+(2) If the holder of a licence to operate a centre that is not subject to limited attendance conditions wishes to operate that centre subject to limited attendance conditions, the holder must apply for a new licence in the manner provided in [regulations 5](#DLM1412558) to [7](#DLM1412561) and (if applicable) [regulations 9](#DLM1412564) and [10](#DLM1412565).
+
+<a id="DLM1412598"></a>
+
+#### 35 Continuing duty to advise of change of circumstances
+
+(1) A service provider who has applied for a licence or who is the holder of a licence currently in force must, as soon as practicable, advise the Secretary of any change of circumstances of the kind referred to in [regulation 7](#DLM1412561).
+
+(2) If subclause (1) applies, the Secretary must review the licence, and, as seems appropriate, confirm it, suspend it, or cancel it, or amend particulars specified in it.
+
+<a id="DLM1412599"></a>
+
+#### 36 Replacement licences
+
+If satisfied that a licence is lost, stolen, defaced, or destroyed, or that it contains an error, the Secretary may grant a replacement licence.
+
+<a id="DLM1412600"></a>
+
+#### 37 Renewal of full licences
+
+(1) A holder of a full licence may, at least 30 working days before the expiry of that licence or at any later date permitted by the Secretary, apply for the renewal of that licence.
+
+(2) An application under subclause (1) may be made in the manner provided in [regulations 5](#DLM1412558) to [7](#DLM1412561) and (if applicable) [regulation 9](#DLM1412564) and [10](#DLM1412565).
+
+(3) If an application for renewal of a full licence has been made but not determined before the date on which that licence would otherwise expire, that licence continues in force until the application is determined.
+
+(4) If a full licence is renewed, the renewal takes effect on the day after the date of expiry of the previous licence.
+
+<a id="DLM1412601"></a>
+
+#### 38 Offences
+
+Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who—
+
+- (a) knowingly makes any false statement in an application under these regulations:
+- (b) knowingly makes any false statement that any early childhood service that is not licensed is a licensed service.
+
+<a id="DLM1412602"></a>
+
+#### 39 Appeals
+
+(1) Any person affected by any decision or direction of the Secretary under these regulations may, within 14 days after getting notice of the decision or direction, or within any further time the court allows, appeal against the decision or direction to a District Court with civil jurisdiction.
+
+(2) For the purposes of hearing the appeal, the court has all the powers vested in it in its civil jurisdiction, and may make any order it thinks fit.
+
+(3) Unless the Secretary gives the court notice to the contrary, a decision or direction appealed against remains in full force until the court has reached its decision.
+
+<a id="DLM1412603"></a>
+
+## Part 2 Standards
+
+<a id="DLM1412604"></a>
+
+### Subpart 1 Preliminary
+
+<a id="DLM1412605"></a>
+
+#### 40 Outline and purpose of Part
+
+(1) [Subpart 2](#DLM1412608) requires each licensed service provider (other than a service provider of a limited attendance centre) to comply with each of the following minimum standards:
+
+- (a) the curriculum standard: general (*see* [regulation 43](#DLM1412610)):
+- (b) the qualifications, ratios, and service-size standard: general (*see* [regulation 44](#DLM1412611)):
+- (c) the premises and facilities standard: general (*see* [regulation 45](#DLM1412618)):
+- (d) the health and safety practices standard: general (*see* [regulation 46](#DLM1412619)):
+- (e) the governance, management, and administration standard: general (*see* [regulation 47](#DLM1412620)).
+
+(2) [Subpart 3](#DLM1412621) requires each licensed service provider of a limited attendance centre to comply with each of the following minimum standards:
+
+- (a) the curriculum standard: limited attendance centres (*see* [regulation 49](#DLM1412623)):
+- (b) the ratios, supervision, and service-size standard: limited attendance centres (*see* [regulation 50](#DLM1412624)):
+- (c) the premises and facilities standard: limited attendance centres (*see* [regulation 51](#DLM1412625)):
+- (d) the health and safety practices standard: limited attendance centres (*see* [regulation 52](#DLM1412626)):
+- (e) the management and administration standard: limited attendance centres (*see* [regulation 53](#DLM1412627)).
+
+(3) The purpose of the minimum standards is to ensure the education, care, health, comfort, and safety of children attending licensed early childhood services.
+
+<a id="DLM1412606"></a>
+
+#### 41 Minister may prescribe criteria
+
+(1) The Minister, after consultation with those organisations that appear to the Minister to be substantially affected by these regulations, may prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by [regulations 43](#DLM1412610) to [53](#DLM1412627), or any of those standards.
+
+(2) The Minister may, in the document prescribing the criteria, and in relation to the minimum standard imposed by [regulation 45](#DLM1412618) (premises and facilities standard), provide that during any specified period 1 or more of the prescribed criteria that relate to that standard do not apply to an existing service.
+
+(3) If the Minister prescribes criteria under subclause (1), the Secretary must publish a notice in the *Gazette*—
+
+- (a) stating that the criteria have been prescribed; and
+- (b) setting out the criteria in full or stating where a copy of the criteria may be obtained by members of the public.
+
+(4) By way of explanation and elaboration, the purpose of criteria prescribed by the Minister is to enable those criteria to be used by the Secretary to assess whether service providers have complied with the minimum standards prescribed under [regulations 43](#DLM1412610) to [53](#DLM1412627).
+
+(5) In this regulation **specified period** means a period specified by the Minister that does not expire after 30 November 2020.
+
+<a id="DLM1412608"></a>
+
+### Subpart 2 Standards for licensed services (other than limited attendance centres)
+
+<a id="DLM1412609"></a>
+
+#### 42 Application of subpart: general
+
+This subpart applies to each licensed service provider (other than a service provider of a limited attendance centre).
+
+<a id="DLM1412610"></a>
+
+#### 43 Curriculum standard: general
+
+(1) The curriculum standard: general is the standard that requires every licensed service provider to whom this regulation applies to—
+
+- (a) plan, implement, and evaluate a curriculum that is designed to enhance children’s learning and development through the provision of learning experiences and that is consistent with any curriculum framework prescribed by the Minister that applies to the service; and that—
+  - (i) responds to the learning interests, strengths, and capabilities of enrolled children; and
+  - (ii) provides a positive learning environment for those children; and
+  - (iii) reflects an understanding of learning and development that is consistent with current research, theory, and practices in early childhood education; and
+  - (iv) encourages children to be confident in their own culture and develop an understanding, and respect for, other cultures; and
+  - (v) acknowledges and reflects the unique place of Māori as tangata whenua; and
+  - (vi) respects and acknowledges the aspirations of parents, family, and whānau; and
+- (b) make all reasonable efforts to ensure that the service provider collaborates with the parents and, where appropriate, the family or whānau of the enrolled children in relation to the learning and development of, and decision making about, those children; and
+- (c) obtain information and guidance from agencies with expertise in early childhood learning and development, to the extent necessary, to—
+  - (i) support the learning and development of enrolled children; and
+  - (ii) work effectively with parents and, where appropriate, family or whānau.
+
+(2) Each licensed service provider to whom this regulation applies must comply with the curriculum standard: general.
+
+<a id="DLM1412611"></a>
+
+#### 44 Qualifications, ratios, and service-size standard: general
+
+(1) The qualifications, ratios, and service-size standard: general is the standard that requires every licensed service provider to whom this regulation applies—
+
+- (a) to comply with the applicable requirements of [Schedule 1](#DLM1412635) (which relates to qualification requirements for adults); and
+- (b) to comply with the applicable requirements of [Schedule 2](#DLM1412637) (which relates to adult-to-child ratios); and
+- (c) to comply with the applicable requirements of [Schedule 3](#DLM1412642) (which relate to service-sizes); and
+- (d) to ensure that, at all times while children attend the service, those children, and the adults providing education and care who supervise them, are supervised by a person responsible.
+
+(2) Each licensed service provider to whom this regulation applies must comply with the qualifications, ratios, and service-size standard: general.
+
+(3) For the purposes of applying the requirement of [Schedule 1](#DLM1412635), for 50% of the required staff at a teacher led early childhood service to hold a recognised qualification,—
+
+- (a) 1 member of the required staff of a teacher led early childhood service who is enrolled in a course of study that, if passed, will result in the award of a recognised qualification within 12 months may be counted as holding a recognised qualification:
+- (b) a person who holds a recognised qualification and is rostered to work at more than 1 early childhood service may be counted as a member of the required staff at no more than 2 early childhood services to which the qualification requirements apply:
+- (c) if the application of Schedule 1 results in a number of required staff who must hold a recognised qualification that is less than a whole number, the number must be rounded up to the next whole number.
+
+(4) In this regulation and in [Schedule 1](#DLM1412635),—
+
+**excluded service** means,—
+
+- (a) a kōhanga reo affiliated to Te Kōhanga Reo National Trust or a playcentre affiliated to the New Zealand Playcentre Federation (other than a kōhanga reo or playcentre that has been approved by the Secretary, after consultation with Te Kōhanga Reo National Trust or the relevant playcentre association, as a centre that is to comply with the qualification requirements for a teacher led centre); and
+- (b) a limited attendance centre; and
+- (c) a home-based education and care service
+
+**required staff** means,—
+
+- (a) in relation to a teacher led early childhood service (other than an early childhood service in respect of which a probationary licence is in force), the total number of adults required to satisfy the minimum adult-to-child ratios in [Schedule 2](#DLM1412637) that apply in respect of the maximum number of children who may attend or participate in the early childhood service at any one time (as specified in the licence for the centre):
+- (b) in relation to a teacher led early childhood service in respect of which a probationary licence is in force, the total number of adults necessary to satisfy the minimum adult-to-child ratios in Schedule 2 that apply in respect of the maximum number of children for the time being enrolled to attend or participate in the early childhood service at any one time
+
+**teacher led service** means any early childhood service that is not an excluded service.
+
+<a id="DLM1412618"></a>
+
+#### 45 Premises and facilities standard: general
+
+(1) The premises and facilities standard: general is the standard that requires every licensed service provider to whom this regulation applies—
+
+- (a) to use premises and facilities that, having regard to the number and age range of the children attending the premises, provide sufficient and suitable space for a range of activities, facilities for food preparation, eating, sleeping, storage, toileting, and washing, and sufficient and suitable heating, lighting, noise control, ventilation, and equipment to support—
+  - (i) appropriate curriculum implementation by the service provider; and
+  - (ii) safe and healthy practices by the service provider; and
+- (b) to comply with the requirements of [Schedule 4](#DLM1412645) (which relates to activity spaces).
+
+(2) Each licensed service provider to whom this regulation applies must comply with the premises and facilities standard: general.
+
+<a id="DLM1412619"></a>
+
+#### 46 Health and safety practices standard: general
+
+(1) The health and safety practices standard: general is the standard that requires every licensed service provider to whom this regulation applies to—
+
+- (a) take all reasonable steps to promote the good health and safety of children enrolled in the service; and
+- (b) take all reasonable precautions to prevent accidents and the spread of infection among children enrolled in the service; and
+- (c) take all reasonable steps to ensure that the premises, facilities, and other equipment on those premises are—
+  - (i) kept in good repair; and
+  - (ii) maintained regularly; and
+  - (iii) used safely and kept free from hazards; and
+- (d) take all reasonable steps to ensure that appropriate procedures are in place to deal with fires, earthquakes, and other emergencies.
+
+(2) Each licensed service provider to whom this regulation applies must comply with the health and safety practices standard: general.
+
+<a id="DLM1412620"></a>
+
+#### 47 Governance, management, and administration standard: general
+
+(1) The governance, management, and administration standard: general is the standard that requires every licensed service provider to whom this regulation applies to ensure that—
+
+- (a) the service is effectively governed and is managed in accordance with good management practices; and
+- (b) the service provider regularly collaborates with—
+  - (i) parents and family or whānau of children enrolled in the service; and
+  - (ii) the adults responsible for providing education and care as part of the service; and
+- (c) appropriate documentation and records are—
+  - (i) developed, maintained, and regularly reviewed; and
+  - (ii) made available where appropriate—
+    - (A) at any reasonable time on request by a parent of a child enrolled in the service; and
+    - (B) at any time on request by any person exercising powers or carrying out functions under [Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; and
+- (d) adequate information is made available to parents of enrolled children and, where appropriate, to the families or whānau of those children about the operation of the service; and
+- (e) all reasonable steps are taken to provide staff employed or engaged in the service with adequate professional support, professional development opportunities, and resources.
+
+(2) Each licensed service provider to whom this regulation applies must comply with the governance, management, and administration standard: general.
+
+<a id="DLM1412621"></a>
+
+### Subpart 3 Standards for limited attendance centres
+
+<a id="DLM1412622"></a>
+
+#### 48 Application of subpart: limited attendance centres
+
+This subpart applies to each licensed service provider of a limited attendance centre.
+
+<a id="DLM1412623"></a>
+
+#### 49 Curriculum standard: limited attendance centres
+
+(1) The curriculum standard: limited attendance centres is the standard that requires every licensed service provider of a limited attendance centre to—
+
+- (a) plan, implement, and evaluate a curriculum that is consistent with any curriculum framework prescribed by the Minister that applies to limited attendance centres; and
+- (b) provide positive guidance to children attending the centre to support their learning; and
+- (c) provide information to parents of children attending the centres about their children's learning experiences.
+
+(2) Each licensed service provider of a limited attendance centre must comply with the curriculum standard: limited attendance centres.
+
+<a id="DLM1412624"></a>
+
+#### 50 Ratios, supervision, and service-size standard: limited attendance centres
+
+(1) The ratios, supervision, and service-size standard: limited attendance centres is the standard that requires every licensed service provider of a limited attendance centre—
+
+- (a) to comply with the applicable requirements of [Schedule 2](#DLM1412637) (which relates to adult-to-child ratios); and
+- (b) to comply with the applicable requirements of [Schedule 3](#DLM1412642) (which relate to service-sizes); and
+- (c) to ensure that a supervisor is present at all times while children attend the centre.
+
+(2) Each licensed service provider of a limited attendance centre must comply with the ratios, supervision, and service-size standard: limited attendance centres.
+
+<a id="DLM1412625"></a>
+
+#### 51 Premises and facilities standard: limited attendance centres
+
+(1) The premises and facilities standard: limited attendance centres is the standard that requires every licensed service provider of a limited attendance centre—
+
+- (a) to use premises and facilities that, having regard to the number and age range of the children attending the premises, provide sufficient and suitable space for a range of activities, facilities for eating, sleeping, storage, toileting, washing, and (if food is provided by the centre) for food preparation, and sufficient and suitable heating, lighting, noise control, ventilation, and equipment to support—
+  - (i) appropriate curriculum implementation by the service provider; and
+  - (ii) safe and healthy practices by the service provider; and
+- (b) to comply with the requirements of [Schedule 4](#DLM1412645) (which relates to activity spaces).
+
+(2) Each licensed service provider of a limited attendance centre must comply with the premises and facilities standard: limited attendance centres.
+
+<a id="DLM1412626"></a>
+
+#### 52 Health and safety practices standard: limited attendance centres
+
+(1) The health and safety practices standard: limited attendance centres is the standard that requires every licensed service provider of a limited attendance centre to—
+
+- (a) take all reasonable steps to promote the good health and safety of children enrolled in the service; and
+- (b) take all reasonable precautions to prevent accidents and the spread of infection among children enrolled in the service; and
+- (c) take all reasonable steps to ensure that the premises, facilities, and other equipment on those premises are—
+  - (i) kept in good repair; and
+  - (ii) maintained regularly; and
+  - (iii) used safely and kept free from hazards; and
+- (d) take all reasonable steps to ensure that appropriate procedures are in place to deal with fires, earthquakes, and other emergencies.
+
+(2) Each licensed service provider of a limited attendance centre must comply with the health and safety practices standard: limited attendance centres.
+
+<a id="DLM1412627"></a>
+
+#### 53 Management and administration standard: limited attendance centres
+
+(1) The management and administration standard: limited attendance centres is the standard that requires every licensed service provider of a limited attendance centre to ensure that—
+
+- (a) appropriate documentation and records are—
+  - (i) developed, maintained, and regularly reviewed; and
+  - (ii) made available where appropriate—
+    - (A) at any reasonable time on request by a parent of a child enrolled in the service; and
+    - (B) at any time on request by any person exercising powers or carrying out functions under [Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; and
+- (b) adequate information is made available to parents of enrolled children.
+
+(2) Each licensed service provider of a limited attendance centre must comply with the management and administration standard: limited attendance centres.
+
+<a id="DLM1412628"></a>
+
+### Subpart 4 Miscellaneous
+
+<a id="DLM1412629"></a>
+
+#### 54 Miscellaneous variations to operation of minimum standards
+
+(1) A licensed hospital-based education and care service is,—
+
+- (a) in relation to any matter covered by requirements in the Health and Disability Services (Safety) Act 2001 (the **HDSS Act**) or standards made under or referred to in that Act that are also covered by the requirements of standards imposed by these regulations, deemed to comply with the standards imposed by these regulations if the service complies with—
+  - (i) the requirements of the HDSS Act; and
+  - (ii) any standards made under or referred to in that Act; but
+- (b) required to comply with standards imposed by these regulations to the extent that they deal with matters not covered in the HDSS Act and any standards made under or referred to in that Act.
+
+(2) The Secretary may direct a service provider to staff a service otherwise than in accordance with [regulation 44(1)(b)](#DLM1412611) and [Schedule 2](#DLM1412637), or [regulation 50(1)(a)](#DLM1412624) and [Schedule 2](#DLM1412637), whichever is applicable, by increasing the level or kind of staffing required beyond that required by Schedule 2 if the Secretary considers it necessary to do so, having regard to—
+
+- (a) the needs and ages of the children; and
+- (b) the design and construction of the premises where the service operates.
+
+(3) The Secretary may direct that the outdoor area requirements that apply to a centre under [regulation 45(1)(b)](#DLM1412618) and [Schedule 4](#DLM1412645) be relaxed in a manner and to an extent specified by the Secretary, or dispensed with, if no child attends the centre for more than 2 hours on any one day.
+
+(4) The service provider of a licensed home-based education and care service must ensure that—
+
+- (a) no more than 2 children aged under 2 years receive education and care, as part of the service, in the same home at the same time, unless they are siblings; and
+- (b) if more than 3 siblings aged under 2 years are receiving education and care, in the same home at the same time, there are 2 educators present.
+
+(5) If there is any inconsistency between this regulation and any of [regulations 41](#DLM1412606) to [53](#DLM1412627), this regulation prevails.
+
+<a id="DLM1412630"></a>
+
+#### 55 Secretary may request health reports
+
+In determining whether the premises and facilities standard set out in [regulation 45](#DLM1412618) or [51](#DLM1412625) (whichever is applicable) or the health and safety practices standard set out in [regulation 46](#DLM1412619) or [52](#DLM1412626) (whichever is applicable) has been or is likely to be complied with, the Secretary may direct the service provider of a licensed service to obtain a report from the Director-General of Health or a person nominated by the Director-General of Health for that purpose.
+
+<a id="DLM1412631"></a>
+
+#### 56 Ill-treatment of children
+
+(1) In order to ensure that the standards set out in this Part are complied with, the service provider of a licensed service and any educator who provides education and care for a licensed home-based education and care service must comply with subclause (2) if the service provider or educator has reasonable grounds to believe that a person employed or engaged in the service, or any other person,—
+
+- (a) has physically ill-treated or abused a child or committed a crime against children; or
+- (b) in guiding or controlling a child, has subjected the child to solitary confinement, immobilisation, or deprivation of food, drink, warmth, shelter, or protection.
+
+(2) The service provider and the educator must ensure that—
+
+- (a) the person is excluded from coming into contact with the children participating in the service or, as the case requires, the children being educated by the educator; and
+- (b) if satisfied that it is necessary to do so to ensure that no child is ill-treated, ensure that the person is excluded from the service and does not enter or remain in any premises where the service is provided while it is being provided, or as the case requires, is excluded from the home and does not enter it or remain in it while the educator is providing education and care.
+
+<a id="DLM1412632"></a>
+
+#### 57 Health and safety of children
+
+(1) In order to ensure that the standards set out in this Part are complied with, the service provider of a licensed service and any educator who provides education and care for a licensed home-based education and care service must comply with subclause (2), if the service provider or educator has reasonable grounds to believe that a person employed or engaged in the service, or any other person,—
+
+- (a) is in a state of physical or mental health that presents any risk of danger to children; or
+- (b) has an infectious or contagious disease or condition.
+
+(2) The service provider and the educator must ensure that—
+
+- (a) the person is excluded from coming into contact with the children participating in the service or, as the case requires, the children being educated by the educator; and
+- (b) if satisfied that it is necessary to do so to ensure that no child becomes ill, ensure that the person is excluded from the service and does not enter or remain in any premises where the service is provided while it is being provided or, as the case requires, is excluded from the home and does not enter it or remain in it while the educator is providing education and care.
+
+(3) This regulation does not apply in respect of a licensed hospital-based education and care service to which the Health and Disability Services (Safety) Act 2001 applies.
+
+<a id="DLM1412633"></a>
+
+#### 58 Collection of children from centres and home-based education and care services
+
+(1) The service provider of a centre must ensure that no child leaves the centre with any person, unless the person—
+
+- (a) has the role of providing day-to-day care for the child; or
+- (b) is authorised in writing to take the child by a person who has the role of providing day-to-day care for the child.
+
+(2) The service provider of a home-based education and care service must ensure that no child leaves the care of the educator with any person, unless the person—
+
+- (a) has the role of providing day-to-day care for the child; or
+- (b) is authorised in writing to take the child by a person who has the role of providing day-to-day care for the child.
+
+<a id="DLM1412634"></a>
+
+#### 59 Further obligations in relation to hospital-based education and care
+
+The service provider for a licensed hospital-based education and care service must ensure that all children receiving education and care as part of the service remain under the care of the hospital.
+
+<a id="DLM1412635"></a>
+
+## Schedule 1 Qualification requirements
+
+[r 44(1)(a)](#DLM1412611)
+
+|  |  |
+| --- | --- |
+| **Service** | **Requirement** |
+| All services (other than limited attendance centres) | Person responsible must hold recognised qualification |
+| All services recognised as a teacher led service (as defined in regulation 44(4)) | 50% of required staff (including person responsible) must hold recognised qualification |
+
+<a id="DLM1412637"></a>
+
+## Schedule 2 Adult-to-child ratios (minimum)
+
+[rr 44(1)(b)](#DLM1412611), [50(1)(a)](#DLM1412624)
+
+| **Early childhood education and care centres (except limited attendance conditions centres) hospital-based education and care services** | **Age of children attending** | **Number of children attending** | **Minimum staffing** |
+| --- | --- | --- | --- |
+| All-day centres | Under 2 years old | 1–5 | 1 |
+|  |  | 6–10 | 2 |
+|  |  | 11–15 | 3 |
+|  |  | 16–20 | 4 |
+|  |  | 21–25 | 5 |
+|  |  |  |  |
+|  | 2 years old and over | 1–6 | 1 |
+|  |  | 7–20 | 2 |
+|  |  | 21–30 | 3 |
+|  |  | 31–40 | 4 |
+|  |  | 41–50 | 5 |
+|  |  |  |  |
+| Sessional centres | Under 2 years old | 1–5 | 1 |
+|  |  | 6–10 | 2 |
+|  |  | 11–15 | 3 |
+|  |  | 16–20 | 4 |
+|  |  | 21–25 | 5 |
+|  |  |  |  |
+|  | 2 years old and older | 1–8 | 1 |
+|  |  | 9–30 | 2 |
+|  |  | 31–45 | 3 |
+|  |  | 46–50 | 4 |
+|  |  |  |  |
+| Centres (all-day or sessional) licensed for both age groups |  | up to 3 children of mixed ages | 1 |
+|  |  |  |  |
+|  |  | more than 3 children of mixed ages | sum of minimum staffing requirement for relevant number of children under 2 years old (*as set out above*) and minimum staffing requirement for relevant number of children of or over 2 years old (*as set out above*) |
+
+|  |  |
+| --- | --- |
+| **Limited attendance conditions centres: ratios for all ages** |  |
+| **Number of children** | **Number of adults required (minimum)** |
+| 1–4 | 1 |
+| 5–8 | 2 |
+| 9–12 | 3 |
+| 13–16 | 4 |
+
+| **Service type** | **Ages of children attending** | **Number of children attending** | **Number of adults required (minimum)** |
+| --- | --- | --- | --- |
+| Home-based education and care service | *Under 2* | 1–2 | 1 |
+|  |  |  |  |
+|  | *2 or over* | 1–4 | 1 |
+|  |  |  |  |
+|  | *Mixed* | 1–4 | 1 |
+
+|  |  |
+| --- | --- |
+| **Who counts as adult or child when applying ratios** |  |
+| 1 | For every service, a person must be 17 years or older and involved in duties other than food preparation and serving, administrative duties, and maintenance to count as an adult. |
+| 2 | However, in every service (except a home-based education and care service), a person does not count as an adult, while at lunch, or while having a break, or during non-contact times. |
+| 3 | For every service (except a home-based education and care service), a person present aged under 6 years counts as a child. |
+| 4 | For a home-based education and care service, a person present aged under 6 years counts as a child unless the person is enrolled at school and is the child of an educator providing education and care at the home. |
+| 5 | In the case of a centre, every child present (including the child of the service provider or person responsible or supervisor or staff member) of any age also counts as a child. |
+|  |  |
+| **Adult-to-child ratios are subject to exceptions** |  |
+| The adult-to-child ratios described in this schedule are subject to special rules about siblings set out in regulation 54(4). |  |
+
+<a id="DLM1412642"></a>
+
+## Schedule 3 Service-size (maximum)
+
+[rr 44(1)(c)](#DLM1412611), [50(1)(b)](#DLM1412624)
+
+|  |  |
+| --- | --- |
+| **Service** | **Number of children attending** |
+| Early childhood education and care centre (other than limited attendance centre) and hospital-based education and care service | No more than 50 children attending at any one time |
+|  | No more than 25 children under 2 years attending at any one time |
+|  | No more than 25 children attending at any one time if children are a mixture of those under 2 years and those 2 years and over, unless otherwise approved by the Secretary under regulation 23(3) |
+| Early childhood education and care centre (other than limited attendance centres) | No more than 16 children attending overnight |
+| Limited attendance centre | No more than 16 children attending at any one time |
+| Home-based education and care service | No more than 60 children attending at any one time |
+
+|  |  |
+| --- | --- |
+| **Who counts as child when applying schedule** |  |
+| 1 | For every service (except a home-based education and care service), a person present aged under 6 years counts as a child. |
+| 2 | For a home-based education and care service, a person present aged under 6 years counts as a child unless the person is enrolled at school and is the child of an educator providing education and care at the home. |
+| 3 | In the case of a centre, every child present (including the child of the service provider or person responsible or supervisor or staff member) of any age also counts as a child. |
+|  |  |
+| **Schedule to be read in conjunction with other requirements** |  |
+| The service-size rules in this schedule must be read in conjunction with the more detailed rules set out in— |  |
+| • | regulation 23 (which deals with children of mixed ages in the same centre or hospital-based education and care service); and |
+| • | regulations 26(1)(d) and (e) and 27(1)(d) and (e) (which deal with licensing requirements for centres and hospital-based education and care services in relation to children under 2 years and children 2 years and over). |
+
+<a id="DLM1412645"></a>
+
+## Schedule 4 Activity spaces (minimum)
+
+[rr 45(1)(b)](#DLM1412618), [51(1)(b)](#DLM1412625)
+
+|  |  |
+| --- | --- |
+| **Service** | **Activity space required** |
+| Early childhood education and care centre (other than a limited attendance centre) | Indoor—2.5 sq m per child<br>Outdoor—5 sq m per child or a minimum number of sq m per child determined under regulation 54(3) |
+| Limited attendance centre | Indoor—2.5 sq m per child<br>Outdoor—outdoor space is not required |
+| Home-based education and care service | Indoor—10 sq m in one area<br>Outdoor—must have some outdoor space |
+| Hospital-based education and care service | Indoor space requirement for activity rooms—1 space of at least 20 sq m of usable space that is readily accessible by the children participating in the service that is large enough for 40% of the maximum number of children stated on the service's licence and that gives each child at least 2.5 sq m of space<br>Outdoor—outdoor space is not required |
+
+|  |
+| --- |
+| **What is indoor activity space** |
+| Indoor space for all services is calculated by excluding the space occupied by all fittings, fixed equipment, and stored goods and excludes passage ways, toilet facilities, staff rooms, specific sleeping areas for children under 2 years of age, and other areas not available for play. |
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+<a id="DLM1412649"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, most of which come into force on 1 December 2008,—
+
+- provide a licensing regime for early childhood services applying for licenses under new [Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- set out the standards that must be complied with by those services, and provide for related matters.
+
+Issued under the authority of the Acts and Regulations Publication Act 1989.
+
+Date of notification in *Gazette*: 10 July 2008.
+
+These regulations are administered by the Ministry of Education.
