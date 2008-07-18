@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2008
+**Version as at:** 18 July 2008
 
 **Assent:** 24 October 1947
 
@@ -3993,8 +3993,19 @@ Section [28](#DLM243270)
 
 | **Section** | **Offence** |
 | --- | --- |
-| Section 6 | Dealing with controlled drugs (but only where the charge relates to a class B controlled drug) |
-| Section 12C | Commission of offences outside New Zealand (other than offences against subsection (1)(a)) |
+| Section 6 | Dealing with controlled drugs (where the charge relates to a class A or class B controlled drug) |
+| Section 10(1) | Aiding offences against corresponding law of another country |
+| Section 12C | Commission of offences outside New Zealand |
+
+The text in section 6 originally read “but only where the charge relates to a class B controlled drug”, and did not contain a comma as in the amendment. I have made the change anyway, as it only sought to omit punctuation which wasn't in fact there. (SH)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A Part 1 Part B section 6: amended, on 18 July 2008, by [regulation 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) of the District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211).
+- Schedule 1A Part 1 Part B section 10(1): inserted, on 18 July 2008, by [regulation 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) of the District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211).
+- Schedule 1A Part 1 Part B section 12C: amended, on 18 July 2008, by [regulation 3(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) of the District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211).
+
+</details>
 
 <a id="DLM1404533"></a>
 
@@ -4143,11 +4154,13 @@ Section [28](#DLM243270)
 
 ##### *Part J—Crimes against Misuse of Drugs Act 1975*
 
-| **Section** | **Offence** |
-| --- | --- |
-| Section 6(2)(a) | Dealing with controlled drugs (Class A) |
-| Section 6(2A)(a) | Conspiring to deal with controlled drugs (Class A) |
-| Section 10(1) | Aiding offences against law of another country |
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A Part 2 Part J: repealed, on 18 July 2008, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) of the District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211).
+
+</details>
 
 <a id="DLM1404558"></a>
 
@@ -4242,17 +4255,53 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (3) This section does not affect the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in respect of any transitional matter related to the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) not provided for in this section.
 
+**District Courts (Categorisation of Offences) Regulations 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 14th day of July 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 123](#DLM244478) of the District Courts Act 1947, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the District Courts (Categorisation of Offences) Regulations 2008.
+
+#### 2 Commencement
+
+These regulations come into force on 18 July 2008.
+
+<a id="DLM1444107"></a>
+
+#### 4 Transitional provision
+
+(1) This regulation applies if a person charged with an offence under section [6(2)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222), 6(2A)(a), [10(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436266), or [12C(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) of the Misuse of Drugs Act 1975 was, before the commencement of these regulations, committed to the High Court for trial and is awaiting the commencement of that trial.
+
+(2) [Section 168AA(2)](../1957/87-summary-proceedings-act-1957.md#DLM313538) (or, when it is in force, section 184Q) of the Summary Proceedings Act 1957 applies in respect of a defendant in the circumstances referred to in subclause (1) as if at all material times the offence for which the defendant was committed for trial was an offence to which that section applied.
+
+Martin Bell,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 17 July 2008.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 18 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) (SR 2008/211)
 
 [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) (2008 No 39)
 
