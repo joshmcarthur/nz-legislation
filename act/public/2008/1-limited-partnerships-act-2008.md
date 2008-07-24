@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2008
+**Version as at:** 24 July 2008
 
 **Assent:** 13 March 2008
 
@@ -1589,7 +1589,7 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 
 #### 114 Liquidation of overseas limited partnership
 
-(1) Subject to subsection (3), [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (except [sections 241(1) to (4)](../1993/105-companies-act-1993.md#DLM321678), [268](../1993/105-companies-act-1993.md#DLM321932), and [313(4)](../1993/105-companies-act-1993.md#DLM322809)) applies, with such modifications as may be necessary, in relation to the liquidation of the assets in New Zealand of an overseas limited partnership and as if references to—
+(1) Subject to subsection (3), [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (except [sections 241(1) to (4)](../1993/105-companies-act-1993.md#DLM321678), [268](../1993/105-companies-act-1993.md#DLM321932), and [313(4)](../1993/105-companies-act-1993.md#DLM322809)) applies, with such modifications as may be necessary, in relation to the liquidation of an overseas limited partnership and as if references to—
 
 - (a) a company registered under that Act were references to an overseas limited partnership:
 - (b) a director were references to a general partner:
@@ -1613,6 +1613,12 @@ A failure by an overseas limited partnership to comply with [section 104](#DLM11
 (5) On the commencement of [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-Border) Act 2006, the Governor-General may, by Order in Council, amend subsection (1) to omit the words “the assets in New Zealand of”.
 
 1993 No 105 [s 342(2)](../1993/105-companies-act-1993.md#DLM322879), [Schedule 9](../1993/105-companies-act-1993.md#DLM323594)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(1): amended, on 24 July 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/172-limited-partnerships-act-amendment-order-2008.md#DLM1390606) of the Limited Partnerships Act Amendment Order 2008 (SR 2008/172).
+
+</details>
 
 <a id="DLM1139285"></a>
 
@@ -1779,7 +1785,7 @@ The following is the list of activities that do not constitute taking part in th
 
 ### 1 General
 
-This is a reprint of the Limited Partnerships Act 2008. The reprint incorporates all the amendments to the Limited Partnerships Act 2008 as at 2 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Limited Partnerships Act 2008. The reprint incorporates all the amendments to the Limited Partnerships Act 2008 as at 24 July 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1819,5 +1825,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Limited Partnerships Act Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/172-limited-partnerships-act-amendment-order-2008.md#DLM1390600) (SR 2008/172)
 
 [Limited Partnerships Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md#DLM1218600) (SR 2008/92)
