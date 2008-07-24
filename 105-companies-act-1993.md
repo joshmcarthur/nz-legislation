@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2008
+**Version as at:** 24 July 2008
 
 **Assent:** 28 September 1993
 
@@ -11265,9 +11265,9 @@ A failure by an overseas company to comply with section [333](#DLM322865) or sec
 
 <a id="DLM322879"></a>
 
-#### 342 Liquidation of assets in New Zealand
+#### 342 Liquidation of overseas company
 
-(1) An application may be made to the Court for the liquidation of the assets in New Zealand of an overseas company in accordance with Part [16](#DLM321666) of this Act, subject to the modifications and exclusions set out in Schedule [9](#DLM323594) to this Act.
+(1) An application may be made to the Court for the liquidation of “”an overseas company in accordance with Part [16](#DLM321666) of this Act, subject to the modifications and exclusions set out in Schedule [9](#DLM323594) to this Act.
 
 (2) An application may be made under subsection [(1)](#DLM322879) of this section whether or not the overseas company—
 
@@ -11275,6 +11275,13 @@ A failure by an overseas company to comply with section [333](#DLM322865) or sec
 - (b) Has given public notice of an intention to cease to carry on business in New Zealand in accordance with section [341(1)(a)](#DLM322877) of this Act; or
 - (c) Has given notice to the Registrar of the date on which it will cease to carry on business in New Zealand in accordance with section [341(1)(b)](#DLM322877) of this Act; or
 - (d) Has been dissolved, or otherwise ceased to exist as a company, under or by virtue of the laws of any other country.
+
+<details><summary>Amendment history</summary>
+
+- Section 342 heading: amended on 24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Section 342(1): amended on 24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+
+</details>
 
 <a id="DLM322880"></a>
 
@@ -13473,33 +13480,53 @@ The continuing members of the committee, if not less than 2, may act even though
 
 <a id="DLM323594"></a>
 
-## Schedule 9 Liquidation of assets of overseas companies
+## Schedule 9 Liquidation of overseas companies
 
 Sections [341(2)](#DLM322877), [342(1)](#DLM322879)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 heading: amended on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+
+</details>
 
 <a id="DLM323595"></a>
 
 #### 1 Modified application of Part [16](#DLM321666) of this Act
 
-Part [16](#DLM321666) of this Act applies to the liquidation of the assets in New Zealand of an overseas company, with the following modifications and exclusions:
+Part [16](#DLM321666) of this Act applies to the liquidation of “”an overseas company, with the following modifications and exclusions:
 
-- (a) References to assets are to be taken as references to assets in New Zealand:
+- (a) *\[Repealed\]*
 - (b) References to a company are to be taken as references to an overseas company:
 - (c) References to removal from the New Zealand register are to be taken as references to ceasing to carry on business in New Zealand:
 - (d) The following provisions of that Part do not apply to such a liquidation:
   - (i) Section [248(1)(d)](#DLM321697), [(e)](#DLM321697), [(f)](#DLM321697), and [(g)](#DLM321697):
   - (ii) Section [268](#DLM321932):
-- (e) Section [248(1)(b)](#DLM321697) does not affect the tenure of directors of an overseas company, but the overseas company and its directors cease to have any powers, functions, or duties in relation to the company's assets in New Zealand, other than those required or permitted to be exercised by Part [16](#DLM321666) of this Act:
+- (e) *\[Repealed\]*
 - (f) Section [257](#DLM321914) applies to such a liquidation, but instead of making the statement required by subsection [(1)(a)(ii)(C)](#DLM321914) of that section, the liquidator must state that the company has ceased to carry on business in New Zealand and is ready to be removed from the overseas register.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 1: amended on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Schedule 9 clause 1(a): repealed on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Schedule 9 clause 1(e): repealed on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+
+</details>
 
 <a id="DLM323596"></a>
 
 #### 2 Rights of action not affected
 
-Nothing in this Act excludes the right of a creditor of an overseas company in relation to the assets of which a liquidator has been appointed—
+Nothing in this Act excludes the right of a creditor of an overseas company in relation to “”which a liquidator has been appointed—
 
 - (a) To bring proceedings outside New Zealand against the overseas company in relation to a debt not claimed in the liquidation or the balance of a debt remaining unpaid after the completion of a liquidation; or
 - (b) To bring an action in New Zealand in relation to the balance of a debt remaining unpaid after the completion of a liquidation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 2: amended on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+
+</details>
 
 **Companies Amendment Act 2006**
 
@@ -13561,7 +13588,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 24 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -13578,6 +13605,8 @@ Property Law Act 2007 (2007 No 91): [sections 364(1)](../2007/91-property-law-ac
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660)
+
+Insolvency (Cross-border) Act 2006 (2006 No 57): [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647)
 
 [Companies Amendment Act 2006](../2006/56-companies-amendment-act-2006.md#DLM387946) (2006 No 56)
 
