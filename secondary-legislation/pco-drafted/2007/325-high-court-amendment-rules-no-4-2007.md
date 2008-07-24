@@ -10,7 +10,13 @@ gazetted: "2007-10-25"
 
 # High Court Amendment Rules (No 4) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/325/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/325/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 July 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered by the Ministry of Justice.
 
@@ -37,6 +43,14 @@ These rules are the High Court Amendment Rules (No 4) 2007.
 (2) Rules [6](#DLM974347) and [7](#DLM974424), other than subpart 15 of Part 16 (as substituted by rule [6](#DLM974347)), come into force on the date that the Insolvency Act 2006 comes into force.
 
 (3) Subpart 15 of Part 16 (as substituted by rule [6](#DLM974347)) comes into force on the date that the Insolvency (Cross-border) Act 2006 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): Companies Amendment Act 2006 brought into force, on 1 November 2007, by the [Companies Amendment Act 2006 Commencement Order 2007](297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483) (SR 2007/297).
+- Section 2(2): Insolvency Act 2006 brought into force, on 3 December 2007, by the [Insolvency Act 2006 Commencement Order 2007](332-insolvency-act-2006-commencement-order-2007.md#DLM981315) (SR 2007/332).
+- Section 2(3): Insolvency (Cross-border) Act 2006 brought into force, on 24 July 2008, by the [Insolvency (Cross-border) Act Commencement Order 2008](../2008/171-insolvency-cross-border-act-commencement-order-2008.md#DLM1390500) (SR 2008/171).
+
+</details>
 
 <a id="DLM974340"></a>
 
@@ -755,3 +769,15 @@ A new rule 850A is introduced governing applications by the Assignee to cancel i
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 25 October 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the High Court Amendment Rules (No 4) 2007. It incorporates all the amendments to the High Court Amendment Rules (No 4) 2007 as at 24 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
