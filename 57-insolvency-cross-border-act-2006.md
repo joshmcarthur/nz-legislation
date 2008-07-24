@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency (Cross-border) Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/57-insolvency-cross-border-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/57/en/2008-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/57-insolvency-cross-border-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/57/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2008
+**Version as at:** 24 July 2008
 
 **Assent:** 7 November 2006
 
@@ -40,6 +40,12 @@ OIC — SR 2008/171 2008-07-24
 [High Court Amendment Rules (No 4) 2007](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974332)
 
 Rule 2(3) of the above is brought into force upon commencement of this Act. Certain sections of SR 2007/325 (High Court Amendment Rules No 4) are also brought into force upon commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Insolvency (Cross-border) Act 2006 brought into force, on 24 July 2008, by the Insolvency (Cross-border) Act Commencement Order 2008 (SR 2008/171).
+
+</details>
 
 <a id="DLM389632"></a>
 
@@ -485,7 +491,7 @@ Schedule 2: insert after [rule 458D(1)(a)(vii)](https://github.com/joshmcarthur/
 
 ### 1 General
 
-This is a reprint of the Insolvency (Cross-border) Act 2006. The reprint incorporates all the amendments to the Insolvency (Cross-border) Act 2006 as at 23 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency (Cross-border) Act 2006. The reprint incorporates all the amendments to the Insolvency (Cross-border) Act 2006 as at 24 July 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -525,3 +531,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Insolvency (Cross-border) Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/171-insolvency-cross-border-act-commencement-order-2008.md#DLM1390500) (SR 2008/171)
