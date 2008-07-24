@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 24 July 2008
 
 **Assent:** 4 August 1908
 
@@ -1248,7 +1248,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - (i) Rules 41 and 43 of the Insolvency Rules 1970:
 - (j) Any regulations relating to liquidations made under the Companies Act 1955 or under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 - (k) sections [118](../1999/126-personal-property-securities-act-1999.md#DLM47113), [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [170](../1999/126-personal-property-securities-act-1999.md#DLM47603), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
-- (l) *\[Not-in-force\]*
+- (l) “the Model Law on Cross-Border Insolvency as set out in [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Insolvency (Cross-border) Act 2006.”
 
 (3) An Associate Judge shall have and may exercise all the jurisdiction and powers of the Court to deal with costs and other matters incidental to the matters over which an Associate Judge has jurisdiction pursuant to subsection [(1)](#DLM146070) or subsection [(2)](#DLM146070) of this section.
 
@@ -1276,6 +1276,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - Section 26I(2)(ha): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 26I(2)(hb): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (2)(k) was inserted, as from 15 December 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 26I(2)(l): added, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 - Subsection (4)(a) and (b) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
 - Subsection (5) was repealed, as from 4 June 1998, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52).
 
@@ -15504,7 +15505,7 @@ SR 1956/216 r 10
   - (vi) sections [228(1)(d)](../1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../1993/105-companies-act-1993.md#DLM321176), [233(2)(c)](../1993/105-companies-act-1993.md#DLM321176), [236](../1993/105-companies-act-1993.md#DLM321187), [290](../1993/105-companies-act-1993.md#DLM321971), [296(5)](../1993/105-companies-act-1993.md#DLM322304), [295](../1993/105-companies-act-1993.md#DLM322303), and [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
   - (via) [section 239L](../1993/105-companies-act-1993.md#DLM321505) of the Companies Act 1993 (application for the appointment of an administrator by the Court in a voluntary administration):
   - (vii) Sections [58](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263):
-  - (viiaa) *\[Not-in-force\]*
+  - (viiaa) “the Model Law on Cross-Border Insolvency as set out in [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Insolvency (Cross-border) Act 2006:”
   - (viia) section [166E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
   - (viii) section 43(6) of the District Courts Act 1947:
   - (viiia) The [Habeas Corpus Act 2001](../2001/31-habeas-corpus-act-2001.md#DLM91754):
@@ -15555,6 +15556,7 @@ SR 1956/216 r 10
 - Subclause (1)(a)(vi) and (vii) were substituted, as from 1 January 1989, by rule 16(1) High Court Amendment Rules (No 2) 1988 (SR 1988/269).
 - Subclause (1)(a)(vi) was substituted, as from 1 July 1994, by rule [13](../../../secondary-legislation/pco-drafted/1994/135-high-court-amendment-rules-1994.md#DLM192161) High Court Amendment Rules 1994 (SR 1994/135).
 - Subclause (1)(a)(via) was inserted, as from 1 July 1994, by rule [13](../../../secondary-legislation/pco-drafted/1994/135-high-court-amendment-rules-1994.md#DLM192161) High Court Amendment Rules 1994 (SR 1994/135).
+- Schedule 2 Rule 458D(1)(a)(viiaa): inserted, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 - Subclause (1)(a)(xiva) was inserted, as from 1 January 1993, by rule 11 High Court Amendment Rules (No 2) 1992 (SR 1992/318).
 - Schedule 2 rule 458D(1)(a)(xviii): substituted, on 1 January 2008, by [rule 5](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061649) of the High Court (Property Law Act 2007) Amendment Rules 2007 (SR 2007/386).
 - Subclause (1)(ba) was inserted, as from 1 January 1989, by rule 16(2) High Court Amendment Rules (No 2) 1988 (SR 1988/269).
@@ -26747,69 +26749,87 @@ Unless the Court otherwise directs, the Official Assignee is not personally liab
 
 </details>
 
-<a id="DLM158779"></a>
+<a id="DLM1452601"></a>
 
-#### 873 Appeals to Court of Appeal
-
-(1) The Court of Appeal (Civil) Rules 1997, so far as they are applicable and with any necessary modifications, apply to appeals to the Court of Appeal under section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act.
-
-(2) The Official Assignee of the bankrupt's property is a party to any appeal.
-
-SR 1970/245 r 65(3), (6)
+### Subpart 15 Cross-border proceedings
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Subpart 15: inserted, on 24 July 2008, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
+
+<a id="DLM1452602"></a>
+
+#### 873 Interpretation
+
+(1) In this subpart, unless the context otherwise requires, **Act** means the [Insolvency (Cross-border) Act 2006](../2006/57-insolvency-cross-border-act-2006.md#DLM389626).
+
+(2) Expressions defined in [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Act have, in this subpart, the meanings so defined.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 873: substituted, on 24 July 2008, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Official Assignee
+<a id="DLM1452604"></a>
 
-<a id="DLM158782"></a>
+#### 874 Applications for recognition of foreign proceedings
 
-#### 874 Applications to Court by Official Assignee
+(1) An application by a foreign representative under article 15(1) of chapter 3 of [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Act must be made by originating application under [Part 4A](#DLM153935).
 
-Applications by the Official Assignee to the Court may be made personally, by counsel, or by any agent duly appointed under section [71(p)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act.
+(2) In addition to complying with the requirements of article 15, the application must—
 
-SR 1970/245 r 8
+- (a) be supported by an affidavit verifying the statement referred to in article 15(3) (identifying all foreign proceedings in respect of the debtor that are known to the foreign representative) or by other sworn evidence acceptable to the Court:
+- (b) be served, in accordance with [rules 192 to 202](#DLM149690) and [205 to 212](#DLM149924), on the debtor or a New Zealand agent or representative of the debtor unless a Judge directs that the application may in all the circumstances proceed without that service.
+
+(3) A New Zealand agent or representative of the debtor served under subclause (2) must, as a condition of being treated as a respondent to the application under [Part 4A](#DLM153935), provide evidence of that agency or representation to the Court's satisfaction.
+
+(4) The foreign representative must, when filing an application under subclause (1) or within 25 working days after the date of filing, file an application for directions as to service under [rule 458H](#DLM153973) and the Judge may give directions as to service and make any incidental orders considered just.
+
+(5) An application for modification or termination of recognition under article 17(5) of chapter 3 of [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Act must be made by originating application served on the parties and any other persons who were directed to be served before the recognition order under article 17(1) was made.
+
+(6) A foreign representative who has filed an application under subclause (1) may apply without notice for relief of a provisional nature under article 19(1) of chapter 3 of [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 874: substituted, on 24 July 2008, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-<a id="DLM158784"></a>
+<a id="DLM1452605"></a>
 
-#### 875 Official Assignee's liability for costs
+#### 875 Relief after recognition
 
-Unless the Court otherwise directs, the Official Assignee is not personally liable for costs if
+(1) The foreign representative may apply by interlocutory application for appropriate relief under article 21(1) of chapter 3 of [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Act.
 
-- (a) Proceedings are brought against the Official Assignee representing the estate of the bankrupt; or
-- (b) The Official Assignee is made a party to a proceeding on the application of any other party.
+(2) An application under subclause (1) must be served on—
 
-SR 1970/245 r 11
+- (a) any other parties to the application under rule 874:
+- (b) persons directed to be served under rule 874:
+- (c) any judgment creditor carrying on business, or resident, or having a registered office, in New Zealand.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 875: substituted, on 24 July 2008, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Miscellaneous
+<a id="DLM1452606"></a>
 
-<a id="DLM158787"></a>
+#### 876 Modification or termination
 
-#### 876 Filing decisions of District Court
+(1) The foreign representative or a person affected by provisional relief granted under article 19 and rule 874(6), or under article 21 and rule 875, may apply by interlocutory application for an order modifying or terminating the relief granted.
 
-(1) If, under the Act, an application relating to bankruptcy may be filed in a District Court, the Registrar of that Court must forward to the nearest High Court a certified copy of the decision of the District Court.
-
-(2) The certified copy of the decision of the District Court must be filed by the Registrar and forms part of the proceedings of the High Court.
-
-SR 1970/245 r 14.
+(2) The statutory manager may apply by interlocutory application under article 22(4) of chapter 3 of [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Act to terminate relief granted under article 19 and rule 874(6), or under article 21 and rule 875.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 876: substituted, on 24 July 2008, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
@@ -30479,7 +30499,7 @@ Date of notification in *Gazette*: 18 October 2007.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 24 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -30494,6 +30514,8 @@ This eprint has not been officialised. For more information about officialisatio
 [High Court Amendment Rules (No 3) 2007](../../../secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md#DLM974153) (SR 2007/314)
 
 [High Court Amendment (Wills Act 2007) Rules 2007](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974058) (SR 2007/313)
+
+Insolvency (Cross-border) Act 2006 (2006 No 57): [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
