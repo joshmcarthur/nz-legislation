@@ -10,7 +10,7 @@ gazetted: "2007-10-25"
 
 # High Court Amendment Rules (No 4) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/325/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/325/en/2008-07-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 24 July 2008
 
