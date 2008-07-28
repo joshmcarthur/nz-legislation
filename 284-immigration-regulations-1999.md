@@ -10,9 +10,9 @@ gazetted: "1999-08-26"
 
 # Immigration Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2008-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2008-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2008
+**Version as at:** 28 July 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -529,8 +529,14 @@ Subject to any special direction to the contrary, every student permit and every
 Subject to any special direction to the contrary, a temporary permit may not be granted for a period exceeding—
 
 - (a) In the case of a visitor's permit, 12 months:
-- (b) In the case of a work permit, 3 years:
+- (b) In the case of a work permit, 5 years:
 - (c) In the case of a student permit, 4 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(b): amended, on 28 July 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+
+</details>
 
 ### Exemptions
 
@@ -776,24 +782,22 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 (1) The fees imposed by regulation [42](#DLM292440) in respect of applications for permits made and processed in New Zealand are not payable in the case of a permit granted to a person on their arrival in New Zealand at a Customs place.
 
-(2) The fees imposed by regulation [42](#DLM292440) in respect of visas are not payable by a citizen of any country with which New Zealand maintains a reciprocal visa fee waiver agreement in respect of any application for, or issue of, a visa of a kind that is the subject of the agreement.
+(2) The fees imposed by regulation [42](#DLM292440) in respect of visas or permits are not payable by a citizen of any country with which New Zealand maintains a reciprocal visa or permit fee waiver agreement in respect of any application for, or issue of, a visa or permit of a kind that is the subject of the agreement.
 
-(3) Subclause [(3A)](#DLM292445) applies to a citizen of—
+(3) The fee imposed by item 9 of [Part 1](#DLM292754) of Schedule 3 for an application for a transit visa is not payable by a citizen of Fiji.
 
-- (a) any of the countries listed in regulation [3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/78-immigration-transit-visas-regulations-2005.md) of the [Immigration (Transit Visas) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/78-immigration-transit-visas-regulations-2005.md); or
-- (b) any of the following countries:
-  - (i) Federated States of Micronesia:
-  - (ii) Palau:
-  - (iii) Papua New Guinea.
-
-(3A) The fee imposed by item 8 of Part [1](#DLM292754) of Schedule 3 for an application for a transit visa is not payable by a citizen to whom this subclause applies if transiting to or from 1 of the countries listed in regulation [3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/78-immigration-transit-visas-regulations-2005.md) of the [Immigration (Transit Visas) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/78-immigration-transit-visas-regulations-2005.md).
+(3A) *\[Revoked\]*
 
 (4) The fees imposed by regulation [42](#DLM292440) in respect of applications for permits and visas are not payable in the case of applications under, or applications associated with applications under, the work to residence (skilled migrant category) policy.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 43(2): amended, on 28 July 2008, by [regulation 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Regulation 43(2): amended, on 28 July 2008, by [regulation 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Regulation 43(3): substituted, on 28 July 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Subclause (3) was inserted, as from 1 July 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
 - Subclause (3) was substituted, as from 30 July 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
+- Regulation 43(3A): revoked, on 28 July 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Subclause (3A) was inserted, as from 30 July 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
 - Subclause (4) was inserted, as from 8 December 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 
@@ -803,25 +807,30 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 #### 43A Certain persons entitled to fee reduction
 
-(1) The fee for any application for a residence permit or visa specified in item 1 of Part [1](#DLM292754) of Schedule 3 (other than in item 1(e)) is reduced by $90 in the following cases:
+(1) The fee for any application for a residence permit or visa specified in item 1 of Part [1](#DLM292754) of Schedule 3 (other than in item 1(g)) is reduced by $90 in the following cases:
 
 - (a) an application by a citizen of Samoa:
 - (b) an application under the Government Residence Policy for Victims of Domestic Violence:
-- (c) an application by a person who, on a previous application made on or after 1 July 2003, has already paid the fee specified in item 6(d)(i), 6(e)(i), or 6(g) of Part [1](#DLM292754) of Schedule 3.
+- (c) an application by a person who, on a previous application made on or after 1 July 2003, has already paid the fee specified in item 7(d)(i), 7(e)(i), or 7(h) of Part [1](#DLM292754) of Schedule 3.
 
-(2) The fee for any application for a long-term business visa or permit specified in item 6(g) of Part [1](#DLM292754) of Schedule 3, or for a work visa or work permit of a kind specified in item 6(d)(i) or 6(e)(i) of Part [1](#DLM292754) of Schedule 3, is reduced by $90 in the following cases:
+(2) The fee for any application for a long-term business visa or permit specified in item 7(h) of Part [1](#DLM292754) of Schedule 3, or for a work visa or work permit of a kind specified in item 7(d)(i) or 7(e)(i) of Part [1](#DLM292754) of Schedule 3, is reduced by $90 in the following cases:
 
 - (a) an application by a citizen of Samoa:
-- (b) a subsequent application by a person who, on a previous application made on or after 1 July 2003, has already paid the fee specified in item 6(d)(i), 6(e)(i), or 6(g) of Part [1](#DLM292754) of Schedule 3.
+- (b) a subsequent application by a person who, on a previous application made on or after 1 July 2003, has already paid the fee specified in item 7(d)(i), 7(e)(i), or 7(h) of Part [1](#DLM292754) of Schedule 3.
 
 (3) A person is not entitled to a fee reduction of more than $90 on any single application to which subclause [(1)](#DLM292450) or subclause [(2)](#DLM292450) applies.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 43A was inserted, as from 1 July 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
+- Regulation 43A(1): amended, on 28 July 2008, by [regulation 6(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Regulation 43A(1)(c): amended, on 28 July 2008, by [regulation 6(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Subclause (1)(c) was amended, as from 30 July 2007, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “item 6(d)(i), 6(e)(i), or 6(g)” for “item 3(d)(i) or 3(e)(i) or 3(g)”.
+- Regulation 43A(2): amended, on 28 July 2008, by [regulation 6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Regulation 43A(2): amended, on 28 July 2008, by [regulation 6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Subclause (2) was amended, as from 30 July 2007, by regulation [6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “6(g)” for “3(g)”.
 - Subclause (2) was amended, as from 30 July 2007, by regulation [6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “item 6(d)(i) or 6(e)(i)” for “item 3(d)(i) or 3(e)(i)”.
+- Regulation 43A(2)(b): amended, on 28 July 2008, by [regulation 6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Subclause (2)(b) was amended, as from 30 July 2007, by regulation [6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179) by substituting “item 6(d)(i), 6(e)(i), or 6(g)” for “item 3(d)(i) or 3(e)(i) or 3(g)”.
 
 </details>
@@ -866,12 +875,12 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 - (b) is, under any of those categories, granted a residence permit applied for in New Zealand (other than on arrival in New Zealand at a Customs place); or
 - (c) *\[Revoked\]*
 
-(2) The amount of the migrant levy is—
+(2) The amount of the migrant levy is the appropriate amount for the relevant category set out in—
 
-- (a) in the case of residence visas or residence permits, the appropriate amount for the relevant category set out in the second column of the table in Part [2](#DLM292782) of Schedule 3:
-- (b) *\[Revoked\]*
+- (a) the second column of the table in [Part 2](#DLM292782) of Schedule 3, for persons 5 years of age or older:
+- (b) the third column of that table, for persons under 5 years of age.
 
-(3) The maximum total migrant levy payable in respect of all persons who are included in a single or associated application for the relevant visa or permit is the appropriate amount, for the category under which the visa is issued or the permit is granted, set out in the third column of the table in Part [2](#DLM292782) of Schedule 3.
+(3) The maximum total migrant levy payable in respect of all persons who are included in a single or associated application for the relevant visa or permit is the sum of the amounts payable by the 4 oldest persons included in the application.
 
 (4) The migrant levy—
 
@@ -886,6 +895,8 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 - Regulation 45 was substituted, as from 1 July 2000, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/91-immigration-amendment-regulations-2000.md) Immigration Amendment Regulations 2000 (SR 2000/91).
 - Regulation 45 was substituted, as from 8 December 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 - Subclauses (1)(c) and (2)(b) were revoked, as from 30 July 2007, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
+- Regulation 45(2): substituted, on 28 July 2008, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Regulation 45(3): amended, on 28 July 2008, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 
 </details>
 
@@ -893,7 +904,7 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 #### 45A Exemption from migrant levy
 
-(1) Persons who are issued or granted a residence visa or residence permit under the family category or family quota category of Government residence policy are exempt from the requirement to pay a migrant levy under regulation [45](#DLM292461) if—
+(1) Persons who are issued or granted a residence visa or residence permit under the family category of Government residence policy are exempt from the requirement to pay a migrant levy under regulation [45](#DLM292461) if—
 
 - (a) they are citizens of Samoa; or
 - (b) the visa or permit is issued or granted on the basis of the person's relationship with another person granted residence under the special policy for refugees.
@@ -902,9 +913,10 @@ A person who arrives in New Zealand at a place at which no immigration officer i
 
 <details><summary>Amendment history</summary>
 
+- Regulation 45A was substituted, as from 8 December 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
+- Regulation 45A(1): amended, on 28 July 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Regulation 45A was inserted, as from 1 July 2000, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/91-immigration-amendment-regulations-2000.md) Immigration Amendment Regulations 2000 (SR 2000/91).
 - Regulation 45A was amended, as from 2 April 2002, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/72-immigration-amendment-regulations-2002.md) Immigration Amendment Regulations 2002 (SR 2002/72) by inserting the words “or family quota category” after the words “family category”.
-- Regulation 45A was substituted, as from 8 December 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 
 </details>
 
@@ -1373,105 +1385,9 @@ Reg [51(1)](#DLM292477)
 
 ## Schedule 3 Fees and levies
 
-rr [42](#DLM292440), [44](#DLM292456)
-
 <details><summary>Amendment history</summary>
 
-- Item 3(f) of Part 1 was amended, as from 6 April 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/56-immigration-amendment-regulations-2001.md) Immigration Amendment Regulations 2001 (SR 2001/56) by inserting in column A the expression “90”.
-- Item 9A of Part 1 was inserted, as from 1 March 2000, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/362-immigration-amendment-regulations-no-5-1999.md) Immigration Amendment Regulations (No 5) 1999 (SR 1999/362).
-- Item 11(a) of Part 1 was substituted, as from 11 November 1999, by regulation [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/362-immigration-amendment-regulations-no-5-1999.md) Immigration Amendment Regulations (No 5) 1999 (SR 1999/362).
-- Part 2 was substituted, as from 1 July 2000, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/91-immigration-amendment-regulations-2000.md) Immigration Amendment Regulations 2000 (SR 2000/91).
-- Schedule 3 was substituted, as from 2 April 2002, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/72-immigration-amendment-regulations-2002.md) Immigration Amendment Regulations 2002 (SR 2002/72).
-
-</details>
-
-<a id="DLM292754"></a>
-
-### Part 1 Fees
-
-rr [42](#DLM292440), [43A](#DLM292450)
-
-| **Application or other matter** |  |  | **Fee ($)\***<br>**Location of designated receiving office**<br>**A**<br>**New Zealand** | **B**<br>**Pacific or Sydney** | **C**<br>**Any other location** |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Application for residence permit or visa— |  |  |  |  |
-|  | (a) | skilled migrant category | 1,400 | 1,200 | 1,800 |
-|  | (b) | general (active) investor category | 3,400 | 3,400 | 3,400 |
-|  | (ba) | professional investor category | 3,400 | 3,400 | 3,400 |
-|  | (bb) | global investor category | 3,400 | 3,400 | 3,400 |
-|  | (c) | entrepreneur category | 2,600 | 2,600 | 2,600 |
-|  | (d) | family category | 700 | 700 | 1,200 |
-|  | (e) | Samoan quota category | 600 | 600 | – |
-|  | (f) | Pacific access category | 650 | 650 | – |
-|  | (g) | family quota category | 630 | 630 | 1,130 |
-|  | (h) | refugee family support category | 490 | 490 | 690 |
-|  | (i) | residence from work category | 700 | – | – |
-|  | (j) | any other category | 700 | 700 | 1,200 |
-| 2 | Expression of interest, under the skilled migrant category, in invitation to apply for residence— |  |  |  |  |
-|  | (a) | written paper notification | 500 | 500 | 500 |
-|  | (b) | online notification | 400 | 400 | 400 |
-| 3 | Expression of interest, under the general (active) investor category, in invitation to apply for residence |  | 460 | 460 | 460 |
-| 4 | Request, under the business investor category, for consideration of a business plan (whether a first or subsequent business plan) or of an amended business plan |  | 750 | 750 | 750 |
-| 5 | Application for returning resident's visa |  | 140 | 140 | 140 |
-| 6 | Application for temporary permit or visa— |  |  |  |  |
-|  | (a) | visitor permit or visa | 130 | 100 | 130 |
-|  | (b) | student permit |  |  |  |
-|  |  | (i) written paper application | 200 | – | – |
-|  |  | (ii) online application | 70 | – | – |
-|  | (c) | student visa | 200 | 150 | 200 |
-|  | (d) | work permit— |  |  |  |
-|  |  | (i) under talent (accredited employers), talent (arts, culture, and sports), and priority occupations list work policies | 240 | – | – |
-|  |  | (ii) work partnership | 280 | – | – |
-|  |  | (iii) other | 200 | – | – |
-|  | (e) | work visa— |  |  |  |
-|  |  | (i) under talent (accredited employers), talent (arts, culture, and sports), and priority occupations list work policies | 240 | 240 | 240 |
-|  |  | (ii) work partnership | 280 | 280 | 280 |
-|  |  | (iii) other | 200 | 180 | 200 |
-|  | (f) | working holiday scheme | 120 | – | 120 |
-|  | (fa) | working holidaymaker extension permit | 120 | – | – |
-|  | (g) | long-term business visa or permit | 2,600 | 2,200 | 2,600 |
-|  | (h) | group visitor visa, per person— |  |  |  |
-|  |  | (i) Beijing. Shanghai, Taipei only | – | – | 75 |
-|  |  | (ii) client of approved destination status travel agents (China only) | – | – | 40 |
-|  |  | (iii) Bangkok (citizens of Thailand) only | – | – | 75 |
-|  |  | (iv) other | 80 | 80 | 80 |
-| 7 | Application for limited purpose permit or visa— |  |  |  |  |
-|  | (a) | visa for study purposes | 200 | 150 | 200 |
-|  | (b) | further permit for study purposes | 200 | – | – |
-|  | (ba) | visa for the purpose of working for a recognised seasonal employer | 200 | 180 | 200 |
-|  | (bb) | further permit for the purpose of working for a recognised seasonal employer | 200 | - | - |
-|  | (c) | other | 130 | 100 | 130 |
-| 8 | Application for transit visa |  | 120 | 120 | 120 |
-| 9 | Special direction fee |  | 140 | 140 | 140 |
-| 10 | For permit granted under section [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act |  | 200 | – | – |
-| 11 | Application for reconsideration under section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act of decision to decline another temporary permit |  | 140 | – | – |
-| 12 | Application for variation of conditions of permit |  | 120 | – | – |
-| 13 | Request by employer for approval in principle for granting of permit for purpose of recruitment of staff |  | 180 | – | – |
-| 14 | Confirmation of residence status under regulation [11](#DLM291983) |  | 80 | – | – |
-| 15 | Appeal to Residence Appeal Authority— |  |  |  |  |
-|  | (a) | in relation to application for residence visa or permit declined under humanitarian category | 700 | – | – |
-|  | (b) | other | 700 | – | – |
-| 16 | Appeal to Removal Review Authority |  | 700 | – | – |
-| 17 | Additional call-out fee, where office is opened outside ordinary opening hours in order to process application or other matter as requested |  | 210 | 210 | 210 |
-| 18 | Transfer fee, where permit stamp or label transferred from one passport or certificate of identity to another |  | 100 | 100 | 100 |
-| 19 | Registration under Pacific access category— |  |  |  |  |
-|  | (a) | first year's registration | 50 | 50 | – |
-|  | (b) | second and subsequent years' registration | 20 | 20 | – |
-| 20 | Registration under family quota category— |  |  |  |  |
-|  | (a) | first year's registration | 70 | – | – |
-|  | (b) | second and subsequent years' registration | 50 | – | – |
-| 21 | Registration under refugee family support category— |  |  |  |  |
-|  | (a) | tier 1 queue registration or tier 2 ballot first year's registration | 70 | – | – |
-|  | (b) | tier 2 ballot second and subsequent years' registration | 50 | – | – |
-| 22 | Employer accreditation under talent (accredited employer) work policy— |  |  |  |  |
-|  | (a) | first year's accreditation | 1,400 | – | – |
-|  | (b) | second and subsequent years' re-accreditation | 400 | – | – |
-| 23 | Reconsideration of application from employer for accreditation |  | 140 | – | – |
-| 24 | Application for recognised seasonal employer status |  | 700 | – | – |
-| 25 | Application for agreement to recruit under recognised seasonal employer policy |  | 180 | – | – |
-| \*Reduced by $90 if regulation [43A](#DLM292450) applies |  |  |  |  |  |
-
-<details><summary>Amendment history</summary>
-
+- Schedule 3: substituted, on 28 July 2008, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 - Part 1 was substituted, as from 30 July 2007, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
 - Part 1 was substituted, as from 1 July 2003, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
 - Part 1 item 1(a) was substituted, as from 8 December 2003, by regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
@@ -1491,6 +1407,7 @@ rr [42](#DLM292440), [43A](#DLM292450)
 - Part 1 item 3(c) was substituted, as from 24 March 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) Immigration Amendment Regulations 2003 (SR 2003/13).
 - Part 1 item 3(d)(ii) was substituted, as from 28 November 2005, by regulation [3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 3(e)(ii) was substituted, as from 28 November 2005, by regulation [3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
+- Item 3(f) of Part 1 was amended, as from 6 April 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/56-immigration-amendment-regulations-2001.md) Immigration Amendment Regulations 2001 (SR 2001/56) by inserting in column A the expression “90”.
 - Part 1 item 3(g) was substituted, as from 28 November 2005, by regulation [3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 3(h)(ia) was inserted, as from 28 November 2005, by regulation [3(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 3(h)(iii) was substituted, as from 24 July 2006, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/148-immigration-amendment-regulations-2006.md) Immigration Amendment Regulations 2006 (SR 2006/148).
@@ -1500,38 +1417,17 @@ rr [42](#DLM292440), [43A](#DLM292450)
 - Part 1 item 6A was inserted, as from 28 November 2005, by regulation [3(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Schedule 3 Part 1 item 7 paragraph (ba): inserted, on 26 November 2007, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
 - Schedule 3 Part 1 item 7 paragraph (bb): inserted, on 26 November 2007, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
+- Item 9A of Part 1 was inserted, as from 1 March 2000, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/362-immigration-amendment-regulations-no-5-1999.md) Immigration Amendment Regulations (No 5) 1999 (SR 1999/362).
 - Schedule 3 Part 1 item 13: amended, on 26 November 2007, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
 - Part 1 items 10 and 14 were omitted, as from 28 November 2005, by regulation [3(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
+- Item 11(a) of Part 1 was substituted, as from 11 November 1999, by regulation [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/362-immigration-amendment-regulations-no-5-1999.md) Immigration Amendment Regulations (No 5) 1999 (SR 1999/362).
 - Part 1 items 15 and 16 were substituted, as from 28 November 2005, by regulation [3(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 20(a) was substituted, as from 28 November 2005, by regulation [3(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 items 22 and 23 were inserted, as from 15 March 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/12-immigration-amendment-regulations-2007.md) Immigration Amendment Regulations 2007 (SR 2007/12).
 - Schedule 3 Part 1 item 24: amended, on 26 November 2007, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
 - Schedule 3 Part 1 item 25: substituted, on 26 November 2007, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
-
-</details>
-
-<a id="DLM292782"></a>
-
-### Part 2 Migrant levy
-
-r [45](#DLM292461)
-
-| **Category within Government residence policy or other policy under which visa or permit issued or granted** | **Migrant levy per person ($)** | **Maximum total levy for persons in single or associated applications ($)** |
-| --- | --- | --- |
-| General (active) investor category | 300 | 1,200 |
-| Professional investor category | 300 | 1,200 |
-| Global investor category | 300 | 1,200 |
-| Entrepreneur category | 300 | 1,200 |
-| Employees of relocating business category | 300 | 1,200 |
-| Skilled migrant category or general skills category | 300 | 1,200 |
-| Residence from work category | 300 | 1,200 |
-| Family category (excluding Samoan citizens and refugee-associated persons specified in regulation 45A) | 300 | 1,200 |
-| Pacific access category | 150 | 600 |
-| Family quota category (excluding Samoan citizens and refugee-associated persons specified in regulation [45A](#DLM292465)) | 300 | 1,200 |
-| Special residence policy for Zimbabwean citizens | 300 | 1,200 |
-
-<details><summary>Amendment history</summary>
-
+- Part 2 was substituted, as from 1 July 2000, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/91-immigration-amendment-regulations-2000.md) Immigration Amendment Regulations 2000 (SR 2000/91).
+- Schedule 3 was substituted, as from 2 April 2002, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/72-immigration-amendment-regulations-2002.md) Immigration Amendment Regulations 2002 (SR 2002/72).
 - Part 2 heading to the first column was amended, as from 8 December 2003, by regulation [7(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348) by inserting the words “or other policy” after the words “residence policy”.
 - Part 2 heading to the third column was amended, as from 8 December 2003, by regulation [7(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348) by inserting the words “or associated” after the word “single”.
 - Part 2 first column was amended, as from 8 December 2003, by regulation [7(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348) by substituting the words “General skills category or skilled migrant category” for the words “General skills category”.
@@ -1543,6 +1439,107 @@ r [45](#DLM292461)
 - Part 2 was amended, as from 4 July 2005, by regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/135-immigration-amendment-regulations-no-2-2005.md) Immigration Amendment Regulations (No 2) 2005 (SR 2005/135) by inserting the item “Special residence policy for Zimbabwean citizens ... ... ... 300 ... ... ... 300”.
 
 </details>
+
+<a id="DLM292754"></a>
+
+### Part 1 Fees
+
+rr [42](#DLM292440), [43A](#DLM292450)
+
+| **Application or other matter** |  |  | **Fee ($)\***<br>**Location of designated receiving office**<br>**A**<br>**New Zealand** | **B**<br>**Pacific or Sydney** | **C**<br>**Any other location** |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Application for residence permit or visa— |  |  |  |  |
+|  | (a) | skilled migrant category | 1,400 | 1,200 | 1,800 |
+|  | (b) | general (active) investor category | 3,400 | 3,400 | 3,400 |
+|  | (c) | professional investor category | 3,400 | 3,400 | 3,400 |
+|  | (d) | global investor category | 3,400 | 3,400 | 3,400 |
+|  | (e) | entrepreneur category | 2,600 | 2,600 | 2,600 |
+|  | (f) | family category | 700 | 700 | 1,200 |
+|  | (g) | Samoan quota category | 600 | 600 | – |
+|  | (h) | Pacific access category | 650 | 650 | – |
+|  | (i) | refugee family support category | 490 | 490 | 690 |
+|  | (j) | residence from work category | 700 | – | – |
+|  | (k) | any other category | 700 | 700 | 1,200 |
+| 2 | Expression of interest, under the skilled migrant category, in invitation to apply for residence— |  |  |  |  |
+|  | (a) | written paper notification | 500 | 500 | 500 |
+|  | (b) | online notification | 400 | 400 | 400 |
+| 3 | Expression of interest, under the general (active) investor category, in invitation to apply for residence |  | 460 | 460 | 460 |
+| 4 | Request, under the business investor category, for consideration of a business plan (whether a first or subsequent business plan) or of an amended business plan |  | 750 | 750 | 750 |
+| 5 | Application for returning resident's visa |  | 140 | 140 | 140 |
+| 7 | Application for temporary permit or visa— |  |  |  |  |
+|  | (a) | visitor permit or visa | 130 | 100 | 130 |
+|  | (b) | student permit |  |  |  |
+|  |  | - (i) written paper application | 200 | – | – |
+|  |  | - (ii) online application | 70 | – | – |
+|  | (c) | student visa | 200 | 150 | 200 |
+|  | (d) | work permit— |  |  |  |
+|  |  | - (i) under talent (accredited employers), talent (arts, culture, and sports), and priority occupations list work policies | 240 | – | – |
+|  |  | - (ii) work partnership | 280 | – | – |
+|  |  | - (iii) other | 200 | – | – |
+|  | (e) | work visa— |  |  |  |
+|  |  | - (i) under talent (accredited employers), talent (arts, culture, and sports), and priority occupations list work policies | 240 | 240 | 240 |
+|  |  | - (ii) work partnership | 280 | 280 | 280 |
+|  |  | - (iii) other | 200 | 180 | 200 |
+|  | (f) | working holiday scheme | 120 | – | 120 |
+|  | (g) | working holidaymaker extension permit | 120 | – | – |
+|  | (h) | long-term business visa or permit | 2,600 | 2,200 | 2,600 |
+|  | (i) | group visitor visa, per person— |  |  |  |
+|  |  | - (i) Beijing, Shanghai, Taipei only | – | – | 60 |
+|  |  | - (ii) client of approved destination status travel agents (China only) | – | – | 40 |
+|  |  | - (iii) Bangkok (citizens of Thailand) only | – | – | 60 |
+|  |  | - (iv) other | 60 | 60 | 60 |
+| 8 | Application for limited purpose permit or visa— |  |  |  |  |
+|  | (a) | visa for study purposes | 200 | 150 | 200 |
+|  | (b) | further permit for study purposes | 200 | – | – |
+|  | (c) | visa for the purpose of working for a recognised seasonal employer | 200 | 180 | 200 |
+|  | (d) | further permit for the purpose of working for a recognised seasonal employer | 200 | - | - |
+|  | (e) | other | 130 | 100 | 130 |
+| 9 | Application for transit visa |  | 120 | 120 | 120 |
+| 11 | Special direction fee |  | 140 | 140 | 140 |
+| 12 | For residence permit granted under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act |  | 700 | – | – |
+| 13 | For temporary permit granted under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act |  | 260 | – | – |
+| 14 | Application for reconsideration under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act of decision to decline another temporary permit |  | 140 | – | – |
+| 15 | Application for variation of conditions of permit |  | 120 | – | – |
+| 16 | Request by employer for approval in principle for granting of permit for purpose of recruitment of staff |  | 180 | – | – |
+| 17 | Confirmation of residence status under [regulation 11](#DLM291983) |  | 80 | – | – |
+| 18 | Appeal to Residence Appeal Authority— |  |  |  |  |
+|  | (a) | in relation to application for residence visa or permit declined under humanitarian category | 700 | – | – |
+|  | (b) | other | 700 | – | – |
+| 19 | Appeal to Removal Review Authority |  | 700 | – | – |
+| 20 | Additional call-out fee, where office is opened outside ordinary opening hours in order to process application or other matter as requested |  | 210 | 210 | 210 |
+| 21 | Transfer fee, where permit or visa stamp or label transferred from one passport or certificate of identity to another |  | 80 | 80 | 80 |
+| 22 | Registration under Pacific access category— |  |  |  |  |
+|  | (a) | first year's registration | 50 | 50 | – |
+|  | (b) | second and subsequent years' registration | 20 | 20 | – |
+| 23 | Registration under refugee family support category— |  |  |  |  |
+|  | (a) | tier 1 queue registration or tier 2 ballot first year's registration | 70 | – | – |
+|  | (b) | tier 2 ballot second and subsequent years' registration | 50 | – | – |
+| 24 | Employer accreditation under talent (accredited employer) work policy— |  |  |  |  |
+|  | (a) | first year's accreditation | 1,400 | – | – |
+|  | (b) | second and subsequent years' re-accreditation | 400 | – | – |
+| 25 | Reconsideration of application from employer for accreditation |  | 140 | – | – |
+| 26 | Application for recognised seasonal employer status |  | 700 | – | – |
+| 27 | Application for agreement to recruit under recognised seasonal employer policy |  | 180 | – | – |
+| \*Reduced by $90 if [regulation 43A](#DLM292450) applies |  |  |  |  |  |
+
+<a id="DLM292782"></a>
+
+### Part 2 Migrant levy
+
+r [45](#DLM292461)
+
+| **Category within Government residence policy or other policy under which visa or permit issued or granted** | **Migrant levy per person**<br> **($)** | **Migrant levy per person if under 5 years of age** <br>**($)** |
+| --- | --- | --- |
+| General (active) investor category | 300 | 150 |
+| Professional investor category | 300 | 150 |
+| Global investor category | 300 | 150 |
+| Entrepreneur category | 300 | 150 |
+| Employees of relocating business category | 300 | 150 |
+| Skilled migrant category or general skills category | 300 | 150 |
+| Residence from work category | 300 | 150 |
+| Family category (excluding Samoan citizens and refugee-associated persons specified in [regulation 45A](#DLM292465)) | 300 | 150 |
+| Pacific access category | 150 | 150 |
+| Special residence policy for Zimbabwean citizens | 300 | 150 |
 
 <a id="DLM292789"></a>
 
@@ -1608,17 +1605,55 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in the *Gazette*: 26 August 1999.
 
+**Immigration Amendment Regulations (No 2) 2008**
+
+Anand Satyanand, Governor-General
+
+At Wellington this 23rd day of June 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the Immigration Amendment Regulations (No 2) 2008.
+
+#### 2 Commencement
+
+(1) [Regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md), in so far as it relates to items 6 and 10 of [Schedule 3](#DLM292748) of the principal regulations, comes into force on 1 October 2008.
+
+(2) The rest of these regulations come into force on 28 July 2008.
+
+2008-10-01
+
+Immigration Regulations 1999
+
+When this date occurs and items 6 and 10 have been added to Schedule 3 of these regs, this whole skeleton can go
+
+#### 9 Schedule 3 substituted
+
+[Schedule 3](#DLM292748) is revoked and Schedule 3 set out in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of these regulations is substituted.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 26 June 2008.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the Immigration Regulations 1999 as at 20 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the Immigration Regulations 1999 as at 28 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Immigration Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) (SR 2008/173)
 
 [Immigration Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) (SR 2008/16)
 
