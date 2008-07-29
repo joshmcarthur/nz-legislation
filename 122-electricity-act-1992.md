@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2008-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2008-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2008
+**Version as at:** 29 July 2008
 
 **Assent:** 17 December 1992
 
@@ -26,11 +26,13 @@ An Act—
 - (a) To make better provision for the regulation of the supply of electricity and the electricity industry in New Zealand; and
 - (b) To consolidate and amend the law relating to the regulation and control of electrical workers; and
 - (c) To provide for matters incidental thereto; and
+- (ca) **to provide for the regulation of fittings and electrical appliances that are, or may be, exported pursuant to an international trade instrument; and**
 - (d) To repeal the Electric Linemen Act 1959, the Electricity Act 1968, and the Electrical Registration Act 1979
 
 <details><summary>Amendment history</summary>
 
 - The Title of this Act was amended, as from 8 August 2001, by section [6](../2001/40-electricity-amendment-act-2001.md#DLM97077) Electricity Amendment Act 2001 (2001 No 40) by inserting, after the words “the regulation of the supply of electricity”, the words “and the electricity industry”. *See* section [19](../2001/40-electricity-amendment-act-2001.md#DLM97741) of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section [20](../2001/40-electricity-amendment-act-2001.md#DLM97746) (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section [21](../2001/40-electricity-amendment-act-2001.md#DLM97747) (for validations of actions by persons without electricity operator status).
+- Title paragraph (ca): inserted, on 29 July 2008, by [section 5](../2008/53-electricity-amendment-act-2008.md#DLM1448023) of the Electricity Amendment Act 2008 (2008 No 53).
 
 </details>
 
@@ -3823,8 +3825,8 @@ shall, until the contrary is proved, and without proof of the signature appended
 - (1) Providing for the removal of any works constructed or used contrary to the provisions of this Act or any regulations made under this section, and for the removal or alteration of any dangerous works, at the expense in all cases of the owner of the works:
 - (2) Securing the protection of persons and property from injury or damage caused through electricity, either directly or indirectly, by—
   - (a) Authorising, controlling, and prescribing conditions in respect of the design, construction, installation, maintenance, use, management, inspection, and testing of works, electrical installations, or associated equipment:
-  - (b) Authorising, controlling, and prescribing conditions in respect of the design, installation, manufacture, maintenance, use, inspection, importation, sale, and testing of fittings and electrical appliances used or intended to be used in the application of electricity:
-  - (c) Prohibiting, or providing for the prohibition of, the manufacture, importation, sale, and use of such fittings and electrical appliances as do not satisfy any prescribed tests, standards, or safety criteria:
+  - (b) Authorising, controlling, and prescribing conditions in respect of the design, installation, manufacture, maintenance, use, inspection, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and testing of fittings and electrical appliances used or intended to be used in the application of electricity (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
+  - (c) Prohibiting, or providing for the prohibition of, the manufacture, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and use of such fittings and electrical appliances as do not satisfy any prescribed tests, standards, or safety criteria (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
   - (d) Requiring such types or categories of fittings and electrical appliances as are specified in the regulations, or as are from time to time declared by the Secretary by public notice to be subject to the regulations, to be approved by the Secretary before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by the Secretary of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by the Secretary for the purposes of the regulations:
   - (e) Authorising, controlling, and prescribing conditions in respect of the design, manufacture, maintenance, use, inspection, and testing of electric fishing devices, including (without limitation)—
     - (i) Providing for the issue of certificates of competency to persons who wish to operate electric fishing devices; prescribing the persons or class or classes of persons who may issue such certificates or providing for the designation of such certifying authorities; providing for the specifying of conditions subject to which such certificates may be issued, and for the revocation, variation, and addition of any such condition; and providing for the suspension or cancellation of any such certificate:
@@ -3852,13 +3854,18 @@ shall, until the contrary is proved, and without proof of the signature appended
     Provided that nothing in this paragraph shall authorise the making of any regulation in contradiction to the provisions of Parts 9 to 13 of this Act or any of the provisions of paragraphs (12) to (23) of this subsection:
 
 - (7) Prescribing the requirements for standardisation of systems of supply and the preservation of the quality of electricity supplied in New Zealand:
+- (7A) providing that fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement must comply with requirements relating to the preservation of the quality of electricity supplied in China:
 - (8) Authorising the Secretary—
   - (a) In cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity:
 
     Provided that any such instruction, order, or requirement shall remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
 
+  - (aa) in cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity to the extent that such injuries are caused by fittings or electrical appliances that are, or may be, exported pursuant to the Conformity Cooperation Agreement:
+
+    Provided that any such instruction, order, or requirement must remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
+
   - (b) *\[Repealed\]*
-  - (c) To carry out tests on works, electrical installations, fittings, electrical appliances, and associated equipment:
+  - (c) To carry out tests on works, electrical installations, fittings, electrical appliances, and associated equipment (including fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement):
 - (9) authorising the Secretary or the chief executive of the department of State responsible for the administration of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or both, to exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from requirements imposed by regulations made under paragraphs [(1) to (7)](#DLM283361), subject to any conditions that the Secretary or, as the case may be, the chief executive thinks fit:
 - (10) Providing for the constitution, functions, and powers of arbitrators for the purposes of this Act or any regulations made under this section:
 - (11) Requiring the keeping and retention of such records as are necessary for the purposes of establishing and maintaining safety standards in relation to the generation, conversion, transformation, conveyance, and use of electricity, and prescribing the particulars that shall be included in such records:
@@ -3918,6 +3925,8 @@ shall, until the contrary is proved, and without proof of the signature appended
 
 (2B) That official standard (or the specified part), as it existed on the date of the inclusion (but with any specified additions or variations), is then deemed to form part of the regulations.
 
+(2C) In subsections (2), (2A), and (2B), **official standard** may be treated as including, for the purposes of subsections (1)(2)(b) and (c), (7A), and (8)(aa) and (c), the Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement.
+
 (3) Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person, or because it authorises the Secretary or any other person—
 
 - (a) To give any consent or approval on or subject to conditions to be imposed or approved by the Secretary or any other person; or
@@ -3925,18 +3934,29 @@ shall, until the contrary is proved, and without proof of the signature appended
 
 (4) Notwithstanding section [1(3)](#DLM281863) of this Act, and without limiting section 12 of the Acts Interpretation Act 1924, no regulations made under this section may be expressed to come into force before the 1st day of April 1993.
 
+(5) In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
+
 1968 No 125, s 55; 1983 No 123, s 8; 1987 No 111, s 13
 
 <details><summary>Amendment history</summary>
 
+- Section 169(1)(2)(b): amended, on 29 July 2008, by [section 7(1)(a)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(2)(b): amended, on 29 July 2008, by [section 7(1)(b)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(2)(c): amended, on 29 July 2008, by [section 7(2)(a)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(2)(c): amended, on 29 July 2008, by [section 7(2)(b)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 - Subsection (1)(3A) was inserted, as from 5 December 2006, by section [26(1)](../2006/70-electricity-amendment-act-2006.md#DLM396271) Electricity Amendment Act 2006 (2006 No 70). *See* sections [29 to 42](../2006/70-electricity-amendment-act-2006.md#DLM396278) of that Act for the transitional provisions.
+- Section 169(1)(7A): inserted, on 29 July 2008, by [section 7(3)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(8)(aa): inserted, on 29 July 2008, by [section 7(4)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)(8)(b): repealed, on 20 September 2007, by [section 4(1)](../2007/53-electricity-amendment-act-2007.md#DLM968225) of the Electricity Amendment Act 2007 (2007 No 53).
+- Section 169(1)(8)(c): amended, on 29 July 2008, by [section 7(5)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 - Subsection (1)(9) was substituted, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (sections 416 to 451) for the transitional provisions.
 - Section 169(1)(23A) heading: inserted, on 20 September 2007, by [section 4(2)](../2007/53-electricity-amendment-act-2007.md#DLM968225) of the Electricity Amendment Act 2007 (2007 No 53).
 - Section 169(1)(23A): inserted, on 20 September 2007, by [section 4(2)](../2007/53-electricity-amendment-act-2007.md#DLM968225) of the Electricity Amendment Act 2007 (2007 No 53).
 - Subsection (2)(a) was amended, as from 27 September 2001, by section [4](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) Electricity Amendment Act (No 2) 2001 (2001 No 64) by adding the words “or any official standard”.
 - Subsection (2)(b)(ia) was inserted, as from 27 September 2001, by section [4](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Subsections (2A) and (2B) were inserted, as from 27 September 2001, by section [4](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2C): inserted, on 29 July 2008, by [section 7(6)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(5): added, on 29 July 2008, by [section 7(7)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 
 </details>
 
@@ -6103,13 +6123,15 @@ Section [174(1)](#DLM284138)
 
 ### 1 General
 
-This is an eprint of the Electricity Act 1992. It incorporates all the amendments to the Electricity Act 1992 as at 19 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Electricity Act 1992. It incorporates all the amendments to the Electricity Act 1992 as at 29 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Electricity Amendment Act 2008](../2008/53-electricity-amendment-act-2008.md#DLM1448015) (2008 No 53)
 
 [Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123243) (2008 No 29)
 
