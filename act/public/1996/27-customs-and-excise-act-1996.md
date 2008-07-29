@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 29 July 2008
 
 **Assent:** 4 June 1996
 
@@ -2549,6 +2549,59 @@ the Chief Executive may amend that assessment, and that amended assessment shall
 
 </details>
 
+<a id="DLM1465500"></a>
+
+#### 64A New Zealand certificates of origin for goods for export to China
+
+(1) A body authorised by the chief executive under [section 64B](#DLM1465503) (a **certification body**) may issue a New Zealand certificate of origin in respect of goods for export to China.
+
+(2) A New Zealand certificate of origin, in respect of goods for export to China, is a document issued by a certification body that—
+
+- (a) identifies the goods to which it relates; and
+- (b) certifies that those goods originate in New Zealand.
+
+(3) Goods originate in New Zealand if, for the purposes of the China FTA, the goods satisfy the requirements of the rules of origin prescribed for the China FTA.
+
+(4) For the purposes of this section, **China FTA** means the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 64A: inserted, on 29 July 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) of the Customs and Excise Amendment Act 2008 (2008 No 50).
+
+</details>
+
+<a id="DLM1465503"></a>
+
+#### 64B Bodies authorised to issue New Zealand certificates of origin
+
+(1) The chief executive may designate a body as a certification body if the chief executive is satisfied that the body meets the prescribed criteria (if any).
+
+(2) A designation may be subject to any prescribed terms and conditions and any additional terms and conditions the chief executive thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 64B: inserted, on 29 July 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) of the Customs and Excise Amendment Act 2008 (2008 No 50).
+
+</details>
+
+<a id="DLM1465504"></a>
+
+#### 64C Regulations relating to New Zealand certificates of origin and certification bodies
+
+Without limiting the power to make regulations conferred by [section 286](#DLM380168), the Governor-General may make regulations for any of the following purposes:
+
+- (a) prescribing forms for the purposes of [sections 64A](#DLM1465500) and [64B](#DLM1465503); and
+- (b) prescribing the manner in which applications for designation as a certification body must be made; and
+- (c) prescribing criteria for certification bodies; and
+- (d) prescribing terms and conditions subject to which designations as a certification body may be made; and
+- (e) prescribing fees.
+
+<details><summary>Amendment history</summary>
+
+- Section 64C: inserted, on 29 July 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) of the Customs and Excise Amendment Act 2008 (2008 No 50).
+
+</details>
+
 <a id="DLM378603"></a>
 
 #### 65 Regulations for determining country of produce or manufacture
@@ -3160,7 +3213,7 @@ where—
 
 #### 95 Keeping of business records
 
-(1) Every licensee, importer, and exporter must keep or cause to be kept in New Zealand such records, for such period of time not exceeding 7 years, as may be prescribed.
+(1) Every licensee, importer, exporter, and body authorised to issue a New Zealand certificate of origin under [section 64B](#DLM1465503) must keep or cause to be kept in New Zealand such records, for such period of time not exceeding 7 years, as may be prescribed.
 
 (2) Every such person must, as and when required by a Customs officer,—
 
@@ -3171,6 +3224,12 @@ where—
 (3) Where, for the purposes of complying with subsection [(2)](#DLM378675) of this section, information is recorded or stored by means of an electronic or other device, the licensee, importer, exporter, or agent thereof, shall, at the request of a Customs officer, operate the device, or cause it to be operated, to make the information available to the Customs officer.
 
 1966 No 19 ss 25A, 96; 1990 No 89 s 6(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 95(1): amended, on 29 July 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) of the Customs and Excise Amendment Act 2008 (2008 No 50).
+
+</details>
 
 <a id="DLM378676"></a>
 
@@ -9069,13 +9128,15 @@ Section [308](#DLM380210)
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 29 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Customs and Excise Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) (2008 No 50)
 
 Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md)
 
