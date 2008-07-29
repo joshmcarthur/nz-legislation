@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2008-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 29 July 2008
 
 **Assent:** 19 December 1989
 
@@ -2955,7 +2955,15 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 (1C) The Minister may only make a recommendation under subsection [(1B)](#DLM197395) if the Minister is satisfied that the type of receiver concerned will or may compromise the optimal utilisation of the radio frequency spectrum.
 
+(1D) The power to regulate in relation to interfering equipment, susceptible equipment, or other equipment under subsection (1)(g) includes the power to regulate in relation to such equipment that is, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement.
+
 (2) Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
+
+(3) The Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement may be incorporated by reference in regulations made in reliance on subsection (1D).
+
+(4) The provisions of [Schedule 8](#DLM1460705) apply to material incorporated by reference in regulations made in reliance on subsection (1D).
+
+(5) In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
 
 <details><summary>Amendment history</summary>
 
@@ -2965,6 +2973,10 @@ Where any person is alleged to have committed an infringement offence, that pers
 - Subsection (1)(j) was substituted, and subsection (1)(ja) and (jb) was inserted, as from 12 October 2001, by section [47(3)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54334) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause [2](../../../secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md#DLM71509) [Radiocommunications Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md#DLM71504) (SR 2001/239).
 - Subsection (1)(jb) was substituted, as from 31 October 2006, by section [30(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385288) Radiocommunications Amendment Act 2006 (2006 No 54).
 - Subsections (1A) to (1C) were inserted, as from 31 October 2006, by section [30(3)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385288) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1D): inserted, on 29 July 2008, by [section 5(1)](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447802) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(3): added, on 29 July 2008, by [section 5(2)](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447802) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(4): added, on 29 July 2008, by [section 5(2)](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447802) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(5): added, on 29 July 2008, by [section 5(2)](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447802) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
 
 </details>
 
@@ -4218,17 +4230,107 @@ Section [170](#DLM198217)
 
 </details>
 
+<a id="DLM1460705"></a>
+
+## Schedule 8 General provisions relating to material incorporated by reference in regulations
+
+[s 134(4)](#DLM197395)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: added, on 29 July 2008, by [section 6](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447813) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+
+</details>
+
+<a id="DLM1460706"></a>
+
+#### 1 Effect of material incorporated by reference in regulations
+
+(1) This clause and [clauses 2 to 8](#DLM1460707) apply to material incorporated by reference in regulations made in reliance on [section 134(1D)](#DLM197395).
+
+(2) Material incorporated by reference in regulations has effect as part of the regulations.
+
+<a id="DLM1460707"></a>
+
+#### 2 Effect of amendments to, or replacement of, material incorporated by reference in regulations
+
+An amendment to, or replacement of, material incorporated by reference in regulations (**regulations A**) has legal effect as part of regulations A only if regulations made after the making of regulations A state that the particular amendment or replacement has that effect.
+
+<a id="DLM1460709"></a>
+
+#### 3 Proof of material incorporated by reference
+
+(1) A copy of the material incorporated by reference in regulations, including any amendment to, or replacement of, the material, must be—
+
+- (a) certified as a correct copy of the material by the Secretary; and
+- (b) retained by the Secretary.
+
+(2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation in the regulations of the material.
+
+<a id="DLM1460710"></a>
+
+#### 4 Effect of expiry or revocation of material incorporated by reference
+
+Material incorporated by reference in regulations that expires or is revoked, or that ceases to have effect, ceases to have legal effect as part of the regulations only if regulations state that the material is revoked or ceases to have legal effect.
+
+<a id="DLM1460711"></a>
+
+#### 5 Access to material incorporated by reference
+
+(1) The Secretary—
+
+- (a) must make the material referred to in subclause (2) available for inspection during working hours free of charge at the head office of the Ministry of Economic Development and at any other places that the Secretary determines are appropriate; and
+- (b) must make copies available for purchase at a reasonable price; and
+- (c) may make copies of the material available in any other way that the Secretary considers appropriate in the circumstances (for example, on an Internet site); and
+- (d) must give notice in the *Gazette* stating that—
+  - (i) the material is incorporated in the regulations and the date on which the regulations were made; and
+  - (ii) the material is available for inspection during working hours, free of charge, and the location of the place or places at which it can be inspected; and
+  - (iii) copies of the material can be purchased and the location of the place or places at which they can be purchased; and
+  - (iv) if copies of the material are available under paragraph (c), the material is available in other ways, and giving the details of how and where it can be accessed and obtained.
+
+(2) In this clause, **material** is—
+
+- (a) material incorporated by reference in regulations:
+- (b) any amendment to, or replacement of,—
+  - (i) that material that is incorporated in the regulations; or
+  - (ii) the material referred to in paragraph (a) with the amendments or replacement material incorporated within it:
+- (c) if the material referred to in paragraph (a) or (b) is not in an official New Zealand language, as well as the material itself, an accurate translation of the material in an official New Zealand language.
+
+(3) A failure to comply with this clause does not invalidate regulations that incorporate material by reference.
+
+<a id="DLM1460713"></a>
+
+#### 6 Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference
+
+The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated by reference in regulations or to an amendment to, or replacement of, that material.
+
+<a id="DLM1460714"></a>
+
+#### 7 Application of Regulations (Disallowance) Act 1989 to material incorporated by reference
+
+(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in regulations to be laid before the House of Representatives.
+
+(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subclause (1) of this clause, applies to regulations that incorporate material by reference.
+
+<a id="DLM1460715"></a>
+
+#### 8 Application of Standards Act 1988 not affected
+
+[Clauses 1 to 7](#DLM1460706) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Radiocommunications Act 1989. It incorporates all the amendments to the Radiocommunications Act 1989 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Radiocommunications Act 1989. It incorporates all the amendments to the Radiocommunications Act 1989 as at 29 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Radiocommunications Amendment Act (No 2) 2008](../2008/51-radiocommunications-amendment-act-no-2-2008.md#DLM1447804) (2008 No 51)
 
 [Radiocommunications Amendment Act 2008](../2008/16-radiocommunications-amendment-act-2008.md#DLM1209220) (2008 No 16)
 
