@@ -9,9 +9,15 @@ assent: "1990-07-23"
 
 # Education Amendment Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/60-education-amendment-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/60-education-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/60/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/60-education-amendment-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/60-education-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/60/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 23 July 1990
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Education.
 
@@ -369,6 +375,7 @@ Section 47
 - Schedule 2 was amended, as from 1 January 2003, by section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50) by omitting the item that inserts paragraph (cb) into the Government Superannuation Act 1975.
 - Schedule 2 was amended, as from 1 January 2003, by section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50) by omitting the item that inserts the Education Training and Support Agency into Part 2 of the Ombudsmen Act 1975.
 - Schedule 2 was amended, as from 18 September 2004, by section [175(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by repealing so much as relates to the Psychologists Act 1981. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Schedule 2 **Law Practitioners Act 1982**: repealed, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -407,3 +414,17 @@ Section 51(1)
 ## Schedule 8 Regulations revoked
 
 Section 51(1)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Education Amendment Act 1990. It incorporates all the amendments to the Education Amendment Act 1990 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
