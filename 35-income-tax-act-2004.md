@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 7 May 2004
 
@@ -58490,9 +58490,9 @@ If a share user under a share-lending arrangement deducts resident withholding t
 
   or any person which is—
 
-  - (iii) a solicitors' nominee company to which rules made by the Council of the New Zealand Law Society under section [17(2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) apply; or
+  - (iii) a nominee company that is subject to practice rules made by the Council of the New Zealand Law Society pursuant to [section 96](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366124) of the Lawyers and Conveyancers Act 2006 and is operated by a barrister and solicitor or an incorporated law firm; or
   - (iv) a broker's nominee company to which the [Securities Act (Contributory Mortgage) Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) apply:
-- (f) any solicitor in relation to the operations of that solicitor's trust account, being a trust account maintained in accordance with section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md):
+- (f) any practitioner (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) or incorporated firm (within the meaning of that Act) in relation to the operation of that practitioner's or incorporated firm's trust account, being a trust account maintained in accordance with [section 112](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366142) of that Act:
 - (g) any person who has furnished all returns of income that that person is required to furnish under the Income Tax Act 1976, the Income Tax Act 1994, or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) within the time period prescribed in the relevant Act (or within such further time as the Commissioner has allowed), and who has for the tax year to which that person's most recently furnished income tax return relates annual gross income in excess of $2,000,000:
 - (h) any person in any accounting year who has reasonable grounds for believing that the annual gross income of that person for the next accounting year of that person will exceed $2,000,000:
 - (i) any person who derives in any tax year amounts that are exempt income under any of sections [CW 31(2)](#DLM248965) (and, for this purpose, the Reserve Bank of New Zealand is not a public authority), [CW 32(2)](#DLM248969), and [CW 33 to CW 44](#DLM248973) and [CW 50](#DLM249437) in relation to the activities of that person in the capacity in which that person derived that exempt income:
@@ -58551,6 +58551,8 @@ provided that the Commissioner may not issue to any person a certificate of exem
 <details><summary>Amendment history</summary>
 
 - Section NF 9(1)(c): inserted, on 1 October 2007, by [section 150](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401252) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section NF 9(1)(e)(iii): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section NF 9(1)(f): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsection (1)(i) was amended, as from 1 October 2005, by section [85](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355230) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression “CW 44” for the expression “CW 43” with application as from the 2005–06 income year.
 
 </details>
@@ -78854,6 +78856,8 @@ commencement of this Act, Commissioner, taxation law
 
 At Wellington this 12th day of November 2007
 
+Present:<br>His Excellency the Governor-General in Council
+
 Pursuant to [section KD 5C](#DLM266020) of the Income Tax Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 ### **Order**
@@ -79746,11 +79750,11 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
@@ -79773,5 +79777,7 @@ Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [Part 1](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368809)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
 
 Charities Act 2005 (2005 No 39): [sections 65–68](../2005/39-charities-act-2005.md#DLM345502)
