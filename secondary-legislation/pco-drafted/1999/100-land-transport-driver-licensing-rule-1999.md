@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2008-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2008
+**Version as at:** 1 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -44,6 +44,8 @@ PURSUANT to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **the Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
+**Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003.
+
 **All-terrain vehicle** means a special-purpose vehicle (with or without motorcycle controls and equipment) that—
 
 - (a) Is principally designed for off-road use; and
@@ -67,13 +69,7 @@ PURSUANT to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - (b) Have interconnecting passenger compartments that allow passengers to move freely between them; and
 - (c) Are not easily detachable from each other without specialist equipment:
 
-**Authority** means Land Transport New Zealand established by section [66](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)
-
-<details><summary>Amendment history</summary>
-
-- Authority: this definition was substituted, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
+**Authority** means the Agency established by section [66](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)
 
 **Class**, in relation to a driver licence, means a class of licence specified in Schedule [3](#DLM282246)
 
@@ -105,14 +101,6 @@ PURSUANT to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 - Dependant: paragraphs (a) and (b) of this definition were amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse” in each place where it appears.
 - Dependant: paragraph (b) of this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union,” after the word “marriage,”.
-
-</details>
-
-**Director** means the Director of Land Transport appointed under section [186](../../../act/public/1998/110-land-transport-act-1998.md#DLM435466) of the Act
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -149,7 +137,7 @@ PURSUANT to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **Learner licence** means a learner driver licence issued under Part [4](#DLM281340)
 
-**Licensing agent** means the Director or a person to whom the Director has delegated functions and powers under section [205(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435626) of the Act in relation to the issuing, renewal, and replacement of driver licences
+**Licensing agent** means the Agency or a person to whom the Agency has delegated functions and powers under section [205(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435626) of the Act in relation to the issuing, renewal, and replacement of driver licences
 
 **light trailer** means a trailer whose gross laden weight does not exceed 3 500 kg
 
@@ -172,13 +160,7 @@ PURSUANT to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - (a) a vehicle that—
   - (i) is designed and constructed (not merely adapted) for use by persons who require mobility assistance due to a physical or neurological impairment; and
   - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
-- (b) a vehicle that the Director has declared under section [168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) to be a mobility device
-
-<details><summary>Amendment history</summary>
-
-- mobility device: this definition was inserted, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-
-</details>
+- (b) a vehicle that the Agency has declared under section [168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) to be a mobility device
 
 **Moped** means a motor vehicle running on 2 or 3 wheels that is fitted with a motor having a power output not exceeding 2 kilowatts and is designed to be ridden at a speed not exceeding 50 km/h under normal conditions of use
 
@@ -193,18 +175,10 @@ PURSUANT to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
   - (iv) A trailer running on 1 wheel and designed exclusively as a speed measuring device or for testing the wear of vehicle tyres; or
   - (v) A vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
   - (vi) A pedestrian-controlled machine; or
-  - (vii) a vehicle that the Director has declared is not a motor vehicle under section [168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); or
+  - (vii) a vehicle that the Agency has declared is not a motor vehicle under section [168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); or
   - (viii) a mobility device
 
-<details><summary>Amendment history</summary>
-
-- Motor vehicle: paragraph (c)(ii) of this definition was revoked, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraph (vi) of this definition was amended, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraphs (vii) and (viii) of this definition were inserted, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-
-</details>
-
-**Motorcycle** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and includes any vehicle with motorcycle controls declared by the Director to be a motorcycle; but does not include a moped
+**Motorcycle** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and includes any vehicle with motorcycle controls declared by the Agency to be a motorcycle; but does not include a moped
 
 **National register of driver licences** means the register maintained by the Authority under section [199](../../../act/public/1998/110-land-transport-act-1998.md#DLM435603) of the Act
 
@@ -407,7 +381,7 @@ but does not include any service specified as an exempt service in the Act or in
   - (i) The towing or carrying is not carried out directly or indirectly for reward; and
   - (ii) The towing or carrying vehicle is not designed or adapted for the purpose of towing or carrying motor vehicles; or
 - (c) The towing or carrying of a vehicle by a person who owns the vehicle; or
-- (d) Any service where the Director has, in writing, notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
+- (d) Any service where the Agency has, in writing, notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
 - (e) any service specified as an exempt service in the Act or in the regulations or rules made under the Act
 
 **Vehicle recovery service vehicle** means a vehicle used in a vehicle recovery service for towing or carrying on a road any motor vehicle; but does not include a vehicle that is not designed or adapted for the purpose of towing or carrying motor vehicles.
@@ -416,9 +390,22 @@ but does not include any service specified as an exempt service in the Act or in
 
 <details><summary>Amendment history</summary>
 
+- Clause 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 2(1) **Authority**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Authority: this definition was substituted, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Clause 2(1) **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **driver identification card**: substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 2(1) **licensing agent**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- mobility device: this definition was inserted, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Clause 2(1) **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Motor vehicle: paragraph (c)(ii) of this definition was revoked, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Clause 2(1) **motor vehicle** paragraph (c)(vii): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Motor vehicle: paragraph (vi) of this definition was amended, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraphs (vii) and (viii) of this definition were inserted, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Clause 2(1) **motorcycle**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **passenger service**: amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **passenger service vehicle**: amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 2(1) **vehicle recovery service** paragraph (d):amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **vehicle recovery service** paragraph (e): substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -442,7 +429,7 @@ The statement of the extent of the consultation that has been carried out in rel
 (1) The provisions of this rule set out in subclause [(2)](#DLM281316) do not apply to a member of the New Zealand Defence Force who applies to be issued with a driver licence if that person—
 
 - (a) Is required to drive motor vehicles covered by that class of licence as part of that person's military duties; and
-- (b) Has successfully completed a course provided by the New Zealand Defence Force for that purpose and which is approved by the Director; and
+- (b) Has successfully completed a course provided by the New Zealand Defence Force for that purpose and which is approved by the Agency; and
 - (c) Includes, with the person's application, a letter from the person's commanding officer detailing compliance with paragraphs [(a)](#DLM281316) and [(b)](#DLM281316).
 
 (2) The provisions referred to in subclause [(1)](#DLM281316) are—
@@ -460,6 +447,7 @@ The statement of the extent of the consultation that has been carried out in rel
 
 <details><summary>Amendment history</summary>
 
+- Clause 5(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2)(aa) was inserted, as from 1 June 2006, by clause [6](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375691) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 5(3): amended, on 16 June 2008, by [clause 6(1)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317909) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 5(4): amended, on 16 June 2008, by [clause 6(2)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317909) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
@@ -556,7 +544,7 @@ A person who applies to obtain, renew, or replace a driver licence, an endorseme
 
 (1A) Despite subclause [(1)](#DLM281326),—
 
-- (a) If the Director considers that the information contained in driver licences, passports, or certificates of birth issued by or on behalf of the government of a country other than New Zealand may not be reliable, the Director may issue a direction to all licensing agents prohibiting the acceptance of all or any specified class of documents issued by or on behalf of the government of that country as evidence of the identity of the applicant; and
+- (a) If the Agency considers that the information contained in driver licences, passports, or certificates of birth issued by or on behalf of the government of a country other than New Zealand may not be reliable, the Agency may issue a direction to all licensing agents prohibiting the acceptance of all or any specified class of documents issued by or on behalf of the government of that country as evidence of the identity of the applicant; and
 - (b) No document to which a direction under paragraph [(a)](#DLM281326) applies may be accepted by a licensing agent as evidence of the identity of the applicant while that direction remains in force.
 
 (2) The applicant must produce the following evidence of the address of the applicant to be sighted by the licensing agent:
@@ -575,7 +563,7 @@ A person who applies to obtain, renew, or replace a driver licence, an endorseme
 (4) Despite subclauses [(1)](#DLM281326) and [(2)](#DLM281326), if a practical driving test is not commenced at the premises of a licensing agent, the identification documents required under this section must be sighted by either—
 
 - (a) the testing officer who conducts the practical driving test; or
-- (b) a person appointed for the purpose by the Director.
+- (b) a person appointed for the purpose by the Agency.
 
 <details><summary>Amendment history</summary>
 
@@ -586,8 +574,10 @@ A person who applies to obtain, renew, or replace a driver licence, an endorseme
 - Subclause (1)(h) was substituted, as from 1 June 2006, by clause [7(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (1)(k) was revoked, as from 1 June 2006, by clause [7(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (1A) was inserted, as from 4 October 1999, by clause [7](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293675) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
+- Clause 10(1A)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (3)(a) and (b) was substituted, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subclause (4) was inserted, as from 1 June 2006, by clause [7(5)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 10(4)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -597,7 +587,13 @@ A person who applies to obtain, renew, or replace a driver licence, an endorseme
 
 (1) An application to obtain, renew, or replace a driver licence, an endorsement, or a driver identification card must be lodged with a licensing agent.
 
-(2) Despite subclause [(1)](#DLM281336), an application under clause [86(2)](#DLM281961) must be made to the Director.
+(2) Despite subclause [(1)](#DLM281336), an application under clause [86(2)](#DLM281961) must be made to the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281337"></a>
 
@@ -874,7 +870,7 @@ A person who, for financial or commercial gain, provides instruction on a road i
 - (d) the person passes a full licence test under clause [48(1)](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
 - (e) The person produces a medical certificate in accordance with clause [44](#DLM281522); and
 - (f) The person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a driving instructor endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (g) The Director is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a driving instructor endorsement.
+- (g) The Agency is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a driving instructor endorsement.
 
 (2) Despite subclause [(1)](#DLM281366), a person who holds a driving instructor endorsement and who applies to add another class of vehicle to that endorsement is entitled to obtain a driving instructor endorsement for that class of vehicle if—
 
@@ -887,6 +883,7 @@ A person who, for financial or commercial gain, provides instruction on a road i
 
 - Subclause (1)(d) was substituted, as from 1 June 2006, by clause [11](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375696) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (1)(f) was amended, as from 4 October 1999, by clause [9(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293677) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by substituting the words “during the period of validity of the endorsement” for the words “for a further period of 5 years”.
+- Clause 23(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2) was inserted, as from 4 October 1999, by clause [9(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293677) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 
 </details>
@@ -904,11 +901,12 @@ A driving instructor endorsement, when followed by a licence class number, autho
 The holder of a driving instructor endorsement must—
 
 - (a) Retain, for at least 12 months after the instruction is provided, records of the driving instruction provided by the person for financial or commercial gain; and
-- (b) Comply with any requirement made in writing by the Director to that person arising out of an audit of that person under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+- (b) Comply with any requirement made in writing by the Agency to that person arising out of an audit of that person under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (a) was amended, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “financial or commercial gain” for the words “hire or reward”. *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Clause 25(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -969,7 +967,7 @@ The holder of a driving instructor endorsement must—
 - (d) The person provides evidence of his or her successful completion of an approved course of a type specified in clause [93(b)(i)](#DLM281990); and
 - (e) The person produces a medical certificate in accordance with clause [44](#DLM281522); and
 - (f) The person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a passenger endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (g) The Director is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a passenger endorsement.
+- (g) The Agency is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a passenger endorsement.
 
 (2) Despite subclause [(1)](#DLM281383), a person need not comply with paragraph [(d)](#DLM281383) of that subclause if,—
 
@@ -981,6 +979,7 @@ The holder of a driving instructor endorsement must—
 - Subclause (1)(c) was amended, as from 1 June 2006, by clause [13(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376102) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by omitting the words “or subclause (3)”.
 - Subclause (1)(c) was amended, as from 1 June 2006, by clause [13(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376102) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by omitting the words “or a Class 6 licence”.
 - Subclause (1)(f) was amended, as from 4 October 1999, by clause [10(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293678) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by substituting the words “during the period of validity of the endorsement” for the words “for a further period of 5 years”.
+- Clause 27(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2) was inserted, as from 4 October 1999, by clause [10(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293678) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 
 </details>
@@ -1023,12 +1022,13 @@ A person is entitled to obtain a testing officer endorsement on that person's dr
 - (c) The person passes a certification test under clause [54](#DLM281560); and
 - (d) The person produces a medical certificate in accordance with clause [44](#DLM281522); and
 - (e) The person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a testing officer endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (f) The Director is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a testing officer endorsement.
+- (f) The Agency is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a testing officer endorsement.
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (ba) was inserted, as from 1 June 2006, by clause [14](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376103) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Paragraph (e) was amended, as from 4 October 1999, by clause [11](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293679) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by substituting the words “during the period of validity of the endorsement” for the words “for a further period of 5 years”.
+- Clause 31(f): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1039,7 +1039,13 @@ A person is entitled to obtain a testing officer endorsement on that person's dr
 The holder of a testing officer endorsement must—
 
 - (a) Retain, for at least 12 months after the testing is provided, records of the driver testing undertaken by the person for hire or reward; and
-- (b) Comply with any requirement made in writing by the Director to that person arising out of an audit of that person under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+- (b) Comply with any requirement made in writing by the Agency to that person arising out of an audit of that person under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 32(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### Vehicle recovery (V) endorsement
 
@@ -1061,7 +1067,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 - (d) The person provides evidence of successful completion by the person of an approved course of a type specified in clause [93(b)(ii)](#DLM281990); and
 - (e) The person produces a medical certificate in accordance with clause [44](#DLM281522); and
 - (f) The person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a vehicle recovery endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (g) The Director is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a vehicle recovery endorsement.
+- (g) The Agency is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a vehicle recovery endorsement.
 
 (2) Despite subclause [(1)](#DLM281399), a person need not comply with paragraph [(d)](#DLM281399) of that subclause if,—
 
@@ -1073,6 +1079,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 - Subclause (1)(c) was amended, as from 1 June 2006, by clause [15(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376104) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by omitting the words “or subclause (3)”.
 - Subclause (1)(c) was amended, as from 1 June 2006, by clause [15(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376104) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by omitting the words “or a Class 6 licence”.
 - Subclause (1)(f) was amended, as from 4 October 1999, by clause [12(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293680) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by substituting the words “during the period of validity of the endorsement” for the words “for a further period of 5 years”.
+- Clause 34(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2) was inserted, as from 4 October 1999, by clause [12(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293680) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 
 </details>
@@ -1081,7 +1088,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 #### 35 Criteria and procedure in relation to fit and proper person test
 
-(1) In determining whether the applicant for, or the holder of, an endorsement specified in column 1 of the table to this subclause is a fit and proper person for the purposes of this rule, the Director may consider, and give such relative weight as the Director thinks fit to, the criteria in subpart 2 of [Part 4A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434587) of the Act set out in column 2 of the table to this subclause in relation to that type of endorsement.
+(1) In determining whether the applicant for, or the holder of, an endorsement specified in column 1 of the table to this subclause is a fit and proper person for the purposes of this rule, the Agency may consider, and give such relative weight as the Agency considers fit to, the criteria in subpart 2 of [Part 4A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434587) of the Act set out in column 2 of the table to this subclause in relation to that type of endorsement.
 
 **Table to clause 35(1)**
 
@@ -1098,21 +1105,26 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 | Vehicle recovery | [section 30C](../../../act/public/1998/110-land-transport-act-1998.md#DLM434593) |
 |  | [section 30D](../../../act/public/1998/110-land-transport-act-1998.md#DLM434594) |
 
-(2) The Director may, for the purpose of determining whether or not a person is a fit and proper person for the purposes of this rule,—
+(2) The Agency may, for the purpose of determining whether or not a person is a fit and proper person for the purposes of this rule,—
 
-- (a) Seek and receive such information as the Director thinks fit; and
+- (a) Seek and receive such information as the Agency thinks fit; and
 - (b) Consider information obtained from any source.
 
-(3) If the Director proposes to take into account any information that is or may be prejudicial to the person, the Director must disclose that information to the person and give the person a reasonable opportunity to refute or comment on it.
+(3) If the Agency proposes to take into account any information that is or may be prejudicial to the person, the Agency must disclose that information to the person and give the person a reasonable opportunity to refute or comment on it.
 
-(4) Nothing in subclause [(3)](#DLM281504) requires the Director to disclose any information the disclosure of which would be likely to endanger the safety of any person.
+(4) Nothing in subclause [(3)](#DLM281504) requires the Agency to disclose any information the disclosure of which would be likely to endanger the safety of any person.
 
 (5) Nothing in this clause limits or affects the provisions of sections [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) and [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) in respect of any transport service driver.
 
 <details><summary>Amendment history</summary>
 
 - Clause 35(1): substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 35(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1) was amended, as from 4 October 1999, by clause [13](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293681) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by inserting the words “, or the holder of,”.
+- Clause 35(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 35(2)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 35(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 35(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1128,17 +1140,36 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 (2) The applicant must comply with the requirements of clauses [10](#DLM281326), [11](#DLM281336), [12](#DLM281337), and [14](#DLM281339).
 
-(3) The applicant must produce a unique identifier as described in section [19(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) for approval by the Director.
+(3) The applicant must produce a unique identifier as described in section [19(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) for approval by the Agency.
 
-### Driver identification card property of Director
+<details><summary>Amendment history</summary>
+
+- Clause 36(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+### Driver identification card property of Agency
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281510"></a>
 
-#### 37 Driver identification card property of Director
+#### 37 Driver identification card property of Agency
 
-(1) A driver identification card issued to a person under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) is the property of the Director.
+(1) A driver identification card issued to a person under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) is the property of the Agency.
 
 (2) A person must surrender his or her driver identification card as and when required under this rule.
+
+<details><summary>Amendment history</summary>
+
+- Clause 37 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 37(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281511"></a>
 
@@ -1195,14 +1226,21 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 #### 40 Special medical examination
 
-(1) The Director may require any of the following persons to undergo a medical examination if he or she considers that there are reasonable grounds to require the person to undergo a medical examination in the interests of public safety:
+(1) The Agency may require any of the following persons to undergo a medical examination if he or she considers that there are reasonable grounds to require the person to undergo a medical examination in the interests of public safety:
 
 - (a) An applicant for a driver licence:
 - (b) An applicant for an endorsement:
 - (c) An applicant for the renewal of a driver licence:
 - (d) An applicant for the renewal of an endorsement.
 
-(2) A licensing agent (other than the Director) may, if the licensing agent considers that there may be grounds for requiring an applicant to be medically examined under subclause [(1)](#DLM281515), refer any application for a driver licence or an endorsement, or for the renewal of a driver licence or an endorsement, to the Director to enable the Director to consider whether to require a medical examination under subclause [(1)](#DLM281515).
+(2) A licensing agent (other than the Agency) may, if the licensing agent considers that there may be grounds for requiring an applicant to be medically examined under subclause [(1)](#DLM281515), refer any application for a driver licence or an endorsement, or for the renewal of a driver licence or an endorsement, to the Agency to enable the Agency to consider whether to require a medical examination under subclause [(1)](#DLM281515).
+
+<details><summary>Amendment history</summary>
+
+- Clause 40(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 40(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281516"></a>
 
@@ -1211,39 +1249,58 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 (1) A medical examination required under clause [40(1)](#DLM281515) must be carried out by—
 
 - (a) A medical practitioner, a optometrist, or a occupational therapist, nominated by the applicant; or
-- (b) A medical practitioner, or a optometrist, or a occupational therapist, nominated by the Director.
+- (b) A medical practitioner, or a optometrist, or a occupational therapist, nominated by the Agency.
 
-(2) The Director may nominate a person under subclause [(1)(b)](#DLM281516) only if—
+(2) The Agency may nominate a person under subclause [(1)(b)](#DLM281516) only if—
 
 - (a) The applicant fails to nominate a person under subclause [(1)(a)](#DLM281516); or
-- (b) The Director is not satisfied that the person nominated by the applicant is appropriately qualified to undertake the medical examination.
+- (b) The Agency is not satisfied that the person nominated by the applicant is appropriately qualified to undertake the medical examination.
 
-(3) A person who is nominated to undertake a medical examination under subclause [(1)](#DLM281516) must be a member of 1 of the class or classes of registered health professional that, in the opinion of the Director, is appropriately qualified to undertake the examination in the particular case.
+(3) A person who is nominated to undertake a medical examination under subclause [(1)](#DLM281516) must be a member of 1 of the class or classes of registered health professional that, in the opinion of the Agency, is appropriately qualified to undertake the examination in the particular case.
 
-(4) A medical examination required under clause [40(1)](#DLM281515) must be carried out having regard to the document issued by the Director entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners.
+(4) A medical examination required under clause [40(1)](#DLM281515) must be carried out having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners.
 
 <details><summary>Amendment history</summary>
 
 - Subclause (1) was amended, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occurs. *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Clause 41(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 41(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 41(2)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 41(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 41(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
 <a id="DLM281518"></a>
 
-#### 42 Powers of Director
+#### 42 Powers of Agency
 
-The Director may decline to issue or renew a driver licence or endorsement or may issue or renew the licence or endorsement with conditions—
+The Agency may decline to issue or renew a driver licence or endorsement or may issue or renew the licence or endorsement with conditions—
 
 - (a) If an applicant refuses or fails to undergo an examination required under clause [40(1)](#DLM281515); or
-- (b) If, following an examination required under clause [40(1)](#DLM281515), the Director—
+- (b) If, following an examination required under clause [40(1)](#DLM281515), the Agency—
   - (i) Is satisfied on medical grounds that the applicant is not a fit and proper person to be granted a driver licence or endorsement of the relevant class or type; or
   - (ii) Considers that, in the interests of public safety, any driver licence or endorsement held by the applicant requires conditions that take into account any relevant physical or mental condition of the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Clause 42 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 42: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 42(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281519"></a>
 
 #### 43 Advice of right to appeal
 
-The Director must give written notice to an applicant whose application for the issue or renewal of a driver licence or endorsement has been declined under clause [42](#DLM281518), or granted subject to conditions under that clause, of the rights of appeal given by section [106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+The Agency must give written notice to an applicant whose application for the issue or renewal of a driver licence or endorsement has been declined under clause [42](#DLM281518), or granted subject to conditions under that clause, of the rights of appeal given by section [106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 43: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### General provision about medical certificates
 
@@ -1259,7 +1316,7 @@ The Director must give written notice to an applicant whose application for the 
 
 (1) A person who is required by this rule to produce a medical certificate to any person must—
 
-- (a) Obtain, from a person who is a member of 1 or more of the class or classes of registered health professional qualified to issue the certificate, a certificate that states whether the person is medically fit to drive under the applicable class of licence or type of endorsement, having regard to the document issued by the Director entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners; and
+- (a) Obtain, from a person who is a member of 1 or more of the class or classes of registered health professional qualified to issue the certificate, a certificate that states whether the person is medically fit to drive under the applicable class of licence or type of endorsement, having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners; and
 - (b) Pay the appropriate fee (if any) specified in or assessed in accordance with regulations made under the Act.
 
 (1A) In the case of a person applying for a driver licence of Classes 2 to 5, a Class 1 medical certificate issued under Part [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and Part 67 of the Civil Aviation Rules may be produced instead of a medical certificate described in subclause [(1)(a)](#DLM281522).
@@ -1282,6 +1339,7 @@ The Director must give written notice to an applicant whose application for the 
 
 <details><summary>Amendment history</summary>
 
+- Clause 44(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1A) was inserted, as from 1 June 2006, by clause [16(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376105) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (2A) was inserted, as from 1 June 2006, by clause [16(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376105) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 
@@ -1293,11 +1351,12 @@ The Director must give written notice to an applicant whose application for the 
 
 (1) This clause applies if a medical certificate is required for the purposes of this rule.
 
-(2) The person who issues the medical certificate must, as soon as practicable, give written notice to the Director of his or her assessment if he or she assesses the applicant as not medically fit to drive a motor vehicle for which a driver licence is required.
+(2) The person who issues the medical certificate must, as soon as practicable, give written notice to the Agency of his or her assessment if he or she assesses the applicant as not medically fit to drive a motor vehicle for which a driver licence is required.
 
 <details><summary>Amendment history</summary>
 
 - Clauses 44A and 44B were inserted, as from 4 December 2006, by clause [8](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386145) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
+- Clause 44A(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1338,9 +1397,9 @@ The Director must give written notice to an applicant whose application for the 
 - (a) Of any of Classes 1L, 2L, 3L, 5L, or 6L; or
 - (b) For a licence of any class if the applicant is required under any other provision of this rule to pass a theory test—
 
-must pass the appropriate theory test approved by the Director in relation to the class of licence sought.
+must pass the appropriate theory test approved by the Agency in relation to the class of licence sought.
 
-(1A) Despite subclause [(1)](#DLM281531), a person does not have to pass the appropriate theory test approved by the Director if,—
+(1A) Despite subclause [(1)](#DLM281531), a person does not have to pass the appropriate theory test approved by the Agency if,—
 
 - (a) At the close of 2 May 1999, the person held a Class LL licence; and
 - (b) The person applies for a Class 3L or Class 5L licence before 3 May 2001.
@@ -1349,8 +1408,10 @@ must pass the appropriate theory test approved by the Director in relation to th
 
 <details><summary>Amendment history</summary>
 
+- Clause 45(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1) was amended, as from 16 January 2006, by section [95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “approved by the Director” for the words “as specified in Schedule 5”. *See* sections [96](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) to [100](../../../act/public/2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 - Subclause (1A) was inserted, as from 4 October 1999, by clause [14](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293682) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
+- Clause 45(1A): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1A) was amended, as from 16 January 2006, by section [95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “approved by the Director” for the words “as specified in Schedule 5”. *See* sections [96](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) to [100](../../../act/public/2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 
 </details>
@@ -1359,10 +1420,11 @@ must pass the appropriate theory test approved by the Director in relation to th
 
 #### 46 Standard for passing theory test
 
-An applicant passes a theory test approved by the Director if the applicant answers correctly the number of questions required to be answered correctly as approved by the Director.
+An applicant passes a theory test approved by the Agency if the applicant answers correctly the number of questions required to be answered correctly as approved by the Agency.
 
 <details><summary>Amendment history</summary>
 
+- Clause 46: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 46 was amended, as from 16 January 2006, by section [95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “approved by the Director” for the words “in Schedule 5”. *See* sections [96](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) to [100](../../../act/public/2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 - Clause 46 was amended, as from 16 January 2006, by section [95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “as approved by the Director” for the words “as specified in Schedule 5”. *See* sections [96](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) to [100](../../../act/public/2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 
@@ -1394,7 +1456,7 @@ A theory test must be conducted by a licensing agent or a testing officer.
 
 (6) Except as provided in subclause [(7)](#DLM281540) or clause [53](#DLM281558), the applicant must take the practical driving test in a vehicle to which the class of licence sought relates in accordance with Schedule [3](#DLM282246).
 
-(7) An applicant may take the practical driving test in an appropriately configured or loaded vehicle of a class other than that to which the class of licence sought relates if the Director approves the use of that other vehicle for the test.
+(7) An applicant may take the practical driving test in an appropriately configured or loaded vehicle of a class other than that to which the class of licence sought relates if the Agency approves the use of that other vehicle for the test.
 
 <details><summary>Amendment history</summary>
 
@@ -1403,6 +1465,7 @@ A theory test must be conducted by a licensing agent or a testing officer.
 - Subclause (5A) was inserted, as from 1 July 2006, by clause [17(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376106) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (6) was amended, as from 4 October 1999, by clause [15(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293683) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by inserting the words “subclause (7) or”.
 - Subclause (7) was inserted, as from 4 October 1999, by clause [15(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293683) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
+- Clause 48(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1477,11 +1540,12 @@ An applicant passes a practical driving test in Schedule [6](#DLM282254) if the 
 - (a) a person referred to in subclause [(1)](#DLM281553); or
 - (b) an approved motorcycle instructor.
 
-(3) The Director may approve a motorcycle instructor to conduct the test referred to in subclause [(2)](#DLM281553).
+(3) The Agency may approve a motorcycle instructor to conduct the test referred to in subclause [(2)](#DLM281553).
 
 <details><summary>Amendment history</summary>
 
 - Clause 52 was substituted, as from 1 June 2006, by clause [19](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376108) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 52(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1551,20 +1615,25 @@ A person undertaking a test required under this Part must present to the person 
 
 #### 56 Conditions relating to physical disability
 
-(1) The Director may direct that a person may drive a motor vehicle only if the person complies with 1 or more of the following conditions:
+(1) The Agency may direct that a person may drive a motor vehicle only if the person complies with 1 or more of the following conditions:
 
-- (a) The person uses correcting lenses, an occluder covering 1 eye, aids to hearing, or artificial limbs, that the Director considers are appropriate; or
-- (b) The person drives the vehicle during periods, and under circumstances, that the Director considers are appropriate given—
+- (a) The person uses correcting lenses, an occluder covering 1 eye, aids to hearing, or artificial limbs, that the Agency considers are appropriate; or
+- (b) The person drives the vehicle during periods, and under circumstances, that the Agency considers are appropriate given—
   - (i) The person's physical or mental condition at the time of application; or
   - (ii) The outcome of a review of the person's fitness to drive under clause [77(1)](#DLM281931); or
 - (c) The vehicle is specially adapted or has specified features; or
-- (d) The person consults with a medical practitioner, optometrist, or occupational therapist at intervals specified by the Director.
+- (d) The person consults with a medical practitioner, optometrist, or occupational therapist at intervals specified by the Agency.
 
-(2) The Director must notify a person on whose driver licence or endorsement conditions have been imposed under subclause [(1)](#DLM281564) of the rights of appeal given by section [106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+(2) The Agency must notify a person on whose driver licence or endorsement conditions have been imposed under subclause [(1)](#DLM281564) of the rights of appeal given by section [106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 56(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 56(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 56(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 56(1)(d): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1)(d) was amended, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occurs. *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Clause 56(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1572,11 +1641,12 @@ A person undertaking a test required under this Part must present to the person 
 
 #### 57 Condition imposed on Class 1R licence in relation to driving motor vehicle with automatic transmission
 
-The Director must impose a condition on a person's Class 1R licence permitting the person to drive only a motor vehicle with an automatic transmission if, when obtaining a Class 1R licence, the person passes the restricted licence test under clause [48(5)](#DLM281540) in a motor vehicle with an automatic transmission.
+The Agency must impose a condition on a person's Class 1R licence permitting the person to drive only a motor vehicle with an automatic transmission if, when obtaining a Class 1R licence, the person passes the restricted licence test under clause [48(5)](#DLM281540) in a motor vehicle with an automatic transmission.
 
 <details><summary>Amendment history</summary>
 
 - Clause 57 was substituted, as from 1 June 2006, by clause [20](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376111) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 57: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1641,13 +1711,14 @@ A condition under clause [57](#DLM281566) does not apply if the person is drivin
 
 (2) A driver licence that is replaced under this rule must be issued with an expiry date that is the same as the expiry date of the licence being replaced, except that if a replacement licence is issued under clause [74(4)](#DLM281927) with an expiry date that is more than 10 years after the date of the issue of the licence, the licence expires on the date specified on the licence.
 
-(2A) Despite subclause [(1)](#DLM281575), the Director may extend the period of validity of a driver licence by not more than 1 year.
+(2A) Despite subclause [(1)](#DLM281575), the Agency may extend the period of validity of a driver licence by not more than 1 year.
 
 (3) The period of validity of a driver licence is not affected by the holder obtaining a driver licence or endorsement of any other class or type.
 
 <details><summary>Amendment history</summary>
 
 - Subclause (2A) was inserted, as from 1 June 2006, by clause [22](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376115) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 60(2A): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1684,8 +1755,8 @@ A driver licence (other than a temporary driver licence) must have the following
   - (i) For a full driver licence, green:
   - (ii) For a restricted driver licence, yellow:
   - (iii) For a learner driver licence, blue:
-  - (iv) For a limited licence, such background colour as the Director considers desirable to protect the integrity of the licence:
-  - (v) For a driver licence if the holder holds licences to which 2 or more of paragraphs [(i) to (iv)](#DLM281580) apply, such background colour as the Director considers desirable to protect the integrity of the licence:
+  - (iv) For a limited licence, such background colour as the Agency considers desirable to protect the integrity of the licence:
+  - (v) For a driver licence if the holder holds licences to which 2 or more of paragraphs [(i) to (iv)](#DLM281580) apply, such background colour as the Agency considers desirable to protect the integrity of the licence:
 - (c) The words **NEW ZEALAND DRIVER LICENCE**:
 - (d) The word **LEARNER**, if the driver licence is a learner licence:
 - (e) The words **LIMITED LICENCE**, if the driver licence is a limited licence issued under section [105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Act:
@@ -1698,6 +1769,13 @@ A driver licence (other than a temporary driver licence) must have the following
   - (iii) A ghosted image of a photographic image:
   - (iv) A holographic image:
 - (j) The expiry date of each endorsement held by the holder of the licence.
+
+<details><summary>Amendment history</summary>
+
+- Clause 62(b)(iv): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 62(b)(v): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281581"></a>
 
@@ -1839,7 +1917,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 67 Renewal of driver licence
 
-(1) The Director may from time to time, on the application of the holder of a licence, whether made before or after the expiry of the licence, renew the licence.
+(1) The Agency may from time to time, on the application of the holder of a licence, whether made before or after the expiry of the licence, renew the licence.
 
 (2) A person is entitled to have his or her driver licence renewed if the person—
 
@@ -1869,6 +1947,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 <details><summary>Amendment history</summary>
 
+- Clause 67(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2)(c) and (d) were substituted, as from 1 June 2006, by clause [24(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376117) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (2)(d) was substituted, as from 4 December 2006, by clause [10(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386151) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Subclause (2)(e) was substituted, as from 1 June 2006, by clause [24(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376117) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -1887,7 +1966,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 67A Reinstatement of driver licence after end of disqualification
 
-(1) The Director may, from time to time, on the application of a person who has been disqualified for more than 12 months, reinstate that person's licence.
+(1) The Agency may, from time to time, on the application of a person who has been disqualified for more than 12 months, reinstate that person's licence.
 
 (2) A person is entitled to have his or her driver licence reinstated if—
 
@@ -1918,6 +1997,7 @@ I put “clause” inside the \<insertwords\> tags so as to link the whole phras
 <details><summary>Amendment history</summary>
 
 - Clause 67A was inserted, as from 16 January 2006, by section [95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) to [100](../../../act/public/2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Clause 67A(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2)(d) was substituted, as from 4 December 2006, by clause [11(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Subclause (2)(f)(i)(B) was amended, as from 4 December 2006, by clause [11(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152) by omitting the expression “, 49,”.
 - Subclause (2)(g)(ii) was amended, as from 4 December 2006, by clause [11(3)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152) by substituting the expression “(5), or (5A)” for the expression “or (5)”.
@@ -1950,7 +2030,13 @@ I put “clause” inside the \<insertwords\> tags so as to link the whole phras
 
 #### 69 Renewal of endorsement
 
-The Director may from time to time, on the application of the holder of an endorsement, renew the endorsement.
+The Agency may from time to time, on the application of the holder of an endorsement, renew the endorsement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 69: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281913"></a>
 
@@ -1969,7 +2055,7 @@ The Director may from time to time, on the application of the holder of an endor
 - (b) In the case of an application for the renewal of an endorsement that was issued for a period of 5 years, the person produces a medical certificate in accordance with clause [44](#DLM281522); and
 - (ba) In the case of an application for the renewal of an endorsement that was issued for a period of less than 5 years, the person produces a medical certificate in accordance with clause [44](#DLM281522) if the person has not, within the 5 years immediately preceding the date of the application, produced a certificate that complies with the requirements of clause [44](#DLM281522); and
 - (c) The person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of the endorsement and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (d) The Director is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of the endorsement.
+- (d) The Agency is satisfied in accordance with clause [35(1)](#DLM281504) that the person is a fit and proper person to be the holder of the endorsement.
 
 (3) A person is entitled to have his or her dangerous goods endorsement renewed, for a period of 5 years from the date of the expiry of the endorsement, or the date of renewal, whichever is later, if the person—
 
@@ -1983,6 +2069,7 @@ The Director may from time to time, on the application of the holder of an endor
 - Subclause (1A) was inserted, as from 1 June 2006, by clause [26(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376119) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (2) was amended, as from 1 June 2006, by clause [26(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376119) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by inserting the words “, for a period of 1 year or 5 years from the date of the expiry of the endorsement, or the date of renewal, whichever is later,” after the word “renewed”.
 - Subclause (2)(b) was substituted and subclause (2)(ba) was inserted, as from 4 October 1999, by clause [18(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293687) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
+- Clause 70(2)(d): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (3) was amended, as from 1 June 2006, by clause [26(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376119) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by inserting the words “, for a period of 5 years from the date of the expiry of the endorsement, or the date of renewal, whichever is later,” after the word “renewed”.
 - Subclause (2)(c) was amended, as from 4 October 1999, by clause [18(3)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293687) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by substituting the words “during the period of validity of the endorsement” for the word “for a further period of 5 years”.
 
@@ -2024,12 +2111,18 @@ A person who is absent from New Zealand, imprisoned, or an in-patient in hospita
 
 #### 73 Renewal of driver identification card
 
-(1) The Director may from time to time, on the application of the holder of a driver identification card, made before or after the expiry of the card, renew the card.
+(1) The Agency may from time to time, on the application of the holder of a driver identification card, made before or after the expiry of the card, renew the card.
 
 (2) A person may apply for the renewal of a driver identification card by—
 
 - (a) Making an application in accordance with clause [9](#DLM281324); and
 - (b) Complying with the requirements of clauses [10](#DLM281326), [11](#DLM281336), [12](#DLM281337), and [14](#DLM281339).
+
+<details><summary>Amendment history</summary>
+
+- Clause 73(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### Replacement of driver licence or driver identification card
 
@@ -2037,13 +2130,13 @@ A person who is absent from New Zealand, imprisoned, or an in-patient in hospita
 
 #### 74 Replacement of driver licence or driver identification card if lost, stolen, etc
 
-(1) The Director may, on the application of the holder of a driver licence or a driver identification card, issue a replacement driver licence or driver identification card.
+(1) The Agency may, on the application of the holder of a driver licence or a driver identification card, issue a replacement driver licence or driver identification card.
 
 (2) The holder of a driver licence or a driver identification card must apply for a replacement driver licence or driver identification card, as the case may be, if—
 
 - (a) It is lost, stolen, destroyed, defaced, mutilated, or becomes illegible; or
 - (b) The holder's name is changed from that recorded on the licence and in the person's driver licence records, or on the driver identification card; or
-- (c) In the opinion of the Director, the holder's appearance has changed significantly from that recorded on the licence or driver identification card.
+- (c) In the opinion of the Agency, the holder's appearance has changed significantly from that recorded on the licence or driver identification card.
 
 (3) A person is entitled to be issued with a replacement driver licence or driver identification card if the person—
 
@@ -2061,21 +2154,41 @@ the replacement licence may be issued with an expiry date that is 10 years after
 
 (5) A driver identification card that is replaced under this clause must be issued with an expiry date that is the same as the expiry date of the card being replaced.
 
+<details><summary>Amendment history</summary>
+
+- Clause 74(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 74(2)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM281928"></a>
 
 #### 75 Replacement of driver licence or driver identification card if surrendered
 
-(1) The Director must issue a replacement licence or driver identification card to a person who surrenders a driver licence under section [30](../../../act/public/1998/110-land-transport-act-1998.md#DLM434583) of the Act, or delivers a driver licence or driver identification card to the Director under clause [84](#DLM281955) or clause [85](#DLM281956), for those classes of licence or types of endorsement held by the person (if any) that have not been revoked or surrendered.
+(1) The Agency must issue a replacement licence or driver identification card to a person who surrenders a driver licence under section [30](../../../act/public/1998/110-land-transport-act-1998.md#DLM434583) of the Act, or delivers a driver licence or driver identification card to the Agency under clause [84](#DLM281955) or clause [85](#DLM281956), for those classes of licence or types of endorsement held by the person (if any) that have not been revoked or surrendered.
 
 (2) A driver identification card that is replaced under this clause must be issued with an expiry date that is the same as the expiry date of the card being replaced.
+
+<details><summary>Amendment history</summary>
+
+- Clause 75(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281929"></a>
 
 #### 76 Discovery of replaced licence or driver identification card
 
-(1) A person to whom a replacement driver licence or driver identification card has been issued under clause [74](#DLM281927) must surrender the person's previous driver licence or driver identification card to the Director if the previous driver licence or driver identification card subsequently comes into the person's possession.
+(1) A person to whom a replacement driver licence or driver identification card has been issued under clause [74](#DLM281927) must surrender the person's previous driver licence or driver identification card to the Agency if the previous driver licence or driver identification card subsequently comes into the person's possession.
 
-(2) A person who has been issued with a replacement driver licence or driver identification card must advise the Director if that person becomes aware that another person has the previous driver licence or driver identification card.
+(2) A person who has been issued with a replacement driver licence or driver identification card must advise the Agency if that person becomes aware that another person has the previous driver licence or driver identification card.
+
+<details><summary>Amendment history</summary>
+
+- Clause 76(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 76(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281930"></a>
 
@@ -2085,37 +2198,44 @@ the replacement licence may be issued with an expiry date that is 10 years after
 
 #### 77 Requirements for tests, medical examinations, and approved courses
 
-(1) The Director may, if he or she considers that the holder of a class of driver licence or a type of endorsement may not be a fit and proper person to continue to hold that class of licence or type of endorsement and that further information would assist the Director to make a determination, require the person to do 1 or more of the following:
+(1) The Agency may, if it considers that the holder of a class of driver licence or a type of endorsement may not be a fit and proper person to continue to hold that class of licence or type of endorsement and that further information would assist the Agency to make a determination, require the person to do 1 or more of the following:
 
 - (a) undergo a medical examination, pass a test, or successfully complete a course approved under clause [93](#DLM281990) that the person would be required to undergo, pass, or complete as an applicant for the class of licence or type of endorsement held:
 - (b) Produce any certificate that the person would be required to produce as an applicant for the class of licence or type of endorsement held:
-- (c) undergo any other medical examination, pass any other test, or successfully complete any other course approved under clause [93](#DLM281990) that the Director considers to be relevant and reasonable in the circumstances, having regard to the classes of licence and types of endorsement (if any) held by the person.
+- (c) undergo any other medical examination, pass any other test, or successfully complete any other course approved under clause [93](#DLM281990) that the Agency considers to be relevant and reasonable in the circumstances, having regard to the classes of licence and types of endorsement (if any) held by the person.
 
 (2) A test, medical examination, or course required under subclause [(1)](#DLM281931) must be carried out by a medical practitioner, optometrist, occupational therapist, testing officer, or approved course provider nominated by—
 
 - (a) the applicant or holder of the driver licence or endorsement; or
-- (b) the Director.
+- (b) the Agency.
 
-(3) The Director may nominate a person under subclause [(2)(b)](#DLM281931) only if—
+(3) The Agency may nominate a person under subclause [(2)(b)](#DLM281931) only if—
 
 - (a) The person required to undertake the test, medical examination, or approved course fails to nominate a person under subclause [(2)(a)](#DLM281931); or
-- (b) The Director is not satisfied that the person nominated by the person required to undertake the test or examination is appropriately qualified to carry out the test, medical examination, or approved course.
+- (b) The Agency is not satisfied that the person nominated by the person required to undertake the test or examination is appropriately qualified to carry out the test, medical examination, or approved course.
 
-(4) A person who is nominated to carry out a medical examination under subclause [(2)](#DLM281931) must be a member of 1 of the class or classes of registered health professional that, in the opinion of the Director, is appropriately qualified to undertake the examination in the particular case.
+(4) A person who is nominated to carry out a medical examination under subclause [(2)](#DLM281931) must be a member of 1 of the class or classes of registered health professional that, in the opinion of the Agency, is appropriately qualified to undertake the examination in the particular case.
 
-(5) A medical examination required under subclause [(1)](#DLM281931) must be carried out having regard to the document issued by the Director entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners.
+(5) A medical examination required under subclause [(1)](#DLM281931) must be carried out having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners.
 
 <details><summary>Amendment history</summary>
 
 - The heading to clause 77 was substituted, as from 1 June 2006, by clause [29(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 77(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1)(a) was substituted, as from 1 June 2006, by clause [29(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (1)(c) was substituted, as from 1 June 2006, by clause [29(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 77(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2) was amended, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occured. *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 - Subclause (2) was substituted, as from 1 June 2006, by clause [29(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 77(2)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 77(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (3)(a) was amended, as from 1 June 2006, by clause [29(5)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by substituting the words “test, medical examination, or approved course” for the words “test or medical examination”.
+- Clause 77(3)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (3)(b) was amended, as from 1 June 2006, by clause [29(6)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by substituting the words “test, medical examination, or approved course” for the words “test or examination”.
+- Clause 77(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (4) was amended, as from 1 June 2006, by clause [29(7)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by substituting the words “carry out” for the word “undertake”.
 - Subclause (4) was amended, as from 1 June 2006, by clause [29(7)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by substituting the expression “subclause (2)” for the expression “subclause (1)”.
+- Clause 77(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2128,9 +2248,9 @@ the replacement licence may be issued with an expiry date that is 10 years after
 - (a) The reasons for the requirement; and
 - (b) one of the following:
   - (i) the date, time, and place of the required medical examination or test (if applicable) and the date by which, and the place at which, any required certificate must be produced; or
-  - (ii) that the holder of the driver licence or the endorsement must contact the Director within a stated period to arrange the date, time, and place of the required medical examination or test and the date by which, and the place at which, any required certificate must be produced, if applicable; or
+  - (ii) that the holder of the driver licence or the endorsement must contact the Agency within a stated period to arrange the date, time, and place of the required medical examination or test and the date by which, and the place at which, any required certificate must be produced, if applicable; or
   - (iii) the date by which the approved course must be completed; and
-- (c) That, if the person does not comply with the Director's requirement, the Director has the power to impose conditions, or revoke the relevant driver licence or endorsement in accordance with clause [82](#DLM281950); and
+- (c) That, if the person does not comply with the Agency’s requirement, the Agency has the power to impose conditions, or revoke the relevant driver licence or endorsement in accordance with clause [82](#DLM281950); and
 - (d) The details of any requirement imposed under clause [77(2)(b)](#DLM281931).
 
 (2) A notice issued under subclause [(1)](#DLM281941) must be in writing and must be delivered to the person to whom it concerns more than 5 working days before any date, or the expiry of the period, specified in the notice under subclause [(1)(b)](#DLM281941).
@@ -2138,6 +2258,8 @@ the replacement licence may be issued with an expiry date that is 10 years after
 <details><summary>Amendment history</summary>
 
 - Subclause (1)(b) was substituted, as from 1 June 2006, by clause [30](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376123) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 78(1)(b)(ii): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 78(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2150,12 +2272,13 @@ the replacement licence may be issued with an expiry date that is 10 years after
 - (a) Comply with the requirement, and pay the appropriate fee (if any) specified in or assessed in accordance with regulations made under the Act; or
 - (b) Surrender the person's driver licence (including any endorsement held by the person), and the person's driver identification card (if any).
 
-(2) A person may surrender a driver licence under subclause [(1)(b)](#DLM281943) by notifying the Director of that fact and delivering the driver licence and driver identification card (if any) to the Director.
+(2) A person may surrender a driver licence under subclause [(1)(b)](#DLM281943) by notifying the Agency of that fact and delivering the driver licence and driver identification card (if any) to the Agency.
 
 <details><summary>Amendment history</summary>
 
 - The heading to clause 79 was amended, as from 1 June 2006, by clause [31(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376124) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by adding the words “, or complete approved course”.
 - Subclause (1) was amended, as from 1 June 2006, by clause [31(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376124) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by inserting the words “or to complete an approved course,” after the expression “examination,”.
+- Clause 79(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2165,7 +2288,7 @@ the replacement licence may be issued with an expiry date that is 10 years after
 
 #### 80 Suspending driver licence for medical reasons
 
-(1) The Director may, if he or she considers that allowing a person to continue to hold a driver licence is, for medical reasons, a significant risk to public safety, issue a notice suspending that person's driver licence until a medical examination has been completed and reviewed.
+(1) The Agency may, if it considers that allowing a person to continue to hold a driver licence is, for medical reasons, a significant risk to public safety, issue a notice suspending that person's driver licence until a medical examination has been completed and reviewed.
 
 (2) A notice issued under subclause [(1)](#DLM281947) must be in writing and must—
 
@@ -2174,9 +2297,17 @@ the replacement licence may be issued with an expiry date that is 10 years after
 - (c) State the period of suspension of the driver licence; and
 - (d) Outline the rights of appeal given by section [106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
 
-(3) The period of suspension of a driver licence specified under subclause [(2)(c)](#DLM281947) must not exceed the period that, in the opinion of the Director, will reasonably be required to determine whether conditions should be imposed on the licence or the licence should be revoked.
+(3) The period of suspension of a driver licence specified under subclause [(2)(c)](#DLM281947) must not exceed the period that, in the opinion of the Agency, will reasonably be required to determine whether conditions should be imposed on the licence or the licence should be revoked.
 
-(4) The Director may at any time withdraw a suspension imposed under this clause.
+(4) The Agency may at any time withdraw a suspension imposed under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Clause 80(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 80(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 80(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281948"></a>
 
@@ -2195,8 +2326,8 @@ the replacement licence may be issued with an expiry date that is 10 years after
 (1) A person may be issued with a notice under subclause [(2)](#DLM281950) if—
 
 - (a) The person fails to comply with a requirement under clause [77](#DLM281931) in the manner specified in clause [78(1)(b)](#DLM281941); or
-- (b) the person fails to pass a test or successfully complete an approved course that the Director has required the person to undergo or complete; or
-- (c) The Director is satisfied that the person has ceased to be a fit and proper person to hold an endorsement; or
+- (b) the person fails to pass a test or successfully complete an approved course that the Agency has required the person to undergo or complete; or
+- (c) the Agency is satisfied that the person has ceased to be a fit and proper person to hold an endorsement; or
 - (d) In the opinion of a optometrist, a medical practitioner, or a occupational therapist, the person is one whose physical or mental condition is such that, in the interests of public safety, the person—
   - (i) Should not be permitted to drive motor vehicles of a specified class or classes; or
   - (ii) Should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; or
@@ -2204,7 +2335,7 @@ the replacement licence may be issued with an expiry date that is 10 years after
 - (f) The person holds a testing officer endorsement and fails to comply with clause [32](#DLM281396); or
 - (g) the person is the holder of a passenger endorsement and has been prohibited from holding or obtaining a passenger endorsement under [section 29A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434566) of the Act.
 
-(2) The Director may, if he or she considers it appropriate to do so, issue 1 or more of the following notices to a person to whom this clause applies:
+(2) The Agency may, if it considers it appropriate to do so, issue 1 or more of the following notices to a person to whom this clause applies:
 
 - (a) A notice revoking a driver licence:
 - (b) A notice revoking an endorsement:
@@ -2220,14 +2351,18 @@ the replacement licence may be issued with an expiry date that is 10 years after
 
 (4) A notice issued to a person under subclause [(2)](#DLM281950) may apply to a particular class of licence or type of endorsement or to every class of driver licence or type of endorsement held by the person.
 
-(5) The period specified under subclause [(3)(b)](#DLM281950) must not exceed a period that the Director considers to be reasonable in the circumstances.
+(5) The period specified under subclause [(3)(b)](#DLM281950) must not exceed a period that the Agency considers to be reasonable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
 - Subclause (1)(b) was substituted, as from 1 June 2006, by clause [32](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376125) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 82(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 82(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1)(d) was amended, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occured. *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 - Clause 82(1)(f): amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 82(1)(g): added, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 82(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 82(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2248,7 +2383,13 @@ the replacement licence may be issued with an expiry date that is 10 years after
 
 #### 84 Surrender of driver identification card that has been suspended or revoked
 
-The holder of a driver licence or an endorsement that has been suspended or revoked under any provision, on receiving notice of the suspension or revocation, must, in addition to complying with section [19](../../../act/public/1998/110-land-transport-act-1998.md#DLM434536) or section [30](../../../act/public/1998/110-land-transport-act-1998.md#DLM434583) of the Act, immediately surrender any driver identification card held by the person by delivering the card to the Director.
+The holder of a driver licence or an endorsement that has been suspended or revoked under any provision, on receiving notice of the suspension or revocation, must, in addition to complying with section [19](../../../act/public/1998/110-land-transport-act-1998.md#DLM434536) or section [30](../../../act/public/1998/110-land-transport-act-1998.md#DLM434583) of the Act, immediately surrender any driver identification card held by the person by delivering the card to the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Clause 84: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281956"></a>
 
@@ -2256,12 +2397,14 @@ The holder of a driver licence or an endorsement that has been suspended or revo
 
 The holder of a driver licence or an endorsement may surrender 1 or more classes of driver licence or 1 or more types of endorsement—
 
-- (a) by notifying the Director that the person is surrendering 1 or more classes of driver licence or 1 or more types of endorsement; and
-- (b) by delivering the driver licence and driver identification card (if any) to the Director.
+- (a) by notifying the Agency that the person is surrendering 1 or more classes of driver licence or 1 or more types of endorsement; and
+- (b) by delivering the driver licence and driver identification card (if any) to the Agency.
 
 <details><summary>Amendment history</summary>
 
 - Clause 85 was substituted, as from 1 June 2006, by clause [33](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376126) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 85(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2269,31 +2412,31 @@ The holder of a driver licence or an endorsement may surrender 1 or more classes
 
 #### 85A Reinstatement of surrendered driver licence or endorsement
 
-(1) A person who has surrendered 1 or more classes of driver licence or 1 or more types of endorsement under clause [85](#DLM281956) may apply to the Director for reinstatement of the classes of licence or types of endorsement in accordance with subclause [(4)](#DLM281958), subclause [(5)](#DLM281958), subclause [(6)](#DLM281958), or subclause [(7)](#DLM281958), as the case may be.
+(1) A person who has surrendered 1 or more classes of driver licence or 1 or more types of endorsement under clause [85](#DLM281956) may apply to the Agency for reinstatement of the classes of licence or types of endorsement in accordance with subclause [(4)](#DLM281958), subclause [(5)](#DLM281958), subclause [(6)](#DLM281958), or subclause [(7)](#DLM281958), as the case may be.
 
-(2) The Director may reinstate a surrendered driver licence or an endorsement in accordance with this clause.
+(2) The Agency may reinstate a surrendered driver licence or an endorsement in accordance with this clause.
 
-(3) Before reinstating a surrendered driver licence or an endorsement, the Director may require the applicant to satisfy 1 or more of the requirements in clause [77(1)](#DLM281931).
+(3) Before reinstating a surrendered driver licence or an endorsement, the Agency may require the applicant to satisfy 1 or more of the requirements in clause [77(1)](#DLM281931).
 
-(4) The Director may reinstate a surrendered driver licence, even if the licence has expired, provided—
+(4) The Agency may reinstate a surrendered driver licence, even if the licence has expired, provided—
 
 - (a) the driver licence has not been surrendered for more than 5 years; and
 - (b) the driver licence has not been expired for more than 5 years; and
 - (c) the applicant complies with the applicable requirements in clause [67(2)(a)](#DLM281590), [(b)](#DLM281590), [(c)](#DLM281590), and [(d)](#DLM281590) (which relates to the renewal of a driver licence).
 
-(5) The Director may reinstate a surrendered special-type vehicle endorsement, even if the endorsement has expired, provided—
+(5) The Agency may reinstate a surrendered special-type vehicle endorsement, even if the endorsement has expired, provided—
 
 - (a) the endorsement has not been surrendered for more than 5 years; and
 - (b) the endorsement has not been expired for more than 5 years; and
 - (c) the applicant complies with clause [71(2)(a)](#DLM281921) (which relates to the renewal of special-type vehicle endorsements).
 
-(6) The Director may reinstate a surrendered passenger, vehicle recovery, driving instructor, or testing officer endorsement, even if the endorsement has expired, provided—
+(6) The Agency may reinstate a surrendered passenger, vehicle recovery, driving instructor, or testing officer endorsement, even if the endorsement has expired, provided—
 
 - (a) the endorsement has not been surrendered for more than 5 years; and
 - (b) the endorsement has not been expired for more than 5 years; and
 - (c) the applicant complies with clause [70(2)](#DLM281913) as it relates to the endorsements referred to in this subclause.
 
-(7) The Director may reinstate a surrendered dangerous goods endorsement only if—
+(7) The Agency may reinstate a surrendered dangerous goods endorsement only if—
 
 - (a) the endorsement has not expired; and
 - (b) the applicant complies with clause [70(3)](#DLM281913) (which relates to the renewal of a dangerous goods endorsement).
@@ -2301,6 +2444,13 @@ The holder of a driver licence or an endorsement may surrender 1 or more classes
 <details><summary>Amendment history</summary>
 
 - Clause 85A was inserted, as from 1 June 2006, by clause [33](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376126) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 85A(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85A(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85A(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85A(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85A(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85A(6): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 85A(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2312,28 +2462,32 @@ The holder of a driver licence or an endorsement may surrender 1 or more classes
 
 (1) A person whose driver licence or endorsement has been revoked on medical grounds may apply for a replacement driver licence or replacement endorsement of the same class or type as the licence or endorsement that was revoked, if—
 
-- (a) The person provides the Director with a medical certificate issued in accordance with clause [44](#DLM281522) stating that the person is now medically fit to drive; and
+- (a) The person provides the Agency with a medical certificate issued in accordance with clause [44](#DLM281522) stating that the person is now medically fit to drive; and
 - (ab) the person passes the on-road safety test, if referred for the test under clause [44B](#DLM281527); and
-- (b) The Director notifies the person that he or she is satisfied that the person's medical condition has improved.
+- (b) The Agency notifies the person that it is satisfied that the person's medical condition has improved.
 
 (2) A person who satisfies the requirements of subclause [(1)](#DLM281961) is entitled to be issued with a replacement driver licence of the appropriate class or a replacement endorsement of the appropriate type if—
 
 - (a) The person makes an application in accordance with clause [9](#DLM281324) and complies with the requirements of clauses [10 to 14](#DLM281326):
 - (b) The person consents to the carrying out of checks as to whether or not the person is a fit and proper person, if the endorsement is an endorsement for which a fit and proper person check is required, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (c) The person is, in the opinion of the Director, a fit and proper person, in accordance with the criteria specified in the table to clause [35(1)](#DLM281504), to be the holder of an endorsement of that type; and
+- (c) The person is, in the opinion of the Agency, a fit and proper person, in accordance with the criteria specified in the table to clause [35(1)](#DLM281504), to be the holder of an endorsement of that type; and
 - (d) In a case where the period since the driver licence or endorsement was revoked is more than 12 months, the person—
   - (i) Passes the appropriate theory test or tests under clause [45](#DLM281531) for the class of driver licence that the person is applying to have replaced; and
   - (ii) Passes or successfully completes the appropriate practical driving test in accordance with clauses [48](#DLM281540) and [53](#DLM281558) for that class of driver licence, or the applicable course specified in clause [93](#DLM281990) for that type of endorsement.
 
-(3) If a person to whom subclause [(2)(d)](#DLM281961) applies complies with subclause [(2)(d)(i)](#DLM281961), the Director may, if the person has applied for a replacement driver licence, issue a replacement licence subject to the condition specified in clause [16(1)(a)](#DLM281347).
+(3) If a person to whom subclause [(2)(d)](#DLM281961) applies complies with subclause [(2)(d)(i)](#DLM281961), the Agency may, if the person has applied for a replacement driver licence, issue a replacement licence subject to the condition specified in clause [16(1)(a)](#DLM281347).
 
 (4) A condition imposed under subclause [(3)](#DLM281961) continues in force until the person to whom it applies complies with subclause [(2)(d)(ii)](#DLM281961).
 
 <details><summary>Amendment history</summary>
 
+- Clause 86(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1)(ab) was inserted, as from 4 December 2006, by clause [13(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386154) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
+- Clause 86(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2)(b) was amended, as from 4 October 1999, by clause [19](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293688) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by substituting the words “during the period of validity of the endorsement” for the words “for a further period of 5 years”.
+- Clause 86(2)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2)(d)(ii) was amended, as from 4 December 2006, by clause [13(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386154) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152) by omitting the expression “, 49,”.
+- Clause 86(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2372,7 +2526,7 @@ If a driver licence expires during the period while the licence is suspended, or
 
 - (a) a diplomatic representative at a high commission, embassy, or consulate; or
 - (b) the overseas issuing authority; or
-- (c) a translation service acceptable to the Director.
+- (c) a translation service acceptable to the Agency.
 
 <details><summary>Amendment history</summary>
 
@@ -2386,6 +2540,7 @@ If a driver licence expires during the period while the licence is suspended, or
 - Subclause (2)(c) was amended, as from 1 June 2006, by clause [34(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84) by adding the expression “; or”.
 - Subclause (2)(d) was inserted, as from 1 June 2006, by clause [34(5)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (3) was inserted, as from 1 June 2006, by clause [34(6)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376129) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 88(3) **accurate English translation** paragraph (c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2443,13 +2598,15 @@ If a driver licence expires during the period while the licence is suspended, or
 (1) A person who applies for a New Zealand driver licence under clause [89](#DLM281980) is not required—
 
 - (a) to comply with the minimum time requirements prescribed in the tables to clauses [15](#DLM281342), [17](#DLM281351), and [19](#DLM281356); or
-- (b) to sit the appropriate practical driving test required by clause [89(2)(c)](#DLM281980) if he or she has held, for at least 2 years, a valid overseas driver licence or permit issued in a country specified in Schedule [8](#DLM282614) or in any other country notified by the Director in the *Gazette* in accordance with subclause [(2)](#DLM281983).
+- (b) to sit the appropriate practical driving test required by clause [89(2)(c)](#DLM281980) if he or she has held, for at least 2 years, a valid overseas driver licence or permit issued in a country specified in Schedule [8](#DLM282614) or in any other country notified by the Agency in the *Gazette* in accordance with subclause [(2)](#DLM281983).
 
-(2) For the purpose of subclause [(1)(b)](#DLM281983), the Director may approve, by notice in the *Gazette*, any country not specified in Schedule [8](#DLM282614).
+(2) For the purpose of subclause [(1)(b)](#DLM281983), the Agency may approve, by notice in the *Gazette*, any country not specified in Schedule [8](#DLM282614).
 
 <details><summary>Amendment history</summary>
 
 - Clause 89A was inserted, as from 1 June 2006, by clause [36](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376133) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 89A(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 89A(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2468,23 +2625,36 @@ If the driver licence or permit referred to in paragraph [(a)](#DLM281967) or [(
 - (a) The person's employment as a member of the staff of a diplomatic mission or a consular post in New Zealand; or
 - (b) The person's employment as a member of the private staff of a person referred to in paragraph [(a)](#DLM281986).
 
-(2) A person to whom this clause applies may, on application to the Secretary of Foreign Affairs and Trade, be issued by the Director with a driver licence if that person holds 1 or more of the licences or permits referred to in paragraphs [(a)](#DLM281967) and [(b)](#DLM281967) of clause 88(1).
+(2) A person to whom this clause applies may, on application to the Secretary of Foreign Affairs and Trade, be issued by the Agency with a driver licence if that person holds 1 or more of the licences or permits referred to in paragraphs [(a)](#DLM281967) and [(b)](#DLM281967) of clause 88(1).
 
 (3) A driver licence issued under this clause—
 
 - (a) Must authorise the person to drive the same types of motor vehicle as the licences or permits referred to in clause [88(1)](#DLM281967); and
-- (b) May be subject to conditions specified by the Director; and
+- (b) May be subject to conditions specified by the Agency; and
 - (c) Expires when the first of the following situations occurs:
   - (i) The holder no longer meets the requirements of subclause [(1)](#DLM281986) under which the holder was issued with a New Zealand driver licence; or
   - (ii) The relevant mission or consular post is notified, through the Secretary of Foreign Affairs and Trade, that the driver licence has been revoked; or
   - (iii) An order is made disqualifying the person from holding or obtaining a driver licence; or
   - (iv) Four years have elapsed since the date of issue of the driver licence.
 
+<details><summary>Amendment history</summary>
+
+- Clause 91(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 91(3)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM281987"></a>
 
 #### 92 Obtaining International Driving Permit
 
-A person who holds a current full New Zealand driver licence issued or having effect under this rule may apply to an organisation approved for that purpose by the Director to be issued with an International Driving Permit in accordance with the United Nations Convention on Road Traffic signed at Geneva on 19 September 1949.
+A person who holds a current full New Zealand driver licence issued or having effect under this rule may apply to an organisation approved for that purpose by the Agency to be issued with an International Driving Permit in accordance with the United Nations Convention on Road Traffic signed at Geneva on 19 September 1949.
+
+<details><summary>Amendment history</summary>
+
+- Clause 92: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281988"></a>
 
@@ -2494,9 +2664,9 @@ A person who holds a current full New Zealand driver licence issued or having ef
 
 <a id="DLM281990"></a>
 
-#### 93 Director may approve courses
+#### 93 Agency may approve courses
 
-The Director may approve the following courses:
+The Agency may approve the following courses:
 
 - (a) Courses teaching advanced driving skills, to reduce the period of time for which a person must hold a Class 1R or Class 6R licence before being allowed to apply for a full Class 1 or Class 6 licence respectively:
 - (b) Courses teaching specialist knowledge and skills required to obtain—
@@ -2516,6 +2686,8 @@ The Director may approve the following courses:
 
 <details><summary>Amendment history</summary>
 
+- Clause 93 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 93: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Paragraph (f) was inserted, as from 1 June 2006, by clause [37](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376136) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 93 second paragraph (f): added, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -2558,47 +2730,65 @@ The Director may approve the following courses:
 
 (2) The applicant must—
 
-- (a) Complete an application in a form approved by the Director; and
+- (a) Complete an application in a form approved by the Agency; and
 - (b) Pay the appropriate fee or fees (if any) specified or assessed in accordance with regulations made under the Act; and
 - (c) Produce—
   - (i) A copy of the intended syllabus, including a description of what is required to successfully complete the course; and
   - (ii) A description of how the syllabus will satisfy the requirements of clause [94](#DLM281992); and
 - (d) Produce a sample of the certificate that is to be presented to a person who has successfully completed the course.
 
+<details><summary>Amendment history</summary>
+
+- Clause 95(2)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM281995"></a>
 
 #### 96 Approval of course
 
-(1) The Director may approve a course if the applicant has complied with clause [95](#DLM281994) and the Director is satisfied that the course will meet the requirements specified in relation to the particular type of course in clause [94](#DLM281992).
+(1) The Agency may approve a course if the applicant has complied with clause [95](#DLM281994) and the Agency is satisfied that the course will meet the requirements specified in relation to the particular type of course in clause [94](#DLM281992).
 
-(2) When approving a course, the Director may impose conditions under which the course must be conducted.
+(2) When approving a course, the Agency may impose conditions under which the course must be conducted.
 
-(3) Without limiting subclause [(2)](#DLM281995), when approving a course, the Director may allow the course to be conducted using an appropriately configured or loaded vehicle of a class other than the class to which the course relates.
+(3) Without limiting subclause [(2)](#DLM281995), when approving a course, the Agency may allow the course to be conducted using an appropriately configured or loaded vehicle of a class other than the class to which the course relates.
 
 <details><summary>Amendment history</summary>
 
+- Clause 96(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 96(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (3) was inserted, as from 4 October 1999, by clause [20](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293689) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
+- Clause 96(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
 <a id="DLM281997"></a>
 
-#### 97 Director may consent to modification of course
+#### 97 Agency may consent to modification of course
 
-(1) The Director may from time to time,—
+(1) The Agency may from time to time,—
 
 - (a) On the application of the individual or organisation that applied to have the course approved or of an approved course provider, give consent to the modification of an approved course; or
-- (b) On the Director's own motion, require that a course be modified,—
+- (b) On the Agency’s own motion, require that a course be modified,—
 
-if the Director is satisfied that the modification is necessary or desirable in order for the approved course to continue to meet the requirements specified in relation to the particular type of course in clause [94](#DLM281992), or to meet those requirements in an improved way.
+if the Agency is satisfied that the modification is necessary or desirable in order for the approved course to continue to meet the requirements specified in relation to the particular type of course in clause [94](#DLM281992), or to meet those requirements in an improved way.
 
-(2) If the Director consents to a course being modified or requires a course to be modified under subclause [(1)](#DLM281997), the Director must give reasonable notice in writing of the modification to any course provider who is providing the course.
+(2) If the Agency consents to a course being modified or requires a course to be modified under subclause [(1)](#DLM281997), the Agency must give reasonable notice in writing of the modification to any course provider who is providing the course.
+
+<details><summary>Amendment history</summary>
+
+- Clause 97 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 97(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 97(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 97(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM281998"></a>
 
-#### 98 Director may revoke course approval
+#### 98 Agency may revoke course approval
 
-(1) The Director may, by notice in writing, revoke the approval of a course granted under clause [96](#DLM281995) if the holder of the course approval does not comply with conditions imposed under clause [96(2)](#DLM281995) or a requirement imposed under clause [97(1)](#DLM281997).
+(1) The Agency may, by notice in writing, revoke the approval of a course granted under clause [96](#DLM281995) if the holder of the course approval does not comply with conditions imposed under clause [96(2)](#DLM281995) or a requirement imposed under clause [97(1)](#DLM281997).
 
 (2) A notice of revocation must—
 
@@ -2606,13 +2796,27 @@ if the Director is satisfied that the modification is necessary or desirable in 
 - (b) State the reason for the course approval being revoked; and
 - (c) Outline the rights of appeal given by section [106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Clause 98 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 98(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 ### Approval of course providers
 
 <a id="DLM282200"></a>
 
-#### 99 Director may approve course providers
+#### 99 Agency may approve course providers
 
-The Director may approve specific individuals or organisations to provide courses referred to in clause [93](#DLM281990).
+The Agency may approve specific individuals or organisations to provide courses referred to in clause [93](#DLM281990).
+
+<details><summary>Amendment history</summary>
+
+- Clause 99 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 99: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM282201"></a>
 
@@ -2629,7 +2833,7 @@ To be approved, a course provider must—
 
 An applicant for approval as a course provider must—
 
-- (a) Complete an application in a form approved by the Director; and
+- (a) Complete an application in a form approved by the Agency; and
 - (b) Pay the appropriate fee or fees (if any) specified or assessed in accordance with regulations made under the Act; and
 - (c) Specify the approved course or courses that the applicant intends to provide; and
 - (d) Produce details of the procedures that will be used to maintain a register of—
@@ -2639,15 +2843,21 @@ An applicant for approval as a course provider must—
   - (iv) Courses conducted; and
   - (v) Course assessments and results.
 
+<details><summary>Amendment history</summary>
+
+- Clause 101(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM282203"></a>
 
 #### 102 Approval as course provider
 
-(1) The Director may approve a course provider if the applicant has complied with clause [101](#DLM282202) and the Director is satisfied that the course provider will meet the requirements specified in clause [100](#DLM282201).
+(1) The Agency may approve a course provider if the applicant has complied with clause [101](#DLM282202) and the Agency is satisfied that the course provider will meet the requirements specified in clause [100](#DLM282201).
 
-(2) When approving a course provider, the Director may impose conditions under which the course provider must conduct courses.
+(2) When approving a course provider, the Agency may impose conditions under which the course provider must conduct courses.
 
-(3) The Director must issue a certificate to the approved course provider, specifying—
+(3) The Agency must issue a certificate to the approved course provider, specifying—
 
 - (a) The name of the course provider; and
 - (b) The name of the approved course or courses that the course provider is approved to provide.
@@ -2656,16 +2866,25 @@ An applicant for approval as a course provider must—
 
 - (a) The course provider must only credit a person with completing an approved course if that person has successfully completed the course in accordance with the course syllabus; and
 - (b) The course provider must retain for at least 12 months after an approved course has been conducted a record of the matters specified in subparagraphs [(i)](#DLM282202), [(ii)](#DLM282202), [(iv)](#DLM282202), and [(v)](#DLM282202) of clauses 101(d) in relation to that course; and
-- (c) The course provider must comply with any requirements made in writing by the Director to the course provider arising out of any audit under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+- (c) The course provider must comply with any requirements made in writing by the Agency to the course provider arising out of any audit under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 102(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 102(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 102(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 102(4)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM282204"></a>
 
-#### 103 Director may revoke approval of course provider
+#### 103 Agency may revoke approval of course provider
 
-(1) The Director may, by notice in writing, revoke the approval of a course provider granted under clause [102](#DLM282203) if—
+(1) The Agency may, by notice in writing, revoke the approval of a course provider granted under clause [102](#DLM282203) if—
 
 - (a) The course provider fails to comply with any instruction given under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act; or
-- (b) The course provider fails to comply with a requirement made in writing by the Director to the course provider arising out of an audit under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act; or
+- (b) The course provider fails to comply with a requirement made in writing by the Agency to the course provider arising out of an audit under section [198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act; or
 - (c) The course provider ceases to meet the requirements described in paragraphs [(a)](#DLM282201) and [(b)](#DLM282201) of clause 100.
 
 (2) The notice of revocation must—
@@ -2673,6 +2892,14 @@ An applicant for approval as a course provider must—
 - (a) State the date and time from which the approval is revoked, which must not be earlier than the date and time at which the notice is given to the course provider and, except in exceptional circumstances where public safety is at immediate risk, must not be less than 14 days after the date on which the notice is given; and
 - (b) State the reason for the revocation; and
 - (c) Outline the rights of appeal given by section [106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 103 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 103(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 103(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM282205"></a>
 
@@ -2751,7 +2978,13 @@ A person who was the holder of a certificate of approval or a provisional certif
 
 #### 108 Holder of approval as testing officer
 
-A person who immediately before 3 May 1999 was appointed by the Director as a testing officer is deemed to hold a testing officer endorsement on and from 3 May 1999 until it expires in accordance with clause [112](#DLM282222).
+A person who immediately before 3 May 1999 was appointed by the Agency as a testing officer is deemed to hold a testing officer endorsement on and from 3 May 1999 until it expires in accordance with clause [112](#DLM282222).
+
+<details><summary>Amendment history</summary>
+
+- Clause 108: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM282218"></a>
 
@@ -2833,7 +3066,7 @@ Any condition or restriction that, immediately before 3 May 1999, applied to any
 (1) A person who, immediately before 3 May 1999, held a Class C licence and who applies under clause [113](#DLM282223) for the issue of a passenger endorsement must—
 
 - (a) Consent to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a passenger endorsement, and consent to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (b) Be a person who the Director is satisfied in accordance with clause [35(1)](#DLM281504) is a fit and proper person to be the holder of a passenger endorsement; and
+- (b) Be a person who the Agency is satisfied in accordance with clause [35(1)](#DLM281504) is a fit and proper person to be the holder of a passenger endorsement; and
 - (c) If, in the 12 months immediately preceding the application the person has not successfully undergone a medical examination in accordance with regulation 26J and regulation 8(2)(a) of the Transport (Drivers Licensing) Regulations 1987, produce a medical certificate in accordance with clause [44](#DLM281522).
 
 (2) A person who, immediately before 3 May 1999, held a Class D licence and who applies under clause [113](#DLM282223) for the issue of a passenger endorsement must produce a medical certificate in accordance with clause [44](#DLM281522) if, in the 12 months immediately preceding the application, the person has not successfully undergone a medical examination under regulation 8(2)(a) of the Transport (Drivers Licensing) Regulations 1987.
@@ -2841,6 +3074,7 @@ Any condition or restriction that, immediately before 3 May 1999, applied to any
 <details><summary>Amendment history</summary>
 
 - Subclause (1)(a) was amended, as from 4 October 1999, by section [24](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293695) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by substituting the words “during the period of validity of the endorsement” for the words “for a further period of 5 years”.
+- Clause 114(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2851,12 +3085,13 @@ Any condition or restriction that, immediately before 3 May 1999, applied to any
 A person who, immediately before 3 May 1999, held a Class N licence and who applies under clause [113](#DLM282223) to obtain a vehicle recovery endorsement must—
 
 - (a) Consent to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a vehicle recovery endorsement, and consent to the carrying out of those checks from time to time during the period of validity of the endorsement; and
-- (b) Be a person who the Director is satisfied in accordance with clause [35(1)](#DLM281504) is a fit and proper person to be the holder of a vehicle recovery endorsement; and
+- (b) Be a person who the Agency is satisfied in accordance with clause [35(1)](#DLM281504) is a fit and proper person to be the holder of a vehicle recovery endorsement; and
 - (c) If, in the 12 months immediately preceding the application, the person has not successfully undergone a medical examination in accordance with regulation 26J and regulation 8(2)(a) of the Transport (Drivers Licensing) Regulations 1987, produce a medical certificate in accordance with clause [44](#DLM281522).
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (a) was amended, as from 4 October 1999, by section [25](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293696) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by substituting the words “during the period of validity of the endorsement” for the words “for a further period of 5 years”.
+- Clause 115(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2942,13 +3177,15 @@ A driver licence issued under clause [113](#DLM282223) must be issued with an ex
 
 #### 122 P, I, O, and V endorsements may be re-issued for 12 months
 
-(1) A person who, on 4 October 1999, holds a current P, I, O or V licence endorsement that was issued for 5 years may surrender the person's endorsement to the Director and apply for a new endorsement of the type surrendered.
+(1) A person who, on 4 October 1999, holds a current P, I, O or V licence endorsement that was issued for 5 years may surrender the person's endorsement to the Agency and apply for a new endorsement of the type surrendered.
 
-(2) If the applicant complies with clauses [9 to 11](#DLM281324) and [14](#DLM281339), the Director must issue the endorsement for 12 months beginning on its date of issue.
+(2) If the applicant complies with clauses [9 to 11](#DLM281324) and [14](#DLM281339), the Agency must issue the endorsement for 12 months beginning on its date of issue.
 
 <details><summary>Amendment history</summary>
 
 - Clause 122 and the preceding heading were inserted, as from 4 October 1999, by clause [28](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293699) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
+- Clause 122(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 122(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3062,7 +3299,7 @@ Cl [48](#DLM281540)
 
 <a id="DLM282255"></a>
 
-### A Standard full licence test (Class 1)
+### Part A Standard full licence test (Class 1)
 
 - (1) The full licence test (Class 1) must be conducted in 3 parts. Part 1 must be undertaken in low speed zones (up to 60 km/h) and assesses the applicant's performance in competencies covered by the restricted licence test. Parts 2 and 3 assess the applicant's competence in detecting, recalling, and describing major hazards and the applicant's safe driving responses at locations nominated by the testing officer. Part 2 must be undertaken in low speed zones. Part 3 must be undertaken in both low and high speed zones (70 to 100 km/h).
 - (2) To pass, the applicant must have a total score of at least 80% “Yes” marks in Part [1](#DLM280565) of the test and at least 80% “Yes” marks across Parts [2](#DLM281320) and [3](#DLM281323) of the test.
@@ -3073,11 +3310,12 @@ Cl [48](#DLM281540)
 
 </details>
 
-- (2A) With the approval of the Director, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
+- (2A) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2A was inserted, as from 1 June 2006, by clause [41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Schedule 6 Part A clause 2A: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3117,7 +3355,7 @@ Cl [48](#DLM281540)
 
 <a id="DLM282264"></a>
 
-### B Alternative full licence test (Class 1, Class 6)
+### Part B Alternative full licence test (Class 1, Class 6)
 
 - (1) The alternative full licence test (Class 1) must be conducted in 3 parts. Part 1 must be undertaken in low speed zones (up to 60 km/h) and assesses the applicant's performance in competencies covered by the restricted licence test. Parts 2 and 3 assess the applicant's competence in detecting, recalling, and describing major hazards and the applicant's safe driving responses at locations nominated by the testing officer. Part 2 must be undertaken in low speed zones. Part 3 must be undertaken in both low and high speed zones (70 to 100 km/h).
 - (2) To pass, the applicant must have a total score of at least 80% “Yes” marks in Part [1](#DLM280565) of the test and at least 80% “Yes” marks across Parts [2](#DLM281320) and [3](#DLM281323) of the test.
@@ -3128,11 +3366,12 @@ Cl [48](#DLM281540)
 
 </details>
 
-- (2A) With the approval of the Director, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
+- (2A) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2A was inserted, as from 1 June 2006, by clause [41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Schedule 6 Part B clause 2A: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3172,7 +3411,7 @@ Cl [48](#DLM281540)
 
 <a id="DLM282273"></a>
 
-### C Standard full licence test (Class 6)
+### Part C Standard full licence test (Class 6)
 
 - (1) The standard full licence test (Class 6) must be conducted in 3 parts. Part 1 must be undertaken in low speed zones (up to 60 km/h) and assesses the applicant's performance in competencies covered by the restricted licence test. Parts 2 and 3 assess the applicant's competence in detecting, recalling, and describing major hazards and the applicant's safe driving responses at locations nominated by the testing officer. Part 2 must be undertaken in low speed zones. Part 3 must be undertaken in both low and high speed zones (70 to 100 km/h).
 - (2) To pass, the applicant must have a total score of at least 80% “Yes” marks in Part [1](#DLM280565) of the test and at least 80% “Yes” marks across Parts [2](#DLM281320) and [3](#DLM281323) of the test.
@@ -3183,11 +3422,12 @@ Cl [48](#DLM281540)
 
 </details>
 
-- (2A) With the approval of the Director, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
+- (2A) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2A was inserted, as from 1 June 2006, by clause [41(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376140) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Schedule 6 Part C clause 2A: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3225,7 +3465,7 @@ Cl [48](#DLM281540)
 
 <a id="DLM282281"></a>
 
-### D Basic motorcycle handling skills test
+### Part D Basic motorcycle handling skills test
 
 - (1) The applicant will be tested on the test items specified in the form set out in this Part.
 - (2) If the applicant scores 5 or more in accordance with the marking specified in the form, the applicant has failed the test.
@@ -3234,7 +3474,7 @@ Cl [48](#DLM281540)
 
 <a id="DLM282283"></a>
 
-### E Restricted licence and full licence tests
+### Part E Restricted licence and full licence tests
 
 <details><summary>Amendment history</summary>
 
@@ -3250,7 +3490,14 @@ Cl [48](#DLM281540)
   - (a) Part 1 must be conducted in a low speed area (up to 60 km/h) and assesses the applicant's ability to safely and legally control a motor vehicle in simple driving situations:
   - (b) Part 2 must be conducted in a low speed area (up to 60 km/h) and assesses the applicant's ability to safely and legally control a motor vehicle in more complex driving situations (eg, higher traffic density, multiple lane roadways, or intersections):
   - (c) If practicable, Part 3 must be conducted in a higher speed area (70 to 100 km/h) and assesses the applicant's ability to safely and legally control a motor vehicle in more complex driving situations (eg, higher traffic density, multiple lane roadways, or intersections).
-- (2) With the approval of the Director, a maximum of 2 traffic situations may be conducted in a lower speed area, or in a different location, from those specified.
+- (2) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in a lower speed area, or in a different location, from those specified.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part E clause 2: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 - (3) If the restricted licence test (Class 6) is conducted, the “Mirror Use” criteria must not be assessed or included in the calculation of the test score.
 - (4) The applicant's performance must be marked according to the forms set out in this Part. To pass, the applicant must have a total score of at least 80% “Yes” marks across Parts 1, 2, and 3 of the test.
 - (5) The abbreviations used in the forms set out in this Part are as follows:
@@ -3292,13 +3539,20 @@ Cl [48](#DLM281540)
 
 <a id="DLM282294"></a>
 
-### F On-road safety test
+### Part F On-road safety test
 
 - (1) The on-road safety test must be conducted in 3 parts as follows:
   - (a) Part 1 must be conducted in a low speed area (up to 60 km/h) and assesses the applicant's ability to safely and legally control a motor vehicle in simple driving situations:
   - (b) Part 2 must be conducted in a low speed area (up to 60 km/h) and assesses all of the performance criteria in Part 1 and hazard detection. Applicants must be asked to detect significant traffic hazards in 1 of 6 different traffic situations:
   - (c) Part 3 must be conducted mostly in medium speed areas (60 to 80 km/h) and assesses all of the performance criteria in Part 2. Applicants must be asked to detect significant traffic hazards in 1 of 4 different traffic situations.
-- (2) With the approval of the Director, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
+- (2) With the approval of the Agency, a maximum of 2 traffic situations may be conducted in lower speed areas, or in different locations, from those specified.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part F clause 2: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 - (3) The applicant's performance must be marked according to the form set out in this Part. To pass, the applicant must have a total score of at least 80% “Yes” marks across Parts 1, 2, and 3 of the test.
 - (4) The applicant's performance in Part 1 of the test must be calculated at the completion of that Part. If the applicant does not score at least 80% “Yes” marks in Part 1, the test must be terminated and the applicant treated as having failed the test.
 - (5) The abbreviations used in the form set out in this Part are as follows:
@@ -3343,9 +3597,15 @@ Cl [48](#DLM281540)
 
 Cl [54](#DLM281560)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 The applicant must complete all the following tests and passes each test if the applicant meets the passing standard indicated.
 
-The tests will be conducted by an examiner approved by the Director.
+The tests will be conducted by an examiner approved by the Agency.
 
 <a id="DLM282604"></a>
 
@@ -3510,13 +3770,15 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the Land Transport (Driver Licensing) Rule 1999 as at 16 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the Land Transport (Driver Licensing) Rule 1999 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Land Transport (Driver Licensing) Amendment Rule 2008](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317900) (SR 2008/119)
 
