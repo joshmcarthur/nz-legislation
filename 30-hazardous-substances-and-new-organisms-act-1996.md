@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 10 June 1996
 
@@ -4264,8 +4264,11 @@ If Parts [11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 - (a) The chief executive of the department of State that is for the time being responsible for the administration of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) shall ensure that the provisions of this Act are enforced in any place of work:
 - (b) The chief executive of the department of State that is for the time being responsible for the administration of the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) shall ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
-- (c) The Director of Land Transport may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
-- (d) The Commissioner of Police (after consultation with the Director of Land Transport) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
+- (c) The New Zealand Transport Agency may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
+
+  Amendment says to amend 97(c) and (d)— it seems blatantly obvious that they meant 97(1)(c) and (d) so I have made the changes anyway. Feel free to remove if you think this is a bad idea!! (CW) Agreed. This section originally had no numbered subprovs so it seems reasonable to assume intention was to amend these paragraphs. (SH)
+
+- (d) The Commissioner of Police (after consultation with the New Zealand Transport Agency) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 - (e) The Director of the Civil Aviation Authority shall ensure that the provisions of this Act are enforced in, on, or at any aircraft or aerodrome:
 - (f) The Director of Maritime Transport shall ensure that the provisions of this Act are enforced in or on any ship:
 - (g) The chief executive of the Ministry of Health shall ensure that the provisions of this Act are enforced where it is necessary to protect public health:
@@ -4283,8 +4286,10 @@ If Parts [11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 <details><summary>Amendment history</summary>
 
 - Section 97 was amended, as from 30 October 2003, by section [44](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215489) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54) by inserting the words “(including any controls imposed on approvals granted under this Act)” after the word “Act” in the first place where it occurs.
+- Section 97(1)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Paragraphs (c) and (d) were amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Paragraphs (c) and (d) were amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by substituting the words “rail vehicle” for the words “rail service vehicle”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Section 97(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Paragraph (e) was amended, as from 7 May 1999, by section [8](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23987) Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35) by substituting the word “aerodrome” for the word “ship”.
 - Paragraph (f) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the word “Transport” for the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Paragraph (h)(iii) was amended, as from 22 December 2005, by section [27(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363465) Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123) by substituting the words “territorial authority” for the words “local authority”.
@@ -9223,13 +9228,15 @@ Section [150(2)](#DLM385161)
 
 ### 1 General
 
-This is an eprint of the Hazardous Substances and New Organisms Act 1996. It incorporates all the amendments to the Hazardous Substances and New Organisms Act 1996 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Hazardous Substances and New Organisms Act 1996. It incorporates all the amendments to the Hazardous Substances and New Organisms Act 1996 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Hazardous Substances and New Organisms Amendment Act 2008](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229902) (2008 No 22)
 
