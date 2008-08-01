@@ -2,6 +2,7 @@
 title: "New Zealand Railways Corporation (General) Regulations 1982"
 work: "secondary-legislation/pco-drafted/1982/47"
 number: "SR 1982/47"
+made: "1982-03-15"
 gazetted: "1982-03-18"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1982-03-18"
 
 # New Zealand Railways Corporation (General) Regulations 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/47/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/47/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the New Zealand Government Railways Department.
 
@@ -34,6 +41,8 @@ PURSUANT to the [New Zealand Railways Corporation Act 1981](../../../act/public/
 (1) In these regulations, unless the context otherwise requires,—
 
 **The Act** means the [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005)
+
+**Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
 **Authorised officer** means any Corporation officer and employee, any police officer, and any traffic officer
 
@@ -77,13 +86,7 @@ Provided that where 2 or more wheels of a motor vehicle are substantially in the
 **motor vehicle**—
 
 - (a) means a vehicle that is drawn or propelled by mechanical power; and includes a trailer and a caravan; but
-- (b) does not include a vehicle that the Director has declared is not a motor vehicle under section [168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
-
-<details><summary>Amendment history</summary>
-
-- motor vehicle: this definition was substituted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-
-</details>
+- (b) does not include a vehicle that the Agency has declared is not a motor vehicle under section [168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
 **Operate** means to use or drive, or cause or permit to be used or driven, whether the person operating is present in person or not
 
@@ -100,6 +103,14 @@ Provided that where 2 or more wheels of a motor vehicle are substantially in the
 **Weight**, in relation to a vehicle on a bridge, means the weight of the vehicle and its load, including any equipment or accessories, which is transmitted to the bridge surface by the tyre or tyres which are attached to the wheels of the vehicle.
 
 (2) When the longitudinal centre line of any axle of a vehicle is closer than one metre to the longitudinal centre line of another axle, then the 2 axles shall be deemed to be one axle (in these regulations referred to as **a dual axle**). For the purpose of measuring the distance of any dual axle from another axle, the measurement shall be taken from the longitudinal centre line of that one of the 2 axles comprising the dual axle which is nearer to the axle from which the distance is to be measured.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- motor vehicle: this definition was substituted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 2(1) **motor vehicle** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM80365"></a>
 
@@ -476,3 +487,17 @@ These regulations come into force on 1 April 1982.
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 18 March 1982.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the New Zealand Railways Corporation (General) Regulations 1982. It incorporates all the amendments to the New Zealand Railways Corporation (General) Regulations 1982 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
