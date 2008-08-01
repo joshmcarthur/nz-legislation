@@ -9,9 +9,15 @@ assent: "2006-06-27"
 
 # Land Transport Amendment Act (No 2) 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/30/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/30/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 27 June 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -88,18 +94,24 @@ Section [141](../1998/110-land-transport-act-1998.md#DLM435158) is amended by in
 
   [section 141](../1998/110-land-transport-act-1998.md#DLM435158)
 
-(2) Subsection [(1)](#DLM374390) does not affect any proceedings commenced by a local authority or Transit, or any infringement fees collected (or to be collected) by a local authority, before the commencement of this section.
+(2) Subsection [(1)](#DLM374390) does not affect any proceedings commenced by a local authority or the New Zealand Transport Agency, or any infringement fees collected (or to be collected) by a local authority, before the commencement of this section.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-29 March 2006 Introduction (Bill 32-1)
+- Section 6(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-5 April 2006 First reading and referral to Local Government and Environment Committee
+</details>
 
-12 June 2006 Reported from Local Government and Environment Committee (Bill 32-2)
+**Notes**
 
-15 June 2006 Majority amendments not agreed, second reading (Bill 32-3)
+### 1 General
 
-21 June 2006 Divided from Local Government Law Reform Bill (Bill 32-3) as Bill 32-4H
+This is an eprint of the Land Transport Amendment Act (No 2) 2006. It incorporates all the amendments to the Land Transport Amendment Act (No 2) 2006 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-22 June 2006 Third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
