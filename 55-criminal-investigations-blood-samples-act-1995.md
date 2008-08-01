@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 24 October 1995
 
@@ -214,13 +214,7 @@ and **convicted** has a corresponding meaning
 
 **Juvenile compulsion order** means an order made under section [23](#DLM369098) of this Act
 
-**lawyer** means a barrister or solicitor as those terms are defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
-
-<details><summary>Amendment history</summary>
-
-- lawyer: this definition was inserted, as from 15 April 2004, by section [5(7)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
-
-</details>
+**lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine
 
@@ -340,6 +334,8 @@ whichever is the later
 
 - Section 2(1) **home detention**: repealed, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - home detention: this definition was inserted, as from 15 April 2004, by section [5(6)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 2(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- lawyer: this definition was inserted, as from 15 April 2004, by section [5(7)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
 - Section 2(1) **video record**: inserted, on 27 March 2008, by [section 4](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209407) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
 
 </details>
@@ -3309,14 +3305,16 @@ s [2](#DLM368913)
 
 ### 1 General
 
-This is an eprint of the Criminal Investigations (Bodily Samples) Act 1995. It incorporates all the amendments to the Criminal Investigations (Bodily Samples) Act 1995 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Criminal Investigations (Bodily Samples) Act 1995. It incorporates all the amendments to the Criminal Investigations (Bodily Samples) Act 1995 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Criminal Investigations (Bodily Samples) Amendment Act 2008](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209400) (2008 No 9)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
