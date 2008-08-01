@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 22 July 1991
 
@@ -1116,13 +1116,7 @@ and **production** has a corresponding meaning
 
 </details>
 
-**Road** has the same meaning as in section 315 of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and includes a motorway as defined in section 2(1) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368)
-
-<details><summary>Amendment history</summary>
-
-- Road: this definition was amended, as from 7 July 1993, by section [2(17)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) Resource Management Amendment Act 1993 (1993 No 65) by adding the words “; and includes a motorway as defined in section 2(1) of the Transit New Zealand Act 1989”.
-
-</details>
+**Road** has the same meaning as in section 315 of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and includes a motorway as defined in section 2(1) of the Government Roading Powers Act 1989
 
 **Rule** means a district rule or a regional rule
 
@@ -1180,7 +1174,7 @@ and **production** has a corresponding meaning
 
 **Special tribunal** means a special tribunal appointed under section [202](#DLM236756) to hear an application for a water conservation order
 
-**State highway** has the same meaning as in section 2(1) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368)
+**State highway** has the same meaning as in section 2(1) of the Government Roading Powers Act 1989
 
 **Structure** means any building, equipment, device, or other facility made by people and which is fixed to land; and includes any raft
 
@@ -1291,6 +1285,14 @@ and **production** has a corresponding meaning
 - (f) A reference in a clause of a Schedule to a subclause is a reference to a subclause of that clause:
 - (g) A reference in a subclause in a Schedule to a paragraph is a reference to a paragraph of that subclause:
 - (h) A reference in a clause in a Schedule to a paragraph is a reference to a paragraph of that clause.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Road: this definition was amended, as from 7 July 1993, by section [2(17)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) Resource Management Amendment Act 1993 (1993 No 65) by adding the words “; and includes a motorway as defined in section 2(1) of the Transit New Zealand Act 1989”.
+- Section 2(1) **State highway**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM231793"></a>
 
@@ -8401,7 +8403,7 @@ An authorisation or any part of it may be transferred by its holder to any other
 (3) The matters referred to in subsection [(1)(b)](#DLM236051) include—
 
 - (a) the allocation method to be used:
-- (b) the maximum with of a coastal permit available for allocation:
+- (b) the maximum term of a coastal permit available for allocation:
 - (c) the allocation of authorisations relating to specific spaces within a coastal marine area to the Crown.
 
 (4) If an Order in Council contains a direction under subsection [(3)(a)](#DLM236051), the Order must be made before—
@@ -18934,13 +18936,15 @@ The Minister of Conservation may—
 
 ### 1 General
 
-This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
