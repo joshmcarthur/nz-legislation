@@ -9,9 +9,15 @@ assent: "1990-08-08"
 
 # Transport Accident Investigation Commission Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 8 August 1990
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport.
 
@@ -121,15 +127,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 </details>
 
-**Land Transport Authority** means Land Transport New Zealand established by section [66](../2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
-
-<details><summary>Amendment history</summary>
-
-- Land Transport Authority: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
-- Land transport authority: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “continued by section 184 of the Land Transport Act 1998” for the words “established by section 15 of the Land Transport Act 1993”.
-- Land Transport Authority: this definition was substituted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
+**Land Transport Authority** means the New Zealand Transport Agency established by [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
 
 **Maritime New Zealand** means the authority continued by section [429](../1994/104-maritime-transport-act-1994.md#DLM338397) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)
 
@@ -188,6 +186,15 @@ In this Part of this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Warship: this definition was inserted, as from 1 February 1995, by section [203](../1994/104-maritime-transport-act-1994.md#DLM336920) Maritime Transport Act 1994 (1994 No 104). *See* regulation [2](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197265) [Maritime Transport Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197260) (SR 1994/272).
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Land Transport Authority: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
+- Land transport authority: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “continued by section 184 of the Land Transport Act 1998” for the words “established by section 15 of the Land Transport Act 1993”.
+- Land Transport Authority: this definition was substituted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Section 2 **Land Transport Authority**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -331,7 +338,7 @@ The provisions of the Schedule to this Act shall apply in relation to the Commis
   - (ii) A notification under section [13(4)](../2005/37-railways-act-2005.md#DLM342275) of the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567); or
   - (iii) A notification under section [60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)—
 
-  has not been received, to request from the Civil Aviation Authority, Land Transport New Zealand, or Maritime New Zealand, as the case may be, such further information as it considers appropriate regarding any accident that the Commission believes is required to be investigated under section [13(1)](#DLM221830) or section [13(2)](#DLM221830) of this Act:
+  has not been received, to request from the Civil Aviation Authority, the New Zealand Transport Agency, or Maritime New Zealand, as the case may be, such further information as it considers appropriate regarding any accident that the Commission believes is required to be investigated under section [13(1)](#DLM221830) or section [13(2)](#DLM221830) of this Act:
 
 - (g) To perform any other function or duty conferred on it by this or any other Act.
 
@@ -344,6 +351,7 @@ The provisions of the Schedule to this Act shall apply in relation to the Commis
 
 - Subsection (2)(f) was substituted, as from 20 August 1993 by section 35 Land Transport Act 1993 (1993 No 88).
 - Subsection (2)(f) was substituted, as from 1 February 1995, by section [203](../1994/104-maritime-transport-act-1994.md#DLM336920) Maritime Transport Act 1994 (1994 No 104). *See* regulation [2](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197265) [Maritime Transport Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197260) (SR 1994/272).
+- Section 8(2)(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(f) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport New Zealand” for the words “the Land Transport Authority”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Subsection (2)(f) was amended, as from 1 July 2005, by section [11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words “Maritime New Zealand” for the words “the Maritime Safety Authority”. *See* sections [11](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) and [12](../2004/98-maritime-transport-amendment-act-2004.md#DLM322601) of that Act as to the transitional provisions.
 - Subsection (2)(f)(ii) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by substituting the words “section 13(4) of the Railways Act 2005” for the words “section 39C of the Transport Services Licensing Act 1989”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
@@ -358,7 +366,7 @@ The provisions of the Schedule to this Act shall apply in relation to the Commis
 (1) The Commission may make such preliminary reports and recommendations to—
 
 - (a) The Civil Aviation Authority, in the case of aviation accidents and incidents; or
-- (b) Land Transport New Zealand, in the case of rail accidents and incidents; or
+- (b) the New Zealand Transport Agency, in the case of rail accidents and incidents; or
 - (c) Maritime New Zealand, in the case of maritime accidents and incidents,—
 
 as the case may be, as may be necessary in the interests of transport safety.
@@ -373,6 +381,7 @@ as the case may be, as may be necessary in the interests of transport safety.
 - The original subsection (1) was amended, as from 1 April 1993, by section 6 Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112) by inserting the words “or the Secretary”, and by substituting the word “transport” for the word “aviation”.
 - The original subsection (1) was amended, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88) by substituting the words “or the Land Transport Authority” for the words “or the Secretary”.
 - Subsection (1) was substituted, as from 1 February 1995, by section [203](../1994/104-maritime-transport-act-1994.md#DLM336920) Maritime Transport Act 1994 (1994 No 104). *See* regulation [2](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197265) [Maritime Transport Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197260) (SR 1994/272).
+- Section 9(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(b) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport New Zealand” for the words “The Land Transport Authority”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Subsection (1)(b) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by omitting the word “service”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 - Subsection (1)(c) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the word “Transport” for the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
@@ -385,7 +394,7 @@ as the case may be, as may be necessary in the interests of transport safety.
 
 #### 10 Commission to notify Authority of accidents and incidents not being investigated
 
-The Commission shall notify the Civil Aviation Authority, Land Transport New Zealand, or Maritime New Zealand, as the case may require, of every accident or incident that—
+The Commission shall notify the Civil Aviation Authority, the New Zealand Transport Agency, or Maritime New Zealand, as the case may require, of every accident or incident that—
 
 - (a) Is reported to the Commission; and
 - (b) Either—
@@ -394,6 +403,7 @@ The Commission shall notify the Civil Aviation Authority, Land Transport New Zea
 
 <details><summary>Amendment history</summary>
 
+- Section 10: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 10 was amended, as from 10 August 1992, by section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) Civil Aviation Amendment Act 1992 (1992 No 75) by substituting the word “Authority” for the word “Secretary”.
 - The reference to the “Secretary” was reinserted, as from 1 April 1993, by section 7 Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112) but was removed, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88), which substituted the words “or the Land Transport Authority, as the case may require,” for the words “or the Secretary, as the case may require”.
 - Section 10 was amended, as from 1 February 1995, by section [203](../1994/104-maritime-transport-act-1994.md#DLM336920) Maritime Transport Act 1994 (1994 No 104) by substituting the words “Civil Aviation Authority, the Land Transport Authority, or the Maritime Safety Authority” for the words “Authority or the Land Transport Authority”. *See* regulation [2](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197265) [Maritime Transport Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/272-maritime-transport-act-commencement-order-1994.md#DLM197260) (SR 1994/272).
@@ -506,7 +516,7 @@ unless the Minister directs the Commission to investigate that accident or incid
 
 direct the Commission to investigate the accident or incident, and in any such case, the Commission shall do so.
 
-(7) Where the Commission intends to undertake an investigation under this section, the Commission shall notify the Civil Aviation Authority, Land Transport New Zealand, or Maritime New Zealand, as the case may require, of its intention as soon as practicable.
+(7) Where the Commission intends to undertake an investigation under this section, the Commission shall notify the Civil Aviation Authority, the New Zealand Transport Agency, or Maritime New Zealand, as the case may require, of its intention as soon as practicable.
 
 (8) For the purpose of subsection [(3)](#DLM221830) of this section, **military** means with respect to any transport related thing, a transport related thing operated by the New Zealand Defence Force or a visiting force.
 
@@ -520,6 +530,7 @@ direct the Commission to investigate the accident or incident, and in any such c
 - Subsection (1)(a) was repealed, as from 10 September 1999, by section [5](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43031) Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section [8](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43059) of that Act as to the savings provisions.
 - Subsection (3) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by omitting the word “service”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 - Subsections (4), (5) and (6) were amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by substituting the words “section 13(4) of the Railways Act 2005” for the words “section 39C of the Transport Services Licensing Act 1989”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Section 13(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (7) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport New Zealand” for the words “the Land Transport Safety Authority”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Subsection (7) was amended, as from 1 July 2005, by section [11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words “Maritime New Zealand” for the words “the Maritime Safety Authority”. *See* sections [11](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) and [12](../2004/98-maritime-transport-amendment-act-2004.md#DLM322601) of that Act as to the transitional provisions.
 
@@ -533,7 +544,7 @@ direct the Commission to investigate the accident or incident, and in any such c
 
 (2) The Commission shall permit the participation or representation of such foreign organisations in any investigation as is provided for in the Convention.
 
-(3) Except with the consent of the Commission, which consent shall not be unreasonably withheld no other person (including the Civil Aviation Authority, Land Transport New Zealand, and Maritime New Zealand) shall—
+(3) Except with the consent of the Commission, which consent shall not be unreasonably withheld no other person (including the Civil Aviation Authority, the New Zealand Transport Agency, and Maritime New Zealand) shall—
 
 - (a) Participate in any investigation being undertaken by the Commission; or
 - (b) Undertake any independent investigation at the site of any accident or incident being investigated by the Commission; or
@@ -554,6 +565,7 @@ direct the Commission to investigate the accident or incident, and in any such c
 
 <details><summary>Amendment history</summary>
 
+- Section 14(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (3) amended, as from 10 August 1992, by section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) Civil Aviation Amendment Act 1992 (1992 No 75) by substituting the word “Authority” for the word “Secretary”.
 - Subsection (3) was amended, as from 1 April 1993, by section 10 Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112) by inserting, after the word “Authority”, the words “and the Secretary”, and by inserting the words “which consent shall not be unreasonably withheld”.
 - Reference to “the Secretary” in subsection (3) was substituted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88) by a reference to the “Land Transport Authority”.
@@ -867,7 +879,7 @@ No findings or recommendations published, or report made after an investigation 
 <details><summary>Amendment history</summary>
 
 - Sections 14A to 14R and the preceeding heading were inserted, as from 10 September 1999, by section [7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section [8](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43059) of that Act as to the savings provisions.
-- Paragraph (a) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “inquiry” for “inquest”.
+- Section 14N(a): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -1438,3 +1450,17 @@ Sections [74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) of the [Cr
 </details>
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Transport Accident Investigation Commission Act 1990. It incorporates all the amendments to the Transport Accident Investigation Commission Act 1990 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
