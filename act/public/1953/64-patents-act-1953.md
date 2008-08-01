@@ -9,9 +9,15 @@ assent: "1953-11-26"
 
 # Patents Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/64-patents-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/64-patents-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/64/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/64-patents-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/64-patents-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/64/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 26 November 1953
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -2393,9 +2399,15 @@ In all proceedings before the Court under this Act the costs of the Commissioner
 
 (2) Nothing in this section shall authorise a patent attorney to transact business or conduct proceedings in a Court.
 
-(3) A patent attorney shall not be guilty of an offence against section 18 of the Law Practitioners Act 1955 by reason only of the preparation by him of any document for use in proceedings under this Act before the Commissioner.
+(3) A person who is registered under [section 100](#DLM281008) as a patent attorney is not guilty of an offence against [section 32](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365742) or [section 33](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365743) or [section 35](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365745) of the Lawyers and Conveyancers Act 2006 by reason only of exercising any of the powers conferred on patent attorneys by this section.
 
 Patents Act 1949, s 88(5) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(3): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM281010"></a>
 
@@ -2852,3 +2864,17 @@ Any document referring to any enactment repealed by this Act shall be construed 
 #### 24
 
 Where any application or proceeding under the regulations revoked by Schedule [2](#DLM281043) to this Act has been filed or commenced before the commencement of this Act, or where any application or proceeding could (if those regulations remained in force) be filed or commenced after the commencement of this Act and be accorded a date before the commencement of this Act, the application or proceeding may be filed, commenced, continued, and completed as if the said regulations continued in force. Any patent granted before or after the commencement of this Act with an extension under regulation 8 of the Patents, Designs, Trade Marks, and Copyright Emergency Regulations 1940 shall be subject to the conditions which would be imposed by that regulation if it continued in force.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Patents Act 1953. It incorporates all the amendments to the Patents Act 1953 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
