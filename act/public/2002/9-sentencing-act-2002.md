@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 5 May 2002
 
@@ -4369,7 +4369,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (c) section [84](../1998/110-land-transport-act-1998.md#DLM434893) (new licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes):
 - (d) section [85](../1998/110-land-transport-act-1998.md#DLM434895) (when disqualification starts):
 - (e) section [86](../1998/110-land-transport-act-1998.md#DLM434896) (term of disqualification if person already disqualified):
-- (f) section [87](../1998/110-land-transport-act-1998.md#DLM434897) (particulars of court orders relating to disqualification to be sent to Director of Land Transport and offender):
+- (f) section [87](../1998/110-land-transport-act-1998.md#DLM434897) (particulars of court orders relating to disqualification to be sent to New Zealand Transport Agency and offender):
 - (g) section [99](../1998/110-land-transport-act-1998.md#DLM435051) (court may remove disqualification):
 - (h) section [103](../1998/110-land-transport-act-1998.md#DLM435075) (persons who may apply to court for limited licence):
 - (i) section [104](../1998/110-land-transport-act-1998.md#DLM435078) (issue of limited licence to be delayed or prohibited in certain cases):
@@ -4380,6 +4380,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
+- Section 126(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Paragraph (f) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 
 </details>
@@ -6037,13 +6038,15 @@ If an offender is convicted of an offence committed before the commencement of [
 
 ### 1 General
 
-This is an eprint of the Sentencing Act 2002. It incorporates all the amendments to the Sentencing Act 2002 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Sentencing Act 2002. It incorporates all the amendments to the Sentencing Act 2002 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
