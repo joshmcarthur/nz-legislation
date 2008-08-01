@@ -9,9 +9,15 @@ assent: "2004-12-21"
 
 # Public Finance Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/113-public-finance-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/113-public-finance-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/113-public-finance-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/113/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/113-public-finance-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/113-public-finance-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/113-public-finance-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/113/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 21 December 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2498,7 +2504,7 @@ s [37](#DLM328867)
 
 <a id="DLM328872"></a>
 
-### 1 Acts amended
+### Part 1 Acts amended
 
 <a id="DLM328873"></a>
 
@@ -2688,20 +2694,6 @@ Repeal section [8(1)](../2003/118-land-transport-management-act-2003.md#DLM22713
 > (1) All land transport revenue must, as soon as practicable after its receipt by the relevant collecting body, be paid into a Crown Bank Account and be identified as being part of the national land transport fund.
 
 Omit from section [34(1)](../2003/118-land-transport-management-act-2003.md#DLM227521) the words “section 30 of the State Sector Act 1988” and substitute the words “section 43 of the Public Finance Act 1989”.
-
-<a id="DLM329100"></a>
-
-###### [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (1982 No 123)
-
-Repeal section [31A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and substitute:
-
-> (3) Sections 153 to 156 of the Crown Entities Act 2004 apply to the Council as if it were a Crown entity within the meaning of that Act.
-
-Omit from section [42H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) the words “pursuant to section 25 of the Public Finance Act 1989” and substitute the words “subject to the restrictions in section 161 of the Crown Entities Act 2004”.
-
-Omit from section [42K(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) the words “Part 5 of the Public Finance Act 1989” and substitute the words “Part 4 of the Crown Entities Act 2004”.
-
-Omit from section [42K(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) the words “section 44 of the Public Finance Act 1989” and substitute the words “section 150(3) of the Crown Entities Act 2004.”
 
 <a id="DLM329101"></a>
 
@@ -3056,9 +3048,15 @@ Repeal section [44K(2)](../1953/31-wildlife-act-1953.md#DLM277862) and substitut
 
 > (2) The Minister must present a copy of the report to the House of Representatives in accordance with section 150(3) of the Crown Entities Act 2004.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 **Law Practitioners Act 1982**: repealed, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
+
 <a id="DLM329139"></a>
 
-### 2 Regulations amended
+### Part 2 Regulations amended
 
 <a id="DLM329140"></a>
 
@@ -3072,6 +3070,16 @@ Omit from regulation [13(3)](../../../secondary-legislation/pco-drafted/2001/373
 
 Omit from regulation [32(3)](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md#DLM294464) the words “Public Finance Act 1989” and substitute the words “section 7 of the Crown Entities Act 2004”.
 
-**Legislative history**
+**Notes**
 
-14 December 2004 Divided from Public Finance (State Sector Management) Bill, third reading
+### 1 General
+
+This is an eprint of the Public Finance Amendment Act 2004. It incorporates all the amendments to the Public Finance Amendment Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
