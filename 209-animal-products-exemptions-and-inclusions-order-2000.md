@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Animal Products (Exemptions and Inclusions) Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2008
+**Version as at:** 1 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -254,6 +254,43 @@ Parts [2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308)
 <details><summary>Amendment history</summary>
 
 - Clause 8B was inserted, as from 1 June 2005, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+
+</details>
+
+<a id="DLM1496747"></a>
+
+#### 8C Transporting of certain animal products for export
+
+(1) No risk management programme is required for transporting animal products (including transferring animal products between vehicles) in respect of animal products for export that require official assurances.
+
+(2) This exemption does not apply to dairy material and products.
+
+(3) This exemption is deemed to have come into effect on 1 November 2000.
+
+(4) This exemption expires on the close of 1 November 2009.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8C: inserted, on 1 August 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/222-animal-products-exemptions-and-inclusions-amendment-order-no-2-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2008 (SR 2008/222).
+
+</details>
+
+<a id="DLM1496748"></a>
+
+#### 8D Storage of certain animal products for export
+
+(1) No risk management programme is required for the storage at the following places of animal products for export that require official assurances:
+
+- (a) an airport within the meaning of [section 2](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966:
+- (b) any premises or structure in or from which passengers or goods may be taken on board or landed from vessels.
+
+(2) This exemption is deemed to have come into effect on 1 November 2000.
+
+(3) This exemption expires on the close of 1 November 2009.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8D: inserted, on 1 August 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/222-animal-products-exemptions-and-inclusions-amendment-order-no-2-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2008 (SR 2008/222).
 
 </details>
 
@@ -663,12 +700,14 @@ Date of notification in *Gazette*: 19 October 2000.
 
 ### 1 General
 
-This is an eprint of the Animal Products (Exemptions and Inclusions) Order 2000. It incorporates all the amendments to the Animal Products (Exemptions and Inclusions) Order 2000 as at 30 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Animal Products (Exemptions and Inclusions) Order 2000. It incorporates all the amendments to the Animal Products (Exemptions and Inclusions) Order 2000 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Animal Products (Exemptions and Inclusions) Amendment Order (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/222-animal-products-exemptions-and-inclusions-amendment-order-no-2-2008.md) (SR 2008/222)
 
 [Animal Products (Exemptions and Inclusions) Amendment Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) (SR 2008/63)
