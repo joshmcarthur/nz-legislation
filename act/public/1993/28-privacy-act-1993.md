@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 May 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 17 May 1993
 
@@ -2191,7 +2191,7 @@ In this Part of this Act, unless the context otherwise requires,—
 - (fa) the Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md):
 - (g) the Inland Revenue Department:
 - (ga) the Ministry of Transport:
-- (gb) Land Transport New Zealand:
+- (gb) the New Zealand Transport Agency:
 - (gc) the Department of Internal Affairs:
 - (gd) the Registrar-General appointed under section [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 - (h) the New Zealand Customs Service:
@@ -2199,6 +2199,8 @@ In this Part of this Act, unless the context otherwise requires,—
 - (i) the Regulator, as defined in the Accident Insurance Act 1998:
 - (j) any tertiary institution, secondary school, or private training establishment (as those terms are defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) to which section [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or section [238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 - (k) the Ministry of Education.
+
+1991 No 126 s 2
 
 <details><summary>Amendment history</summary>
 
@@ -2215,14 +2217,13 @@ In this Part of this Act, unless the context otherwise requires,—
 - Specified agency: paragraph (fa) of this definition was inserted, as from 1 July 2006, by section [8(2)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Specified Agency: paragraphs (ga), (gb) and (gc) of this definition were inserted, as from 18 March 2002, by section [101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) Electoral Amendment Act 2002 (2002 No 1).
 - specified agency: a new paragraph (ga) of this definition was proposed to be inserted, as from 15 December 2003, by section [145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 97 **specified agency** paragraph (gb)substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - specified agency: paragraph (gb) of this definition was substituted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - specified agency: paragraph (gd) of this definition was inserted, as from 21 April 2005, by section [16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) Citizenship Amendment Act 2005 (2005 No 43).
 - specified agency: paragraph (ha) of this definition was inserted, as from 15 December 2003, by section [145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) Motor Vehicle Sales Act 2003 (2003 No 12).
 - Specified Agency: paragraph (k) of this definition was inserted, as from 1 February 2002, by section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
 
 </details>
-
-1991 No 126 s 2
 
 ### Information matching guidelines
 
@@ -3367,12 +3368,23 @@ Sections [111](#DLM298400), [113](#DLM298402)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 *Ministry of Justice records* Suspended sentences:repealed, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Ministry of Justice records* Details of hearings: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Ministry of Justice records* Suspended sentences: repealed, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Details of hearings: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Police records* Police temporary file indexamended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Police records* Offender identityamended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Police records* Victim identity: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Police records* Medical details: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Police records* Medical details paragraph (a): amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Schedule 5 *Police records* Medical details paragraph (b): amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 5 *Police records* Traffic offence and infringement enforcement and document processing: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Police records* Traffic offence and infringement enforcement and document processing: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Police records* Vehicles of interest: amended, on 20 September 2007, by [section 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Wanted persons: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Police records* Wanted persons paragraph (a): amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Schedule 5 *Police records* Wanted persons: amended, on 20 September 2007, by [section 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Missing persons: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Police records* Firearms licences: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Police records* Protection orders: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Schedule 5 *Police records* Protection orders: amended, on 20 September 2007, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 *Police records* Protection orders paragraph (a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -3384,9 +3396,15 @@ Sections [111](#DLM298400), [113](#DLM298402)
 - Schedule 5 *Police records* Restraining orders paragraph (a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Schedule 5 *Police records* Restraining orders paragraph (b): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Schedule 5 *Police records* Restraining orders paragraph (d): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Schedule 5 *New Zealand Transport Agency records* heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *New Zealand Transport Agency records* Driver licence register (except photographic images on driver licences): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Registrar of Motor Vehicles records* heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 5 *Registrar of Motor Vehicles records* Motor vehicles register: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Ministry of Transport records* Motor vehicles register: amended, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 *Ministry of Transport records* Road user charges: amended, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Department of Corrections records* Community-based sentences, sentences of home detention, and conditions of release: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Department of Corrections records* Community-based sentences and conditions of release: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Schedule 5 *Department of Corrections records* Records of prisoners: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 5 *Department of Corrections records* Records of prisoners: substituted, on 20 September 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by omitting “Transport” wherever it occurs in the third column and substituting “Land Transport Safety Authority of New Zealand.”
 - Schedule 5 was amended, as from 20 August 1993, by the same provision by omitting the heading “Ministry of Transport Records” and substituting the heading “Land Transport Safety Authority Records”, and by omitting from the second column of Schedule 5 “Ministry of Transport” where they occur in the part relating to Ministry of Transport Records, and substituting “Land Transport Safety Authority of New Zealand”.
@@ -3467,7 +3485,7 @@ Sections [111](#DLM298400), [113](#DLM298402)
 |  |  | Legal Services Agency, limited only to finding out whether or not an applicant for criminal legal aid has any charges currently pending determination by the courts |
 | Details of hearings | Details of hearings of proceedings in respect of which an information has been laid, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Police (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
 |  |  | Legal Services Agency, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
-|  |  | Land Transport New Zealand (access is limited to traffic cases only) |
+|  |  | New Zealand Transport Agency (access is limited to traffic cases only) |
 |  |  | Serious Fraud Office (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
 |  |  | Department of Corrections |
 |  |  |  |
@@ -3486,13 +3504,16 @@ Sections [111](#DLM298400), [113](#DLM298402)
 | Subject | Description | Access Available to |
 | --- | --- | --- |
 | Details of hearings | Details of hearings of overseas proceedings before overseas courts, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Ministry of Justice |
+|  |  | Ministry of Transport |
 |  |  | Department of Corrections |
 |  |  |  |
 |  |  | Serious Fraud Office |
 | Police temporary file index | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders | Ministry of Justice (access is limited to— |
 |  |  | (a) Obtaining information about parties to offences for the purpose of processing cases before a court: |
 |  |  | (b) Updating Police records) |
+|  |  | Ministry of Transport |
 | Offender identity | Particulars of the identity of persons who have been charged with an offence | Ministry of Justice (access is limited to—<br>- (a) identity details for the purposes of—<br>- (i) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md). the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or<br>- (iii) updating an existing database of court proceedings; or<br>- (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned). |
+|  |  | Ministry of Transport |
 |  |  | Department of Corrections (access is limited to identity details for the purposes of— |
 |  |  | (a) Entering information relating to prosecutions initiated otherwise than by the Police; or |
 |  |  | (ab) undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or |
@@ -3503,27 +3524,34 @@ Sections [111](#DLM298400), [113](#DLM298402)
 |  |  | (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or |
 |  |  | (iii) updating an existing database of court proceedings; or |
 |  |  | (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned). |
+|  |  | Ministry of Transport |
 | Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal justice Act 1985, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)) |
-| Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients within the meaning of that Act) | Land Transport New Zealand (access is limited to obtaining information for the purposes of— |
+|  |  | Ministry of Transport |
+| Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients within the meaning of that Act) | New Zealand Transport Agency (access is limited to obtaining information for the purposes of— |
 |  |  | (a) subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998; or |
 |  |  | (b) [section 19](../1998/110-land-transport-act-1998.md#DLM434536) of the Land Transport Act 1998) |
 |  |  |  |
 |  |  | Department of Corrections |
 |  |  | Ministry of Justice |
-| Traffic offence and infringement enforcement and document processing | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents | Land Transport New Zealand |
+|  |  | Ministry of Transport |
+| Traffic offence and infringement enforcement and document processing | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents | New Zealand Transport Agency |
 |  |  | Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court) |
+|  |  | Ministry of Transport |
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
 | Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
 |  |  |  |
-| Wanted persons | Particulars concerning persons wanted for arrest | Land Transport New Zealand |
+| Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency |
 |  |  | Ministry of Justice (access is limited to obtaining information for the purposes of— |
 |  |  | (a) subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998: |
 |  |  | (b) Carrying out the functions conferred on the Authority by [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
 |  |  | (c) Carrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
+|  |  | Ministry of Transport |
 |  |  | Department for Courts (access is limited to persons wanted in connection with fines enforcement) |
-| Missing persons | Particulars concerning persons missing or required to be located | Land Transport New Zealand (access is limited so as to exclude such particulars as the Police may determine in any case) |
+| Missing persons | Particulars concerning persons missing or required to be located | New Zealand Transport Agency (access is limited so as to exclude such particulars as the Police may determine in any case) |
 |  |  | Ministry of Justice (access is limited to persons required to be located in connection with fines enforcement) |
+|  |  | Ministry of Transport |
 | Firearms licences | Particulars of persons authorised to possess firearms in accordance with the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) |
+|  |  | Ministry of Transport |
 | Protection orders | Details of protection | Department of Corrections orders made under the (access is limited to Domestic Violence Act obtaining information 1995 about any offender who is subject to a protection order while also subject to— |
 |  |  | (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or |
 |  |  | (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or |
@@ -3539,13 +3567,14 @@ Sections [111](#DLM298400), [113](#DLM298402)
 
 <a id="DLM299166"></a>
 
-###### Land Transport New Zealand records
+###### New Zealand Transport Agency records
 
 | Subject | Description | Access Available to |
 | --- | --- | --- |
 | Driver Licence register (except photographic images on driver licences) | A national register of all driver licences |  |
 |  |  | Department of Corrections |
 |  |  | Ministry of Justice |
+|  |  | Ministry of Transport |
 |  |  | Police |
 |  |  | Local authorities authorised under section [112](#DLM298401) of this Act |
 |  |  | Serious Fraud Office |
@@ -3558,21 +3587,22 @@ Sections [111](#DLM298400), [113](#DLM298402)
 
 <a id="DLM299168"></a>
 
-###### Ministry of Transport records
+###### Registrar of Motor Vehicles records
 
 | Subject | Description | Access Available to |
 | --- | --- | --- |
 | Motor vehicles register | A national register of all motor vehicles | Ministry of Justice |
+|  |  | Ministry of Transport |
 |  |  | Police |
 |  |  | Local authorities authorised under section [112](#DLM298401) of this Act |
 |  |  | Serious Fraud Office |
-|  |  | Land Transport New Zealand (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
+|  |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
 |  |  | (a) [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
 |  |  | (b) The notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626). |
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter) |
 |  |  | An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229). |
 | Road user charges | Details of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and details of the corresponding licence holders | Police (access is limited to obtaining information for the purpose of enforcing the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)) |
-|  |  | Land Transport New Zealand (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
+|  |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
 |  |  | (a) section 69(1) of the Land Transport Management Act 2003: |
 |  |  | (b) The notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626). |
 
@@ -3587,6 +3617,7 @@ Sections [111](#DLM298400), [113](#DLM298402)
 | (b) in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer) |  |  |
 |  |  |  |
 |  |  | Ministry of Justice |
+|  |  | Ministry of Transport |
 | Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison | Police (access is limited to the location and the date of release of the prisoner) Ministry of Justice |
 |  |  |  |
 
@@ -3662,13 +3693,15 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 4 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914)
 
