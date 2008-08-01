@@ -9,13 +9,19 @@ assent: "1967-07-04"
 
 # Hutt Valley Drainage Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 4 July 1967
 
-An Act to consolidate and amend the Hutt Valley Drainage Act 1948 and its amendments
+**Commencement:** 4 July 1967
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+An Act to consolidate and amend the Hutt Valley Drainage Act 1948 and its amendments
 
 <a id="DLM64674"></a>
 
@@ -31,67 +37,65 @@ This Act may be cited as the Hutt Valley Drainage Act 1967.
 
 **Board** means the Hutt Valley Drainage Board constituted under this Act
 
-**Condensing water** means any water used in any trade, industrial or commercial process, or operation, in such a manner that it cannot take matter into solution or suspension
+**condensing water** means any water used in any trade, industrial or commercial process, or operation, in such a manner that it cannot take matter into solution or suspension
 
-**Constituent authority** means the local authority of any local district the whole or any part of which is for the time being comprised within the district of the Board
+**constituent authority** means the local authority of any local district the whole or any part of which is for the time being comprised within the district of the Board
 
-**Contributing authority** means a constituent authority which is for the time being liable to pay any contribution in accordance with section [58](#DLM65232) of this Act
+**contributing authority** means a constituent authority which is for the time being liable to pay any contribution in accordance with [section 58](#DLM65232)
 
-**Domestic sewage** means liquid wastes, including matters in suspension and in solution therein, discharged from premises used solely for residential purposes, or liquid wastes of the same character discharged from other premises; but does not include any solids, liquids, or gases which may not be lawfully discharged into public sewers, nor any trade wastes or noxious matters
+**domestic sewage** means liquid wastes, including matters in suspension and in solution therein, discharged from premises used solely for residential purposes, or liquid wastes of the same character discharged from other premises; but does not include any solids, liquids, or gases which may not be lawfully discharged into public sewers, nor any trade wastes or noxious matters
 
-**Drainage district** or **district** means the Hutt Valley Drainage District constituted under this Act
+**drainage district** or **district** means the Hutt Valley Drainage District constituted under this Act
 
 **Engineer** or **Engineer to the Board** means the Chief Engineer for the time being of the Board, and includes any person for the time being appointed by the Board to perform the duties of the Chief Engineer, howsoever designated
 
-**Local authority** means the Council of a city, borough, or county
+**local authority** means the Council of a city, borough, or county
 
-**Local district** means the district of a city, borough, or county
+**local district** means the district of a city, borough, or county
 
-**Main sewer** means a sewer conveying, or designed or intended to convey, sewage from the whole or any part of a sewerage reticulation system to any other main sewer or main drain or to any outfall sewer or to treatment works or to any other point of disposal; and includes all sewers and drains carrying discharge from a pumping station and also includes all manholes, valves, fittings, measuring chambers, pumping stations, storage tanks, and other erections and structures appurtenant to or forming part of any main sewer or main drain; but does not include any pumping station or sewer which the Board, after consultation with the constituent authorities, determines shall not be a main sewer or part of a main sewer
+**main sewer** means a sewer conveying, or designed or intended to convey, sewage from the whole or any part of a sewerage reticulation system to any other main sewer or main drain or to any outfall sewer or to treatment works or to any other point of disposal; and includes all sewers and drains carrying discharge from a pumping station and also includes all manholes, valves, fittings, measuring chambers, pumping stations, storage tanks, and other erections and structures appurtenant to or forming part of any main sewer or main drain; but does not include any pumping station or sewer which the Board, after consultation with the constituent authorities, determines shall not be a main sewer or part of a main sewer
 
-<details><summary>Amendment history</summary>
+**main sewerage works** means all main sewers, main drains, manholes, measuring chambers, pumping stations, storage tanks, outfall sewers, treatment works, and all other similar works and other structures appurtenant thereto, used or intended to be used for or in the process of or in connection with the disposal of sewage, together with any storm-water overflow chamber used or intended to be used for relief of the system in wet weather
 
-- Main sewer: this definition was amended, as from 1 March 1979, by section [2](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73510) Hutt Valley Drainage Amendment Act 1978 (1978 No 10(L)) by inserting the words “; but does not include any pumping station or sewer which the Board, after consultation with the constituent authorities, determines shall not be a main sewer or part of a main sewer”.
+**measuring chamber** means any manhole or chamber together with any measuring or metering device used or intended to be used for the determination of rates or volumes of flow
 
-</details>
+**noxious matters** means, in relation to a sewerage system, any solid, liquid, or gaseous matter, or any combination or mixture of such matters, which by themselves or in combination with any other matters in the system may, either immediately or in the course of time, interfere with the free flow of the contents of the system, or damage any part of the system, or become prejudicial to health, or affect prejudicially the safety of any person; and means, in relation to a watercourse or tidal waters, any solid, liquid, or gaseous matter, or any combination or mixture of such matters which may become prejudicial to health, or affect prejudicially the safety of any person, or, by odour, colour, or appearance, be offensive or objectionable, or be toxic to fish or animals, or affect the growth of plant life or vegetation
 
-**Main sewerage works** means all main sewers, main drains, manholes, measuring chambers, pumping stations, storage tanks, outfall sewers, treatment works, and all other similar works and other structures appurtenant thereto, used or intended to be used for or in the process of or in connection with the disposal of sewage, together with any storm-water overflow chamber used or intended to be used for relief of the system in wet weather
+**pretreatment works** means any works, structures, equipment, or machinery used or intended to be used for a variation of the quality of trade wastes, or for the removal of noxious matters from any liquid prior to the discharge of such trade wastes or liquid into any sewerage system
 
-**Measuring chamber** means any manhole or chamber together with any measuring or metering device used or intended to be used for the determination of rates or volumes of flow
+**public sewer** means a sewer forming part of a sewerage system controlled by the Board or by any constituent authority
 
-**Noxious matters** means, in relation to a sewerage system, any solid, liquid, or gaseous matter, or any combination or mixture of such matters, which by themselves or in combination with any other matters in the system may, either immediately or in the course of time, interfere with the free flow of the contents of the system, or damage any part of the system, or become prejudicial to health, or affect prejudicially the safety of any person; and means, in relation to a watercourse or tidal waters, any solid, liquid, or gaseous matter, or any combination or mixture of such matters which may become prejudicial to health, or affect prejudicially the safety of any person, or, by odour, colour, or appearance, be offensive or objectionable, or be toxic to fish or animals, or affect the growth of plant life or vegetation
+**quality**, in relation to sewage and trade wastes, means the nature, composition, constitution, character, or attributes thereof or of any ingredient thereof
 
-**Pretreatment works** means any works, structures, equipment, or machinery used or intended to be used for a variation of the quality of trade wastes, or for the removal of noxious matters from any liquid prior to the discharge of such trade wastes or liquid into any sewerage system
-
-**Public sewer** means a sewer forming part of a sewerage system controlled by the Board or by any constituent authority
-
-**Quality**, in relation to sewage and trade wastes, means the nature, composition, constitution, character, or attributes thereof or of any ingredient thereof
-
-**Sampling chamber** means any manhole or chamber provided to facilitate the taking of samples of liquids or gases
+**sampling chamber** means any manhole or chamber provided to facilitate the taking of samples of liquids or gases
 
 **Secretary** means the Secretary for the time being of the Board, and includes any person for the time being appointed by the Board to perform the duties of the Secretary, howsoever designated
 
-**Sewage** means all domestic sewage, and all water-borne wastes from commercial or industrial undertakings; but does not include surface or subsoil water led into a sewerage reticulation system
+**sewage** means all domestic sewage, and all water-borne wastes from commercial or industrial undertakings; but does not include surface or subsoil water led into a sewerage reticulation system
 
-**Sewer** means any pipeline or culvert, above or below ground level, used or intended to be used to convey sewage
+**sewer** means any pipeline or culvert, above or below ground level, used or intended to be used to convey sewage
 
-**Trade premises** means any premises from which any trade wastes, condensing water, or noxious matters are being or may be discharged
+**trade premises** means any premises from which any trade wastes, condensing water, or noxious matters are being or may be discharged
 
-**Trade wastes** means any liquid, with or without matters in suspension or in solution therein, which is being or may be discharged in the course of any trade, business or industry or any commercial process or operation; but does not include condensing water or surface water which is discharged directly into a surface-water drain
+**trade wastes** means any liquid, with or without matters in suspension or in solution therein, which is being or may be discharged in the course of any trade, business or industry or any commercial process or operation; but does not include condensing water or surface water which is discharged directly into a surface-water drain
 
-**Trade wastes drain** means any pipeline, channel, culvert, or ditch conveying or intended to convey trade wastes, with or without condensing water, to any public sewer or to any storm-water drain or through an outfall sewer to any watercourse, tidal waters, or other place of disposal
+**trade wastes drain** means any pipeline, channel, culvert, or ditch conveying or intended to convey trade wastes, with or without condensing water, to any public sewer or to any storm-water drain or through an outfall sewer to any watercourse, tidal waters, or other place of disposal
 
-**Treasurer** means the Treasurer for the time being of the Board, and includes any person for the time being appointed by the Board to perform the duties of the Treasurer, howsoever designated
+**treasurer** means the treasurer for the time being of the Board, and includes any person for the time being appointed by the Board to perform the duties of the treasurer, howsoever designated
 
-**Watercourse** includes all rivers, streams, and passages through which water flows; but does not include closed drains and sewers.
+**watercourse** includes all rivers, streams, and passages through which water flows; but does not include closed drains and sewers.
 
 (2) For the purpose of this Act, the terms **occupier** **owner** and **property** shall have the meanings respectively assigned to them by section 2 of the Municipal Corporations Act 1954, and the terms **rateable property** and **rateable value** shall have the meanings respectively assigned to them by section 2 of the Rating Act 1925.
 
-(3) Where, for the purposes of this Act, it is necessary to ascertain or calculate the rateable value or the population of any area, such value or population, as the case may be, shall be ascertained or calculated as at the first day of April in the preceding calendar year.
+(3) Where, for the purposes of this Act, it is necessary to ascertain or calculate the rateable value or the population of any area, such value or population, as the case may be, shall be ascertained or calculated as at 1 April in the preceding calendar year.
 
-<a id="DLM65029"></a>
+<details><summary>Amendment history</summary>
 
-## Part Drainage district
+- Section 2(1) **main sewer**: amended, on 1 March 1979, by [section 2](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73510) of the Hutt Valley Drainage Amendment Act 1978 (1978 No 10 (L)).
+
+</details>
+
+### Drainage district
 
 <a id="DLM65030"></a>
 
@@ -99,7 +103,7 @@ This Act may be cited as the Hutt Valley Drainage Act 1967.
 
 (1) For the purposes of this Act there shall continue to be a district, to be known as the Hutt Valley Drainage District.
 
-(2) The district shall comprise the cities of Lower Hutt and Upper Hutt, the boroughs of Petone and Eastbourne, and those parts of the County of Hutt as are more particularly described in the Schedule to this Act.
+(2) The district shall comprise the cities of Lower Hutt and Upper Hutt, the boroughs of Petone and Eastbourne, and those parts of the County of Hutt as are more particularly described in the [Schedule](#DLM65284).
 
 <a id="DLM65031"></a>
 
@@ -107,7 +111,7 @@ This Act may be cited as the Hutt Valley Drainage Act 1967.
 
 (1) The Governor-General may from time to time, by Order in Council, on the petition of the Board, alter the boundaries of the district so as to include therein or exclude therefrom any area that in his opinion should be included in or excluded from the district, as the case may be.
 
-(2) The Board shall publish notice of any such petition at least once in a daily newspaper circulating in the district. Every such notice shall state the purpose of the petition, describe the area to which the petition relates, and specify a date (being a date not earlier than one calendar month after the date on which such notice is first published) before which all objections shall be lodged with the Minister of Internal Affairs, and a copy thereof with the Board. Notice of such petition shall also be given by the Board to the local authority or local authorities any part of whose area is affected by the petition.
+(2) The Board shall publish notice of any such petition at least once in a daily newspaper circulating in the district. Every such notice shall state the purpose of the petition, describe the area to which the petition relates, and specify a date (being a date not earlier than 1 calendar month after the date on which such notice is first published) before which all objections shall be lodged with the Minister of Internal Affairs, and a copy thereof with the Board. Notice of such petition shall also be given by the Board to the local authority or local authorities any part of whose area is affected by the petition.
 
 (3) If any objection to the proposed alteration is lodged as aforesaid, the Governor-General may appoint any person or persons to be a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../../public/1908/25-commissions-of-inquiry-act-1908.md#DLM139130), to inquire into and report upon the said proposals.
 
@@ -115,15 +119,13 @@ This Act may be cited as the Hutt Valley Drainage Act 1967.
 
 (5) Notwithstanding anything in this section, section 15 of the Local Government Commission Act 1961 shall apply in respect of any petition under this section.
 
-<a id="DLM65032"></a>
-
-## Part Drainage board
+### Drainage board
 
 <a id="DLM65033"></a>
 
 #### 5 Hutt Valley Drainage Board
 
-(1) There shall continue to be, for the district, a Drainage Board, to be known as the Hutt Valley Drainage Board, which shall be the same Board as that constituted under the Hutt Valley Drainage Act 1948 and existing under the same name at the passing of this Act.
+(1) There shall continue to be, for the district, a drainage board, to be known as the Hutt Valley Drainage Board, which shall be the same board as that constituted under the Hutt Valley Drainage Act 1948 and existing under the same name at the passing of this Act.
 
 (2) The Board shall be a body corporate with perpetual succession and a common seal, and may purchase or otherwise acquire, take on lease, hold, dispose of, and alienate real and personal property, and sue and be sued, and do and suffer all such acts and things as bodies corporate may lawfully do and suffer.
 
@@ -133,7 +135,7 @@ This Act may be cited as the Hutt Valley Drainage Act 1967.
 
 <details><summary>Amendment history</summary>
 
-- The reference to the Public Works Act 1981 in subsection (4) was substituted, as from 1 February 1982, for a reference to the Public Works Act 1928 pursuant to section [248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- Section 5(4): amended, on 1 February 1982, pursuant to [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 
 </details>
 
@@ -143,25 +145,25 @@ This Act may be cited as the Hutt Valley Drainage Act 1967.
 
 (1) The Board shall consist of—
 
-- (a) Six persons to be appointed by the Lower Hutt City Council:
-- (b) Three persons to be appointed by the Upper Hutt City Council:
-- (c) Two persons to be appointed by the Petone Borough Council:
-- (d) One person to be appointed by the Eastbourne Borough Council:
-- (e) One person to be appointed by the Hutt County Council as a representative of those parts of the County of Hutt which are within the drainage district.
+- (a) 6 persons to be appointed by the Lower Hutt City Council:
+- (b) 3 persons to be appointed by the Upper Hutt City Council:
+- (c) 2 persons to be appointed by the Petone Borough Council:
+- (d) 1 person to be appointed by the Eastbourne Borough Council:
+- (e) 1 person to be appointed by the Hutt County Council as a representative of those parts of the County of Hutt which are within the drainage district.
 
 (2) No person shall be appointed to the Board unless he is a member of the constituent authority which intends to appoint him.
 
-(3) A constituent authority may, by resolution, appoint any qualified person to be the deputy of any of its representatives to attend meetings of the Board or of committees of the board, and to exercise and perform the powers and functions of that representative. Any such appointment may in a like manner be revoked at any time.
+(3) A constituent authority may, by resolution, appoint any qualified person to be the deputy of any of its representatives to attend meetings of the Board or of committees of the Board, and to exercise and perform the powers and functions of that representative. Any such appointment may in a like manner be revoked at any time.
 
-(4) In addition to the power contained in subsection [(3)](#DLM65035) of this section, if, by reason of sickness or other unavoidable cause, any member is unable to attend a meeting of the Board, the Mayor or Chairman, as the case may be, of the constituent authority which that member represents may, by writing under his hand, appoint a qualified person to attend that meeting as the deputy of such representative and there to exercise and perform the powers and functions of that representative.
+(4) In addition to the power contained in subsection (3), if, by reason of sickness or other unavoidable cause, any member is unable to attend a meeting of the Board, the Mayor or chairman, as the case may be, of the constituent authority which that member represents may, by writing under his hand, appoint a qualified person to attend that meeting as the deputy of such representative and there to exercise and perform the powers and functions of that representative.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 9 October 1971, by section [2(1)](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68214)Hutt Valley Drainage Amendment Act 1971 (1971 No 4(L)).
-- Subsection (1)(a) was amended, as from 14 September 1973, by regulation 2(a) Hutt Valley Drainage Board Notice 1973 (SR 1973/220) by substituting the word “Six” for the word “Five”.
-- Subsection (1)(b) was amended, as from 14 September 1973, by regulation 2(b) Hutt Valley Drainage Board Notice 1973 (SR 1973/220) by substituting the word “Three” for the word “Two”.
-- Subsection (1)(e) was amended, as from 14 September 1973, by clause [2(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/220-hutt-valley-drainage-board-notice-1973.md) Hutt Valley Drainage Board Notice 1973 (SR 1973/220) by substituting the words “One person” for the words “Three persons”.
-- Subsection (1)(e) was amended, as from 14 September 1973, by regulation 2(d) Hutt Valley Drainage Board Notice 1973 (SR 1973/220) by substituting the words “a representative” for the word “representatives”.
+- Section 6(1): replaced, on 9 October 1971, by [section 2(1)](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68214) of the Hutt Valley Drainage Amendment Act 1971 (1971 No 4 (L)).
+- Section 6(1)(a): amended, on 14 September 1973, by [clause 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/220-hutt-valley-drainage-board-notice-1973.md) of the Hutt Valley Drainage Board Notice 1973 (SR 1973/220).
+- Section 6(1)(b): amended, on 14 September 1973, by [clause 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/220-hutt-valley-drainage-board-notice-1973.md) of the Hutt Valley Drainage Board Notice 1973 (SR 1973/220).
+- Section 6(1)(e): amended, on 14 September 1973, by [clause 2(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/220-hutt-valley-drainage-board-notice-1973.md) of the Hutt Valley Drainage Board Notice 1973 (SR 1973/220).
+- Section 6(1)(e): amended, on 14 September 1973, by [clause 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/220-hutt-valley-drainage-board-notice-1973.md) of the Hutt Valley Drainage Board Notice 1973 (SR 1973/220).
 
 </details>
 
@@ -169,11 +171,11 @@ This Act may be cited as the Hutt Valley Drainage Act 1967.
 
 #### 7 Appointment of members
 
-After each triennial general election of members of constituent authorities and on a day not later than the 31st day of January next following that election, each constituent authority shall hold a meeting which shall proceed to appoint its representatives on the Board.
+After each triennial general election of members of constituent authorities and on a day not later than 31 January next following that election, each constituent authority shall hold a meeting which shall proceed to appoint its representatives on the Board.
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was substituted, as from 20 August 1971, by section [3](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68215) Hutt Valley Drainage Amendment Act 1971 (1971 No 4(L)).
+- Section 7: replaced, on 20 August 1971, by [section 3](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68215) of the Hutt Valley Drainage Amendment Act 1971 (1971 No 4 (L)).
 
 </details>
 
@@ -185,7 +187,7 @@ After each triennial general election of members of constituent authorities and 
 
 (2) The Minister shall refer every such request to the Local Government Commission to be dealt with in accordance with section 24 of the Local Government Commission Act 1967.
 
-(3) If that Commission recommends under subsection (3) of that section that the request be agreed to the Minister may, by notice published in the *Gazette*, give effect to the request by making such amendments to subsection [(1)](#DLM65035) of section 6 of this Act as may be necessary.
+(3) If that Commission recommends under subsection (3) of that section that the request be agreed to the Minister may, by notice published in the *Gazette*, give effect to the request by making such amendments to subsection (1) of [section 6](#DLM65035) of this Act as may be necessary.
 
 (4) If by any such notice increased representation is given to any constituent authority the Minister may, by the notice, fix a time within which the additional representative or representatives are to be appointed.
 
@@ -197,7 +199,7 @@ After each triennial general election of members of constituent authorities and 
 
 <details><summary>Amendment history</summary>
 
-- Section 7A was inserted, as from 20 August 1971, by section [3](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68215) Hutt Valley Drainage Amendment Act 1971 (1971 No 4(L)).
+- Section 7A: inserted, on 20 August 1971, by [section 3](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68215) of the Hutt Valley Drainage Amendment Act 1971 (1971 No 4 (L)).
 
 </details>
 
@@ -207,11 +209,11 @@ After each triennial general election of members of constituent authorities and 
 
 (1) Every member of the Board shall come into office on the day following that on which he is appointed.
 
-(2) Subject to any notice under section [7A](#DLM65043) of this Act, every member of the Board shall, unless he sooner vacates office under section [10](#DLM65048) of this Act, continue in office until his successor comes into office.
+(2) Subject to any notice under [section 7A](#DLM65043), every member of the Board shall, unless he sooner vacates office under [section 10](#DLM65048), continue in office until his successor comes into office.
 
 <details><summary>Amendment history</summary>
 
-- Section 8 was substituted, as from 20 August 1971, by section [3](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68215) Hutt Valley Drainage Amendment Act 1971 (1971 No 4(L)).
+- Section 8: replaced, on 20 August 1971, by [section 3](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68215) of the Hutt Valley Drainage Amendment Act 1971 (1971 No 4 (L)).
 
 </details>
 
@@ -229,21 +231,15 @@ After each triennial general election of members of constituent authorities and 
 
 (1) The office of a member of the Board shall become vacant if he—
 
-- (a) Resigns his office by writing under his hand delivered to the Secretary or Chairman of the Board, or dies, or is ousted of his office; or
-- (b) Is absent without leave from four consecutive ordinary meetings of the Board; or
-- (c) Ceases to have the qualification by virtue of which he was appointed by the local authority:
+- (a) resigns his office by writing under his hand delivered to the Secretary or chairman of the Board, or dies, or is ousted of his office; or
+- (b) is absent without leave from 4 consecutive ordinary meetings of the Board; or
+- (c) ceases to have the qualification by virtue of which he was appointed by the local authority:
 
-  Provided that he shall not thereby go out of office until his successor has been duly appointed.
+  provided that he shall not thereby go out of office until his successor has been duly appointed.
 
-(2) Every person who does any act as a member of the Board after his office has become vacant under this section, commits an offence and is liable on summary conviction to a fine not exceeding one hundred dollars.
+(2) Every person who does any act as a member of the Board after his office has become vacant under this section, commits an offence and is liable on summary conviction to a fine not exceeding 50 pounds.
 
 (3) Any vacancy occurring under this section shall be deemed an extraordinary vacancy.
-
-<details><summary>Amendment history</summary>
-
-- The words “one hundred dollars” in subsection (2) were substituted, as from 10 July 1967, for the words “fifty pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-
-</details>
 
 <a id="DLM65050"></a>
 
@@ -257,9 +253,9 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 (1) Upon proof in the first instance, by affidavit or otherwise, that any member of the Board is or has become incapable under this Act of holding his office, any District Court in the district may grant a summons calling upon the person holding such office to show cause why he should not be adjudged to be ousted of the same.
 
-(2) If on the return of such summons it appears to the Court, on affidavit or oral evidence on oath, that such person is incapable under this Act of holding the said office, the Court may adjudge such person to be ousted of the same, and such person shall be ousted of office accordingly.
+(2) If on the return of such summons it appears to the court, on affidavit or oral evidence on oath, that such person is incapable under this Act of holding the said office, the court may adjudge such person to be ousted of the same, and such person shall be ousted of office accordingly.
 
-(3) In any such proceeding the District Court may exercise all the powers and authorities which it may exercise in its ordinary jurisdiction in civil cases, and the procedure of such Court shall, so far as applicable, apply generally to proceedings had under this section.
+(3) In any such proceeding the District Court may exercise all the powers and authorities which it may exercise in its ordinary jurisdiction in civil cases, and the procedure of such court shall, so far as applicable, apply generally to proceedings had under this section.
 
 (4) No matter in respect of a disputed appointment shall be heard by the District Court under this section.
 
@@ -267,8 +263,11 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” were substituted for the words “Magistrate's Court”, as from 1 April 1980, pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 12(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -276,15 +275,15 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 #### 13 Chairman of Board
 
-(1) At its first meeting in each calendar year the Board shall elect one of its members to be the Chairman of the Board.
+(1) At its first meeting in each calendar year the Board shall elect one of its members to be the chairman of the Board.
 
-(2) At every meeting for the election of Chairman the Secretary shall preside while the Chairman is being elected; or if there shall be no Secretary, then some person appointed by the Board, not being a member of the Board shall so preside, and in the case of an equality of votes shall determine the election by lot in such manner as the Board determines.
+(2) At every meeting for the election of chairman the Secretary shall preside while the chairman is being elected; or if there shall be no Secretary, then some person appointed by the Board, not being a member of the Board shall so preside, and in the case of an equality of votes shall determine the election by lot in such manner as the Board determines.
 
-(3) The Chairman shall come into office on his election and shall hold office until the election of his successor.
+(3) The chairman shall come into office on his election and shall hold office until the election of his successor.
 
-(4) The Chairman may resign his office by writing under his hand delivered to the Secretary, and in such case, or in the case of his ceasing from any cause to be a member of the Board, his office shall become vacant, and the Secretary shall forthwith convene a meeting of the Board for the election of a new Chairman.
+(4) The chairman may resign his office by writing under his hand delivered to the Secretary, and in such case, or in the case of his ceasing from any cause to be a member of the Board, his office shall become vacant, and the Secretary shall forthwith convene a meeting of the Board for the election of a new chairman.
 
-(5) The Board may from time to time appoint one of its members to be a Deputy Chairman either for a specified period or until the next annual meeting of the Board at which a Chairman is to be elected.
+(5) The Board may from time to time appoint one of its members to be a deputy chairman either for a specified period or until the next annual meeting of the Board at which a chairman is to be elected.
 
 <a id="DLM65055"></a>
 
@@ -292,10 +291,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 10 July 1967, pursuant tos [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the words “five hundred dollars” for the words “two hundred and fifty pounds”.
-- Subsection (1) was amended, as from 20 August 1971, by section [4(1)](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68216) Hutt Valley Drainage Amendment Act 1971 (1971 No 4(L)) by substituting the expression “$700” for the words “five hundred dollars”.
-- Section 14 was substituted, as from 1 March 1978, by section [5](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73520) Hutt Valley Drainage Amendment Act 1978 (1978 No 10(L)).
-- Section 14 was repealed, as from 30 March 1985, by section [39(3)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60).
+- Section 14: repealed, on 30 March 1985, by [section 39(3)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
 
 </details>
 
@@ -305,7 +301,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 #### 15 Committees
 
-(1) The Board may from time to time appoint standing or special committees consisting of two or more persons, and may relegate to any such committee any matters for consideration, inquiry, management, or regulation; and may delegate to any such committee any of the powers and duties conferred or imposed upon the Board by this Act, except the power to borrow money, to make a rate, to make a bylaw, to institute an action, or to make assessments upon contributing authorities.
+(1) The Board may from time to time appoint standing or special committees consisting of 2 or more persons, and may relegate to any such committee any matters for consideration, inquiry, management, or regulation; and may delegate to any such committee any of the powers and duties conferred or imposed upon the Board by this Act, except the power to borrow money, to make a rate, to make a bylaw, to institute an action, or to make assessments upon contributing authorities.
 
 (2) The Board may appoint a member of any committee to be the permanent chairman thereof, and such power may be exercised by the committee where the Board, on the appointment of the committee, does not appoint a chairman. Any committee may from time to time appoint a deputy chairman to act in the absence of the chairman.
 
@@ -321,7 +317,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 (8) The Board may fix the quorum of any committee appointed by it, and in default of its doing so the committee may fix the quorum.
 
-(9) Subsections [(5)](#DLM65061), [(6)](#DLM65061), [(8)](#DLM65061), and [(9)](#DLM65061) of section 16 of this Act (relating to meetings of the Board) shall, with the necessary modifications, apply to every meeting of a committee.
+(9) Subsections (5), (6), (8), and (9) of [section 16](#DLM65061) (relating to meetings of the Board) shall, with the necessary modifications, apply to every meeting of a committee.
 
 <a id="DLM65061"></a>
 
@@ -329,19 +325,19 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 (1) Meetings of the Board shall be held at such times and places as the Board may from time to time appoint.
 
-(2) The Chairman or the Secretary shall give at least two clear days' notice in writing to each of the members of the time and place from time to time appointed for holding meetings, and the members shall attend those meetings without further notice of each meeting.
+(2) The chairman or the Secretary shall give at least 2 clear days' notice in writing to each of the members of the time and place from time to time appointed for holding meetings, and the members shall attend those meetings without further notice of each meeting.
 
-(3) A special meeting of the Board shall be a meeting called pursuant to a resolution of the Board, or to a requisition in writing delivered to the Secretary and signed by the Chairman or by not less than three members of the Board, specifying the time and place at which the meeting is to be held and the business to be transacted at the meeting:
+(3) A special meeting of the Board shall be a meeting called pursuant to a resolution of the Board, or to a requisition in writing delivered to the Secretary and signed by the chairman or by not less than 3 members of the Board, specifying the time and place at which the meeting is to be held and the business to be transacted at the meeting:
 
-Provided that no special meeting shall be held unless at least two clear days' notice in writing thereof and of the business to be transacted at the meeting has been given to every member of the Board.
+provided that no special meeting shall be held unless at least 2 clear days' notice in writing thereof and of the business to be transacted at the meeting has been given to every member of the Board.
 
-(4) At any meeting of the Board six members shall form a quorum.
+(4) At any meeting of the Board 6 members shall form a quorum.
 
 (5) A meeting shall be duly constituted if a quorum is present, whether or not any member present is entitled to vote or exercises his votes.
 
 (6) No business shall be transacted at any meeting of the Board unless at least a quorum of members is present for the whole of the time during which the business is transacted.
 
-(7) The Chairman shall preside at every meeting of the Board at which he is present. If at any meeting of the Board the Chairman is not present, the Deputy Chairman shall preside; and if the Deputy Chairman also is not present or there is no Deputy Chairman, the members present shall appoint one of their number to preside at that meeting. The Deputy Chairman or person so appointed shall have and may exercise and perform in any such case all the powers and functions of the Chairman for the purposes of the meeting.
+(7) The chairman shall preside at every meeting of the Board at which he is present. If at any meeting of the Board the chairman is not present, the deputy chairman shall preside; and if the deputy chairman also is not present or there is no deputy chairman, the members present shall appoint one of their number to preside at that meeting. The deputy chairman or person so appointed shall have and may exercise and perform in any such case all the powers and functions of the chairman for the purposes of the meeting.
 
 (8) At any meeting of the Board the person presiding shall have a deliberative vote, and, in the case of an equality of votes, shall also have a casting vote.
 
@@ -357,22 +353,18 @@ No act or proceeding of the Board or of any committee or of any person acting as
 
 #### 18 Allowances to members
 
-(1) The Board is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../../public/1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) and there may be paid to members of the Board and of any committee of the Board travelling allowances in accordance with that Act which shall apply accordingly.
+(1) The Board is hereby declared to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../../public/1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) and there may be paid to members of the Board and of any committee of the Board travelling allowances in accordance with that Act which shall apply accordingly.
 
-(2) Where any maximum annual allowance or remuneration is determined under section [214B](../../public/1974/66-local-government-act-1974.md#DLM419520) or section [214C](../../public/1974/66-local-government-act-1974.md#DLM419524) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531) in respect of the Chairman, chairmen of standing or special committees, or members of the Board, there may, subject to the conditions of that determination and sections [214K](../../public/1974/66-local-government-act-1974.md#DLM419548) and [214L](../../public/1974/66-local-government-act-1974.md#DLM419551) of that Act, be paid to each of those persons such annual allowance or remuneration, not exceeding that maximum allowance or remuneration, as the Board determines.
+(2) Where any maximum annual allowance or remuneration is determined under [section 214B](../../public/1974/66-local-government-act-1974.md#DLM419520) or [section 214C](../../public/1974/66-local-government-act-1974.md#DLM419524) of the Local Government Act 1974 in respect of the chairman, chairmen of standing or special committees, or members of the Board, there may, subject to the conditions of that determination and [sections 214K](../../public/1974/66-local-government-act-1974.md#DLM419548) and [214L](../../public/1974/66-local-government-act-1974.md#DLM419551) of that Act, be paid to each of those persons such annual allowance or remuneration, not exceeding that maximum allowance or remuneration, as the Board determines.
 
-(3) Where any actual annual allowance or remuneration is determined under section [214B](../../public/1974/66-local-government-act-1974.md#DLM419520) or section [214C](../../public/1974/66-local-government-act-1974.md#DLM419524) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531) in respect of the Chairman, chairmen of standing or special committees, or members of the Board, there shall, subject to the conditions of that determination and sections [214K](../../public/1974/66-local-government-act-1974.md#DLM419548) and [214L](../../public/1974/66-local-government-act-1974.md#DLM419551) of that Act, be paid to each of those persons the annual allowance or remuneration so determined.
+(3) Where any actual annual allowance or remuneration is determined under [section 214B](../../public/1974/66-local-government-act-1974.md#DLM419520) or [section 214C](../../public/1974/66-local-government-act-1974.md#DLM419524) of the Local Government Act 1974 in respect of the chairman, chairmen of standing or special committees, or members of the Board, there shall, subject to the conditions of that determination and [sections 214K](../../public/1974/66-local-government-act-1974.md#DLM419548) and [214L](../../public/1974/66-local-government-act-1974.md#DLM419551) of that Act, be paid to each of those persons the annual allowance or remuneration so determined.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 10 July 1967, pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the words “three dollars” for the words “thirty shillings”.
-- Subsection (2) was amended, as from 20 August 1971, by section [5(a)](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68217) Hutt Valley Drainage Amendment Act 1971 (1971 No 4(L)) by substituting the expression “$5” for the words “three dollars”.
-- Subsection (2) proviso was amended, as from 10 July 1967, pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the words “one hundred and fifty-six dollars” for the words “seventy eight pounds”.
-- Subsection (2) was amended, as from 20 August 1971, by section [5(b)](../1971/4-hutt-valley-drainage-amendment-act-1971.md#DLM68217) Hutt Valley Drainage Amendment Act 1971 (1971 No 4(L)) by substituting the expression “$260” for the words “one hundred and fifty-six dollars”.
-- Subsection (2) was substituted, as from 1 March 1978, by section [6](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73522) Hutt Valley Drainage Amendment Act 1978 (1978 No 10(L)).
-- Subsection (3) was inserted, as from 1 March 1978, by section [6](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73522) Hutt Valley Drainage Amendment Act 1978 (1978 No 10(L)).
-- Subsections (2) and (3) were substituted, as from 30 March 1985, by section 39(2) Local Government Amendment Act 1985 (1985 No 60(L)).
-- Subsections (2) and (3) were amended, as from 30 March 1985, by section [15(1)](../../public/1986/50-local-government-amendment-act-no-3-1986.md#DLM93869) Local Government Amendment Act (No 3) 1986 (1986 No 50) by inserting the words “or special”.
+- Section 18(2): replaced, on 30 March 1985, by [section 39(2)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 18(2): amended (with effect on 30 March 1985), on 14 August 1986, by [section 15(1)](../../public/1986/50-local-government-amendment-act-no-3-1986.md#DLM93869) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).
+- Section 18(3): replaced, on 30 March 1985, by [section 39(2)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 18(3): amended (with effect on 30 March 1985), on 14 August 1986, by [section 15(1)](../../public/1986/50-local-government-amendment-act-no-3-1986.md#DLM93869) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).
 
 </details>
 
@@ -382,56 +374,56 @@ No act or proceeding of the Board or of any committee or of any person acting as
 
 The Board may from time to time, by resolution, make, alter, and rescind rules, not inconsistent with this Act, for all or any of the following purposes:
 
-- (a) Regulating the proceedings of the Board and any committee, and the conduct of meetings thereof respectively:
-- (b) Regulating the adjournment and postponement of meetings of the Board, and the manner in which resolutions may be amended, revoked, or altered:
-- (c) Prescribing the form and the mode and time of service of notices of meetings:
-- (d) Regulating debates:
-- (e) Providing for the calling of special meetings and the notice to be given to members:
-- (f) Providing for the notice to be given to members of extraordinary business to be transacted at any ordinary meeting:
-- (g) Directing minutes to be kept of all proceedings of the Board, and prescribing the mode of confirmation, inspection, and custody of them:
-- (h) Providing for the custody of documents and the custody and use of the common seal, and prescribing the mode and form of attestation of documents:
+- (a) regulating the proceedings of the Board and any committee, and the conduct of meetings thereof respectively:
+- (b) regulating the adjournment and postponement of meetings of the Board, and the manner in which resolutions may be amended, revoked, or altered:
+- (c) prescribing the form and the mode and time of service of notices of meetings:
+- (d) regulating debates:
+- (e) providing for the calling of special meetings and the notice to be given to members:
+- (f) providing for the notice to be given to members of extraordinary business to be transacted at any ordinary meeting:
+- (g) directing minutes to be kept of all proceedings of the Board, and prescribing the mode of confirmation, inspection, and custody of them:
+- (h) providing for the custody of documents and the custody and use of the common seal, and prescribing the mode and form of attestation of documents:
 
-  Provided that no resolution made or passed under this paragraph shall affect any person acting in good faith and taking, or to take, any estate, interest, or advantage under any document having, or about to have, the common seal affixed thereto:
+  provided that no resolution made or passed under this paragraph shall affect any person acting in good faith and taking, or to take, any estate, interest, or advantage under any document having, or about to have, the common seal affixed thereto:
 
-- (i) Prescribing the powers and duties of its officers and employees:
-- (j) Prescribing the forms of, and in connection with, any proceedings of the Board:
-- (k) Concerning anything incidental to any of the matters referred to in this section.
+- (i) prescribing the powers and duties of its officers and employees:
+- (j) prescribing the forms of, and in connection with, any proceedings of the Board:
+- (k) concerning anything incidental to any of the matters referred to in this section.
 
 <a id="DLM65073"></a>
 
 #### 20 Offices
 
-(1) The Board may from time to time provide and maintain public offices, within or without the district, with furniture for the same, for holding its meetings and transacting its business, and for the use of its officers and employees and for any other purposes, and may purchase or take on lease land, or buildings, or parts of buildings, for such purposes, or may cause buildings to be erected on any land belonging to the Board or may add to, alter, or improve any such building.
+(1) The Board may from time to time provide and maintain public offices, within or without the district, with furniture for the same, for holding its meetings and transacting its business, and for the use of its officers and employees and for any other purposes, and may purchase or take on lease land, or buildings, or parts of buildings, for such purposes, or may cause buildings to be erected on any land belonging to the Board, or may add to, alter, or improve any such building.
 
-(2) The Board may also from time to time enter into such arrangements as it thinks fit with any constituent authority for the use, on such terms and conditions as may be agreed upon, of portion of the offices of that constituent authority for any of the purposes referred to in subsection [(1)](#DLM65073) of this section.
+(2) The Board may also from time to time enter into such arrangements as it thinks fit with any constituent authority for the use, on such terms and conditions as may be agreed upon, of portion of the offices of that constituent authority for any of the purposes referred to in subsection (1).
 
 <a id="DLM65074"></a>
 
 #### 21 Officers and employees
 
-(1) The Board may from time to time, by resolution, appoint an Engineer, a Secretary, a Treasurer, and such other officers and employees, including acting or temporary or casual officers and employees, as it thinks necessary for the efficient exercise and performance of its powers and functions under this Act.
+(1) The Board may from time to time, by resolution, appoint an Engineer, a Secretary, a treasurer, and such other officers and employees, including acting or temporary or casual officers and employees, as it thinks necessary for the efficient exercise and performance of its powers and functions under this Act.
 
 (2) Officers and employees of the Board may be paid, out of the funds of the Board, such salaries and allowances (including allowances and travelling expenses in respect of their attendance at any meeting or conference approved by the Board), as the Board from time to time determines.
 
-(3) Instead of the appointment of a full-time Engineer, Secretary, or Treasurer, or such other officers and employees of the Board, the Board may enter into an arrangement with any constituent authority for the appointment of officers of that constituent authority to be officers of the Board.
+(3) Instead of the appointment of a full-time Engineer, Secretary, or treasurer, or such other officers and employees of the Board, the Board may enter into an arrangement with any constituent authority for the appointment of officers of that constituent authority to be officers of the Board.
 
-(4) Any person may hold two or more of such offices.
+(4) Any person may hold 2 or more of such offices.
 
 (5) *\[Repealed\]*
 
 (6) Every person appointed to receive any money payable to the Board shall give to the Board sufficient approved security for the faithful execution of his office and the due accounting for all money received by him on behalf of the Board:
 
-Provided that, in place of or in addition to taking such security from any officer, the Board may provide against any losses that may arise in the event of his dishonesty by taking out a guarantee policy and paying the premiums thereon.
+provided that, in place of or in addition to taking such security from any officer, the Board may provide against any losses that may arise in the event of his dishonesty by taking out a guarantee policy and paying the premiums thereon.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was repealed, as from 1 January 2004, by section [76](../../public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Section 21(5): repealed, on 1 January 2004, by [section 76](../../public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
 </details>
 
 <a id="DLM65076"></a>
 
-#### 22 Acting Officers
+#### 22 Acting officers
 
 During the absence from duty of any officer of the Board by reason of illness, leave of absence, or other cause the duties and powers of such officer may be performed and exercised by an acting officer appointed by the Board, and any such appointment may be either general or for some occasion only.
 
@@ -441,23 +433,21 @@ During the absence from duty of any officer of the Board by reason of illness, l
 
 (1) The Board may from time to time—
 
-- (a) Acquire land and erect dwellings thereon for occupation by persons in the employment of the Board:
-- (b) Erect, on any land vested in the Board, not being land held in trust for any special purpose, dwellings for occupation by persons in the employment of the Board:
-- (c) Purchase, either within the drainage district or adjacent thereto, land with dwellings thereon, for occupation by persons in the employment of the Board:
-- (d) Purchase dwellings for removal to any land vested in the Board so that they may be made available for occupation by persons in the employment of the Board:
-- (e) Convert any building for the purpose of residential occupation by any person in the employment of the Board:
-- (f) Alter, enlarge, repair, and improve any dwelling erected or acquired by the Board from time to time pursuant to the provisions of this section:
-- (g) Advance money to any person in the employment of the Board, upon such security and conditions as the Board thinks fit, to enable him to erect a dwelling on any land of which he is the owner or to acquire land with a suitable dwelling already erected thereon, and provide for the repayment of any such advance with interest by instalments.
+- (a) acquire land and erect dwellings thereon for occupation by persons in the employment of the Board:
+- (b) erect, on any land vested in the Board, not being land held in trust for any special purpose, dwellings for occupation by persons in the employment of the Board:
+- (c) purchase, either within the drainage district or adjacent thereto, land with dwellings thereon, for occupation by persons in the employment of the Board:
+- (d) purchase dwellings for removal to any land vested in the Board so that they may be made available for occupation by persons in the employment of the Board:
+- (e) convert any building for the purpose of residential occupation by any person in the employment of the Board:
+- (f) alter, enlarge, repair, and improve any dwelling erected or acquired by the Board from time to time pursuant to the provisions of this section:
+- (g) advance money to any person in the employment of the Board, upon such security and conditions as the Board thinks fit, to enable him to erect a dwelling on any land of which he is the owner or to acquire land with a suitable dwelling already erected thereon, and provide for the repayment of any such advance with interest by instalments.
 
 (2) The Board may dispose of any dwelling and the land appurtenant thereto to any person in the employment of the Board by way of sale or lease, or upon any tenancy.
 
 (3) If any dwelling acquired or erected or converted by the Board for the purposes of this section is no longer required for such purposes, the Board may sell, let, exchange, or otherwise dispose of it in such manner and on such terms as the Board thinks fit.
 
-(4) The purposes specified in subsection [(1)](#DLM65077) of this section shall be deemed to be purposes for which the Board may borrow money under section [70](#DLM65253) of this Act.
+(4) The purposes specified in subsection (1) shall be deemed to be purposes for which the Board may borrow money under [section 70](#DLM65253).
 
-<a id="DLM65078"></a>
-
-## Part Sewage disposal
+### Sewage disposal
 
 <a id="DLM65079"></a>
 
@@ -473,23 +463,23 @@ Subject to the provisions of this Act and to the powers hereby created, it shall
 
 (2) The Board shall also have and shall be deemed to have always had the sole right to construct main sewerage works within the drainage district.
 
-(3) Notwithstanding anything in subsection [(1)](#DLM65080) of this section, the Board may by resolution permit any constituent authority or any person to exercise control of the management, operation, and maintenance of a main sewerage work, but subject to such terms and conditions as the Board may by resolution impose.
+(3) Notwithstanding anything in subsection (1), the Board may by resolution permit any constituent authority or any person to exercise control of the management, operation, and maintenance of a main sewerage work, but subject to such terms and conditions as the Board may by resolution impose.
 
-(4) Notwithstanding anything in subsection [(2)](#DLM65080) of this section, the Board may by resolution issue a permit to any constituent authority or person to construct any main sewerage work in accordance with plans and specifications prepared or approved by the Board and at the expense of the constituent authority or person concerned, and the Board may in like manner and at the like expense manage, operate, and maintain any such main sewerage work, or may permit the constituent authority or person concerned to manage, operate, and maintain the same, but subject to such terms and conditions as the Board may by resolution impose.
+(4) Notwithstanding anything in subsection (2), the Board may by resolution issue a permit to any constituent authority or person to construct any main sewerage work in accordance with plans and specifications prepared or approved by the Board and at the expense of the constituent authority or person concerned, and the Board may in like manner and at the like expense manage, operate, and maintain any such main sewerage work, or may permit the constituent authority or person concerned to manage, operate, and maintain the same, but subject to such terms and conditions as the Board may by resolution impose.
 
-(5) The Board may at any time by resolution cancel any permit issued to any constituent authority or person under the provisions of subsection [(3)](#DLM65080) or subsection [(4)](#DLM65080) of this section to control or to construct any main sewerage work.
+(5) The Board may at any time by resolution cancel any permit issued to any constituent authority or person under the provisions of subsection (3) or subsection (4) to control or to construct any main sewerage work.
 
-(6) If the Board shall, pursuant to the provisions of subsection [(3)](#DLM65080) or subsection [(4)](#DLM65080) of this section, permit any constituent authority or person to control or to construct any main sewerage work, the Board shall during the continuance of the permit indemnify and keep indemnified the constituent authority or person concerned in respect of all actions, suits, claims, and demands whatsoever that may be issued against the constituent authority or person concerned in its capacity as owner of the main sewerage work affected.
+(6) If the Board shall, pursuant to the provisions of subsection (3) or subsection (4), permit any constituent authority or person to control or to construct any main sewerage work, the Board shall during the continuance of the permit indemnify and keep indemnified the constituent authority or person concerned in respect of all actions, suits, claims, and demands whatsoever that may be issued against the constituent authority or person concerned in its capacity as owner of the main sewerage work affected.
 
-(7) The Board shall, if so required by resolution of the contributing authority concerned, acquire all or any of the main sewerage works owned by the contributing authority which may for the time being be under the control of the Board pursuant to subsection [(1)](#DLM65080) of this section; and in any such case the contributing authority shall transfer to the Board the property in and the title to the main sewerage works to which the resolution of the contributing authority relates. If no agreement is reached as to the consideration for any transfer pursuant to this subsection, the consideration shall be determined by arbitration under section [83](#DLM65274) of this Act.
+(7) The Board shall, if so required by resolution of the contributing authority concerned, acquire all or any of the main sewerage works owned by the contributing authority which may for the time being be under the control of the Board pursuant to subsection (1); and in any such case the contributing authority shall transfer to the Board the property in and the title to the main sewerage works to which the resolution of the contributing authority relates. If no agreement is reached as to the consideration for any transfer pursuant to this subsection, the consideration shall be determined by arbitration under [section 83](#DLM65274).
 
-(8) Notwithstanding anything to the contrary in this section, the Board may at any time acquire from any contributing authority, and any contributing authority may transfer to the Board, the property in and the title to any main sewerage work owned by the contributing authority. If no agreement is reached as to the consideration for any transfer pursuant to this subsection, the consideration shall be determined by arbitration under section [83](#DLM65274) of this Act.
+(8) Notwithstanding anything to the contrary in this section, the Board may at any time acquire from any contributing authority, and any contributing authority may transfer to the Board, the property in and the title to any main sewerage work owned by the contributing authority. If no agreement is reached as to the consideration for any transfer pursuant to this subsection, the consideration shall be determined by arbitration under [section 83](#DLM65274).
 
 (9) If the Board assumes liability for, or indemnifies a contributing authority against, payment of the balance of money for the time being owing under the security of any loan raised for the construction of the main sewerage works affected, in full or partial satisfaction of the price agreed upon or fixed by arbitration, as the case may be, that action shall not constitute or be deemed to constitute borrowing for the purposes of Part 1 of the Local Authorities Loans Act 1956.
 
-(10) Any question which may arise between the Board and any contributing authority as to whether any existing sewer is or is not a main sewer or a main drain or as to whether any other drainage works are or are not main sewerage works shall be determined by arbitration under section [83](#DLM65274) of this Act.
+(10) Any question which may arise between the Board and any contributing authority as to whether any existing sewer is or is not a main sewer or a main drain or as to whether any other drainage works are or are not main sewerage works shall be determined by arbitration under [section 83](#DLM65274).
 
-(11) Nothing in this section shall apply to the Borough of Eastbourne until the Board has, at the request of the Eastbourne Borough Council, resolved to provide for the disposal of sewage from that Borough.
+(11) Nothing in this section shall apply to the Borough of Eastbourne until the Board has, at the request of the Eastbourne Borough Council, resolved to provide for the disposal of sewage from that borough.
 
 <a id="DLM65081"></a>
 
@@ -501,11 +491,17 @@ The Board may construct, maintain, and operate, within or without the district, 
 
 #### 27 Restrictions on discharge of sewage into Wellington Harbour
 
-(1) It shall not be lawful for the Board, without the consent in writing of the Wellington Harbour Board, and then only in such manner and on such conditions as are approved by the Harbour Board, to discharge, or permit to be discharged, any sewage, refuse, sludge, effluent, or other matter in or on to any place within the limits of Wellington Harbour or under the jurisdiction of the Wellington Harbour Board, or in or on to any place where it might be carried, by the wind or tide or otherwise, within the limits of the harbour or in or on to any place under the jurisdiction of the Harbour Board. Any consent granted by the Harbour Board under this subsection may, subject to the provisions of subsection [(2)](#DLM65082) of this section, be withdrawn by the Harbour Board at any time:
+(1) It shall not be lawful for the Board, without the consent in writing of the Wellington Harbour Board, and then only in such manner and on such conditions as are approved by the harbour board, to discharge, or permit to be discharged, any sewage, refuse, sludge, effluent, or other matter in or on to any place within the limits of Wellington Harbour or under the jurisdiction of the Wellington Harbour Board, or in or on to any place where it might be carried, by the wind or tide or otherwise, within the limits of the harbour or in or on to any place under the jurisdiction of the harbour board. Any consent granted by the harbour board under this subsection may, subject to the provisions of subsection (2), be withdrawn by the harbour board at any time:
 
-Provided that nothing contained in this subsection shall nullify or affect any consent heretofore granted by the Wellington Harbour Board in respect of the discharge of any sewage, refuse, sludge, effluent, or other matter into Wellington Harbour.
+provided that nothing contained in this subsection shall nullify or affect any consent heretofore granted by the Wellington Harbour Board in respect of the discharge of any sewage, refuse, sludge, effluent, or other matter into Wellington Harbour.
 
-(2) If the Board and the Wellington Harbour Board are unable to agree as to the method of disposal of any sewage, refuse, sludge, effluent or other matter, or as to any other question in respect of drainage in which the powers and duties of the Board and the Harbour Board conflict, the difference shall be determined by arbitration under the Arbitration Act 1908, and this subsection shall be deemed to be a submission within the meaning of that Act.
+(2) If the Board and the Wellington Harbour Board are unable to agree as to the method of disposal of any sewage, refuse, sludge, effluent or other matter, or as to any other question in respect of drainage in which the powers and duties of the Board and the harbour board conflict, the difference shall be determined by arbitration under the [Arbitration Act 1996](../../public/1996/99-arbitration-act-1996.md#DLM403276), and this subsection shall be deemed to be a submission within the meaning of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2): amended, on 1 July 1997, pursuant to [section 20](../../public/1996/99-arbitration-act-1996.md#DLM405710) of the Arbitration Act 1996 (1996 No 99).
+
+</details>
 
 <a id="DLM65083"></a>
 
@@ -513,13 +509,13 @@ Provided that nothing contained in this subsection shall nullify or affect any c
 
 (1) If any person proposes to erect any building or to carry out any works over, under, or within such distance of any sewer or other structure owned by or under the control of the Board, that such sewer or structure may be injuriously affected, that person shall notify the Board in writing of his intentions and shall carry out or shall permit the Board to carry out (at the expense in either case of that person) such works for the protection of the Board's sewer or other structure as the Board may deem necessary for the purpose; and in the event of any damage being caused to any sewer or structure of the Board as a result of or consequent upon any failure by any such person to inform the Board of his proposals or to carry out all necessary protective works, the cost of repair or reinstatement of the works of the Board so damaged, and all other costs and expenses whatsoever incurred by the Board in connection therewith, shall be a debt due by that person to the Board recoverable on demand.
 
-(2) The remedies conferred by subsection [(1)](#DLM65083) of this section shall be without prejudice to and shall not derogate from nor limit the powers, rights, or other remedies of the Board.
+(2) The remedies conferred by subsection (1) shall be without prejudice to and shall not derogate from nor limit the powers, rights, or other remedies of the Board.
 
-(3) Every local authority within the drainage district, before granting a building permit to any person who proposes to erect any building or carry out any works over, under, or within fifty feet (or thirty-three feet if no blasting is to be done and no special circumstances or unusual conditions exist) of the line of any sewer forming part of the main sewerage works of the Board, or within a similar distance of any other structure under the control of the Board, shall require that person to produce for its inspection the consent in writing of the Board to such erection or works; and any permit so granted shall be subject to compliance with any conditions for safeguarding such sewer or other structure which the Board may prescribe, and to payment of all costs and expenses which the Board may incur in any way incidental thereto.
+(3) Every local authority within the drainage district, before granting a building permit to any person who proposes to erect any building or carry out any works over, under, or within 50 feet (or 33 feet if no blasting is to be done and no special circumstances or unusual conditions exist) of the line of any sewer forming part of the main sewerage works of the Board, or within a similar distance of any other structure under the control of the Board, shall require that person to produce for its inspection the consent in writing of the Board to such erection or works; and any permit so granted shall be subject to compliance with any conditions for safeguarding such sewer or other structure which the Board may prescribe, and to payment of all costs and expenses which the Board may incur in any way incidental thereto.
 
-(4) Failure to comply with any such condition or requirement shall be an offence under section [81](#DLM65271) of this Act, and, though the condition may be embodied in a permit issued by the local authority, action thereon may be taken by the Board, and the local authority shall be under no obligation to see that any such condition is complied with.
+(4) Failure to comply with any such condition or requirement shall be an offence under [section 81](#DLM65271), and, though the condition may be embodied in a permit issued by the local authority, action thereon may be taken by the Board, and the local authority shall be under no obligation to see that any such condition is complied with.
 
-(5) The Board shall supply each local authority affected with a plan or plans showing the location of the sewers or structures referred to in subsection [(1)](#DLM65083) of this section.
+(5) The Board shall supply each local authority affected with a plan or plans showing the location of the sewers or structures referred to in subsection (1).
 
 (6) The term **sewer**, where used in this section, shall be deemed to include any sewer which the Board proposes to construct as portion of its main sewerage system and the location of which is shown on any map or plan relating to any operative or proposed district scheme under the Town and Country Planning Act 1953.
 
@@ -537,31 +533,31 @@ Provided that nothing contained in this subsection shall nullify or affect any c
 
 (1) The Board may, from time to time, in addition to its powers under the [Public Works Act 1981](../../public/1981/35-public-works-act-1981.md#DLM45426), by itself, its surveyors, engineers, agents, officers, and employees, exercise all or any of the following powers, and may execute, do, or cause to be executed or done any of the following acts, matters, or things:
 
-- (a) Break up the soil of any roads, streets, ways, or footpaths, excavate and sink trenches, and make and construct tunnels and subways for the purpose of laying down, making, constructing, altering, cleansing, maintaining, or repairing main sewers or main drains:
+- (a) break up the soil of any roads, streets, ways, or footpaths, excavate and sink trenches, and make and construct tunnels and subways for the purpose of laying down, making, constructing, altering, cleansing, maintaining, or repairing main sewers or main drains:
 
-  Provided that before interfering with any such road, street, way, or footpath the Board, except in cases of emergency, of which the Board shall be the sole judge, shall give one week's notice in writing to the local authority having control thereof and shall in any case with all convenient speed reinstate and make good any road, street, way, or footpath that may be broken up or, at the option of the local authority, pay to it the cost of such reinstatement and making good, and shall indemnify such local authority in respect of any action, suit, claim, or demand arising directly or indirectly out of the work of the Board under this section:
+  provided that before interfering with any such road, street, way, or footpath the Board, except in cases of emergency, of which the Board shall be the sole judge, shall give 1 week's notice in writing to the local authority having control thereof and shall in any case with all convenient speed reinstate and make good any road, street, way, or footpath that may be broken up or, at the option of the local authority, pay to it the cost of such reinstatement and making good, and shall indemnify such local authority in respect of any action, suit, claim, or demand arising directly or indirectly out of the work of the Board under this section:
 
-  Provided also that the Board shall not interfere with any State highway within the meaning of the Transit New Zealand Act 1989, without the prior consent of Transit New Zealand, which may be granted subject to such conditions, whether as to reinstatement or payment of any cost of reinstatement or otherwise, as the National Roads Board thinks fit:
+  provided also that the Board shall not interfere with any State highway within the meaning of the Government Roading Powers Act 1989, without the prior consent of the Agency, which may be granted subject to such conditions, whether as to reinstatement or payment of any cost of reinstatement or otherwise, as the Agency thinks fit:
 
-- (b) Without any previous payment, tender, or deposit—
-  - (i) Enter upon and use any land, other than land occupied as a garden or ornamental shrubbery, for the purpose of taking any earth, stone, clay, or similar material therefrom:
+- (b) without any previous payment, tender, or deposit—
+  - (i) enter upon and use any land, other than land occupied as a garden or ornamental shrubbery, for the purpose of taking any earth, stone, clay, or similar material therefrom:
 
-    Provided that, in the case of any land having the status of a public domain or public reserve within the meaning of section 2 of the Reserves and Domains Act 1953, this power shall not be exercised without the consent of the authority controlling the public domain or public reserve, as the case may be, which consent shall not be unreasonably or arbitrarily withheld:
+    provided that, in the case of any land having the status of a public domain or public reserve within the meaning of section 2 of the Reserves and Domains Act 1953, this power shall not be exercised without the consent of the authority controlling the public domain or public reserve, as the case may be, which consent shall not be unreasonably or arbitrarily withheld:
 
-    Provided also that, in respect of land which does not have the status of a public domain or public reserve, this power shall not be exercised unless the occupier of the land which it is intended be entered upon has been given at least twenty-four hours' notice of the intention to do so:
+    provided also that, in respect of land which does not have the status of a public domain or public reserve, this power shall not be exercised unless the occupier of the land which it is intended be entered upon has been given at least 24 hours' notice of the intention to do so:
 
-  - (ii) Enter upon and use any land adjacent to the site of any sewer or drain authorised to be constructed under this Act, or while it is in course of construction, or when it is actually constructed, for the purpose of making temporary roads or approaches to any works, or temporarily storing any materials for any works, or for the purpose of altering, renewing, repairing, maintaining, or cleansing any sewer, drain, or other works under the control of the Board; and
-  - (iii) Enter upon any land or premises within or upon which it is proposed that any works shall be executed under this Act, or any land and premises adjacent thereto, and make an inspection, survey, and examination thereof, and for that purpose to bore in that land:
-- (c) Make or construct main sewers, or any part of them, upon or under any land or buildings, subject to the following conditions:
-  - (i) A plan and description of such main sewers showing how they affect any such land or buildings, shall be deposited for public inspection at the office of the Board and at the office of the constituent authority in whose local district the work is to be carried out:
-  - (ii) The Board shall give notice in writing to the local authority concerned and to the occupier, and also to the registered proprietor for the time being of the land or buildings of the intention to construct the main sewers and shall refer in the notice to the plan and description, and state where they are on view. In the case of unoccupied land or buildings, where the address of the registered proprietor is not known, the notice may be served by being affixed in a conspicuous place on the land or to the building:
-  - (iii) If within one month after the notice is given the registered proprietor or occupier serves on the Board a written objection to the proposed work, the Board shall appoint a day for hearing the objection, and shall give notice of the hearing to the objector; and
-  - (iv) The Board shall hold a meeting on the day so appointed, and may, after hearing any person making the objection, if present, determine to abandon the work proposed, or to proceed with the work with or without such alterations or modifications as the Board thinks fit:
-- (d) Erect and use any building, structure, machinery, manhole, and other entrance, light and lamp hole, ventilating grid, and other works and things of every description in connection with drainage and sanitation in, upon, or under any public or private street or public place within or without the district:
-- (e) Carry any ventilating shaft, pipe, or tube up or upon any external wall of any building, whether private or public, and affix them thereto, provided that the mouth of every such shaft, pipe, or tube shall be at least six feet higher than any windows situated within a distance of thirty feet therefrom, and, where attached to a house, shall be higher than the eaves or parapet thereof:
-- (f) During the construction of its works use any private drain or water course within or without the district to carry water from the works:
-- (g) Treat and deal with, in such manner as the Board thinks fit, all sewage, refuse, and other matter, whether for the purpose of deodorising, disinfecting, or destroying the same, or of converting the same into an organic fertiliser or other marketable product and selling or otherwise dealing in the same, and shall not be liable, except in compensation under section [31](#DLM65088) of this Act, for any nuisance or injury necessarily created or caused in so doing; and in particular, and without restricting the Board's general powers, it shall have power to treat sewage, refuse, and other matter by any treatment process, septic tanks, or electricity, and, unless prohibited by the Governor-General by Order in Council from so doing, may ship sewage sludge, and discharge it into the sea except within the limits of Wellington by wind or tide or otherwise, within the limits of Wellington Harbour:
-- (h) Acquire and operate ships, boats, barges, and other equipment for the purpose of removing, handling, or disposing of sewage sludge, refuse, or similar matter.
+  - (ii) enter upon and use any land adjacent to the site of any sewer or drain authorised to be constructed under this Act, or while it is in course of construction, or when it is actually constructed, for the purpose of making temporary roads or approaches to any works, or temporarily storing any materials for any works, or for the purpose of altering, renewing, repairing, maintaining, or cleansing any sewer, drain, or other works under the control of the Board; and
+  - (iii) enter upon any land or premises within or upon which it is proposed that any works shall be executed under this Act, or any land and premises adjacent thereto, and make an inspection, survey, and examination thereof, and for that purpose to bore in that land:
+- (c) make or construct main sewers, or any part of them, upon or under any land or buildings, subject to the following conditions:
+  - (i) a plan and description of such main sewers showing how they affect any such land or buildings, shall be deposited for public inspection at the office of the Board and at the office of the constituent authority in whose local district the work is to be carried out:
+  - (ii) the Board shall give notice in writing to the local authority concerned and to the occupier, and also to the registered proprietor for the time being of the land or buildings of the intention to construct the main sewers and shall refer in the notice to the plan and description, and state where they are on view. In the case of unoccupied land or buildings, where the address of the registered proprietor is not known, the notice may be served by being affixed in a conspicuous place on the land or to the building:
+  - (iii) if within 1 month after the notice is given the registered proprietor or occupier serves on the Board a written objection to the proposed work, the Board shall appoint a day for hearing the objection, and shall give notice of the hearing to the objector; and
+  - (iv) the Board shall hold a meeting on the day so appointed, and may, after hearing any person making the objection, if present, determine to abandon the work proposed, or to proceed with the work with or without such alterations or modifications as the Board thinks fit:
+- (d) erect and use any building, structure, machinery, manhole, and other entrance, light and lamp hole, ventilating grid, and other works and things of every description in connection with drainage and sanitation in, upon, or under any public or private street or public place within or without the district:
+- (e) carry any ventilating shaft, pipe, or tube up or upon any external wall of any building, whether private or public, and affix them thereto, provided that the mouth of every such shaft, pipe, or tube shall be at least 6 feet higher than any windows situated within a distance of 30 feet therefrom, and, where attached to a house, shall be higher than the eaves or parapet thereof:
+- (f) during the construction of its works use any private drain or watercourse within or without the district to carry water from the works:
+- (g) treat and deal with, in such manner as the Board thinks fit, all sewage, refuse, and other matter, whether for the purpose of deodorising, disinfecting, or destroying the same, or of converting the same into an organic fertiliser or other marketable product and selling or otherwise dealing in the same, and shall not be liable, except in compensation under [section 31](#DLM65088), for any nuisance or injury necessarily created or caused in so doing; and in particular, and without restricting the Board's general powers, it shall have power to treat sewage, refuse, and other matter by any treatment process, septic tanks, or electricity, and, unless prohibited by the Governor-General by Order in Council from so doing, may ship sewage sludge, and discharge it into the sea except within the limits of Wellington Harbour or in any place where it might be carried, by wind or tide or otherwise, within the limits of Wellington Harbour:
+- (h) acquire and operate ships, boats, barges, and other equipment for the purpose of removing, handling, or disposing of sewage sludge, refuse, or similar matter.
 
 (2) The Board shall have power to acquire by licence permission to use any land for the purposes for which land may be acquired; and any land acquired by it may be let or leased by the Board by public auction, or public tender, or private contract, as it deems proper, for such term or terms, at such rent or rents, and on and subject to such terms and conditions in every respect, as the Board thinks fit.
 
@@ -569,8 +565,9 @@ Provided that nothing contained in this subsection shall nullify or affect any c
 
 <details><summary>Amendment history</summary>
 
-- The reference to the Public Works Act 1981 in subsection (1) was substituted, as from 1 February 1982, for a reference to the Public Works Act 1928 pursuant to section [248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
-- The references to the Transit New Zealand Act 1989 and to Transit New Zealand in subsection (1)(a) were replaced earlier references to the National Roads Act 1953 and to the National Roads Board, pursuant to section 116(1) Transit New Zealand Act 1989 (1989 No 95).
+- Section 30(1): amended, on 1 February 1982, pursuant to [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 30(1)(a) second proviso: amended, on 1 August 2008, pursuant to [section 47(1)(c)](../../public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313614) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30(1)(a) second proviso: amended, on 1 August 2008, pursuant to [section 116(3)(a)](../../public/1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -582,7 +579,7 @@ Every person having any estate or interest in any land which has been taken, or 
 
 <details><summary>Amendment history</summary>
 
-- The reference to the Public Works Act 1981 was substituted, as from 1 February 1982, for a reference to the Public Works Act 1928 pursuant to section [248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- Section 31: amended, on 1 February 1982, pursuant to [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 
 </details>
 
@@ -592,13 +589,13 @@ Every person having any estate or interest in any land which has been taken, or 
 
 For the purpose of carrying off any sewage from any part of its district, every contributing authority may from time to time connect sewers at such points and in such manner as the Engineer to the Board may specify, so as to discharge, either directly or indirectly, into such main sewers as the Board may have constructed or taken over for the service of the district concerned:
 
-Provided that before connecting any such sewer the contributing authority shall submit to the Board complete plans and specifications thereof; and the Engineer to the Board shall be satisfied that the sewer or sewers referred to in the plans and specifications are fit and proper to be so connected and to form part of the general drainage system of the Board and that the sewage to be discharged through the same into the main sewer will be of such volume as to be within the capacity of such main sewer having regard to the volume of other sewage which may reasonably be discharged into that main sewer.
+provided that before connecting any such sewer the contributing authority shall submit to the Board complete plans and specifications thereof; and the Engineer to the Board shall be satisfied that the sewer or sewers referred to in the plans and specifications are fit and proper to be so connected and to form part of the general drainage system of the Board and that the sewage to be discharged through the same into the main sewer will be of such volume as to be within the capacity of such main sewer having regard to the volume of other sewage which may reasonably be discharged into that main sewer.
 
 <a id="DLM65091"></a>
 
 #### 33 Works to be efficiently done
 
-In making any connection pursuant to section [32](#DLM65090) of this Act the contributing authority shall cause it to be done in a skilled, efficient, and workmanlike manner, and shall ensure that the efficiency and construction of the main sewers are in no way impaired or endangered; and that in every case the connection is made in such manner as the Engineer to the Board directs.
+In making any connection pursuant to [section 32](#DLM65090) the contributing authority shall cause it to be done in a skilled, efficient, and workmanlike manner, and shall ensure that the efficiency and construction of the main sewers are in no way impaired or endangered; and that in every case the connection is made in such manner as the Engineer to the Board directs.
 
 <a id="DLM65092"></a>
 
@@ -618,7 +615,7 @@ The Board may permit any local authority outside the district to connect any sew
 
 #### 36 Watercourses
 
-Subject to section [27](#DLM65082) of this Act, the Board may utilise any natural watercourse within the district for the discharge of storm-water overflows from its main sewers, but so that the discharge from any such watercourse into any harbour or any other place under the control of the Wellington Harbour Board, or into any river under the control of the Hutt River Board, shall not be or become a nuisance.
+Subject to [section 27](#DLM65082), the Board may utilise any natural watercourse within the district for the discharge of storm-water overflows from its main sewers, but so that the discharge from any such watercourse into any harbour or any other place under the control of the Wellington Harbour Board, or into any river under the control of the Hutt River Board, shall not be or become a nuisance.
 
 <a id="DLM65095"></a>
 
@@ -626,41 +623,39 @@ Subject to section [27](#DLM65082) of this Act, the Board may utilise any natura
 
 The Board may enter into and carry out contracts with any constituent authority for the construction of drains for the removal of surface water or for the alteration or improvement of such drains or of any natural watercourse or channel within the district of the constituent authority which the constituent authority is empowered to construct.
 
-<a id="DLM65096"></a>
-
-## Part Trade wastes
+### Trade wastes
 
 <a id="DLM65097"></a>
 
 #### 38 Discharge of trade wastes into sewers
 
-Except as otherwise provided in section [40](#DLM65099) of this Act, no trade wastes shall be discharged from any premises within the drainage district into any watercourse or tidal waters except through a main sewer.
+Except as otherwise provided in [section 40](#DLM65099), no trade wastes shall be discharged from any premises within the drainage district into any watercourse or tidal waters except through a main sewer.
 
 <a id="DLM65098"></a>
 
 #### 39 Information to be supplied to Board
 
-Every person in occupation of trade premises within the drainage district shall submit to the Board such details as the Board may require regarding the volume and quality of trade wastes, noxious matters, and condensing water (or liquid which the person concerned may consider to be condensing water) which are being or may be discharged from the premises, so as to enable the Board to carry out its obligations under this Act; and he shall also submit to the Board such information as it may specify as to the means and location of disposal of such liquids. All such details and information as the Board may require shall be supplied within one month after receipt of notice from the Board. Any person who may hereafter propose to operate any trade premises within the drainage district shall in a like manner submit such information as the Board may specify before he commences any process or operation which will or may result in the discharge of trade wastes, noxious matters, or condensing water.
+Every person in occupation of trade premises within the drainage district shall submit to the Board such details as the Board may require regarding the volume and quality of trade wastes, noxious matters, and condensing water (or liquid which the person concerned may consider to be condensing water) which are being or may be discharged from the premises, so as to enable the Board to carry out its obligations under this Act; and he shall also submit to the Board such information as it may specify as to the means and location of disposal of such liquids. All such details and information as the Board may require shall be supplied within 1 month after receipt of notice from the Board. Any person who may hereafter propose to operate any trade premises within the drainage district shall in a like manner submit such information as the Board may specify before he commences any process or operation which will or may result in the discharge of trade wastes, noxious matters, or condensing water.
 
 <a id="DLM65099"></a>
 
 #### 40 Exemption from requirement to discharge trade wastes through main sewer
 
-(1) Any occupier of trade premises may at any time apply to the Board for exemption from the provisions of section [38](#DLM65097) of this Act in respect of the whole or any part of the trade wastes discharged or to be discharged from the said trade premises; and the Board may, subject to the provisions of this section, grant or refuse the application, and, if it grants the application, may impose such conditions as it thinks fit.
+(1) Any occupier of trade premises may at any time apply to the Board for exemption from the provisions of [section 38](#DLM65097) in respect of the whole or any part of the trade wastes discharged or to be discharged from the said trade premises; and the Board may, subject to the provisions of this section, grant or refuse the application, and, if it grants the application, may impose such conditions as it thinks fit.
 
 (2) Every applicant shall submit with his application for exemption such information as the Board may consider relevant; and shall further supply on the request of the Board or of any officer of the Board duly authorised in that behalf, any additional information which may be necessary to enable the Board to give full consideration to the application.
 
 (3) An application for exemption shall be granted by the Board if there is no public sewer of sufficient capacity so located that it would be reasonable for the Board to require discharge to that public sewer of trade wastes discharged or to be discharged from the trade premises concerned and if, in the opinion of the Board, trade wastes in respect of which the application for exemption is made are of such quality, or, prior to discharge from the trade premises concerned, are being or will be purified or treated at the expense of the occupier to such a degree or in such a manner, that their discharge to a watercourse or to tidal waters will not prejudicially affect such watercourse or tidal waters.
 
-(4) Any exemption from the provisions of section [38](#DLM65097) of this Act which may be granted by the Board under the authority of this section may be withdrawn by the service of reasonable notice (being not less than three months) on the occupier of the trade premises concerned if it appears to the Board at any time that the grounds upon, or the circumstances under, which any such application was granted no longer exist or may have ceased to exist on the expiry of the period specified in the notice or that the occupier has committed or permitted or suffered a breach of any of the conditions imposed by the Board in the grant of exemption.
+(4) Any exemption from the provisions of [section 38](#DLM65097) which may be granted by the Board under the authority of this section may be withdrawn by the service of reasonable notice (being not less than 3 months) on the occupier of the trade premises concerned if it appears to the Board at any time that the grounds upon, or the circumstances under, which any such application was granted no longer exist or may have ceased to exist on the expiry of the period specified in the notice or that the occupier has committed or permitted or suffered a breach of any of the conditions imposed by the Board in the grant of exemption.
 
 (5) Any exemption granted by the Board under this section may at any time, by notice, be withdrawn by the Board if the Minister of Health for any reason directs such withdrawal.
 
-(6) As from the date of the expiry of any notice of withdrawal given under subsection [(4)](#DLM65099) or subsection [(5)](#DLM65099) of this section, the occupier of the trade premises concerned shall, in respect of those premises, comply with the provisions of section [38](#DLM65097) of this Act and with all other provisions of this Act relating to the pretreatment and disposal of trade wastes and noxious matters.
+(6) As from the date of the expiry of any notice of withdrawal given under subsection (4) or subsection (5), the occupier of the trade premises concerned shall, in respect of those premises, comply with the provisions of [section 38](#DLM65097) and with all other provisions of this Act relating to the pretreatment and disposal of trade wastes and noxious matters.
 
-(7) In all cases in which the Board may have granted an exemption under the provisions of subsection [(1)](#DLM65099) of this section, and in all cases in which it may have withdrawn its consent, the Board shall give notice of the action which it has taken to the constituent authority concerned and, where appropriate, to the Wellington Harbour Board.
+(7) In all cases in which the Board may have granted an exemption under the provisions of subsection (1), and in all cases in which it may have withdrawn its consent, the Board shall give notice of the action which it has taken to the constituent authority concerned and, where appropriate, to the Wellington Harbour Board.
 
-(8) The right of any person at common law arising from any nuisance or pollution, and the provisions of any Act relating to nuisance or pollution, shall not be prejudiced or affected by reason only of any exemption granted by the Board under the provisions of subsection [(1)](#DLM65099) of this section, or by reason of any approval or consent given by the Board, with or without conditions, pursuant to this section.
+(8) The right of any person at common law arising from any nuisance or pollution, and the provisions of any Act relating to nuisance or pollution, shall not be prejudiced or affected by reason only of any exemption granted by the Board under the provisions of subsection (1), or by reason of any approval or consent given by the Board, with or without conditions, pursuant to this section.
 
 <a id="DLM65200"></a>
 
@@ -670,9 +665,9 @@ Every person in occupation of trade premises within the drainage district shall 
 
 (2) The cost of construction or alteration or extension of any trade wastes drain as aforesaid, and the cost of connecting the drain to a public sewer or to a main sewerage work, shall be borne by the occupier of the trade premises concerned:
 
-Provided that no occupier shall be liable for the cost of the construction of any trade wastes drain for more than a reasonable distance from a public sewer to the nearest boundary of the land on which the trade premises concerned are situated.
+provided that no occupier shall be liable for the cost of the construction of any trade wastes drain for more than a reasonable distance from a public sewer to the nearest boundary of the land on which the trade premises concerned are situated.
 
-(3) Should any dispute arise as to any such liability it shall be referred to arbitration in accordance with section [83](#DLM65274) of this Act.
+(3) Should any dispute arise as to any such liability it shall be referred to arbitration in accordance with [section 83](#DLM65274).
 
 <a id="DLM65201"></a>
 
@@ -680,23 +675,23 @@ Provided that no occupier shall be liable for the cost of the construction of an
 
 (1) Every occupier of trade premises from which trade wastes are discharged either directly or indirectly into any public sewer shall, prior to discharge pretreat the trade wastes, at his own expense, to such degree as the Board from time to time may require:
 
-Provided that the Board shall not require pretreatment of trade wastes to any extent greater than is necessary to ensure that on discharge into any such sewer the trade wastes are of such quality that the capital, operational, and maintenance costs of further treatment to whatever degree may be necessary to meet the reasonable requirements of the Board will be no greater than the costs of treatment to a like degree of the same volume of domestic sewage.
+provided that the Board shall not require pretreatment of trade wastes to any extent greater than is necessary to ensure that on discharge into any such sewer the trade wastes are of such quality that the capital, operational, and maintenance costs of further treatment to whatever degree may be necessary to meet the reasonable requirements of the Board will be no greater than the costs of treatment to a like degree of the same volume of domestic sewage.
 
 (2) If it appears to the Board that any trade wastes are of such quality that they are not likely to damage or obstruct any public sewer or any of the Board's main sewerage works or to render unduly difficult the treatment of domestic sewage with which they may become intermingled, the Board shall, on application for the purpose by the occupier of the trade premises concerned, grant permission to him to discharge those trade wastes into such sewers under the control of the Board as shall be specified by the Board, subject to compliance by that occupier with the provisions of this Act, and to payment by him of such charges, and compliance by him with such requirements, as may be set forth in the bylaws for the time being of the Board, and to compliance by him with such additional requirements (if any) as the Board may reasonably decide to impose, having regard to any special circumstances or unusual factors involved.
 
 (3) The Board may enter into agreements with occupiers of trade premises whereby the Board may undertake, at the cost of the occupier concerned, to design, construct, operate, or maintain works for the pretreatment of any such trade wastes as aforesaid.
 
-(4) If the Board in exercise of its power under subsection [(1)](#DLM65201) of this section requires any occupier of trade premises to pretreat trade wastes, and if the Board pursuant to the provisions of subsection [(3)](#DLM65201) of this section enters into an agreement with any occupier of trade premises to design, construct, operate, or maintain works for the pretreatment of trade wastes, then any net profits which may result from the operations of the Board in connection with such pretreatment (after taking into account the cost of design, construction, operation, and maintenance of the works and all incidental expenses) shall not be treated as part of the general funds of the Board so that the benefit thereof may accrue to the contributing authorities, but shall be so dealt with that, after repayment of all capital, operational, maintenance, and other charges whatsoever, including an equitable contribution to general administrative charges of the Board, any balance of net profits available can be allocated by the Board to the occupiers of trade premises concerned in the creation of the profits, in such manner as the Board may from time to time, by resolution, decide; and the Board shall so allocate any such balance of net profits.
+(4) If the Board in exercise of its power under subsection (1) requires any occupier of trade premises to pretreat trade wastes, and if the Board pursuant to the provisions of subsection (3) enters into an agreement with any occupier of trade premises to design, construct, operate, or maintain works for the pretreatment of trade wastes, then any net profits which may result from the operations of the Board in connection with such pretreatment (after taking into account the cost of design, construction, operation, and maintenance of the works and all incidental expenses) shall not be treated as part of the general funds of the Board so that the benefit thereof may accrue to the contributing authorities, but shall be so dealt with that, after repayment of all capital, operational, maintenance, and other charges whatsoever, including an equitable contribution to general administrative charges of the Board, any balance of net profits available can be allocated by the Board to the occupiers of trade premises concerned in the creation of the profits, in such manner as the Board may from time to time, by resolution, decide; and the Board shall so allocate any such balance of net profits.
 
 <a id="DLM65202"></a>
 
 #### 43 Treatment and disposal of noxious matters
 
-(1) No person shall discharge any noxious matters from any part of the district into any sewer or into any watercourse or into tidal waters or in or on to any place within the limits of the Wellington Harbour or under the jurisdiction of the Wellington Harbour Board or in or on to any place where they might be carried, by the wind or tide or otherwise, within the limits of the Harbour or in or on to any place under the jurisdiction of the Harbour Board, or within three miles of any foreshore within or contiguous to the drainage district or to any point of disposal on land.
+(1) No person shall discharge any noxious matters from any part of the district into any sewer or into any watercourse or into tidal waters or in or on to any place within the limits of the Wellington Harbour or under the jurisdiction of the Wellington Harbour Board or in or on to any place where they might be carried, by the wind or tide or otherwise, within the limits of the harbour or in or on to any place under the jurisdiction of the harbour board, or within 3 miles of any foreshore within or contiguous to the drainage district or to any point of disposal on land.
 
 (2) The treatment, prior to disposal, of all noxious matters discharged within or from the drainage district shall be the responsibility of and shall be carried out at the cost of the person responsible for the discharge of such noxious matters as aforesaid:
 
-Provided that the Board may enter into agreements with persons responsible for the discharge of noxious matters whereby the Board may undertake, at the cost of the persons concerned, to design, construct, operate, and maintain pretreatment works for the conversion of the said matters into non-noxious matters, and for the subsequent acceptance of the products of that treatment process into a public sewer or main sewerage work.
+provided that the Board may enter into agreements with persons responsible for the discharge of noxious matters whereby the Board may undertake, at the cost of the persons concerned, to design, construct, operate, and maintain pretreatment works for the conversion of the said matters into non-noxious matters, and for the subsequent acceptance of the products of that treatment process into a public sewer or main sewerage work.
 
 <a id="DLM65203"></a>
 
@@ -708,17 +703,19 @@ Every person in control of any premises within the drainage district from which 
 
 #### 45 Appeals against Board's decisions concerning trade wastes
 
-(1) Any person affected by any decision of the Board pursuant to section [40](#DLM65099) or section [42](#DLM65201) of this Act, or by any direction or order of the Board given or made pursuant to any bylaw made under section [48](#DLM65210) of this Act, may, within a period of twenty-one days after being given notice thereof, appeal against the decision, direction, or order to a Judge of the High Court at Wellington, and the procedure prescribed by section [61](#DLM65237) of this Act shall, with the necessary modifications, apply in respect of any such appeal.
+(1) Any person affected by any decision of the Board pursuant to [section 40](#DLM65099) or [section 42](#DLM65201), or by any direction or order of the Board given or made pursuant to any bylaw made under [section 48](#DLM65210), may, within a period of 21 days after being given notice thereof, appeal against the decision, direction, or order to a Judge of the High Court at Wellington, and the procedure prescribed by [section 61](#DLM65237) shall, with the necessary modifications, apply in respect of any such appeal.
 
-(2) On any appeal under this section the Court may determine all questions of fact in issue, and in arriving at its decision shall not be bound or limited by any opinion, belief, resolution, or decision which the Board may have reached or taken on the matter.
+(2) On any appeal under this section the court may determine all questions of fact in issue, and in arriving at its decision shall not be bound or limited by any opinion, belief, resolution, or decision which the Board may have reached or taken on the matter.
 
-(3) On any such appeal the Court shall have the like jurisdiction, rights, and powers as are vested in the Court in the case of an appeal from the decision of a Magistrate under the [Magistrates' Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(3) On any such appeal the court shall have the like jurisdiction, rights, and powers as are vested in the court in the case of an appeal from the decision of a District Court Judge under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
 
-(4) On any such appeal if the applicant and the Board so agree or a Judge on the application of either party so orders, each of the parties shall appoint a technical assessor to sit with the Judge for the purpose of hearing and adjudicating on the appeal; and, where assessors are so appointed, the decision of the Judge and at least one assessor shall be the decision of the Court.
+(4) On any such appeal if the applicant and the Board so agree or a Judge on the application of either party so orders, each of the parties shall appoint a technical assessor to sit with the Judge for the purpose of hearing and adjudicating on the appeal; and, where assessors are so appointed, the decision of the Judge and at least 1 assessor shall be the decision of the court.
 
 <details><summary>Amendment history</summary>
 
-- The reference to the High Court was substituted, as from 1 April 1980, for a reference to the Supreme Court pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124)
+- Section 45(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 45(3): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 45(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -728,15 +725,13 @@ Every person in control of any premises within the drainage district from which 
 
 (1) Any authorised officer or agent of the Board may from time to time enter upon any premises believed to be trade premises, at any time when such premises are in operation, for the purpose of determining whether trade wastes or noxious matters or condensing water are being discharged from the premises, and may inspect the processes and operations being carried out thereon, and any plant or equipment used therewith, and may take measurements and samples of any solid, liquid, or gaseous matter or any combination or mixture of such matters being discharged therefrom, and may require the supply of information relating to those processes, the quantities and kinds of chemicals used in any period, the amount of liquids, gases or other matter being discharged from the premises, and the quantity and quality of matter in suspension or in solution in such liquids:
 
-Provided that where any such officer or agent proposes to take any sample as aforesaid he shall, immediately before so doing, inform the occupier or some responsible servant or agent of the occupier of his intention to do so.
+provided that where any such officer or agent proposes to take any sample as aforesaid he shall, immediately before so doing, inform the occupier or some responsible servant or agent of the occupier of his intention to do so.
 
-(2) Any information so supplied, and the results of the analysis of any samples so taken, shall be treated as confidential by the Board, unless it is necessary for the Board, for the purposes of this Act, to submit the information or results to any Government Department or to the Wellington Harbour Board or to a local authority, or to use them as evidence in any proceedings.
+(2) Any information so supplied, and the results of the analysis of any samples so taken, shall be treated as confidential by the Board, unless it is necessary for the Board, for the purposes of this Act, to submit the information or results to any government department or to the Wellington Harbour Board or to a local authority, or to use them as evidence in any proceedings.
 
 (3) No legal proceedings shall be instituted, and no charges for pretreatment of trade wastes shall be assessed if they are based upon any sample taken by any authorised officer or agent of the Board, unless at the time of taking the sample he shall have delivered a portion thereof to the occupier of the trade premises affected or his agent and after analysis of the portion retained shall have supplied the occupier with details of the result of the analysis.
 
-<a id="DLM65207"></a>
-
-## Part Bylaws
+### Bylaws
 
 <a id="DLM65208"></a>
 
@@ -744,21 +739,21 @@ Provided that where any such officer or agent proposes to take any sample as afo
 
 (1) The Board may from time to time make bylaws for all or any of the following purposes:
 
-- (a) To regulate the management and use of inlet appliances giving access, directly or indirectly, to the main sewers and main drains of the Board, including grids, and to regulate or prohibit the use of any such inlet appliances in any manner likely to cause damage, injury, or blockage to any of the main sewers or main drains or other works of the Board:
-- (b) Regulating sanitary plumbing and drainage throughout the whole of the district, except in respect of outfall or treatment works in the area of a local authority which is not for the time being a contributing authority in respect of that area:
-- (c) Protecting from damage, injury, or misappropriation any property belonging to the Board or controlled by it and situated within or without the district:
-- (d) Regulating and controlling methods of connecting sewerage reticulation works with a main sewer or main drain.
-- (e) Prescribing charges to be paid in respect of connections to any sewer of the Board by persons and authorities other than local authorities.
+- (a) to regulate the management and use of inlet appliances giving access, directly or indirectly, to the main sewers and main drains of the Board, including grids, and to regulate or prohibit the use of any such inlet appliances in any manner likely to cause damage, injury, or blockage to any of the main sewers or main drains or other works of the Board:
+- (b) regulating sanitary plumbing and drainage throughout the whole of the district, except in respect of outfall or treatment works in the area of a local authority which is not for the time being a contributing authority in respect of that area:
+- (c) protecting from damage, injury, or misappropriation any property belonging to the Board or controlled by it and situated within or without the district:
+- (d) regulating and controlling methods of connecting sewerage reticulation works with a main sewer or main drain:
+- (e) prescribing charges to be paid in respect of connections to any sewer of the Board by persons and authorities other than local authorities.
 
-(2) The Board may, by any bylaw made under this section, provide a penalty for every breach thereof which shall be in the discretion of the Court imposing the penalty, but which shall in no case exceed the sum of one hundred dollars for a single offence or the sum of ten dollars for every day during which the offence has continued.
+(2) The Board may, by any bylaw made under this section, provide a penalty for every breach thereof which shall be in the discretion of the court imposing the penalty, but which shall in no case exceed the sum of 50 pounds for a single offence or the sum of 5 pounds for every day during which the offence has continued.
 
 (3) Any bylaw made by the Board under this section shall, within the district, override any bylaws on the same subject made by any constituent authority.
 
-(4) Any constituent authority may, with the consent of the Board, undertake within its own area the enforcement and administration of any bylaws made by the Board under this section, and in such cases all fines imposed for breaches of the Board's bylaws within the area of such constituent authority shall, subject to section 109 of the Public Revenues Act 1953 (as substituted by section 3 of the Public Revenues Amendment Act 1958), be paid to the constituent authority and be dealt with by it as if they were fines imposed in respect of breaches of the bylaws of that constituent authority.
+(4) Any constituent authority may, with the consent of the Board, undertake within its own area the enforcement and administration of any bylaws made by the Board under this section, and in such cases all fines imposed for breaches of the Board's bylaws within the area of such constituent authority shall, subject to [section 73](../../public/1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989, be paid to the constituent authority and be dealt with by it as if they were fines imposed in respect of breaches of the bylaws of that constituent authority.
 
 <details><summary>Amendment history</summary>
 
-- The words “one hundred dollars” and “ten dollars” in subsection (2) were substituted, as from 10 July 1967, for the words “fifty pounds” and “five pounds” respectively pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 47(4): amended (with effect on 1 July 1989), on 26 July 1989, pursuant to [section 87](../../public/1989/44-public-finance-act-1989.md#DLM163176) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -766,29 +761,29 @@ Provided that where any such officer or agent proposes to take any sample as afo
 
 #### 48 Trade wastes bylaws
 
-(1) In addition to the powers conferred on it by section [47](#DLM65208) of this Act, the Board may make bylaws in respect of the discharge of any trade wastes, or trade wastes of any particular quality, from trade premises into any public sewer, or into any storm-water drain or through an outfall sewer to any watercourse, tidal waters, or other place of disposal, and any such bylaws may provide for all or any of the following matters:
+(1) In addition to the powers conferred on it by [section 47](#DLM65208), the Board may make bylaws in respect of the discharge of any trade wastes, or trade wastes of any particular quality, from trade premises into any public sewer, or into any storm-water drain or through an outfall sewer to any watercourse, tidal waters, or other place of disposal, and any such bylaws may provide for all or any of the following matters:
 
-- (a) Requiring notice to be given of the volume, quality, and manner and rate of discharge of any trade wastes being discharged from the trade premises at the time of the coming into force of the bylaws:
-- (b) Requiring notice to be given of the volume, quality, and manner and rate of discharge of any trade wastes intended to be discharged from the trade premises before any new drain or any extension of an existing drain is connected for the discharge of trade wastes therefrom, or before any increased, new, or different use is made of any drain which is at the time of the notice used for the disposal of any liquid therefrom, and providing for the notice to be deemed an application for the consent of the Board:
-- (c) Determining the period or periods of the day during which trade wastes may be discharged from trade premises into any sewer:
-- (d) Requiring the exclusion from liquid discharged with trade wastes of condensing water or a proportion of condensing water:
-- (e) Requiring that, before any trade wastes enter a sewer, the amount of any noxious matter in the trade wastes shall be reduced to the extent prescribed by the bylaws:
-- (f) Determining the maximum quantity or quantities of trade wastes which may, without the consent of the Board, be discharged from any trade premises into a sewer on any one day, and the highest rate at which the trade wastes may, without any such consent, be discharged from any trade premises into the sewer:
-- (g) Regulating the temperature of trade wastes at the time at which they are discharged into a sewer and defining the degree of acidity or alkalinity to which the trade wastes must conform when discharged:
-- (h) Requiring the occupiers of trade premises from which trade wastes are discharged into a sewer to pay to the Board such charges, at such scales or rates and at such times as may be specified in that behalf in the bylaws, for the reception of trade wastes into any sewer, and for the disposal thereof, regard being had to the quality or volume or the quality and volume of the trade wastes so discharged and to any additional expense incurred or likely to be incurred by the Board in connection with the reception or disposal of the trade wastes:
+- (a) requiring notice to be given of the volume, quality, and manner and rate of discharge of any trade wastes being discharged from the trade premises at the time of the coming into force of the bylaws:
+- (b) requiring notice to be given of the volume, quality, and manner and rate of discharge of any trade wastes intended to be discharged from the trade premises before any new drain or any extension of an existing drain is connected for the discharge of trade wastes therefrom, or before any increased, new, or different use is made of any drain which is at the time of the notice used for the disposal of any liquid therefrom, and providing for the notice to be deemed an application for the consent of the Board:
+- (c) determining the period or periods of the day during which trade wastes may be discharged from trade premises into any sewer:
+- (d) requiring the exclusion from liquid discharged with trade wastes of condensing water or a proportion of condensing water:
+- (e) requiring that, before any trade wastes enter a sewer, the amount of any noxious matter in the trade wastes shall be reduced to the extent prescribed by the bylaws:
+- (f) determining the maximum quantity or quantities of trade wastes which may, without the consent of the Board, be discharged from any trade premises into a sewer on any one day, and the highest rate at which the trade wastes may, without any such consent, be discharged from any trade premises into the sewer:
+- (g) regulating the temperature of trade wastes at the time at which they are discharged into a sewer and defining the degree of acidity or alkalinity to which the trade wastes must conform when discharged:
+- (h) requiring the occupiers of trade premises from which trade wastes are discharged into a sewer to pay to the Board such charges, at such scales or rates and at such times as may be specified in that behalf in the bylaws, for the reception of trade wastes into any sewer, and for the disposal thereof, regard being had to the quality or volume or the quality and volume of the trade wastes so discharged and to any additional expense incurred or likely to be incurred by the Board in connection with the reception or disposal of the trade wastes:
 
-  Provided that any constituent authority may, in pursuance of any bylaws of the constituent authority relating to trade wastes and by resolution in that behalf duly notified to the Board, accept liability for such period as the resolution may determine for the due and punctual payment to the Board of the charges payable by the occupiers of all trade premises within the local district of the constituent authority in substitution for the liability of the several occupiers for payment of such charges to the Board:
+  provided that any constituent authority may, in pursuance of any bylaws of the constituent authority relating to trade wastes and by resolution in that behalf duly notified to the Board, accept liability for such period as the resolution may determine for the due and punctual payment to the Board of the charges payable by the occupiers of all trade premises within the local district of the constituent authority in substitution for the liability of the several occupiers for payment of such charges to the Board:
 
-- (i) Making provision for the treatment of trade wastes, either before or after discharge into a sewer, by the Board; and prescribing the scale of charges in respect of any such treatment payable to the Board by the occupiers of trade premises from which the trade wastes are discharged:
-- (j) Requiring the provision and maintenance, by and at the expense of the occupiers of the trade premises concerned, of such measuring chambers, sampling chambers, manholes, or other apparatus or devices as will enable samples of what is passing into any sewer from the premises to be taken at any time:
-- (k) Requiring the provision and maintenance, by and at the expense of the occupier of the trade premises concerned, of such meters as may be required to measure the volume and rate of discharge of any trade wastes being discharged from the premises into any sewer, and for the testing of such meters:
-- (l) Requiring the provision and maintenance, by and at the expense of the occupier of the trade premises concerned, of screens, grease traps, silt traps, or other means of preventing or controlling the discharge of solids, oils, or grease from the trade premises.
+- (i) making provision for the treatment of trade wastes, either before or after discharge into a sewer, by the Board; and prescribing the scale of charges in respect of any such treatment payable to the Board by the occupiers of trade premises from which the trade wastes are discharged:
+- (j) requiring the provision and maintenance, by and at the expense of the occupiers of the trade premises concerned, of such measuring chambers, sampling chambers, manholes, or other apparatus or devices as will enable samples of what is passing into any sewer from the premises to be taken at any time:
+- (k) requiring the provision and maintenance, by and at the expense of the occupier of the trade premises concerned, of such meters as may be required to measure the volume and rate of discharge of any trade wastes being discharged from the premises into any sewer, and for the testing of such meters:
+- (l) requiring the provision and maintenance, by and at the expense of the occupier of the trade premises concerned, of screens, grease traps, silt traps, or other means of preventing or controlling the discharge of solids, oils, or grease from the trade premises.
 
 (2) Any bylaws made under this section may apply generally throughout the drainage district or within any specified part or parts thereof, and may be so made as to apply to any specified trade premises or to any specified class or classes of trade premises.
 
-(3) Section 20 of the Waters Pollution Act 1953 shall not apply to any bylaws made under this section if they are made in accordance with section [49](#DLM65211) of this Act; but, where the owner or occupier of any trade premises within the drainage district serves on the Board a written request to be registered and states his name and postal address, it shall be the duty of the Board to enter his name and address in a register to be kept by it, and so long as his name appears in the register, the Board shall cause to be sent to him a copy of the proposed bylaws at the same time as it is required by the said section [49](#DLM65211) to forward a copy to the constituent authorities.
+(3) Section 20 of the Waters Pollution Act 1953 shall not apply to any bylaws made under this section if they are made in accordance with [section 49](#DLM65211); but, where the owner or occupier of any trade premises within the drainage district serves on the Board a written request to be registered and states his name and postal address, it shall be the duty of the Board to enter his name and address in a register to be kept by it, and so long as his name appears in the register, the Board shall cause to be sent to him a copy of the proposed bylaws at the same time as it is required by the said section 49 to forward a copy to the constituent authorities.
 
-(4) If the Board makes any trade wastes bylaws in accordance with subsections (2) to (6) of section 20 of the Waters Pollution Act 1953, those bylaws may be made by ordinary resolution of the Board notwithstanding the provisions of subsection (1) of the said section 20 or of section [49](#DLM65211) of this Act.
+(4) If the Board makes any trade wastes bylaws in accordance with subsections (2) to (6) of section 20 of the Waters Pollution Act 1953, those bylaws may be made by ordinary resolution of the Board notwithstanding the provisions of subsection (1) of the said section 20 or of [section 49](#DLM65211) of this Act.
 
 <a id="DLM65211"></a>
 
@@ -796,17 +791,15 @@ Provided that where any such officer or agent proposes to take any sample as afo
 
 Except as otherwise provided by this Act, bylaws of the Board shall be made in the following manner and subject to the following conditions:
 
-- (a) They shall be made only by special order made in the manner provided for the making of special orders by a borough council under the Municipal Corporations Act 1954:
-- (b) A copy of any proposed bylaw shall be sent by the Board to each of the constituent authorities at least twenty-one days before the date of the meeting of the Board at which the resolution making the proposed bylaw is to be submitted for confirmation:
-- (c) They may be amended before confirmation of the special order making them:
-- (d) They shall have the common seal of the Board affixed to them:
-- (e) They shall be sent to the Minister of Health within seven days after the making of the special order:
-- (f) Subject to paragraph [(g)](#DLM65211) of this section, they shall come into force on a day to be named in the bylaws or in the special order making them, being a day not earlier than three months after the making of the special order in the case of bylaws made under paragraph [(a)](#DLM65208) of subsection (1) of section 47 of this Act or section [48](#DLM65210) of this Act, and not earlier than one month after the making of the special order in the case of bylaws made under paragraphs [(b)](#DLM65208), [(c)](#DLM65208), [(d)](#DLM65208), or [(e)](#DLM65208) of subsection (1) of section 47 of this Act:
-- (g) They may within three months after the making of the special order be in whole or in part disallowed or amended by the Minister of Health by notice in the *Gazette*.
+- (a) they shall be made only by special order made in the manner provided for the making of special orders by a borough council under the Municipal Corporations Act 1954:
+- (b) a copy of any proposed bylaw shall be sent by the Board to each of the constituent authorities at least 21 days before the date of the meeting of the Board at which the resolution making the proposed bylaw is to be submitted for confirmation:
+- (c) they may be amended before confirmation of the special order making them:
+- (d) they shall have the common seal of the Board affixed to them:
+- (e) they shall be sent to the Minister of Health within 7 days after the making of the special order:
+- (f) subject to paragraph (g), they shall come into force on a day to be named in the bylaws or in the special order making them, being a day not earlier than 3 months after the making of the special order in the case of bylaws made under paragraph (a) of subsection (1) of [section 47](#DLM65208) or [section 48](#DLM65210), and not earlier than 1 month after the making of the special order in the case of bylaws made under paragraphs (b), (c), (d), or (e) of subsection (1) of section 47:
+- (g) they may within 3 months after the making of the special order be in whole or in part disallowed or amended by the Minister of Health by notice in the *Gazette*.
 
-<a id="DLM65212"></a>
-
-## Part General provisions in respect of works
+### General provisions in respect of works
 
 <a id="DLM65213"></a>
 
@@ -814,15 +807,15 @@ Except as otherwise provided by this Act, bylaws of the Board shall be made in t
 
 (1) Nothing in this Act shall—
 
-- (a) Authorise the Board to interfere with any public work executed or carried on by or under the control of the Government without the previous consent and approval of the Minister of the Crown having control of that work; or
-- (b) Prejudice or affect any power or authority vested in the Crown, or in the Governor-General or in any Minister or other person on behalf of the Crown or the Governor-General under any Act authorising the erection, construction, carrying on, or maintenance of any work.
+- (a) authorise the Board to interfere with any public work executed or carried on by or under the control of the Government without the previous consent and approval of the Minister of the Crown having control of that work; or
+- (b) prejudice or affect any power or authority vested in the Crown, or in the Governor-General or in any Minister or other person on behalf of the Crown or the Governor-General under any Act authorising the erection, construction, carrying on, or maintenance of any work.
 
-(2) In giving any consent and approval under subsection [(1)](#DLM65213) of this section the Minister may impose such conditions as he thinks fit for the protection and safety of the public works.
+(2) In giving any consent and approval under subsection (1) the Minister may impose such conditions as he thinks fit for the protection and safety of the public works.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 April 1988, by section [8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615) Ministry of Works and Development Abolition Act 1988 (1988 No 42) by substituting the words “of the Crown having control of that work” for the words “of Works; or, if the work is being executed or carried on by or under the control of some other Minister, of that other Minister”.
-- Subsection (2) was amended, as from 1 April 1988, by section [8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615) Ministry of Works and Development Abolition Act 1988 (1988 No 42) by omitting the words “of Works, or other Minister as aforesaid,”.
+- Section 50(1)(a): amended, on 1 April 1988, by [section 8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615) of the Ministry of Works and Development Abolition Act 1988 (1988 No 42).
+- Section 50(2): amended, on 1 April 1988, by [section 8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615) of the Ministry of Works and Development Abolition Act 1988 (1988 No 42).
 
 </details>
 
@@ -830,17 +823,23 @@ Except as otherwise provided by this Act, bylaws of the Board shall be made in t
 
 #### 51 Abatement of nuisances created by Board
 
-(1) Where any nuisance within the meaning of section [29](../../public/1956/65-health-act-1956.md#DLM306935) of the [Health Act 1956](../../public/1956/65-health-act-1956.md#DLM305839) is created by the Board in the exercise of any powers conferred on it by this Act, the local authority of the local district in which the nuisance exists or of any local district any part of which is affected by the nuisance may, with the concurrence of the Director-General of Health, by notice in writing to the Board, require the Board to abate the nuisance and specify the works to be done in order to abate the nuisance and the time within which they shall be done.
+(1) Where any nuisance within the meaning of [section 29](../../public/1956/65-health-act-1956.md#DLM306935) of the Health Act 1956 is created by the Board in the exercise of any powers conferred on it by this Act, the local authority of the local district in which the nuisance exists or of any local district any part of which is affected by the nuisance may, with the concurrence of the Director-General of Health, by notice in writing to the Board, require the Board to abate the nuisance and specify the works to be done in order to abate the nuisance and the time within which they shall be done.
 
-(2) If the Board considers the requirements specified in any such notice to be unreasonable or impracticable or unnecessary it may, within seven days after service of the notice on the Board, apply to the District Court at Lower Hutt for an order setting aside or modifying the notice. Pending the hearing of the application, the notice shall be deemed to be suspended.
+(2) If the Board considers the requirements specified in any such notice to be unreasonable or impracticable or unnecessary it may, within 7 days after service of the notice on the Board, apply to the District Court at Lower Hutt for an order setting aside or modifying the notice. Pending the hearing of the application, the notice shall be deemed to be suspended.
 
-(3) On the hearing of the application, the Court, whose decision shall be final, shall determine whether the notice should or should not be set aside or modified, and, if the notice is not set aside, the time within which the Board must comply with the notice or, as the case may be, with the notice as so modified.
+(3) On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside or modified, and, if the notice is not set aside, the time within which the Board must comply with the notice or, as the case may be, with the notice as so modified.
 
-(4) If the Board within the time specified in any such notice, or, in the case of an application to the Court, within the time specified in the order of the Court, fails to comply with the notice or order, the local authority may, without further notice to the Board, cause the nuisance to be abated, and for that purpose may enter on any land or premises of the Board by its employees or agents and execute or cause to be executed thereon such works as may be necessary.
+(4) If the Board within the time specified in any such notice, or, in the case of an application to the court, within the time specified in the order of the court, fails to comply with the notice or order, the local authority may, without further notice to the Board, cause the nuisance to be abated, and for that purpose may enter on any land or premises of the Board by its employees or agents and execute or cause to be executed thereon such works as may be necessary.
 
-(5) All expenses reasonably incurred by the local authority in the abatement of a nuisance under subsection [(4)](#DLM65216) of this section shall be recoverable by the local authority from the Board.
+(5) All expenses reasonably incurred by the local authority in the abatement of a nuisance under subsection (4) shall be recoverable by the local authority from the Board.
 
-(6) Nothing in this section shall operate to relieve the Board from liability under any rule of law for any nuisance within the meaning of section [29](../../public/1956/65-health-act-1956.md#DLM306935) of the [Health Act 1956](../../public/1956/65-health-act-1956.md#DLM305839), nor derogate from the provisions of section [31](#DLM65088) of this Act.
+(6) Nothing in this section shall operate to relieve the Board from liability under any rule of law for any nuisance within the meaning of [section 29](../../public/1956/65-health-act-1956.md#DLM306935) of the Health Act 1956, nor derogate from the provisions of [section 31](#DLM65088) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM65217"></a>
 
@@ -852,13 +851,7 @@ If any action is commenced or prosecuted touching or concerning the right, title
 
 #### 53 Penalty for damaging sewer or drain
 
-Any sewer or drain constructed, controlled, operated or maintained by the Board shall be deemed to be the property of the Board, and any person doing any act whereby such sewer may be damaged or its efficiency impaired commits an offence and is liable on summary conviction to a fine not exceeding one hundred dollars, without prejudice to the right of the Board to recover damages by action for any trespass or damage to the sewer.
-
-<details><summary>Amendment history</summary>
-
-- The words “one hundred dollars” were substituted, as from 10 July 1967, for the words “fifty pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-
-</details>
+Any sewer or drain constructed, controlled, operated or maintained by the Board shall be deemed to be the property of the Board, and any person doing any act whereby such sewer may be damaged or its efficiency impaired commits an offence and is liable on summary conviction to a fine not exceeding 50 pounds, without prejudice to the right of the Board to recover damages by action for any trespass or damage to the sewer.
 
 <a id="DLM65220"></a>
 
@@ -866,13 +859,7 @@ Any sewer or drain constructed, controlled, operated or maintained by the Board 
 
 (1) The Board and its officers and employees may enter any land or premises for the purpose of examining as to the existence of any nuisance thereon affecting the functions of the Board or as to the breach of any provisions of this Act or the bylaws of the Board (with power to examine any drain or other sanitary apparatus or appliances), or for the purposes of enforcing the provisions of this Act and the bylaws, or for the purpose of executing, providing, or doing any works, materials, or things which the Board is authorised or empowered to execute, provide, or do under or by virtue of this Act or the bylaws.
 
-(2) Every owner or occupier of land or premises who refuses to permit or allow the Board or any of its officers or employees to enter thereon for any of the purposes referred to in subsection [(1)](#DLM65220) of this section or for the performance of anything which it or he is empowered or required to do under this Act, and every person who obstructs the Board or any of its officers or employees in the exercise of any of the powers referred to in the said subsection [(1)](#DLM65220), commits an offence and is liable on summary conviction to a fine not exceeding one hundred dollars for each such offence.
-
-<details><summary>Amendment history</summary>
-
-- The words “one hundred dollars” in subsection (2) were substituted, as from 10 July 1967, for the words “fifty pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-
-</details>
+(2) Every owner or occupier of land or premises who refuses to permit or allow the Board or any of its officers or employees to enter thereon for any of the purposes referred to in subsection (1) or for the performance of anything which it or he is empowered or required to do under this Act, and every person who obstructs the Board or any of its officers or employees in the exercise of any of the powers referred to in the said subsection (1), commits an offence and is liable on summary conviction to a fine not exceeding 50 pounds for each such offence.
 
 <a id="DLM65222"></a>
 
@@ -890,42 +877,40 @@ The Board may from time to time enter into such contracts as it thinks fit for t
 
 (3) Such list shall be based on the rates of wages and hours of labour generally accepted as usual and fair in the trade or class of labour to which they relate, and shall at all reasonable times be open to public inspection.
 
+### Financial provisions
+
 <a id="DLM65224"></a>
 
 #### 56A Interpretation
 
-For the purposes of sections [57 to 60](#DLM65231) of this Act, unless the context otherwise requires—
+For the purposes of [sections 57 to 60](#DLM65231), unless the context otherwise requires—
 
-**Design capacity** means the rate of flow of sewage provided or to be provided in the main sewerage system of the Board to serve the district of one or more constituent authorities within the District of the Board as may be determined from time to time by the Board
+**design capacity** means the rate of flow of sewage provided or to be provided in the main sewerage system of the Board to serve the district of 1 or more constituent authorities within the district of the Board as may be determined from time to time by the Board
 
-**Water usage** for a constituent authority means the amount of water used annually by that constituent authority within the district of the Board from the 1st day of November of each year to the 31st day of October in the succeeding year both days inclusive, the said 31st day of October being that in the immediately preceding calendar year. The said amount of water shall be the sum of the following amounts
+**water usage** for a constituent authority means the amount of water used annually by that constituent authority within the district of the Board from 1 November of each year to 31 October in the succeeding year both days inclusive, the said 31 October being that in the immediately preceding calendar year. The said amount of water shall be the sum of the following amounts:
 
-- (a) The bulk water so supplied in the said period as assessed by the Wellington Regional Water Board, adjusted to such extent as may be necessary by virtue of the fact that bulk water is supplied by a constituent authority to another constituent authority; and
-- (b) Water supplied from private wells so used in the same period as assessed by the Wellington Regional Water Board:
+- (a) the bulk water so supplied in the said period as assessed by the Wellington Regional Water Board, adjusted to such extent as may be necessary by virtue of the fact that bulk water is supplied by a constituent authority to another constituent authority; and
+- (b) water supplied from private wells so used in the same period as assessed by the Wellington Regional Water Board:
 
-Provided that if in the opinion of the Board significant amounts of water are being used from the above sources but are not being discharged directly or indirectly into the Board's main sewerage works the Board may reduce the figure as assessed as it thinks fit and the net figure so assessed shall be the water usage of that constituent local authority.
+provided that if in the opinion of the Board significant amounts of water are being used from the above sources but are not being discharged directly or indirectly into the Board's main sewerage works the Board may reduce the figure as assessed as it thinks fit and the net figure so assessed shall be the water usage of that constituent local authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 56A was inserted, as from 1 March 1979, by section [3](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73511) Hutt Valley Drainage Amendment Act 1978 (1978 No 10(L)).
+- Section 56A: inserted, on 1 March 1979, by [section 3](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73511) of the Hutt Valley Drainage Amendment Act 1978 (1978 No 10 (L)).
 
 </details>
-
-<a id="DLM65230"></a>
-
-## Part Financial provisions
 
 <a id="DLM65231"></a>
 
 #### 57 Annual estimate of proposed expenditure
 
-(1) The Board shall, on or before the fifteenth day of April in each year, cause an estimate to be prepared of the proposed expenditure of the Board for the ensuing year showing—
+(1) The Board shall, on or before 15 April in each year, cause an estimate to be prepared of the proposed expenditure of the Board for the ensuing year showing—
 
-- (a) The permanent appropriations for payment of interest and the creation of a sinking fund or for periodical repayments on account of loans for works serving or intended to serve the local districts or portions thereof of one or more of the contributing authorities or on account of any other loans raised by the Board for the purposes of this Act:
-- (b) The sum or sums that may be required for carrying out, operating or maintaining in good order the works authorised to be constructed by this Act and any other works vested in or controlled by the Board and in respect of works serving or intended to serve the local districts or portions thereof of one or more of the contributing authorities:
-- (c) The sum or sums that may be required for the administrative costs of the Board, which shall be deemed to include the cost of engineering investigations of the Board and of engineering and general administration:
-- (d) Any sums already available for such purposes:
-- (e) The additional sums required.
+- (a) the permanent appropriations for payment of interest and the creation of a sinking fund or for periodical repayments on account of loans for works serving or intended to serve the local districts or portions thereof of 1 or more of the contributing authorities or on account of any other loans raised by the Board for the purposes of this Act:
+- (b) the sum or sums that may be required for carrying out, operating or maintaining in good order the works authorised to be constructed by this Act and any other works vested in or controlled by the Board and in respect of works serving or intended to serve the local districts or portions thereof of 1 or more of the contributing authorities:
+- (c) the sum or sums that may be required for the administrative costs of the Board, which shall be deemed to include the cost of engineering investigations of the Board and of engineering and general administration:
+- (d) any sums already available for such purposes:
+- (e) the additional sums required.
 
 (2) Any deficiency or surplus at the end of any year shall be carried forward as a debit or credit, as the case may be, into, and calculated or allowed for in making and assessing, the next year's requirements.
 
@@ -933,23 +918,23 @@ Provided that if in the opinion of the Board significant amounts of water are be
 
 #### 58 Contributions by contributing authorities
 
-The constituent authorities shall be liable to pay to the Board in respect of its estimated expenditure the contributions assessed in accordance with the provisions of section [60](#DLM65235) of this Act.
+The constituent authorities shall be liable to pay to the Board in respect of its estimated expenditure the contributions assessed in accordance with the provisions of [section 60](#DLM65235).
 
 <a id="DLM65233"></a>
 
 #### 59 Assessment of contributions
 
-(1) The Board shall, on or before the 15th day of May in each year, hold a meeting at which the estimates shall be settled and at which the contributions payable by the contributing authorities for the current year commencing on the 1st day of March then last past shall be assessed.
+(1) The Board shall, on or before 15 May in each year, hold a meeting at which the estimates shall be settled and at which the contributions payable by the contributing authorities for the current year commencing on 1 March then last past shall be assessed.
 
 (2) Written notice shall forthwith be given by the Board to each of the contributing authorities showing—
 
-- (a) The amount at which the contributing authority is assessed for the current year; and
-- (b) The amount paid or payable to the Board during the preceding year ending with the last day of February pursuant to bylaws made under section [48(1)(h)](#DLM65210) of this Act for charges made in respect of trade wastes discharged from premises within the district of each contributing authority; and
-- (c) A copy of the estimates of the expenditure of the Board for the current year.
+- (a) the amount at which the contributing authority is assessed for the current year; and
+- (b) the amount paid or payable to the Board during the preceding year ending with the last day of February pursuant to bylaws made under [section 48(1)(h)](#DLM65210) for charges made in respect of trade wastes discharged from premises within the district of each contributing authority; and
+- (c) a copy of the estimates of the expenditure of the Board for the current year.
 
 <details><summary>Amendment history</summary>
 
-- Sections 59 and 60 were substituted, as from 1 March 1979, by section [3](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73511) Hutt Valley Drainage Amendment Act 1978 (1978 No 10(L)).
+- Section 59: replaced, on 1 March 1979, by [section 4](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73517) of the Hutt Valley Drainage Amendment Act 1978 (1978 No 10 (L)).
 
 </details>
 
@@ -957,17 +942,17 @@ The constituent authorities shall be liable to pay to the Board in respect of it
 
 #### 60 Calculation of assessments
 
-(1) The contribution of each constituent local authority referred to in section [59](#DLM65233) of this Act shall be calculated and assessed as follows:
+(1) The contribution of each constituent local authority referred to in [section 59](#DLM65233) shall be calculated and assessed as follows:
 
-- (a) One third of the total proposed expenditure of the Board for the ensuing year shall be charged and assessed to the constituent authorities so that each constituent authority pays a proportion of such amount equal to the proportion which its water usage bears to the total combined water usage of all constituent authorities:
-- (b) A further one third of the total proposed expenditure of the Board for the ensuing year shall be charged and assessed to the constituent authorities so that each constituent authority pays a proportion of such amount equal to the proportion which its design capacity bears to the total combined design capacity of all constituent authorities:
-- (c) The remaining one third of the total proposed expenditure of the Board for the ensuing year shall be charged and assessed to the constituent authorities so that each constituent authority pays a proportion of such amount equal to the proportion which its population within the district of the Board bears to the total combined population of all constituent authorities within the district of the Board.
+- (a) one-third of the total proposed expenditure of the Board for the ensuing year shall be charged and assessed to the constituent authorities so that each constituent authority pays a proportion of such amount equal to the proportion which its water usage bears to the total combined water usage of all constituent authorities:
+- (b) a further one-third of the total proposed expenditure of the Board for the ensuing year shall be charged and assessed to the constituent authorities so that each constituent authority pays a proportion of such amount equal to the proportion which its design capacity bears to the total combined design capacity of all constituent authorities:
+- (c) the remaining one-third of the total proposed expenditure of the Board for the ensuing year shall be charged and assessed to the constituent authorities so that each constituent authority pays a proportion of such amount equal to the proportion which its population within the district of the Board bears to the total combined population of all constituent authorities within the district of the Board.
 
-(2) The amount of trade waste charges paid or payable to the Board in respect of trade wastes discharged within the district of a contributing authority as notified to that authority in terms of section [59(2)(b)](#DLM65233) of this Act shall be credited against the amount that contributing authority is required to pay to the Board in terms of the notice given to it under section [59(2)(a)](#DLM65233) of this Act.
+(2) The amount of trade waste charges paid or payable to the Board in respect of trade wastes discharged within the district of a contributing authority as notified to that authority in terms of [section 59(2)(b)](#DLM65233) shall be credited against the amount that contributing authority is required to pay to the Board in terms of the notice given to it under section 59(2)(a).
 
 <details><summary>Amendment history</summary>
 
-- Sections 59 and 60 were substituted, as from 1 March 1979, by section [3](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73511) Hutt Valley Drainage Amendment Act 1978 (1978 No 10(L)).
+- Section 60: replaced, on 1 March 1979, by [section 4](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73517) of the Hutt Valley Drainage Amendment Act 1978 (1978 No 10 (L)).
 
 </details>
 
@@ -975,11 +960,11 @@ The constituent authorities shall be liable to pay to the Board in respect of it
 
 #### 61 Appeal against estimate or assessment
 
-If any contributing authority is dissatisfied with such estimate or assessment, it may, within twenty-eight days after notice of the assessment has been given to it, appeal to a Judge of the High Court at Wellington against the estimate or assessment. Such appeal shall be commenced by notice of appeal being given to the Registrar of that Court, who shall fix a day for the hearing thereof, and the contributing authority appealing shall give notice in writing to the Board and to each of the other contributing authorities stating the date when the appeal is to be heard and the grounds of the appeal, and thereupon the whole of such estimate and assessment shall be deemed to be set aside, and the estimate of the contribution to be paid by every contributing authority shall be settled by the Judge, whose decision shall be final and binding upon the Board and all the contributing authorities.
+If any contributing authority is dissatisfied with such estimate or assessment, it may, within 28 days after notice of the assessment has been given to it, appeal to a Judge of the High Court at Wellington against the estimate or assessment. Such appeal shall be commenced by notice of appeal being given to the Registrar of that court, who shall fix a day for the hearing thereof, and the contributing authority appealing shall give notice in writing to the Board and to each of the other contributing authorities stating the date when the appeal is to be heard and the grounds of the appeal, and thereupon the whole of such estimate and assessment shall be deemed to be set aside, and the estimate of the contribution to be paid by every contributing authority shall be settled by the Judge, whose decision shall be final and binding upon the Board and all the contributing authorities.
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 61: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -987,11 +972,12 @@ If any contributing authority is dissatisfied with such estimate or assessment, 
 
 #### 62 Jurisdiction of District Courts
 
-The Board may, notwithstanding that the amount sought to be recovered is in excess of the jurisdiction of any District Court, sue for and recover the amount of any such contribution in any such Court as a debt.
+The Board may, notwithstanding that the amount sought to be recovered is in excess of the jurisdiction of any District Court, sue for and recover the amount of any such contribution in any such court as a debt.
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” were substituted for the words “Magistrate's Court”, as from 1 April 1980, pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 62 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 62: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -999,10 +985,10 @@ The Board may, notwithstanding that the amount sought to be recovered is in exce
 
 #### 63 Production of documents to be evidence
 
-The production in any Court of documents purporting to be—
+The production in any court of documents purporting to be—
 
-- (a) A copy of the said estimate of expenditure; and
-- (b) A copy of the said notice to each contributing authority purporting to be pursuant to a resolution of the Board,—
+- (a) a copy of the said estimate of expenditure; and
+- (b) a copy of the said notice to each contributing authority purporting to be pursuant to a resolution of the Board,—
 
 shall be sufficient evidence of the liability of each contributing authority therein mentioned to pay to the Board the respective amount therein and thereby shown to be assessed as its contribution to the Board for the purposes of this Act, in the absence of proof to the contrary.
 
@@ -1010,15 +996,15 @@ shall be sufficient evidence of the liability of each contributing authority the
 
 #### 64 Payment of assessments
 
-(1) Each contributing authority shall pay to the Board the amount of the assessment as set out in the notice given to it pursuant to section [59](#DLM65233) of this Act in three equal instalments, to be paid respectively not later than the last day of each of the months of May, August, and November in the financial year to which the assessment relates.
+(1) Each contributing authority shall pay to the Board the amount of the assessment as set out in the notice given to it pursuant to [section 59](#DLM65233) in 3 equal instalments, to be paid respectively not later than the last day of each of the months of May, August, and November in the financial year to which the assessment relates.
 
-(2) If any such instalment is not paid in accordance with the provisions of subsection [(1)](#DLM65242) of this section, each contributing authority in default shall be liable for and shall pay interest on any and every amount so remaining unpaid, until payment thereof, at the rate which is for the time being charged by the bankers of the Board for money owing to them by the Board or which would be chargeable if money were owing, as the case may be.
+(2) If any such instalment is not paid in accordance with the provisions of subsection (1), each contributing authority in default shall be liable for and shall pay interest on any and every amount so remaining unpaid, until payment thereof, at the rate which is for the time being charged by the bankers of the Board for money owing to them by the Board or which would be chargeable if money were owing, as the case may be.
 
-(3) If any appeal against any assessment has been lodged under section [61](#DLM65237) of this Act, the amount fixed by the Court shall be substituted for the amount of the assessment but nothing in this subsection or in the said section [61](#DLM65237) shall absolve the contributing authorities or any of them from liability to pay the instalment or instalments from time to time falling due after the date of the assessment and before the decision of the Court.
+(3) If any appeal against any assessment has been lodged under [section 61](#DLM65237), the amount fixed by the court shall be substituted for the amount of the assessment but nothing in this subsection or in the said [section 61](#DLM65237) shall absolve the contributing authorities or any of them from liability to pay the instalment or instalments from time to time falling due after the date of the assessment and before the decision of the court.
 
-(4) If any such instalment is not paid in accordance with the provisions of subsection [(1)](#DLM65242) of this section, interest shall accrue in terms of subsection [(2)](#DLM65242) of this section notwithstanding that an appeal has been lodged.
+(4) If any such instalment is not paid in accordance with the provisions of subsection (1), interest shall accrue in terms of subsection (2) notwithstanding that an appeal has been lodged.
 
-(5) If on any such appeal an adjustment is made of the amount of any such assessment and accordingly of any instalment in respect thereof, the Board shall, forthwith upon receipt of the decision of the Court, adjust the assessment, and shall give credit for any amount overpaid by any contributing authority on any instalment, or, as the case may be, require the contributing authority to pay to the Board the amount of any increase of any such assessment payable in accordance with the decision of the Court together with interest calculated at the rate fixed by subsection [(2)](#DLM65242) of this section on the amount of any such adjustment unpaid within thirty days from the date of the demand thereof by the Board.
+(5) If on any such appeal an adjustment is made of the amount of any such assessment and accordingly of any instalment in respect thereof, the Board shall, forthwith upon receipt of the decision of the court, adjust the assessment, and shall give credit for any amount overpaid by any contributing authority on any instalment, or, as the case may be, require the contributing authority to pay to the Board the amount of any increase of any such assessment payable in accordance with the decision of the court together with interest calculated at the rate fixed by subsection (2) on the amount of any such adjustment unpaid within 30 days from the date of the demand thereof by the Board.
 
 <a id="DLM65243"></a>
 
@@ -1026,16 +1012,16 @@ shall be sufficient evidence of the liability of each contributing authority the
 
 Every contributing authority shall, in respect of its assessment of contribution to the Board in every year, have the following powers:
 
-- (a) It may pay the amount out of its ordinary revenue or funds:
-- (b) Instead of exercising the power contained in paragraph [(a)](#DLM65243) of this section, or to the extent to which its payment thereunder is less than the amount of its assessment, it may make and levy a separate rate on that portion of the rateable property within its area which is within the defined part or parts of the district in respect of which any portion of the assessment is made calculated to produce that portion of the assessment or the balance thereof, as the case may be, and interest thereon (if any) and the costs of and incidental to its collection:
-- (c) The power to make and levy a rate conferred by paragraph [(b)](#DLM65243) of this section may be exercised by a contributing authority in addition to all other powers which it has under any other Act and notwithstanding any provision in any Act limiting or in any way affecting its power to rate:
-- (d) It may classify the rateable properties within its local district or the portion thereof within the drainage district and make and levy a rate on a sliding scale according to such classification. The provisions of the [Land Drainage Act 1908](../../public/1908/96-land-drainage-act-1908.md#DLM160976) shall, with the necessary modifications, apply to such classification and rate.
+- (a) it may pay the amount out of its ordinary revenue or funds:
+- (b) instead of exercising the power contained in paragraph (a), or to the extent to which its payment thereunder is less than the amount of its assessment, it may make and levy a separate rate on that portion of the rateable property within its area which is within the defined part or parts of the district in respect of which any portion of the assessment is made calculated to produce that portion of the assessment or the balance thereof, as the case may be, and interest thereon (if any) and the costs of and incidental to its collection:
+- (c) the power to make and levy a rate conferred by paragraph (b) may be exercised by a contributing authority in addition to all other powers which it has under any other Act and notwithstanding any provision in any Act limiting or in any way affecting its power to rate:
+- (d) it may classify the rateable properties within its local district or the portion thereof within the drainage district and make and levy a rate on a sliding scale according to such classification. The provisions of the [Land Drainage Act 1908](../../public/1908/96-land-drainage-act-1908.md#DLM160976) shall, with the necessary modifications, apply to such classification and rate.
 
 <a id="DLM65244"></a>
 
 #### 66 Powers of Board to recover contributions in case of default
 
-(1) If any such contributing authority, after notice of the said assessment is delivered to it, fails or neglects to pay any instalment thereof or any part of such instalment for a period of thirty days after the day on which it should be paid, or the interest on any such instalment, it shall be lawful for the Board, in addition to any other powers or remedies given by this Act, to make, levy, and collect the rates authorised to be made, levied, and collected by section [65](#DLM65243) of this Act and to pay or retain the amount of such assessment and interest and all costs and charges to which it has been put by reason of such default or neglect.
+(1) If any such contributing authority, after notice of the said assessment is delivered to it, fails or neglects to pay any instalment thereof or any part of such instalment for a period of 30 days after the day on which it should be paid, or the interest on any such instalment, it shall be lawful for the Board, in addition to any other powers or remedies given by this Act, to make, levy, and collect the rates authorised to be made, levied, and collected by [section 65](#DLM65243) and to pay or retain the amount of such assessment and interest and all costs and charges to which it has been put by reason of such default or neglect.
 
 (2) The contributing authority so in default shall, on request, hand over and supply to the Secretary of the Board correct lists of rateable properties, rate records, assessment rolls, and all other documents and books of any and every kind necessary, or considered so by the Board or its officers, for the purpose of enabling the Board to so make, levy, and collect such rate.
 
@@ -1045,8 +1031,8 @@ Every contributing authority shall, in respect of its assessment of contribution
 
 <details><summary>Amendment history</summary>
 
-- The words “rate records” in subsection (2) were substituted for the words “rate books”, as from 1 April 1968, by section 176(2) Rating Act 1967 (1967 No 123).
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 66(2): amended, on 1 April 1968, pursuant to section 176(2) of the Rating Act 1967 (1967 No 123).
+- Section 66(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -1058,16 +1044,16 @@ Every contributing authority shall, in respect of its assessment of contribution
 
 (2) The Board shall pay all money so set aside into a separate bank account or accounts, and may invest any part of it in the following manner:
 
-- (a) In any investment in which trust funds may be invested under section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), except real securities within the meaning of that section; or
-- (b) In the National Provident Fund; or
-- (c) In the Common Fund of Public Trust; or
-- (d) In any other securities that may from time to time be authorised by the Governor-General in Council.
+- (a) in any investment in which trust funds may be invested under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, except real securities within the meaning of that section; or
+- (b) in the National Provident Fund; or
+- (c) in the Common Fund of Public Trust; or
+- (d) in any other securities that may from time to time be authorised by the Governor-General in Council.
 
 (3) Separate accounts shall be kept by the Board of all money paid to or received by it in respect of each fund or funds.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(c) was amended, as from 1 March 2002, by section [170(2)](../../public/2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trust Office”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 67(2)(c): amended, on 1 March 2002, by [section 170(2)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
 
@@ -1075,7 +1061,7 @@ Every contributing authority shall, in respect of its assessment of contribution
 
 #### 68 Superannuation and other benefits for employees
 
-(1) The Board is hereby declared to be a local authority for the purposes of the National Provident Fund Act 1950 and section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/27-finance-act-no-2-1941.md) of the [Finance Act (No 2) 1941](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/27-finance-act-no-2-1941.md).
+(1) The Board is hereby declared to be a local authority for the purposes of the National Provident Fund Act 1950 and [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/27-finance-act-no-2-1941.md) of the Finance Act (No 2) 1941.
 
 (2) The Board may from time to time, by way of subsidy, pay such sums as it thinks fit to the funds of any sick, death, or funeral benefit society, or other similar institution established by its employees, or any section of them, the benefits of which are confined to such employees and their dependants.
 
@@ -1083,12 +1069,11 @@ Every contributing authority shall, in respect of its assessment of contribution
 
 #### 69 Unauthorised expenditure
 
-The Board may in every financial year out of the General Fund Account expend for purposes not authorised by any Act or law for the time being in force any sum or sums not amounting in the whole to more than one percent of its gross receipts for that year, exclusive of loan money, nor, in any case, to more than $1,500.
+The Board may in every financial year out of the General Fund Account expend for purposes not authorised by any Act or law for the time being in force any sum or sums not amounting in the whole to more than 1% of its gross receipts for that year, exclusive of loan money, nor, in any case, to more than $1,500.
 
 <details><summary>Amendment history</summary>
 
-- The words “five hundred dollars” were substituted, as from 10 July 1967, for the words “two hundred and fifty pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- Section 69 was amended, as from 1 March 1974, by section 2 Hutt Valley Drainage Amendment Act 1974 (1974 No 4(L)) by substituting the expression “$1,500” for the words “five hundred dollars”.
+- Section 69: amended (with effect on 1 March 1974), on 12 September 1974, by section 2 of the Hutt Valley Drainage Amendment Act 1974 (1974 No 4 (L)).
 
 </details>
 
@@ -1100,13 +1085,11 @@ The Board may in every financial year out of the General Fund Account expend for
 
 (2) Special loans may be raised by the Board under the Local Authorities Loans Act 1956 and, notwithstanding anything in section 34 of that Act, without the prior consent of the ratepayers.
 
-(3) Under the provisions of this section the Board may raise a loan for an authorised purpose for the benefit of a defined part or parts of the district (whether called by a distinctive name or not), and in any case the portion of every local district within the defined part or parts shall, without limiting the meaning of the expression **legal subdivision** as used in section 27 of the Local Authorities Loans Act 1956, be deemed to be a legal subdivision.
+(3) Under the provisions of this section the Board may raise a loan for an authorised purpose for the benefit of a defined part or parts of the district (whether called by a distinctive name or not), and in any case the portion of every local district within the defined part or parts shall, without limiting the meaning of the expression “legal subdivision” as used in section 27 of the Local Authorities Loans Act 1956, be deemed to be a legal subdivision.
 
-(4) Notwithstanding anything to the contrary in the Local Authorities Loans Act 1956, a loan may be raised by the Board for the benefit of defined parts of the district, although such parts may not together form one continuous area.
+(4) Notwithstanding anything to the contrary in the Local Authorities Loans Act 1956, a loan may be raised by the Board for the benefit of defined parts of the district, although such parts may not together form 1 continuous area.
 
-<a id="DLM65254"></a>
-
-## Part Accounts
+### Accounts
 
 <a id="DLM65255"></a>
 
@@ -1116,13 +1099,13 @@ The Board may in every financial year out of the General Fund Account expend for
 
 (2) All money shall be paid by the Board in cash, or by cheque or withdrawal notice, signed by a responsible officer of the Board whom the Board by resolution from time to time so appoints, and countersigned in each case by any member or other officer of the Board whom the Board from time to time, by resolution, authorises in that behalf:
 
-Provided that it shall be lawful for money to be paid by the Board by cheque bearing a facsimile of the signature of either or both of the persons authorised pursuant to this subsection to sign and countersign cheques, and every cheque bearing such facsimile shall be deemed to have been duly signed and countersigned in accordance with this section.
+provided that it shall be lawful for money to be paid by the Board by cheque bearing a facsimile of the signature of either or both of the persons authorised pursuant to this subsection to sign and countersign cheques, and every cheque bearing such facsimile shall be deemed to have been duly signed and countersigned in accordance with this section.
 
 (3) Every payment of money by the Board shall be authorised by a prior resolution of the Board or shall be submitted to the Board for confirmation at its first ordinary meeting after the date of payment.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 20 October 1978, by section [7](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73523) Hutt Valley Drainage Amendment Act 1978 (1978 No 10(L)).
+- Section 71(2): replaced, on 20 October 1978, by [section 7](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73523) of the Hutt Valley Drainage Amendment Act 1978 (1978 No 10 (L)).
 
 </details>
 
@@ -1136,45 +1119,48 @@ The Board shall provide and keep books of accounts and shall enter therein full 
 
 #### 73 Accounts to be open to inspection
 
-(1) The books of accounts referred to in section [72](#DLM65257) of this Act shall at all reasonable times be open to inspection by any member of the Board or of any constituent authority or any person appointed by it, who may take copies of or extracts from the books.
+(1) The books of accounts referred to in [section 72](#DLM65257) shall at all reasonable times be open to inspection by any member of the Board or of any constituent authority or any person appointed by it, who may take copies of or extracts from the books.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding ten dollars who, having the custody of the books of accounts, fails or refuses or neglects, on the reasonable demand of any member of the Board or of any constituent authority or any person appointed by it, to permit him to inspect or take copies of or extracts from the books.
-
-<details><summary>Amendment history</summary>
-
-- The words “ten dollars” in subsection (2) were substituted, as from 10 July 1967, for the words “five pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-
-</details>
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding 5 pounds who, having the custody of the books of accounts, fails or refuses or neglects, on the reasonable demand of any member of the Board or of any constituent authority or any person appointed by it, to permit him to inspect or take copies of or extracts from the books.
 
 <a id="DLM65260"></a>
 
-#### 74 Accounts to be kept in accordance with requirements of Audit Office
+#### 74 Accounts to be kept in accordance with requirements of Auditor-General
 
-(1) The Board shall keep such accounts and keep them in such manner, as may be prescribed by the Audit Office, but so always that—
+(1) The Board shall keep such accounts and keep them in such manner, as may be prescribed by the Auditor-General, but so always that—
 
-- (a) A General Account shall be kept and credited with all money not required by or under this Act to be carried to any other account, and debited with expenditure which is not required by or under this or any other Act to be charged, or which is not otherwise properly chargeable, against any other account; and
-- (b) Separate accounts shall be kept and credited with all money raised or levied for, or appropriated or allocated to, or held in trust or received for, any special purpose, and debited with expenditure properly chargeable against such accounts.
+- (a) a General Account shall be kept and credited with all money not required by or under this Act to be carried to any other account, and debited with expenditure which is not required by or under this or any other Act to be charged, or which is not otherwise properly chargeable, against any other account; and
+- (b) separate accounts shall be kept and credited with all money raised or levied for, or appropriated or allocated to, or held in trust or received for, any special purpose, and debited with expenditure properly chargeable against such accounts.
 
-(2) The decision of the Audit Office as to whether or not any expenditure is properly chargeable against any such account shall be final.
+(2) The decision of the Auditor-General as to whether or not any expenditure is properly chargeable against any such account shall be final.
+
+<details><summary>Amendment history</summary>
+
+- Section 74 heading: amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 74(1): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 74(2): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM65261"></a>
 
 #### 75 Preparation of accounts
 
-As soon as practicable after the end of every financial year ending with the last day of February, the Treasurer shall prepare the accounts of the Board for that financial year, including an abstract of all the transactions in the accounts referred to in section [74](#DLM65260) of this Act in respect of that year, together with the following statements:
+As soon as practicable after the end of every financial year ending with the last day of February, the treasurer shall prepare the accounts of the Board for that financial year, including an abstract of all the transactions in the accounts referred to in [section 74](#DLM65260) in respect of that year, together with the following statements:
 
-- (a) A statement of the assets and liabilities of the Board as at the end of that financial year:
-- (b) A statement of the public debt of the Board showing the total debt of the Board under the head of each loan raised and the sinking fund in the hands of the Sinking Fund Commissioners to provide for the repayment of each such loan.
+- (a) a statement of the assets and liabilities of the Board as at the end of that financial year:
+- (b) a statement of the public debt of the Board showing the total debt of the Board under the head of each loan raised and the sinking fund in the hands of the Sinking Fund Commissioners to provide for the repayment of each such loan.
 
 <a id="DLM65262"></a>
 
 #### 76 Audit of accounts
 
-The Audit Office shall be the auditor of the Board, and shall have the same duties and powers in respect of the money and accounts of the Board, and of every person dealing therewith, as if the Board were a local authority within the meaning of the definition of that term in the Public Finance Act 1977.
+The Auditor-General shall be the auditor of the Board, and shall have the same duties and powers in respect of the money and accounts of the Board, and of every person dealing therewith, as if the Board were a local authority within the meaning of the definition of that term in the Public Finance Act 1977.
 
 <details><summary>Amendment history</summary>
 
-- Section 76 was amended, as from 1 April 1978, by section 160(1) Public Finance Act 1977 (1977 No 65) by substituting the words “the definition of that term in the Public Finance Act 1977” for the words “section 87 of the Public Revenues Act 1953”.
+- Section 76: amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 76: amended, on 1 April 1978, by section 160(1) of the Public Finance Act 1977 (1977 No 65).
 
 </details>
 
@@ -1182,31 +1168,30 @@ The Audit Office shall be the auditor of the Board, and shall have the same duti
 
 #### 77 Abstract of accounts
 
-The Treasurer shall forthwith after such audit make out a full abstract of the accounts for the year as audited and send a copy thereof to each contributing authority.
+The treasurer shall forthwith after such audit make out a full abstract of the accounts for the year as audited and send a copy thereof to each contributing authority.
 
 <a id="DLM65265"></a>
 
 #### 78 Board may establish imprest account
 
-(1) Notwithstanding the provisions of section [71](#DLM65255) of this Act, the Board may, by resolution, establish an imprest account which shall be kept at such bank as the Board from time to time appoints.
+(1) Notwithstanding the provisions of [section 71](#DLM65255), the Board may, by resolution, establish an imprest account which shall be kept at such bank as the Board from time to time appoints.
 
-(2) The imprest account may be held jointly in the names of and be operated on by the Treasurer and one other person appointed in that behalf by the Board, or may, with the express approval in writing of the Audit Office, but not otherwise, be in the sole name of and be operated on by the Treasurer or any other approved officer of the Board. Where the imprest account is held jointly in the names of the Treasurer and one other person, that other person shall be either a responsible officer of the Board or a member of the Board.
+(2) The imprest account may be held jointly in the names of and be operated on by the treasurer and 1 other person appointed in that behalf by the Board, or may, with the express approval in writing of the Auditor-General, but not otherwise, be in the sole name of and be operated on by the treasurer or any other approved officer of the Board. Where the imprest account is held jointly in the names of the treasurer and 1 other person, that other person shall be either a responsible officer of the Board or a member of the Board.
 
-(3) The Board shall from time to time, by resolution, fix the maximum amount that may be held at any time in the imprest account, not exceeding one hundred and fifty dollars in any case where the imprest account may be operated on by one person acting alone, and not exceeding such amount as the Audit Office may approve in any other case.
+(3) The Board shall from time to time, by resolution, fix the maximum amount that may be held at any time in the imprest account, not exceeding 75 pounds in any case where the imprest account may be operated on by 1 person acting alone, and not exceeding such amount as the Auditor-General may approve in any other case.
 
 (4) Money in the imprest account shall be available only for the payment of salaries and wages and emergency expenditure. A statement of every payment made from the account shall be submitted to the Board for confirmation at its first ordinary meeting after the date of payment.
 
-(5) The payment of money out of the imprest account for any purpose not authorised by subsection [(4)](#DLM65265) of this section shall be misappropriation of the funds of the Board.
+(5) The payment of money out of the imprest account for any purpose not authorised by subsection (4) shall be misappropriation of the funds of the Board.
 
 <details><summary>Amendment history</summary>
 
-- The words “one hundred and fifty dollars” in subsection (3) were substituted, as from 10 July 1967, for the words “seventy-five pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 78(2): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 78(3): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
-<a id="DLM65267"></a>
-
-## Part Miscellaneous provisions
+### Miscellaneous provisions
 
 <a id="DLM65268"></a>
 
@@ -1214,7 +1199,7 @@ The Treasurer shall forthwith after such audit make out a full abstract of the a
 
 All fines imposed by this Act or by any bylaw made by the Board under the authority of this Act or any other Act may be recovered in a summary manner under the [Summary Proceedings Act 1957](../../public/1957/87-summary-proceedings-act-1957.md#DLM310742):
 
-Provided that any information in respect of an offence against this Act or under any such bylaw may be laid at any time within twelve months after the time when the matter of the information arose.
+provided that any information in respect of an offence against this Act or under any such bylaw may be laid at any time within 12 months after the time when the matter of the information arose.
 
 <a id="DLM65269"></a>
 
@@ -1224,7 +1209,7 @@ Any main sewer (excluding any pumping station) the property of the Board, whethe
 
 <details><summary>Amendment history</summary>
 
-- Section 80 was substituted, as from 1 April 1968, by section 176(1) Rating Act 1967 (1967 No 123).
+- Section 80: replaced, on 1 April 1968, by section 176(1) of the Rating Act 1967 (1967 No 123).
 
 </details>
 
@@ -1232,15 +1217,9 @@ Any main sewer (excluding any pumping station) the property of the Board, whethe
 
 #### 81 Offences
 
-Any contributing authority or other person doing anything contrary to the provisions of this Act or of any bylaw made by the Board under the authority of this Act or any other Act, or omitting or failing to perform any duty imposed on it or him by or arising under this Act or under any such bylaw, commits an offence, and, in cases where no other penalty is provided, shall be liable on summary conviction to a fine not exceeding one hundred dollars; and whenever such act or omission is of a continuing nature a further offence shall be deemed to have been committed on each day on which it has continued; and whenever power is given by this Act or by any such bylaw to order anything to be done or omitted, an offence shall be deemed to have been committed on each day on which any contributing authority or other person has disobeyed or failed to comply with any such order; and in all cases in which property is damaged, destroyed, or lost, or pecuniary loss is suffered by reason of an offence, the Court may add to the fine compensation for any loss which the Board may have sustained:
+Any contributing authority or other person doing anything contrary to the provisions of this Act or of any bylaw made by the Board under the authority of this Act or any other Act, or omitting or failing to perform any duty imposed on it or him by or arising under this Act or under any such bylaw, commits an offence, and, in cases where no other penalty is provided, shall be liable on summary conviction to a fine not exceeding 50 pounds; and whenever such act or omission is of a continuing nature a further offence shall be deemed to have been committed on each day on which it has continued; and whenever power is given by this Act or by any such bylaw to order anything to be done or omitted, an offence shall be deemed to have been committed on each day on which any contributing authority or other person has disobeyed or failed to comply with any such order; and in all cases in which property is damaged, destroyed, or lost, or pecuniary loss is suffered by reason of an offence, the court may add to the fine compensation for any loss which the Board may have sustained:
 
-Provided that such compensation shall not, except as to the amount thereof, relieve such contributing authority or other person of any civil liability in respect of its or his act or omission.
-
-<details><summary>Amendment history</summary>
-
-- The words “one hundred dollars” were substituted, as from 10 July 1967, for the words “fifty pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-
-</details>
+provided that such compensation shall not, except as to the amount thereof, relieve such contributing authority or other person of any civil liability in respect of its or his act or omission.
 
 <a id="DLM65273"></a>
 
@@ -1254,11 +1233,17 @@ At any time before or after the day appointed for the holding of any meeting of 
 
 (1) Any dispute or difference between the Board and any constituent authority or person which in terms of this Act is to be determined by arbitration shall (subject to any specific provisions relating thereto),—
 
-- (a) If the parties agree upon a single arbitrator, be referred to that arbitrator:
-- (b) If the parties agree that the dispute or difference involves questions principally relating to engineering matters, but they cannot agree upon a single arbitrator, be referred to an engineer nominated for the purpose by the President for the time being of the New Zealand Institution of Engineers, or, if the President is Engineer or consulting Engineer to the Board or to the local authority or person concerned, then by the Vice-President for the time being of that Institution:
-- (c) In any case not provided for by paragraph [(a)](#DLM65274) or paragraph [(b)](#DLM65274) of this subsection, be referred to two arbitrators, one to be appointed by the Board and one by the other party concerned, or to an umpire appointed by such arbitrators.
+- (a) if the parties agree upon a single arbitrator, be referred to that arbitrator:
+- (b) if the parties agree that the dispute or difference involves questions principally relating to engineering matters, but they cannot agree upon a single arbitrator, be referred to an engineer nominated for the purpose by the President for the time being of the New Zealand Institution of Engineers, or, if the President is Engineer or consulting Engineer to the Board or to the local authority or person concerned, then by the Vice-President for the time being of that institution:
+- (c) in any case not provided for by paragraph (a) or paragraph (b), be referred to 2 arbitrators, one to be appointed by the Board and one by the other party concerned, or to an umpire appointed by such arbitrators.
 
-(2) The relevant provisions of the Arbitration Act 1908 shall apply to any arbitration under this section, and this section shall be deemed to be a submission within the meaning of that Act.
+(2) The relevant provisions of the [Arbitration Act 1996](../../public/1996/99-arbitration-act-1996.md#DLM403276) shall apply to any arbitration under this section, and this section shall be deemed to be a submission within the meaning of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 1 July 1997, pursuant to [section 20](../../public/1996/99-arbitration-act-1996.md#DLM405710) of the Arbitration Act 1996 (1996 No 99).
+
+</details>
 
 <a id="DLM65275"></a>
 
@@ -1270,28 +1255,27 @@ At any time before or after the day appointed for the holding of any meeting of 
 
 (3) If such person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representative, and the order or notice relates to any land, work, material, building, or other structure, the order or notice, addressed to the owner or occupier of such land, work, material, building, or other structure as the case may require, may be served on the occupier thereof, or left with some inmate of his abode; or, if there is no occupier, may be placed on some conspicuous part of such land, work, material, building, or other structure. It shall not be necessary in any such notice to name the occupier or owner of such land, work, material, building, or other structure.
 
-(4) In all cases other than those provided for in subsection [(3)](#DLM65275) of this section, if the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representative, the order or notice shall be delivered in such manner as may be directed by an order of the Court.
+(4) In all cases other than those provided for in subsection (3), if the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representative, the order or notice shall be delivered in such manner as may be directed by an order of the court.
 
-(5) Notwithstanding anything in the foregoing provisions of this section, the Court may in any case make an order directing the manner in which any order or notice is to be delivered, or dispensing with the delivery thereof.
+(5) Notwithstanding anything in the foregoing provisions of this section, the court may in any case make an order directing the manner in which any order or notice is to be delivered, or dispensing with the delivery thereof.
 
-(6) This section shall not apply to orders or notices served in proceedings in the Court.
+(6) This section shall not apply to orders or notices served in proceedings in the court.
 
-(7) Every order or notice required to be sent or served by the Board shall be signed as provided by section [86](#DLM65281) of this Act.
+(7) Every order or notice required to be sent or served by the Board shall be signed as provided by [section 86](#DLM65281).
 
 (8) In all cases in which any matter or thing is required to be published, advertised, or inserted by the Board in a newspaper generally circulating in the district, the said newspaper shall be such newspaper as the Board from time to time appoints in that behalf, or, if there is no Board at the time when that matter or thing ought to be advertised, the said newspaper shall be such as the Secretary appoints in that behalf.
 
 (9) Any order or notice made or given by the Board before the passing of this Act shall be deemed to have been validly and lawfully given, notwithstanding that such order or notice may not have been made or given in compliance with the requirements of this section.
 
-(10) In this section the expression **the Court** means—
+(10) In this section the expression **the court** means—
 
-- (a) In any case where any order or notice relates to any sum of money not exceeding four thousand dollars, or to any property the value of which does not exceed the sum of fourteen thousand dollars, a District Court:
-- (b) In any other case, the High Court.
+- (a) in any case where any order or notice relates to any sum of money not exceeding 2,000 pounds, or to any property the value of which does not exceed the sum of 7,000 pounds, a District Court:
+- (b) in any other case, the High Court.
 
 <details><summary>Amendment history</summary>
 
-- The words “four thousand dollars” and the words “fourteen thousand dollars” in subsection (10) were substituted, as from 10 July 1967, for the words “two thousand pounds” and the words “seven thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- The words “District Court” in subsection (10) were substituted for the words “Magistrate's Court”, as from 1 April 1980, pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- The words “High Court” in subsection (10) were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 84(10)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 84(10)(b): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -1299,13 +1283,13 @@ At any time before or after the day appointed for the holding of any meeting of 
 
 #### 85 Service of legal proceedings on Board
 
-Any summons, writ, notice, or other legal proceeding requiring to be served on the Board may be served by being left at the public office for the time being of the Board or by delivering the same personally to the Chairman or Secretary for the time being of the Board.
+Any summons, writ, notice, or other legal proceeding requiring to be served on the Board may be served by being left at the public office for the time being of the Board or by delivering the same personally to the chairman or Secretary for the time being of the Board.
 
 <a id="DLM65281"></a>
 
 #### 86 Authentication of documents by Board
 
-Every order, notice, or other document requiring authentication by the Board may, unless otherwise provided, be signed by any two members or by the Secretary, and need not be under the common seal of the Board.
+Every order, notice, or other document requiring authentication by the Board may, unless otherwise provided, be signed by any 2 members or by the Secretary, and need not be under the common seal of the Board.
 
 <a id="DLM65282"></a>
 
@@ -1313,11 +1297,11 @@ Every order, notice, or other document requiring authentication by the Board may
 
 Except as expressly provided in this Act, nothing in this Act shall derogate from any of the provisions of the following enactments:
 
-- (a) The Fisheries Act 1908:
-- (b) The Harbours Act 1950:
-- (c) The Shipping and Seamen Act 1952:
-- (d) The [Health Act 1956](../../public/1956/65-health-act-1956.md#DLM305839):
-- (e) The Waters Pollution Act 1953.
+- (a) the Fisheries Act 1908:
+- (b) the Harbours Act 1950:
+- (c) the Shipping and Seamen Act 1952:
+- (d) the [Health Act 1956](../../public/1956/65-health-act-1956.md#DLM305839):
+- (e) the Waters Pollution Act 1953.
 
 <a id="DLM65283"></a>
 
@@ -1325,11 +1309,11 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 (1) The following enactments are hereby repealed:
 
-- (a) The Hutt Valley Drainage Act 1948:
-- (b) The Hutt Valley Drainage Amendment Act 1949:
-- (c) The Hutt Valley Drainage Amendment Act 1953:
-- (d) The Hutt Valley Drainage Amendment Act 1958:
-- (e) The Hutt Valley Drainage Amendment Act 1964.
+- (a) the Hutt Valley Drainage Act 1948:
+- (b) the Hutt Valley Drainage Amendment Act 1949:
+- (c) the Hutt Valley Drainage Amendment Act 1953:
+- (d) the Hutt Valley Drainage Amendment Act 1958:
+- (e) the Hutt Valley Drainage Amendment Act 1964.
 
 (2) All actions, matters, and proceedings commenced under any of the provisions hereby repealed and pending or in progress at the passing of this Act, may be continued, completed, and enforced under this Act.
 
@@ -1337,6 +1321,89 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 ## Schedule
 
-Section [3(2)](#DLM65030)
+[s 3(2)](#DLM65030)
 
-THAT portion of the County of Hutt bounded by a line commencing at the north-western corner of the Borough of Petone, being the northern corner of Subdivision 7, Maungaraki Maori Reserve, and proceeding north-easterly generally along the western and northern boundaries of Section 41, the north-western boundaries of Section 40, both of Normandale Settlement, and the north-western boundaries of Sections 329, 330, and 331, Hutt District; thence easterly generally along the northern and eastern boundaries of the said Section 331, the northern boundary of Section 328, Hutt District and its production across a public road, along the western and northern boundaries of Sections 333, 335, 431, 430, and 202 to the south-western corner of Section 200A all of Hutt District; thence north-easterly generally along the north-western boundaries of Sections 200A, 200, and 198, the north-western and north-eastern boundaries of Section 197, the northern boundary of Section 196A, the western and northern boundaries of Section 196 all of Hutt District and the production of the last-mentioned boundary to the right bank of the Hutt River, up that right bank to and along the north-western and north-eastern boundaries of Section 172, the north-western boundaries of Sections 110, 111, 112, 113, 114, and 182 all of Hutt District to the northernmost corner of the last-mentioned section; thence southerly and south-westerly generally along the north-eastern, eastern, and south-eastern boundaries of the said Section 182, the south-eastern boundary of Section 181 to and along the north-western side of National State Highway No 2 to the south-western boundary of Section 112, across the said highway and along the last-mentioned boundary to the easternmost corner of Section 111, along the south-eastern boundaries of Sections 111, 110, 296, and 222, the eastern and south-eastern boundaries of Section 221, the eastern boundaries of Section 124, the eastern and south-eastern boundaries of Section 218 and the south-eastern boundary of Section 148, all the aforesaid sections being of Hutt District, to the Wallaceville Road; thence westerly generally along the northern side of that road to the north-western boundary of Section 150, Hutt District; thence south-westerly along that boundary and the north-western boundaries of Sections 152, 154, 156, 158, 160, 162, and 164, the western boundary of Section 166, the north-eastern and north-western boundaries of Section 168, the north-western boundary of Section 283, the north-eastern and western boundaries of Section 286 to the southernmost corner of Section 206, all the aforesaid sections being of Hutt District; thence north-westerly along the north-eastern side of No 1 Line to a point in line with the south-eastern boundary of Section 251, Hutt District; thence southerly generally to and along that boundary, the north-eastern and eastern boundaries of Section 247 and the eastern and southern boundaries of Section 235 to the eastern boundary of Section 234 all of Hutt District, being a point on the boundary of the City of Lower Hutt as described in the *Gazette*, 1957, at page 2199; thence south-westerly generally along the south-eastern boundaries of that city, being the eastern boundary of Section 234, the eastern and southern boundaries of Sections 233 and 232, the southern boundary of Section 231, all of Hutt District, the south-eastern boundaries of Lot 1, DP 14660, and Lot 2, DP 17433, the southern boundaries of Section 2, Block XV, Belmont Survey District, Section 440, Hutt District, Lots 126, 168, 170, 171, 172, 173, 174, 175, 176, and 177, DP 16690, the production of the last-mentioned boundary across Seddon Street, the southern boundaries of part Section 18, Waddington Settlement, and its production across Judd Crescent and Lots 76 and 77, DP 16551 to the north-eastern corner of Lot 1, DP 4581, the eastern and southern boundaries of that lot to its westernmost corner, a right line to the easternmost corner of Section 27, Hutt District, the south-eastern boundary of that section, part of the south-eastern boundary of Section 23, Hutt District, the northern, eastern, and southern boundaries of Lot 3, DP 7866, the southern boundary of Lot 1, DP 18406, the eastern boundaries of Sections 238 and 239, Hutt District, the eastern and southern boundaries of Section 240, Hutt District, to the eastern side of the Lower Hutt - Wainuiomata Road; thence southerly generally along the eastern side of that road for distances of 4.39 links, 85.3 links, 144.15 links, and 369.38 links, to a road angle; thence south-westerly along the half-angle intersection to the generally western side of the Lower Hutt - Wainuiomata Road; thence southerly along that side of the said road and along the south-eastern boundary of Section 77, Hutt District, to its southernmost corner being a point on the boundary of the City of Lower Hutt aforesaid; thence south-westerly along a right line to the boundary corner of Lot 3, DP 12030, defined by peg XXVIII on DP 3298; thence westerly generally along the southern boundary of Lot 3 aforesaid to a point on the production of the north-western boundary of Lot 2, DP 10393, and along a right line to the northernmost corner of that lot; thence westerly along the eastern and southern boundaries of that lot and the abutment of Howard Road as defined on DP 13855 to its westernmost point, along a right line to the north-eastern corner of Lot 1, DP 7260, along the northern boundary of that lot to the south-eastern side of Eastern Bays Marine Drive; thence south-westerly and easterly along that side and the northern side of the Eastern Bays Marine Drive, to the south-eastern corner of closed road as defined on SO Plan 18368; thence southerly along the production of the eastern boundary of that closed road to the high-water mark as defined on DP 2041; thence westerly along that high-water mark, to and along the mean high-water mark of Port Nicholson as defined on DP 10694 to and north-westerly along the north-western side of the Eastern Bays Marine Drive, portion of which is defined on DP 2041, to the southernmost corner of Section 4, Block XVI, Belmont Survey District; thence northerly generally along the south-western boundary of that section and the south-western and western boundaries of Section 5, Block XVI aforesaid, to and along the mean high-water mark, being the boundaries of the land reclaimed from Port Nicholson as shown on SO Plan 19810, to a point in line with the south-western side of Marine Parade; thence north-westerly along a right line towards the said south-western side of Marine Parade to a point on the right bank of the Hutt River; thence southerly and north-westerly down the right bank of the Hutt River and along the high-water mark of Port Nicholson, crossing the mouth of the Korokoro Stream, to a point in line with the north-eastern boundary of Section 19, Harbour District; thence northerly generally to and along that boundary, the eastern and northern boundaries of that part of Section 78, Hutt District, contained and described in certificate of title, Volume 348, folio 181, Wellington Registry, the western boundary of Section 39, Maungaraki Settlement and the western boundaries of Subdivisions 3, 6, 4, 5, and 7, Maungaraki Maori Reserve to the northern corner of the last-mentioned subdivision being the point of commencement and excluding therefrom the City of Lower Hutt, the City of Upper Hutt, and the Borough of Petone.
+That portion of the County of Hutt bounded by a line commencing at the north-western corner of the Borough of Petone, being the northern corner of Subdivision 7, Maungaraki Maori Reserve, and proceeding north-easterly generally along the western and northern boundaries of Section 41, the north-western boundaries of Section 40, both of Normandale Settlement, and the north-western boundaries of Sections 329, 330, and 331, Hutt District; thence easterly generally along the northern and eastern boundaries of the said Section 331, the northern boundary of Section 328, Hutt District and its production across a public road, along the western and northern boundaries of Sections 333, 335, 431, 430, and 202 to the south-western corner of Section 200A all of Hutt District; thence north-easterly generally along the north-western boundaries of Sections 200A, 200, and 198, the north-western and north-eastern boundaries of Section 197, the northern boundary of Section 196A, the western and northern boundaries of Section 196 all of Hutt District and the production of the last-mentioned boundary to the right bank of the Hutt River, up that right bank to and along the north-western and north-eastern boundaries of Section 172, the north-western boundaries of Sections 110, 111, 112, 113, 114, and 182 all of Hutt District to the northernmost corner of the last-mentioned section; thence southerly and south-westerly generally along the north-eastern, eastern, and south-eastern boundaries of the said Section 182, the south-eastern boundary of Section 181 to and along the north-western side of National State Highway No 2 to the south-western boundary of Section 112, across the said highway and along the last-mentioned boundary to the easternmost corner of Section 111, along the south-eastern boundaries of Sections 111, 110, 296, and 222, the eastern and south-eastern boundaries of Section 221, the eastern boundaries of Section 124, the eastern and south-eastern boundaries of Section 218 and the south-eastern boundary of Section 148, all the aforesaid sections being of Hutt District, to the Wallaceville Road; thence westerly generally along the northern side of that road to the north-western boundary of Section 150, Hutt District; thence south-westerly along that boundary and the north-western boundaries of Sections 152, 154, 156, 158, 160, 162, and 164, the western boundary of Section 166, the north-eastern and north-western boundaries of Section 168, the north-western boundary of Section 283, the north-eastern and western boundaries of Section 286 to the southernmost corner of Section 206, all the aforesaid sections being of Hutt District; thence north-westerly along the north-eastern side of No 1 Line to a point in line with the south-eastern boundary of Section 251, Hutt District; thence southerly generally to and along that boundary, the north-eastern and eastern boundaries of Section 247 and the eastern and southern boundaries of Section 235 to the eastern boundary of Section 234 all of Hutt District, being a point on the boundary of the City of Lower Hutt as described in the *Gazette*, 1957, at page 2199; thence south-westerly generally along the south-eastern boundaries of that city, being the eastern boundary of Section 234, the eastern and southern boundaries of Sections 233 and 232, the southern boundary of Section 231, all of Hutt District, the south-eastern boundaries of Lot 1, DP 14660, and Lot 2, DP 17433, the southern boundaries of Section 2, Block XV, Belmont Survey District, Section 440, Hutt District, Lots 126, 168, 170, 171, 172, 173, 174, 175, 176, and 177, DP 16690, the production of the last-mentioned boundary across Seddon Street, the southern boundaries of part Section 18, Waddington Settlement, and its production across Judd Crescent and Lots 76 and 77, DP 16551 to the north-eastern corner of Lot 1, DP 4581, the eastern and southern boundaries of that lot to its westernmost corner, a right line to the easternmost corner of Section 27, Hutt District, the south-eastern boundary of that section, part of the south-eastern boundary of Section 23, Hutt District, the northern, eastern, and southern boundaries of Lot 3, DP 7866, the southern boundary of Lot 1, DP 18406, the eastern boundaries of Sections 238 and 239, Hutt District, the eastern and southern boundaries of Section 240, Hutt District, to the eastern side of the Lower Hutt - Wainuiomata Road; thence southerly generally along the eastern side of that road for distances of 4.39 links, 85.3 links, 144.15 links, and 369.38 links, to a road angle; thence south-westerly along the half-angle intersection to the generally western side of the Lower Hutt - Wainuiomata Road; thence southerly along that side of the said road and along the south-eastern boundary of Section 77, Hutt District, to its southernmost corner being a point on the boundary of the City of Lower Hutt aforesaid; thence south-westerly along a right line to the boundary corner of Lot 3, DP 12030, defined by peg XXVIII on DP 3298; thence westerly generally along the southern boundary of Lot 3 aforesaid to a point on the production of the north-western boundary of Lot 2, DP 10393, and along a right line to the northernmost corner of that lot; thence westerly along the eastern and southern boundaries of that lot and the abutment of Howard Road as defined on DP 13855 to its westernmost point, along a right line to the north-eastern corner of Lot 1, DP 7260, along the northern boundary of that lot to the south-eastern side of Eastern Bays Marine Drive; thence south-westerly and easterly along that side and the northern side of the Eastern Bays Marine Drive, to the south-eastern corner of closed road as defined on SO Plan 18368; thence southerly along the production of the eastern boundary of that closed road to the high-water mark as defined on DP 2041; thence westerly along that high-water mark, to and along the mean high-water mark of Port Nicholson as defined on DP 10694 to and north-westerly along the north-western side of the Eastern Bays Marine Drive, portion of which is defined on DP 2041, to the southernmost corner of Section 4, Block XVI, Belmont Survey District; thence northerly generally along the south-western boundary of that section and the south-western and western boundaries of Section 5, Block XVI aforesaid, to and along the mean high-water mark, being the boundaries of the land reclaimed from Port Nicholson as shown on SO Plan 19810, to a point in line with the south-western side of Marine Parade; thence north-westerly along a right line towards the said south-western side of Marine Parade to a point on the right bank of the Hutt River; thence southerly and north-westerly down the right bank of the Hutt River and along the high-water mark of Port Nicholson, crossing the mouth of the Korokoro Stream, to a point in line with the north-eastern boundary of Section 19, Harbour District; thence northerly generally to and along that boundary, the eastern and northern boundaries of that part of Section 78, Hutt District, contained and described in certificate of title, Volume 348, folio 181, Wellington Registry, the western boundary of Section 39, Maungaraki Settlement and the western boundaries of Subdivisions 3, 6, 4, 5, and 7, Maungaraki Maori Reserve to the northern corner of the last-mentioned subdivision being the point of commencement and excluding therefrom the City of Lower Hutt, the City of Upper Hutt, and the Borough of Petone.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Hutt Valley Drainage Act 1967. The reprint incorporates all the amendments to the Act as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 47(1)(c)](../../public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313614)
+
+Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 76](../../public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126)
+
+Public Trust Act 2001 (2001 No 100): [section 170(2)](../../public/2001/100-public-trust-act-2001.md#DLM124529)
+
+Public Audit Act 2001 (2001 No 10): [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956)
+
+Arbitration Act 1996 (1996 No 99): [section 20](../../public/1996/99-arbitration-act-1996.md#DLM405710)
+
+Government Roading Powers Act 1989 (1989 No 75): [section 116(3)(a)](../../public/1989/75-transit-new-zealand-act-1989.md#DLM175926)
+
+Public Finance Act 1989 (1989 No 44): [section 87](../../public/1989/44-public-finance-act-1989.md#DLM163176)
+
+Ministry of Works and Development Abolition Act 1988 (1988 No 42): [section 8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615)
+
+Local Government Amendment Act (No 3) 1986 (1986 No 50): [section 15(1)](../../public/1986/50-local-government-amendment-act-no-3-1986.md#DLM93869)
+
+Local Government Amendment Act 1985 (1985 No 60): [section 39(2), (3)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660)
+
+Public Works Act 1981 (1981 No 35): [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604)
+
+District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+[Hutt Valley Drainage Amendment Act 1978](../1978/10-hutt-valley-drainage-amendment-act-1978.md#DLM73504) (1978 No 10 (L))
+
+Public Finance Act 1977 (1977 No 65): section 160(1)
+
+Hutt Valley Drainage Amendment Act 1974 (1974 No 4 (L))
+
+Hutt Valley Drainage Board Notice 1973 (SR 1973/220)
+
+Hutt Valley Drainage Amendment Act 1971 (1971 No 4 (L))
+
+Rating Act 1967 (1967 No 123): section 176(1), (2)
