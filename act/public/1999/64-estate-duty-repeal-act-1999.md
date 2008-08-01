@@ -9,9 +9,15 @@ assent: "1999-05-24"
 
 # Estate Duty Repeal Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/64-estate-duty-repeal-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/64-estate-duty-repeal-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/64-estate-duty-repeal-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/64/en/2002-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/64-estate-duty-repeal-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/64-estate-duty-repeal-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/64-estate-duty-repeal-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/64/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 24 May 1999
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -354,13 +360,13 @@ The Estate Duty Repeal Act 1999 is added to the schedule listing Inland Revenue 
 |  |  |
 | 1977, No 102—[Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800) (RS Vol 27, p 815) | By repealing section [30(3)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9027). |
 | 1979, No 33—[Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) (RS Vol 38, p 415) | By repealing section [7(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md). |
-| 1982, No 123—[Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (RS Vol 37, p 277) | By repealing section [73(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md). |
 | 1987, No 13—[Sport, Fitness, and Leisure Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) (RS Vol 28, p 867) | By repealing section [35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md). |
 | 1993, No 4—[Maori Land Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) | By repealing section [105](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291230). |
 | 1996, No 39—[Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) | By repealing clause [10](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391453) of Schedule 1. |
 
 <details><summary>Amendment history</summary>
 
+- Schedule **Law Practitioners Act 1982**: item repealed, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Part 1 of this Schedule was amended, as from 1 February 2002, by section [64(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) Property (Relationships) Amendment Act 2001 (2001 No 5) by repealing so much as relates to s 48(4) Matrimonial Property Act 1976 (1976 No 166). The words removed were “By omitting from section 48(4) the words “of the Estate and Gift Duties Act 1968 or””.
 
 </details>
@@ -373,3 +379,17 @@ The Estate Duty Repeal Act 1999 is added to the schedule listing Inland Revenue 
 | --- | --- |
 | Regulation | Amendment |
 | The [Joint Family Homes Regulations 1965](../../../secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md#DLM21368) (SR 1965/65) | By omitting from Form [7](../../../secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md#DLM21925) in Schedule 1 the words “, and the estate duty exemption in respect of the property specified in the application will not apply”. |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Estate Duty Repeal Act 1999. It incorporates all the amendments to the Estate Duty Repeal Act 1999 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
