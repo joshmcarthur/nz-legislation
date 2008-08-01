@@ -9,9 +9,9 @@ assent: "1998-10-01"
 
 # Ngai Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 May 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 1 October 1998
 
@@ -1193,17 +1193,11 @@ The purpose of this Part is to provide for the legislative matters contemplated 
   - (iii) An institution established under Part [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); or
   - (iv) Landcorp Farming Limited or a company that is wholly-owned by Landcorp Farming Limited; or
   - (v) New Zealand Fire Service Commission; or
-  - (vi) Transit New Zealand:
+  - (vi) New Zealand Transport Agency:
 - (d) Land forming the consideration or part consideration for a disposal referred to in section [50(g)](#DLM429752) or [(k)](#DLM429752); and
 - (e) Land included in the processes set out in sections 5 to 7 of the deed of settlement other than—
   - (i) Land that Te Runanga o Ngai Tahu acquires pursuant to those processes; and
   - (ii) Land in respect of which the Office of Treaty Settlements is the Vendor Agency specified in the last column of attachment 5.1 of the deed of settlement:
-
-<details><summary>Amendment history</summary>
-
-- Relevant land: paragraph (c)(iv) was amended, as from 12 April 2001, by clause [4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23) by substituting the words “Landcorp Farming Limited” for the words “Land Corporation Limited” in each place where they occur.
-
-</details>
 
 **Special land** means relevant land that is classified as special land pursuant to section [57(1)](#DLM429760) or section [63(1)](#DLM429766)
 
@@ -1215,6 +1209,13 @@ The purpose of this Part is to provide for the legislative matters contemplated 
 - (b) A day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
 (2) For the purposes of this Part, terms of disposal or of a contract or offer to dispose of relevant land are more favourable compared to other terms of disposal or of a contract or offer to dispose of relevant land if, from a purchaser's point of view, the first-mentioned terms of disposal or of the contract or offer to dispose of the relevant land (taken as a whole and including price) are more favourable compared to the second-mentioned terms of disposal or the contract or offer to dispose of the relevant land (taken as a whole and including price).
+
+<details><summary>Amendment history</summary>
+
+- Relevant land: paragraph (c)(iv) was amended, as from 12 April 2001, by clause [4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23) by substituting the words “Landcorp Farming Limited” for the words “Land Corporation Limited” in each place where they occur.
+- Section 48(1) **relevant land** paragraph (c)(vi): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM429751"></a>
 
@@ -5482,11 +5483,17 @@ is vested in the ancillary claims trustees.
 
 (4) The vesting by subsection [(3)(b)](#DLM430524) is subject to the encumbrance relating to the Bruce Bay site (No 3) described in Schedule [111](#DLM431386).
 
-(5) Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 1) pursuant to subsection [346(1)](#DLM430319), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 1) providing access from the state highway to the river and to Bruce Bay site (No 2) and Bruce Bay site (No 3) in favour of the occupiers of those sites and Transit New Zealand in the form set out in attachment 14.8 of the deed of settlement.
+(5) Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 1) pursuant to subsection [346(1)](#DLM430319), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 1) providing access from the state highway to the river and to Bruce Bay site (No 2) and Bruce Bay site (No 3) in favour of the occupiers of those sites and New Zealand Transport Agency in the form set out in attachment 14.8 of the deed of settlement.
 
 (6) Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 3) pursuant to section [346(1)](#DLM430319), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 3) providing access from the structures on that site to the Bruce Bay site (No 1) in favour of the occupiers of the Bruce Bay site (No 3) in the form set out in attachment 14.9 of the deed of settlement.
 
 (7) Within one year of the vesting of the Bruce Bay site (No 1) by subsection [(3)](#DLM430524), and before the Maori Land Court makes a vesting order in relation to that site pursuant to subsection [346(1)](#DLM430319), the ancillary claims trustees must have offered formal licences or leases for a period of not less than 5 years to the persons occupying the Bruce Bay site (No 1) on 21 November 1997.
+
+<details><summary>Amendment history</summary>
+
+- Section 396(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM430528"></a>
 
@@ -6868,7 +6875,7 @@ Sections [120](#DLM429864), [121](#DLM429866), [123](#DLM429869), [124](#DLM4298
 | Reserve | Description | Conditions and Restrictions on Administration of Reserve to which Vesting is Subject |
 | Kahutara | All that land situated in Marlborough Land District, Kaikoura District, comprising— | Subject to grazing licence dated 27 November 1995 between the Minister of Conservation and Karl Robert Townsend over part Section 37 and part Section 36. |
 |  | (a) 13.2894 hectares, more or less, being Section 44, Block IX, Mt Fyffe Survey District (SO 5541) and Sections 38, 47 and Part Section 39, Block IX, Mt Fyffe Survey District (SO 4261 and 3912). All *Gazette* 1982, page 335 and Part *Gazette* 1982, page 661, respectively: | Subject to camping ground lease over parts (a), (b) and (c) for 5 years (plus 2 terms of renewal) from 11 October 1996 to RG Smithson and L Prenderville for 7.5 hectares of Section 38 and parts of Part 37, 47 and 39. |
-|  | (b) 5.5954 hectares, more or less, being Part Section 37, Block IX, Mt Fyffe Survey District (SO 4261). Part *Gazette* 1982, page 661: | Subject to right by Transit New Zealand to use road spoil dumping site on section 44. |
+|  | (b) 5.5954 hectares, more or less, being Part Section 37, Block IX, Mt Fyffe Survey District (SO 4261). Part *Gazette* 1982, page 661: | Subject to right by New Zealand Transport Agency to use road spoil dumping site on section 44. |
 |  | (c) 11.0016 hectares, more or less, being Parts Section 37, Block IX, Mt Fyffe Survey District (SO 4261). Part *Gazette* 1982, page 661: |  |
 |  | (d) 9.8310 hectares, more or less, being Section 36, Block IX, Mt Fyffe Survey District (SO 4261). Part *Gazette* 1982, page 661. |  |
 |  | Subject to survey, as shown on Allocation Plans MS 28/1, 28/2, 28/3, 28/4 and 28/5 (SO 7314, 7315, 7305, 7306 and 7316). |  |
@@ -6902,6 +6909,12 @@ Sections [120](#DLM429864), [121](#DLM429866), [123](#DLM429869), [124](#DLM4298
 |  | (a) An undefined area, being Section 38, Kinloch Settlement (SO 15088), Rural Section 35040 (SO 4357), Part Reserve 3730 (SO 4357) and legal road adjoining Sections 37 and 38 Kinloch Settlement, Rural Section 35040, Part Reserve 3730 and Lake Forsyth. All *Gazette* 1984, page 4151: |  |
 |  | (b) An undefined area, being Rural Section 39988 (SO 11657) and legal road adjoining Rural Section 39988 and Section 40, Kinloch Settlement. All *Gazette* 1971, page 2565. |  |
 |  | Both subject to survey, as shown on Allocation Plan MS 511 (SO 19893). |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part B Kahutara: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM430820"></a>
 
@@ -11994,6 +12007,8 @@ The Administering Body or committee or person before which or whom any person ap
 
 Sections [351](#DLM430328), [353](#DLM430334), [354](#DLM430338), [387](#DLM430396), [388](#DLM430399), [389](#DLM430502), [390](#DLM430505), [391 to 400](#DLM430507), [402 to 405](#DLM430537), [407](#DLM430547), [413](#DLM430558), [416 to 419](#DLM430564), [421 to 423](#DLM430576), [425](#DLM430587), [426](#DLM430589), [428](#DLM430593), and [429](#DLM430607)
 
+2008 No 47 Amendment to item Oaro cannot be made as item Oaro does not exist in this schedule!!
+
 **Land descriptions**
 
 | Land | Description | Encumbrances |
@@ -12445,13 +12460,15 @@ Sections [446](#DLM430625), [447](#DLM430638), [450](#DLM430643), [453](#DLM4306
 
 ### 1 General
 
-This is an eprint of the Ngai Tahu Claims Settlement Act 1998. It incorporates all the amendments to the Ngai Tahu Claims Settlement Act 1998 as at 23 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ngai Tahu Claims Settlement Act 1998. It incorporates all the amendments to the Ngai Tahu Claims Settlement Act 1998 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Treaty of Waitangi Amendment Act 2008 (2008 No 34): [section 7](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297534)
 
