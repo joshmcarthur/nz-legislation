@@ -9,9 +9,9 @@ assent: "1991-12-09"
 
 # Securities Transfer Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/119-securities-transfer-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/119-securities-transfer-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/119/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/119-securities-transfer-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/119-securities-transfer-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/119/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 9 December 1991
 
@@ -42,20 +42,13 @@ In this Act, unless the context otherwise requires,—
 **Authorised transaction** means a sale, gift, or other disposition of securities in which each of the parties is, or is acting through the agency of,—
 
 - (a) a person authorised to undertake trading activities on a stock exchange's market; or
-- (b) A solicitor (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)) in practice on his or her own account; or
+- (b) A solicitor (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006) in practice on his or her own account; or
 - (c) A chartered accountant (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)); or
 - (d) A trustee corporation (as defined in section 2 of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)); or
 - (e) A registered bank (as defined in section 2 of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)); or
 - (f) An authorised public securities dealer—
 
 acting in the ordinary course of business as such
-
-<details><summary>Amendment history</summary>
-
-- Authorised transaction: paragraph (a) of this definition was substituted, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
-- Authorised transaction: paragraph (c) of this definition was substituted, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-
-</details>
 
 **Brokers transfer** means a document in, or to the effect of, the form set out in Schedule [2](#DLM250664) to this Act
 
@@ -160,6 +153,14 @@ as the case may be.
 </details>
 
 1977 No 20 s 2; 1977 No 65 s 160(1); 1987 No 155 s 2
+
+<details><summary>Amendment history</summary>
+
+- Authorised transaction: paragraph (a) of this definition was substituted, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2 **authorised transaction** paragraph (b): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Authorised transaction: paragraph (c) of this definition was substituted, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+
+</details>
 
 <a id="DLM250649"></a>
 
@@ -332,12 +333,14 @@ Section [11](#DLM250660)
 
 ### 1 General
 
-This is an eprint of the Securities Transfer Act 1991. It incorporates all the amendments to the Securities Transfer Act 1991 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Transfer Act 1991. It incorporates all the amendments to the Securities Transfer Act 1991 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Securities Transfer Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/80-securities-transfer-amendment-act-2007.md) (2007 No 80)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
