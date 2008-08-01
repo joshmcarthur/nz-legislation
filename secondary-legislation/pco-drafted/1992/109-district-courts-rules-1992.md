@@ -10,9 +10,9 @@ gazetted: "1992-05-27"
 
 # District Courts Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/109/en/2008-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/109/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2008
+**Version as at:** 1 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -709,11 +709,12 @@ SR 1948/197 r 331; SR 1956/81 r 13(2)
 No solicitor may file a document on behalf of a party unless the solicitor is—
 
 - (a) authorised by, or on behalf of, the party to file the document; and
-- (b) the holder of a current practising certificate as a solicitor or as a barrister and solicitor issued under section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law [Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+- (b) the holder of a current practising certificate as a barrister and solicitor issued under [section 39](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006.
 
 <details><summary>Amendment history</summary>
 
 - Rule 38 was substituted, as from 1 February 2003, by rule 4 District Courts Amendment Rules (No 4) 2002 (SR 2002/411).
+- Rule 38(b): amended, on 1 August 2008, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/197-district-courts-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md) of the District Courts (Lawyers and Conveyancers Act 2006) Amendment Rules 2008 (SR 2008/197).
 
 </details>
 
@@ -14000,13 +14001,15 @@ Date of notification in *Gazette*: 27 May 1992.
 
 ### 1 General
 
-This is an eprint of the District Courts Rules 1992. It incorporates all the amendments to the District Courts Rules 1992 as at 1 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Rules 1992. It incorporates all the amendments to the District Courts Rules 1992 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[District Courts (Lawyers and Conveyancers Act 2006) Amendment Rules 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/197-district-courts-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md) (SR 2008/197)
 
 District Courts (Property Law Act 2007) Amendment Rules 2007 (SR 2007/387)
 
