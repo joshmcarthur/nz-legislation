@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 27 May 1989
 
@@ -6448,7 +6448,7 @@ then the Youth Court may make such order (being an order of any of the kinds ref
 Where—
 
 - (a) A charge against a young person is proved before a Youth Court; and
-- (b) The offence is such that, if the offender were convicted in a District Court, the Director of Land Transport would be obliged under section [88](../1998/110-land-transport-act-1998.md#DLM435009) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) to record demerit points in respect of the offender,—
+- (b) The offence is such that, if the offender were convicted in a District Court, the New Zealand Transport Agency would be obliged under section [88](../1998/110-land-transport-act-1998.md#DLM435009) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) to record demerit points in respect of the offender,—
 
 the young person is, unless the information is discharged under section [282](#DLM153435) of this Act, deemed, for the purposes of sections [88](../1998/110-land-transport-act-1998.md#DLM435009) to [91](../1998/110-land-transport-act-1998.md#DLM435014) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and of any regulations made under section [167(1)(g)](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, to have been convicted of that offence, and the provisions of those sections of that Act and those regulations apply accordingly with all necessary modifications.
 
@@ -6457,6 +6457,7 @@ the young person is, unless the information is discharged under section [282](#D
 <details><summary>Amendment history</summary>
 
 - Section 294 was substituted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Section 294(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Paragraph (b) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 
 </details>
@@ -9991,7 +9992,7 @@ Section [449](#DLM155091)
 - The Wanganui Computer Centre Act 1976 (1976 No 19): as from 1 July 1993, by section [129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) Privacy Act 1993 (1993 No 28).
 - The Higher Salaries Commission Act 1977: as from 1 July 1992, by section 3(2)(b) Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Criminal Justice Act 1985 (1985 No 120), section 2(1): as from 1 September 1993, by section [2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md) Criminal Justice Amendment Act 1993 (1993 No 43).
-- The Coroners Act 1988 (1988 No 111): as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
+- Schedule 5 The Coroners Act 1988 (1988 No 111): repealed on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -10018,13 +10019,15 @@ Section [456](#DLM155308)
 
 ### 1 General
 
-This is an eprint of the Children, Young Persons, and Their Families Act 1989. It incorporates all the amendments to the Children, Young Persons, and Their Families Act 1989 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Children, Young Persons, and Their Families Act 1989. It incorporates all the amendments to the Children, Young Persons, and Their Families Act 1989 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
