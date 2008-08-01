@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2008-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 15 December 1994
 
@@ -1412,13 +1412,19 @@ Copyright, Designs and Patents Act 1988, s 32(3) (UK); 1962 No 33 s 21(4)(b)
 
 - (a) The National Library; or
 - (b) The Parliamentary Library; or
-- (c) Every law library provided and maintained pursuant to section [26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); or
+- (c) every law library provided and maintained under [section 375(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367882) of the Lawyers and Conveyancers Act 2006; or
 - (d) A library maintained by an educational establishment, government department, or local authority; or
 - (e) A library of any other class of library prescribed by regulations made under this Act, not being a library conducted for profit.
 
 (2) In sections [51 to 56](#DLM345983) of this Act, every reference to the librarian of a prescribed library or the archivist of an archive shall be read as including a person acting on behalf of the librarian or archivist.
 
 Copyright, Designs and Patents Act 1988, s 37(6) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 50(1) **prescribed library** paragraph (c): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM345983"></a>
 
@@ -6293,14 +6299,16 @@ Section [236(3)](#DLM347117)
 
 ### 1 General
 
-This is an eprint of the Copyright Act 1994. It incorporates all the amendments to the Copyright Act 1994 as at 12 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Copyright Act 1994. It incorporates all the amendments to the Copyright Act 1994 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Copyright (New Technologies) Amendment Act 2008](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122500) (2008 No 27)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
