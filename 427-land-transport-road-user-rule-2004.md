@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2008-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 January 2008
+**Version as at:** 1 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -138,8 +138,6 @@ In this rule, unless the context otherwise requires,—
 **dipped-beam headlamp** means a headlamp designed to emit a dipped beam; and includes any dipped beam lamp that complies with a vehicle standard for headlamps specified in Schedule 1 of Land Transport Rule 32005: Vehicle Lighting 2004
 
 **direction-indicator lamp** means a lamp designed to emit a flashing light to signal the intention of the driver to change the direction of the vehicle to the right or to the left
-
-**Director** means the Director of Land Transport appointed under section [186](../../../act/public/1998/110-land-transport-act-1998.md#DLM435466) of the Act
 
 **driver** means a person driving a vehicle; and includes the rider of an all terrain vehicle, a motorcycle, a moped, a cycle, a mobility device, or a wheeled recreational device
 
@@ -270,13 +268,7 @@ In this rule, unless the context otherwise requires,—
 - (a) a vehicle that—
   - (i) is designed and constructed (not merely adapted) for use by persons who require mobility assistance due to a physical or neurological impairment; and
   - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
-- (b) a vehicle that the Director has declared under section [168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) to be a mobility device
-
-<details><summary>Amendment history</summary>
-
-- mobility device: this definition was substituted, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-
-</details>
+- (b) a vehicle that the Agency has declared under section [168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) to be a mobility device
 
 **moped** means a motor vehicle running on 2 or 3 wheels that is fitted with a motor having a power output not exceeding 2 kW and is designed to be ridden at a speed not exceeding 50 km per hour under normal conditions of use
 
@@ -285,10 +277,10 @@ In this rule, unless the context otherwise requires,—
 **motorcycle**—
 
 - (a) means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and
-- (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Director; but
+- (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Agency; but
 - (c) does not include a moped
 
-**motorway** has the same meaning as in section [2(1)](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173374) of the [Transit New Zealand Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173368)
+**motorway** has the same meaning as in section [2(1)](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989
 
 **multi-lane road** means—
 
@@ -502,6 +494,11 @@ In this rule, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 1.6 **approved disabled person’s parking permit**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- mobility device: this definition was substituted, as from 21 June 2005, by section [95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Clause 1.6 **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **motorcycle** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **motorway**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **service brake**: inserted, on 1 October 2007, by [clause 6(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 1.6 **stop lamp**: substituted, on 1 October 2007, by [clause 6(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 1.6 **territorial authority**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
@@ -1724,21 +1721,34 @@ A person of or over the age of 15 years who is in a motor vehicle in motion on a
 
 (3) Clause 7.12 does not apply to any driver of or rider on an all terrain vehicle, a motorcycle, or a moped who is—
 
-- (a) driving or riding in accordance with the terms and conditions of any certificate of exemption issued by the Director under clause 7.14; and
+- (a) driving or riding in accordance with the terms and conditions of any certificate of exemption issued by the Agency under clause 7.14; and
 - (b) carrying that certificate of exemption; and
 - (c) travelling at a speed not exceeding 50 km per hour.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) r [31(2)](../1976/227-traffic-regulations-1976.md#DLM51070), [(3)](../1976/227-traffic-regulations-1976.md#DLM50823)
 
+<details><summary>Amendment history</summary>
+
+- Clause 7.13(3)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM303632"></a>
 
 #### 7.14 Certificate of exemption
 
-(1) The Director may issue a certificate of exemption from the requirement in clause 7.12 to wear a safety helmet to any person who produces a medical certificate, issued by a registered medical practitioner not more than 60 days before the date on which the person applies to the Director, to the effect that the person is unable, because of a medical condition, to wear a safety helmet.
+(1) The Agency may issue a certificate of exemption from the requirement in clause 7.12 to wear a safety helmet to any person who produces a medical certificate, issued by a registered medical practitioner not more than 60 days before the date on which the person applies to the Agency, to the effect that the person is unable, because of a medical condition, to wear a safety helmet.
 
-(2) A certificate of exemption is current for a period not exceeding 2 years, and is subject to any terms and conditions that the Director thinks fit to impose.
+(2) A certificate of exemption is current for a period not exceeding 2 years, and is subject to any terms and conditions that the Agency thinks fit to impose.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) r [31(3A)](../1976/227-traffic-regulations-1976.md#DLM51070), [(3B)](../1976/227-traffic-regulations-1976.md#DLM51070)
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.14(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 7.14(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM303633"></a>
 
@@ -2222,15 +2232,23 @@ A person must not ride a cycle or moped on a road while it is carrying a passeng
 
 (6) A person riding, or being carried on, a cycle on a road who is stopped by an enforcement officer must, if so requested by that or any other enforcement officer, produce for inspection by the officer the person's safety helmet or proof of an exemption granted under subclause (7).
 
-(7) Subclauses (1) and (5) do not apply to a person if the Director grants the person a written exemption from the requirement to wear a safety helmet on the grounds of religious belief or physical disability or other reasonable grounds.
+(7) Subclauses (1) and (5) do not apply to a person if the Agency grants the person a written exemption from the requirement to wear a safety helmet on the grounds of religious belief or physical disability or other reasonable grounds.
 
-(8) The Director may at any time revoke in writing an exemption granted under subclause (7).
+(8) The Agency may at any time revoke in writing an exemption granted under subclause (7).
 
-(9) The Director may, by notice in the *Gazette*, approve types of safety helmets for use under this clause.
+(9) The Agency may, by notice in the *Gazette*, approve types of safety helmets for use under this clause.
 
 (10) In proceedings for an offence of breaching this clause, proof that a safety helmet worn by the defendant did not bear a standard specification mark or a registered trademark is, until the contrary is proved, sufficient evidence that the helmet was not of an approved standard.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) r [38A](../1976/227-traffic-regulations-1976.md#DLM51109)
+
+<details><summary>Amendment history</summary>
+
+- Clause 11.8(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 11.8(8): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 11.8(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM303676"></a>
 
@@ -2379,7 +2397,13 @@ r 1.3
 - (c) prohibiting detrimental behaviour (for example, driving on a footpath):
 - (d) defining the meaning of, and required response to, traffic control devices (for example, stopping for red traffic signals).
 
-(4) This rule largely consolidates requirements relating to road users in the [Traffic Regulations 1976](../1976/227-traffic-regulations-1976.md#DLM50037), removing ambiguities and clarifying provisions where necessary. Several areas were identified where the Land Transport Safety Authority (now Land Transport New Zealand) considered changed or new traffic provisions would contribute to improved road safety or efficiency outcomes. These are covered in clauses [2 to 5](#DLM303692).
+(4) This rule largely consolidates requirements relating to road users in the [Traffic Regulations 1976](../1976/227-traffic-regulations-1976.md#DLM50037), removing ambiguities and clarifying provisions where necessary. Several areas were identified where the New Zealand Transport Agency considered changed or new traffic provisions would contribute to improved road safety or efficiency outcomes. These are covered in clauses [2 to 5](#DLM303692).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM303692"></a>
 
@@ -2477,13 +2501,15 @@ Date of notification in *Gazette*: 16 December 2004.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Road User) Rule 2004. It incorporates all the amendments to the Land Transport (Road User) Rule 2004 as at 17 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Road User) Rule 2004. It incorporates all the amendments to the Land Transport (Road User) Rule 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227556)
 
 [Land Transport (Road User) Amendment Rule (No 2) 2007](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063600) (SR 2008/2)
 
