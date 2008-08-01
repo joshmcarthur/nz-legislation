@@ -9,9 +9,15 @@ assent: "1995-03-31"
 
 # Births, Deaths, and Marriages Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 31 March 1995
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs.
 
@@ -115,13 +121,6 @@ and, in relation to any person, means a birth certificate containing registered 
   - (ii) A person (other than the Registrar-General or a Registrar) who has the function of managing, on behalf of the Registrar-General, information recorded under this Act or a former Act:
 
 **Coroner's order**, in relation to a body, means an authorisation by a coroner for the release of the body
-
-<details><summary>Amendment history</summary>
-
-- Coroner's order: this definition was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “authorisation by” for “order by”.
-- Coroner's order: this definition was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “release” for “disposal”.
-
-</details>
 
 **Dead foetus** means a foetus that, whether or not the umbilical cord had been severed or the placenta had detached, at no time after issuing completely from its mother breathed or showed any other sign of life (such as beating of the heart, pulsation of the umbilical cord, or definite movement of the voluntary muscles)
 
@@ -249,6 +248,13 @@ and **to register** and **registered** have corresponding meanings
 **Unavailable** means dead, unknown, missing, of unsound mind, or unable to act by virtue of a medical condition
 
 **Working day**, in relation to the office of the Registrar-General or a Registrar, means any day of the week on which the office is open for business; but does not include a Saturday.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **Coroner's order**: amended , on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 2 **Coroner's order**: amended , on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+
+</details>
 
 1951 No 22 s 2
 
@@ -942,8 +948,8 @@ Any person may notify the Registrar-General and the Registrar-General may cause 
 
 <details><summary>Amendment history</summary>
 
-- Section 37 was substituted, as from 15 November 2000, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/54-births-deaths-and-marriages-registration-amendment-act-2000.md) Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54).
-- Subsection (3) was substituted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
+- Section 37: substituted, on 15 November 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/54-births-deaths-and-marriages-registration-amendment-act-2000.md) of the Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54) .
+- Section 37(3): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -964,11 +970,11 @@ Any person may notify the Registrar-General and the Registrar-General may cause 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 15 November 2000, by section [3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/54-births-deaths-and-marriages-registration-amendment-act-2000.md) Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54) by substituting “give a doctor's certificate for the death of a” for “complete a doctor's certificate in respect of the death of any”.
-- Subsection (1) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “Even though a death may have been reported to the New Zealand Police under section 14 of the Coroners Act 2006,” for “Notwithstanding that a death may have been reported to the Police under section 4 of the Coroners Act 1988,”.
-- Subsection (1)(f) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “Coroners Act 2006 requires an inquiry to be conducted” for “Coroners Act 1988 requires an inquest to be held”.
-- Subsection (2) was amended, as from 15 November 2000, by section [3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/54-births-deaths-and-marriages-registration-amendment-act-2000.md) Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54) by substituting “must not give a doctor's certificate under subsection (1)” for “shall not issue a certificate under subsection (1) of this section”.
-- Subsection (2) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “to a coroner under section 15(2)(a) or section 16(2)(b) of the Coroners Act 2006” for “under section 4 of the Coroners Act 1988”.
+- Section 38(1): amended, on 15 November 2000, by [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/54-births-deaths-and-marriages-registration-amendment-act-2000.md) of the Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54).
+- Section 38(1): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 38(1)(f): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 38(2): amended, on 15 November 2000, by [section 3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/54-births-deaths-and-marriages-registration-amendment-act-2000.md) of the Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54) .
+- Section 38(2): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -1014,7 +1020,7 @@ without complying with subsection [(1)](#DLM364172) of this section.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b)(ii) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “directed” for “authorised”.
+- Section 40(2)(b)(ii): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b)(iii) was substituted, as from 28 July 1997, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 
 </details>
@@ -1134,7 +1140,7 @@ the death may be notified at any time; but (without limiting the generality of s
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “inquiry” for “inquest”.
+- Section 48(2): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -2264,6 +2270,8 @@ s [78A](#DLM364750)
 - The item relating to Land Transport New Zealand was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport New Zealand” for the words “Land Transport Safety Authority of New Zealand”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - The item relating to the Land Transport Safety Authority of New Zealand was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting, in the second column, the words “and civil union information”.
 - The item relating to the Ministry of Education was inserted, as from 19 December 2002, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/59-births-deaths-and-marriages-registration-amendment-act-2002.md) Births, Deaths, and Marriages Registration Amendment Act 2002 (2002 No 59).
+- Schedule 1A Land Transport New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 1A New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2285,7 +2293,7 @@ s [78A](#DLM364750)
 |  |  | (a) | the tax file number of the person: |
 |  |  | (b) | the details of an applicant for child support |
 |  | Death information | To identify deceased taxpayers and verify their details |  |
-| Land Transport New Zealand | Birth information and civil union information | To verify details supplied by an applicant for a driver licence |  |
+| New Zealand Transport Agency | Birth information and civil union information | To verify details supplied by an applicant for a driver licence |  |
 |  | Marriage information | To verify the change of name of the holder of a driver licence |  |
 |  | Death information | To identify deceased holders of driver licences |  |
 | Department of Labour | Birth information | To verify— |  |
@@ -2349,3 +2357,17 @@ Section [96](#DLM364791)
 - 1991, No 129—The Marriage Amendment Act 1991.
 - 1993, No 29—The Births and Deaths Registration Amendment Act 1993.
 - 1993, No 31—The Marriage Amendment Act 1993.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Births, Deaths, and Marriages Registration Act 1995. It incorporates all the amendments to the Births, Deaths, and Marriages Registration Act 1995 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
