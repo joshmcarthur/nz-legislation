@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -892,13 +892,14 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 (5) For substances of hazard classification 1.1 or 1.5, and for other class 1 substances in amounts exceeding the quantities for the relevant classifications specified in table 6 in Schedule [2](#DLM38860), the person in charge of the detonation or deflagration must not detonate or deflagrate a class 1 substance during the hours of darkness unless that person has obtained a test certificate to certify that the documented procedures for the detonation or deflagration meet the requirements of this regulation without natural lighting.
 
-(6) Where persons not specifically authorised are excluded from any designated use zone under the provisions of the [Transit New Zealand Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173368), and the procedures of Transit New Zealand's *Active Control Procedures for Avalanche Control* are complied with, those procedures meet the requirements of subclauses [(2)](#DLM36667) and [(3)](#DLM36667).
+(6) Where persons not specifically authorised are excluded from any designated use zone under the provisions of the [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173368), and the procedures of the New Zealand Transport Agency's *Active Control Procedures for Avalanche Control* are complied with, those procedures meet the requirements of subclauses [(2)](#DLM36667) and [(3)](#DLM36667).
 
 <details><summary>Amendment history</summary>
 
 - Subclause (1) was amended, as from 28 August 2003, by regulation [13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by inserting the words “, other than those substances described in regulation 13(2)” after the words “class 1 substance”.
 - Subclause (1)(a) was amended, as from 28 August 2003, by regulation [13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by inserting the words “where regulation 13 requires the substance to be under the personal control of an approved handler,” at the beginning of the subclause.
 - Subclause (5) was amended, as from 28 August 2003, by regulation [13(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by substituting the words “For substances of hazard classification 1.1 or 1.5, and for other class 1 substances in amounts exceeding the quantities for the relevant classifications specified in table 6 in Schedule 2, the person” for the words “The person”.
+- Regulation 32(6): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1363,7 +1364,7 @@ Where the designated transfer zone is a port berth that was, immediately before 
 
 #### 51 Transportation by road or rail of class 1 substances
 
-(1) The person in charge of any transportation on public roads or by rail of a class 1 substance must ensure that an enforcement officer appointed by the Director of Land Transport or the Commissioner of Police for the enforcement functions described in section [97(c)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) or [(d)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) of the Act—
+(1) The person in charge of any transportation on public roads or by rail of a class 1 substance must ensure that an enforcement officer appointed by the New Zealand Transport Agency or the Commissioner of Police for the enforcement functions described in section [97(c)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) or [(d)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) of the Act—
 
 - (a) is notified, at least 24 hours before departure on the first occasion of transport by a new route, of—
   - (i) the intended time and the intended route of transportation; and
@@ -1393,6 +1394,7 @@ Where the designated transfer zone is a port berth that was, immediately before 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 51(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1) was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Subclause (2)(b) was substituted, as from 28 August 2003, by regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 - Subclause (2)(ba) was inserted, as from 28 August 2003, by regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
@@ -3735,12 +3737,14 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is an eprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001. It incorporates all the amendments to the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001. It incorporates all the amendments to the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
