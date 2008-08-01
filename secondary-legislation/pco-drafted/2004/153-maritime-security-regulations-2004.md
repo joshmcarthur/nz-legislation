@@ -2,6 +2,7 @@
 title: "Maritime Security Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/153"
 number: "SR 2004/153"
+made: "2004-05-31"
 gazetted: "2004-06-03"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2004-06-03"
 
 # Maritime Security Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/153-maritime-security-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/153-maritime-security-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/153-maritime-security-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/153/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/153-maritime-security-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/153-maritime-security-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/153-maritime-security-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/153/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Transport.
+**Version as at:** 1 August 2008
 
-Pursuant to section [76](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241878) of the [Maritime Security Act 2004](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241098), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 31st day of May 2004
+
+Present:<br>Her Exellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Transport.
+
+Pursuant to [section 76](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241878) of the Maritime Security Act 2004, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM261198"></a>
 
@@ -25,7 +42,7 @@ These regulations are the Maritime Security Regulations 2004.
 
 #### 2 Commencement
 
-(1) Regulations [5 to 22](#DLM262205), [31](#DLM262237) and [32](#DLM262238), [43](#DLM262252) and [44](#DLM262253), and [58 to 62](#DLM262273) come into force on 1 July 2004.
+(1) [Regulations 5 to 22](#DLM262205), [31](#DLM262237) and [32](#DLM262238), [43](#DLM262252) and [44](#DLM262253), and [58 to 62](#DLM262273) come into force on 1 July 2004.
 
 (2) The rest of these regulations come into force on the day after the date of their notification in the *Gazette*.
 
@@ -33,9 +50,7 @@ These regulations are the Maritime Security Regulations 2004.
 
 #### 3 Interpretation
 
-In these regulations, unless the context otherwise requires,—
-
-**Act** means the [Maritime Security Act 2004](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241098).
+In these regulations, unless the context otherwise requires, **Act** means the [Maritime Security Act 2004](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241098).
 
 <a id="DLM262203"></a>
 
@@ -132,7 +147,7 @@ If a risk of attack to a ship has been identified, the chief executive must advi
 - (b) any security measures that may, in accordance with the Act and these regulations, be put in place by the ship concerned to protect itself from attack; and
 - (c) security measures that the chief executive has decided to put in place as appropriate.
 
-Annex to the Convention. Chapter XI-2 r 7.3
+Annex to the Convention, Chapter XI-2 r 7.3
 
 <a id="DLM262213"></a>
 
@@ -140,7 +155,7 @@ Annex to the Convention. Chapter XI-2 r 7.3
 
 (1) A company must, without delay, report to the New Zealand Police any act or circumstance that may threaten a ship's security.
 
-(2) As soon as possible after complying with subclause [(1)](#DLM262213), the company must make a report in writing, giving a summary of the activity or breach,—
+(2) As soon as possible after complying with subclause (1), the company must make a report in writing, giving a summary of the activity or breach,—
 
 - (a) to the Designated Authority; and
 - (b) if the report relates to cargo or ship stores, to the New Zealand Customs Service.
@@ -189,7 +204,7 @@ Code, Part A s 7.2
 
 #### 15 Security level 2
 
-At security level 2, a ship must implement the additional protective measures and procedures specified in its approved ship security plan for each activity specified in regulation [14](#DLM262217).
+At security level 2, a ship must implement the additional protective measures and procedures specified in its approved ship security plan for each activity specified in [regulation 14](#DLM262217).
 
 Code, Part A s 7.3
 
@@ -197,7 +212,7 @@ Code, Part A s 7.3
 
 #### 16 Security level 3
 
-At security level 3, a ship must respond to and implement any further specific protective measures and procedures specified in its approved ship security plan for each activity specified in regulation [14](#DLM262217).
+At security level 3, a ship must respond to and implement any further specific protective measures and procedures specified in its approved ship security plan for each activity specified in [regulation 14](#DLM262217).
 
 Code, Part A s 7.4
 
@@ -210,7 +225,7 @@ A ship whose security level is specified as, or is changed to, security level 2 
 - (a) provide acknowledgment to the Designated Authority of the security level specification; and
 - (b) respond, without undue delay, to the security level specification.
 
-Annex to the Convention. Chapter XI-2 r 4.4 Code; Part A s 7.5
+Annex to the Convention, Chapter XI-2 r 4.4; Code, Part A s 7.5
 
 <a id="DLM262221"></a>
 
@@ -219,11 +234,11 @@ Annex to the Convention. Chapter XI-2 r 4.4 Code; Part A s 7.5
 (1) Before entering a port, or while in a port, a ship whose security level specification is security level 2 or security level 3 must—
 
 - (a) start implementing the appropriate measures and procedures specified in the approved ship security plan (including, in the case of a ship with a security level 3 specification, the further protective measures specified by the chief executive); and
-- (b) inform the port facility security officer that it has started to implement the appropriate measures and procedures referred to in paragraph [(a)](#DLM262221).
+- (b) inform the port facility security officer that it has started to implement the appropriate measures and procedures referred to in paragraph (a).
 
-(2) If a ship has any difficulties in implementing the appropriate measures and procedures referred to in subclause [(1)(a)](#DLM262221), the master of the ship or a ship security officer must report, as soon as practicable, those difficulties to the port facility security officer.
+(2) If a ship has any difficulties in implementing the appropriate measures and procedures referred to in subclause (1)(a), the master of the ship or a ship security officer must report, as soon as practicable, those difficulties to the port facility security officer.
 
-(3) If the master of a ship or a ship security officer reports difficulties in implementing the appropriate measures and procedures referred to in subclause [(1)(a)](#DLM262221) to the port facility security officer, the ship security officer and the port facility security officer must liaise about, and co-ordinate the appropriate response to, those difficulties.
+(3) If the master of a ship or a ship security officer reports difficulties in implementing the appropriate measures and procedures referred to in subclause (1)(a) to the port facility security officer, the ship security officer and the port facility security officer must liaise about, and co-ordinate the appropriate response to, those difficulties.
 
 Code, Part A s 7.6
 
@@ -237,7 +252,7 @@ Code, Part A s 7.6
 
 (3) If a ship reports difficulties in implementing the appropriate measures and procedures for its security level to the port facility security officer, the ship security officer and the port facility security officer must liaise about, and co-ordinate the appropriate response to, those difficulties.
 
-Annex to the Convention. Chapter XI-2 r 4.5; Code, Part A s 7.6
+Annex to the Convention, Chapter XI-2 r 4.5; Code, Part A s 7.6
 
 <a id="DLM262223"></a>
 
@@ -253,7 +268,7 @@ Code, Part A s 7.8
 
 (1) A ship whose security level specification is higher than the level specified for the port facility that it is about to enter or has already entered, must, without undue delay, advise the Designated Authority and the port facility security officer of the situation.
 
-(2) If a situation described in subclause [(1)](#DLM262224) occurs, the ship security officer and the port facility security officer must liaise about, and co-ordinate the response to, the situation.
+(2) If a situation described in subclause (1) occurs, the ship security officer and the port facility security officer must liaise about, and co-ordinate the response to, the situation.
 
 Code, Part A ss 7.7, 7.7.1
 
@@ -325,7 +340,7 @@ Code, Part A s 7.9
 
 (6) The company must document, review, accept, and retain the ship security assessment.
 
-Code, Part A ss 8.4. 8.5, Part B, ss 8.3, 8.8-8.10
+Code, Part A ss 8.4, 8.5, Part B, ss 8.3, 8.8–8.10
 
 <a id="DLM262228"></a>
 
@@ -405,7 +420,7 @@ Code, Part B s 8.14
 - (h) crew accommodation:
 - (i) any other areas as determined by the company security officer, through the ship security assessment, to which access must be restricted to maintain the security of the ship.
 
-Code, Part B ss 9.18. 9.21
+Code, Part B ss 9.18, 9.21
 
 <a id="DLM262233"></a>
 
@@ -453,7 +468,7 @@ Code, Part B s 9.24
 
 #### 31 Appropriate ship security procedures
 
-When a master provides advice under section [30(2)(e)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241823) of the Act concerning whether or not appropriate ship security procedures were maintained in any ship-to-ship activity during the period of its last 10 calls at port, the master—
+When a master provides advice under [section 30(2)(e)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241823) of the Act concerning whether or not appropriate ship security procedures were maintained in any ship-to-ship activity during the period of its last 10 calls at port, the master—
 
 - (a) must include in that advice the following matters (if applicable):
   - (i) the measures taken while engaged in a ship-to-ship activity with a ship that is registered in a State that is not a party to the Convention:
@@ -473,7 +488,7 @@ Code, Part B s 4.38
 
 #### 32 Other practical security-related matters
 
-When a master provides advice under section [30(2)(f)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241823) of the Act concerning any other practical security-related matters, the master must include in that advice the following matters (if applicable):
+When a master provides advice under [section 30(2)(f)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241823) of the Act concerning any other practical security-related matters, the master must include in that advice the following matters (if applicable):
 
 - (a) information contained in the continuous synopsis record:
 - (b) location of the ship at the time the report is made:
@@ -508,7 +523,7 @@ If the chief executive agrees that a ship security plan may cover more than 1 sh
 
 (1) A ship security plan must be written in the working language of the ship.
 
-(2) Despite subclause [(1)](#DLM262242), if the working language of the ship is not English, French, or Spanish, a written translation of the ship security plan into 1 of those languages must be included with the ship security plan.
+(2) Despite subclause (1), if the working language of the ship is not English, French, or Spanish, a written translation of the ship security plan into 1 of those languages must be included with the ship security plan.
 
 Code, Part A s 9.4
 
@@ -516,9 +531,9 @@ Code, Part A s 9.4
 
 #### 36 Matters to be included in ship security plan
 
-(1) Without limiting the matters that a ship security plan may contain, a ship security plan must include the matters specified in Schedule [1](#DLM262926).
+(1) Without limiting the matters that a ship security plan may contain, a ship security plan must include the matters specified in [Schedule 1](#DLM262926).
 
-(2) Despite subclause [(1)](#DLM262243), the chief executive may authorise the company to keep the information on the ship's security alert system, set out in clauses [(m)](#DLM262926) and [(n)](#DLM262926) of Schedule 1, in a separate document in a location on the ship known only to the master, the ship security officer, and any other senior ship-board personnel that the company may designate for that purpose.
+(2) Despite subclause (1), the chief executive may authorise the company to keep the information on the ship's security alert system, set out in clauses (m) and (n) of [Schedule 1](#DLM262926), in a separate document in a location on the ship known only to the master, the ship security officer, and any other senior shipboard personnel that the company may designate for that purpose.
 
 Code, Part A s 9.4
 
@@ -526,7 +541,7 @@ Code, Part A s 9.4
 
 #### 37 Confidential matters in ship security plan not to be disclosed
 
-The matters referred to in clauses [(c)](#DLM262926), [(e)](#DLM262926), [(h)](#DLM262926), [(i)(i)](#DLM262926), [(j)](#DLM262926), [(m)](#DLM262926), [(n)](#DLM262926), and [(o)](#DLM262926) of Schedule 1 are confidential, and, except as provided in section [32(3)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241825) and [(4)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241606) of the Act, may not be inspected by the chief executive.
+The matters referred to in clauses (c), (e), (h), (i)(i), (j), (m), (n), and (o) of [Schedule 1](#DLM262926) are confidential, and, except as provided in [section 32(3) and (4)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241825) of the Act, may not be inspected by the chief executive.
 
 Code, Part A s 9.8
 
@@ -567,7 +582,7 @@ Code, Part B s 9.53
 
 (1) Company or ship personnel who conduct internal audits of the security activities specified in the ship security plan or who evaluate the implementation of the ship security plan must be independent of the activities being audited.
 
-(2) Subclause [(1)](#DLM262248) does not apply if this is impracticable because of the size and the nature of the company or the ship.
+(2) Subclause (1) does not apply if this is impracticable because of the size and the nature of the company or the ship.
 
 Code, Part A s 9.4.1
 
@@ -577,7 +592,7 @@ Code, Part A s 9.4.1
 
 #### 42 Competencies of recognised security organisations
 
-Before the chief executive may authorise an organisation to be a recognised security organisation under section [9(1)(j)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241800) of the Act, the chief executive must ensure that the organisation—
+Before the chief executive may authorise an organisation to be a recognised security organisation under [section 9(1)(j)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241800) of the Act, the chief executive must ensure that the organisation—
 
 - (a) has appropriate expertise in relevant aspects of security; and
 - (b) has appropriate knowledge of ship and port operations, including knowledge of ship design and construction if providing services in respect of ships and port design, and construction if providing services in respect of port facilities; and
@@ -586,7 +601,7 @@ Before the chief executive may authorise an organisation to be a recognised secu
 - (e) is competent to monitor the continuing trustworthiness of the organisation's personnel; and
 - (f) is competent to maintain appropriate measures to avoid unauthorised disclosure of, or access to, security-sensitive material; and
 - (g) has appropriate knowledge of the Convention and the Code as well as the relevant requirements of New Zealand law and international law; and
-- (h) has appropriate knowledge of current security threats and patterns; and—
+- (h) has appropriate knowledge of current security threats and patterns; and
 - (i) is competent to recognise and detect weapons, dangerous substances, and dangerous devices; and
 - (j) is competent to recognise characteristics and behavioural patterns of persons who are likely to threaten security; and
 - (k) has appropriate knowledge of techniques used to circumvent security measures; and
@@ -604,9 +619,9 @@ Code, Part B s 4.5
 
 (2) A passenger ship, including high-speed passenger craft, constructed before 1 July 2004 must have a ship security alert system not later than the first survey of the radio installation after 1 July 2004.
 
-(3) An oil tanker, chemical tanker, gas carrier, bulk carrier, or cargo high speed craft, of 500 gross tonnage or more, constructed before 1 July 2004 must have a ship security alert system not later than the first survey of the radio installation after 1 July 2004.
+(3) An oil tanker, chemical tanker, gas carrier, bulk carrier, or cargo high-speed craft, of 500 gross tonnage or more, constructed before 1 July 2004 must have a ship security alert system not later than the first survey of the radio installation after 1 July 2004.
 
-(4) Cargo ships of 500 gross tonnage or more, other than those specified in subclause [(3)](#DLM262252) or mobile offshore drilling units, constructed before 1 July 2004 must have a ship security alert system not later than the first survey of the radio installation after 1 July 2006.
+(4) Cargo ships of 500 gross tonnage or more, other than those specified in subclause (3) or mobile offshore drilling units, constructed before 1 July 2004 must have a ship security alert system not later than the first survey of the radio installation after 1 July 2006.
 
 Annex to the Convention, Chapter XI-2 r 6.1
 
@@ -634,7 +649,7 @@ Annex to the Convention, Chapter XI-2 r 6.1
 
 (5) The requirement for a ship security alert system may be met by using the radio installation fitted in compliance with Chapter IV of the Annex to the Convention as long as all the requirements of this regulation are met.
 
-Annex to the Convention, Chapter XI-2 rr 6.2-6.5
+Annex to the Convention, Chapter XI-2 rr 6.2–6.5
 
 ### Company security officer
 
@@ -735,7 +750,7 @@ Code, Part A s 12
 - (a) the company security officer has completed the standard International Maritime Organization course for company security officers; and
 - (b) the ship security officer has completed the standard International Maritime Organization course for ship security officers.
 
-Code, Part A ss 13.1. 13.2, Part B ss 13.1, 13.2
+Code, Part A ss 13.1, 13.2, Part B ss 13.1, 13.2
 
 <a id="DLM262261"></a>
 
@@ -757,7 +772,7 @@ Code, Part A ss 13.1. 13.2, Part B ss 13.1, 13.2
   - (x) inspection, control, and monitoring techniques:
   - (xi) the methods of searches and non-intrusive inspections.
 
-(2) The company must ensure that all shipboard personnel who are not covered by subclause [(1)](#DLM262261) have an adequate knowledge of, and are familiar with, the relevant provisions of the ship security plans, including—
+(2) The company must ensure that all shipboard personnel who are not covered by subclause (1) have an adequate knowledge of, and are familiar with, the relevant provisions of the ship security plans, including—
 
 - (a) the meaning and requirements of security level 1, security level 2, and security level 3; and
 - (b) emergency procedures and contingency plans; and
@@ -773,9 +788,9 @@ Code, Part A s 13.3, Part B ss 13.3, 13.4
 
 (1) Taking into account the ship type, ship personnel changes, port facilities to be visited, and other relevant factors, the company must ensure the effective implementation of the ship security plan by carrying out drills at least every 3 months.
 
-(2) If, as a result of a change in shipboard personnel, more than 25% of the shipboard personnel have not participated within the previous 3 months in an exercise or drill on that ship, a drill must be conducted within 1 week of the change in ship-board personnel.
+(2) If, as a result of a change in shipboard personnel, more than 25% of the shipboard personnel have not participated within the previous 3 months in an exercise or drill on that ship, a drill must be conducted within 1 week of the change in shipboard personnel.
 
-(3) The drills referred to in subclause [(2)](#DLM262262) must test the separate elements of the ship security plan and cover all possible threats to the security of the ship, including, but not limited to, the following types of security incidents:
+(3) The drills referred to in subclause (2) must test the separate elements of the ship security plan and cover all possible threats to the security of the ship, including, but not limited to, the following types of security incidents:
 
 - (a) damage to or destruction of the ship or an interfacing port facility or ship by dangerous substances and devices, arson, sabotage, or vandalism:
 - (b) hijacking or seizure of the ship or of persons on board:
@@ -789,7 +804,7 @@ Code, Part A s 13.3, Part B ss 13.3, 13.4
 - (j) attacks while at sea:
 - (k) presence of stowaways.
 
-Code, Part A s 13.4, Part B ss 8.9. 13.6
+Code, Part A s 13.4, Part B ss 8.9, 13.6
 
 <a id="DLM262263"></a>
 
@@ -800,7 +815,7 @@ Code, Part A s 13.4, Part B ss 8.9. 13.6
 (2) The exercises may involve—
 
 - (a) representatives of the Designated Authority; and
-- (b) representatives of the chief executives of the organisations listed in section [59(1)(a)(ii)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241855) of the Act; and
+- (b) representatives of the chief executives of the organisations listed in [section 59(1)(a)(ii)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241855) of the Act; and
 - (c) the company security officer; and
 - (d) depending on the security and work implications for the New Zealand ships to which the Act applies, the ship security officer; and
 - (e) depending on the security and work implications for the port facility, the port facility security officer.
@@ -811,20 +826,20 @@ Code, Part A s 13.4, Part B ss 8.9. 13.6
 - (b) tabletop simulations or seminars, or both; or
 - (c) combined with other exercises held, such as emergency response or other exercises involving state and port authorities.
 
-(4) The chief executive may direct that the requirements of subclauses [(1) to (3)](#DLM261198) may alternatively be satisfied by—
+(4) The chief executive may direct that the requirements of subclauses (1) to (3) may alternatively be satisfied by—
 
 - (a) participation of company staff in an emergency response or crisis management exercise conducted by another government agency or private sector entity, provided that the exercise addresses components of the ship security plan; or
 - (b) an actual increase in security level; or
 - (c) implementation of enhanced security measures enumerated in the ship security plan during periods of critical port operations or special events; or
 - (d) participation of company staff in an exercise with another contracting government.
 
-Code, Part B ss 13.7. 13.8
+Code, Part B ss 13.7, 13.8
 
 <a id="DLM262264"></a>
 
 #### 52 Company security officer to participate in exercises and drills
 
-The company security officer must, taking into account the guidance given in Part B of the Code, ensure the effective co-ordination and implementation of ship security plans by participating in drills and exercises under regulations [50](#DLM262262) and [51](#DLM262263) at appropriate intervals.
+The company security officer must, taking into account the guidance given in Part B of the Code, ensure the effective co-ordination and implementation of ship security plans by participating in drills and exercises under [regulations 50 and 51](#DLM262262) at appropriate intervals.
 
 Code, Part A s 13.5
 
@@ -853,7 +868,7 @@ Code, Part A s 13.5
 - (b) who is responsible for deciding the employment of the ship; and
 - (c) if the ship is employed under terms of a charter party, who are the parties to that charter party.
 
-Annex to the Convention, Chapter XI-2 r 5: Code, Part A s 10.1
+Annex to the Convention, Chapter XI-2 r 5; Code, Part A s 10.1
 
 <a id="DLM262267"></a>
 
@@ -861,7 +876,7 @@ Annex to the Convention, Chapter XI-2 r 5: Code, Part A s 10.1
 
 (1) All ship security records must be written in the working language of the ship.
 
-(2) Despite subclause [(1)](#DLM262267), if the working language of the ship is not English, French, or Spanish, a written translation of the ship security records into 1 of those languages must be included with the ship security records.
+(2) Despite subclause (1), if the working language of the ship is not English, French, or Spanish, a written translation of the ship security records into 1 of those languages must be included with the ship security records.
 
 Code, Part A s 10.2
 
@@ -902,9 +917,9 @@ Code, Part A s 10.4, Part B s 10.1
 
 #### 58 Clear grounds for imposing control measures
 
-For the purposes of section [31(1)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241824) of the Act, the chief executive has clear grounds to believe that a ship is not in compliance with the requirements of the Act if the chief executive has reasonable grounds for believing that—
+For the purposes of [section 31(1)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241824) of the Act, the chief executive has clear grounds to believe that a ship is not in compliance with the requirements of the Act if the chief executive has reasonable grounds for believing that—
 
-- (a) the certificate that is produced when required under section [29](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241822) of the Act is not valid:
+- (a) the certificate that is produced when required under [section 29](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241822) of the Act is not valid:
 - (b) serious deficiencies exist in the ship's security equipment, documentation, or arrangements required by the Act or these regulations:
 - (c) the ship does not comply with the requirements of the Act or these regulations:
 - (d) the master or the ship personnel are not familiar with essential shipboard security procedures or cannot carry out drills related to the security of the ship or that such procedures or drills have not been carried out:
@@ -953,7 +968,7 @@ Code, Part A s 14.2
 
 #### 61 Security level 2
 
-At security level 2, the additional measures specified in the port facility security plan must be implemented for each activity specified in regulation [60](#DLM262277).
+At security level 2, the additional measures specified in the port facility security plan must be implemented for each activity specified in [regulation 60](#DLM262277).
 
 Code, Part A s 14.3
 
@@ -963,7 +978,7 @@ Code, Part A s 14.3
 
 At security level 3,—
 
-- (a) the further specific measures specified in the port facility security plan must be implemented for each activity specified in regulation [60](#DLM262277); and
+- (a) the further specific measures specified in the port facility security plan must be implemented for each activity specified in [regulation 60](#DLM262277); and
 - (b) port facilities must respond to and implement immediately any security instructions given by the chief executive.
 
 Code, Part A ss 14.4, 14.4.1
@@ -1016,7 +1031,7 @@ Code, Part A s 16.3
 
 #### 67 Matters to be included in port facility security plan
 
-Without limiting the matters that a port facility security plan may contain, a port facility security plan must include the matters specified in Schedule [2](#DLM262927).
+Without limiting the matters that a port facility security plan may contain, a port facility security plan must include the matters specified in [Schedule 2](#DLM262927).
 
 Code, Part A ss 16.1, 16.3
 
@@ -1046,7 +1061,7 @@ Code, Part A s 16.3.13, Part B ss 16.3.5, 16.58, 16.59
 
 (1) Port facility personnel who conduct internal audits of the security activities specified in the port facility security plan or who evaluate the implementation of the port facility security plan must be independent of the activities being audited.
 
-(2) Subclause [(1)](#DLM262289) does not apply if the requirement to be independent is impracticable due to the size and the nature of the port facility.
+(2) Subclause (1) does not apply if the requirement to be independent is impracticable due to the size and the nature of the port facility.
 
 Code, Part A s 16.4
 
@@ -1148,7 +1163,7 @@ Code, Part A s 18.2, Part B s 18.2
 The port facility operator must ensure that port facility personnel who do not have duties or responsibilities for port facility security, as described in the port facility security plan, are familiar with the following matters:
 
 - (a) the meaning and the requirements of security level 1, security level 2, and security level 3:
-- (b) the recognition and detection of weapons, dangerous substances, and dangerous devices,:
+- (b) the recognition and detection of weapons, dangerous substances, and dangerous devices:
 - (c) the recognition, on a non-discriminatory basis, of the characteristics and behavioural patterns of people who are likely to threaten security:
 - (d) the techniques used to circumvent security measures.
 
@@ -1160,7 +1175,7 @@ Code, Part B s 18.3
 
 (1) Taking into account the types of operation of the port facility, port facility personnel changes, the type of ship the port facility is serving, and other relevant factors, the port facility operator must ensure the effective implementation of the port facility security plan by carrying out, at least every 3 months, drills that test the separate elements of the port facility security plan.
 
-(2) The drills referred to in subclause [(1)](#DLM262297) must test the separate elements of the port facility security plan and cover all possible threats to the security of the port facility, including, but not limited to, the following types of security incidents:
+(2) The drills referred to in subclause (1) must test the separate elements of the port facility security plan and cover all possible threats to the security of the port facility, including, but not limited to, the following types of security incidents:
 
 - (a) damage to, or destruction of, the ship or of a port facility (for example, by explosive devices, arson, sabotage, or vandalism):
 - (b) hijacking or seizure of the ship or of persons on board:
@@ -1183,7 +1198,7 @@ Code, Part A s 18.3, Part B s 18.5
 (2) The exercises may involve—
 
 - (a) representatives of the Designated Authority; and
-- (b) representatives of the chief executives of the organisations listed in section [59(1)(a)(ii)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241855) of the Act; and
+- (b) representatives of the chief executives of the organisations listed in [section 59(1)(a)(ii)](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241855) of the Act; and
 - (c) the port facility security officer; and
 - (d) depending on the security and work implications for the New Zealand ships to which the Act applies, the company security officer; and
 - (e) depending on the security and work implications for the New Zealand ships to which the Act applies, the ship security officer.
@@ -1194,9 +1209,9 @@ Code, Part A s 18.3, Part B s 18.5
 - (b) tabletop simulations or seminars, or both; or
 - (c) combined with other exercises held, such as emergency response or other exercises involving the Designated Authority.
 
-(4) The chief executive may direct that the requirements of subclauses [(1) to (3)](#DLM262298) may alternatively be satisfied by—
+(4) The chief executive may direct that the requirements of subclauses (1) to (3) may alternatively be satisfied by—
 
-- (a) participation of the port facility security staff and appropriate port stakeholders in an emergency response or crisis management exercise conducted by another government agency or private. sector entity, provided that the exercise addresses components of the port facility security plan; or
+- (a) participation of the port facility security staff and appropriate port stakeholders in an emergency response or crisis management exercise conducted by another government agency or private sector entity, provided that the exercise addresses components of the port facility security plan; or
 - (b) an actual increase in security level; or
 - (c) implementation of enhanced security measures enumerated in the port facility security plan during periods of critical port operations or special events.
 
@@ -1208,7 +1223,7 @@ Code, Part B ss 18.4, 18.6
 
 #### 78 Port facility security officer to participate in exercises and drills
 
-The port facility security officer must ensure the effective co-ordination and implementation of the port facility security plan by participating in drills and exercises under regulations [76](#DLM262297) and [77](#DLM262298).
+The port facility security officer must ensure the effective co-ordination and implementation of the port facility security plan by participating in drills and exercises under [regulations 76 and 77](#DLM262297).
 
 Code, Part A s 18.4
 
@@ -1222,20 +1237,26 @@ Code, Part A s 18.4
 
 - (a) a military identification card:
 - (b) an identification card issued by a New Zealand government department, government agency, or the New Zealand Defence Force:
-- (c) a driver's licence issued by the Director of Land Transport Safety:
+- (c) a driver's licence issued by the New Zealand Transport Agency:
 - (d) a seafarer's identity document issued by a contracting government or flag state administration:
 - (e) a valid passport:
 - (f) an identification credential issued by a port facility operator:
 - (g) an identification credential issued by a recognised company, union, or trade association:
 - (h) other forms of identification approved by the chief executive.
 
-(2) Despite subclause [(1)](#DLM262901), the identification listed in subclause [(1)](#DLM262901) is only acceptable if it contains—
+(2) Despite subclause (1), the identification listed in subclause (1) is only acceptable if it contains—
 
 - (a) the holder's full name; and
 - (b) the holder's photograph; and
 - (c) the name of the issuing authority.
 
 (3) The identification must be protected against being tampered with (for example, be laminated).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM262902"></a>
 
@@ -1257,8 +1278,8 @@ Code, Part A s 18.4
 
 (1) Every New Zealand ship must have—
 
-- (a) an initial verification before the ship is put in service or before the International Ship Security Certificate (certificate) is first issued; and
-- (b) a renewal verification at intervals specified by the chief executive, which must not exceed 5 years, unless other-wise provided by these regulations; and
+- (a) an initial verification before the ship is put in service or before the International Ship Security Certificate (**certificate**) is first issued; and
+- (b) a renewal verification at intervals specified by the chief executive, which must not exceed 5 years, unless otherwise provided by these regulations; and
 - (c) at least 1 intermediate verification; and
 - (d) any additional verifications as determined by the chief executive.
 
@@ -1330,7 +1351,7 @@ Code, Part A s 19.2
 
 (2) If a certificate is issued for a period of less than 5 years, the chief executive may extend the validity of the certificate beyond the expiry date to the maximum 5-year period.
 
-(3) Subclause [(2)](#DLM262912) applies only if the verifications that are required when a certificate is issued for a period of 5 years are carried out.
+(3) Subclause (2) applies only if the verifications that are required when a certificate is issued for a period of 5 years are carried out.
 
 Code, Part A ss 19.3.1, 19.3.3
 
@@ -1346,7 +1367,7 @@ Code, Part A ss 19.3.1, 19.3.3
 
 (4) If a renewal verification has been completed and a new certificate cannot be issued or placed on board the ship before the expiry date of the existing certificate, the chief executive may endorse the existing certificate.
 
-(5) If the chief executive endorses an existing certificate under subclause [(4)](#DLM262913), the existing certificate is valid for a further period, which must not exceed 5 months from the expiry date of that certificate.
+(5) If the chief executive endorses an existing certificate under subclause (4), the existing certificate is valid for a further period, which must not exceed 5 months from the expiry date of that certificate.
 
 Code, Part A ss 19.3.2, 19.3.4
 
@@ -1354,7 +1375,7 @@ Code, Part A ss 19.3.2, 19.3.4
 
 #### 88 Validity of certificate for intermediate verification
 
-If an intermediate verification is completed before the period specified in regulation [81(1)](#DLM262905),—
+If an intermediate verification is completed before the period specified in [regulation 81(1)](#DLM262905),—
 
 - (a) the expiry date shown on the certificate must be amended by endorsement to a date that must not be more than 3 years after the date on which the intermediate verification was completed; but
 - (b) the expiry date may remain unchanged if 1 or more additional verifications are carried out so that the maximum 5-year interval between the verifications is not exceeded.
@@ -1369,7 +1390,7 @@ Code, Part A s 19.3.7
 
 (2) The chief executive may grant an extension, which must not exceed 3 months.
 
-(3) The chief executive may grant an extension under subclause [(2)](#DLM262915) only—
+(3) The chief executive may grant an extension under subclause (2) only—
 
 - (a) for the purpose of allowing the ship to complete its voyage to the port in which it is to be verified; and
 - (b) if the chief executive considers that it is proper and reasonable to do so.
@@ -1386,9 +1407,9 @@ Code, Part A s 19.3.5
 
 (1) A certificate issued to a ship engaged on short voyages that has not already been extended under these regulations may be extended by the chief executive for a period not exceeding 1 month from the date of expiry of the certificate.
 
-(2) a new certificate issued to a ship that has been granted and extension under this regulation is valid for a period not exceeding 5 years from the date of expiry of the existing certificate (excluding the extended period).
+(2) Anew certificate issued to a ship that has been granted an extension under this regulation is valid for a period not exceeding 5 years from the date of expiry of the existing certificate (excluding the extended period).
 
-Code, A s 19.3.6
+Code, Part A s 19.3.6
 
 <a id="DLM262917"></a>
 
@@ -1409,7 +1430,7 @@ Code, Part A s 19.3.8
 
 #### 92 Issue of interim certificate
 
-The chief executive may issue an interim International Ship Security Certificate (**interim certificate**) in the following cases
+The chief executive may issue an interim International Ship Security Certificate (**interim certificate**) in the following cases:
 
 - (a) in the case of a ship without a certificate, on delivery or before its entry or re-entry into service:
 - (b) in the case of a transfer of a New Zealand ship to a State that is a party to the Convention:
@@ -1427,7 +1448,7 @@ The chief executive must, before issuing an interim certificate, verify that—
 - (a) the ship security assessment has been completed in accordance with the Act and these regulations; and
 - (b) a copy of the ship security plan is on board the ship, has been submitted for review and approval, and is being implemented on the ship; and
 - (c) the ship has a ship security alert system that complies with the Act and these regulations; and
-- (d) the company security officer has made arrangements for carrying out an initial verification, and is satisfied that the ship will successfully complete the verification required under regulation [81(1)(a)](#DLM262905) within 6 months; and
+- (d) the company security officer has made arrangements for carrying out an initial verification, and is satisfied that the ship will successfully complete the verification required under [regulation 81(1)(a)](#DLM262905) within 6 months; and
 - (e) the master, the ship's security officer, and the ship's other personnel who have security duties,—
   - (i) are familiar with their duties and responsibilities, and with the relevant provisions of the ship security plan; and
   - (ii) have been provided that information in languages understood by them; and
@@ -1439,7 +1460,7 @@ Code, Part A s 19.4.2
 
 #### 94 Duration and validity of interim certificate
 
-(1) An interim certificate is valid for 6 months or until the certificate under regulation [85](#DLM262910) is issued (whichever first occurs).
+(1) An interim certificate is valid for 6 months or until the certificate under [regulation 85](#DLM262910) is issued (whichever first occurs).
 
 (2) An interim certificate may not be extended.
 
@@ -1457,7 +1478,7 @@ Code, Part A s 19.4.5
 
 #### 96 Requirements before accepting validity of interim certificate
 
-The chief executive must, before issuing an interim certificate, ensure that all the requirements of regulation [93(b)](#DLM262922), [(d)](#DLM262922), and [(e)](#DLM262922) have been met.
+The chief executive must, before issuing an interim certificate, ensure that all the requirements of [regulation 93(b), (d), and (e)](#DLM262922) have been met.
 
 Code, Part A s 19.4.6
 
@@ -1465,7 +1486,7 @@ Code, Part A s 19.4.6
 
 ## Schedule 1 Matters to be included in ship security plan
 
-rr 36, 37
+[rr 36](#DLM262243), [37](#DLM262244)
 
 The following matters must be included in a ship security plan:
 
@@ -1481,7 +1502,7 @@ The following matters must be included in a ship security plan:
   - (i) a firearm, or any other dangerous or offensive weapon or instrument of any kind; or
   - (ii) any ammunition; or
   - (iii) an explosive, incendiary, biological, or chemical substance or device, or any other injurious substance or device of any kind, that could be used to endanger the safety of the ship, persons on board the ship, the port security area, or persons in the port security area; and
-- (h) the identification of all restricted areas; and—
+- (h) the identification of all restricted areas; and
 - (i) the measures to prevent unauthorised access to—
   - (i) the restricted areas; and
   - (ii) the ship; and
@@ -1499,7 +1520,7 @@ The following matters must be included in a ship security plan:
 - (u) the frequency of the periodic review of the ship security plan; and
 - (v) security measures for all security levels to—
   - (i) address each vulnerability identified in the ship security assessment; and
-  - (ii) secure any item listed in subclause [(g)](#DLM262926), where that item is authorised to be on the ship; and
+  - (ii) secure any item listed in subclause (g), where that item is authorised to be on the ship; and
   - (iii) control access to the ship including:
     - (A) access ladders; and
     - (B) access gangways; and
@@ -1509,13 +1530,15 @@ The following matters must be included in a ship security plan:
     - (F) cranes and hoisting gear; and
 - (w) the organisational structure of security for the ship.
 
-Compare: Code, Part A ss 6.1, 9.4.1-9.4.18, Part B ss 9.1, 9.2.1, 9.9
+  |  |
+  | --- |
+  | Compare: Code, Part A ss 6.1, 9.4.1–9.4.18, Part B ss 9.1, 9.2.1, 9.9 |
 
 <a id="DLM262927"></a>
 
 ## Schedule 2 Matters to be included in port facility security plan
 
-r [67](#DLM262286)
+[r 67](#DLM262286)
 
 The following matters must be included in a port facility security plan:
 
@@ -1527,46 +1550,83 @@ The following matters must be included in a port facility security plan:
   - (i) a firearm, or any other dangerous or offensive weapon or instrument of any kind; or
   - (ii) any ammunition; or
   - (iii) an explosive, incendiary, biological, or chemical substance or device, or any other injurious substance or device of any kind, that could be used to endanger the safety of the ship, persons on board the ship, the port security area, or persons in the port security area; and
-- (f) the measures designed to prevent unauthorised access to the port facility, to ships moored at the port facility, to restricted areas of the port facility, and to areas of the port facility designated as a port security area under section [45](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241841) of the Act; and
+- (f) the measures designed to prevent unauthorised access to the port facility, to ships moored at the port facility, to restricted areas of the port facility, and to areas of the port facility designated as a port security area under [section 45](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241841) of the Act; and
 - (g) the procedures for responding to security threats or breaches of security, including a description of how critical operations of the port facility or ship-port interface will be maintained; and
-- (h) the evacuation procedures in case of security threats or breaches of security; and—
+- (h) the evacuation procedures in case of security threats or breaches of security; and
 - (i) the procedures for reporting security incidents; and
-- (j) the procedures for assessing the implications of security threats or breaches of security under subclauses [(g)](#DLM262926) and [(h)](#DLM262926) and of security incidents reported under subclause [(i)](#DLM262926) for the continued appropriateness of the relevant parts of the ship security plan; and
+- (j) the procedures for assessing the implications of security threats or breaches of security under subclauses (g) and (h) and of security incidents reported under subclause (i) for the continued appropriateness of the relevant parts of the ship security plan; and
 - (k) the procedures for responding if the ship security alert system of a ship at the port facility is activated; and
-
-(1) the measures designed to ensure effective security of cargo and the cargo handling equipment at the port facility; and
-
+- (1) the measures designed to ensure effective security of cargo and the cargo handling equipment at the port facility; and
 - (m) the procedures for facilitating—
   - (i) shore leave for ship personnel or personnel changes; and
   - (ii) access of visitors to the ship, including representatives of seafarers' welfare and labour organisations; and
-- (n) the procedures and measures by which an exclusion zone declared under section [59](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241855) of the Act is maintained; and
+- (n) the procedures and measures by which an exclusion zone declared under [section 59](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241855) of the Act is maintained; and
 - (o) the procedures for training, drills, and exercises associated with the port facility security plan; and
-- (p) the frequency of the training, drills, and exercises referred to in subclause [(o)](#DLM262927); and
+- (p) the frequency of the training, drills, and exercises referred to in subclause (o); and
 - (q) the procedures for auditing the port facility security plan, and the frequency of the audit; and
 - (r) the procedures for evaluating the initial implementation of the port facility security plan to ensure the port facility security plan is adequate; and
 - (s) the procedures for the periodic review of the port facility security plan and for updating it; and
 - (t) the frequency of the periodic review of the port facility security plan; and
 - (u) the measures for ensuring the security of the information contained in the port facility security plan; and
 - (v) security measures for all security levels to—
-  - (i) secure any item listed in subclause [(e)](#DLM262927), where that item is authorised to be in the port facility; and
-  - (ii) ensure that unaccompanied baggage does not contain any item listed in subclause [(e)](#DLM262927); and
-  - (iii) control access to the port facility by requiring identification as set out in regulation [79](#DLM262901); and
+  - (i) secure any item listed in subclause (e), where that item is authorised to be in the port facility; and
+  - (ii) ensure that unaccompanied baggage does not contain any item listed in subclause (e); and
+  - (iii) control access to the port facility by requiring identification as set out in [regulation 79](#DLM262901); and
   - (iv) ensure that only people who are authorised to enter the port facility may enter it.
 
-Compare: Code, Part A ss 16.3.1-15
+  |  |
+  | --- |
+  | Compare: Code, Part A ss 16.3.1–15 |
 
-Diane Morcom,
-
-Clerk of the Executive Council.
-
-<a id="DLM262929"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations set out the operational arrangements with respect to the maritime security matters specified in the [Maritime Security Act 2004](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241098). The principal objective of the regulations is to implement the International Ship and Port Facility Security Code and the related amendments to the International Convention for the Safety of Life at Sea 1974. Regulations [5 to 22](#DLM262205), [31](#DLM262237) and [32](#DLM262238), [43](#DLM262252) and [44](#DLM262253), and [58 to 62](#DLM262273) come into force on 1 July 2004. The rest of these regulations come into force on the day after the date of their notification in the *Gazette*.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 June 2004.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Maritime Security Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
