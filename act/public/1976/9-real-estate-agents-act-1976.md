@@ -9,9 +9,15 @@ assent: "1976-08-27"
 
 # Real Estate Agents Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/9/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/9/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 27 August 1976
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -141,7 +147,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (2) Notwithstanding subsection [(1)](#DLM438106) of this section, no person shall be deemed to be a real estate agent for the purposes of this Act by reason only of the fact that—
 
-- (a) Being a solicitor, he or she acts, in the course of his or her business as a solicitor, as agent in respect of the sale or purchase or other disposal or acquisition of land or of businesses (either with or without any interest in land) or in respect of the leasing or letting of land, unless he or she is remunerated for so acting by commission in addition to, or instead of, his or her professional charges:
+- (a) *\[Repealed\]*
 - (b) He or she sells or offers to sell any land by auction:
 - (c) He or she carries on business or enters into a transaction or series of transactions pursuant to a permit granted to him or her by the Board under section [34](#DLM438261) of this Act.
 - (d) Being the Landcorp Farming Limited or an employee thereof, he, she or it sells or otherwise deals with any lands of the Crown or any land of a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376):
@@ -169,14 +175,29 @@ shall be deemed to be the carrying on of business as a real estate agent.
 - (a) Be deemed not to be a real estate agent or salesman; and
 - (b) Be deemed not to be carrying on the business of a real estate agent.
 
-(7) *\[Not-in-force\]*
+(7) Despite anything to the contrary in this Act, any person who is—
 
-(8) *\[Not-in-force\]*
+- (a) a lawyer within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) or a person acting under the supervision of such a lawyer; or
+- (b) a conveyancing practitioner within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) or a person acting under the supervision of such a conveyancing practitioner,—
+
+may undertake the work of a real estate agent but, in respect of the sale or other disposal of any land or business, is not entitled to be remunerated for that work by commission in addition to, or instead of, the professional charges of that lawyer or conveyancing practitioner.
+
+(8) When any person to whom subsection (7) applies is undertaking the work of a real estate agent, that person—
+
+- (a) is deemed not to be doing so as a real estate agent; and
+- (b) is not subject to any of the provisions of this Act; but
+- (c) is deemed to be acting in his or her capacity—
+  - (i) as a lawyer within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
+  - (ii) as a person acting under the supervision of a lawyer within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
+  - (iii) as a conveyancing practitioner within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
+  - (iv) as a person acting under the supervision of a conveyancing practitioner within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); and
+- (d) is subject accordingly to the provisions of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
 
 1963 No 135 s 3 ; 1968 No 25 s 3
 
 <details><summary>Amendment history</summary>
 
+- Section 3(2)(a): repealed, on 1 August 2008, by [section 340(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367834) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsection (2)(d) was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
 - Subsection (2)(d) was amended, as from 12 April 2001, by clause [4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23) by substituting the words “Landcorp Farming Limited” for the words “Land Corporation Limited”.
 - Subsection (2)(e) was inserted, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117). *See* section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) [Finance Act (No 2) 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) (1988 No 128) as to the repeal of this paragraph by Order in Council.
@@ -187,6 +208,8 @@ shall be deemed to be the carrying on of business as a real estate agent.
 - “insertion of “or she” after “He” and “he””: section 3(2).
 - “insertion of “or her” after “his””: section 3(2)(a).
 - “insertion of “or her” after “him””: section 3(2)(c).
+- Section 3(7): added, on 1 August 2008, by [section 340(2)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367834) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(8): added, on 1 August 2008, by [section 340(2)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367834) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -1693,18 +1716,13 @@ Every person is liable on conviction on indictment to imprisonment for a term no
 
 #### 61 Real estate agent not to act as land broker in connection with same transaction
 
-(1) A real estate agent who is also a licensed land broker under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall not, without the request in writing of the purchaser, act as a land broker for the purchaser in connection with or in the completion of any transaction in which he or she is employed as a real estate agent.
-
-(2) Every real estate agent who acts in contravention of this section commits an offence.
-
-1963 No 135 s 80
-
 <details><summary>Amendment history</summary>
 
-- See section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/12-real-estate-agents-amendment-act-1992.md) to [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/12-real-estate-agents-amendment-act-1992.md) Real Estate Agents Amendment Act 1992 (1992 No 12) for the following amendments, as from 23 March 1992:—
-- “insertion of “or she” after “He” and “he””: section 62(a).
+- Section 61: repealed, on 1 August 2008, by [section 341](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367835) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM438504"></a>
 
@@ -3031,3 +3049,17 @@ Sections [76(1)](#DLM438557), [78](#DLM438564), [79(1)](#DLM438566), [123](#DLM4
 - This Schedule was amended, as from 10 December 1982, by section 18(6) Real Estate Agents Amendment Act 1982 (1982 No 129) by omitting the items relating to ss 76(1) and 78 of the Real Estate Agents Act 1976.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Real Estate Agents Act 1976. It incorporates all the amendments to the Real Estate Agents Act 1976 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [sections 340](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367834) and [341](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367835)
