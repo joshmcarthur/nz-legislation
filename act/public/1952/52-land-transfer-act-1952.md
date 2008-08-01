@@ -9,9 +9,9 @@ assent: "1952-10-23"
 
 # Land Transfer Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 23 October 1952
 
@@ -132,7 +132,10 @@ In this Act, and in all instruments purporting to be made and executed under thi
 
 </details>
 
-**practitioner**
+**practitioner** means—
+
+- (a) a practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006; or
+- (b) a landbroker licensed by the Registrar under [section 229](#DLM272417) of this Act
 
 **Proprietor** means any person seised or possessed of any estate or interest in land, at law or in equity, in possession or expectancy
 
@@ -188,6 +191,12 @@ In this Act, and in all instruments purporting to be made and executed under thi
 </details>
 
 1915 No 35 s 2; 1925 No 20 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **practitioner**: inserted, on 1 August 2008, by [section 342](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367837) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM270012"></a>
 
@@ -3579,7 +3588,7 @@ Every paper instrument executed and registered under this Act is presumed to hav
 
 #### 164 Correctness of instrument to be certified
 
-(1) No Registrar shall receive any application for bringing land under this Act, or any instrument purporting to deal with or affect any estate or interest under the provisions hereof, unless there is endorsed thereon a certificate that the same is correct for the purposes of the Act, signed by the applicant or party claiming under or in respect of the instrument, or by a licensed landbroker or a solicitor of the High Court employed by that applicant or party:
+(1) No Registrar shall receive any application for bringing land under this Act, or any instrument purporting to deal with or affect any estate or interest under the provisions hereof, unless there is endorsed thereon a certificate that the same is correct for the purposes of the Act, signed by the applicant or party claiming under or in respect of the instrument, or by a practitioner employed by that applicant or party:
 
 Provided that where any instrument has not been certified as correct under the foregoing provisions of this subsection any other person who is a party to the instrument or claims any interest thereunder or in respect thereof or his legal personal representative may apply to the High Court for authority to certify that the instrument is correct for the purposes of this Act, and the Court may order accordingly if it is satisfied that it is just and expedient that the authority be granted; and, upon production of a sealed copy of the order, the Registrar may register the instrument if it is certified as correct for the purposes of this Act by the person so authorised.
 
@@ -3591,6 +3600,7 @@ Provided that where any instrument has not been certified as correct under the f
 
 <details><summary>Amendment history</summary>
 
+- Section 164(1): amended, on 1 August 2008, by [section 343](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367840) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - The words “High Court” in subsection (1) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 - The words “District Court Judge” in subsection (3) were substituted, as from 1 April 1980, for the word “Magistrate” pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
@@ -3626,7 +3636,7 @@ Provided that where any instrument has not been certified as correct under the f
 
 #### 164B Who may give certification
 
-(1) A certification under section [164A](#DLM271617) may be given only by a conveyancer.
+(1) A certification under section [164A](#DLM271617) may be given only by a practitioner.
 
 (2) The Registrar may revoke a person's right to give a certification under section [164A](#DLM271617) at any time if he or she believes on reasonable grounds that the person—
 
@@ -3644,6 +3654,7 @@ Provided that where any instrument has not been certified as correct under the f
 <details><summary>Amendment history</summary>
 
 - Sections 164A to 164E were inserted, as from 1 June 2002, by section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 164B(1): amended, on 1 August 2008, by [section 344](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367841) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -3995,9 +4006,9 @@ If in any such action judgment is given in favour of the Crown, or the plaintiff
 
 the amount of that compensation, together with all costs incurred in testing or defending any claim or action in relation thereto, shall be deemed a debt due to the Crown from the person legally responsible for that fraud, fraudulent omission, misdescription, or misrepresentation, as the case may be, and may be recovered from him, or from his personal representatives, by action at law, in the name of the Registrar-General, or, in case of bankruptcy, may be proved as a debt due from his estate.
 
-(1A) Without limiting subsection [(1)](#DLM271679) of this section, where any sum of money has been lawfully paid out of the Public Account as compensation for any loss or damage sustained in any case to which section [172A](#DLM271664) of this Act applies and that loss or damage was caused wholly or partly by the negligence of the purchaser's conveyancer, the amount of that compensation (together with all costs incurred in testing or defending any claim or action in relation to that compensation), to the extent that it may properly be attributed to that conveyancer's negligence, shall be deemed a debt due to the Crown from that conveyancer, and may be recovered from him, or from his personal representatives, by action at law, in the name of the Registrar-General, or, in case of bankruptcy, may be proved as a debt due from his estate.
+(1A) Without limiting subsection [(1)](#DLM271679) of this section, where any sum of money has been lawfully paid out of the Public Account as compensation for any loss or damage sustained in any case to which section [172A](#DLM271664) of this Act applies and that loss or damage was caused wholly or partly by the negligence of the purchaser's practitioner, the amount of that compensation (together with all costs incurred in testing or defending any claim or action in relation to that compensation), to the extent that it may properly be attributed to that practitioner's negligence, shall be deemed a debt due to the Crown from that practitioner, and may be recovered from him, or from his personal representatives, by action at law, in the name of the Registrar-General, or, in case of bankruptcy, may be proved as a debt due from his estate.
 
-(1B) No conveyancer shall be held for the purposes of subsection [(1A)](#DLM271679) of this section to have acted negligently merely because he relied on a search copy issued under and for the purposes of section [172A](#DLM271664) of this Act without also searching any journal or other record kept by the Registrar unless, in the special circumstances of the case, a prudent and competent conveyancer would have searched that journal or other record.
+(1B) No practitioner shall be held for the purposes of subsection [(1A)](#DLM271679) of this section to have acted negligently merely because he relied on a search copy issued under and for the purposes of section [172A](#DLM271664) of this Act without also searching any journal or other record kept by the Registrar unless, in the special circumstances of the case, a prudent and competent practitioner would have searched that journal or other record.
 
 (2) A certificate signed by the Minister of Finance, verifying the fact of any payment out of the Crown Bank Account, shall be prima facie proof that such payment was made as aforesaid.
 
@@ -4008,6 +4019,9 @@ the amount of that compensation, together with all costs incurred in testing or 
 <details><summary>Amendment history</summary>
 
 - Subsections (1A) and (1B) were inserted, as from 1 January 1984, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/115-land-transfer-amendment-act-no-2-1982.md) Land Transfer Amendment Act (No 2) 1982 (1982 No 115). *See* clause [2](../../../secondary-legislation/pco-drafted/1983/284-land-transfer-amendment-act-commencement-order-1983.md#DLM94182) [Land Transfer Amendment Act Commencement Order 1983](../../../secondary-legislation/pco-drafted/1983/284-land-transfer-amendment-act-commencement-order-1983.md#DLM94177) (SR 1983/284).
+- Section 175(1A): amended, on 1 August 2008, by [section 345(1)(a)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367842) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 175(1A): amended, on 1 August 2008, by [section 345(1)(b)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367842) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 175(1B): amended, on 1 August 2008, by [section 345(1)(a)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367842) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsections (1A) and (1B) were amended, as from 1 June 2002, by section [65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word “conveyancer” for the word “solicitor”, wherever it occurs.
 - Subsections (1A) was amended, as from 1 June 2002, by section [65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word “conveyancer's” for the word “solicitor's”.
 - The words “Consolidated Account” were substituted, as from 1 July 1989, by the words “Crown Bank Account” pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
@@ -5699,12 +5713,14 @@ Section [245](#DLM272483)
 
 ### 1 General
 
-This is an eprint of the Land Transfer Act 1952. It incorporates all the amendments to the Land Transfer Act 1952 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transfer Act 1952. It incorporates all the amendments to the Land Transfer Act 1952 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [sections 342-345(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367837)
