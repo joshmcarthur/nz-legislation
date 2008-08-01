@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 26 June 1975
 
@@ -1067,7 +1067,6 @@ Section [13](#DLM431123)
 - Institutions established under Part [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 - Kordia Group Limited
 - Landcorp Farming Limited
-- Land Transport New Zealand
 - Law Commission
 - Learning Media Limited
 - The Legal Services Agency
@@ -1108,6 +1107,7 @@ Section [13](#DLM431123)
 - New Zealand Teachers Council
 - New Zealand Tourism Board
 - New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise
+- New Zealand Transport Agency
 - New Zealand Venture Investment Fund Limited
 - The Office of Film and Literature Classification
 - The Pacific Islands Polynesian Education Foundation Board
@@ -1139,7 +1139,6 @@ Section [13](#DLM431123)
 - Testing Laboratory Registration Council
 - Timberlands West Coast Limited
 - The Transitional New Zealand Fish and Game Council
-- Transit New Zealand
 - The Transport Accident Investigation Commission
 - Veterans' Affairs New Zealand
 - The Vice-Chancellors Committee.
@@ -1268,6 +1267,7 @@ Section [13](#DLM431123)
 - Land Corporation Limited: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 124).
 - Land Corporation Limited: this item was replaced by the item Landcorp Farming Limited, as from 12 April 2001, by clause [4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Land Settlement Board: this item was omitted, as from 1 February 1990, by section 6 Survey Amendment Act (No 3) 1989 (1989 No 139).
+- Schedule 1 Part 2 Land Transport New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Land Transport New Zealand: this item was inserted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Land Transport Safety Authority of New Zealand: this item was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
 - Land Transport Safety Authority of New Zealand: this item was omitted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
@@ -1337,6 +1337,7 @@ Section [13](#DLM431123)
 - The New Zealand Trade Development Board: this item was inserted, as from 1 December 1988, by section 12(2) New Zealand Trade Development Board Act 1988 (1988 No 160).
 - The New Zealand Trade Development Board: this item was omitted, as from 1 July 2003, by section [84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - The New Zealand Trades Certification Board: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - New Zealand Venture Investment Fund: this item was inserted, as from 1 January 2003, by clause [4(4)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - Office of Film and Literature Classification: this item was inserted, as from 1 October 1994, by section [150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) Films, Videos, and Publications Classification Act 1993 Act (1993 No 94).
 - Parent Advocacy Council: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
@@ -1420,6 +1421,7 @@ Section [13](#DLM431123)
 - Trade Union Education Authority: this item was inserted, as from 1 August 1986, by section 73(4) Union Representatives Education Leave Act 1986 (1986 No 35). And was omitted, as from 4 December 1992, by section [12](../1992/102-union-representatives-education-leave-act-repeal-act-1992.md#DLM280654) Union Representatives Education Leave Repeal Act 1992 (1992 No 102).
 - Transfund New Zealand: this item was inserted, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Transfund New Zealand: this item was omitted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Schedule 1 Part 2 Transit New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Transit New Zealand: this item was inserted, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
 - Transitional New Zealand Fish and Game Council: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
 - Transmission Holdings Limited: this item was inserted, as from 31 December 2003, by clause [6](../../../secondary-legislation/pco-drafted/2003/323-television-new-zealand-separation-of-transmission-business-order-2003.md#DLM224216) Television New Zealand (Separation of Transmission Business) Order 2003 (SR 2003/323).
@@ -1590,13 +1592,15 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970058)
 
