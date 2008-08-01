@@ -9,9 +9,9 @@ assent: "1992-10-27"
 
 # Health and Safety in Employment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/96/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/96/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 27 October 1992
 
@@ -2018,12 +2018,13 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 - (a) any decision already made, or subsequently made, by an inspector as to whether or not to take enforcement action in respect of the matter, but not the reasons for the decision; and
 - (b) any information that the Secretary is aware of relating to whether an enforcement authority has taken prosecution action as described in section [54A(2)(b)](#DLM279675).
 
-(3) In this section and section [54A](#DLM279675), **enforcement authority** includes the New Zealand Police, the Civil Aviation Authority, Land Transport New Zealand, and Maritime New Zealand.
+(3) In this section and section [54A](#DLM279675), **enforcement authority** includes the New Zealand Police, the Civil Aviation Authority, the New Zealand Transport Agency, and Maritime New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was inserted, as from 18 October 2002, by section [25](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156499) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Sections 53 and 54 were substituted, as from 5 May 2003, by section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) Health and Safety in Employment Amendment Act 2002 (2002 No 86). *See* section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of that Act as to the general transitional provision.
+- Section 54(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (3) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport New Zealand” for the words “the Land Transport Safety Authority”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Subsection (3) was amended, as from 1 July 2005, by section [11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words “Maritime New Zealand” for the words “the Maritime Safety Authority”.
 
@@ -2876,12 +2877,14 @@ Section [62(3)](#DLM279941)
 
 ### 1 General
 
-This is an eprint of the Health and Safety in Employment Act 1992. It incorporates all the amendments to the Health and Safety in Employment Act 1992 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health and Safety in Employment Act 1992. It incorporates all the amendments to the Health and Safety in Employment Act 1992 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
