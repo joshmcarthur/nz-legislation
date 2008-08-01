@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993/Maori Land Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 May 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 21 March 1993
 
@@ -7437,7 +7437,7 @@ the Court may not exercise the power conferred on the Court by subsection [(5)](
 
 (4) The Court shall not lay out roadways over any Crown land without the consent of the Commissioner of Crown Lands.
 
-(5) The Court shall not lay out roadways connecting with any State highway without the consent of Transit New Zealand and the territorial authority for the district in which the connection would be effected.
+(5) The Court shall not lay out roadways connecting with any State highway without the consent of the New Zealand Transport Agency and the territorial authority for the district in which the connection would be effected.
 
 (6) The Court shall not lay out roadways connecting with any public road without the consent of the territorial authority for the district in which the connection would be effected.
 
@@ -7448,6 +7448,7 @@ the Court may not exercise the power conferred on the Court by subsection [(5)](
 <details><summary>Amendment history</summary>
 
 - Subsection (4) was amended, as from 1 July 2002, by section [50](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144337) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by substituting the words “Commissioner of Crown Lands” for the words “Director-General of Lands”.
+- Section 317(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (7) was substituted, as from 28 September 1993, by section 15 Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).
 
 </details>
@@ -7496,7 +7497,7 @@ the Court may not exercise the power conferred on the Court by subsection [(5)](
 
 (4) No roadway shall be declared a road or street pursuant to this section without the consent in writing of—
 
-- (a) Transit New Zealand and the territorial authority for the district in which the land is situated, in the case of a State highway or a proposed State highway; or
+- (a) the New Zealand Transport Agency and the territorial authority for the district in which the land is situated, in the case of a State highway or a proposed State highway; or
 - (b) The territorial authority for the district in which the road or proposed road is situated.
 
 (5) On the date of the publication in the *Gazette* of a Proclamation issued under subsection [(1)](#DLM292817) of this section, or on such later date as may be specified in that Proclamation as the date when it shall have effect, all land to which the Proclamation relates shall vest as a road in the territorial authority within whose district the land is situated, but otherwise free from all reservations, restrictions, trusts, rights, titles, estates, or interests of any kind.
@@ -7504,6 +7505,12 @@ the Court may not exercise the power conferred on the Court by subsection [(5)](
 (6) The provisions of section [57](../1981/35-public-works-act-1981.md#DLM46327) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) shall, as far as they are applicable and with any necessary modifications, apply to any Proclamation issued under this section.
 
 1953 No 94 s 421; 1953 No 118 ss 2(1), 43(3); 1954 No 76 s 413(6); 1972 No 132 s 8(1); [1972 No 135](../1972/135-maori-purposes-act-1972.md#DLM408872) s [10(2)](../1972/135-maori-purposes-act-1972.md#DLM409101); [1978 No 43](../1978/43-local-government-amendment-act-1978.md#DLM21245) s [3(4)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
+
+<details><summary>Amendment history</summary>
+
+- Section 320(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM292818"></a>
 
@@ -8442,13 +8449,15 @@ Section [362(2)](#DLM293026)
 
 ### 1 General
 
-This is an eprint of Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to Te Ture Whenua Maori Act 1993/Maori Land Act 1993 as at 23 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to Te Ture Whenua Maori Act 1993/Maori Land Act 1993 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Te Ture Whenua Maori Amendment Act 2008](../2008/35-te-ture-whenua-maori-amendment-act-2008.md#DLM1297552) (2008 No 35)
 
