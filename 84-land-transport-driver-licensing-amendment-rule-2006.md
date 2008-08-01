@@ -2,6 +2,7 @@
 title: "Land Transport (Driver Licensing) Amendment Rule 2006"
 work: "secondary-legislation/pco-drafted/2006/84"
 number: "SR 2006/84"
+made: "2006-03-22"
 gazetted: "2006-03-30"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2006-03-30"
 
 # Land Transport (Driver Licensing) Amendment Rule 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/84-land-transport-driver-licensing-amendment-rule-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/84-land-transport-driver-licensing-amendment-rule-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/84-land-transport-driver-licensing-amendment-rule-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/84/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/84-land-transport-driver-licensing-amendment-rule-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/84-land-transport-driver-licensing-amendment-rule-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/84-land-transport-driver-licensing-amendment-rule-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/84/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This rule is administered in the Ministry of Transport.
 
@@ -714,7 +721,7 @@ The principal rule is amended by adding the new Schedule 8 set out in Schedule [
 cl [4](#DLM375689)
 
 - (1) This rule amends the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) (SR 1999/100). That rule sets out the classification of driver licences and endorsements. It also sets out the requirements for obtaining, renewing, and replacing driver licences and endorsements, and for suspending, revoking, and surrendering driver licences and endorsements. It also includes requirements relating to the provision of services for driver licensing. It has previously been amended by the [Land Transport (Driver Licensing) Amendment Rule 1999](../1999/302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293664) (SR 1999/302).
-- (2) The principal objective of this amendment of the rule is to address problems arising in relation to the administration of the rule and to respond to the needs of the public made known to Land Transport New Zealand (formerly LTSA).
+- (2) The principal objective of this amendment of the rule is to address problems arising in relation to the administration of the rule and to respond to the needs of the public made known to the New Zealand Transport Agency (formerly Land Transport New Zealand).
 - (3) The proposed amendments are intended to make the driver licensing system more sensitive to the needs of people, to improve efficiency, and to reduce compliance costs where possible. The proposed changes include specific proposals for novice drivers, commercial drivers, older drivers, and holders of overseas driver licences and permits.
 - (4) In summary, this amendment of the rule—
   - • reduces the time that a lower class of full licence must be held before a learner licence of a higher class may be obtained for drivers aged 25 years and over; and
@@ -734,6 +741,12 @@ cl [4](#DLM375689)
   - • aligns the restricted licence test for Classes 1 and 6 (Part [E](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM282283) of Schedule 6) with the full licence test (Parts [A](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM282255) and [B](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM282264) of Schedule 6), and the older driver test (Part [F](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM282294) of Schedule [6](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM282254)); and
   - • sets out the requirements for the practical test for testing officers in relation to conducting the new restricted licence test (Schedule [7](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM282603)); and
   - • adds new Schedule 8 that lists the countries from which a holder of a valid overseas driver licence or permit is not required to sit a practical driving test.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM376148"></a>
 
@@ -950,3 +963,17 @@ The objective of the rule is set out in Schedule [1](#DLM376147).
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 March 2006.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport (Driver Licensing) Amendment Rule 2006. It incorporates all the amendments to the Land Transport (Driver Licensing) Amendment Rule 2006 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
