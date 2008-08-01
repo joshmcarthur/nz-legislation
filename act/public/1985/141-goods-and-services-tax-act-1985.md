@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 3 December 1985
 
@@ -952,11 +952,11 @@ Provided that a supply of services shall, in respect of any such contract, be de
 
 (6) For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
-(6A) For the purposes of this Act, any registration fee paid pursuant to section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (and prescribed in Part [1](../1989/44-public-finance-act-1989.md#DLM161253) of Schedule 2 to that Act), and any annual licence fee paid pursuant to section [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of that Act (and prescribed in Part [2](../1989/44-public-finance-act-1989.md#DLM161663) of Schedule 2 to that Act), shall be deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by Land Transport New Zealand.
+(6A) For the purposes of this Act, any registration fee paid pursuant to section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (and prescribed in Part [1](../1989/44-public-finance-act-1989.md#DLM161253) of Schedule 2 to that Act), and any annual licence fee paid pursuant to section [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of that Act (and prescribed in Part [2](../1989/44-public-finance-act-1989.md#DLM161663) of Schedule 2 to that Act), shall be deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 (6AB) For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
 
-(6B) For the purposes of this Act, any amount of road user charge paid on or after the 26th day of April 1993 pursuant to section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by Land Transport New Zealand.
+(6B) For the purposes of this Act, any amount of road user charge paid on or after the 26th day of April 1993 pursuant to section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 (6C) For the purposes of this Act, the amount of any deposit specified in, and paid under, section [127A](../1993/87-electoral-act-1993.md#DLM309440) or section [144](../1993/87-electoral-act-1993.md#DLM309498) or section [146F](../1993/87-electoral-act-1993.md#DLM309617) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section [127A(3)](../1993/87-electoral-act-1993.md#DLM309440) or section [144(3)](../1993/87-electoral-act-1993.md#DLM309498) or section [146F(3)](../1993/87-electoral-act-1993.md#DLM309617) of that Act.
 
@@ -1101,6 +1101,7 @@ will, for the avoidance of doubt but subject to subsections [(17)](#DLM81877), [
 - Subsection (6) the words “in respect of an appropriation of public money” were omitted, as from 1 July 1989, by section 4(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Subsection (6) was substituted, as from 10 April 1995, by section 3(1) Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Subsection (6A) was inserted, as from 3 December 1985, by section 5(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 5(6A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (6A) was amended, as from 1 April 1987, by section 16(4) State Services Conditions of Employment Amendment Act 1987 (1987 No 17) by omitting the words “by the post office”
 - Subsection (6A) was amended, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by inserting the words “carried on by the person who collects the fees so paid”
 - Subsection (6A) was amended, as from 1 October 1989, by section 2(1) Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131 by substituting the words “carried on by the Ministry of Transport” for the words “carried on by the person who collects the fees so paid”
@@ -1110,6 +1111,7 @@ will, for the avoidance of doubt but subject to subsections [(17)](#DLM81877), [
 - Subsection (6B) was inserted, as from 3 December 1985, by section 5(1) Goods and Service Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6B) was substituted, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
 - Subsection (6B) was substituted, as from 26 April 1993, by section 3(1) Goods and Services Tax Amendment Act 1993 (1993 No 10), with respect to road user charges paid on or after that date.
+- Section 5(6B): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (6B) was amended, as from 10 April 1995, by section 3(2)(b) Goods and Services Tax Amendment Act 1995 (1995 No 22) by substituting the words “Land Transport Safety Authority” for the words “Ministry of Transport”.
 - Subsection (6B) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport New Zealand” for the words “the Land Transport Safety Authority”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Subsection (6C) was inserted, as from 28 July 1988, by section 3 Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
@@ -5936,13 +5938,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 ### 1 General
 
-This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): [section 30](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185187)
 
