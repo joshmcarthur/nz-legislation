@@ -9,9 +9,15 @@ assent: "2003-10-30"
 
 # Criminal Investigations (Bodily Samples) Amendment Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/113/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/113/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 30 October 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -106,11 +112,7 @@ The Title of the principal Act is amended by omitting the word “blood” in bo
 
 .
 
-(7) Section [2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the principal Act is amended by inserting, after the definition of **juvenile compulsion order**, the following definition:
-
-> **lawyer** means a barrister or solicitor as those terms are defined in section 2 of the Law Practitioners Act 1982
-
-.
+(7) *\[Repealed\]*
 
 (8) Section [2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the principal Act is amended by omitting from paragraph (c) of the definition of **parent** the word “blood”, and substituting the word “bodily”.
 
@@ -152,6 +154,12 @@ The Title of the principal Act is amended by omitting the word “blood” in bo
 >   - (ii) any person specified in paragraph (a)(ii) to (iv) who has undergone training in taking and dealing with buccal samples in accordance with the training criteria determined by the approved agency
 
 .
+
+<details><summary>Amendment history</summary>
+
+- Section 5(7): repealed, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM221481"></a>
 
@@ -1851,12 +1859,16 @@ s [52](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369567)
 > | Recruiting members of terrorist groups | section 12 |
 > | Participating in terrorist groups | section 13 |
 
-**Legislative history**
+**Notes**
 
-20 May 2002 Introduction (Bill 221-1)
+### 1 General
 
-18 September 2002 First reading and referral to Law and Order Committee
+This is an eprint of the Criminal Investigations (Bodily Samples) Amendment Act 2003. It incorporates all the amendments to the Criminal Investigations (Bodily Samples) Amendment Act 2003 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-23 June 2003 Reported from Law and Order Committee
+### 2 About this eprint
 
-21 October 2003 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
