@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 24 December 2002
 
@@ -5777,7 +5777,13 @@ All applications, actions, appeals, proceedings, and other matters under any Act
 
 #### 310 Saving in respect of bylaws of Transit New Zealand
 
-The repeal of section [684(1)(38) to (40)](../1974/66-local-government-act-1974.md#DLM423807) and of section [684(2)](../1974/66-local-government-act-1974.md#DLM423807) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) by this Act does not affect any bylaws made by Transit New Zealand under section [61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) or the power of Transit New Zealand to make further bylaws under section [61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of that Act.
+The repeal of section [684(1)(38) to (40)](../1974/66-local-government-act-1974.md#DLM423807) and of section [684(2)](../1974/66-local-government-act-1974.md#DLM423807) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) by this Act does not affect any bylaws made by Transit New Zealand under section [61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) or the power of the New Zealand Transport Agency to make further bylaws under section [61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of Government Roading Powers Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 310: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM174244"></a>
 
@@ -16746,13 +16752,15 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
