@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 20 August 1997
 
@@ -114,7 +114,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust)
   - (ii) If more than 1 person has the function described in subparagraph (i) in relation to a particular occupation, includes each such person; and
 - (b) In relation to barristers and solicitors, means,—
   - (i) In relation to admission as a barrister and solicitor, a Registrar or Deputy Registrar of the High Court; and
-  - (ii) In relation to the issue of a practising certificate, a District Law Society:
+  - (ii) in relation to the issue of a practising certificate, the New Zealand Law Society
 
 **The Minister** means the Minister of Commerce
 
@@ -182,6 +182,12 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust)
 (3) The Governor-General may, from time to time, by Order in Council, declare an entity to be an organism for the purposes of paragraph (e) of the definition of **law relating to quarantine** in subsection (1).
 
 Trans-Tasman Mutual Recognition Bill 1996, cls 4(1), 6(1) and (2) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **local registration authority** paragraph (b)(ii): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM411275"></a>
 
@@ -1501,63 +1507,23 @@ Trans-Tasman Mutual Recognition Bill 1996, cl 47 (Aust)
 
 ## Part 6 Amendments to Law Practitioners Act 1982
 
+<details><summary>Amendment history</summary>
+
+- Part 6: repealed, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
+
 <a id="DLM411380"></a>
 
 #### 88 Amendments to Law Practitioners Act 1982
 
-(1) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is amended by repealing section [44](#DLM411329), and substituting the following section:
+<details><summary>Amendment history</summary>
 
-> #### 44 Qualifications
->
-> (1) A person is qualified for admission as a barrister and solicitor if he or she is in at least 1 of the categories in this section.
->
-> (2) The first category is persons who—
->
-> - (a) Are at least 20 years old; and
-> - (b) Have passed, or been credited with passing, the examination in general knowledge and law prescribed by the Council of Legal Education; and
-> - (c) Have all the other qualifications for admission (if any) prescribed by the Council of Legal Education.
->
-> (3) The second category is persons who—
->
-> - (a) Are at least 20 years old; and
-> - (b) Have been admitted as a barrister, solicitor, advocate, or attorney by a superior court in any other country; and
-> - (c) Comply with the conditions, hold the qualifications, and pass the examinations required by the Council of the New Zealand Law Society in consultation with the Council of Legal Education.
->
-> (4) The third category is persons who have been issued with a certificate by a Registrar stating that the candidate has given notice under section 19 of the Trans-Tasman Mutual Recognition Act 1997 to the Registrar acting as a local registration authority under that Act.
+- Section 88: repealed, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
-(2) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is amended by repealing section [46](#DLM411332), and substituting the following section:
+</details>
 
-> #### 46 Admission
->
-> (1) A candidate seeking admission on the ground that he or she is qualified under section 44(2) or section 44(3) must apply to the Court in accordance with this Act and with any rules made under this Act.
->
-> (2) The Court or a Judge must make an order admitting the candidate as a barrister and solicitor of the Court if—
->
-> - (a) The Court or Judge is satisfied that the candidate—
->   - (i) Is qualified for admission under section 44(2) or section 44(3); and
->   - (ii) Is of good character and a fit and proper person to be admitted; and
-> - (b) The candidate has taken the following oath:
->
->   I, AB, swear that I will truly and honestly conduct myself in the practice of a barrister and solicitor according to the best of my knowledge and ability.
->
-> (3) A candidate seeking admission on the ground that he or she is qualified under section 44(4) must apply to the Court.
->
-> (4) The Court or a Judge must make an order admitting the candidate as a barrister and solicitor of the Court if the Court or Judge is satisfied that the candidate is qualified for admission under section 44(4).
-
-(3) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is amended by inserting, after section [51](#DLM411337), the following section:
-
-> #### 51A Removal from roll if deemed registration ceases in some circumstances
->
-> (1) The Registrar must remove from the roll the name of a practitioner who—
->
-> - (a) Was admitted under section 46(4); and
-> - (b) Had deemed registration under the Trans-Tasman Mutual Recognition Act 1997 at the time he or she was admitted,—
->
-> if the Registrar receives written notice from a Registrar acting as a local registration authority that the deemed registration has ceased for a reason set out in section 28(1)(a) or section 28(1)(c) to (e) of that Act.
->
-> (2) The Registrar must cause to be published in the *Gazette* a notice to the effect that the name has been removed from the roll under this section.
->
-> (3) The expenses incurred in publishing the notice must be paid by the practitioner.
+*\[Repealed\]*
 
 <a id="DLM411384"></a>
 
@@ -1761,12 +1727,14 @@ Section [84](#DLM411375)
 
 ### 1 General
 
-This is an eprint of the Trans-Tasman Mutual Recognition Act 1997. It incorporates all the amendments to the Trans-Tasman Mutual Recognition Act 1997 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trans-Tasman Mutual Recognition Act 1997. It incorporates all the amendments to the Trans-Tasman Mutual Recognition Act 1997 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [sections 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)and [349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
