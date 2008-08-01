@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Road User Charges Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 23 December 1977
 
@@ -889,14 +889,13 @@ A District Court Judge may, instead of holding an inquiry and making an assessme
 
 <a id="DLM19606"></a>
 
-#### 22 Road user charges to be paid into Land Transport Fund
+#### 22 Road user charges to be paid into national land transport fund
 
-(1) All road user charges, additional charges under section [21A](#DLM19198) of this Act, assessments under section [18C](#DLM19177) or section [18D](#DLM19180) of this Act, and other amounts received under this Act must, subject to section [9(3)](../2003/118-land-transport-management-act-2003.md#DLM227132) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), be paid into the Crown Bank Account and are land transport revenue within the meaning of section [6](../2003/118-land-transport-management-act-2003.md#DLM227124) of that Act.
-
-(2) All refunds of road user charges or additional charges payable under this Act shall be paid out of the Crown Bank Account and debited to that account without further appropriation than this section.
+All road user charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)), any additional charges under [section 21A](#DLM19198), and any assessments under [section 18C](#DLM19177) or [18D](#DLM19180) must be paid into a Crown Bank Account and treated as land transport revenue.
 
 <details><summary>Amendment history</summary>
 
+- Section 22: substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was substituted and subsection (3) was inserted, as from 23 November 1979, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) Road User Charges Amendment Act 1979 (1979 No 65).
 - Subsection (2) was amended, as from 22 December 1980, by [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/71-road-user-charges-amendment-act-1980.md) Road User Charges Amendment Act 1980 (1980 No 71) by inserting the words “assessments under section 18(c) of this Act”.
 - Subsection (2) was amended, as from 28 October 1986, by section 10(3) Road User Charges Amendment Act 1986 (1986 No 77) by inserting the words “or section 18D”.
@@ -905,6 +904,24 @@ A District Court Judge may, instead of holding an inquiry and making an assessme
 - Subsection (1) was amended, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the expression “section 12(1)(b)” for the expression “section 8(3)”, and by substituting the words “shall be roading revenue within the meaning of section 8 of that Act” for the words “credited to the Land Transport Fund”.
 - Subsection (1) was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118).
 - Subsection (2) was amended, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the words “that account” for the words “the Land Transport Fund”.
+
+</details>
+
+<a id="DLM1479405"></a>
+
+#### 22AA Other amounts received under this Act
+
+(1) This section applies to amounts that are received under this Act and that are not referred to in [section 22](#DLM19606).
+
+(2) Amounts to which this section applies must be paid to the relevant prescribed recipient.
+
+(3) However, if there is no prescribed recipient to whom any amounts to which this section applies must be paid, those amounts must be paid into the Crown Bank Account.
+
+(4) For the purposes of this section, **prescribed recipient** means the person who is specified in regulations made under this Act or any other enactment as the person to whom any amounts to which this section applies are payable.
+
+<details><summary>Amendment history</summary>
+
+- Section 22AA: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1095,7 +1112,7 @@ may be given in evidence by that constable or traffic officer and shall be admis
 
 (2) Notwithstanding any enactment or rule of law, any statement that—
 
-- (a) Is made to an employee of Land Transport New Zealand who is authorised in writing for the purpose by the Director of that Authority; and
+- (a) Is made to an employee of New Zealand Transport Agency who is authorised in writing for the purpose by the Agency; and
 - (b) Is made by the driver of any vehicle to which this Act applies; and
 - (c) Relates to any matter that is by any enactment required to be specified in any logbook—
 
@@ -1106,6 +1123,7 @@ may be given in evidence by that authorised employee and shall be admissible in 
 - Sections 23A to 23C were inserted, as from 1 April 1993, by section 13 Road User Charges Amendment Act 1992 (1992 No 114).
 - Subsection (2) was inserted, as from 29 July 1995, by section [3](../1995/4-adoption-amendment-act-1995.md#DLM359345) Road User Charges Amendment Act 1995 (1995 No 4).
 - Subsection (2) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “that authorised employee” for the words “that authorised officer or employee”.
+- Section 23B(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(a) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “employee” and “of New Zealand” for the words “officer” and “established by section 15 of the Land Transport Act 1993” respectively.
 - Subsection (2)(a) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport” for the words “the Land Transport Safety Authority of”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 
@@ -1785,12 +1803,14 @@ In calculating the road user charges payable in respect of a time licence for a 
 
 ### 1 General
 
-This is an eprint of the Road User Charges Act 1977. It incorporates all the amendments to the Road User Charges Act 1977 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Road User Charges Act 1977. It incorporates all the amendments to the Road User Charges Act 1977 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Road User Charges (Rates) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/178-road-user-charges-rates-order-2008.md) (SR 2008/178)
