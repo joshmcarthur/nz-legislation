@@ -9,9 +9,15 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 3 September 1981
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -248,7 +254,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
 - (c) Judges of the High Court, Masters of the High Court, Judges of the Employment Court, Judges and Commissioners of the Maori Land Court, District Court Judges and Community Magistrates:
 - (d) Visiting Justices under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), and members of the Parole Board:
 - (e) Justices who have agreed to make themselves available from time to time to exercise the summary jurisdiction of District Courts:
-- (f) Barristers and solicitors holding current practising certificates under the Law Practitioners Act 1955:
+- (f) lawyers within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938):
 - (g) Members of the Police, and Traffic Officers:
 - (h) an employee of the Public Service who is employed—
   - (i) in the Ministry of Justice; or
@@ -269,6 +275,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
 - Paragraph (c) was amended, as from 30 July 2000, by omitting “Judges and members of the Arbitration Court” and substituting the words “Masters of the High Court, Judges of the Employment Court” pursuant to section [6(1)](../2000/2-juries-amendment-act-2000.md#DLM53425) Juries Amendment Act 2000 (2000 No 2). *See* section [17](../2000/2-juries-amendment-act-2000.md#DLM53443) of that Act for transitional provisions relating to jury lists and panels in existence before the commencement of that Act.
 - Paragraph (d) was amended, as from 1 October 1985, by section [150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting “Parole Board” for “Prisons Parole Board”.
 - Paragraph (d) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “Corrections Act 2004” for “Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 8(f): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Paragraph (h) was substituted, as from 30 July 2000, by section [6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) Juries Amendment Act 2000 (2000 No 2).
 - Paragraph (ha) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “section 166 of the Corrections Act 2004” for “section 36G of that Act”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Paragraph (hb) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “section 3(1) of the Corrections Act 2004” for “section 2(1) of the Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
@@ -835,3 +842,17 @@ Section [37(1)](#DLM44849)
 - 1975, No 81—The Juries Amendment Act 1975 (RS Vol 3, p 128).
 - 1976, No 48—The Juries Amendment Act 1976 (RS Vol 3, p 129).
 - 1980, No 85—The Crimes Amendment Act (No 2) 1980: section 25(3).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Juries Act 1981. It incorporates all the amendments to the Juries Act 1981 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
