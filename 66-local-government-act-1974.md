@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2008-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 8 November 1974
 
@@ -839,13 +839,7 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 
 </details>
 
-**State highway** means a State highway declared under section [60](../1989/75-transit-new-zealand-act-1989.md#DLM175415) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368)
-
-<details><summary>Amendment history</summary>
-
-- State highway: this definition was inserted, as from 20 October 1978, by section [3(2)](../1978/43-local-government-amendment-act-1978.md#DLM21254) Local Government Amendment Act 1978 (1978 No 43), and amended by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
-
-</details>
+**State highway** means a State highway declared under section [60](../1989/75-transit-new-zealand-act-1989.md#DLM175415) of the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368)
 
 **Subdivision**
 
@@ -960,6 +954,8 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 
 <details><summary>Amendment history</summary>
 
+- State highway: this definition was inserted, as from 20 October 1978, by section [3(2)](../1978/43-local-government-amendment-act-1978.md#DLM21254) Local Government Amendment Act 1978 (1978 No 43), and amended by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
+- Section 2(1) **State highway**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was inserted, as from 6 June 1989, by section [2(18)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Subsection (3) was repealed, as from 6 June 1989, by section [2(18)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Subsection (4) was amended, as from 25 November 1976, by section 3(1) Local Government Amendment Act 1976 (1976 No 55) by omitting the words “and in the case of districts of territorial authorities, notwithstanding that they may be separated by the whole or part of not more than one other district of a territorial authority”.
@@ -13297,14 +13293,7 @@ and includes—
 - (f) Except where elsewhere provided in this Part of this Act, any access way or service lane which before the commencement of this Part of this Act was under the control of any council or is laid out or constructed by or vested in any council as an access way or service lane or is declared by the Minister of Works and Development as an access way or service lane after the commencement of this Part of this Act or is declared by the Minister of Lands as an access way or service lane on or after the 1st day of April 1988:
 - (g) Every square or place intended for use of the public generally, and every bridge, culvert, drain, ford, gate, building, or other thing belonging thereto or lying upon the line or within the limits thereof;—
 
-but, except as provided in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) or in any regulations under that Act, does not include a motorway within the meaning of that Act
-
-<details><summary>Amendment history</summary>
-
-- Road: paragraph (f) of this definition was amended, as from 12 December 1979, by section [7(1)](../1979/59-local-government-amendment-act-1979.md#DLM34671) Local Government Amendment Act 1979 (1979 No 59) by inserting the words “or is laid out or constructed by or vested in any council as an access way or service lane”. It was further amended, as from 1 April 1988, by section 15(d) Local Government Amendment Act 1988 (1988 No 71) by inserting the words “or is declared by the Minister of Lands as an access way or service lane on or after the 1st day of April 1988”.
-- Road: paragraph (g) of this definition was amended, as from 1 February 1982, by section [248](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35) by substituting the expression “Public Works Act 1981” for the expression “Public Works Amendment Act 1947”.
-
-</details>
+but, except as provided in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) or in any regulations under that Act, does not include a motorway within the meaning of that Act or the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368)
 
 **Scheme plan**
 
@@ -13341,6 +13330,9 @@ but, except as provided in the [Public Works Act 1981](../1981/35-public-works-a
 <details><summary>Amendment history</summary>
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section [2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
+- Section 315(1) **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Road: paragraph (f) of this definition was amended, as from 12 December 1979, by section [7(1)](../1979/59-local-government-amendment-act-1979.md#DLM34671) Local Government Amendment Act 1979 (1979 No 59) by inserting the words “or is laid out or constructed by or vested in any council as an access way or service lane”. It was further amended, as from 1 April 1988, by section 15(d) Local Government Amendment Act 1988 (1988 No 71) by inserting the words “or is declared by the Minister of Lands as an access way or service lane on or after the 1st day of April 1988”.
+- Road: paragraph (g) of this definition was amended, as from 1 February 1982, by section [248](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35) by substituting the expression “Public Works Act 1981” for the expression “Public Works Amendment Act 1947”.
 - Subsection (2) was repealed, as from 1 April 1980 by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
@@ -13351,7 +13343,7 @@ but, except as provided in the [Public Works Act 1981](../1981/35-public-works-a
 
 (1) Subject to section [318](#DLM420374) of this Act, all roads and the soil thereof, and all materials of which they are composed, shall by force of this section vest in fee simple in the council of the district in which they are situated. There shall also vest in the council all materials placed or laid on any road in order to be used for the purposes thereof.
 
-(2) At the request of Transit New Zealand, a council may accept or relinquish its property, or any part of its property, in a State highway.
+(2) At the request of the New Zealand Transport Agency, a council may accept or relinquish its property, or any part of its property, in a State highway.
 
 (3) If a council acts under subsection [(2)](#DLM420361),—
 
@@ -13370,8 +13362,9 @@ but, except as provided in the [Public Works Act 1981](../1981/35-public-works-a
 <details><summary>Amendment history</summary>
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section [2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
-- Subsection (2) was amended, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”.
 - Subsections (2) and (3) were substituted, as from 7 July 2004, by section [4](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303982) Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 316(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Subsection (2) was amended, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”.
 - Subsection (4)(c) was amended, as from 23 July 1988, by section 11 Local Government Amendment Act (No 3) 1988 (1988 No 109) by substituting the words “Minister of Local Government” for the words “Minister of Works and Development”.
 
 </details>
@@ -13384,13 +13377,13 @@ but, except as provided in the [Public Works Act 1981](../1981/35-public-works-a
 
 Provided that—
 
-- (a) A State highway or part thereof shall be under the control of the council only where Transit New Zealand has, under section [62](../1989/75-transit-new-zealand-act-1989.md#DLM175425) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), delegated that control to the council:
+- (a) A State highway or part thereof shall be under the control of the council only where the New Zealand Transport Agency has, under section [62](../1989/75-transit-new-zealand-act-1989.md#DLM175425) of the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), delegated that control to the council:
 - (b) A Government road shall be under the control of the Minister of Transport:
 - (c) *\[Repealed\]*
 
 (2) Any powers conferred on the council by this Part of this Act may be exercised—
 
-- (a) In relation to any State highway or part thereof, only if that State highway or part is under the control of the council or the exercise of that power by the council has been consented to by Transit New Zealand:
+- (a) In relation to any State highway or part thereof, only if that State highway or part is under the control of the council or the exercise of that power by the council has been consented to by the New Zealand Transport Agency:
 - (b) *\[Repealed\]*
 
 1954 No 76 s 170(2); 1956 No 64 s 191A(2); 1972 No 132 s 2
@@ -13398,9 +13391,11 @@ Provided that—
 <details><summary>Amendment history</summary>
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section [2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
+- Section 317(1) proviso paragraph (a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(a) was amended, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”, and by substituting the words “section 62 of the Transit New Zealand Act 1989” for the words “section 13 of the National Roads Act 1953”.
 - Subsection (1) proviso (b) was amended, as from 1 April 1988, by section 16 Local Government Amendment Act 1988 (1988 No 71) by substituting the words “Minister of Transport” for the words “Minister of Works and Development”.
 - Subsection (1) proviso, paragraph (c), was repealed, as from 1 July 1992, by section [35](../1992/42-local-government-amendment-act-1992.md#DLM261684) Local Government Amendment Act 1992 (1992 No 42).
+- Section 317(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(a) was amended, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”.
 - Subsection (2)(b) was repealed, as from 1 July 1992, by section [35](../1992/42-local-government-amendment-act-1992.md#DLM261684) Local Government Amendment Act 1992 (1992 No 42).
 
@@ -13777,7 +13772,7 @@ Provided that where no building or land appurtenant thereto fronts upon any road
 
 (2) In forming or reforming any road or part thereof (not being a road in a rural area), the council shall ensure that reasonable and adequate provision is made for the kerb and channel of any footpath or part thereof to be formed or reformed so as to permit safe and easy passage from kerb to kerb of any mechanical conveyance normally and lawfully used by a disabled person:
 
-Provided that the Director of Land Transport may at any time exempt in whole or in part the forming or reforming of any road or part thereof from any requirements of this subsection, if, having regard to all the circumstances, he considers that it is reasonable to grant the exemption.
+Provided that the New Zealand Transport Agency may at any time exempt in whole or in part the forming or reforming of any road or part thereof from any requirements of this subsection, if, having regard to all the circumstances, the New Zealand Transport Agency considers that it is reasonable to grant the exemption.
 
 1954 No 76 s 178; 1956 No 64 s 198(1), (3); 1972 No 132 s 3; [1975 No 122](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789) s [24](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437096)
 
@@ -13786,8 +13781,9 @@ Provided that the Director of Land Transport may at any time exempt in whole or 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section [2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
 - Subsection (1) was amended, as from 30 March 1985, by section [39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60) by substituting the words “or upgrade” for the words “and construct or make permanent improvements of”.
 - Subsection (1) was further amended, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69) by omitting the words “Without limiting the generality of its powers in relation to any scheme plan,”.
-- The proviso to subsection (2) was amended, as from 1 October 1999, by section [13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting the words “Director of Land Transport Safety” for the words “Director-General of Social Welfare”.
 - Subsection (2) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Section 331(2) proviso: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- The proviso to subsection (2) was amended, as from 1 October 1999, by section [13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting the words “Director of Land Transport Safety” for the words “Director-General of Social Welfare”.
 
 </details>
 
@@ -14722,7 +14718,7 @@ The council shall take all sufficient precautions for the general safety of the 
   - (i) A number plate and a current licence label; or
   - (ii) A number plate and a licence label that expired not more than 6 months before the council took possession of the vehicle.
 
-(6) For the purposes of this section, **council**, in relation to a State highway that is under the control of Transit New Zealand, means Transit New Zealand.
+(6) For the purposes of this section, **council**, in relation to a State highway that is under the control of the New Zealand Transport Agency, means the New Zealand Transport Agency.
 
 (7) Nothing in this section limits or affects anything in section [239](../1981/35-public-works-act-1981.md#DLM48377) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
@@ -14734,6 +14730,7 @@ The council shall take all sufficient precautions for the general safety of the 
 - Subsection (2)(a) was amended, as from 28 June 2006, by section [4(1)](../2006/27-local-government-act-1974-amendment-act-2006.md#DLM373983) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by substituting the words “may, or may authorise any person to,” for the words “may authorise any person to”.
 - Subsection (2)(b) was amended, as from 28 June 2006, by section [4(2)](../2006/27-local-government-act-1974-amendment-act-2006.md#DLM373983) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by omitting the words “authorised by the council”.
 - Subsection (2)(h) was amended, as from 28 June 2006, by section [4(3)](../2006/27-local-government-act-1974-amendment-act-2006.md#DLM373983) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by omitting the words “by the council” in the first place where it appears.
+- Section 356(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -14791,11 +14788,12 @@ The council shall take all sufficient precautions for the general safety of the 
 - (a) under the control of the territorial authority; and
 - (b) open to, or being used by, the public, whether or not there is a charge for admission
 
-**territorial authority**, in relation to a State highway that is under the control of Transit New Zealand, means Transit New Zealand.
+**territorial authority**, in relation to a State highway that is under the control of the New Zealand Transport Agency, means the New Zealand Transport Agency.
 
 <details><summary>Amendment history</summary>
 
 - Sections 356A and 356B were inserted, as from 28 June 2006, by section [5](../2006/27-local-government-act-1974-amendment-act-2006.md#DLM373984) Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356A(11) **territorial authority**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -24273,8 +24271,8 @@ With respect to bylaws under this Act, the following provisions shall apply:
 - (38) *\[Repealed\]*
 - (39) *\[Repealed\]*
 - (40) *\[Repealed\]*
-- (41) Subject in the case of a State highway to the prior consent of Transit New Zealand and to any conditions imposed by that Authority, permitting hawkers, pedlars, keepers of stalls (including vehicles used as stalls) and keepers of mobile or travelling shops to occupy stands in such roads, public places, and State highways as the council thinks fit, and fixing charges in respect of those permits:
-- (41A) Subject in the case of a State highway to the prior consent of Transit New Zealand, prohibiting hawkers, pedlars, keepers of stalls (including vehicles used as stalls), and keepers of mobile or travelling shops to occupy stands—
+- (41) Subject in the case of a State highway to the prior consent of the New Zealand Transport Agency and to any conditions imposed by the Agency, permitting hawkers, pedlars, keepers of stalls (including vehicles used as stalls) and keepers of mobile or travelling shops to occupy stands in such roads, public places, and State highways as the council thinks fit, and fixing charges in respect of those permits:
+- (41A) Subject in the case of a State highway to the prior consent of the New Zealand Transport Agency, prohibiting hawkers, pedlars, keepers of stalls (including vehicles used as stalls), and keepers of mobile or travelling shops to occupy stands—
   - (a) In specified roads or State highways or parts of specified roads or State highways; or
   - (b) Where the presence of the stall or stand is likely to cause an obstruction or a danger to traffic, in any public place adjoining specified roads or State highways or parts of specified roads or State highways:
 - (42) *\[Repealed\]*
@@ -24311,8 +24309,10 @@ With respect to bylaws under this Act, the following provisions shall apply:
 - Subsection (1)(37) was amended, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31) by substituting the word “Conservation” for the word “Forests”.
 - Subsection (1)(37) was repealed, as from 1 January 2000, by section [198](../1999/142-animal-welfare-act-1999.md#DLM51970) Animal Welfare Act 1999 (1999 No 142). *See* section [200](../1999/142-animal-welfare-act-1999.md#DLM51974) of that Act as to certain bylaws continuing in force.
 - Subsection (1)(41) was substituted, as from 1 April 1980, by section [49(1)](../1980/82-local-government-amendment-act-1980.md#DLM39468) Local Government Amendment Act 1980 (1980 No 82).
+- Section 684(1)(41): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(41) was amended, as from 1 October 1989, by section [116(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”, and by substituting the word “Authority” for the word “Board”
 - Subsection (1)(41A) was inserted, as from 1 April 1980, by section [49(1)](../1980/82-local-government-amendment-act-1980.md#DLM39468) Local Government Amendment Act 1980 (1980 No 82).
+- Section 684(1)(41A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(41A) was amended, as from 1 October 1989, by [116(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”, and by substituting the word “Authority” for the word “Board”.
 - Subsection (1)(49) was repealed, by section 26(2) Local Government Amendment Act (No 2) 1982.
 - Subsection (3) was amended, as from 1 April 1980, by section [49(2)](../1980/82-local-government-amendment-act-1980.md#DLM39468) Local Government Amendment Act 1980 (1980 No 82) by substituting the expression “(39) to (41A)” for the expression “(39), (40), and (41)”.
@@ -30474,13 +30474,15 @@ Section [726(1)](#DLM425415)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 1974. It incorporates all the amendments to the Local Government Act 1974 as at 2 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 1974. It incorporates all the amendments to the Local Government Act 1974 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
