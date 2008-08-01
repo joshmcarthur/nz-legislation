@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 29 June 1974
 
@@ -165,13 +165,7 @@ In this Act, unless the context otherwise requires,—
 
 </details>
 
-**Solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and who holds a current practising certificate as a solicitor or as a barrister and solicitor under that Act.
-
-<details><summary>Amendment history</summary>
-
-- Solicitor: this definition was inserted, as from 14 August 1986, by section 2 Housing Corporation Amendment Act 1987 (1987 No 68).
-
-</details>
+**solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) and who holds a current practising certificate as a barrister and solicitor under that Act
 
 **statement of intent** means a statement of intent under section [139](../2004/115-crown-entities-act-2004.md#DLM330540) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)
 
@@ -210,6 +204,13 @@ In this Act, unless the context otherwise requires,—
 </details>
 
 1965 No 47 s [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **solicitor**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Solicitor: this definition was inserted, as from 14 August 1986, by section 2 Housing Corporation Amendment Act 1987 (1987 No 68).
+
+</details>
 
 <a id="DLM411899"></a>
 
@@ -1226,9 +1227,9 @@ So far as concerns any lender or holder,—
 
 (4) If, as a result of anything done or omitted to be done by the Corporation in the exercise of any of its powers under section [19(4)(c)](#DLM412068) of this Act, the client suffers any loss, the client shall have the same right (if any) to recover in damages as the client would have had if the Corporation were a solicitor acting on behalf of the client.
 
-(5) Nothing in section [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) shall apply to anything done by the Corporation in the exercise of any of its powers under section [19(4)(c)](#DLM412068) of this Act.
+(5) Nothing in [sections 21](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365726), [22](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365727), or [24](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365729) of the Lawyers and Conveyancers Act 2006 shall apply to anything done by the Corporation in the exercise of any of its powers under section [19(4)(c)](#DLM412068) of this Act.
 
-(6) Notwithstanding anything in section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), no solicitor shall be guilty of misconduct in the solicitor's professional capacity merely because that solicitor is acting in pursuance of the exercise by the Corporation of any of its powers under section [19(4)(c)](#DLM412068) of this Act.
+(6) Notwithstanding anything in [section 9](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708) of the Lawyers and Conveyancers Act 2006, no solicitor shall be guilty of misconduct in the solicitor's professional capacity merely because that solicitor is acting in pursuance of the exercise by the Corporation of any of its powers under section [19(4)(c)](#DLM412068) of this Act.
 
 (7) No solicitor employed, engaged, or instructed by the Corporation shall be personally liable for any act done or default made in good faith by the solicitor while acting for the Corporation in the exercise or purported exercise by the Corporation of any of its powers under section [19(4)(c)](#DLM412068) of this Act.
 
@@ -1237,6 +1238,8 @@ So far as concerns any lender or holder,—
 - Section 43A was inserted, as from 29 April 1987, by section 4 Housing Corporation Amendment Act 1987 (1987 No 68).
 - Subsection (1) was amended, as from 1 May 1993, by section 14 Housing Corporation Amendment Act 1992 (1992 No 78) by substituting the words “any employee of the Corporation” for the words “the Director-General or any other officer”.
 - Subsection (3) was repealed, as from 1 July 2001, by section [25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43A(5): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 43A(6): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -2552,14 +2555,16 @@ Section [50(2)](#DLM412430)
 
 ### 1 General
 
-This is an eprint of the Housing Corporation Act 1974. It incorporates all the amendments to the Housing Corporation Act 1974 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Housing Corporation Act 1974. It incorporates all the amendments to the Housing Corporation Act 1974 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
