@@ -9,9 +9,9 @@ assent: "2000-10-14"
 
 # Legal Services Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 14 October 2000
 
@@ -167,7 +167,7 @@ The purpose of this Act is to promote access to justice by—
 
 </details>
 
-**lawyer** means a barrister or solicitor, as those terms are defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+**lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **lead provider**, in relation to a grant of legal aid, means the listed provider identified in the grant as the lead provider for that matter
 
@@ -265,7 +265,7 @@ The purpose of this Act is to promote access to justice by—
 - (c) the PDLA scheme:
 - (d) an approved scheme
 
-**Special Fund** means the New Zealand Law Society Special Fund established under Part [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+**Special Fund** means the Lawyers and Conveyancers Special Fund continued by [section 289(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367352) of the Lawyers and Conveyancers Act 2006
 
 **transition date** means 1 February 2001
 
@@ -288,6 +288,13 @@ The purpose of this Act is to promote access to justice by—
 (3) In this Act, and in any regulations made under it, references to such things as fees, charges, disbursements, grants, and rates, are references to those things GST inclusive.
 
 1991 No 71 ss 2, 47, 49A(1), 95(2), 155
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4(1) **Special Fund**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM71922"></a>
 
@@ -3316,34 +3323,11 @@ Repeal section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 Omit from section [26J(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the words “, an application for offenders legal aid,”.
 
-<a id="DLM73168"></a>
+<a id="DLM1505400"></a>
 
-###### [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (1982 No 123)
+###### Law Practitioners Act 1982 (1982 No 123)
 
-Insert in section [91A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), immediately before the definition of **Fund**:
-
-> **Board** means the Board of the Legal Services Agency established under the Legal Services Act 2000
-
-.
-
-Repeal the definition of **Legal Services Board** or **Board** from section [91A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
-
-Omit from section [91F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) the words “for the purposes specified in section 95(1)(e)(i) of the Legal Services Act 1991” and substitute the words “to fund community law centres”.
-
-Omit paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of section 91F(2) and substitute:
-
-> - (b) any surplus money remaining after the specified amount (if any) has been paid to the Board in accordance with paragraph (a) must be paid to the Foundation, to be used—
->   - (i) for the purposes of funding law libraries, legal research, and providing practical legal training for practitioners and law students; and
->   - (ii) for the purposes of funding the Council of Legal Education; and
->   - (iii) for funding such other matters as are referred to in clause 12 of the deed of trust referred to in section 91A.
-
-Repeal sections [91F(4) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
-
-Repeal section [143(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
-
-Repeal section [157(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and substitute:
-
-> - (b) acting under either the duty solicitor or police detention legal assistance scheme administered by the Legal Services Agency under the Legal Services Act 2000.
+*\[Repealed\]*
 
 <a id="DLM73171"></a>
 
@@ -3401,6 +3385,7 @@ Omit from subsection [(5)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291203)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 **Law Practitioners Act 1982**: repealed, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Schedule 3 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting so much as relates to the “Ombudsmen Act 1975”.
 - Schedule 3 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting so much as relates to the “Public Finance Act 1989”.
 
@@ -3444,14 +3429,16 @@ s [9(5)](#DLM71940)
 
 ### 1 General
 
-This is an eprint of the Legal Services Act 2000. It incorporates all the amendments to the Legal Services Act 2000 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Legal Services Act 2000. It incorporates all the amendments to the Legal Services Act 2000 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 [Legal Services Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) (2007 No 68)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) and [349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
