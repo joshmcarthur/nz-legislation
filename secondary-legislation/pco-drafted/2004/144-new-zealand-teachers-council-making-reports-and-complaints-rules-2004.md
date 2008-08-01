@@ -2,6 +2,7 @@
 title: "New Zealand Teachers Council (Making Reports and Complaints) Rules 2004"
 work: "secondary-legislation/pco-drafted/2004/144"
 number: "SR 2004/144"
+made: "2004-05-26"
 gazetted: "2004-06-03"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2004-06-03"
 
 # New Zealand Teachers Council (Making Reports and Complaints) Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/144/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/144/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 Pursuant to section [139AJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the New Zealand Teachers Council makes the following rules.
 
@@ -153,7 +160,8 @@ Every report and every complaint must be sent to the Teachers Council at its cur
 - (k) viewing, accessing, or possessing pornographic material while on school premises or engaged on school business:
 - (l) viewing, accessing, or possessing pornographic material that depicts children or young persons or that depicts animals engaged in sexual acts with humans:
 - (m) breaching the school's standards or rules concerning the use of alcohol at the school or while on school business:
-- (n) any other act or omission that could be the subject of a prosecution for an offence punishable by imprisonment for a term of 3 months or more.
+- (n) any other act or omission that could be the subject of a prosecution for an offence punishable by imprisonment for a term of 3 months or more:
+- (o) any act or omission that brings, or is likely to bring, discredit to the profession.
 
 (2) Physical, sexual, or psychological abuse is reportable whether it occurs as—
 
@@ -161,6 +169,12 @@ Every report and every complaint must be sent to the Teachers Council at its cur
 - (b) a number of acts forming part of a pattern of behaviour, even if some or all of those acts, viewed in isolation, would be minor or trivial.
 
 (3) In this rule, **school** includes an early childhood centre.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9(1)(o): added, on 1 August 2008, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) of the New Zealand Teachers Council (Making Reports and Complaints) Amendment Rules 2008 (SR 2008/215).
+
+</details>
 
 <a id="DLM261147"></a>
 
@@ -344,3 +358,17 @@ These rules, which come into force on 1 September 2004, set out the New Zealand 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 June 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the New Zealand Teachers Council (Making Reports and Complaints) Rules 2004. It incorporates all the amendments to the New Zealand Teachers Council (Making Reports and Complaints) Rules 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[New Zealand Teachers Council (Making Reports and Complaints) Amendment Rules 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) (SR 2008/215)
