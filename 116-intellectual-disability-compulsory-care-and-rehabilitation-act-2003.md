@@ -9,9 +9,15 @@ assent: "2003-10-30"
 
 # Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 30 October 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -147,7 +153,7 @@ Every care and rehabilitation plan must be preceded by a needs assessment of the
 
 **intellectual disability** has the meaning given to it by section [7](#DLM225179)
 
-**lawyer** means a barrister or solicitor, as those terms are defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+**lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine
 
@@ -212,6 +218,12 @@ Every care and rehabilitation plan must be preceded by a needs assessment of the
 **medical practitioner** means a medical practitioner registered under the Medical Practitioners Act 1995
 
 **psychologist** means a psychologist registered under the Psychologists Act 1981.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM225172"></a>
 
@@ -2400,10 +2412,16 @@ The Governor-General may, by Order in Council, make regulations for all or any o
   - (ii) whether or not professional services are to be provided in a specified number of proceedings during a specified period:
 - (e) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
-**Legislative history**
+**Notes**
 
-5 October 1999 Introduction, first and second reading and referral to the Health Committee (Bill 329-1)
+### 1 General
 
-30 April 2001 Reported from Health Committee (Bill 329-2)
+This is an eprint of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003. It incorporates all the amendments to the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-21 April 2003 Consideration of report, committee of the whole House, third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
