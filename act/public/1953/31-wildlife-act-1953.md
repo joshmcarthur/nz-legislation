@@ -9,9 +9,15 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 31 October 1953
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Conservation.
 
@@ -3500,7 +3506,7 @@ Section [71](#DLM278521)
 
 - The Tramways Act 1908. (1957 Reprint, Vol 15, p 855.)
 - The Fisheries Act 1908. (Reprinted 1976, Vol 5, p 3705.)
-- The [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368). (1989, No 75)
+- The [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368). (1989 No 75)
 - The Coal Mines Act 1979. (1979, No 21.)
 - The Mining Act 1971. (1971, No 25.)
 - The Peel Forest Act 1926. (1926, No 31.)
@@ -3517,6 +3523,8 @@ Section [71](#DLM278521)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 Government Roading Powers Act 1989: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 9 Transit New Zealand Act 1989: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - This Schedule has been amended by omitting the items relating to the “Land Act 1948” and “Forests Act 1949”.
 - Refer:(as from 1/10/89) section 116(4) of 1989 No 75 (Transit New Zealand Act 1989). This Schedule has been amended by omitting the words “The National Roads Act 1953” and substituting the words “The Transit New Zealand Act 1989”.
 - In the heading the word “Eighth” was substituted for the word “Seventh” by section 3(2)(a) of the Wildlife Amendment Act 1980.
@@ -3552,3 +3560,17 @@ Section [73](#DLM278542)
 - In the heading the word “Ninth” was substituted for the word “Eighth” by section 3(2)(b) of the Wildlife Amendment Act 1980.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Wildlife Act 1953. It incorporates all the amendments to the Wildlife Act 1953 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
