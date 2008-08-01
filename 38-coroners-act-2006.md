@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 29 August 2006
 
@@ -234,7 +234,7 @@ In this Act, unless the context otherwise requires,—
 - (f) the Health and Disability Commissioner appointed under [section 8](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333898) of the Health and Disability Commissioner Act 1994:
 - (g) the Director or an officer as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981:
 - (h) an inspector appointed under [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
-- (i) Land Transport New Zealand established by [section 66](../2003/118-land-transport-management-act-2003.md#DLM227581) of the Land Transport Management Act 2003:
+- (i) the New Zealand Transport Agency established by [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003:
 - (j) a Medical Officer of Health under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
 - (k) the authority known as Maritime New Zealand continued by [section 429](../1994/104-maritime-transport-act-1994.md#DLM338397) of the Maritime Transport Act 1994:
 - (l) the Independent Police Conduct Authority established under [section 4](../1988/2-police-complaints-authority-act-1988.md#DLM126236) of the Independent Police Conduct Authority Act 1988:
@@ -267,6 +267,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 9 **other investigating authority** paragraph (i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 **other investigating authority** paragraph (l): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
@@ -2785,7 +2786,7 @@ Heading to [section 19](../2004/59-visiting-forces-act-2004.md#DLM302835): omit 
 
 ### 1 General
 
-This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Coroners Act 2006 as at 29 November 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Coroners Act 2006 as at 1 August 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2825,6 +2826,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
