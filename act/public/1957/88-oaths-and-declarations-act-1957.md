@@ -9,9 +9,15 @@ assent: "1957-10-24"
 
 # Oaths and Declarations Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 24 October 1957
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -161,7 +167,7 @@ Where by any law in force in New Zealand (whether made before or after the comme
 - (h) a person who—
   - (i) is a fellow of the body (incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)) that, immediately before the commencement of the [Oaths and Declarations Amendment Act 2001](../2001/75-oaths-and-declarations-amendment-act-2001.md#DLM113322), was called the New Zealand Institute of Legal Executives; and
   - (ii) is acting in the employment of the holder of a practising certificate as a barrister and solicitor of the High Court; or
-- (i) an employee of Land Transport New Zealand, authorised for that purpose (by name, or as the holder for the time being of a specified office or title) by the Minister of Justice by notice in the *Gazette*; or
+- (i) an employee of the New Zealand Transport Agency, authorised for that purpose (by name, or as the holder for the time being of a specified office or title) by the Minister of Justice by notice in the *Gazette*; or
 - (ia) an employee of Public Trust constituted under the [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998), authorised for that purpose (by name, or as the holder for the time being of a specified office or title) by the Minister of Justice by notice in the *Gazette*; or.
 - (j) an officer in the service of the Crown, or of a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), authorised for that purpose (by name, or as the holder for the time being of a specified office or title) by the Minister of Justice by notice in the *Gazette*
 
@@ -181,6 +187,7 @@ Where by any law in force in New Zealand (whether made before or after the comme
 - Section 9 was substituted, as from 27 September 2001, by section [3](../2001/75-oaths-and-declarations-amendment-act-2001.md#DLM113328) Oaths And Declarations Amendment Act 2001 (2001 No 75).
 - Subsection (1)(ca) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (1)(i) was substituted, as from 19 December 2002, by section [4(1)](../2002/71-oaths-and-declarations-amendment-act-2002.md#DLM169214) Oaths and Declarations Amendment Act 2002 (2002 No 71).
+- Section 9(1)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(i) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting “Land Transport” for “the Land Transport Safety Authority of”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Subsection (1)(ia) was inserted, as from 19 December 2002, by section [4(1)](../2002/71-oaths-and-declarations-amendment-act-2002.md#DLM169214) Oaths and Declarations Amendment Act 2002 (2002 No 71).
 - Subsection (1)(j) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
@@ -664,3 +671,17 @@ Section [32(1)](#DLM316164)
 - 1953 No 94—The Maori Affairs Act 1953: Section 20.
 - 1954 No 72—The Industrial Conciliation and Arbitration Act 1954: Subsection (6) of section 18
 - 1956 No 62—The Workers' Compensation Act 1956: Subsection (6) of section 41.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Oaths and Declarations Act 1957. It incorporates all the amendments to the Oaths and Declarations Act 1957 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
