@@ -9,9 +9,15 @@ assent: "1971-10-16"
 
 # Unclaimed Money Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 16 October 1971
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury, but is for practical purposes administered in the Inland Revenue Department - see s 2 of this Act.
 
@@ -138,7 +144,7 @@ Provided that this subsection shall not apply to any money of the kind referred 
 - (f) Any insurance office or company carrying on business in New Zealand, including the Government Life Insurance Corporation:
 - (g) Any auctioneer within the meaning of the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md), whether or not a company, in respect of any balance of proceeds of any auction sale:
 - (h) Any real estate agent within the meaning of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md), whether or not a company, in respect of money held in a trust account:
-- (ha) *\[Not-in-force\]*
+- (ha) any conveyancing practitioner within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), in respect of money held in a trust account:
 - (i) Any sharebroker within the meaning of the [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md), whether or not a company, in respect of money held on behalf of clients:
 - (j) Any chartered accountant (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)) in respect of money held on behalf of clients:
 - (k) any motor vehicle trader within the meaning of the [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103), whether or not a company, for money held on behalf of any person for whom the trader has acted as agent in the course of carrying on the business of motor vehicle trading.
@@ -156,6 +162,7 @@ and in that case he or it shall be deemed to be the holder in respect of that mo
 
 - The reference to “the Government Life Insurance Corporation” in subsection (1)(f) was substituted, as from 1 April 1987, for a reference to “the Government Life Insurance Office” pursuant to section 34(3) Government Life Insurance Corporation Act 1987 (1987 No 70). That Act was repealed, as from 20 August 1990, by section 31(1) Tower Corporation Act 1990 (1990 No 2 (Private)).
 - The reference to the Real Estate Agents Act 1976 in subsection (1)(h) was substituted, as from 1 April 1977, for a reference to the Real Estate Agents Act 1963 pursuant to section [125(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) Real Estate Agents Act 1976 (1976 No 9).
+- Section 5(1)(ha): inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsection (1)(j) was substituted, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - The reference in subsection (1)(k) to the Motor Vehicle Dealers Act 1975 and section 59 of that Act was substituted, as from 6 February 1976, for a reference to the Motor Vehicle Dealers Act 1958 and section 19 of that Act pursuant to section 149 Motor Vehicle Dealers Act 1975 (1975 No 127).
 - Subsection (1)(k) was substituted, as from 15 December 2003, by section [145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections [148 to 162](../2003/12-motor-vehicle-sales-act-2003.md#DLM188950) of that Act as to the transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2003/329-motor-vehicle-sales-act-commencement-order-2003.md#DLM225329) [Motor Vehicle Sales Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/329-motor-vehicle-sales-act-commencement-order-2003.md#DLM225324) (SR 2003/329).
@@ -344,3 +351,17 @@ Section [6(1)](#DLM398455)
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | Date | Amount |
 |  |  |  |  |  |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Unclaimed Money Act 1971. It incorporates all the amendments to the Unclaimed Money Act 1971 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1) [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
