@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 24 October 1957
 
@@ -6535,10 +6535,12 @@ may issue a search warrant in the prescribed form.
 
 #### 198A Procedure where certain documents seized from solicitors' offices
 
-(1) This section applies to books of account and accounting records kept by a solicitor in relation to—
+(1) This section applies to books of account and accounting records kept—
 
-- (a) Any trust account money, being money that is subject to section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); or
-- (b) Any solicitors' nominee company operated by a solicitor with the consent of the relevant District Law Society as a nominee in respect of securities and documents of title held for clients.
+- (a) by a practitioner (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) or an incorporated firm (within the meaning of that Act) in relation to any trust account money, being money that is subject to [section 112](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366142) of that Act; or
+- (b) by a nominee company that—
+  - (i) is subject to practice rules made by the Council of the New Zealand Law Society pursuant to [section 96](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366124) of the Lawyers and Conveyancers Act 2006; and
+  - (ii) is operated by a barrister and solicitor or an incorporated law firm as a nominee in respect of securities and documents of title held for clients.
 
 (2) Where, on the execution of any warrant issued under section [198](#DLM314010) of this Act, any document to which this section applies is seized, the following provisions shall apply:
 
@@ -6563,6 +6565,7 @@ may issue a search warrant in the prescribed form.
 <details><summary>Amendment history</summary>
 
 - Section 198A was inserted by section 2 Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55).
+- Section 198A(1): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -8252,7 +8255,7 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2008.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -8277,3 +8280,5 @@ Immigration Advisers Licensing Act 2007 (2007 No 15): [section 97](../2007/15-im
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
 Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
