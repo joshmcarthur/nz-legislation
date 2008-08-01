@@ -9,9 +9,15 @@ assent: "2002-05-16"
 
 # Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 16 May 2002
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in Land Information New Zealand.
 
@@ -70,11 +76,6 @@ In this Act, unless the context otherwise requires,—
 
 **computer unit title register** means a computer unit title register created by the Registrar under section [11](#DLM140182)
 
-**conveyancer** means—
-
-- (a) a landbroker licensed by the Registrar under section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; or
-- (b) a person who holds a current practising certificate under section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
-
 **electronic instrument** means an instrument of a class specified in regulations made under section [236(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act that has been prepared in an electronic workspace facility
 
 **electronic transactions land** has the meaning set out in section [25](#DLM141400)
@@ -89,9 +90,21 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**practitioner** means—
+
+- (a) a practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006; or
+- (b) a landbroker licensed by the Registrar under [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act
+
 **register** means the register referred to in the principal Act
 
 **unique identifier** means a combination of letters or numbers, or both, by which a computer register or an instrument or other document is, or is to be, uniquely identified.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **conveyancer**: repealed, on 1 August 2008, by [section 346(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367844) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4 **practitioner**: inserted, on 1 August 2008, by [section 346(2)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367844) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM140173"></a>
 
@@ -408,21 +421,31 @@ A computer register may be held or stored in any medium or combination of media 
 
 <a id="DLM140199"></a>
 
-#### 24 Electronic lodgement may be made compulsory for conveyancers
+#### 24 Electronic lodgement may be made compulsory for practitioners
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, apply this section to conveyancers.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, apply this section to practitioners.
 
 (2) The Minister must not make a recommendation under subsection [(1)](#DLM140199) unless—
 
-- (a) he or she is satisfied that the organisations that he or she considers are representative of conveyancers have been consulted; and
+- (a) he or she is satisfied that the organisations that he or she considers are representative of practitioners have been consulted; and
 - (b) an electronic workspace is available.
 
-(3) If this section applies, conveyancers may only lodge instruments of a specified class electronically and not otherwise unless—
+(3) If this section applies, practitioners may only lodge instruments of a specified class electronically and not otherwise unless—
 
-- (a) the conveyancer has been barred from giving certifications under section [164B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; or
+- (a) the practitioner has been barred from giving certifications under section [164B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; or
 - (b) the Registrar has determined that it is impractical or inappropriate to present an instrument electronically.
 
 (4) The Registrar may refuse to accept a paper instrument presented by any person if he or she believes on reasonable grounds that acceptance of the paper instrument would defeat the purpose of an Order in Council made under subsection [(1)](#DLM140199).
+
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 1 August 2008, by [section 347(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367847) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 24(1): amended, on 1 August 2008, by [section 347(2)(a)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367847) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 24(2)(a): amended, on 1 August 2008, by [section 347(2)(a)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367847) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 24(3): amended, on 1 August 2008, by [section 347(2)(a)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367847) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 24(3)(a): amended, on 1 August 2008, by [section 347(2)(b)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367847) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM141400"></a>
 
@@ -1809,14 +1832,6 @@ Omit the word “imposed” and substitute words “, function, or power imposed
 
 Insert, after the word “Department”, the words “or person to whom a delegation has been made under section 5”.
 
-<a id="DLM141938"></a>
-
-###### Section [175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
-
-Omit from subsections [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the word “solicitor” wherever it appears and substitute in each case the word “conveyancer”.
-
-Omit from subsection [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the word “solicitor's” and substitute the word “conveyancer's”.
-
 <a id="DLM141939"></a>
 
 ###### Section [183(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
@@ -1892,6 +1907,12 @@ Omit from paragraph [(fc)(i)](https://github.com/joshmcarthur/nz-legislation/blo
 Add the expression “; or” and add:
 
 > - (h) gives a fraudulent certificate under section 164A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: item repealed, on 1 August 2008, by [section 345(2)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367842) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM141949"></a>
 
@@ -2174,10 +2195,16 @@ Add to section [224(g)](../1991/69-resource-management-act-1991.md#DLM237221) th
 
 > - (h) less than 3 years has elapsed since the territorial authority approved the plan under section 223.
 
-**Legislative history**
+**Notes**
 
-2 May 2002 Divided from Land Transfer and Cadastral Survey Legislation Bill (Bill 169-2) as Bill 169-3A
+### 1 General
 
-14 May 2002 Third reading
+This is an eprint of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002. It incorporates all the amendments to the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-16 May 2002 Royal assent
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 345(2)-347](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367842)
