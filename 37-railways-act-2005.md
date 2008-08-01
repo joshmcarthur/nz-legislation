@@ -9,9 +9,15 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 20 April 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -57,13 +63,11 @@ The purpose of this Act is to—
 - (a) the death of, or serious injury to, individuals; or
 - (b) significant damage to property
 
-**approved safety case** means a safety case that the Director has approved under section [32](#DLM342606); and includes any variation approved or confirmed under section [35](#DLM342609)
+**Agency** means the New Zealand Transport Agency established under [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
-**Authority** means Land Transport New Zealand established by section [66](../2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
+**approved safety case** means a safety case that the Agency has approved under section [32](#DLM342606); and includes any variation approved or confirmed under section [35](#DLM342609)
 
 **Commission** means the Transport Accident Investigation Commission established under section [3](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219779) of the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710)
-
-**Director** means the Director of Land Transport appointed under section [186](../1998/110-land-transport-act-1998.md#DLM435466) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
 **director**,—
 
@@ -119,7 +123,7 @@ The purpose of this Act is to—
 
 **network controller** means a person who authorises entry onto, occupancy of, or movement of rail vehicles on a railway line, whether or not that person engages rail personnel to do so on that person's behalf; but does not include that rail personnel
 
-**ordinary safety assessment** means a safety assessment undertaken of all parts or any part of a rail participant's rail activities to enable the Director—
+**ordinary safety assessment** means a safety assessment undertaken of all parts or any part of a rail participant's rail activities to enable the Agency—
 
 - (a) to gain appropriate assurances that those rail activities will continue to be conducted safely; or
 - (b) to determine the action that must be taken by the rail participant so that those assurances may be gained
@@ -200,10 +204,10 @@ The purpose of this Act is to—
 
 - (a) includes—
   - (i) a road under the jurisdiction of a local authority; and
-  - (ii) a State highway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); but
+  - (ii) a State highway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; but
 - (b) does not include—
   - (i) a footpath or private road within the meaning of section [315](../1974/66-local-government-act-1974.md#DLM420326) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); or
-  - (ii) a motorway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); or
+  - (ii) a motorway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; or
   - (iii) a roadway laid out by order of the Maori Land Court under Part 27 of the Maori Affairs Act 1953 (repealed) or any former Act, unless—
     - (A) that order has been cancelled; or
     - (B) the roadway has been declared to be a road under section 421 of the Maori Affairs Act 1953 (repealed); or
@@ -223,12 +227,12 @@ The purpose of this Act is to—
 
 **safety system**, in relation to a rail participant, means a written record of all the rail participant's management and operational policies and practices that relate to the safe conduct of its rail activities; and includes the rail participant's operational and training manuals
 
-**special safety assessment** means a safety assessment undertaken of all parts or any parts of a rail participant's rail activities when the Director believes, on reasonable grounds, that—
+**special safety assessment** means a safety assessment undertaken of all parts or any parts of a rail participant's rail activities when the Agency believes, on reasonable grounds, that—
 
 - (a) those rail activities could cause—
   - (i) the death of, or serious injury to, individuals; or
   - (ii) significant damage to property; and
-- (b) there is a need for an early determination of the nature and extent of the action that the Director would require the rail participant to take to mitigate that risk.
+- (b) there is a need for an early determination of the nature and extent of the action that the Agency would require the rail participant to take to mitigate that risk.
 
 (2) In this Act, the **rail activities** of a rail participant, or for which a rail participant is responsible, are as follows:
 
@@ -241,6 +245,20 @@ The purpose of this Act is to—
 - (g) in the case of a railway premises manager, the management and operation of railway premises:
 - (h) in the case of a network controller, the authorisation of rail vehicles occupying or moving on a railway line:
 - (i) in the case of a class of person prescribed as a rail participant by regulations, the activities prescribed by regulations as being the rail activities of persons of that class.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **Agency**: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **approved safety case**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **ordinary safety assessment**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **road** paragraph (a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **road** paragraph (b)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **special safety assessment**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **special safety assessment** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342263"></a>
 
@@ -284,9 +302,15 @@ This Act binds the Crown.
 
 (1) Nothing in this Act limits the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
 
-(2) Despite subsection [(1)](#DLM342269), the Authority and the Department must enter into a memorandum of understanding with respect to investigations conducted and prosecutions taken under this Act or the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(2) Despite subsection [(1)](#DLM342269), the Agency and the Department must enter into a memorandum of understanding with respect to investigations conducted and prosecutions taken under this Act or the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
 
 (3) For the purposes of this section, **Department** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342271"></a>
 
@@ -368,15 +392,25 @@ A licence holder must—
   - (iii) the relevant network controller; and
 - (b) the rail participant that engages that rail personnel (if not done so under paragraph [(a)](#DLM342275)).
 
-(3) The rail operator or access provider concerned must ensure, as soon as practicable, that the Director, or any other person that the Director has designated for this purpose,—
+(3) The rail operator or access provider concerned must ensure, as soon as practicable, that the Agency, or any other person that the Agency has designated for this purpose,—
 
 - (a) is notified of any accident or incident; and
-- (b) is provided with the information about the accident or incident that the rules require or that the Director reasonably requires.
+- (b) is provided with the information about the accident or incident that the rules require or that the Agency reasonably requires.
 
-(4) As soon as practicable after the Director is notified of any accident or incident, the Director must,—
+(4) As soon as practicable after the Agency is notified of any accident or incident, the Agency must,—
 
-- (a) in the case of an accident, notify the Commission of the accident, and give to the Commission the information about the accident known to the Director that the Commission reasonably requires:
-- (b) in the case of an incident that the Director considers that the Commission should investigate, notify the Commission that the Director has been notified of the incident, and give to the Commission the information about the incident known to the Director that the Commission reasonably requires.
+- (a) in the case of an accident, notify the Commission of the accident, and give to the Commission the information about the accident known to the Agency that the Commission reasonably requires:
+- (b) in the case of an incident that the Agency considers that the Commission should investigate, notify the Commission that the Agency has been notified of the incident, and give to the Commission the information about the incident known to the Agency that the Commission reasonably requires.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(4)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342276"></a>
 
@@ -400,10 +434,16 @@ A rail participant must comply with the provisions of sections [129 to 132](../1
 
 (2) If a person is a member of more than 1 class of rail participant to which subsection [(1)](#DLM342278) applies, a single licence covering each of the classes of rail participant concerned may be issued to the person, and that licence may have different conditions for the different classes covered by it.
 
-(3) Despite subsection [(1)](#DLM342278), the Director may, on the conditions that the Director considers appropriate, exempt a person from holding a licence if all of the rail activities of that person are covered under—
+(3) Despite subsection [(1)](#DLM342278), the Agency may, on the conditions that the Agency considers appropriate, exempt a person from holding a licence if all of the rail activities of that person are covered under—
 
 - (a) the licence of another licence holder; and
 - (b) the approved safety case of that other licence holder.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342279"></a>
 
@@ -411,25 +451,32 @@ A rail participant must comply with the provisions of sections [129 to 132](../1
 
 (1) Every application for a licence must—
 
-- (a) be made to the Director in the prescribed form or, if a form is not prescribed, in the form that the Director may require; and
-- (b) contain the information, and comply with any other requirements, prescribed by regulations or rules or reasonably required by the Director; and
+- (a) be made to the Agency in the prescribed form or, if a form is not prescribed, in the form that the Agency may require; and
+- (b) contain the information, and comply with any other requirements, prescribed by regulations or rules or reasonably required by the Agency; and
 - (c) be accompanied by the fee required by regulations.
 
 (2) If a person is a member of more than 1 class of rail participant to which section [15(1)](#DLM342278) applies, a single application covering each of the classes of rail participant concerned may be made under subsection [(1)](#DLM342279).
 
 1989 No 74 s [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 16(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342280"></a>
 
 #### 17 Grant of licences
 
-(1) After considering an application for a licence, the Director may grant the licence only if he or she has determined that—
+(1) After considering an application for a licence, the Agency may grant the licence only if the Agency has determined that—
 
 - (a) all relevant requirements of this Act, the regulations, and the rules have been complied with; and
 - (b) the proposed safety case has been approved under section [32](#DLM342606); and
 - (c) it is not contrary to the interests of rail safety for the licence to be granted.
 
-(2) The Director may grant an interim licence to an applicant if that applicant—
+(2) The Agency may grant an interim licence to an applicant if that applicant—
 
 - (a) is continuing an existing rail activity previously carried out by another rail participant; and
 - (b) has applied for a licence but is yet to have its—
@@ -438,13 +485,26 @@ A rail participant must comply with the provisions of sections [129 to 132](../1
 
 (3) Section [27](#DLM342293) applies to a decision not to grant a licence.
 
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 17(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342281"></a>
 
 #### 18 Transfer or assignment of licence prohibited
 
-A licence may not be transferred or assigned to any person without the prior written consent of the Director, and any purported transfer or assignment is void.
+A licence may not be transferred or assigned to any person without the prior written consent of the Agency, and any purported transfer or assignment is void.
 
 1989 No 74 s [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342282"></a>
 
@@ -456,15 +516,21 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (b) suspended under section [23](#DLM342288); or
 - (c) revoked under section [24](#DLM342289) or section [26](#DLM342291).
 
-(2) A holder of a licence may surrender the licence at any time by written notice to the Director.
+(2) A holder of a licence may surrender the licence at any time by written notice to the Agency.
 
 1989 No 74 ss [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342283"></a>
 
 #### 20 Register of licences
 
-(1) The Authority must continue and maintain a register of licences.
+(1) The Agency must continue and maintain a register of licences.
 
 (2) The register must show for each licence the following information:
 
@@ -475,11 +541,19 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (e) any conditions applying to the licence:
 - (f) information about any expiry, revocation, suspension, or surrender:
 - (g) the dates of any amendments to the licence:
-- (h) whether any safety case and variations to the safety case have been approved by the Director.
+- (h) whether any safety case and variations to the safety case have been approved by the Agency.
 
-(3) A person who applies to the Director and pays the prescribed fee (if any) is entitled to the information specified in subsection [(2)](#DLM342283) that relates to the licence holder named in the application.
+(3) A person who applies to the Agency and pays the prescribed fee (if any) is entitled to the information specified in subsection [(2)](#DLM342283) that relates to the licence holder named in the application.
 
 1989 No 74 s [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 20(2)(h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 20(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### Conditions of licences
 
@@ -489,30 +563,30 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (1) A licence may be granted on any conditions that—
 
-- (a) the Director, on reasonable grounds, considers appropriate in the interest of safety; or
+- (a) the Agency, on reasonable grounds, considers appropriate in the interest of safety; or
 - (b) are prescribed by the rules.
 
 (2) Without limiting subsection [(1)](#DLM342285), every licence has the following conditions:
 
-- (a) the licence holder has a safety liaison officer who is authorised to act as the licence holder's primary contact with the Authority in relation to the licence; and
-- (b) the fees with respect to the licence are paid to the Authority; and
-- (c) the licence holder must report to the Director those matters that are specified in the licence holder's safety case and any other matters that the Director reasonably considers necessary in the interests of safety.
+- (a) the licence holder has a safety liaison officer who is authorised to act as the licence holder's primary contact with the Agency in relation to the licence; and
+- (b) the fees with respect to the licence are paid to the Agency; and
+- (c) the licence holder must report to the Agency those matters that are specified in the licence holder's safety case and any other matters that the Agency reasonably considers necessary in the interests of safety.
 
 (3) Without limiting subsection [(1)](#DLM342285), every licence held by a rail operator has the following conditions:
 
 - (a) every rail vehicle used by the rail operator must be maintained as provided for in the approved safety case:
-- (b) the rail operator must, whenever required to do so by the Director, present for inspection any rail vehicle that is used by the rail operator:
+- (b) the rail operator must, whenever required to do so by the Agency, present for inspection any rail vehicle that is used by the rail operator:
 - (c) a rail vehicle that has suffered serious damage may not be used until it has been approved in accordance with the rail operator's safety system and approved safety case:
-- (d) the rail operator must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name and address of any rail personnel of the rail operator who has committed or allegedly committed an offence (being an offence of which the rail operator is aware and that may be relevant to the safe operation of a rail vehicle).
+- (d) the rail operator must, on being requested to do so by the Agency or an enforcement officer, immediately supply the full name and address of any rail personnel of the rail operator who has committed or allegedly committed an offence (being an offence of which the rail operator is aware and that may be relevant to the safe operation of a rail vehicle).
 
 (4) Without limiting subsection [(1)](#DLM342285), every licence held by an access provider has the following conditions:
 
 - (a) all railway infrastructure used by the access provider must be maintained as provided for in the approved safety case:
-- (b) the access provider must, whenever required to do so by the Director, present for inspection any railway infrastructure controlled by the access provider:
+- (b) the access provider must, whenever required to do so by the Agency, present for inspection any railway infrastructure controlled by the access provider:
 - (c) any railway infrastructure that has suffered serious damage may not be used until it has been approved in accordance with the access provider's safety system and approved safety case:
-- (d) the access provider must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name and address of any rail personnel of the access provider who has committed or allegedly committed an offence (being an offence of which the access provider is aware and that may be relevant to the safe operation of any railway infrastructure).
+- (d) the access provider must, on being requested to do so by the Agency or an enforcement officer, immediately supply the full name and address of any rail personnel of the access provider who has committed or allegedly committed an offence (being an offence of which the access provider is aware and that may be relevant to the safe operation of any railway infrastructure).
 
-(5) Without limiting subsection [(1)](#DLM342285), every licence has the condition that the licence holder must provide the Director with—
+(5) Without limiting subsection [(1)](#DLM342285), every licence has the condition that the licence holder must provide the Agency with—
 
 - (a) the licence holder's current—
   - (i) place of business; and
@@ -522,11 +596,25 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 1989 No 74 ss [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 21(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 21(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 21(2)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 21(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 21(3)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 21(4)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 21(4)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 21(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342286"></a>
 
 #### 22 Agents and contractors
 
-(1) A licence may prohibit or restrict the licence holder from appointing agents or contractors to carry out any rail activities of the licence holder without the consent of the Director (which consent may not be unreasonably withheld).
+(1) A licence may prohibit or restrict the licence holder from appointing agents or contractors to carry out any rail activities of the licence holder without the consent of the Agency (which consent may not be unreasonably withheld).
 
 (2) Every licence has the condition that,—
 
@@ -534,15 +622,22 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (i) the licence; and
   - (ii) the licence holder's approved safety case and safety system; and
   - (iii) any relevant rules; and
-- (b) the licence holder must give written notice to the Director of the appointment of, or a change in, any of the principal agents or contractors engaged by the licence holder to carry out any or all of the licence holder's rail activities.
+- (b) the licence holder must give written notice to the Agency of the appointment of, or a change in, any of the principal agents or contractors engaged by the licence holder to carry out any or all of the licence holder's rail activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 22(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### Suspensions, revocations, and other conditions of licences
 
 <a id="DLM342288"></a>
 
-#### 23 Power of Director to suspend licence or impose temporary conditions
+#### 23 Power of Agency to suspend licence or impose temporary conditions
 
-(1) The Director may, by written notice given to the licence holder, suspend a licence issued under this Act or impose temporary conditions in respect of that licence if the Director—
+(1) The Agency may, by written notice given to the licence holder, suspend a licence issued under this Act or impose temporary conditions in respect of that licence if the Agency—
 
 - (a) considers it necessary to avoid a risk of—
   - (i) the death of, or serious injury to, individuals; or
@@ -562,7 +657,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (b) the reasons for the decision and the information upon which the decision is based; and
 - (c) the licence holder's right to appeal under section [68](#DLM342650).
 
-(3) The duration of a temporary condition or a suspension may not exceed 10 working days unless, before the expiry of that 10-working-day period, the Director extends the temporary conditions or the suspension for a further specified period.
+(3) The duration of a temporary condition or a suspension may not exceed 10 working days unless, before the expiry of that 10-working-day period, the Agency extends the temporary conditions or the suspension for a further specified period.
 
 (4) If notice of a proposed revocation or the imposition of permanent conditions is given while a suspension is, or temporary conditions are, in force, the suspension remains, or the temporary conditions remain, in force until a final decision on revocation or permanent conditions has been made.
 
@@ -572,11 +667,19 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 1990 No 98 s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 23 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 23(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 23(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342289"></a>
 
-#### 24 Power of Director to revoke licence or impose permanent conditions
+#### 24 Power of Agency to revoke licence or impose permanent conditions
 
-(1) The Director may, at any time, revoke, or impose permanent conditions in respect of, a licence if the Director,—
+(1) The Agency may, at any time, revoke, or impose permanent conditions in respect of, a licence if the Agency,—
 
 - (a) by reason of a safety assessment report or otherwise, considers it necessary to avoid a risk of—
   - (i) the death of, or serious injury to, individuals; or
@@ -589,32 +692,47 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 1990 No 98 s [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 24(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342290"></a>
 
 #### 25 Matters relating to action taken under section [23](#DLM342288) or section [24](#DLM342289)
 
-(1) This section applies if the Director is to determine whether a licence should be—
+(1) This section applies if the Agency is to determine whether a licence should be—
 
 - (a) suspended or subjected to temporary conditions under section [23](#DLM342288); or
 - (b) revoked or subjected to permanent conditions under section [24](#DLM342289).
 
-(2) If this section applies, the Director, as the Director considers appropriate, may take into account and give weight to the following matters:
+(2) If this section applies, the Agency, as the Agency considers appropriate, may take into account and give weight to the following matters:
 
 - (a) the licence holder's compliance history with transport safety regulatory requirements (including this Act and the rules) and with the conditions of the licence holder's licence:
 - (b) any conviction of the licence holder, or any of the licence holder's officers, for a transport safety offence:
 - (c) evidence that the licence holder has committed a transport safety offence or has contravened or failed to comply with this Act, the rules, or any conditions of the licence holder's licence.
 
-(3) The Director is not confined to consideration of the matters specified in subsection [(2)](#DLM342290), and may take into account other matters and evidence from any source that he or she considers relevant.
+(3) The Agency is not confined to consideration of the matters specified in subsection [(2)](#DLM342290), and may take into account other matters and evidence from any source that the Agency considers relevant.
 
 1990 No 98 s [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 25(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 25(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 25(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342291"></a>
 
-#### 26 Power of Director to amend or revoke licences in other cases
+#### 26 Power of Agency to amend or revoke licences in other cases
 
-(1) The Director may, by agreement with a licence holder, amend that licence holder's licence.
+(1) The Agency may, by agreement with a licence holder, amend that licence holder's licence.
 
-(2) The Director may, without the agreement of a licence holder, do any of the following:
+(2) The Agency may, without the agreement of a licence holder, do any of the following:
 
 - (a) amend a licence to reflect the fact that a rail activity for which the licence was granted is no longer being carried out by the licence holder:
 - (b) revoke a licence if none of the rail activities for which the licence has been granted is being carried out by the licence holder:
@@ -624,24 +742,32 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 1990 No 98 s [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 26 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 ### Adverse decisions
 
 <a id="DLM342293"></a>
 
 #### 27 Rights of persons affected in relation to adverse decisions
 
-(1) If the Director proposes to make an adverse decision under this Act in respect of a person, the Director must give written notice to the person directly affected of—
+(1) If the Agency proposes to make an adverse decision under this Act in respect of a person, the Agency must give written notice to the person directly affected of—
 
 - (a) the proposed decision; and
 - (b) subject to subsection [(3)](#DLM342293), the reasons for the proposed decision and the information upon which the decision is based; and
-- (c) the date by which submissions may be made to the Director in respect of the proposed decision (which date must not be less than 15 working days after the date on which the notice is given); and
+- (c) the date by which submissions may be made to the Agency in respect of the proposed decision (which date must not be less than 15 working days after the date on which the notice is given); and
 - (d) if appropriate, the date on which the proposed decision takes effect, being a date not less than 20 working days after the date on which the notice is given; and
-- (e) the person's right to appeal under section [68](#DLM342650) if the Director proceeds with the proposed decision; and
+- (e) the person's right to appeal under section [68](#DLM342650) if the Agency proceeds with the proposed decision; and
 - (f) any other matters that, in any particular case, may be required under this Act or any other Act.
 
-(2) If the Director gives a notice under subsection [(1)](#DLM342293), the Director—
+(2) If the Agency gives a notice under subsection [(1)](#DLM342293), the Agency—
 
-- (a) must also supply a copy of the notice to any affected licence holder if the Director considers that the proposed adverse decision is likely to have a significant effect on the rail activities of that affected licence holder; and
+- (a) must also supply a copy of the notice to any affected licence holder if the Agency considers that the proposed adverse decision is likely to have a significant effect on the rail activities of that affected licence holder; and
 - (b) may supply a copy of the notice to any other affected rail participant.
 
 (3) No notice, or copy of a notice, given under this section may include, or be accompanied by, information that is, or may be, prejudicial to a person except to the extent that—
@@ -651,11 +777,11 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (4) If a notice, or copy of a notice, is given to a person under this section,—
 
-- (a) that person has the responsibility to ensure that all information that the person wishes to have considered by the Director in relation to the proposed adverse decision is received by the Director within the period specified in the notice, or copy, under subsection [(1)(c)](#DLM342293), or within any further period that the Director may allow; and
-- (b) the Director may, but is not obliged to, consider information (other than information requested by the Director) supplied by the person after the expiry of the period referred to in paragraph [(a)](#DLM342293); and
-- (c) the Director must consider submissions made in accordance with paragraph [(a)](#DLM342293) and information supplied to the Director by request of the Director, but is not obliged to hear any person on the matter.
+- (a) that person has the responsibility to ensure that all information that the person wishes to have considered by the Agency in relation to the proposed adverse decision is received by the Agency within the period specified in the notice, or copy, under subsection [(1)(c)](#DLM342293), or within any further period that the Agency may allow; and
+- (b) the Agency may, but is not obliged to, consider information (other than information requested by the Agency) supplied by the person after the expiry of the period referred to in paragraph [(a)](#DLM342293); and
+- (c) the Agency must consider submissions made in accordance with paragraph [(a)](#DLM342293) and information supplied to the Agency by request of the Agency, but is not obliged to hear any person on the matter.
 
-(5) After considering the matters referred to in subsection [(4)(c)](#DLM342293), the Director must—
+(5) After considering the matters referred to in subsection [(4)(c)](#DLM342293), the Agency must—
 
 - (a) decide whether or not to make the proposed adverse decision; and
 - (b) as soon as practicable after making the decision, give written notice to the person directly affected, and any other person of a kind referred to in subsection [(2)(a)](#DLM342293), of—
@@ -665,7 +791,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (6) In this section, unless the context otherwise requires,—
 
-**adverse decision** means a decision of the Director—
+**adverse decision** means a decision of the Agency—
 
 - (a) to refuse to grant a licence under section [17](#DLM342280); or
 - (b) to suspend a licence or to impose temporary conditions on a licence under section [23](#DLM342288); or
@@ -680,18 +806,39 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 1989 No 74 s [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
-### Further powers of Director
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(1)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(1)(e): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(4)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(4)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(6) **adverse decision**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+### Further powers of Agency
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342601"></a>
 
-#### 28 Power of Director to prohibit operation, impose conditions, or detain or immobilise rail vehicles or railway infrastructure
+#### 28 Power of Agency to prohibit operation, impose conditions, or detain or immobilise rail vehicles or railway infrastructure
 
-(1) If the Director believes, on reasonable grounds, that the operation or use of a rail vehicle or class of rail vehicle or any railway infrastructure may endanger persons or property and that prompt action is necessary to prevent the risk, the Director may do either of the following:
+(1) If the Agency believes, on reasonable grounds, that the operation or use of a rail vehicle or class of rail vehicle or any railway infrastructure may endanger persons or property and that prompt action is necessary to prevent the risk, the Agency may do either of the following:
 
 - (a) prohibit, or impose conditions on, the operation or use of the rail vehicle or rail vehicles of that class or railway infrastructure; or
-- (b) detain or immobilise the rail vehicle or any rail vehicle of that class or railway infrastructure, if he or she considers it necessary to prevent its operation or use.
+- (b) detain or immobilise the rail vehicle or any rail vehicle of that class or railway infrastructure, if the Agency considers it necessary to prevent its operation or use.
 
-(2) If a power is exercised under subsection [(1)](#DLM342601), the Director must, by written notice to each rail operator and access provider concerned, inform the rail operator or access provider (as the case requires) of—
+(2) If a power is exercised under subsection [(1)](#DLM342601), the Agency must, by written notice to each rail operator and access provider concerned, inform the rail operator or access provider (as the case requires) of—
 
 - (a) the reasons for the action taken; and
 - (b) the right of appeal under section [68](#DLM342650).
@@ -699,10 +846,20 @@ A licence may not be transferred or assigned to any person without the prior wri
 (3) If a rail vehicle or class of rail vehicle or any railway infrastructure is detained or immobilised under subsection [(1)](#DLM342601), the following provisions apply:
 
 - (a) the detention or immobilisation may be effected in the manner and imposed for the duration that will cause only as much disruption to the rail activities as is reasonably necessary to avoid endangering persons or property:
-- (b) if a rail vehicle or any railway infrastructure, or any parts of the vehicle or infrastructure, is required for the purpose of a prosecution or safety assessment under this Act or any other Act, the Director may detain the rail vehicle or railway infrastructure, or parts of the vehicle or infrastructure, for the period that the Director considers necessary for that purpose:
+- (b) if a rail vehicle or any railway infrastructure, or any parts of the vehicle or infrastructure, is required for the purpose of a prosecution or safety assessment under this Act or any other Act, the Agency may detain the rail vehicle or railway infrastructure, or parts of the vehicle or infrastructure, for the period that the Agency considers necessary for that purpose:
 - (c) the rail operator or access provider concerned may have access to the rail vehicle or railway infrastructure for the purpose of obtaining evidence for a prosecution or safety assessment.
 
 1989 No 74 s [39E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 28(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 28(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 28(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 28(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342602"></a>
 
@@ -743,10 +900,10 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (v) working practices and procedures are fit for their purpose:
 - (h) the arrangements for procuring and maintaining evidence to ensure that the measures and processes necessary for safety are working as intended, including (but not limited to)
   - (i) the identification of the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
-  - (ii) the monitoring and recording of, and reporting on (both internally and to the Director), the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
+  - (ii) the monitoring and recording of, and reporting on (both internally and to the Agency), the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
   - (iii) the regular supervision, inspection, monitoring, and audit of the rail participant's safety case, safety system, and licence conditions; and
-  - (iv) when required, the provision of evidence to the Director substantiating the matters in subparagraphs [(i) to (iii)](#DLM342604):
-- (i) the process by which, in consultation with the Director, the frequency of ordinary safety assessments under section [37](#DLM342613) may be agreed:
+  - (iv) when required, the provision of evidence to the Agency substantiating the matters in subparagraphs [(i) to (iii)](#DLM342604):
+- (i) the process by which, in consultation with the Agency, the frequency of ordinary safety assessments under section [37](#DLM342613) may be agreed:
 - (j) the arrangements for the rail participant to report to other relevant rail participants concerns about the state or performance of any rail vehicle, rail infrastructure, or railway premises that it considers has implications for the safe operation of the railway:
 - (k) the policies in place to ensure that the rail participant's rail personnel—
   - (i) are fit for duty; and
@@ -756,7 +913,7 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (ii) the review and revision of the rail participant's safety case and safety system, as a whole and in its various parts, to ensure that its safety case and safety system continue to be the most appropriate; and
   - (iii) the identification of the areas of significant risk and the plans that are in place, or being developed, to reduce those risks:
 - (m) the arrangements for ensuring that the rail participant consults any representatives of rail personnel (including, but not limited to, unions) with respect to the development and variation of safety systems that affect, or are likely to affect, rail personnel:
-- (n) any other matters that may be prescribed by the rules or that the Director considers appropriate in the interests of safety.
+- (n) any other matters that may be prescribed by the rules or that the Agency considers appropriate in the interests of safety.
 
 (2) A safety case may adopt, by reference and with any necessary modifications, 1 or more parts of another approved safety case.
 
@@ -767,11 +924,20 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 1989 No 74 s [6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(h)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30(1)(h)(iv): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30(1)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30(1)(n): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342605"></a>
 
 #### 31 Matters to be taken into account in considering proposed safety case
 
-(1) In considering a proposed safety case, the Director must have regard and give weight to, as the Director considers appropriate, the following matters:
+(1) In considering a proposed safety case, the Agency must have regard and give weight to, as the Agency considers appropriate, the following matters:
 
 - (a) the nature and extent of the proposed rail activities of the rail participant:
 - (b) the safety result attainable, consistent with the nature of the rail activities of the rail participant:
@@ -780,58 +946,87 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (e) any submissions or representations received from—
   - (i) any rail personnel of the rail participant; or
   - (ii) any representatives of the rail personnel of that rail participant:
-- (f) any other matters the Director reasonably considers appropriate in the interests of safety.
+- (f) any other matters the Agency reasonably considers appropriate in the interests of safety.
 
-(2) The Director must not approve a proposed safety case unless satisfied that—
+(2) The Agency must not approve a proposed safety case unless satisfied that—
 
 - (a) the form and content of the proposed safety case are clearly defined; and
 - (b) the proposed safety case complies with section [30](#DLM342604); and
 - (c) the rail participant is capable of establishing, implementing, maintaining, regularly reviewing, and improving its safety case and safety system; and
 - (d) the proposed safety case provides a programme of training and supervision that ensures that all rail personnel of the rail participant are capable of safely carrying out their responsibilities; and
-- (e) any provisions of the safety case that the Director considers should be in a standard form applicable to more than 1 rail participant are in a common form approved by the Director.
+- (e) any provisions of the safety case that the Agency considers should be in a standard form applicable to more than 1 rail participant are in a common form approved by the Agency.
 
 1989 No 74 s [6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 31(1)(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 31(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 31(2)(e): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342606"></a>
 
 #### 32 Approval of safety case
 
-(1) The Director must consider each proposed safety case and, after consulting with the chief executive of the Department of Labour, either—
+(1) The Agency must consider each proposed safety case and, after consulting with the chief executive of the Department of Labour, either—
 
 - (a) approve the form and content of the proposed safety case; or
-- (b) refuse to do so until the Director is satisfied under section [31(2)](#DLM342605).
+- (b) refuse to do so until the Agency is satisfied under section [31(2)](#DLM342605).
 
-(2) The Director must make reasonable efforts to make a decision under subsection [(1)](#DLM342606) not later than 60 working days after receipt of the proposed safety case.
+(2) The Agency must make reasonable efforts to make a decision under subsection [(1)](#DLM342606) not later than 60 working days after receipt of the proposed safety case.
 
-(3) The Director must give written notice to the applicant of the Director's decision under subsection [(1)](#DLM342606).
+(3) The Agency must give written notice to the applicant of the Agency's decision under subsection [(1)](#DLM342606).
 
-(4) If the Director refuses to approve a proposed safety case, the notice under subsection [(3)](#DLM342606) must state the reasons for the refusal and indicate the changes that need to be made to the proposed safety case for approval to be given.
+(4) If the Agency refuses to approve a proposed safety case, the notice under subsection [(3)](#DLM342606) must state the reasons for the refusal and indicate the changes that need to be made to the proposed safety case for approval to be given.
 
-(5) An approved safety case may not be replaced or varied unless the Director has approved the replacement or variation.
+(5) An approved safety case may not be replaced or varied unless the Agency has approved the replacement or variation.
 
-(6) An approved safety case must be made available for public inspection in a manner that the Director considers appropriate.
+(6) An approved safety case must be made available for public inspection in a manner that the Agency considers appropriate.
 
-(7) Despite anything in this section, a rail participant may submit its safety system instead of its safety case to the Director if it considers that its safety system meets the requirements set out in section [30](#DLM342604).
+(7) Despite anything in this section, a rail participant may submit its safety system instead of its safety case to the Agency if it considers that its safety system meets the requirements set out in section [30](#DLM342604).
 
 1989 No 74 s [6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342607"></a>
 
 #### 33 Application to replace or vary approved safety case
 
-(1) A licence holder may, at any time, apply to the Director for approval of any replacement or variation of the licence holder's approved safety case.
+(1) A licence holder may, at any time, apply to the Agency for approval of any replacement or variation of the licence holder's approved safety case.
 
 (2) An application under subsection [(1)](#DLM342607) must be made in writing and must include the reasons why the licence holder is requesting the replacement or variation.
 
-(3) The proposed variation must be considered by the Director as if the licence holder were proposing a new safety case, and section [31](#DLM342605) applies as if it were a fresh application for approval.
+(3) The proposed variation must be considered by the Agency as if the licence holder were proposing a new safety case, and section [31](#DLM342605) applies as if it were a fresh application for approval.
 
 1989 No 74 s [6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 33(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342608"></a>
 
-#### 34 Requirement by Director to replace or vary approved safety case
+#### 34 Requirement by Agency to replace or vary approved safety case
 
-(1) The Director may, at any time, require the replacement or variation of an approved safety case if the Director—
+(1) The Agency may, at any time, require the replacement or variation of an approved safety case if the Agency—
 
 - (a) considers it necessary in the interests of safety; and
 - (b) is satisfied that—
@@ -841,29 +1036,39 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (iv) the licence holder failed to comply with any conditions of the licence; or
   - (v) circumstances have changed significantly and the licence holder's approved safety case does not adequately provide for those changed circumstances.
 
-(2) If a replacement or variation is required under subsection [(1)](#DLM342608), the Director must, by written notice, inform the licence holder—
+(2) If a replacement or variation is required under subsection [(1)](#DLM342608), the Agency must, by written notice, inform the licence holder—
 
 - (a) of the reasons for the requirement; and
-- (b) that the licence holder may, within a reasonable time specified in the notice, make written submissions regarding the replacement or variation that the Director requires.
+- (b) that the licence holder may, within a reasonable time specified in the notice, make written submissions regarding the replacement or variation that the Agency requires.
 
-(3) Nothing in this section affects a power of the Director under this Act, or any other Act, to take any other action in respect of a rail document or person.
+(3) Nothing in this section affects a power of the Agency under this Act, or any other Act, to take any other action in respect of a rail document or person.
 
 1989 No 74 s [6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 34(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 34(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 34(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 34(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342609"></a>
 
 #### 35 Procedure for replacement or variation of approved safety case
 
-(1) If an application for a replacement or variation is made under section [33](#DLM342607), or the Director requires a replacement or variation under section [34](#DLM342608), the Director must, as soon as practicable but not later than 20 working days after receipt of the application, consider any submission made on the matter by the licence holder.
+(1) If an application for a replacement or variation is made under section [33](#DLM342607), or the Agency requires a replacement or variation under section [34](#DLM342608), the Agency must, as soon as practicable but not later than 20 working days after receipt of the application, consider any submission made on the matter by the licence holder.
 
-(2) After considering the submission (if any), the Director must, as soon as practicable but not later than 20 working days after considering any submission made by the licence holder,—
+(2) After considering the submission (if any), the Agency must, as soon as practicable but not later than 20 working days after considering any submission made by the licence holder,—
 
 - (a) decide whether or not to approve the application or confirm the requirement; and
-- (b) give written notice to the licence holder of the Director's decision.
+- (b) give written notice to the licence holder of the Agency’s decision.
 
-(3) The Director may approve an application, or confirm a requirement, in whole or in part and subject to any conditions that the Director considers appropriate.
+(3) The Agency may approve an application, or confirm a requirement, in whole or in part and subject to any conditions that the Agency considers appropriate.
 
-(4) If the Director has refused to approve an application, or has confirmed a requirement, the Director must, in the written notice given under subsection [(2)(b)](#DLM342609), inform the licence holder of—
+(4) If the Agency has refused to approve an application, or has confirmed a requirement, the Agency must, in the written notice given under subsection [(2)(b)](#DLM342609), inform the licence holder of—
 
 - (a) the reasons for the refusal or confirmation; and
 - (b) the right to appeal under section [68](#DLM342650).
@@ -872,24 +1077,47 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 1989 No 74 ss [6G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [6I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 35(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 35(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 35(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 35(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342610"></a>
 
 #### 36 Safety improvement plans
 
-(1) The Director may, by written notice, require a rail participant to prepare a safety improvement plan in respect of the rail activities specified in the notice if the Director has reason to believe that the rail participant has failed to take appropriate remedial action under sections [42 to 44](#DLM342618).
+(1) The Agency may, by written notice, require a rail participant to prepare a safety improvement plan in respect of the rail activities specified in the notice if the Agency has reason to believe that the rail participant has failed to take appropriate remedial action under sections [42 to 44](#DLM342618).
 
-(2) As soon as practicable but not later than 20 working days after receiving a plan under subsection [(1)](#DLM342610), the Director must advise the rail participant by written notice—
+(2) As soon as practicable but not later than 20 working days after receiving a plan under subsection [(1)](#DLM342610), the Agency must advise the rail participant by written notice—
 
-- (a) whether he or she has approved the plan; and
-- (b) if he or she has not approved the plan, of the changes that he or she requires to be made to the plan.
+- (a) whether the Agency has approved the plan; and
+- (b) if the Agency has not approved the plan, of the changes that the Agency requires to be made to the plan.
 
-(3) A rail participant who is advised under subsection [(2)(b)](#DLM342610) of changes to be made to a plan must make those changes as soon as practicable but not later than 20 working days after being advised and must submit the amended plan to the Director for his or her approval, and subsection [(2)](#DLM342610) applies in respect of the amended plan with all necessary modifications.
+(3) A rail participant who is advised under subsection [(2)(b)](#DLM342610) of changes to be made to a plan must make those changes as soon as practicable but not later than 20 working days after being advised and must submit the amended plan to the Agency for the Agency’s approval, and subsection [(2)](#DLM342610) applies in respect of the amended plan with all necessary modifications.
 
-(4) If a plan has been approved by the Director, the rail participant must—
+(4) If a plan has been approved by the Agency, the rail participant must—
 
 - (a) implement the plan in accordance with its provisions; and
-- (b) make any amendments to the approved plan that are required at any time by the Director; and
-- (c) not otherwise amend the plan without first obtaining the Director's written approval of the amendment.
+- (b) make any amendments to the approved plan that are required at any time by the Agency; and
+- (c) not otherwise amend the plan without first obtaining the Agency’s written approval of the amendment.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(4)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(4)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342611"></a>
 
@@ -901,16 +1129,16 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 #### 37 Ordinary and special safety assessments
 
-(1) The Director may, at any time or times, by written notice given to the person or persons concerned, require a rail participant or any rail personnel of a rail participant to undergo either—
+(1) The Agency may, at any time or times, by written notice given to the person or persons concerned, require a rail participant or any rail personnel of a rail participant to undergo either—
 
 - (a) an ordinary safety assessment at a time determined in accordance with section [30(1)(i)](#DLM342604) and specified in the notice; or
 - (b) a special safety assessment at a time specified in the notice.
 
-(2) Before giving notice of the requirement for a special safety assessment, the Director must determine on reasonable grounds that the rail participant's rail activities could cause the death of, or serious injury to, individuals, or significant damage to property, by having regard to—
+(2) Before giving notice of the requirement for a special safety assessment, the Agency must determine on reasonable grounds that the rail participant's rail activities could cause the death of, or serious injury to, individuals, or significant damage to property, by having regard to—
 
 - (a) the nature and extent of the rail activities of the rail participant concerned:
-- (b) the extent to which the Director considers that the duties specified in sections [7](#DLM342268) and [10 to 13](#DLM342272), and any rules and regulations, are being complied with:
-- (c) with regard to a licence holder, the time when the Director last considered the licence holder's safety case:
+- (b) the extent to which the Agency considers that the duties specified in sections [7](#DLM342268) and [10 to 13](#DLM342272), and any rules and regulations, are being complied with:
+- (c) with regard to a licence holder, the time when the Agency last considered the licence holder's safety case:
 - (d) the findings of recent safety assessments:
 - (e) the information on the safety of the rail participant's rail activities obtained from the safety monitoring and reporting:
 - (f) the nature and scope of—
@@ -919,13 +1147,25 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (g) the extent of the improvements in rail safety produced by—
   - (i) those safety improvement plans and notices; and
   - (ii) any other safety improvements:
-- (h) the nature and extent of any recent accidents or incidents that the licence holder has reported to the Director under section [13(3)](#DLM342275):
-- (i) any other recent reports or information that the Director has received on—
+- (h) the nature and extent of any recent accidents or incidents that the licence holder has reported to the Agency under section [13(3)](#DLM342275):
+- (i) any other recent reports or information that the Agency has received on—
   - (i) the overall safety of the rail participant's rail activities; or
   - (ii) the safety of particular aspects of the rail participant's rail activities:
-- (j) any other matters that the Director reasonably considers necessary to take into account.
+- (j) any other matters that the Agency reasonably considers necessary to take into account.
 
 (3) A safety assessment must be carried out by a safety assessor who is independent of the rail participant being assessed.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(2)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(2)(h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(2)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(2)(j): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342614"></a>
 
@@ -941,9 +1181,15 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 A safety assessor must, after making a safety assessment under section [37](#DLM342613), submit a written report that covers the matters set out in section [40](#DLM342616) to—
 
-- (a) the Director; and
+- (a) the Agency; and
 - (b) the rail participant; and
 - (c) any representatives of rail personnel consulted under section [38(1)](#DLM342614).
+
+<details><summary>Amendment history</summary>
+
+- Section 39(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342616"></a>
 
@@ -961,62 +1207,94 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 
 #### 41 Costs of safety assessments
 
-(1) The Authority is responsible for paying the costs of safety assessments.
+(1) The Agency is responsible for paying the costs of safety assessments.
 
-(2) The Authority may recover from a rail participant, as a debt due to the Authority, the costs of a safety assessment relating to the rail participant.
+(2) The Agency may recover from a rail participant, as a debt due to the Agency, the costs of a safety assessment relating to the rail participant.
 
 (3) The costs of a safety assessment may be specified by regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 41(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342618"></a>
 
 #### 42 Notification of requirement for improvements
 
-(1) As soon as practicable, but not later than 20 working days after receipt of a safety assessment report, the Director must give written notice to the rail participant that the Director considers that—
+(1) As soon as practicable, but not later than 20 working days after receipt of a safety assessment report, the Agency must give written notice to the rail participant that the Agency considers that—
 
 - (a) no remedial action by the rail participant is necessary; or
 - (b) remedial action by the rail participant is necessary.
 
-(2) If remedial action is necessary, the Director must give written notice to the rail participant of—
+(2) If remedial action is necessary, the Agency must give written notice to the rail participant of—
 
 - (a) the safety area or areas in which remedial action is required; and
 - (b) the time limit within which the remedial action must be effected; and
 - (c) any interim requirements imposed on the rail participant's rail activities under subsection [(3)](#DLM342618) until the remedial action is completed; and
 - (d) the right of appeal under section [68](#DLM342650).
 
-(3) If a notice under subsection [(2)](#DLM342618) refers to any non-compliance of the kind referred to in section [40(1)(b)](#DLM342616), the Director may specify, in that notice, interim requirements that the rail participant must comply with until the non-compliance ceases.
+(3) If a notice under subsection [(2)](#DLM342618) refers to any non-compliance of the kind referred to in section [40(1)(b)](#DLM342616), the Agency may specify, in that notice, interim requirements that the rail participant must comply with until the non-compliance ceases.
 
-(4) If a variation to the rail participant's approved safety case is required by the Director, the Director must proceed under section [34](#DLM342608).
+(4) If a variation to the rail participant's approved safety case is required by the Agency, the Agency must proceed under section [34](#DLM342608).
 
 (5) Section [27](#DLM342293) applies in respect of a decision under subsection [(1)](#DLM342618).
 
-(6) Nothing in this section prevents the Director from taking further action that the Director considers appropriate in the interests of preventing the death of, or serious injury to, individuals, or significant damage to property, including, without limitation, the suspension or revocation of a licence.
+(6) Nothing in this section prevents the Agency from taking further action that the Agency considers appropriate in the interests of preventing the death of, or serious injury to, individuals, or significant damage to property, including, without limitation, the suspension or revocation of a licence.
 
 1989 No 74 s [39K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 42(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 42(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 42(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 42(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342619"></a>
 
 #### 43 Report on remedial action
 
-(1) At the expiry of a time limit imposed under section [42](#DLM342618), or sooner if requested by the Director, the safety assessor must provide the Director with a report on whether the remedial action required has been satisfactorily completed.
+(1) At the expiry of a time limit imposed under section [42](#DLM342618), or sooner if requested by the Agency, the safety assessor must provide the Agency with a report on whether the remedial action required has been satisfactorily completed.
 
-(2) If the required remedial action has not been completed to the Director's satisfaction, those rail activities of the rail participant that are specified by the Director for the purposes of this subsection may not lawfully continue unless the Director gives a further extension of time under section [44](#DLM342620).
+(2) If the required remedial action has not been completed to the Agency’s satisfaction, those rail activities of the rail participant that are specified by the Agency for the purposes of this subsection may not lawfully continue unless the Agency gives a further extension of time under section [44](#DLM342620).
 
-(3) The Director must make a decision under subsection [(2)](#DLM342619) within 20 working days after receiving a report under subsection [(1)](#DLM342619).
+(3) The Agency must make a decision under subsection [(2)](#DLM342619) within 20 working days after receiving a report under subsection [(1)](#DLM342619).
 
 1989 No 74 s [39L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 43(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 43(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342620"></a>
 
 #### 44 Extension of time to complete remedial action
 
-(1) If the Director is satisfied that reasonable progress is being made towards completing the remedial action required under section [42](#DLM342618), and that adequate interim action has been taken to prevent the death of, or serious injury to, individuals, or significant damage to property, the Director may, by written notice, grant an extension of time to enable that remedial action to be completed.
+(1) If the Agency is satisfied that reasonable progress is being made towards completing the remedial action required under section [42](#DLM342618), and that adequate interim action has been taken to prevent the death of, or serious injury to, individuals, or significant damage to property, the Agency may, by written notice, grant an extension of time to enable that remedial action to be completed.
 
-(2) An extension of time under this section may be granted subject to any conditions or restrictions that the Director considers reasonably necessary to prevent—
+(2) An extension of time under this section may be granted subject to any conditions or restrictions that the Agency considers reasonably necessary to prevent—
 
 - (a) the death of, or serious injury to, individuals; or
 - (b) significant damage to property.
 
 1989 No 74 s [39M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 44(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### Safety assessors
 
@@ -1024,7 +1302,7 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 
 #### 45 Appointment of safety assessors
 
-(1) The Director may appoint 1 or more persons as safety assessors.
+(1) The Agency may appoint 1 or more persons as safety assessors.
 
 (2) An appointment as a safety assessor may be—
 
@@ -1033,22 +1311,36 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 
 (3) An appointment as a safety assessor may state particular matters that the appointed person is to consider or assess.
 
-(4) Before appointing a person as a safety assessor, the Director must be satisfied that the person has the training, knowledge, expertise, and experience to carry out any safety assessment to which that person's appointment relates.
+(4) Before appointing a person as a safety assessor, the Agency must be satisfied that the person has the training, knowledge, expertise, and experience to carry out any safety assessment to which that person's appointment relates.
 
 1989 No 74 s [39G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 45(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342623"></a>
 
 #### 46 Functions and duties of safety assessors
 
-Unless the Director otherwise directs, the functions and duties of safety assessors are to—
+Unless the Agency otherwise directs, the functions and duties of safety assessors are to—
 
-- (a) carry out safety assessments as required by the Director:
+- (a) carry out safety assessments as required by the Agency:
 - (b) prepare reports in accordance with sections [39](#DLM342615) and [43](#DLM342619):
 - (c) identify and report non-compliance with the duties specified in sections [7](#DLM342268) and [10 to 13](#DLM342272), or any rules or regulations:
 - (d) perform any other functions and duties that may be prescribed by regulations or rules made under this Act.
 
 1989 No 74 s [39H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 46: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 46(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342624"></a>
 
@@ -1065,9 +1357,15 @@ Unless the Director otherwise directs, the functions and duties of safety assess
 - (a) the documents or information; or
 - (b) extracts from those documents or that information.
 
-(3) If, at any time, a safety assessor believes that a situation exists, or is about to exist, within the activities of a rail participant that constitutes a risk of the death of, or serious injury to, individuals, or of significant damage to property, the safety assessor must, as soon as is reasonably practicable, advise the Director of that belief and the reasons for that belief.
+(3) If, at any time, a safety assessor believes that a situation exists, or is about to exist, within the activities of a rail participant that constitutes a risk of the death of, or serious injury to, individuals, or of significant damage to property, the safety assessor must, as soon as is reasonably practicable, advise the Agency of that belief and the reasons for that belief.
 
 (4) Nothing in this section limits or affects the privilege against self-incrimination.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342625"></a>
 
@@ -1096,10 +1394,10 @@ Unless the Director otherwise directs, the functions and duties of safety assess
 - (c) must specify its period of validity; and
 - (d) must state the location of the dwellinghouse or marae or building associated with a marae.
 
-(5) A safety assessor exercising the right of access under subsection [(1)](#DLM342625) or the power of entry under subsection [(2)](#DLM342625) must carry a warrant of authority issued by the Director specifying—
+(5) A safety assessor exercising the right of access under subsection [(1)](#DLM342625) or the power of entry under subsection [(2)](#DLM342625) must carry a warrant of authority issued by the Agency specifying—
 
 - (a) the name of that safety assessor and the office or offices held by that safety assessor; and
-- (b) that the safety assessor is authorised by the Director to exercise the power under subsection [(1)](#DLM342625) or subsection [(2)](#DLM342625) to enter vehicles, buildings, and places belonging to, or used by, a rail participant to carry out a safety assessment.
+- (b) that the safety assessor is authorised by the Agency to exercise the power under subsection [(1)](#DLM342625) or subsection [(2)](#DLM342625) to enter vehicles, buildings, and places belonging to, or used by, a rail participant to carry out a safety assessment.
 
 (6) A safety assessor exercising the right of access under subsection [(1)](#DLM342625) or the power of entry under subsection [(2)](#DLM342625) must—
 
@@ -1113,6 +1411,13 @@ Unless the Director otherwise directs, the functions and duties of safety assess
 (8) Nothing in this section limits or affects the privilege against self-incrimination.
 
 1989 No 74 s [39P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 48(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(5)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342626"></a>
 
@@ -1187,13 +1492,13 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 - (d) provide for different classes of licences, and for the endorsement of licences for different purposes, and specify their effect:
 - (e) specify the documentary evidence and other information to be submitted with applications for licences:
 - (f) provide for—
-  - (i) the issue by the Director of identification cards containing any or all of the following:
+  - (i) the issue by the Agency of identification cards containing any or all of the following:
     - (A) photographic images:
     - (B) names and signatures:
     - (C) dates of birth:
     - (D) unique identifiers:
     - (E) any other features for the purpose of verifying or protecting the integrity of the cards; and
-  - (ii) the cards to remain the property of the Director:
+  - (ii) the cards to remain the property of the Agency:
 - (g) specify the medical standards that any or all rail personnel must meet:
 - (h) specify the requirements with respect to fitness for duty, including (but not limited to) the requirements designed to prohibit impairment or incapacity as a result of fatigue, illness, medication, drugs, alcohol, or any other factor:
 - (i) provide for—
@@ -1212,14 +1517,23 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 (3) The rules may—
 
 - (a) provide for the appointment or approval of persons or organisations who are to carry out safety assessments or examinations or tests, certify things, issue rail documents, and provide other services under this Act:
-- (b) require a person who applies for or holds a rail document to satisfy the Director that the person (or individual) is a fit and proper person, and—
+- (b) require a person who applies for or holds a rail document to satisfy the Agency that the person (or individual) is a fit and proper person, and—
   - (i) specify which of the criteria set out in the rules made under section [159(3)](../1998/110-land-transport-act-1998.md#DLM435192) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), and any other criteria, are to be applied in determining whether a person is a fit and proper person:
   - (ii) set out different fit and proper person assessments for different classes of rail documents, applicants, or licence holders:
 - (c) provide for the issue, endorsement, alteration, replacement, surrender, expiry, suspension, and revocation of rail documents.
 
-(4) Subject to the rules, a rail document may be issued, or a document may be recognised as a rail document, by the Director for a period, and subject to the conditions, that the Director considers appropriate in each particular case.
+(4) Subject to the rules, a rail document may be issued, or a document may be recognised as a rail document, by the Agency for a period, and subject to the conditions, that the Agency considers appropriate in each particular case.
 
 1998 No 110 ss [158](../1998/110-land-transport-act-1998.md#DLM435188), [159](../1998/110-land-transport-act-1998.md#DLM435192)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1)(f)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 53(1)(f)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 53(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 53(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342633"></a>
 
@@ -1233,7 +1547,10 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 
 (4) An ordinary rule may—
 
-- (a) require or provide for a matter to be determined, undertaken, or approved by the Authority, Director, or any other person, and empower the Authority, Director, or any other person to impose requirements or conditions on the performance of activities:
+- (a) require or provide for a matter to be determined, undertaken, or approved by the Agency, Agency, or any other person, and empower the Agency, Agency, or any other person to impose requirements or conditions on the performance of activities:
+
+  noted in Queries Database (SH)
+
 - (b) specify standards, procedures, and requirements for the purposes of the rules:
 - (c) impose conditions, restrictions, and prohibitions:
 - (d) specify the definitions, abbreviations, and units of measurement to apply within any or all railways or railway premises:
@@ -1248,6 +1565,12 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 
 1998 No 110 s [160](../1998/110-land-transport-act-1998.md#DLM435194)
 
+<details><summary>Amendment history</summary>
+
+- Section 54(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342634"></a>
 
 #### 55 Procedure concerning ordinary rules
@@ -1256,17 +1579,25 @@ The procedure for making ordinary rules in section [161](../1998/110-land-transp
 
 <a id="DLM342635"></a>
 
-#### 56 Director may make emergency rules
+#### 56 Agency may make emergency rules
 
-(1) The Director may, in accordance with section [163](../1998/110-land-transport-act-1998.md#DLM435198) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (which applies with any necessary modifications), make any emergency rules that the Director considers necessary to alleviate or minimise the risk of the death of, or serious injury to, individuals, or significant damage to property, caused by the operation of a railway or the use of railway premises.
+(1) The Agency may, in accordance with section [163](../1998/110-land-transport-act-1998.md#DLM435198) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (which applies with any necessary modifications), make any emergency rules that the Agency considers necessary to alleviate or minimise the risk of the death of, or serious injury to, individuals, or significant damage to property, caused by the operation of a railway or the use of railway premises.
 
-(2) The Director may not make emergency rules unless it is impractical in the circumstances of the particular case for the Minister to make ordinary rules to effectively alleviate or minimise the risk concerned.
+(2) The Agency may not make emergency rules unless it is impractical in the circumstances of the particular case for the Minister to make ordinary rules to effectively alleviate or minimise the risk concerned.
 
 (3) The Minister may revoke any emergency rule made under subsection [(1)](#DLM342635), and the revocation must be notified as if it were an emergency rule.
 
 (4) An emergency rule is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 1998 No 110 s [162](../1998/110-land-transport-act-1998.md#DLM435197)
+
+<details><summary>Amendment history</summary>
+
+- Section 56 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 56(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 56(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342636"></a>
 
@@ -1281,7 +1612,13 @@ The provisions of sections [164 to 166](../1998/110-land-transport-act-1998.md#D
 Without limiting any other method of proof, the production in proceedings of a copy of the following rules is, in the absence of evidence to the contrary, sufficient evidence of the rules and of the fact that they have been made in accordance with this Act:
 
 - (a) an ordinary rule purporting to have been made by the Minister under sections [49 to 53](#DLM342628); or
-- (b) an emergency rule purporting to have been made by the Director under section [56](#DLM342635).
+- (b) an emergency rule purporting to have been made by the Agency under section [56](#DLM342635).
+
+<details><summary>Amendment history</summary>
+
+- Section 58(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### Regulations
 
@@ -1314,9 +1651,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 60 Regulations relating to fees and charges for rail transport
 
-(1) Without limiting section [59](#DLM342639), regulations may be made under that section prescribing, or providing for the fixing of, fees and charges payable for the purposes of meeting, or assisting in meeting, the costs and expenses incurred by the Authority, the Director, or the Crown in the performance or exercise of functions or powers, or in the performance of duties, or in the provision of services, under this Act or any other enactment relating to rail transport, including, without limitation, costs and expenses relating to any of the following:
+(1) Without limiting section [59](#DLM342639), regulations may be made under that section prescribing, or providing for the fixing of, fees and charges payable for the purposes of meeting, or assisting in meeting, the costs and expenses incurred by the Agency or the Crown in the performance or exercise of functions or powers, or in the performance of duties, or in the provision of services, under this Act or any other enactment relating to rail transport, including, without limitation, costs and expenses relating to any of the following:
 
-- (a) safety assessments (whether or not undertaken by an employee, agent, or contractor of the Authority):
+- (a) safety assessments (whether or not undertaken by an employee, agent, or contractor of the Agency):
 - (b) the maintenance of records and registers:
 - (c) the issuing of licences.
 
@@ -1337,6 +1674,13 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 (5) Regulations under this section may fix or provide for the fixing of the costs referred to in section [41](#DLM342617), but nothing in this section requires those charges to be fixed by or under regulations made under this section, and, in the absence of those regulations, those costs are payable under that section without further authority.
 
 1998 No 110 s [168](../1998/110-land-transport-act-1998.md#DLM435411)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 60(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342641"></a>
 
@@ -1418,7 +1762,7 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 #### 67 Power to prohibit or restrict persons from being involved in rail activities
 
-(1) A District Court Judge may, on the application of the Director or any other person, make an order prohibiting or restricting a person from acting as a rail participant, director of a rail participant, or rail personnel if that person—
+(1) A District Court Judge may, on the application of the Agency or any other person, make an order prohibiting or restricting a person from acting as a rail participant, director of a rail participant, or rail personnel if that person—
 
 - (a) has been convicted of an offence against this Act or the rules or a major transport-related offence, particularly an offence relating to safety; or
 - (b) has failed more than once to comply with this Act or the rules or the conditions of a licence.
@@ -1426,9 +1770,16 @@ If a body corporate is convicted of an offence against this Act, every director 
 (2) An order under this section—
 
 - (a) may be for a specified period of time or without time limit, and may be made on the terms and conditions that the District Court thinks fit; and
-- (b) may be cancelled or varied at any time by the District Court on application by the Director or the affected party.
+- (b) may be cancelled or varied at any time by the District Court on application by the Agency or the affected party.
 
 (3) In proceedings under this section, the District Court may make an order for the payment by a party to the proceedings of the whole or part of the full costs incurred by any other party to the proceedings (including, without limitation, reasonable costs incurred between solicitor and client, fees, and other expenses), and the costs awarded are recoverable as a debt by the party against whom they have been awarded to the party in whose favour they have been awarded.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 67(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342649"></a>
 
@@ -1438,9 +1789,16 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 #### 68 Appeal to District Court
 
-(1) A person who is dissatisfied with a decision relating to that person made by the Director may appeal to a District Court against that decision.
+(1) A person who is dissatisfied with a decision relating to that person made by the Agency may appeal to a District Court against that decision.
 
-(2) For the purposes of subsection [(1)](#DLM342650), the exercise of a power conferred on the Director by a provision of this Act, or a regulation or rule made under this Act, is a decision.
+(2) For the purposes of subsection [(1)](#DLM342650), the exercise of a power conferred on the Agency by a provision of this Act, or a regulation or rule made under this Act, is a decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 68(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342651"></a>
 
@@ -1452,17 +1810,31 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 - (a) a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
 - (b) the Court may—
-  - (i) confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Director that may be necessary to give effect to the Court's decision; or
-  - (ii) refer the matter back to the Director with directions to reconsider the whole or any part of the matter; and
+  - (i) confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Agency that may be necessary to give effect to the Court's decision; or
+  - (ii) refer the matter back to the Agency with directions to reconsider the whole or any part of the matter; and
 - (c) subject to this section, an appeal must be made and determined in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of the District Court made under that Act.
 
 (3) Subject to sections [71](#DLM342653) and [72](#DLM342654), the decision of the District Court on an appeal under section [68](#DLM342650) is final.
 
+<details><summary>Amendment history</summary>
+
+- Section 69(2)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 69(2)(b)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
 <a id="DLM342652"></a>
 
-#### 70 Decision of Director to continue in force pending appeal, etc
+#### 70 Decision of Agency to continue in force pending appeal, etc
 
-A decision of the Director appealed against under section [68](#DLM342650) or section [71](#DLM342653) or section [72](#DLM342654) continues in force pending the determination of the appeal, and no person is excused from complying with a provision of this Act on the grounds that an appeal is pending.
+A decision of the Agency appealed against under section [68](#DLM342650) or section [71](#DLM342653) or section [72](#DLM342654) continues in force pending the determination of the appeal, and no person is excused from complying with a provision of this Act on the grounds that an appeal is pending.
+
+<details><summary>Amendment history</summary>
+
+- Section 70 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 70: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342653"></a>
 
@@ -1878,9 +2250,15 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 - (a) a rate or charge levied under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393); or
 - (b) any shops in, on, over, or under any railway premises.
 
-(3) In this section, **road** includes a motorway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368).
+(3) In this section, **road** includes a motorway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989.
 
 1992 No 111 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 91(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342686"></a>
 
@@ -1935,9 +2313,15 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 #### 95 Information for offences
 
-An information for an offence against this Act may be laid only by the Director or an enforcement officer.
+An information for an offence against this Act may be laid only by the Agency or an enforcement officer.
 
 1989 No 74 s [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 95: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342692"></a>
 
@@ -1945,12 +2329,21 @@ An information for an offence against this Act may be laid only by the Director 
 
 In any proceedings for an offence against this Act,—
 
-- (a) any licence or other rail document issued under this Act or rules may be proved by the production of a copy of the licence or rail document certified to be correct and signed by the Director or by an officer of the Authority authorised in that capacity by the Director:
-- (b) evidence of the contents of the register maintained under section [20](#DLM342283) may be given by a certificate signed by the Director or an officer of the Authority authorised in that behalf by the Director, and every certificate is sufficient evidence of the matters stated in it unless the contrary is proved:
-- (c) the production of a certificate signed by the Director or by an officer of the Authority authorised in that behalf by the Director to the effect that on a specified date a person was or was not the holder of a licence or other rail document is sufficient evidence of the matter certified unless the contrary is proved:
-- (d) until the contrary is proved, it is presumed that a document purporting to have been certified or a certificate purporting to have been given under this section has been certified or given by the Director or by an officer of the Authority authorised by the Director to certify documents or give certificates under this section.
+- (a) any licence or other rail document issued under this Act or rules may be proved by the production of a copy of the licence or rail document certified to be correct and signed by an officer of the Agency authorised in that capacity by the Agency:
+- (b) evidence of the contents of the register maintained under section [20](#DLM342283) may be given by a certificate signed by an officer of the Agency authorised in that capacity by the Agency, and every certificate is sufficient evidence of the matters stated in it unless the contrary is proved:
+- (c) the production of a certificate signed by an officer of the Agency authorised in that capacity by the Agency to the effect that on a specified date a person was or was not the holder of a licence or other rail document is sufficient evidence of the matter certified unless the contrary is proved:
+- (d) until the contrary is proved, it is presumed that a document purporting to have been certified or a certificate purporting to have been given under this section has been certified or given by an officer of the Agency authorised in that capacity by the Agency to certify documents or give certificates under this section.
 
 1989 No 74 s [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 96(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM342693"></a>
 
@@ -2041,7 +2434,13 @@ All fees and other money (not being fines, infringement fees, or other penalties
 
 #### 102 Appointment of enforcement officers
 
-For the purposes of sections [98 to 101](#DLM342695), the Director may, by warrant, appoint an employee of the Authority to be an enforcement officer.
+For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant, appoint an employee of the Agency to be an enforcement officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 102: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### Repeals and transitional provisions
 
@@ -2081,14 +2480,14 @@ For the purposes of sections [98 to 101](#DLM342695), the Director may, by warra
 
 (2) A person to whom this section applies must,—
 
-- (a) not later than 1 month after the commencement of this Act, provide the Director with a written statement of that person's rail activities, including (but not limited to)—
+- (a) not later than 1 month after the commencement of this Act, provide the Agency with a written statement of that person's rail activities, including (but not limited to)—
   - (i) that person's name; and
   - (ii) if the person is an access provider, the location, length, and gauge of the track used by that person, and the location and extent of that person's train control activities; and
 - (b) not later than 11 months after the commencement of this Act, apply for a licence under this Act.
 
 (3) However, if section [109(2)](#DLM343107) applies, that person must comply with the requirements of subsection [(2)](#DLM343103) no later than 1 month after a licence is granted under section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
 
-(4) The Director must issue an interim licence to a person who has provided a written statement specified in subsection [(2)(a)](#DLM343103) not later than 10 working days after receipt of that statement.
+(4) The Agency must issue an interim licence to a person who has provided a written statement specified in subsection [(2)(a)](#DLM343103) not later than 10 working days after receipt of that statement.
 
 (5) The interim licence specified in subsection [(4)](#DLM343103)—
 
@@ -2100,14 +2499,23 @@ For the purposes of sections [98 to 101](#DLM342695), the Director may, by warra
 - (c) expires 24 months after the commencement of this Act or when an application for a licence under this Act is granted (whichever is the sooner); and
 - (d) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under section [17](#DLM342280).
 
-(6) Despite subsection [(5)(c)](#DLM343103), the Director may extend the expiration date of an interim licence if the Director considers it appropriate.
+(6) Despite subsection [(5)(c)](#DLM343103), the Agency may extend the expiration date of an interim licence if the Agency considers it appropriate.
 
 (7) If a person has been issued an interim licence under subsection [(4)](#DLM343103), the person's approved safety system under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) is deemed to be that person's approved safety case for the purposes of this Act until the expiry of the interim licence under subsection [(5)(c)](#DLM343103).
 
 (8) A rail service licence granted under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)—
 
-- (a) continues in effect for a period of 2 months after the commencement of this Act or until the Director issues an interim licence under subsection [(4)](#DLM343103) (whichever is the sooner); and
+- (a) continues in effect for a period of 2 months after the commencement of this Act or until the Agency issues an interim licence under subsection [(4)](#DLM343103) (whichever is the sooner); and
 - (b) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under section [17](#DLM342280).
+
+<details><summary>Amendment history</summary>
+
+- Section 105(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(8)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM343104"></a>
 
@@ -2121,18 +2529,25 @@ For the purposes of sections [98 to 101](#DLM342695), the Director may, by warra
 
 (2) A person to whom this section applies must,—
 
-- (a) not later than 1 month after the commencement of this Act, provide the Director with a written statement of that person's rail activities, including (but not limited to)—
+- (a) not later than 1 month after the commencement of this Act, provide the Agency with a written statement of that person's rail activities, including (but not limited to)—
   - (i) that person's name; and
   - (ii) if the person is an access provider, the location, length, and gauge of the track controlled by that person, and the location and extent of that person's train control activities; and
   - (iii) any details that may be required by the regulations by which that person was prescribed to be a rail participant; and
 - (b) not later than 8 months after the commencement of this Act, apply for a licence under this Act.
 
-(3) The Director must issue an interim licence to a person who has provided the written statement specified in subsection [(2)(a)](#DLM343104) not later than 10 working days after receipt of that statement.
+(3) The Agency must issue an interim licence to a person who has provided the written statement specified in subsection [(2)(a)](#DLM343104) not later than 10 working days after receipt of that statement.
 
 (4) An interim licence issued under subsection [(3)](#DLM343104)—
 
 - (a) expires 18 months after the commencement of this Act or when an application for a licence under this Act is granted (whichever is the sooner); and
 - (b) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under section [17](#DLM342280).
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 106(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM343105"></a>
 
@@ -2145,17 +2560,25 @@ A safety audit report must be completed as if the relevant provisions of the [Tr
 
 <a id="DLM343106"></a>
 
-#### 108 Decisions of Director under [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+#### 108 Decisions of Agency under [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
-(1) If the Director made a decision in respect of a rail participant under a provision of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) that has been repealed by this Act, that decision continues to have effect as if the provisions under which it was made had not been repealed.
+(1) If the Agency made a decision in respect of a rail participant under a provision of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) that has been repealed by this Act, that decision continues to have effect as if the provisions under which it was made had not been repealed.
 
 (2) A decision-making process commenced under the provisions of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) must continue under that Act if—
 
-- (a) the Director has notified a rail participant of a proposed decision to—
+- (a) the Agency has notified a rail participant of a proposed decision to—
   - (i) require a variation of an approved safety system under section [6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); or
   - (ii) revoke a rail service licence under section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); or
   - (iii) impose conditions on or suspend a rail service licence under section [39D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); and
 - (b) the final determination of that decision is still pending at the date of commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 108 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 108(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 108(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM343107"></a>
 
@@ -2533,12 +2956,16 @@ Insert in regulation [2](../../../secondary-legislation/pco-drafted/1976/227-tra
 
 .
 
-**Legislative history**
+**Notes**
 
-8 July 2003 Introduction (Bill 65-1)
+### 1 General
 
-31 July 2003 First reading and referral to the Transport and Industrial Relations Committee
+This is an eprint of the Railways Act 2005. It incorporates all the amendments to the Railways Act 2005 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-9 August 2004 Reported from Transport and Industrial Relations Committee
+### 2 About this eprint
 
-12 April 2005 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
