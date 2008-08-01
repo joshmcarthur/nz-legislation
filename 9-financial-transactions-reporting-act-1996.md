@@ -9,9 +9,15 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 1 April 1996
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -73,7 +79,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
-**conveyancing practitioner**
+**conveyancing practitioner** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **Customs officer** has the same meaning as it has in section 2(1) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
@@ -106,13 +112,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Financial institution** has the meaning given to it by section [3](#DLM373873) of this Act
 
-**incorporated conveyancing firm**
+**incorporated conveyancing firm** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
-**incorporated law firm**
+**incorporated law firm** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **Industry organisation** means any organisation the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of financial institution
 
-**Lawyer** means a practitioner within the meaning of section 2 of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+**lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **Life insurance policy** means a policy within the meaning of section 2 of the [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542)
 
@@ -146,10 +152,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Real estate agent** has the same meaning as it has in section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
 
-**Real estate transaction** means any matter that involves any work that, by virtue of section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), may be done only—
+**real estate transaction** means any matter that involves any work that, by virtue of [sections 35](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365745) and [36(2)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365747) of the Lawyers and Conveyancers Act 2006, may be done only—
 
-- (a) By or under the supervision of a lawyer who holds a current practising certificate; or
-- (b) By a real estate agent who holds a licence in force under the Real Estate Agents Act 1976:
+- (a) by or under the supervision of a lawyer; or
+- (b) by an incorporated law firm; or
+- (c) by or under the supervision of a conveyancing practitioner; or
+- (d) by an incorporated conveyancing firm; or
+- (e) by a real estate agent who holds a licence in force under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
 
 **Search warrant** means a warrant issued under section [44](#DLM374171) of this Act
 
@@ -186,6 +195,16 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (2) For the purposes of this Act, a person becomes a facility holder in relation to a facility when that person is first able to use the facility to conduct transactions.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **conveyancing practitioner**: inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) **incorporated conveyancing firm**: inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) **incorporated law firm**: inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) **real estate transaction**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
+
 <a id="DLM373873"></a>
 
 #### 3 Definition of **financial institution**
@@ -211,10 +230,12 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (iii) Acting as trustee in respect of funds of other persons:
   - (iv) Dealing in life insurance policies:
   - (v) Providing financial services that involve the transfer or exchange of funds, including (without limitation) payment services, foreign exchange services, or risk management services (such as the provision of forward foreign exchange contracts); but not including the provision of financial services that consist solely of the provision of financial advice:
-- (l) A lawyer, but only to the extent that the lawyer receives funds in the course of that person's business—
-  - (i) For the purposes of deposit or investment; or
-  - (ii) For the purpose of settling real estate transactions:
-- (la) *\[Not-in-force\]*
+- (l) a lawyer or an incorporated law firm, but only to the extent that the lawyer or incorporated law firm receives funds in the course of his, her, or its business—
+  - (i) for the purposes of deposit or investment; or
+  - (ii) for the purpose of settling real estate transactions:
+- (la) a conveyancing practitioner or incorporated conveyancing firm, but only to the extent that the conveyancing practitioner or incorporated conveyancing firm receives funds in the course of his, her, or its business—
+  - (i) for the purposes of deposit or investment; or
+  - (ii) for the purpose of settling real estate transactions:
 - (m) An accountant, but only to the extent that the accountant receives funds in the course of that person's business for the purposes of deposit or investment.
 
 (2) A person shall not be regarded as a financial institution for the purposes of this Act merely because that person carries on business as a security guard within the meaning of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the [Private Investigators and Security Guards Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md).
@@ -223,6 +244,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 - Subsection (1)(e) was substituted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
 - Subsection (1)(j) was substituted, as from 1 August 2003, by section [69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) Racing Act 2003 (2003 No 3). *See* sections [71 to 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2003/134-racing-act-commencement-order-2003.md#DLM192584) [Racing Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/134-racing-act-commencement-order-2003.md#DLM192579) (SR 2003/134).
+- Section 3(1)(l): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1)(la): inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -1498,3 +1521,17 @@ The name, position, phone number, and fax number of the person who prepared the 
 #### 11
 
 If applicable, the branch name, address, and telephone number of the financial institution which provided the facility involved in the transaction or the financial institution through which the transaction was conducted, as the case may be.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Financial Transactions Reporting Act 1996 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
