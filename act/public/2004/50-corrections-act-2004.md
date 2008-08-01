@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2008-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 3 June 2004
 
@@ -171,7 +171,7 @@ This Act is the Corrections Act 2004.
 
 **legal adviser**—
 
-- (a) means a person holding a current practising certificate under section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) who represents a prisoner; and
+- (a) means a lawyer (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) who represents a prisoner; and
 - (b) includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member at a court-martial or other proceedings
 
 **mail** means any letter, package, parcel, or postcard sent or delivered to or by a prisoner
@@ -358,6 +358,7 @@ This Act is the Corrections Act 2004.
 
 - Subsection (1) was amended, as from 15 December 2005, by section [3](../2005/97-corrections-amendment-act-2005.md#DLM361178) Corrections Amendment Act 2005 (2005 No 97) by substituting “Act” for “section” where it first appears.
 - Section 3(1) **Independent Police Conduct Authority**: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) **legal adviser** paragraph (a): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) **official agency** paragraph (i): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **person under control or supervision** second paragraph (a): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) **person under control or supervision** second paragraph (b): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -4967,12 +4968,6 @@ Omit from section [13A(2)(b)](../1908/25-commissions-of-inquiry-act-1908.md#DLM1
 
 *\[Repealed\]*
 
-<details><summary>Amendment history</summary>
-
-- Coroners Act 1988: this item was repealed, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
-
-</details>
-
 <a id="DLM297198"></a>
 
 ###### [Courts Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966) (1953 No 100)
@@ -5601,6 +5596,12 @@ Omit from section [35(3)(a)](../2002/39-victims-rights-act-2002.md#DLM158514) th
 
 Omit from section [87(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) the words “penal institution” and substitute the word “prison”.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2  **Coroners Act 1988**: repealed, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38) .
+
+</details>
+
 <a id="DLM297786"></a>
 
 ## Schedule 3 Regulations amended
@@ -5777,12 +5778,6 @@ s [208](#DLM297138)
 
 *\[Repealed\]*
 
-<details><summary>Amendment history</summary>
-
-- Coroners Act 1988: this item was repealed, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
-
-</details>
-
 <a id="DLM298006"></a>
 
 ###### [Crimes Amendment Act (No 2) 1997](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418002) (1997 No 93)
@@ -5841,6 +5836,12 @@ So much of the Schedule as relates to the Penal Institutions Act 1954.
 
 ###### Penal Institutions Act 1954 (1954 No 51)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 **Coroners Act 1988**: repealed, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+
+</details>
+
 <a id="DLM298016"></a>
 
 #### Part 2 Regulations revoked
@@ -5853,11 +5854,11 @@ So much of the Schedule as relates to the Penal Institutions Act 1954.
 
 ### 1 General
 
-This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Corrections Act 2004 as at 9 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Corrections Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
@@ -5868,3 +5869,5 @@ Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 2
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
