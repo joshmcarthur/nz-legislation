@@ -10,9 +10,9 @@ gazetted: "1976-08-12"
 
 # Traffic Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2008
+**Version as at:** 1 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -46,6 +46,8 @@ In these regulations, unless the context otherwise requires,—
 
 **Adjustable spot lamp** means a lamp to provide a narrow beam of light that may be aimed at will by the driver
 
+**Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
+
 **All terrain vehicle** means a special purpose vehicle (with or without motor cycle controls and equipment) that—
 
 - (a) Is principally designed for off-road use; and
@@ -61,27 +63,10 @@ In these regulations, unless the context otherwise requires,—
 
 **Approved**—
 
-- (a) In relation to child restraints, means approved by the Authority under section [77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act:
-- (b) In relation to any other appliance, apparatus, device, system, component, equipment, or fitting, means approved by the Authority under these regulations:
-
-<details><summary>Amendment history</summary>
-
-- Approved: this definition was substituted, as from 1 September 1984, by regulation 3(1) Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
-- Approved: this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Approved: this definition was amended, as from 1 April 2002, by regulation [5](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113149) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44) by omitting the words “seat belts and”.
-
-</details>
+- (a) In relation to child restraints, means approved by the Agency under section [77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act:
+- (b) In relation to any other appliance, apparatus, device, system, component, equipment, or fitting, means approved by the Agency under these regulations:
 
 **Articulated vehicle** means any motor vehicle with a trailer attached, so that part of the trailer is superimposed upon the motor vehicle and a substantial part of the weight of the trailer and of its load is borne by the motor vehicle. Such a trailer shall be called a semi-trailer
-
-**Authority** means Land Transport New Zealand established by section [66](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)
-
-<details><summary>Amendment history</summary>
-
-- Authority: this definition was inserted, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
-- Authority: this definition was substituted, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
 
 **Auxiliary headlamp** means a forward-facing lamp used under certain conditions to replace the headlamps; and includes a fog-lamp, being a vehicle-lamp providing illumination in conditions of fog, snow, cloud, or other atmospheric conditions which reduce visibility
 
@@ -136,15 +121,6 @@ In these regulations, unless the context otherwise requires,—
 **Cycle** means a vehicle having at least 2 wheels and designed to be propelled solely by the muscular energy of the rider
 
 **Direction-indicator lamp** means a lamp used for signalling an intention to change direction to the right or to the left
-
-**Director** means the Director of Land Transport appointed under section 24 of the Land Transport Act 1993
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was inserted, as from 20 August 1993, by section 24 Land Transport Act 1993 (1993 No 88).
-- Director: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
 
 **Driver** means the driver of a vehicle; and includes the rider of a motor cycle or moped or cycle; and **drive** has a corresponding meaning
 
@@ -201,14 +177,8 @@ for the purpose of separating opposing traffic
 **Gross vehicle mass**, in relation to any vehicle, means the greatest of the following masses
 
 - (a) The mass specified as the gross vehicle mass by the manufacturer of the vehicle:
-- (b) The mass specified as the gross vehicle mass of the vehicle, or of a vehicle of that kind, by the Director by notice in writing to the owner:
+- (b) The mass specified as the gross vehicle mass of the vehicle, or of a vehicle of that kind, by the Agency by notice in writing to the owner:
 - (c) The mass of the vehicle, together with the load that the vehicle is for the time being carrying, including any equipment and accessories:
-
-<details><summary>Amendment history</summary>
-
-- Gross vehicle mass: this definition was inserted, as from 1 September 1999, by regulation [2](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290118) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-
-</details>
 
 **Headlamp** means a forward-facing vehicle lamp displaying a beam of light substantially white or amber in colour to provide illumination of the road ahead, incorporating one or both of—
 
@@ -327,13 +297,7 @@ Provided also that at a roundabout or rotary junction the approaches to which ar
 - (a) a vehicle that—
   - (i) is designed and constructed (not merely adapted) for use by persons who require mobility assistance due to a physical or neurological impairment; and
   - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
-- (b) a vehicle that the Director has declared under section [168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) to be a mobility device
-
-<details><summary>Amendment history</summary>
-
-- mobility device: this definition was inserted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-
-</details>
+- (b) a vehicle that the Agency has declared under section [168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) to be a mobility device
 
 **Moped** means a motor vehicle running on 2 or 3 wheels that is fitted with a motor having a power output not exceeding 2 kilowatts and is designed to be ridden at a speed not exceeding 50 kilometres per hour under normal conditions of use
 
@@ -345,13 +309,7 @@ Provided also that at a roundabout or rotary junction the approaches to which ar
 
 **Motorcar** means a motor vehicle (other than a motor cycle or moped) designed exclusively or principally for the carriage of persons not exceeding 9 in number inclusive of the driver; and includes a motor vehicle which is designed principally for the carriage of passengers but which has rear doors and collapsible rear seats
 
-**Motor cycle** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and includes an all terrain vehicle (irrespective of the number of wheels on the vehicle); and includes any vehicle with motor-cycle controls declared by the Authority to be a motor cycle, but does not include a moped
-
-<details><summary>Amendment history</summary>
-
-- Motor cycle: this definition was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”, and by regulation 2 Traffic Regulations 1976, Amendment No 25 (SR 1993/295) by inserting the words “and includes an all terrain vehicle (irrespective of the number of wheels on the vehicle);”.
-
-</details>
+**Motor cycle** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and includes an all terrain vehicle (irrespective of the number of wheels on the vehicle); and includes any vehicle with motor-cycle controls declared by the Agency to be a motor cycle, but does not include a moped
 
 **Motor vehicle** means a vehicle drawn or propelled by mechanical power; and includes a trailer; but does not include—
 
@@ -361,16 +319,8 @@ Provided also that at a roundabout or rotary junction the approaches to which ar
 - (d) A trailer running on 1 wheel and designed exclusively as a speed-measuring device or for testing the wear of vehicle tyres; or
 - (e) A vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
 - (f) A pedestrian-controlled machine; or
-- (g) a vehicle that the Director has declared is not a motor vehicle under section [168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); or
+- (g) a vehicle that the Agency has declared is not a motor vehicle under section [168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); or
 - (h) a mobility device
-
-<details><summary>Amendment history</summary>
-
-- Motor vehicle: paragraph (b) of this definition was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraph (f) of this definition was amended, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraphs (g) and (h) of this definition were inserted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-
-</details>
 
 **Mudguard** means that fitting (inclusive of any portion of the vehicle and of any flaps attached) which services to intercept material thrown up by a wheel more or less in the plane of the wheel and which is of an effective width not less than the total width of the tyre or tyres on that wheel
 
@@ -447,13 +397,7 @@ and **park** has a corresponding meaning
 
 - (a) In relation to a vehicle with only one non-steering axle, means that axle:
 - (b) In relation to a vehicle with 2 or more non-steering axles, means a horizontal line at right angles to the longitudinal centre-line of the vehicle and midway between the first and last non-steering axles:
-- (c) In relation to a vehicle with no non-steering axle, means a horizontal line at right angles to the longitudinal centre-line of the vehicle at a point to be determined by the Authority:
-
-<details><summary>Amendment history</summary>
-
-- Rear axis: this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-
-</details>
+- (c) In relation to a vehicle with no non-steering axle, means a horizontal line at right angles to the longitudinal centre-line of the vehicle at a point to be determined by the Agency:
 
 **Reflective material** means any material or surface that reflects a beam of light generally parallel to the path of the beam and in an opposite direction to that path
 
@@ -590,15 +534,7 @@ and **park** has a corresponding meaning
 
 **Tractor** means a motor vehicle (not being a traction engine) designed exclusively for traction at speeds not exceeding 50 kilometres an hour
 
-**Traffic officer** means an **enforcement officer** under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) (other than a person who is appointed to that office by the Director of Land Transport by warrant under section [208](../../../act/public/1998/110-land-transport-act-1998.md#DLM435637) of that Act)
-
-<details><summary>Amendment history</summary>
-
-- Traffic officer: this definition was substituted, as from 1 July 1992, by regulation 2(4) Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
-- Traffic officer: this definition was further substituted, as from 3 May 1999, by regulation [2](../1999/83-traffic-amendment-regulations-no-2-1999.md#DLM278637) Traffic Amendment Regulations (No 2) 1999 (SR 1999/83).
-- Traffic officer: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
+**Traffic officer** means an **enforcement officer** under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) (other than a person who is appointed to that office by the Agency by warrant under section [208](../../../act/public/1998/110-land-transport-act-1998.md#DLM435637) of that Act)
 
 **Traffic sign**
 
@@ -635,22 +571,9 @@ Provided that if a roadway is marked with a centre line or lane line to show the
 - (e) Any pedestrian controlled lawnmower or any agricultural machinery not propelled by mechanical power:
 - (f) Any article of furniture:
 - (g) Any invalid wheel-chair not propelled by mechanical power:
-- (h) Any other contrivance specified by the Authority by notice in the *Gazette*:
+- (h) Any other contrivance specified by the Agency by notice in the *Gazette*:
 
-<details><summary>Amendment history</summary>
-
-- Vehicle: paragraph (d) of this definition was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Vehicle: paragraph (h) of this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-
-</details>
-
-**Vehicle compliance certifier** means a person appointed by the Director under land transport rules to certify motor vehicles in accordance with those rules
-
-<details><summary>Amendment history</summary>
-
-- Vehicle compliance certifier: this definition was inserted, as from 1 March 1999, by regulation [2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) Traffic Amendment Regulations 1999 (SR 1999/29).
-
-</details>
+**Vehicle compliance certifier** means a person appointed by the Agency under land transport rules to certify motor vehicles in accordance with those rules
 
 **Warrant of appointment**
 
@@ -690,6 +613,40 @@ Provided that if a roadway is marked with a centre line or lane line to show the
 Other expressions defined in the Act have the meaning so defined.
 
 SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2; SR 1964/208, regs 2, 3, 4; SR 1967/28, reg 2
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Approved: this definition was substituted, as from 1 September 1984, by regulation 3(1) Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
+- Approved: this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
+- Approved: this definition was amended, as from 1 April 2002, by regulation [5](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113149) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44) by omitting the words “seat belts and”.
+- Regulation 2 **approved** paragraph (a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **approved** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **Authority**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Gross vehicle mass: this definition was inserted, as from 1 September 1999, by regulation [2](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290118) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
+- Regulation 2 **gross vehicle mass** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- mobility device: this definition was inserted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 2 **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **motor cycle**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Motor cycle: this definition was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”, and by regulation 2 Traffic Regulations 1976, Amendment No 25 (SR 1993/295) by inserting the words “and includes an all terrain vehicle (irrespective of the number of wheels on the vehicle);”.
+- Motor vehicle: paragraph (b) of this definition was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraph (f) of this definition was amended, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraphs (g) and (h) of this definition were inserted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 2 **motor vehicle** paragraph (g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Rear axis: this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
+- Regulation 2 **rear axis** paragraph (c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Traffic officer: this definition was substituted, as from 1 July 1992, by regulation 2(4) Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
+- Traffic officer: this definition was further substituted, as from 3 May 1999, by regulation [2](../1999/83-traffic-amendment-regulations-no-2-1999.md#DLM278637) Traffic Amendment Regulations (No 2) 1999 (SR 1999/83).
+- Regulation 2 **traffic officer**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Traffic officer: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Vehicle: paragraph (d) of this definition was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 2 **vehicle** paragraph (h): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Vehicle: paragraph (h) of this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
+- Vehicle compliance certifier: this definition was inserted, as from 1 March 1999, by regulation [2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 2 **vehicle compliance certifier**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM50821"></a>
 
@@ -1125,7 +1082,6 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 <details><summary>Amendment history</summary>
 
 - Regulation 29: revoked, on 26 June 2008, by [regulation 4](../2008/133-traffic-amendment-regulations-2008.md#DLM1341007) of the Traffic Amendment Regulations 2008 (SR 2008/133).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2399,17 +2355,20 @@ SR 1956/217, reg 54
 
 <a id="DLM51709"></a>
 
-#### 88 Approval of appliances, etc, by Authority
+#### 88 Approval of appliances, etc, by Agency
 
-(1) The Authority may, by notice in the *Gazette*, approve of any appliance, apparatus, or device, or any type of appliance, apparatus, or device, for use under these regulations.
+(1) The Agency may, by notice in the *Gazette*, approve of any appliance, apparatus, or device, or any type of appliance, apparatus, or device, for use under these regulations.
 
 (2) The use of an appliance, apparatus, or device so approved or of a type so approved shall, while it is properly maintained in efficient working order and the conditions (if any) of the approval are complied with, be deemed to be a sufficient compliance with these regulations.
 
-(3) Any approval given by the Authority under this regulation may be at any time amended or withdrawn by the Authority by notice in the *Gazette*.
+(3) Any approval given by the Agency under this regulation may be at any time amended or withdrawn by the Agency by notice in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 88 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 88 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
+- Regulation 88(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 88(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2447,11 +2406,11 @@ SR 1956/217, reg 54
 
 #### 90 Exemptions from equipment requirements
 
-(1) The Director may from time to time, by notice in the *Gazette*, grant exemption in respect of any specified motor vehicle or any specified class of motor vehicle from any of the requirements relating to equipment prescribed by this Part of these regulations, subject to such conditions as he thinks fit to impose.
+(1) The Agency may from time to time, by notice in the *Gazette*, grant exemption in respect of any specified motor vehicle or any specified class of motor vehicle from any of the requirements relating to equipment prescribed by this Part of these regulations, subject to such conditions as it thinks fit to impose.
 
-(2) The Director, or any person appointed by him for the purpose, or any controlling authority in respect of a vehicle operating only on roads under its control, may in special circumstances grant exemption in respect of any specified motor vehicle from any of the requirements relating to equipment prescribed by this Part of these regulations.
+(2) The Agency, or any person appointed by itfor the purpose, or any controlling authority in respect of a vehicle operating only on roads under its control, may in special circumstances grant exemption in respect of any specified motor vehicle from any of the requirements relating to equipment prescribed by this Part of these regulations.
 
-(3) Every exemption under subclause [(2)](#DLM51715) of this regulation shall be subject to such conditions as to the route to be followed, time during which the vehicle may be operated, or other conditions as the Director or person so appointed by him or the controlling authority, as the case may be, thinks fit to impose.
+(3) Every exemption under subclause [(2)](#DLM51715) of this regulation shall be subject to such conditions as to the route to be followed, time during which the vehicle may be operated, or other conditions as the Agency or any person appointed by it or the controlling authority, as the case may be, thinks fit to impose.
 
 (4) Until the 1st day of August 1977, this Part of these regulations shall apply with respect to every motor cycle fitted with a motor the total piston displacement of which does not exceed 60cm<sup>3</sup> and first registered before the commencement of these regulations as if it were a power cycle.
 
@@ -2460,7 +2419,10 @@ SR 1956/217, reg 25A; SR 1960/27, reg 2(1)
 <details><summary>Amendment history</summary>
 
 - Regulation 90 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
+- Regulation 90(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1) was amended by regulation 7 Traffic Regulations 1976, Amendment No 18 (SR 1988/326) by inserting the words “specified motor vehicle or any”.
+- Regulation 90(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 90(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3705,11 +3667,12 @@ SR 1956/217, reg 25A; SR 1960/27, reg 2(1)
 
 (1) In this regulation the term **trial** means a motor-vehicle reliability trial which exceeds any continuous period of 12 hours, being an organised contest where drivers of motor vehicles compete in driving their vehicles over defined routes and against time schedules for the routes.
 
-(2) Not later than 1 month before the first day fixed for a trial, the organiser of the trial shall supply to the Authority full particulars of the routes and time schedules proposed for the trial, and the organiser shall not proceed with the trial and no person shall drive a motor vehicle in the trial until the Authority has approved, for the purposes of road safety and the protection of the roads over which the trial is to take place, of the routes and time schedules finally issued by the organiser for the information of the drivers.
+(2) Not later than 1 month before the first day fixed for a trial, the organiser of the trial shall supply to the Agency full particulars of the routes and time schedules proposed for the trial, and the organiser shall not proceed with the trial and no person shall drive a motor vehicle in the trial until the Agency has approved, for the purposes of road safety and the protection of the roads over which the trial is to take place, of the routes and time schedules finally issued by the organiser for the information of the drivers.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 132 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
+- Regulation 132(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3742,10 +3705,11 @@ SR 1956/217, reg 20; SR 1958/115, reg 7
 
 #### 135 Coroner's proceedings
 
-A copy of the reports of all proceedings before any Coroner arising out of any motor accident and of the Coroner's findings relative thereto shall be forwarded on request to the Director by the chief executive of the Department for Courts.
+A copy of the reports of all proceedings before any Coroner arising out of any motor accident and of the Coroner's findings relative thereto shall be forwarded on request to the Agency by the chief executive of the Department for Courts.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 135: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 135 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the first occurrence of the word “Secretary” and was further amended, as from 1 July 1995, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the Department for Courts” for the words “Secretary for Justice”.
 
 </details>
@@ -3951,7 +3915,7 @@ Regs [49A](#DLM51199), [84](#DLM51667), [90G](#DLM51743), [90K](#DLM51765)
 |  | *Matter in Respect of Which Fee Payable* | *Fee (inclusive of goods and services tax)* |
 | --- | --- | --- |
 |  |  | $ |
-| 1. | Fee payable under regulation [49A](#DLM51199) to Director for— |  |
+| 1. | Fee payable under regulation [49A](#DLM51199) to Agency for— |  |
 |  | (a) Application for a specific approval | 22.50 |
 |  | (b) The issue of a specific approval | 9.00 |
 | 2. | Fee payable under regulation [49A](#DLM51199) to road controlling authority for specific approval | 33.75 |
@@ -3964,6 +3928,12 @@ Regs [49A](#DLM51199), [84](#DLM51667), [90G](#DLM51743), [90K](#DLM51765)
 |  | (b) Annual fee for inspection of authorised agency under regulation [90G(8)](#DLM51743) | 74.50 |
 |  | (c) Application fee for approval of agency under regulation [90G(9)](#DLM51743) | 110.00 |
 | 8. | Fee for the issue of a duplicate inspection certificate under regulation [90K(4)](#DLM51765) | 5.12 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A item 1: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM52481"></a>
 
@@ -4153,12 +4123,14 @@ Date of notification in Gazette: 12 August 1976.
 
 ### 1 General
 
-This is an eprint of the Traffic Regulations 1976. It incorporates all the amendments to the Traffic Regulations 1976 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Traffic Regulations 1976. It incorporates all the amendments to the Traffic Regulations 1976 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Traffic Amendment Regulations 2008](../2008/133-traffic-amendment-regulations-2008.md#DLM1341000) (SR 2008/133)
