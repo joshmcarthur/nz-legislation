@@ -9,9 +9,9 @@ assent: "1958-10-03"
 
 # Police Act 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/109-police-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/109-police-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/109/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/109-police-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/109-police-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/109/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 3 October 1958
 
@@ -2801,13 +2801,19 @@ The person designated under clause [5](#DLM323027) is, in this schedule, referre
 
 #### 9 Negotiators
 
-(1) No barrister or solicitor who holds a practising certificate for the time being in force under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), whether that barrister or solicitor is acting under a power of attorney or otherwise, is allowed to act as a negotiator unless the parties agree.
+(1) No barrister or solicitor who holds a practising certificate for the time being in force under the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), whether that barrister or solicitor is acting under a power of attorney or otherwise, is allowed to act as a negotiator unless the parties agree.
 
 (2) Nothing in subclause [(1)](#DLM323032) prevents a person acting as a negotiator where that person is acting substantially as an employer or employee rather than as a barrister or solicitor.
 
 (3) The mediator may permit any other person to act for a negotiator who is unable to attend any negotiations.
 
 (4) The powers and functions of the parties to negotiate the claim, and of the mediator, are not affected by any vacancy in the office of negotiator for either party.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9(1): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM323033"></a>
 
@@ -3026,12 +3032,14 @@ Section [87(1)](#DLM322782)
 
 ### 1 General
 
-This is an eprint of the Police Act 1958. It incorporates all the amendments to the Police Act 1958 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Police Act 1958. It incorporates all the amendments to the Police Act 1958 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
