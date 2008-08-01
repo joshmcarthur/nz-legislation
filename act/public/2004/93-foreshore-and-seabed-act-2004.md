@@ -9,9 +9,15 @@ assent: "2004-11-24"
 
 # Foreshore and Seabed Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/93-foreshore-and-seabed-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/93-foreshore-and-seabed-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/93/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/93-foreshore-and-seabed-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/93-foreshore-and-seabed-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/93/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 24 November 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -154,7 +160,7 @@ In this Act, unless the context otherwise requires,—
 **road**—
 
 - (a) has the same meaning as in section [315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and
-- (b) includes a motorway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368)
+- (b) includes a motorway within the meaning of [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989
 
 **specified freehold interest** means an interest that, immediately before the commencement of this section, a person other than the Crown or a local authority has as the owner of—
 
@@ -171,6 +177,12 @@ In this Act, unless the context otherwise requires,—
 **tikanga Maori** has the same meaning as in section [4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
 
 **wahi tapu** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **road** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM320214"></a>
 
@@ -2063,14 +2075,16 @@ Insert, after subsection [(3)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291
 
 > (3A) Before making an order for payment under subsection (3)(a) in relation to a proceeding under the Foreshore and Seabed Act 2004, the Court must take into account the financial position of the whanau, hapu, or iwi on whose behalf the order is made.
 
-**Legislative history**
+**Notes**
 
-8 April 2004 Introduction (Bill 129–1)
+### 1 General
 
-6 May 2004 First reading and referral to Fisheries and Other Sea-related Legislation Committee
+This is an eprint of the Foreshore and Seabed Act 2004. It incorporates all the amendments to the Foreshore and Seabed Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-4 November 2004 Reported from Fisheries and Other Sea-related Legislation Committee
+### 2 About this eprint
 
-16 November 2004 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-24 November 2004 Royal assent
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
