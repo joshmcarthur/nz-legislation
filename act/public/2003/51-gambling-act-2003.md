@@ -9,9 +9,15 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 18 September 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -4487,7 +4493,7 @@ A Gambling Commission is established.
 
 (1) All Gambling Commissioners must have, in the opinion of the Minister, the knowledge, skills, and experience to enable them to assist in undertaking the functions, powers, and responsibilities of the Gambling Commission.
 
-(2) Additionally, the Chief Gambling Commissioner must be, or have been, a barrister and solicitor of the High Court of New Zealand with at least 7 years' legal experience as defined in section [55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+(2) Additionally, the Chief Gambling Commissioner must be, or have been, a barrister and solicitor of the High Court of New Zealand with at least 7 years' legal experience that meets the requirements of rules made, under the Lawyers and Conveyancers Act 2006, for the purposes of [section 30](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of that Act.
 
 (3) A proposed Gambling Commissioner must disclose to the Minister, before appointment,—
 
@@ -4496,6 +4502,12 @@ A Gambling Commission is established.
 - (c) whether or not the proposed appointee has been convicted of an offence in New Zealand or overseas.
 
 (4) A Gambling Commissioner must disclose to the Minister any interest, other appointment or conviction referred to in subsection [(3)](#DLM209713) that arises during the term of the Commissioner's appointment.
+
+<details><summary>Amendment history</summary>
+
+- Section 222(2): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM209714"></a>
 
@@ -8765,16 +8777,16 @@ Insert in section [87(5)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM35
 
 Repeal the item in Schedule [2](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411389) that relates to the Gaming and Lotteries Act 1977 and substitute “Gambling Act 2003, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of a gaming machine within the meaning of that Act”.
 
-**Legislative history**
+**Notes**
 
-19 February 200 Introduction (Bill 200-1)
+### 1 General
 
-26 February 2002 First reading and referral to Government Administration Committee
+This is an eprint of the Gambling Act 2003. It incorporates all the amendments to the Gambling Act 2003 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-19 November 2002 Reported from Government Administration Committee (Bill 200-2)
+### 2 About this eprint
 
-12 August 2003 Second reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-9 September 2003 Committee of the whole House (Bill 200-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-11 September 2003 Third reading
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
