@@ -2,6 +2,7 @@
 title: "Heavy Motor Vehicle Regulations 1974"
 work: "secondary-legislation/pco-drafted/1974/218"
 number: "SR 1974/218"
+made: "1974-08-26"
 gazetted: "1974-08-29"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1974-08-29"
 
 # Heavy Motor Vehicle Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Transport
 
@@ -29,14 +36,7 @@ PURSUANT to sections [77](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Authority** means Land Transport New Zealand established by section [66](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)
-
-<details><summary>Amendment history</summary>
-
-- Authority: this definition was inserted by section 35(3) Land Transport Act 1993 (1993 No 88).
-- Authority: this definition was substituted, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
+**Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
 **Axle** means one or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway
 
@@ -57,15 +57,6 @@ PURSUANT to sections [77](https://github.com/joshmcarthur/nz-legislation/blob/gu
 </details>
 
 **Controlling authority**, in relation to any road, means the authority, body, or person or persons having control of the road; and includes any person acting under and within the terms of any delegation or authorisation given by a controlling authority
-
-**Director** means the Director of Land Transport appointed under section 24 of the Land Transport Act 1993
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was inserted by section 35(3) Land Transport Act 1993 (1993 No 88).
-- Director: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
 
 **Heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) the gross laden weight of which exceeds 3,500 kg; but does not include a traction engine or vehicle designed solely or principally for the use of fire brigades in attendance at fires
 
@@ -190,12 +181,16 @@ PURSUANT to sections [77](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 Provided that in the case of a heavy motor vehicle used for the carriage of school children and their teachers and for no other purpose, each school child shall be deemed to weigh 34kg, and each teacher and the driver shall be deemed to weigh 68kg each.
 
-(4) References in these regulations to the terms **Board** and **National Roads Board** shall, in respect of matters occurring on and after the 1st day of October 1989, be read as references to Transit New Zealand established under the [Transit New Zealand Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173368).
+(4) References in these regulations to the terms **Board** and **National Roads Board** shall, in respect of matters occurring on and after the 1st day of October 1989, be read as references to the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2(1) **Authority**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2(1) **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 was substituted by regulation 2(1) Heavy Motor Regulations 1974, Amendment No 6 (SR 1989/179).
 - Regulation 2(4) was inserted by regulation 2(3) Heavy Motor Regulations 1974, Amendment No 7 (SR 1989/309).
+- Regulation 2(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -214,34 +209,34 @@ Provided that in the case of a heavy motor vehicle used for the carriage of scho
 (3) Subject to subclause [(19)](#DLM44363) of this regulation, Class C shall comprise roads—
 
 - (a) That would be likely to suffer excessive damage by heavy motor vehicles if classified in Class I; and
-- (b) Are classified in Class C by the Authority.
+- (b) Are classified in Class C by the Agency.
 
-(4) The Board may at any time require the Authority to alter the classification of any state highway. Any other controlling authority having the control of any road may at any time apply to the Authority to approve a proposal of the controlling authority that the classification of the road be altered.
+(4) The Board may at any time require the Agency to alter the classification of any state highway. Any other controlling authority having the control of any road may at any time apply to the Agency to approve a proposal of the controlling authority that the classification of the road be altered.
 
-(5) Notwithstanding anything in subclauses [(1) to (4)](#DLM44363) of this regulation, the Board, after notice to the appropriate controlling authority, may require the Authority to alter the classification of any road under the control of that authority, and the Authority shall declare the classification accordingly.
+(5) Notwithstanding anything in subclauses [(1) to (4)](#DLM44363) of this regulation, the Board, after notice to the appropriate controlling authority, may require the Agency to alter the classification of any road under the control of that authority, and the Agency shall declare the classification accordingly.
 
-(6) Where a controlling authority or the Board applies to or requires the Authority to alter the classification of a Class I road to Class C, it shall first give public notice of the names or other sufficient identification of the roads proposed to be so classified and of the class to which it is proposed that each such road shall be declared to belong, and shall in that notice call upon any person objecting to lodge notice in writing of his or her objection and of the ground thereof at an address to be stated in the notice, and before a date to be specified in the notice which shall be at least 14 clear days after the date of the first publication of the notice. The notice shall be given by publishing in some newspaper circulating in the district affected a notice in form [A](#DLM44771) in Schedule 1 to these regulations.
+(6) Where a controlling authority or the Board applies to or requires the Agency to alter the classification of a Class I road to Class C, it shall first give public notice of the names or other sufficient identification of the roads proposed to be so classified and of the class to which it is proposed that each such road shall be declared to belong, and shall in that notice call upon any person objecting to lodge notice in writing of his or her objection and of the ground thereof at an address to be stated in the notice, and before a date to be specified in the notice which shall be at least 14 clear days after the date of the first publication of the notice. The notice shall be given by publishing in some newspaper circulating in the district affected a notice in form [A](#DLM44771) in Schedule 1 to these regulations.
 
-(7) Upon the expiration of the period stated in the notice, the controlling authority shall apply to the Authority for approval or (in the case of an application by the Board) for a declaration of the alteration in classification, and, except in the case of the Board, the controlling authority shall forward with its application any objections relating to the application.
+(7) Upon the expiration of the period stated in the notice, the controlling authority shall apply to the Agency for approval or (in the case of an application by the Board) for a declaration of the alteration in classification, and, except in the case of the Board, the controlling authority shall forward with its application any objections relating to the application.
 
-(8) In the case of an alteration in classification proposed by the Board, the Authority shall, by notice in the *Gazette*, declare the alteration in classification proposed by the Board.
+(8) In the case of an alteration in classification proposed by the Board, the Agency shall, by notice in the *Gazette*, declare the alteration in classification proposed by the Board.
 
-(9) In the case of an alteration in classification proposed by any other controlling authority, the Authority may, by notice in the *Gazette*, approve the proposed classification, or, with the concurrence of the parties concerned, modify the proposed alteration in classification in accordance with any objections received or otherwise, and then approve the alteration in classification as so modified.
+(9) In the case of an alteration in classification proposed by any other controlling authority, the Agency may, by notice in the *Gazette*, approve the proposed classification, or, with the concurrence of the parties concerned, modify the proposed alteration in classification in accordance with any objections received or otherwise, and then approve the alteration in classification as so modified.
 
-(10) In the event of any difference of opinion as to the correct classification for a road arising between the Authority and the controlling authority applying under subclause [(4)](#DLM44363) of this regulation to have the road classification altered and any party objecting under subclause [(6)](#DLM44363) of this regulation to the proposed alteration, the question may be submitted by the Authority or the controlling authority or any such party to the Board. The decision of the Board shall be final, and the Authority shall, by notice in the *Gazette*, declare the alteration in classification (if any) in accordance with the decision of the Board.
+(10) In the event of any difference of opinion as to the correct classification for a road arising between the Agency and the controlling authority applying under subclause [(4)](#DLM44363) of this regulation to have the road classification altered and any party objecting under subclause [(6)](#DLM44363) of this regulation to the proposed alteration, the question may be submitted by the Agency or the controlling authority or any such party to the Board. The decision of the Board shall be final, and the Agency shall, by notice in the *Gazette*, declare the alteration in classification (if any) in accordance with the decision of the Board.
 
 (11) When the classification of a road is altered, the controlling authority shall give public notice, by publication in some newspaper circulating in the district affected, of the classification effected and of the Authority's approval or declaration thereof, and shall forthwith erect and shall at all times maintain, in the manner prescribed by Land Transport Rule: Traffic Control Devices 2004 (54002), such one of the signs described in that rule as may be appropriate to the classification.
 
-(12) Upon publication in the *Gazette* of a notice given under subclause [(8)](#DLM44363) or subclause [(9)](#DLM44363) or subclause [(10)](#DLM44363) of this regulation, the controlling authority shall forthwith take the steps prescribed by subclause [(11)](#DLM44363) of this regulation. On default by the controlling authority, the Authority may at any time take those steps, or any of them, at the expense in all things of the controlling authority.
+(12) Upon publication in the *Gazette* of a notice given under subclause [(8)](#DLM44363) or subclause [(9)](#DLM44363) or subclause [(10)](#DLM44363) of this regulation, the controlling authority shall forthwith take the steps prescribed by subclause [(11)](#DLM44363) of this regulation. On default by the controlling authority, the Agency may at any time take those steps, or any of them, at the expense in all things of the controlling authority.
 
 (13) No classification of any road shall be deemed to have altered to Class C—
 
-- (a) Until it is approved or declared by the Authority in writing and publicly notified and the road is signposted as provided by subclause [(11)](#DLM44363) of this regulation; or
+- (a) Until it is approved or declared by the Agency in writing and publicly notified and the road is signposted as provided by subclause [(11)](#DLM44363) of this regulation; or
 - (b) At any time while the signposting of the road is not maintained as provided by subclause [(11)](#DLM44363) of this regulation.
 
 (14) Any controlling authority may declare that temporarily a Class C road shall become Class I. Where a declaration is made under this subclause,—
 
-- (a) A copy of the declaration shall be sent to the Authority within 7 days; and
+- (a) A copy of the declaration shall be sent to the Agency within 7 days; and
 - (b) Notice of the declaration shall within 7 days be given by publication of the terms of the declaration or a statement conveying the general effect of the declaration in some newspaper circulating in the district to which the declaration relates; and
 - (c) The controlling authority shall erect such one of the signs described in Land Transport Rule: Traffic Control Devices 2004 (54002) as may be appropriate to the temporary classification and period during which it has effect; and
 - (d) Any signs relating to the permanent classification of the road shall be removed or covered.
@@ -250,7 +245,7 @@ Provided that in the case of a heavy motor vehicle used for the carriage of scho
 
 (16) Notwithstanding anything in subclause [(15)](#DLM44363) of this regulation, a controlling authority may, on reasonable grounds, terminate any temporary classification before the date specified in the original declaration. Notice of any such termination shall be given by publication, before the date on which the termination takes effect, of a statement conveying the grounds of and the general effect of the termination in the newspaper which carried notice of the original declaration. On the date on which the termination takes effect, the controlling authority shall remove the temporary signs and replace the permanent classification signs, or, as the case may be, remove any covering placed over the permanent classification signs.
 
-(17) Any operator of a motor vehicle to which a current road user licence relates who claims that his or her operations are adversely affected by a classification of a road, or any association including such licensees, may apply to the controlling authority not earlier than 12 months after the date when the classification was last altered for the classification to be altered. The controlling authority, if it is satisfied, by such evidence as it thinks fit, that the claim has been substantiated, may take the appropriate steps to alter the classification. If in the case of a road not under the control of the Board the alteration is not effected within 3 months after the date of the application, the licensee or association, as the case may be, may within a further period of 14 days appeal to the Board, which, after making such inquiries as it thinks proper, may exercise its power to require the Authority to alter the classification under subclause [(5)](#DLM44363) of this regulation or decide not to require the Authority to alter the classification.
+(17) Any operator of a motor vehicle to which a current road user licence relates who claims that his or her operations are adversely affected by a classification of a road, or any association including such licensees, may apply to the controlling authority not earlier than 12 months after the date when the classification was last altered for the classification to be altered. The controlling authority, if it is satisfied, by such evidence as it thinks fit, that the claim has been substantiated, may take the appropriate steps to alter the classification. If in the case of a road not under the control of the Board the alteration is not effected within 3 months after the date of the application, the licensee or association, as the case may be, may within a further period of 14 days appeal to the Board, which, after making such inquiries as it thinks proper, may exercise its power to require the Agency to alter the classification under subclause [(5)](#DLM44363) of this regulation or decide not to require the Agency to alter the classification.
 
 (18) In any proceedings for a breach of these regulations—
 
@@ -268,9 +263,21 @@ Provided that in the case of a heavy motor vehicle used for the carriage of scho
 - Regulation 3 was substituted by regulation 3(1) Heavy Motor Vehicle Regulations 1974, Amendment No 5 (SR 1988/325).
 - Refer to regulation 12 Heavy Motor Vehicle Regulations 1974, Amendment No 5 (SR 1988/325) for the transitional provisions.
 - Regulation 3 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the words “Authority” and “Authority's” for the words “Secretary” and “Secretary's” wherever they occurred.
+- Regulation 3(3)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(6): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(8): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(10): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (11) was amended, as from 27 February 2005, by regulation [4(1)(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305386) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445) by substituting the words “Land Transport Rule: Traffic Control Devices 2004 (54002)” for the words “regulation 4 of these regulations”.
 - Subclause (11) was amended, as from 27 February 2005, by regulation [4(1)(b)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305386) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445) by substituting the words “that rule” for the words “that regulation”.
+- Regulation 3(12): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(13)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 3(14)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (14)(c) was amended, as from 27 February 2005, by regulation [4(2)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305386) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445) by substituting the words “Land Transport Rule: Traffic Control Devices 2004 (54002)” for the words “regulation 4 of these regulations”.
+- Regulation 3(17): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (18) was amended by regulation 2 Heavy Motor Vehicle Regulations 1974, Amendment No 8 (SR 1992/182) by inserting the words “constable or”.
 - Subclause (18)(b)(ii) was amended, as from 27 February 2005, by regulation [4(3)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305386) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445) by substituting the words “Land Transport Rule: Traffic Control Devices 2004 (54002)” for the words “regulation 4 of these regulations”.
 
@@ -430,7 +437,7 @@ Provided that in special circumstances, such as an emergency arising from rain, 
 
 (8) Any consent or prohibition given or imposed under subclause [(1)](#DLM44710), or subclause [(3)](#DLM44710), or subclause [(4)](#DLM44710) of this regulation may be expressed to relate to all roads under the control of the controlling authority, or any particular road or portion thereof.
 
-(9) If as a result of advice by the *National Roads Board*, or of inquiry, the Authority is of the opinion that the power given by subclause [(3)](#DLM44710) or subclause [(4)](#DLM44710) of this regulation has in the case of any road not been exercised in a reasonable manner, the Authority may, by notice in writing given to the controlling authority, revoke, wholly or in part, the prohibition of the use of the road by heavy motor vehicles or any class of heavy motor vehicles, as the case may be, as from the date of the notice or from such later date as may be specified in that behalf in the notice, and may give such public notice of the revocation as the Authority thinks fit.
+(9) If as a result of advice by the *National Roads Board*, or of inquiry, the Agency is of the opinion that the power given by subclause [(3)](#DLM44710) or subclause [(4)](#DLM44710) of this regulation has in the case of any road not been exercised in a reasonable manner, the Agency may, by notice in writing given to the controlling authority, revoke, wholly or in part, the prohibition of the use of the road by heavy motor vehicles or any class of heavy motor vehicles, as the case may be, as from the date of the notice or from such later date as may be specified in that behalf in the notice, and may give such public notice of the revocation as the Agency thinks fit.
 
 (10) On the date on which any such revocation takes effect, the controlling authority shall remove the signs giving notice of the prohibition which has been revoked.
 
@@ -441,6 +448,7 @@ Provided that in special circumstances, such as an emergency arising from rain, 
 - Subclauses (1) and (2) were revoked, as from 1 April 2002, by regulation [6(b)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences And Penalties) Amendment Regulations 2002 (SR 2002/44).
 - Subclause (6) was amended, as from 27 February 2005, by regulation [5](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305387) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445) by omitting the words “A sign of the type specified in diagram No. 3 in Schedule 4 to these regulations may be used if appropriate.”.
 - Subclause (7) was revoked, as from 27 February 2005, by regulation [8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
+- Regulation 10(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (9) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the words “Authority” and “the Authority” for the words “Minister” and “he”.
 
 </details>
@@ -465,11 +473,11 @@ Provided that in special circumstances, such as an emergency arising from rain, 
 
 (8) The weight limits or speed limit fixed with respect to any bridge shall become effective for the purpose of this regulation so soon as subclause [(5)](#DLM44715) or subclause [(7)](#DLM44715) has been complied with and no sooner.
 
-(9) Within 7 days of the publication or first publication (if more than one) of a notification, the controlling authority shall forward to the Authority a copy of the newspaper containing the notification, together with advice that an engineer's certificate has been obtained in accordance with subclause [(4)](#DLM44715) of this regulation.
+(9) Within 7 days of the publication or first publication (if more than one) of a notification, the controlling authority shall forward to the Agency a copy of the newspaper containing the notification, together with advice that an engineer's certificate has been obtained in accordance with subclause [(4)](#DLM44715) of this regulation.
 
 (10) The controlling authority shall remove any weight limits or speed limit which it has fixed with respect to any bridge under this regulation, or under the corresponding provisions of the Heavy Motor Vehicle Regulations 1969, upon being satisfied that the same are no longer necessary by reason of repairs to the bridge having been effected or for any other sufficient reason, and shall cause notification of the removal to be published in some newspaper circulating in the district in which the bridge is situated and shall forthwith remove the signs erected under subclause [(5)](#DLM44715) of this regulation, or, as the case may be, the corresponding provisions of the Heavy Motor Vehicle Regulations 1969.
 
-(11) The controlling authority shall forthwith notify the Authority of the removal of any weight limits or speed limit as aforesaid, and shall forward to him a copy of the newspaper containing notification thereof.
+(11) The controlling authority shall forthwith notify the Agency of the removal of any weight limits or speed limit as aforesaid, and shall forward to him a copy of the newspaper containing notification thereof.
 
 (12) Any weight limits or speed limit removed under this regulation shall be ineffective as from the time of removal of the signs by the controlling authority, or as from the date of publication or first publication (if more than one) of the notification of that removal.
 
@@ -501,7 +509,9 @@ Provided that in special circumstances, such as an emergency arising from rain, 
 - Subclause (6)(b) was amended by regulation 7(2) Heavy Motor Vehicle Regulations 1974, Amendment No 5 (SR 1988/325) by inserting the expression “and No 4”.
 - Subclause (6) was revoked, as from 27 February 2005, by regulation [8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Subclause (8) was amended, as from 27 February 2005, by regulation [6(2)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305388) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445) by substituting the words “subclause (5) or subclause (7) has” for the words “the provisions of subclauses (5) and (6), or, as the case may require, subclause (7), of this regulation have”.
+- Regulation 11(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclauses (9) and (11) were amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
+- Regulation 11(11): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (16) was amended by regulation 7(1)(b) Motor Spirits Duty Refund Regulations 1978 (SR 1978/28) by substituting the words “road user licence” for the words “heavy-traffic licence”.
 - Subclause (16) was revoked, as from 27 February 2005, by regulation [8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Subclauses (16A) and (16B) were inserted by regulation 6 Heavy Motor Vehicle Regulations 1974, Amendment No 4 (SR 1987/206).
@@ -518,29 +528,32 @@ Provided that in special circumstances, such as an emergency arising from rain, 
 (2) Every such notice shall—
 
 - (a) Be signed by a duly authorised officer of the controlling authority, or by a chartered professional engineer authorised in writing by the controlling authority to sign such notices; and
-- (b) Be forwarded to the nearest office of the Authority; and
+- (b) Be forwarded to the nearest office of the Agency; and
 - (c) Shall contain the following information:
   - (i) A description of the boundaries of the zone; and
   - (ii) The class or classes of heavy motor vehicles or, as the case may be, the specified heavy motor vehicle or vehicles permitted to operate in the zone in accordance with the provisions of subclause [(4)](#DLM44729) of this regulation; and
   - (iii) Any limitation as to vehicle size, speed, weight, tyres, and tyre pressure of vehicles so permitted to operate in the zone; and
   - (iv) The period for which the notice will remain in force; and
-- (d) May from time to time in like manner be amended. A copy of any amending notice shall be sent to the nearest office of the Authority.
+- (d) May from time to time in like manner be amended. A copy of any amending notice shall be sent to the nearest office of the Agency.
 
 (3) *\[Revoked\]*
 
 (4) While any notice under subclause [(1)](#DLM44729) of this regulation continues in force and the signs prescribed by Land Transport Rule: Traffic Control Devices 2004 (54002) are erected, the provisions of Land Transport Rule: Vehicle Dimensions and Mass 2002, and regulation [8](#DLM44396), subclause [(5)](#DLM44399) of regulation 9, and regulation [10](#DLM44710) of these regulations shall not apply to any heavy motor vehicle to which subparagraph [(ii)](#DLM44729) of paragraph (c) of subclause (2) of this regulation applies which is operated in the road construction zone and complies with any limits as to vehicle size, speed, weight, tyres, and tyre pressure specified in the notice.
 
-(5) If in the opinion of the National Roads Board the existence of any road construction zone is no longer warranted, the Board may, by notice to the controlling authority, require that the zone be abolished, and the zone shall thereupon be deemed to be abolished, and the controlling authority shall forthwith remove all signs erected therein pursuant to Land Transport Rule: Traffic Control Devices 2004 (54002) and give notice of the abolition of the zone to the nearest office of the Authority.
+(5) If in the opinion of the National Roads Board the existence of any road construction zone is no longer warranted, the Board may, by notice to the controlling authority, require that the zone be abolished, and the zone shall thereupon be deemed to be abolished, and the controlling authority shall forthwith remove all signs erected therein pursuant to Land Transport Rule: Traffic Control Devices 2004 (54002) and give notice of the abolition of the zone to the nearest office of the Agency.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the words “Ministry of Transport” wherever they occurred.
 - Subclause (2)(a) was amended, as from 1 January 2004, by section [76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17) by substituting the words “chartered professional engineer” for the words “registered engineer”.
 - Subclause (2)(b) was substituted by regulation 3(1) Heavy Motor Vehicle Regulations 1974, Amendment No 8 (SR 1992/182).
+- Regulation 12(2)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 12(2)(d): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (2)(d) was amended by regulation 3(2)(a) Heavy Motor Vehicle Regulations 1974, Amendment No 8 (SR 1992/182) by substituting the words “nearest office of the Ministry of Transport” for the words “said Regional Director”.
 - Subclause (3) was revoked, as from 27 February 2005, by regulation [8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Subclause (4) was amended, as from 1 July 2002, by regulation [5](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128501) Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141) by substituting the words “Land Transport Rule: Vehicle Dimensions and Mass 2002, and regulation” for the words “regulations 5, 6, and”.
 - Subclause (4) was amended, as from 27 February 2005, by regulation [7(1)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305389) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445) by substituting the words “Land Transport Rule: Traffic Control Devices 2004 (54002)” for the words “subclause (3) of this regulation”.
+- Regulation 12(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (5) was amended by regulation 3(2)(b) Heavy Motor Vehicle Regulations 1974, Amendment No 8 (SR 1992/182) by substituting the words “nearest office of the Ministry of Transport” for the words “said Regional Director”.
 - Subclause (5) was amended, as from 27 February 2005, by regulation [7(2)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305389) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445) by substituting the words “Land Transport Rule: Traffic Control Devices 2004 (54002)” for the words “subclause (3) of this regulation”.
 
@@ -603,10 +616,10 @@ In any prosecution for a breach of these regulations, the distance between any a
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
 - (e) *\[Revoked\]*
-- (f) Load securing lashings (including webbings, ropes, and chains) shall comply with such standard or code of practice as the Authority may determine:
+- (f) Load securing lashings (including webbings, ropes, and chains) shall comply with such standard or code of practice as the Agency may determine:
 - (g) *\[Revoked\]*
 
-(2) The Authority may, by notice in the *Gazette* or otherwise, determine or prescribe an alternative standard, specification, code of practice, or other requirement to one that is determined or prescribed by or under any of paragraphs [(a) to (d)](#DLM44750) of subclause (1) of this regulation; and compliance with any such alternative shall be deemed to be compliance with the corresponding standard, specification, code of practice, or other requirement prescribed by or under that subclause.
+(2) The Agency may, by notice in the *Gazette* or otherwise, determine or prescribe an alternative standard, specification, code of practice, or other requirement to one that is determined or prescribed by or under any of paragraphs [(a) to (d)](#DLM44750) of subclause (1) of this regulation; and compliance with any such alternative shall be deemed to be compliance with the corresponding standard, specification, code of practice, or other requirement prescribed by or under that subclause.
 
 (3) *\[Revoked\]*
 
@@ -643,8 +656,10 @@ In any prosecution for a breach of these regulations, the distance between any a
 - Subclause (1)(a) was revoked, as from 1 April 2005, by regulation [8(b)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Subclause (1)(b) was revoked, as from 1 March 2007, by regulation [4](../2007/5-heavy-motor-vehicle-amendment-regulations-2007.md#DLM425195) Heavy Motor Vehicle Amendment Regulations 2007 (SR 2007/5).
 - Subclause (1)(c) to (e) was revoked, as from 1 April 2005, by regulation [8(b)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
+- Regulation 16A(1)(f): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (1)(g) was revoked, as from 1 April 2002, by regulation [6(b)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences And Penalties) Amendment Regulations 2002 (SR 2002/44).
 - Subclause (2) was substituted, as from 27 July 1989, by regulation 4 Heavy Motor Vehicle Regulations 1974, Amendment No 6 (SR 1989/179).
+- Regulation 16A(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subclause (3) was revoked, as from 1 April 2005, by regulation [8(b)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Subclause (6)(d)(i) to (iv) was revoked, as from 1 April 2005, by regulation [8(b)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 
@@ -730,9 +745,9 @@ Road Classification in  \_\_\_\_  (Borough) (County) (Town District)
 
 Road Classification of State Highway Number  \_\_\_\_
 
-NOTICE is hereby given that the \_\_\_\_  (Borough) (County) (Town) Council proposes to apply to the Authority to approve the alteration in classification of the following roads:
+NOTICE is hereby given that the \_\_\_\_  (Borough) (County) (Town) Council proposes to apply to the Agency to approve the alteration in classification of the following roads:
 
-NOTICE is hereby given that the *National Roads Board* proposes to require the Authority to alter the classification of the following roads:
+NOTICE is hereby given that the *National Roads Board* proposes to require the Agency to alter the classification of the following roads:
 
 Any person objecting to the proposal(s) is called upon to lodge notice in writing of this objection and of the grounds thereof before \[*Date*\] at the office of the Council (Board) the address of which is  \_\_\_\_
 
@@ -757,6 +772,7 @@ Date issued  \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Form A: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1, Form A was amended by regulation 3(2)(a) and 3(2)(b) Heavy Motor Vehicle Regulations 1974, Amendment No 5 (SR 1988/325) by substituting the expression “Reg 3(6)” for the expression “Reg 3(5)” and by substituting the expression “Class C” for the expression “Class II” respectively and by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the words “Secretary for Transport”.
 
 </details>
@@ -921,3 +937,17 @@ The main changes are—
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 29 August 1974.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Heavy Motor Vehicle Regulations 1974. It incorporates all the amendments to the Heavy Motor Vehicle Regulations 1974 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
