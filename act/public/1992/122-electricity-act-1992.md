@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2008-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 17 December 1992
 
@@ -477,20 +477,12 @@ but does not include the Commission (even to the extent that the Commission may 
 
 </details>
 
-**Road** has the same meaning as in section 315 of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of section 2(1) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); but does not include—
+**Road** has the same meaning as in section 315 of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of section 2(1) of the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); but does not include—
 
 - (a) A private road within the meaning of section 315 of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); or
-- (b) A motorway within the meaning of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); or
+- (b) A motorway within the meaning of the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); or
 - (c) Any roadway laid out by order of the Maori Land Court under sections [315 to 327](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292808) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) or under any former Act, except where that order has been cancelled, or where the roadway has been declared under section [320](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292817) of that Act to be a road; or
 - (d) Any level crossing:
-
-<details><summary>Amendment history</summary>
-
-- Road: this definition was amended, as from 28 July 1997, by section [2(2)](../1997/42-electricity-amendment-act-1997.md#DLM410329) Electricity Amendment Act 1997 (1997 No 42) by inserting the words “and also includes a public footpath;”.
-- Road: paragraph (a) of this definition was substituted, as from 28 July 1997, by section [2(3)](../1997/42-electricity-amendment-act-1997.md#DLM410329) Electricity Amendment Act 1997 (1997 No 42).
-- Road: in paragraph (c) of this definition the references to sections 315 to 327 of Te Ture Whenua Maori Act 1993 and section 320 have been substituted for the references to Part 27 of the Maori Affairs Act 1953 and section 421.
-
-</details>
 
 **Roading structure** means any bridge, underpass, overpass, culvert, or tunnel
 
@@ -648,6 +640,11 @@ and, in this definition,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Road: this definition was amended, as from 28 July 1997, by section [2(2)](../1997/42-electricity-amendment-act-1997.md#DLM410329) Electricity Amendment Act 1997 (1997 No 42) by inserting the words “and also includes a public footpath;”.
+- Road: paragraph (a) of this definition was substituted, as from 28 July 1997, by section [2(3)](../1997/42-electricity-amendment-act-1997.md#DLM410329) Electricity Amendment Act 1997 (1997 No 42).
+- Section 2(1) **road** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Road: in paragraph (c) of this definition the references to sections 315 to 327 of Te Ture Whenua Maori Act 1993 and section 320 have been substituted for the references to Part 27 of the Maori Affairs Act 1953 and section 421.
 - Subsection (3) was repealed, as from 28 September 1993, by section 2(1) Electricity Amendment Act 1993 (1993 No 143).
 - Subsections (3) to (5) were inserted, as from 8 August 2001, by section [7(3)](../2001/40-electricity-amendment-act-2001.md#DLM97078) Electricity Amendment Act 2001 (2001 No 40). *See* section [19](../2001/40-electricity-amendment-act-2001.md#DLM97741) of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section [20](../2001/40-electricity-amendment-act-2001.md#DLM97746) (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section [21](../2001/40-electricity-amendment-act-2001.md#DLM97747) (for validations of actions by persons without electricity operator status).
 
@@ -735,9 +732,15 @@ The functions of the Secretary or Secretaries under this Act are—
 - (b) By notice in writing require any person whom the Secretary reasonably believes to be for the time being in charge of the place, or of any fittings or associated equipment in the place, to take any specified action in respect of that place, those fittings, or that equipment that the Secretary reasonably believes is necessary to render that place, those fittings, or that equipment safe:
 - (c) Require any person who has control of the works, electrical installation, electrical appliance, or associated equipment to produce any document required by this Act or any regulations made under section [169](#DLM283361) or section [170](#DLM283374) of this Act to be kept by that person, and may examine and make copies of, or take extracts from, any such document.
 
-(5) This section shall apply notwithstanding anything to the contrary in section [52](../1989/75-transit-new-zealand-act-1989.md#DLM175289) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368).
+(5) This section shall apply notwithstanding anything to the contrary in [section 52](../1989/75-transit-new-zealand-act-1989.md#DLM175289) of the Government Roading Powers Act 1989.
 
 1982 No 27 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 6(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM282425"></a>
 
@@ -770,9 +773,15 @@ the Secretary may do all such things, and require any person to refrain from doi
 
 (2B) *\[Not-in-force\]*
 
-(3) This section shall apply notwithstanding anything to the contrary in section [52](../1989/75-transit-new-zealand-act-1989.md#DLM175289) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368).
+(3) This section shall apply notwithstanding anything to the contrary in [section 52](../1989/75-transit-new-zealand-act-1989.md#DLM175289) of the Government Roading Powers Act 1989.
 
 1982 No 27 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 8(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM282427"></a>
 
@@ -1270,11 +1279,12 @@ Sections [23A to 23D](#DLM282458) do not limit or override any new or existing a
 
 (2) Nothing in subsection [(1)](#DLM282480) applies in respect of a rate assessed under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393).
 
-(3) In this section, the term **road** has the meaning given to it in section [2](#DLM281866) of this Act, but also includes a motorway within the meaning of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368).
+(3) In this section, the term **road** has the meaning given to it in section [2](#DLM281866) of this Act, but also includes a motorway within the meaning of the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368).
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6).
+- Section 30(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1351,7 +1361,7 @@ the cost of the work shall be paid by the owner of the works.
 
 (3) Where any person requires any work to be done under section [32(1)](#DLM282487) of this Act, no claim by or against that person for betterment shall be allowed in respect of that work.
 
-(4) Where a controlling authority within the meaning of section [54(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175293) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) requires any work to be done under section [32(1)](#DLM282487) of this Act in relation to any works, subsections [(1) to (3)](#DLM282488) of this section shall apply subject to the following provisions:
+(4) Where a controlling authority within the meaning of [section 54(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175293) of the Government Roading Powers Act 1989 requires any work to be done under section [32(1)](#DLM282487) of this Act in relation to any works, subsections [(1) to (3)](#DLM282488) of this section shall apply subject to the following provisions:
 
 - (a) In all cases the cost of all fittings that are used in the carrying out of the required work (other than fittings used only during the course of construction) shall be paid by the owner of the works:
 - (b) Where—
@@ -1380,14 +1390,22 @@ the cost of the work shall be paid by the owner of the works.
 <details><summary>Amendment history</summary>
 
 - Subsection 33(2)(a)(iv) was substituted, as from 25 December 2002, by section [52](../2002/85-local-electoral-amendment-act-2002.md#DLM181939) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
 <a id="DLM282490"></a>
 
-#### 34 [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) not to apply
+#### 34 Government Roading Powers Act 1989 not to apply
 
-Sections [32](#DLM282487) and [33](#DLM282488) of this Act shall apply notwithstanding anything to the contrary in section [54](../1989/75-transit-new-zealand-act-1989.md#DLM175293) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368).
+Sections [32](#DLM282487) and [33](#DLM282488) of this Act shall apply notwithstanding anything to the contrary in [section 54](../1989/75-transit-new-zealand-act-1989.md#DLM175293) of the Government Roading Powers Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 34 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 34: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM282491"></a>
 
@@ -6123,7 +6141,7 @@ Section [174(1)](#DLM284138)
 
 ### 1 General
 
-This is an eprint of the Electricity Act 1992. It incorporates all the amendments to the Electricity Act 1992 as at 29 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Electricity Act 1992. It incorporates all the amendments to the Electricity Act 1992 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -6132,6 +6150,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Electricity Amendment Act 2008](../2008/53-electricity-amendment-act-2008.md#DLM1448015) (2008 No 53)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Electricity (Disconnection and Low Fixed Charges) Amendment Act 2008](../2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md#DLM1123243) (2008 No 29)
 
