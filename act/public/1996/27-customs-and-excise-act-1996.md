@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 4 June 1996
 
@@ -2903,37 +2903,19 @@ where—
 
 <a id="DLM378643"></a>
 
-#### 79A Indexation of rates of excise duty and excise-equivalent duty on motor spirits by reference to diversion amounts
+#### 79A Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council
 
-(1) The Governor-General may, by Order in Council, amend Schedule [3](#DLM380251) to impose on motor spirits (as defined in subsection [(4)](#DLM378643)) such rates of excise duty and excise-equivalent duty as—
+(1) At any time during the second financial year, or the third financial year, that follows the financial year in which the current rates of excise duty and excise-equivalent duty on motor spirits came into force, the Governor-General may, by Order in Council, reduce or increase any or all of those rates of excise duty and excise-equivalent duty by amending [Schedule 3](#DLM380251).
 
-- (a) the Governor-General thinks fit; and
-- (b) are permitted by subsections [(2)](#DLM378643) and [(3)](#DLM378643).
+(2) In this section,—
 
-(2) Any change in the rates of excise duty and excise-equivalent duty made by Order in Council under subsection [(1)](#DLM378643)—
+**financial year** means the 12 months ending on the close of 30 June or any other date determined for the entity by the Minister of Finance
 
-- (a) must be limited in accordance with subsection [(3)](#DLM378643) having regard to the movements in the Consumers Price Index All Groups excluding credit services; and
-- (b) may come into force only on 1 April in any calendar year.
-
-(3) No new rate of excise duty or excise-equivalent duty imposed on any goods under subsection [(1)](#DLM378643) may exceed a rate calculated in accordance with the following formula:
-
-![Image](27-customs-and-excise-act-1996/act_nzl_pub.2005_001_bdy_pt.1_s.4_gph.1_v1.jpg)
-
-where—
-
-- (a) is the Index number of the Consumers Price Index All Groups excluding credit services issued by the Government Statistician for the quarter ending on 31 December in the calendar year before the year in which the order is to come into force
-- (b) is the Index number of the quarterly Consumers Price Index All Groups excluding credit services issued by the Government Statistician for the quarter ending 12 months before, and expressed on the same base quarter as, the relevant quarter specified in item a of this formula
-- (c) is the diversion amount (as defined in subsection [(4)](#DLM378643)) in respect of the rate of duty specified in item d of this formula
-- (d) is the existing rate of duty in respect of the goods to which the order relates.
-
-(4) In this section,—
-
-**diversion amount**, in relation to the existing rate of duty in respect of goods, means the amount of duty required by section [40](../2003/118-land-transport-management-act-2003.md#DLM227542) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) to be paid to the national land transport fund
-
-**motor spirits** means goods specified in Excise item numbers 99.75.15C and 99.75.18H and Tariff items 2710.19.11 and 2710.19.29 set out in Schedule [3](#DLM380251).
+**motor spirits** means motor spirit and fuels containing motor spirit specified in Excise item numbers 99.75.05F, 99.75.23D, 99.75.29C, 99.75.37D, 99.75.51K, 99.75.59E, 99.75.73L, 99.75.81A, and 99.75.93E and Tariff items 2710.19.13, 2710.19.25, 2710.19.21, 2710.19.39, 2710.19.15, 2710.19.27, 2710.19.21, 2710.19.39, 2710.19.64, 2710.19.70, 2207.20.23, 2207.20.35, 3824.90.87, 3824.90.93, and 38.90.97 set out in [Schedule 3](#DLM380251).
 
 <details><summary>Amendment history</summary>
 
+- Section 79A: substituted, on 1 August 2008, by [section 49(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79A was inserted, as from 1 January 2006, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) Customs and Excise (Motor Spirits) Amendment Act 2005 (2005 No 1).
 
 </details>
@@ -2942,19 +2924,29 @@ where—
 
 #### 80 Certain Orders in Council subject to confirmation
 
-(1) An Order in Council made under section [77(1)](#DLM378628) or section [79(1)](#DLM378630) or section [79A(1)](#DLM378643) shall,—
+(1) This section applies to the following Orders in Council:
 
-- (a) If made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) If made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+- (a) an Order in Council made under [section 77(1)](#DLM378628); and
+- (b) an Order in Council made under [section 79(1)](#DLM378630); and
+- (c) an Order in Council made under [section 79A(1)](#DLM378643) that has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)).
 
-(2) If any Order in Council or any provision of any Order in Council expires by virtue of subsection [(1)](#DLM378651) of this section, any duty collected under that Order in Council or provision shall, except in so far as any other provision is made by an Act of Parliament in respect thereof, be refunded.
+(1A) An Order in Council to which this section applies must,—
 
-(3) If the House of Representatives resolves that any Order in Council made under section [77(1)](#DLM378628) or section [79(1)](#DLM378630) or section [79A(1)](#DLM378643) should be revoked or varied, it shall thereupon be revoked or varied in accordance with the terms of the resolution, and any duty collected thereunder in excess of the duty otherwise payable shall, so far as such resolution provides, be refunded.
+- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+
+(2) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (1A) of this section, any duty collected under that Order in Council or provision shall, except in so far as any other provision is made by an Act of Parliament in respect thereof, be refunded.
+
+(3) If the House of Representatives resolves that any Order in Council to which this section applies should be revoked or varied, it shall thereupon be revoked or varied in accordance with the terms of the resolution, and any duty collected thereunder in excess of the duty otherwise payable shall, so far as such resolution provides, be refunded.
 
 (4) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection [(1)](#DLM378651) of this section shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
 
 <details><summary>Amendment history</summary>
 
+- Section 80(1): substituted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 80(1A): inserted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 80(2): amended, on 1 August 2008, by [section 49(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 80(3): amended, on 1 August 2008, by [section 49(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsections (1) and (3) were amended, as from 1 January 2006, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) Customs and Excise (Motor Spirits) Amendment Act 2005 (2005 No 1) by substituting “or section 79A(1)” for “of this Act”.
 
 </details>
@@ -5012,15 +5004,22 @@ the Chief Executive may, by notice in writing, require that person or any person
 - (b) It is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
 - (c) It is not made or brought into existence for the purpose of committing or furthering the commission of an illegal or wrongful act.
 
-(2) Where the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, his or her client, or any other person), it shall not be privileged from disclosure if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
+(2) Where the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, his or her client, or any other person), it shall not be privileged from disclosure if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
 (3) Except as provided in subsection [(1)](#DLM379239) of this section, no information or document shall, for the purposes of sections [160](#DLM379234) and [161](#DLM379235) of this Act, be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and his or her client.
 
 (4) Where a person refuses to disclose any information or document on the ground that it is privileged under this section, a Customs officer or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the District Court Judge may request the information or document to be produced to him or her.
 
-(5) For the purposes of this section, the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a particular legal practitioner include a firm in which he or she is a partner or is held out to be a partner.
+(5) For the purposes of this section, the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or an incorporated law firm (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) in which he or she is, or is held out to be, a partner, director, or shareholder.
 
 1966 No 19 s 218A; 1985 No 145 s 15
+
+<details><summary>Amendment history</summary>
+
+- Section 162(2): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 162(5): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM379241"></a>
 
@@ -9128,7 +9127,7 @@ Section [308](#DLM380210)
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 29 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -9138,6 +9137,8 @@ This eprint has not been officialised. For more information about officialisatio
 
 [Customs and Excise Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) (2008 No 50)
 
+Land Transport Management Amendment Act 2008 (2008 No 47) [section 49](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616)
+
 Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md)
 
 [Customs and Excise (Social Assistance) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) (2008 No 25)
@@ -9145,3 +9146,5 @@ Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment O
 Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
