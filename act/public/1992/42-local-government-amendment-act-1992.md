@@ -9,9 +9,15 @@ assent: "1992-05-20"
 
 # Local Government Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/42-local-government-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/42-local-government-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/42-local-government-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/42/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/42-local-government-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/42-local-government-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/42-local-government-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/42/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 20 May 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs.
 
@@ -907,11 +913,11 @@ Nothing in sections [81 to 86](#DLM261865) of this Act prevents the Canterbury R
 
 (1) The Auckland Regional Council shall take all necessary steps pursuant to Part [22](../1974/66-local-government-act-1974.md#DLM420739) of the principal Act to complete the revocation, on or as soon as practicable after the 30th day of June 1992, of all existing regional roads in the Auckland Region, and for that purpose, Part [22](../1974/66-local-government-act-1974.md#DLM420739) of the principal Act shall continue in force notwithstanding its repeal by section [37](#DLM261686) of this Act.
 
-(2) Transit New Zealand shall take all necessary steps pursuant to the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) to resume on, or as soon as possible after, the 30th day of June 1992 responsibility for regional motorways in the Auckland Region and may delegate that responsibility in accordance with that Act.
+(2) New Zealand Transport Agency must take all necessary steps pursuant to the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) to resume on, or as soon as possible after, the 30th day of June 1992 responsibility for regional motorways in the Auckland Region and may delegate that responsibility in accordance with that Act.
 
-(3) When the Auckland Regional Council or Transit New Zealand has completed all procedures necessary for the purposes of subsection [(1)](#DLM261888) of this section,—
+(3) When the Auckland Regional Council or New Zealand Transport Agency has completed all procedures necessary for the purposes of subsection [(1)](#DLM261888) of this section,—
 
-- (a) Any designation established upon its requirement or request in respect of a regional road, proposed regional road, or road improvement land shall transfer to the territorial authorities of the districts affected by the designation, and any such designation in respect of a regional motorway or proposed regional motorway shall transfer to either those territorial authorities or to Transit New Zealand, as Transit New Zealand may direct:
+- (a) Any designation established upon its requirement or request in respect of a regional road, proposed regional road, or road improvement land shall transfer to the territorial authorities of the districts affected by the designation, and any such designation in respect of a regional motorway or proposed regional motorway shall transfer to either those territorial authorities or to New Zealand Transport Agency, as New Zealand Transport Agency may direct:
 - (b) Any portion of a regional road referred to in any declaration made by the Auckland Regional Authority or the Auckland Regional Council under section [371](../1974/66-local-government-act-1974.md#DLM420788) of the principal Act (which relates to limited access regional roads) shall be deemed to be a limited access road within the meaning of section [346](../1974/66-local-government-act-1974.md#DLM420636) of the principal Act.
 
 (4) Any body to which a designation is transferred by virtue of subsection [(3)(a)](#DLM261888) of this section has, and shall be deemed always to have had, power to accept, hold, maintain, and be responsible for that designation.
@@ -922,11 +928,20 @@ Nothing in sections [81 to 86](#DLM261865) of this Act prevents the Canterbury R
 
 (7) The Council shall, not later than 2 months after the specified date, refer all unresolved matters to the Local Government Commission, and section [97](#DLM261898) of this Act shall apply in respect of those matters as if those matters had been referred to the Commission under section [96(3)](#DLM261897) of this Act, and as if the date referred to in section [97(1)](#DLM261898) of this Act were the date 4 months after the specified date.
 
-(8) Subject to subsection [(9)](#DLM261888) of this section, where any land is to be transferred to a territorial authority or to Transit New Zealand under this section, that land may be transferred pursuant to section [50(2)](../1981/35-public-works-act-1981.md#DLM46305) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), notwithstanding anything in subsection [(1)](../1981/35-public-works-act-1981.md#DLM46305) of that section.
+(8) Subject to subsection [(9)](#DLM261888) of this section, where any land is to be transferred to a territorial authority or to New Zealand Transport Agency under this section, that land may be transferred pursuant to section [50(2)](../1981/35-public-works-act-1981.md#DLM46305) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), notwithstanding anything in subsection [(1)](../1981/35-public-works-act-1981.md#DLM46305) of that section.
 
 (9) Nothing in sections [40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) shall apply to the transfer of land pursuant to subsection [(8)](#DLM261888) of this section, but sections [40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of that Act shall, after the transfer, apply to that land as if the transferee were a local authority and the land had not been so transferred.
 
 (10) This section shall come into force on the day on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 89(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 89(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 89(3)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 89(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM261890"></a>
 
@@ -1696,3 +1711,17 @@ Section [107(1)](#DLM262108)
 - Schedule 7 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Government Amendment Act 1992. It incorporates all the amendments to the Local Government Amendment Act 1992 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
