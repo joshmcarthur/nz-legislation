@@ -9,9 +9,15 @@ assent: "1978-10-16"
 
 # Fencing Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 16 October 1978
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -80,17 +86,18 @@ In this Act, unless the context otherwise requires,—
 
 **Repair** includes trimming, keeping, and maintaining a live fence, keeping an electric fence in working order, and cleaning, deepening, straightening, altering, or enlarging the course of a natural or artificial watercourse or any ditch or channel or raised ground that serves as a fence
 
-**Road** means a road within the meaning of section [43](../1989/75-transit-new-zealand-act-1989.md#DLM175232) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); and includes any motorway, limited access road, street, access way, service lane, and other public highway
-
-<details><summary>Amendment history</summary>
-
-- The reference to section 43 of the Transit New Zealand Act 1989 replaces an earlier reference to section 110 of the Public Works Act 1928. That Act was repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (section 121 of that Act replaced section 110 of the 1928 Act).
-
-</details>
+**Road** means a road within the meaning of [section 43](../1989/75-transit-new-zealand-act-1989.md#DLM175232) of the Government Roading Powers Act 1989; and includes any motorway, limited access road, street, access way, service lane, and other public highway
 
 **Work** and **work on a fence** include the erection, replacement, repair, and maintenance of a fence in whole or in part, and the preparation of the land along or on either side of a boundary between adjoining occupiers for any such purpose; and include any survey work necessary to determine that boundary.
 
 1908 No 61 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **Road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- The reference to section 43 of the Transit New Zealand Act 1989 replaces an earlier reference to section 110 of the Public Works Act 1928. That Act was repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (section 121 of that Act replaced section 110 of the 1928 Act).
+
+</details>
 
 <a id="DLM21842"></a>
 
@@ -607,3 +614,17 @@ Section [28(1)](#DLM21887)
 - 1955, No 90—The Fencing Amendment Act 1955. (1957 Reprint, Vol 4, p 894.)
 - 1970, No 137—The [Age of Majority Act 1970](../1970/137-age-of-majority-act-1970.md#DLM396478): So much of Schedule [1](../1970/137-age-of-majority-act-1970.md#DLM396851) as relates to the Fencing Act 1908.
 - 1975, No 36—The Property Law Amendment Act 1975: Section 14.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fencing Act 1978. It incorporates all the amendments to the Fencing Act 1978 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
