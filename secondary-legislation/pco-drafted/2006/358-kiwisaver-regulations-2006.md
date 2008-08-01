@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2008-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2008
+**Version as at:** 1 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -522,26 +522,17 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 #### 32 Exemption from regulation 7A(4) of Securities Regulations 1983
 
-(1) Every provider of a KiwiSaver scheme and every person acting on behalf of a provider is exempted in connection with the KiwiSaver scheme from complying with [regulation 7A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Securities Regulations 1983 in respect of information that must be disclosed in an investment statement because of changes to the scheme or the securities arising from any provision of the Taxation (KiwiSaver) Act 2007.
-
-(2) The exemption in subclause (1) applies only in relation to an investment statement that has been first distributed before 1 April 2008.
-
-(3) The exemption in subclause (1) applies if all information, statements, and other matters specified under italicised questions set out in [Schedule 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Securities Regulations 1983 that are required to be contained in an investment statement in respect of a security are—
-
-- (a) set out in a consistent style or format; and
-- (b) clearly identified as relating to particular questions.
-
-(4) This regulation expires on the close of 31 July 2008.
-
 2008-08-01
 
 [regulation 32](#DLM1142404)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 32: added, on 1 February 2008, by [regulation 4](../2008/6-kiwisaver-amendment-regulations-2008.md#DLM1124807) of the KiwiSaver Amendment Regulations 2008 (SR 2008/6).
+- Regulation 32: expired, on 1 August 2008, by regulation 32(4).
 
 </details>
+
+*\[Expired\]*
 
 <a id="DLM418844"></a>
 
@@ -1027,11 +1018,11 @@ Date of notification in *Gazette*: 30 November 2006.
 
 ### 1 General
 
-This is an eprint of the KiwiSaver Regulations 2006. It incorporates all the amendments to the KiwiSaver Regulations 2006 as at 1 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the KiwiSaver Regulations 2006. It incorporates all the amendments to the KiwiSaver Regulations 2006 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under Status of legislation on this site in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
