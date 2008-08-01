@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 14 December 1976
 
@@ -450,13 +450,13 @@ In this Act, unless the context otherwise requires,—
 
 **joint family home** means land settled as a joint family home under the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254)
 
-**lawyer**,—
+**lawyer,—**
 
-- (a) other than in Part [6](#DLM441361) and section [65](#DLM441994), means a barrister or solicitor, as those terms are defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md):
-- (b) in Part [6](#DLM441361) and section [65](#DLM441994),—
-  - (i) in the case of a document signed in New Zealand, means a barrister or solicitor, as those terms are defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md):
-  - (ii) in the case of a document signed in a Commonwealth country outside New Zealand, means a barrister or solicitor (as those terms are so defined) who holds a current practising certificate, or a solicitor entitled to practise in that country, or a notary public:
-  - (iii) in the case of a document signed in a country that is not a Commonwealth country, means a barrister or solicitor (as those terms are so defined) who holds a current practising certificate, or a notary public
+- (a) other than in [Part 6](#DLM441361) and [section 65](#DLM441994), means a lawyer (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006):
+- (b) in [Part 6](#DLM441361) and [section 65](#DLM441994),—
+  - (i) in the case of a document signed in New Zealand, means a lawyer (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006):
+  - (ii) in the case of a document signed in a Commonwealth country outside New Zealand, means a lawyer (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006), or a solicitor entitled to practise in that country, or a notary public:
+  - (iii) in the case of a document signed in a country that is not a Commonwealth country, means a lawyer (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006), or a notary public
 
 **life insurance policy**—
 
@@ -546,6 +546,7 @@ In this Act, unless the context otherwise requires,—
 - Magistrate's Court: this definition was repealed, as from 1 October 1981, by section [17(1)](../1980/161-family-courts-act-1980.md#DLM43501) Family Courts Act 1980 (1980 No 161).
 - Subsection (2) was substituted, as from 1 January 1984, by section 2 Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145).
 - Section 2 was substituted, as from 1 February 2002, by section [8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) Property (Relationships) Amendment Act 2001 (2001 No 5). *See* Part [9](#DLM442115) of this Act as to the transitional and saving provisions.
+- Section 2 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -4729,11 +4730,11 @@ Section [57](#DLM441951)
 
 ### 1 General
 
-This is an eprint of the Property (Relationships) Act 1976. It incorporates all the amendments to the Property (Relationships) Act 1976 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Property (Relationships) Act 1976. It incorporates all the amendments to the Property (Relationships) Act 1976 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
@@ -4742,3 +4743,5 @@ Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
