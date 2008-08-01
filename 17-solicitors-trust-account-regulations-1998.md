@@ -2,6 +2,7 @@
 title: "Solicitors' Trust Account Regulations 1998"
 work: "secondary-legislation/pco-drafted/1998/17"
 number: "SR 1998/17"
+made: "1998-02-16"
 gazetted: "1998-02-19"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1998-02-19"
 
 # Solicitors' Trust Account Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/17/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/17/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Solicitors' Trust Account Regulations 1998: revoked, on 1 August 2008, by [regulation 42(1)](../2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387358) of the Lawyers and Conveyancers Act (Trust Account) Regulations 2008 (SR 2008/183).
+
+</details>
 
 PURSUANT to section [91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -412,3 +425,56 @@ In particular, the regulations—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 19 February 1998.
+
+**Lawyers and Conveyancers Act (Trust Account) Regulations 2008**
+
+Rt Hon Dame Sian Elias, Administrator of the Government
+
+**Order in Council**
+
+At Wellington this 30th day of June 2008
+
+Present:<br>Her Excellency the Administrator of the Government in Council
+
+Pursuant to [section 115](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366145) of the Lawyers and Conveyancers Act 2006, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM1467785"></a>
+
+#### 1 Title
+
+These regulations are the Lawyers and Conveyancers Act (Trust Account) Regulations 2008.
+
+<a id="DLM1467786"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 August 2008.
+
+## Part 9 Miscellaneous provisions
+
+<a id="DLM1467787"></a>
+
+#### 42 Revocation and savings
+
+(1) *Amendment incorporated in the principal regulation.*
+
+(2) Despite their revocation, those regulations continue to apply as if they had not been revoked to—
+
+- (a) any investigation of any practice and any audit of any trust account for the year ending on, or any year ending before, the close of 31 March 2009; and
+- (b) all matters arising out of that investigation or audit or any failure to make or complete that investigation or audit.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Solicitors' Trust Account Regulations 1998. It incorporates all the amendments to the Solicitors' Trust Account Regulations 1998 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Lawyers and Conveyancers Act (Trust Account) Regulations 2008 (SR 2008/183): [regulation 42(1)](../2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387358)
