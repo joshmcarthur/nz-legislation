@@ -9,9 +9,9 @@ assent: "2004-07-01"
 
 # Local Government (Auckland) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/57/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/57/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 1 July 2004
 
@@ -119,7 +119,13 @@ The purpose of this Act is—
 
 **transport grant** means a legally enforceable agreement to give money to be used for land transport purposes.
 
-(2) In this Act, unless the context otherwise requires, **activity**, **activity class**, **affected community**, **approved activity**, **approved organisation**, **land transport**, **land transport disbursement account**, **land transport options and alternatives**, **land transport programme**, **national land transport account**, **national land transport programme**, **public transport service**, **regional land transport strategy**, **Transfund**, and **Transit**, have the same meaning as in section [5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+(2) In this Act, unless the context otherwise requires, **activity**, **activity class**, **affected community**, **approved activity**, **approved organisation**, **balance of the fund,** **land transport**, **land transport disbursement account**, **land transport options and alternatives**, **land transport programme**, **national land transport fund,** **national land transport programme**, **public transport service**, and **regional land transport strategy**, have the same meaning as in section [5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM300973"></a>
 
@@ -193,16 +199,25 @@ The purpose of this Part is to—
   - (iii) perform the functions of the regional council for the Auckland Region under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), as if it were a regional council for the purposes of that Act; and
   - (iv) assume responsibility for the approved activities of ARC under the national land transport programme at that date other than activities relating to the exercise of ARC's powers under sections [175 to 182](../1998/110-land-transport-act-1998.md#DLM435433) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); and
 - (b) in relation to the financial year that commenced on 1 July 2004, to complete (as if it were ARC before the commencement of this section) the land transport programme for the Auckland land transport system under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) for the next financial year; and
-- (c) in relation to each financial year commencing on or after 1 July 2005, to prepare for the next financial year a land transport programme for the Auckland land transport system that includes all of ARTA' s activities under this Act in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
-- (d) to seek and receive funding for the Auckland regional land transport system from sources other than the national land transport account; and
+- (c) to prepare and approve a regional land transport programme for the Auckland land transport system that includes all of ARTA' s activities under this Act in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
+- (d) to seek and receive funding for the Auckland regional land transport system from sources other than the national land transport fund; and
 - (e) on and from 1 January 2005, to make payments from the Auckland Regional Land Transport Fund as authorised by this Act or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
 - (f) on and from 30 June 2007, to undertake and exercise any functions and powers of a road controlling authority that are delegated to it by an Auckland territorial authority under section [37](#DLM301318); and
 - (g) to carry out research, education, or training in relation to land transport in the Auckland Region; and
 - (h) to undertake any other functions that are given to it by this Act or any other Act, or that are incidental and related to, or consequential upon, any of its functions under this Act or any other Act.
 
-(2) In determining whether to include a particular activity in its land transport programme, ARTA must exercise its judgment independently and in accordance with its statutory obligations.
+(2) In determining whether to include a particular activity in its regional land transport programme, ARTA must exercise its judgment independently and in accordance with its statutory obligations.
 
-(3) Nothing in this Act, the principal Act, the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any other Act authorises ARC to direct ARTA in relation to its land transport programme.
+(3) Nothing in this Act, the principal Act, the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any other Act authorises ARC to direct ARTA in relation to its regional land transport programme.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(c): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM300980"></a>
 
@@ -302,6 +317,9 @@ In relation to ARTA's statement of intent under the principal Act,—
 ARTA must ensure that—
 
 - (a) its administration costs in any financial year do not exceed an amount approved by ARC; and
+
+  amendment by s 50(1) of 2008 No 47 cannot be made. Amendment says to replace the word Transfund but this does not appear in (a) but in (b) (CW)
+
 - (b) its administration costs in relation to funds provided by Transfund in any financial year do not exceed an amount approved by Transfund.
 
 ### Auckland Regional Holdings
@@ -553,10 +571,17 @@ ARH must ensure that its administration costs in any financial year do not excee
 
 (2) However, subsection [(1)(a)](#DLM301312) does not apply in relation to—
 
-- (a) the exercise of powers under sections [175 to 182](../1998/110-land-transport-act-1998.md#DLM435433) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); or
-- (b) the raising of funds from sources other than the national land transport account for land transport purposes.
+- (a) the exercise of powers under [Schedule 7](../2003/118-land-transport-management-act-2003.md#DLM1474985) of the Land Transport Management Act 2003; or
+- (b) the raising of funds from sources other than the national land transport fund for land transport purposes.
 
 (3) ARC is not required to use the special consultative procedure in making amendments to its long-term council community plan to make the plan consistent with subsection [(1)](#DLM301312) and section [31(1)](#DLM301311).
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM301313"></a>
 
@@ -598,11 +623,13 @@ ARC must provide funds to ARTA to meet the liabilities vested in ARTA by section
 
 #### 36 Auckland regional land transport strategy
 
-From 1 July 2005, ARC's regional land transport strategy, prepared by ARC under section [175](../1998/110-land-transport-act-1998.md#DLM435433) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), must not—
+<details><summary>Amendment history</summary>
 
-- (a) include reference to activities or their prioritisation; or
-- (b) include any matters other than those specified in section [175(2)](../1998/110-land-transport-act-1998.md#DLM435433); or
-- (c) include any regional passenger transport plan under section [175(2)(k)](../1998/110-land-transport-act-1998.md#DLM435433).
+- Section 36: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301318"></a>
 
@@ -611,7 +638,7 @@ From 1 July 2005, ARC's regional land transport strategy, prepared by ARC under 
 (1) An Auckland territorial authority may, at any time after 30 June 2007 and with the prior approval in writing of ARC and ARTA, delegate in writing to ARTA 1 or more of its functions, duties, and powers under—
 
 - (a) Part [21](../1974/66-local-government-act-1974.md#DLM420324) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); or
-- (b) Part [4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), other than the power under section [62](../1989/75-transit-new-zealand-act-1989.md#DLM175425) to delegate.
+- (b) Part [4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the Government Roading Powers Act 1989, other than the power under section [62](../1989/75-transit-new-zealand-act-1989.md#DLM175425) to delegate.
 
 (2) While functions, duties, or powers are delegated to ARTA under subsection [(1)](#DLM301318),—
 
@@ -630,6 +657,12 @@ From 1 July 2005, ARC's regional land transport strategy, prepared by ARC under 
 
 - (a) must, when reasonably requested to do so, produce evidence of its authority to act; and
 - (b) is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 ### Changes to Auckland policy statements and plans under the Resource Management Act 1991
 
@@ -1270,12 +1303,14 @@ Omit the item relating to Infrastructure Auckland in Part [3](../1975/9-ombudsme
 
 ### 1 General
 
-This is an eprint of the Local Government (Auckland) Amendment Act 2004. It incorporates all the amendments to the Local Government (Auckland) Amendment Act 2004 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government (Auckland) Amendment Act 2004. It incorporates all the amendments to the Local Government (Auckland) Amendment Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site”in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
