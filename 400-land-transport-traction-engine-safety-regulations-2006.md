@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Land Transport (Traction Engine Safety) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/400/en/2008-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/400/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2008
+**Version as at:** 1 August 2008
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Land Transport (Traction Engine Safety) Regulations 2006 are administered by the Ministry of Transport.
+The Land Transport (Traction Engine Safety) Regulations 2006 is administered by the Ministry of Transport.
 
 Pursuant to [section 216](../../../act/public/1998/110-land-transport-act-1998.md#DLM435657) of the Land Transport Act 1998, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -88,7 +88,13 @@ In these regulations, unless the context otherwise requires,—
 
 (2) Despite [regulation 33(1)(a), (2), and (3)](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284812) of the 1999 regulations, a certificate of inspection expires 2 years after it is issued and may not be extended.
 
-(3) The inspection body must provide a copy of the certificate of inspection to the Director of Land Transport within 14 days after the certificate is issued.
+(3) The inspection body must provide a copy of the certificate of inspection to the Agency within 14 days after the certificate is issued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
@@ -126,7 +132,7 @@ Date of notification in *Gazette*: 21 December 2006.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Traction Engine Safety) Regulations 2006. The reprint incorporates all the amendments to the Land Transport (Traction Engine Safety) Regulations 2006 as at 23 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Traction Engine Safety) Regulations 2006. The reprint incorporates all the amendments to the Land Transport (Traction Engine Safety) Regulations 2006 as at 1 August 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -166,3 +172,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
