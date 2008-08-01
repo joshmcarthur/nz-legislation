@@ -2,6 +2,7 @@
 title: "Land Transport (Driver Licensing) Amendment Rule (No 2) 2006"
 work: "secondary-legislation/pco-drafted/2006/152"
 number: "SR 2006/152"
+made: "2006-06-16"
 gazetted: "2006-06-22"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2006-06-22"
 
 # Land Transport (Driver Licensing) Amendment Rule (No 2) 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/152/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/152/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This rule is administered by the Ministry of Transport.
 
@@ -205,9 +212,15 @@ cl [4](#DLM386139)
 - (3) In summary, the amendments contained in this rule—
   - (a) remove the mandatory age-based older driver test (a medical certificate of fitness to drive will continue to be required to re-license at age 75, 80, and at 2-yearly intervals thereafter):
   - (b) include an option for general practitioners to refer older drivers for an on-road safety test in certain circumstances:
-  - (c) require general practitioners to advise Land Transport New Zealand if a patient is assessed as not medically fit to drive:
+  - (c) require general practitioners to advise the New Zealand Transport Agency if a patient is assessed as not medically fit to drive:
   - (d) provide for a condition to be imposed on a temporary licence issued under the Act to a person with an expired or revoked licence who fails licence who fails an on-road as safety test. The condition is that the person must drive with a supervisor until he or she passes the test.
 - (4) The removal of the mandatory older driver test for drivers aged 80 years and over recognises that most older drivers regulate their driving adequately, and that this requirement is considered by many to be unfair, a financial burden, and a cause of stress on older people, which may lead to their premature retirement from driving. Most similar overseas jurisdictions have no age-based, on-road testing regime, yet have driver crash statistics that are comparable to those of New Zealand. Removing the mandatory on-road testing requirement for older drivers is also in line with the objective of the New Zealand Transport Strategy to improve access to transport for, and the mobility of, older people.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM386160"></a>
 
@@ -241,3 +254,17 @@ The objective of the rule is set out in Schedule [1](#DLM386159).
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 June 2006.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006. It incorporates all the amendments to the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
