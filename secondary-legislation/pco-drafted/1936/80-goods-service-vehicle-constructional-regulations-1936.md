@@ -2,15 +2,15 @@
 title: "Goods Service Vehicle (Constructional) Regulations 1936"
 work: "secondary-legislation/pco-drafted/1936/80"
 number: "SR 1936/80"
-made: "1936-12-09"
-gazetted: "1936-12-10"
+made: "1936-12-08"
+gazetted: "1936-12-09"
 ---
 
 <a id="DLM1987"></a>
 
 # Goods Service Vehicle (Constructional) Regulations 1936
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1936/80/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1936/80/en/2008-08-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 1 August 2008
 
