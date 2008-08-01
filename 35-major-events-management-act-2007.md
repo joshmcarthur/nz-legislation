@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 May 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 28 August 2007
 
@@ -373,7 +373,7 @@ The content of the supplement and the advertising within it does not breach sect
 
 - (a) extends no more than 5 kilometres from the closest point of the boundary of a clean zone; and
 - (b) consists of, or is directly proximate to, either—
-  - (i) a motorway or State highway (as those terms are defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Transit New Zealand Act 1989); or
+  - (i) a motorway or State highway (as those terms are defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989); or
   - (ii) a railway line (as that term is defined in [section 2(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57011) of the New Zealand Railways Corporation Act 1981); and
 - (c) does not consist of excluded land or buildings; and
 - (d) is likely to be used by a substantial number of people to travel to or from a clean zone (the **relevant clean zone**) during that clean period, although the clean period may include times before and after the clean period for the relevant clean zone that are reasonable in the circumstances.
@@ -394,7 +394,7 @@ The Football World Cup finals are to be held in New Zealand in 2007. The Footbal
 
 The final game of the Football World Cup is to be held at the rugby stadium located in Phillipstown in Christchurch between 3 pm and 7 pm on Saturday, 9 June 2007.
 
-The police and the Christchurch City Council have decided, in the particular circumstances of this major event activity, that in order to host safely the final game of the Football World Cup, it is necessary to close Stevens Street, Talfourd Place, and Lismore Street to vehicles from 12.01 am to 11.59 pm on Saturday, 9 June 2007. Falsgrove Street (between Lismore Street and Stevens Street) will also be closed for parts of that day.
+The Police and the Christchurch City Council have decided, in the particular circumstances of this major event activity, that in order to host safely the final game of the Football World Cup, it is necessary to close Stevens Street, Talfourd Place, and Lismore Street to vehicles from 12.01 am to 11.59 pm on Saturday, 9 June 2007. Falsgrove Street (between Lismore Street and Stevens Street) will also be closed for parts of that day.
 
 After taking into account the matters set out in section 16(2) and looking at the requirements of the particular event, the Economic Development Minister decides to declare a clean zone and a clean period for the final game of the Football World Cup in accordance with section 16(1).
 
@@ -417,6 +417,12 @@ Both clean transport routes are declared to include the areas directly proximate
 It appears that very few people will be using the railway lines to the north of State Highway 73 to travel to or from the clean zone. Therefore, the Minister decides not to declare this railway line to be a clean transport route.
 
 The clean period for the clean transport routes is declared to start at 8 am on Saturday, 9 June 2007 and finish at 11 pm on Saturday, 9 June 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(4)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
 
 <a id="DLM413057"></a>
 
@@ -817,7 +823,7 @@ Any right of action or other remedy available under this Act (whether civil or c
 
 #### 37 Application of Trade Marks Act 2002 to major event emblems and major event words
 
-(1) [Subpart 3](../2002/49-trade-marks-act-2002.md#DLM165219) of Part 4 of the Trade Marks Act 2002 applies to major event emblems and major event words in the manner set out in this section and, as far as practicable, must be interpreted consistently with this section.
+(1) [Subpart 3](../2002/49-trade-marks-act-2002.md#DLM165044) of Part 4 of the Trade Marks Act 2002 applies to major event emblems and major event words in the manner set out in this section and, as far as practicable, must be interpreted consistently with this section.
 
 (2) In particular,—
 
@@ -829,7 +835,7 @@ Any right of action or other remedy available under this Act (whether civil or c
   - (ii) a person who provides goods or services; and
 - (e) except as specified in paragraph (a), [sections 137 to 141](../2002/49-trade-marks-act-2002.md#DLM165059) of the Trade Marks Act 2002 do not apply.
 
-(3) In applying [subpart 3](../2002/49-trade-marks-act-2002.md#DLM165219) of Part 4 of the Trade Marks Act 2002 in the manner set out in this section,—
+(3) In applying [subpart 3](../2002/49-trade-marks-act-2002.md#DLM165044) of Part 4 of the Trade Marks Act 2002 in the manner set out in this section,—
 
 - (a) that subpart and this section do not apply in relation to any infringing sign that has been applied to goods in an overseas country by, or with the written authorisation of, the major event organiser; and
 - (b) the chief executive or a customs officer may release any goods that are in the control of the Customs or that have been detained in the custody of the chief executive or a customs officer if a reasonable person would not believe there is an association between those goods and the major event.
@@ -993,7 +999,7 @@ An enforcement officer may not enter any place except in the following circumsta
 
 - (a) enforcement officers:
 - (b) persons who assist enforcement officers in accordance with [section 68(3)](#DLM413239):
-- (c) police officers who perform any of the functions of an enforcement officer under [section 48](#DLM413211).
+- (c) Police officers who perform any of the functions of an enforcement officer under [section 48](#DLM413211).
 
 (2) No action may be taken against a person to whom this section applies in relation to the exercise of his or her powers under this Act if he or she exercised those powers—
 
@@ -1003,9 +1009,9 @@ An enforcement officer may not enter any place except in the following circumsta
 
 <a id="DLM413211"></a>
 
-#### 48 Functions and powers of police
+#### 48 Functions and powers of Police
 
-Every member of the police—
+Every member of the Police—
 
 - (a) may perform any of the functions of an enforcement officer; and
 - (b) has all, and may exercise any, of the powers of an enforcement officer.
@@ -1289,7 +1295,7 @@ If a body corporate is convicted of an offence against any of [sections 13](#DLM
 - (f) if necessary, to take copies of documents, or extracts from documents, that the warrant authorises the person who is executing the warrant to copy:
 - (g) if necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce in usable form, information recorded or stored in a document.
 
-(2) The power in subsection (1) to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising the power, the enforcement officer is accompanied by a member of the police.
+(2) The power in subsection (1) to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising the power, the enforcement officer is accompanied by a member of the Police.
 
 (3) A person assisting the person executing the warrant also has the powers referred to in subsection (1)(c) to (f).
 
@@ -1305,8 +1311,8 @@ A search warrant must—
 
 - (a) be in the prescribed form; and
 - (b) be directed to—
-  - (i) a member of the police by name; or
-  - (ii) any member of the police; or
+  - (i) a member of the Police by name; or
+  - (ii) any member of the Police; or
   - (iii) an enforcement officer; and
 - (c) contain all of the following particulars:
   - (i) the place, vehicle, or thing that may be searched in accordance with the warrant; and
@@ -1392,7 +1398,7 @@ The chief executive of the Ministry of Economic Development, or any person autho
 
 (1) In any proceedings for an offence relating to any thing seized under warrant, a court may order, either at the trial or hearing or on an application, that it be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
 
-(2) Any member of the police or an enforcement officer may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
+(2) Any member of the Police or an enforcement officer may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
 
 (3) An application under subsection (2) must be made on notice to any person known to have an interest in the thing.
 
@@ -1413,7 +1419,7 @@ The chief executive of the Ministry of Economic Development, or any person autho
 
 (1) In any proceeding for an offence relating to any thing covered under warrant, a court may order, either at the trial or hearing or on an application, that it be uncovered, or that it be otherwise disposed of in any manner that the court thinks fit.
 
-(2) Any member of the police or an enforcement officer may, at any time, unless an order has been made under subsection (1), uncover the thing, or apply to a Judge for an order for its disposal.
+(2) Any member of the Police or an enforcement officer may, at any time, unless an order has been made under subsection (1), uncover the thing, or apply to a Judge for an order for its disposal.
 
 (3) An application under subsection (2) must be made on notice to any person known to have an interest in the thing.
 
@@ -1424,7 +1430,7 @@ The chief executive of the Ministry of Economic Development, or any person autho
 (6) On any such application, the Judge may—
 
 - (a) adjourn the application, on any terms that he or she thinks fit, for proceedings to be brought; or
-- (b) make any order that a court may make under subsection (1).
+- (b) make any order that a court may make under subsection 1).
 
 2003 No 12 [s 139](../2003/12-motor-vehicle-sales-act-2003.md#DLM188933)
 
@@ -1644,7 +1650,7 @@ Olympic Gold
 
 ### 1 General
 
-This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Major Events Management Act 2007 as at 23 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Major Events Management Act 2007 as at 1 August 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1684,3 +1690,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
