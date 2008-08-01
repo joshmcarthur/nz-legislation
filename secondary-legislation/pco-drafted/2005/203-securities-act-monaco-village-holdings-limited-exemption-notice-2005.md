@@ -10,17 +10,19 @@ gazetted: "2005-07-07"
 
 # Securities Act (Monaco Village Holdings Limited) Exemption Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/203-securities-act-monaco-village-holdings-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/203-securities-act-monaco-village-holdings-limited-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/203-securities-act-monaco-village-holdings-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/203/en/2008-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/203-securities-act-monaco-village-holdings-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/203-securities-act-monaco-village-holdings-limited-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/203-securities-act-monaco-village-holdings-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/203/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2008
+**Version as at:** 1 August 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+
+**Notice**
 
 <a id="DLM340214"></a>
 
@@ -54,7 +56,7 @@ This notice expires on the close of 30 June 2010.
 
 **certificate of title** means a certificate of title or a computer unit title register, as appropriate, issued under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
-**key event** means the providing of a registrable transfer instrument to a subscriber in accordance with clause [6(a)(i)](#DLM340247)
+**key event** means the providing of a registrable transfer instrument to a subscriber in accordance with [clause 6(a)(i)](#DLM340247)
 
 **Monaco** means Monaco Village Holdings Limited
 
@@ -65,11 +67,11 @@ This notice expires on the close of 30 June 2010.
 
 **registered valuer** means a person who is a registered valuer within the meaning of the [Valuers Act 1948](../../../act/public/1948/63-valuers-act-1948.md#DLM249941)
 
-**registrable transfer instrument** means a transfer instrument that may be used for the purpose of registering the transfer of any land or estate or interest in land in accordance with section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+**registrable transfer instrument** means a transfer instrument that may be used for the purpose of registering the transfer of any land or estate or interest in land in accordance with [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
 
 **Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
 
-**relevant units** has the meaning set out in clause [4](#DLM340297) of Schedule 2
+**relevant units** has the meaning set out in [clause 4](#DLM340297) of Schedule 2
 
 **specified participatory securities** means participatory securities issued by Monaco in respect of the proportionate ownership scheme at Monaco Hotel and Resort in Nelson (and otherwise known as Monaco Village)
 
@@ -77,9 +79,9 @@ This notice expires on the close of 30 June 2010.
 
 **subscription contract** means a contract entered into between each subscriber for specified participatory securities and Monaco for the subscription and allotment of specified participatory securities
 
-**unit** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+**unit** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972
 
-**unit plan** means the plan that has been or is intended to be deposited under section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) to subdivide the land comprised in Certificates of Title 140645, 175030, and 175031 (Nelson Land Registry) in accordance with that Act.
+**unit plan** means the plan that has been or is intended to be deposited under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972 to subdivide the land comprised in Certificates of Title 140645, 175030, and 175031 (Nelson Land Registry) in accordance with that Act.
 
 (2) For the purposes of this notice, a registered valuer is not an independent registered valuer if—
 
@@ -95,18 +97,18 @@ This notice expires on the close of 30 June 2010.
 
 #### 5 Exemptions for specified participatory securities
 
-Monaco and every person acting on its behalf are exempted from sections [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities.
+Monaco and every person acting on its behalf are exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities.
 
 <a id="DLM340247"></a>
 
 #### 6 Conditions
 
-The exemptions in clause [5](#DLM340246) are subject to the following conditions:
+The exemptions in [clause 5](#DLM340246) are subject to the following conditions:
 
 - (a) that it is a term of each subscription contract that—
   - (i) each subscriber for specified participatory securities will be provided (on the settlement by the subscriber of the purchase of the unit on the unit plan) with a registrable transfer instrument that enables that subscriber to be registered as the proprietor of the stratum estate for that unit; and
   - (ii) each subscriber for specified participatory securities will receive a copy of audited annual financial statements in respect of the performance, financial position, and cash flows of the proportionate ownership scheme, being financial statements that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), no later than 3 months after each balance date of the proportionate ownership scheme:
-- (b) that no subscriptions for specified participatory securities will be received by, or on behalf of, Monaco unless a subscription contract with the terms referred to in paragraph [(a)](#DLM340247) has been entered into with the relevant subscriber:
+- (b) that no subscriptions for specified participatory securities will be received by, or on behalf of, Monaco unless a subscription contract with the terms referred to in paragraph (a) has been entered into with the relevant subscriber:
 - (c) that all subscriptions for specified participatory securities and any interest on those subscriptions are held in trust and must, immediately after each of them is received, be paid into a trust account (the **trust account**):
 - (d) that no subscription is paid out of the trust account unless it is paid—
   - (i) to Monaco after—
@@ -115,22 +117,28 @@ The exemptions in clause [5](#DLM340246) are subject to the following conditions
   - (ii) to—
     - (A) Monaco in satisfaction of Monaco's right to forfeit and retain the part of a subscription that forms a deposit in accordance with the relevant subscription contract; and
     - (B) the relevant subscriber, to the extent that any of the relevant subscription remains after the deposit referred to in subsubparagraph (A) has been retained; or
-  - (iii) to the relevant subscriber in accordance with paragraph [(h)](#DLM340247); or
-  - (iv) to the relevant subscriber in accordance with paragraph [(i)](#DLM340247); or
+  - (iii) to the relevant subscriber in accordance with paragraph (h); or
+  - (iv) to the relevant subscriber in accordance with paragraph (i); or
   - (v) to the relevant subscriber in accordance with any other right to have the relevant subscription repaid:
-- (e) that the trust account is maintained by a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md), and the money held in the trust account is money to which section [169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law [Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) applies:
+- (e) that the trust account is maintained by a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md), and the money held in the trust account is money to which [section 322(3)(c)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367399) of the Lawyers and Conveyancers Act 2006 applies:
 - (f) that every subscriber for specified participatory securities has, before entering into the subscription contract, received a copy of a written statement that—
-  - (i) sets out the matters referred to in Schedule [1](#DLM340252); and
+  - (i) sets out the matters referred to in [Schedule 1](#DLM340252); and
   - (ii) is signed by the directors of Monaco; and
   - (iii) is dated not more than 2 months before the subscriber's receipt of the written statement:
 - (g) that Monaco's written statement contains, or has attached, a copy of a report by an independent registered valuer that—
-  - (i) sets out the matters referred to in Schedule [2](#DLM340293); and
+  - (i) sets out the matters referred to in [Schedule 2](#DLM340293); and
   - (ii) is signed by the registered valuer; and
   - (iii) is dated not more than 4 months before the date of Monaco's written statement:
 - (h) that, if the key event has not occurred for a subscriber within 36 months of a subscription being received by, or on behalf of, Monaco (the **settlement period**), no specified participatory securities may be allotted to the relevant subscriber in relation to that subscription and that subscription must promptly be returned to the relevant subscriber, unless, before the end of the settlement period,—
   - (i) Monaco has given the relevant subscriber written notice that the key event will not occur before the end of the settlement period and that the subscriber is entitled to have that subscription returned at the end of the settlement period; and
   - (ii) the subscriber and Monaco have both signed a written agreement that clearly states that the settlement period is to be extended and specifies the period of time by which the settlement period is to be extended:
-- (i) that, if a subscriber signs a written agreement in accordance with paragraph [(h)(ii)](#DLM340247) and the key event has not occurred within the extended period of time specified in that agreement, no specified participatory securities may be allotted to that subscriber in relation to his or her or its subscription and that subscription must promptly be returned to that subscriber.
+- (i) that, if a subscriber signs a written agreement in accordance with paragraph (h)(ii) and the key event has not occurred within the extended period of time specified in that agreement, no specified participatory securities may be allotted to that subscriber in relation to his or her or its subscription and that subscription must promptly be returned to that subscriber.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(e): amended, on 1 August 2008, pursuant to [section 349](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM340250"></a>
 
@@ -138,18 +146,18 @@ The exemptions in clause [5](#DLM340246) are subject to the following conditions
 
 (1) This clause applies to specified participatory securities that are subscribed for after the commencement of this notice by a person (a **subscriber**) who entered into a sale agreement for a stratum estate in a unit on the unit plan (whether settled or unsettled) before the commencement of this notice.
 
-(2) The exemptions in clause [5](#DLM340246) apply to the specified participatory securities to which this clause applies, but the conditions specified in clause [6](#DLM340247) do not apply to those securities.
+(2) The exemptions in [clause 5](#DLM340246) apply to the specified participatory securities to which this clause applies, but the conditions specified in [clause 6](#DLM340247) do not apply to those securities.
 
-(3) The exemptions in clause [5](#DLM340246) are instead subject to the following conditions in relation to the specified participatory securities to which this clause applies:
+(3) The exemptions in [clause 5](#DLM340246) are instead subject to the following conditions in relation to the specified participatory securities to which this clause applies:
 
 - (a) Monaco makes an offer of specified participatory securities to the subscriber after the commencement of this notice on the basis of the proportionate ownership scheme:
 - (b) if the subscriber accepts the offer, it is a term of the subscription contract entered into between the subscriber and Monaco that the subscriber will receive a copy of audited annual financial statements in respect of the performance, financial position, and cash flows of the proportionate ownership scheme, being financial statements that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), no later than 3 months after each balance date of the proportionate ownership scheme:
-- (c) before entering into the contract referred to in paragraph [(b)](#DLM340250), the subscriber has received a copy of a written statement that—
-  - (i) sets out the matters referred to in Schedule [1](#DLM340252): and
+- (c) before entering into the contract referred to in paragraph (b), the subscriber has received a copy of a written statement that—
+  - (i) sets out the matters referred to in [Schedule 1](#DLM340252): and
   - (ii) is signed by the directors of Monaco; and
   - (iii) is dated not more than 2 months before the subscriber's receipt of the written statement:
 - (d) that Monaco's written statement contains, or has attached, a copy of a report by an independent registered valuer that—
-  - (i) sets out the matters referred to in Schedule [2](#DLM340293); and
+  - (i) sets out the matters referred to in [Schedule 2](#DLM340293); and
   - (ii) is signed by the registered valuer; and
   - (iii) is dated not more than 4 months before the date of the written statement.
 
@@ -157,25 +165,23 @@ The exemptions in clause [5](#DLM340246) are subject to the following conditions
 
 ## Schedule 1 Matters to be specified or contained in Monaco's statement
 
-cls [6(f)](#DLM340247), [7(3)(c)](#DLM340250)
+[cls 6(f)](#DLM340247), [7(3)(c)](#DLM340250)
 
-<a id="DLM340253"></a>
+<a id="DLM1756748"></a>
 
 #### 1 Date of Monaco's statement
 
 In a prominent place, the date as at which Monaco's statement is prepared.
 
-<a id="DLM340254"></a>
+### Important information for investors
 
-###### Important information for investors
-
-<a id="DLM340255"></a>
+<a id="DLM1756934"></a>
 
 #### 2 Information at front of Monaco's statement
 
 A statement in the following form (to be set out at the front of Monaco's statement):
 
-IMPORTANT INFORMATION
+“**IMPORTANT INFORMATION**
 
 (The information in this section is required under the Securities Act (Monaco Village Holdings Limited) Exemption Notice 2005 (being a notice given under the Securities Act 1978).)
 
@@ -234,7 +240,7 @@ The adviser must also tell you about fees and remuneration before giving you adv
 - the nature and level of the fees you will be charged for receiving the advice; and
 - whether the adviser will or may receive a commission or other benefit from advising you.
 
-An investment adviser commits an offence if he or she does not provide you with the information required.
+An investment adviser commits an offence if he or she does not provide you with the information required.”
 
 <details><summary>Amendment history</summary>
 
@@ -242,47 +248,45 @@ An investment adviser commits an offence if he or she does not provide you with 
 
 </details>
 
-<a id="DLM340256"></a>
+### *What sort of investment is this?*
 
-###### What sort of investment is this?
-
-<a id="DLM340257"></a>
+<a id="DLM1756902"></a>
 
 #### 3 Description of proportionate ownership scheme
 
 A description of the proportionate ownership scheme, the interests in the proportionate ownership scheme being offered, and how long the scheme has been in operation.
 
-<a id="DLM340258"></a>
+<a id="DLM1756903"></a>
 
 #### 4 Description of units on unit plan
 
 A description of the units on the unit plan to be purchased in accordance with the proportionate ownership scheme and a statement that other units shown on the unit plan may subsequently be included in the proportionate ownership scheme if the owners of those units wish to join the scheme.
 
-<a id="DLM340259"></a>
+<a id="DLM1756904"></a>
 
 #### 5 Material contracts relating to improvements in respect of units and common property on unit plan
 
 Material details of the contracts relating to the buildings or improvements proposed by Monaco in respect of the units on the unit plan and the common property shown on the unit plan.
 
-<a id="DLM340260"></a>
+<a id="DLM1756905"></a>
 
 #### 6 Covenants, etc, in respect of units and common property on unit plan
 
 A description of any covenants, conditions, restrictions, and easements in respect of the units on the unit plan (whether or not they are registered on the certificates of title for the units) and the common property shown on the unit plan.
 
-<a id="DLM340261"></a>
+<a id="DLM1756906"></a>
 
 #### 7 Options, etc, in respect of units on unit plan
 
 A description of any option, buyback, or similar arrangement, and of any rental guarantees in relation to the units on the unit plan.
 
-<a id="DLM340262"></a>
+<a id="DLM1756907"></a>
 
 #### 8 Land information memorandum relating to units on unit plan
 
-Any material matters referred to in a land information memorandum under section [44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) that have been referred to the independent registered valuer for the purposes of the valuation report referred to in clauses [6(g)](#DLM340247) and [7(3)(d)](#DLM340250) of this notice, and a description of those matters.
+Any material matters referred to in a land information memorandum under [section 44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987 that have been referred to the independent registered valuer for the purposes of the valuation report referred to in [clauses 6(g)](#DLM340247) and [7(3)(d)](#DLM340250) of this notice, and a description of those matters.
 
-<a id="DLM340263"></a>
+<a id="DLM1756908"></a>
 
 #### 9 Material details concerning rights of occupation of units on unit plan
 
@@ -299,11 +303,9 @@ Any material matters referred to in a land information memorandum under section 
 - (a) of the place where copies of any agreement relating to those rights of occupation may be inspected free of charge; and
 - (b) indicating whether or not any existing occupant of a unit on the unit plan has failed to meet any material obligations under the terms of any agreement that confers a right of occupation.
 
-<a id="DLM340264"></a>
+### *Who is involved in providing it for me?*
 
-###### Who is involved in providing it for me?
-
-<a id="DLM340265"></a>
+<a id="DLM1756912"></a>
 
 #### 10 Information about persons associated with proportionate ownership scheme
 
@@ -311,17 +313,17 @@ The names and addresses of the following persons associated with the proportiona
 
 - (a) Monaco and its directors; and
 - (b) the manager of the scheme and, if that person was not the person first appointed as the manager of the scheme, the person first appointed as the manager of the scheme; and
-- (c) the solicitor referred to in clause [6(e)](#DLM340247) of this notice; and
+- (c) the solicitor referred to in [clause 6(e)](#DLM340247) of this notice; and
 - (d) the sales organisation (if any) through which the offer of specified participatory securities is to be made to the subscribers; and
 - (e) the names and addresses of any promoters.
 
-<a id="DLM340266"></a>
+<a id="DLM1756913"></a>
 
 #### 11 Qualifications and experience of manager of proportionate ownership scheme
 
 The qualifications and experience of the manager of the proportionate ownership scheme.
 
-<a id="DLM340267"></a>
+<a id="DLM1756914"></a>
 
 #### 12 Management agreements relating to units on unit plan
 
@@ -333,7 +335,7 @@ The qualifications and experience of the manager of the proportionate ownership 
 
 (2) A statement of the place where copies of the management agreement may be inspected free of charge.
 
-<a id="DLM340268"></a>
+<a id="DLM1756915"></a>
 
 #### 13 Interests of Monaco, manager, promoter, and others
 
@@ -351,21 +353,17 @@ The qualifications and experience of the manager of the proportionate ownership 
 - (b) a brief description of the material terms of the transaction; and
 - (c) the nature of the interest in the transaction.
 
-<a id="DLM340269"></a>
+### *How much do I pay?*
 
-###### How much do I pay?
-
-<a id="DLM340270"></a>
+<a id="DLM1756917"></a>
 
 #### 14 Purchase price
 
 The purchase price to be paid by a subscriber for his or her or its unit on the unit plan.
 
-<a id="DLM340271"></a>
+### *What are the charges?*
 
-###### What are the charges?
-
-<a id="DLM340272"></a>
+<a id="DLM1756918"></a>
 
 #### 15 Types of charges
 
@@ -380,67 +378,59 @@ The purchase price to be paid by a subscriber for his or her or its unit on the 
 - (g) alteration charges:
 - (h) other charges.
 
-(2) A statement as to which of the types of charges specified in subclause [(1)](#DLM340272) are or may be payable by Monaco, or from the proportionate ownership scheme, to a promoter or administration manager or investment manager, or to an associated person of Monaco or of the promoter or of the administration manager or of the investment manager, being charges that will or may affect the amount of the returns to subscribers.
+(2) A statement as to which of the types of charges specified in subclause (1) are or may be payable by Monaco, or from the proportionate ownership scheme, to a promoter or administration manager or investment manager, or to an associated person of Monaco or of the promoter or of the administration manager or of the investment manager, being charges that will or may affect the amount of the returns to subscribers.
 
 (3) A brief description of any practices of Monaco or any associated person of Monaco in relation to charges that will or may affect the amount of the returns to subscribers.
 
 (4) A brief description of the rights of Monaco or any other person to alter any of the charges applicable to the specified participatory securities.
 
-<a id="DLM340273"></a>
+<a id="DLM1756919"></a>
 
 #### 16 Amount of charges
 
-(1) If a charge, or the minimum or maximum amount of a charge, referred to in clause [15(1)](#DLM340272) can, at the date of Monaco's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement of the dollar amount (or of the percentage and a description of the other dollar amount).
+(1) If a charge, or the minimum or maximum amount of a charge, referred to in [clause 15(1)](#DLM1756918) can, at the date of Monaco's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement of the dollar amount (or of the percentage and a description of the other dollar amount).
 
-(2) If a charge, or the minimum or maximum amount of a charge, referred to in clause [15(1)](#DLM340272) cannot, at the date of Monaco's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement describing how the charge will be calculated and what procedure is available to the subscriber to ascertain the amount at the time of, and following, the subscription.
+(2) If a charge, or the minimum or maximum amount of a charge, referred to in [clause 15(1)](#DLM1756918) cannot, at the date of Monaco's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement describing how the charge will be calculated and what procedure is available to the subscriber to ascertain the amount at the time of, and following, the subscription.
 
-<a id="DLM340274"></a>
+<a id="DLM1756920"></a>
 
 #### 17 Remuneration of Monaco relating to proportionate ownership scheme
 
 The remuneration and other benefits Monaco or any associated person of Monaco will receive in connection with the proportionate ownership scheme and the manner in which this remuneration and other benefits are to be paid or provided.
 
-<a id="DLM340275"></a>
+### *What returns will I get?*
 
-###### What returns will I get?
-
-<a id="DLM340276"></a>
+<a id="DLM1756923"></a>
 
 #### 18 Income and expenses relating to proportionate ownership scheme
 
 Material details concerning the manner in which all income and expenses relating to the proportionate ownership scheme are to be accounted for and the basis upon which profits are to be distributed.
 
-<a id="DLM340277"></a>
+### *What are my risks?*
 
-###### What are my risks?
-
-<a id="DLM340278"></a>
+<a id="DLM1756924"></a>
 
 #### 19 Liabilities relating to proportionate ownership scheme
 
 A description and, if practicable, quantification of all liabilities (including contingent liabilities) that a subscriber for specified participatory securities will or may incur as a holder of specified participatory securities.
 
-<a id="DLM340279"></a>
+### *Can the investment be altered?*
 
-###### Can the investment be altered?
-
-<a id="DLM340280"></a>
+<a id="DLM1756925"></a>
 
 #### 20 Alteration of securities
 
 A brief description of any right of a subscriber, Monaco, or any other person to alter the terms of a subscriber's interest in the proportionate ownership scheme.
 
-<a id="DLM340281"></a>
+### *How do I cash in my investment?*
 
-###### How do I cash in my investment?
-
-<a id="DLM340282"></a>
+<a id="DLM1756926"></a>
 
 #### 21 Early termination
 
 A brief description of any right of Monaco, a subscriber, or any other person to terminate a subscriber's interest in the proportionate ownership scheme.
 
-<a id="DLM340283"></a>
+<a id="DLM1756927"></a>
 
 #### 22 Right to sell security
 
@@ -448,21 +438,17 @@ A brief description of any right of Monaco, a subscriber, or any other person to
 
 (2) If any charges are payable by a subscriber on a sale, a brief description of those charges.
 
-<a id="DLM340284"></a>
+### *Who do I contact with enquiries about my investment?*
 
-###### Who do I contact with enquiries about my investment?
-
-<a id="DLM340285"></a>
+<a id="DLM1756928"></a>
 
 #### 23 Enquiries about the proportionate ownership scheme
 
 The names or descriptions of officers, employees, or agents of Monaco to whom enquiries about the proportionate ownership scheme can be made, and the addresses and business telephone numbers of those people.
 
-<a id="DLM340286"></a>
+### *Is there anyone to whom I can complain if I have problems with the investment?*
 
-###### Is there anyone to whom I can complain if I have problems with the investment?
-
-<a id="DLM340287"></a>
+<a id="DLM1756929"></a>
 
 #### 24 Complaints about the proportionate ownership scheme
 
@@ -472,17 +458,15 @@ The names or descriptions of officers, employees, or agents of Monaco to whom en
 
 (3) A statement as to whether or not complaints about the proportionate ownership scheme can be made to an ombudsman and, if so, the address and business telephone number of the ombudsman.
 
-<a id="DLM340288"></a>
+### *What other information can I obtain about this investment?*
 
-###### What other information can I obtain about this investment?
-
-<a id="DLM340289"></a>
+<a id="DLM1756930"></a>
 
 #### 25 Annual information
 
 A statement of the type of information (if any) that is required to be, or otherwise will be, given annually to subscribers by Monaco.
 
-<a id="DLM340290"></a>
+<a id="DLM1756931"></a>
 
 #### 26 On request information
 
@@ -492,11 +476,9 @@ A statement—
 - (b) explaining how the request should be made; and
 - (c) of whether any charge may be made for that information and the amount of the charge.
 
-<a id="DLM340291"></a>
+### Other information
 
-###### Other information
-
-<a id="DLM340292"></a>
+<a id="DLM1756932"></a>
 
 #### 27 Other material information
 
@@ -506,7 +488,7 @@ Any other information that would be material to a prospective subscriber's decis
 
 ## Schedule 2 Matters to be specified in independent registered valuer's report
 
-cls [6(g)](#DLM340247), [7(3)(d)](#DLM340250)
+[cls 6(g)](#DLM340247), [7(3)(d)](#DLM340250)
 
 <a id="DLM340294"></a>
 
@@ -553,7 +535,7 @@ The present use of the relevant units.
 
 (1) The nature of any regional or district plan rules, existing use rights, resource consents, or other statutory requirements relating to the relevant units.
 
-(2) Whether or not the intended use of the relevant units for the purposes of the proportionate ownership scheme complies with the rules, rights, consents, or other statutory requirements referred to in subclause [(1)](#DLM340501).
+(2) Whether or not the intended use of the relevant units for the purposes of the proportionate ownership scheme complies with the rules, rights, consents, or other statutory requirements referred to in subclause (1).
 
 <a id="DLM340502"></a>
 
@@ -579,7 +561,7 @@ The opinion of the registered valuer as to the capital value of each of the rele
 
 #### 11 Basis of valuation
 
-The basis upon which the registered valuer's valuation of the relevant units is made and any assumptions used in making the valuation, including any matters referred to the valuer under clause [8](#DLM340502) of Schedule 1.
+The basis upon which the registered valuer's valuation of the relevant units is made and any assumptions used in making the valuation, including any matters referred to the valuer under [clause 8](#DLM340502) of Schedule 1.
 
 <a id="DLM340506"></a>
 
@@ -603,11 +585,9 @@ Dated at Wellington this 4th day of July 2005.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-J Diplock,
+\[Seal\]
 
-Chairperson.
-
-\[LS\]
+J Diplock,<br>Chairperson.
 
 <a id="DLM340510"></a>
 
@@ -619,13 +599,13 @@ This notice applies to offers by Monaco Village Holdings Limited of participator
 
 The notice exempts those offers, subject to conditions. from the prospectus and investment statement requirements and various other requirements of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
 
-These conditions include a requirement for investors to be supplied with a written statement containing the information specified in Schedule [1](#DLM340252) and with a report by a registered valuer that contains the information specified in Schedule [2](#DLM340293).
+These conditions include a requirement for investors to be supplied with a written statement containing the information specified in [Schedule 1](#DLM340252) and with a report by a registered valuer that contains the information specified in [Schedule 2](#DLM340293).
 
 The Securities Commission considers that it is appropriate to grant the exemptions because—
 
-- • the detailed disclosure provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) are not ideally suited to offers of real property; and
-- • the exemptions recognise the protection afforded to investors by the receipt of a certificate of title for each unit under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and provide extended valuation information which provides the most relevant information for investors; and
-- • the exemptions are consistent with the policy of the Commission's previous exemptions for similar offers of securities relating to interests in real property.
+- the detailed disclosure provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) are not ideally suited to offers of real property; and
+- the exemptions recognise the protection afforded to investors by the receipt of a certificate of title for each unit under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and provide extended valuation information which provides the most relevant information for investors; and
+- the exemptions are consistent with the policy of the Commission's previous exemptions for similar offers of securities relating to interests in real property.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -637,7 +617,7 @@ Date of notification in *Gazette*: 7 July 2005.
 
 #### 1 Title
 
-This notice is the Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008.
+This notice is the [Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md).
 
 #### 2 Commencement
 
@@ -651,9 +631,9 @@ Dated at Wellington this 28th day of February 2008.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-<br>\[Seal\]
+\[Seal\]
 
-<br>J Diplock,<br>Chairperson.
+J Diplock,<br>Chairperson.
 
 Date of notification in *Gazette*: 6 March 2008.
 
@@ -661,12 +641,47 @@ Date of notification in *Gazette*: 6 March 2008.
 
 ### 1 General
 
-This is an eprint of the Securities Act (Monaco Village Holdings Limited) Exemption Notice 2005. It incorporates all the amendments to the Securities Act (Monaco Village Holdings Limited) Exemption Notice 2005 as at 7 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Securities Act (Monaco Village Holdings Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 1 August 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
