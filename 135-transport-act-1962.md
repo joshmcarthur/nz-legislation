@@ -9,9 +9,9 @@ assent: "1962-12-14"
 
 # Transport Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/135-transport-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/135-transport-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/135/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/135-transport-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/135-transport-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/135/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 14 December 1962
 
@@ -60,6 +60,8 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 </details>
 
 **Adjoining** means contiguous, or contiguous except for a separation by a river, stream, drain, canal, or other watercourse, or by a road, motorway, or railway
+
+**Agency** means the New Zealand Transport Agency established under [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
 **Agricultural operation**
 
@@ -137,16 +139,6 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 - Assessment Centre: this definition was inserted, as from 3 November 1983, by section 2 Transport Amendment Act (No 3) 1983 (1983 No 35).
 - Assessment Centre: this definition was repealed, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
-
-</details>
-
-**Authority** means Land Transport New Zealand established by section [66](../2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
-
-<details><summary>Amendment history</summary>
-
-- Authority: this definition was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-- Authority: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110), by substituting the words “continued by section 184 of the Land Transport Act 1998” for the words “established by section 15 of the Land Transport Act 1993”.
-- Authority: this definition was substituted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -252,16 +244,6 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 <details><summary>Amendment history</summary>
 
 - Design: this definition was inserted, as from 24 October 1969, by section 2 Transport Amendment Act (No 2) 1969 (1969 No 137).
-
-</details>
-
-**Director** means the Director of Land Transport appointed under section [186](../1998/110-land-transport-act-1998.md#DLM435466) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-- Director: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (No 1998 No 110) by substituting the words “section 186 of the Land Transport Act 1998” for the words “section 24 of the Land Transport Act 1993”.
-- Director: this definition was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 
 </details>
 
@@ -962,14 +944,6 @@ in which case **owner** means the person who, but for the bailment or letting on
 - (a) A sidecar attached to a motor cycle; or
 - (b) A vehicle normally propelled by mechanical power while it is being temporarily towed without the use of its own power:
 
-**Transit** means the body corporate called Transit that is continued by section [75](../2003/118-land-transport-management-act-2003.md#DLM228007) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
-
-<details><summary>Amendment history</summary>
-
-- Transit: this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118).
-
-</details>
-
 **Transit New Zealand**
 
 <details><summary>Amendment history</summary>
@@ -1040,6 +1014,9 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **goods service** and **goods service licence**: amended, on 1 October 2007, by [section 91(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Goods service: this definition was repealed, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
 - Goods service and goods service licence: this definition was inserted, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
@@ -1051,6 +1028,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 - Section 2(1) **rental service**, **rental service licence**, and **rental service vehicle**: amended, on 1 October 2007, by [section 91(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **small passenger service vehicle**: amended, on 1 October 2007, by [section 91(6)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Small passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(7) Transport Amendment Act 1989 (1989 No 77).
+- Section 2(1) **Transit**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Transport service, transport service licence, and transport service vehicle: this definition was substituted for the definition of transport licence, as from 1 November 1989, by section 2(8) Transport Amendment Act 1989 (1989 No 77).
 - Section 2(1) **transport service**, **transport service licence**, and **transport service vehicle**: amended, on 1 October 2007, by [section 91(8)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Vehicle recovery service, vehicle recovery service licence, and vehicle recovery service vehicle: this definition was inserted, as from 1 November 1989, by section 2(9) Transport Amendment Act 1989 (1989 No 77).
@@ -2430,13 +2408,16 @@ the Court shall order the defendant to pay, in addition to the fine (if any) and
 (1) All speed limits fixed by any Act, regulation, bylaw, or notice in the *Gazette* before the date on which section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md) of the [Transport Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md) comes into force continue to have effect in relation to any road or locality to which they applied before that date until superseded in respect of that road or locality by a speed limit fixed on or after that date by—
 
 - (a) A controlling authority in accordance with any ordinary rule or emergency rule made under Part 2 of the Land Transport Act 1993; or
-- (b) The Director under any such rule; or
+- (b) The Agency under any such rule; or
 - (c) A Minister of the Crown by bylaw made under section [72(1)(j)](#DLM343939) of this Act.
+
+This section has only 1 numbered subprov, which makes the formatting odd on the PDF. I haven't inserted empty subprov tags as there is supposed to be a fix in a future realease, and the file is official=no so looks a bit odd anyway. Oh, and the formatting issue isn't showing online in the latest published version. (SH)
 
 <details><summary>Amendment history</summary>
 
 - Section 52A was inserted, as from 1 October 1989, by section 9(1) Transport Amendment Act 1989 (1989 No 77).
 - Sections 52 and 52A were substituted, as from 5 April 2004, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md) Transport Amendment Act 1997 (1997 No 3). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/39-transport-amendment-act-1997-commencement-order-2004.md) [Transport Amendment Act 1997 Commencement Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/39-transport-amendment-act-1997-commencement-order-2004.md) (SR 2004/39).
+- Section 52A(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3266,7 +3247,7 @@ commits an offence against this Act, and is liable to a fine not exceeding $1,00
 
 #### 69D Removal and retention of hubodometers by authorised officers
 
-(1) Any constable, traffic officer who is a non-sworn member of the Police, or officer of the Department authorised by the Director to exercise any powers under this section (in this section each referred to as an **authorised officer**) may remove or require the removal from any motor vehicle on any road of any hubodometer for the purpose of inspection to determine whether the hubodometer has been modified or tampered with.
+(1) Any constable, traffic officer who is a non-sworn member of the Police, or officer of the Department authorised by the Secretary to exercise any powers under this section (in this section each referred to as an ‘authorised officer’) may remove or require the removal from any motor vehicle on any road of any hubodometer for the purpose of inspection to determine whether the hubodometer has been modified or tampered with.
 
 (2) Any authorised officer may seize and retain for the purposes of any criminal proceedings, or any proceedings under section [18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), any hubodometer on any motor vehicle on any road, or any hubodometer removed from any such vehicle pursuant to subsection [(1)](#DLM343725) of this section, where the authorised officer believes on reasonable grounds that the hubodometer has been modified or tampered with (otherwise than in accordance with section [22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)), or bears a serial number common to any other hubodometer of the same make.
 
@@ -3280,6 +3261,7 @@ commits an offence against this Act, and is liable to a fine not exceeding $1,00
 
 - Section 69D was inserted, as from 1 April 1969, by section 23 Transport Amendment Act 1968 (1968 No 148), and repealed, as from 1 November 1987, by section 6, 1987 No 96.
 - The current section 69D was inserted, as from 1 October 1989, by section 13(1) Transport Amendment Act 1989 (1989 No 77).
+- Section 69D(1): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1) was amended, as from 1 July 1992, by section 19(1) Transport Amendment Act (No 2) 1992 (1992 No 67) by substituting the words “a non-sworn member of the Police” for the words “an officer of the Department”.
 - Subsection (5) was substituted, as from 29 July 1995, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44). *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
 
@@ -3319,7 +3301,7 @@ commits an offence against this Act, and is liable to a fine not exceeding $1,00
 
 #### 70AA Restriction of heavy traffic on roads
 
-(1) The Minister in the case of a Government road, Transit New Zealand in the case of a State highway the control of which has not been delegated to a territorial authority under Part [4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), and the territorial authority in the case of any road under its control, may from time to time, by public notice, direct that any heavy traffic, or any specified kind of heavy traffic defined in the notice, shall not proceed between any 2 places by way of any road or roads specified in the notice.
+(1) The Minister in the case of a Government road, the Agency in the case of a State highway the control of which has not been delegated to a territorial authority under [Part 4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the Government Roading Powers Act 1989, and the territorial authority in the case of any road under its control, may from time to time, by public notice, direct that any heavy traffic, or any specified kind of heavy traffic defined in the notice, shall not proceed between any 2 places by way of any road or roads specified in the notice.
 
 (2) A copy of every notice under this section shall be displayed in at least 1 prominent position on every road to which the notice applies.
 
@@ -3328,6 +3310,7 @@ commits an offence against this Act, and is liable to a fine not exceeding $1,00
 <details><summary>Amendment history</summary>
 
 - Section 70AA was inserted, as from 1 October 1989, by section 14(1) Transport Amendment Act 1989 (1989 No 77).
+- Section 70AA(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3577,7 +3560,7 @@ commits an offence against this Act, and is liable to a fine not exceeding $1,00
 
 commits an offence, and (where no penalty is prescribed in respect thereof in the bylaws of the local authority) is liable to a fine not exceeding $20).
 
-(7) In this section and in sections [73](#DLM343958) and [74](#DLM343959) of this Act the expression **local authority** includes Transit New Zealand.
+(7) In this section and in sections [73](#DLM343958) and [74](#DLM343959) of this Act the expression **local authority** includes the Agency.
 
 <details><summary>Amendment history</summary>
 
@@ -3597,6 +3580,7 @@ commits an offence, and (where no penalty is prescribed in respect thereof in th
 - Subsection (1)(l) was amended, as from 2 December 1970, by section 3(1) Transport Amendment Act 1970 (1970 No 136) by substituting the expression “not exceeding $200” for the expression “not exceeding one hundred dollars”.
 - Subsection (1)(l) was amended, as from 1 August 1987, by section 25(2) Transport Amendment Act 1987 (1987 No 96) by substituting the expression “not exceeding $500” for the expression “not exceeding $200”.
 - Subsection (6A) was inserted, as from 1 April 1981, by section 8(8) Transport Amendment Act 1980 (1980 No 96).
+- Section 72(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (7) was amended, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”.
 
 </details>
@@ -3625,14 +3609,17 @@ commits an offence, and (where no penalty is prescribed in respect thereof in th
 
 #### 74A Minister may ensure roading safety
 
-If at any time the Minister has cause to believe that any road is not in a safe condition the Minister may inquire into the circumstances, and if in the Minister's opinion Transit New Zealand or the territorial authority in control of the road has not carried out work which the Minister reasonably considers necessary and justified in the interests of public safety,—
+If at any time the Minister has cause to believe that any road is not in a safe condition the Minister may inquire into the circumstances, and if in the Minister's opinion the Agency or the territorial authority in control of the road has not carried out work which the Minister reasonably considers necessary and justified in the interests of public safety,—
 
-- (a) The Minister may in writing advise Transit New Zealand or the territorial authority of the need for such work; and
-- (b) Transit New Zealand, or the territorial authority as the case may be, shall upon being so advised exercise its powers under that Act to remove the cause of danger to public safety.
+- (a) The Minister may in writing advise the Agency or the territorial authority of the need for such work; and
+- (b) the Agency, or the territorial authority as the case may be, shall upon being so advised exercise its powers under that Act to remove the cause of danger to public safety.
 
 <details><summary>Amendment history</summary>
 
 - Section 74A was inserted, as from 1 October 1989, by section 17 Transport Amendment Act 1989 (1989 No 77).
+- Section 74A: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 74A(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 74A(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3714,34 +3701,34 @@ If at any time the Minister has cause to believe that any road is not in a safe 
 - (da) Requiring the wearing or use of safety equipment by riders and passengers on vehicles:
 - (e) Regulating the attaching and use of bells, alarms, reflectors, direction indicators, and other instruments for giving notice of the approach, position, or course of vehicles, or for assisting in their control; prescribing the kinds thereof to be used on different classes of vehicles; and prohibiting the use on any class of vehicle of any bell, alarm, reflector, direction indicator, or other instrument as aforesaid of a kind that is not prescribed for use on that class of vehicle or of a kind that is prescribed for use on any other class of vehicle:
 - (ee) Prescribing for the safety of the public or of any person matters in relation to the design and construction of motor vehicles manufactured, assembled, or modified in New Zealand and intended to be used on roads, or of any specified classes of such motor vehicles, or of such motor vehicles manufactured, assembled, or modified by any specified classes of persons, or in relation to any components or equipment manufactured in New Zealand for use in motor vehicles:
-- (ef) Prescribing or authorising the Director to prescribe or approve matters in relation to the design, construction, equipment, condition, and inspection of vehicles that may be used in connection with transport services or any class of transport services; providing for and regulating the issue, duration, conditions, and revocation of certificates of fitness and permits for such vehicles; and generally prescribing the conditions upon or subject to which they may be used and regulating the use thereof:
+- (ef) Prescribing or authorising the Agency to prescribe or approve matters in relation to the design, construction, equipment, condition, and inspection of vehicles that may be used in connection with transport services or any class of transport services; providing for and regulating the issue, duration, conditions, and revocation of certificates of fitness and permits for such vehicles; and generally prescribing the conditions upon or subject to which they may be used and regulating the use thereof:
 - (f) Prescribing the maximum weight and the maximum dimensions of any vehicle, and any load thereon, that may be used on any road, the maximum weight that may be transmitted to the road surface by the wheel or wheels on any one axle of a vehicle, and the maximum air pressure of the tyres of any heavy motor vehicle or specified kind of heavy motor vehicle:
 - (fa) Providing that the local authority or other body or person having the control over any road may declare the road or part thereof to be a construction zone for the purposes of the regulations, prescribing the signs to be erected in such construction zones, and providing for the exemption from the provisions of any regulations made under this Act of specified classes of motor vehicles while used within such construction zones:
 - (fb) Prescribing requirements as to devices, fittings, or equipment to be incorporated in the construction of, fitted to, or carried on motor vehicles or any specified class of motor vehicles, or to be used by the driver of or any person in or on a motor vehicle or any specified class of motor vehicles; and any such regulations may—
-  - (i) Prescribe, or authorise the Director to prescribe, standards, specifications, or codes of practice for any such device, fitting, or equipment, or class thereof (whether such standards, specifications, or codes of practice are prescribed in relation to the device, fitting, or equipment as such or in relation to the function of that device, fitting, or equipment):
-  - (ii) Require the approval of the Authority or Director to be obtained, in such way as may be prescribed, for any such device, fitting, or equipment, or class thereof, to be incorporated in, fitted to, or carried on a motor vehicle, or used by the driver of or any person in or on a motor vehicle:
-- (fc) Empowering the Director to order any—
+  - (i) Prescribe, or authorise the Agency to prescribe, standards, specifications, or codes of practice for any such device, fitting, or equipment, or class thereof (whether such standards, specifications, or codes of practice are prescribed in relation to the device, fitting, or equipment as such or in relation to the function of that device, fitting, or equipment):
+  - (ii) Require the approval of the Agency to be obtained, in such way as may be prescribed, for any such device, fitting, or equipment, or class thereof, to be incorporated in, fitted to, or carried on a motor vehicle, or used by the driver of or any person in or on a motor vehicle:
+- (fc) Empowering the Agency to order any—
   - (i) Manufacturer of a vehicle or agent of the manufacturer; or
   - (ii) Importer of a vehicle; or
   - (iii) Person or organisation responsible for certifying that a vehicle complies with any requirement as to devices, fittings, or equipment that is prescribed under this Act; or
   - (iv) Any other person responsible for the presence of a vehicle on a road—
 
-  to recall a specified vehicle or component or vehicles or components of a specified class where the vehicle or component or class of vehicles or components does not comply with any requirement as to devices, fittings, or equipment that is prescribed for vehicles or components of the same class by regulations made under this Act; and empowering the Director to impose requirements for the purpose of ensuring that such vehicles and components comply with the relevant prescribed requirements:
+  to recall a specified vehicle or component or vehicles or components of a specified class where the vehicle or component or class of vehicles or components does not comply with any requirement as to devices, fittings, or equipment that is prescribed for vehicles or components of the same class by regulations made under this Act; and empowering the Agency to impose requirements for the purpose of ensuring that such vehicles and components comply with the relevant prescribed requirements:
 
 - (fd) Requiring vehicle identification numbers to be assigned to motor vehicles being operated in New Zealand; and—
   - (i) Prescribing requirements relating to vehicle identification numbers or requiring compliance with any standard specified in the regulations, or both; and providing for the manner in which such numbers are to be assigned:
-  - (ii) Empowering the Director to prescribe, by notice in the *Gazette*, a standard with which vehicle identification numbers must comply, including (but not limited to) the manner in which such numbers are to be affixed to vehicles:
-  - (iii) Requiring importers and manufacturers of motor vehicles to furnish to the Director such information relating to vehicle identification numbers as may be prescribed:
-  - (iv) Empowering the Director to authorise persons to carry out inspections of motor vehicles for the purpose of ensuring that vehicles comply with regulations made under this paragraph:
-  - (v) Exempting or empowering the Director to exempt, upon and subject to such conditions as may be prescribed in the regulations, vehicles of any class from any requirements imposed by or under regulations made under this paragraph:
+  - (ii) Empowering the Agency to prescribe, by notice in the *Gazette*, a standard with which vehicle identification numbers must comply, including (but not limited to) the manner in which such numbers are to be affixed to vehicles:
+  - (iii) Requiring importers and manufacturers of motor vehicles to furnish to the Agency such information relating to vehicle identification numbers as may be prescribed:
+  - (iv) Empowering the Agency to authorise persons to carry out inspections of motor vehicles for the purpose of ensuring that vehicles comply with regulations made under this paragraph:
+  - (v) Exempting or empowering the Agency to exempt, upon and subject to such conditions as may be prescribed in the regulations, vehicles of any class from any requirements imposed by or under regulations made under this paragraph:
 - (fe) Prescribing offences relating to—
   - (i) The removal, erasure, alteration, defacing, obscuring, destruction, or obliteration of vehicle identification numbers, engine numbers, or chassis numbers:
   - (ii) The affixing to any motor vehicle of a vehicle identification number, engine number, or chassis number that has been assigned to another vehicle or not lawfully assigned:
   - (iii) The selling or offering for sale of any motor vehicle without a vehicle identification number, engine number, or chassis number, or any motor vehicle on which that number has been unlawfully erased, altered, defaced, obscured, destroyed, or obliterated:
-- (ff) Requiring specified vehicle characteristics to be recorded by any person carrying out an inspection for the issue of a warrant of fitness or certificate of fitness; and requiring such information to be transmitted to the Director:
+- (ff) Requiring specified vehicle characteristics to be recorded by any person carrying out an inspection for the issue of a warrant of fitness or certificate of fitness; and requiring such information to be transmitted to the Agency:
 - (fg) *\[Repealed\]*
-- (g) Providing for the periodical or other examination of motor vehicles and the issue of warrants of fitness, certificates of fitness, certificates of loading, and permits by the Authority, local authorities, or persons approved by the Director; prescribing fees or maximum fees or authorising the charging of reasonable fees in respect of such examinations (and different fees may be prescribed or provided for in respect of different circumstances and different testing authorities); providing for the electronic transmission of information relating to such examinations; prescribing the persons to whom any fees are to be paid; providing for the refund or waiver of any fee payable under this Act in respect of an approval that authorises a person to issue warrants of fitness or certificates of fitness, in whole or in part, in any specified case or class of cases; and exempting specified motor vehicles or classes of motor vehicles from the provisions of the regulations:
-- (ga) Providing for or requiring any person or organisation approved for the purpose by the Director to issue in respect of any vehicle a certificate as to its vehicle identification number, chassis number, other identifiers, and details of any warrant of fitness, certificate of fitness, or any permit or authority issued in respect of the vehicle by that person or organisation; and providing for the revocation of any such approval; and prescribing or authorising the Director to prescribe the form of any such certificate:
+- (g) Providing for the periodical or other examination of motor vehicles and the issue of warrants of fitness, certificates of fitness, certificates of loading, and permits by the Agency, local authorities, or persons approved by the Agency; prescribing fees or maximum fees or authorising the charging of reasonable fees in respect of such examinations (and different fees may be prescribed or provided for in respect of different circumstances and different testing authorities); providing for the electronic transmission of information relating to such examinations; prescribing the persons to whom any fees are to be paid; providing for the refund or waiver of any fee payable under this Act in respect of an approval that authorises a person to issue warrants of fitness or certificates of fitness, in whole or in part, in any specified case or class of cases; and exempting specified motor vehicles or classes of motor vehicles from the provisions of the regulations:
+- (ga) Providing for or requiring any person or organisation approved for the purpose by the Agency to issue in respect of any vehicle a certificate as to its vehicle identification number, chassis number, other identifiers, and details of any warrant of fitness, certificate of fitness, or any permit or authority issued in respect of the vehicle by that person or organisation; and providing for the revocation of any such approval; and prescribing or authorising the Agency to prescribe the form of any such certificate:
 - (h) Requiring any person who sells a motor vehicle intended to be used on the road, or any specified kind of any such motor vehicle, to deliver to the purchaser at the time of the sale a current certificate of fitness or warrant of fitness issued within a specified time before the sale and certifying that the vehicle has been inspected in accordance with the regulations made under this Act and complies with the requirements of the regulations concerning construction, equipment, and condition of motor vehicles:
 - (i) Limiting the hours during which and regulating the conditions upon or subject to which any person may drive a vehicle not specially designed for the carriage of persons while it is in use for commercial purposes:
 - (j) Providing for the classification of heavy motor vehicles according to their design, weight, and carrying capacity:
@@ -3754,7 +3741,7 @@ If at any time the Minister has cause to believe that any road is not in a safe 
 - (p) Fixing, for the safety of the public or the better preservation of roads or the better regulation of traffic on roads, the maximum speeds of vehicles or of specified classes of vehicles on any specified road or in any locality or throughout New Zealand, or the maximum speeds or minimum speeds or both of vehicles on specified classes of roads; and—
   - (i) *\[Repealed\]*
   - (ii) *\[Repealed\]*
-  - (iii) Authorising the Director, acting with the approval of Transit New Zealand, to grant exemptions relating to speed limits for specified heavy vehicles or classes of heavy vehicles and to impose conditions relating to such exemptions:
+  - (iii) authorising the Agency to grant exemptions relating to speed limits for specified heavy vehicles or classes of heavy vehicles and to impose conditions relating to such exemptions:
 - (q) Providing for the imposition by local authorities or by other bodies or persons having the control of roads of temporary maximum speed limits for motor vehicles (not exceeding the maximum in that regard for the time being fixed by any Act or regulation) where the local authority or other body or person concerned considers that a temporary risk of danger to the public or of damage to any road exists or is likely to arise, and prescribing the duration of and power to revoke any such temporary speed limit, the procedure for the imposition and notice to the public thereof, the erection of traffic signs in relation thereto, the fines to be imposed (not exceeding $1000) for the breach of any such speed limit, and such other matters as the Governor-General thinks necessary for the imposition and enforcement of every such temporary speed limit:
 - (r) Providing for the erection and maintenance of uniform signs, lights, and notices, and the making and maintenance of road markings, for the guidance and direction of persons using roads; prescribing the size, colour, and design of such signs, lights, notices, and road markings, the materials of which they are to be made, and the manner in which and the persons by whom they are to be erected or made and maintained; and requiring local authorities or other persons to erect and maintain such signs, lights, and notices and to make and maintain such road markings or any class thereof; and providing for the phased replacement of uniform signs, lights, and notices:
 - (rr) Prohibiting or restricting the use of reflective material on signs, hoardings, and similar structures used or intended to be used for the purposes of advertising in such a position that they are likely to reflect the lights of motor vehicles on any road:
@@ -3773,22 +3760,22 @@ If at any time the Minister has cause to believe that any road is not in a safe 
 - (x) *\[Repealed\]*
 - (y) *\[Repealed\]*
 - (z) Prohibiting or regulating the driving of loose horses, cattle, sheep, pigs, or other animals along any road at night, being the period commencing half an hour after sunset and ending half an hour before sunrise on the following morning:
-- (za) Providing for the exemption of any person or vehicle or class of persons or vehicles, from any regulations made for any purpose specified in this subsection, either wholly or partially and either unconditionally or upon or subject to such conditions as may be prescribed by or in accordance with the regulations; and delegating to the Director or in the case of regulations made under the authority of paragraph [(f)](#DLM343978) or paragraph [(fa)](#DLM343978) of this subsection delegating to the Director, the local authority, or the person having control over the road, the power to grant any such exemption.
+- (za) Providing for the exemption of any person or vehicle or class of persons or vehicles, from any regulations made for any purpose specified in this subsection, either wholly or partially and either unconditionally or upon or subject to such conditions as may be prescribed by or in accordance with the regulations; and delegating to the Agency or in the case of regulations made under the authority of paragraph [(f)](#DLM343978) or paragraph [(fa)](#DLM343978) of this subsection delegating to the Agency, the local authority, or the person having control over the road, the power to grant any such exemption.
 
 (2) Without limiting the general power to make regulations conferred by section [199](#DLM344887) of this Act, regulations may be made under that section for the purpose of regulating the fitting, inspection, or repair of alternative fuel systems, or components thereof, in vehicles, and the use of vehicles fitted with such systems, and, without limiting the generality of the foregoing provisions, for all or any of the following purposes:
 
-- (a) Prohibiting the fitting in any vehicle, or in any vehicle of a specified class, of an alternative fuel system, or a component thereof, that has not been approved for that purpose by the regulations or the Director (either specifically or as a system or component of a class of systems or components so approved):
-- (b) Prohibiting the fitting in any vehicle, or in any vehicle of a specified class, of an alternative fuel system, or a component thereof, or the inspection or repair of such a system or component, by a person who has not been authorised for that purpose by the regulations or the Director (either personally or as a member of a class of persons so authorised):
+- (a) Prohibiting the fitting in any vehicle, or in any vehicle of a specified class, of an alternative fuel system, or a component thereof, that has not been approved for that purpose by the regulations or the Agency (either specifically or as a system or component of a class of systems or components so approved):
+- (b) Prohibiting the fitting in any vehicle, or in any vehicle of a specified class, of an alternative fuel system, or a component thereof, or the inspection or repair of such a system or component, by a person who has not been authorised for that purpose by the regulations or the Agency (either personally or as a member of a class of persons so authorised):
 - (c) Requiring the inspection, at specified times, of alternative fuel systems fitted in vehicles, or vehicles of a specified class; providing for the issue by specified persons of certificates to the effect that an alternative fuel system is in a safe and efficient working condition; and prohibiting the use of a vehicle where such an inspection has not been made or such a certificate has not been issued:
-- (d) Approving, or empowering the Director to approve (by notice in the *Gazette*), on such terms and conditions as are specified in the regulations or as the Director thinks fit, alternative fuel systems, and components thereof, and classes of such systems and components, for the purposes of fitting in vehicles:
-- (e) Authorising, or empowering the Director to authorise (by notice in the *Gazette*), on such terms and conditions as are specified in the regulations or as the Director thinks fit, persons or classes of persons, to fit, inspect, or repair alternative fuel systems or components thereof:
-- (f) Exempting, or empowering the Director to exempt (by notice in the *Gazette*), on such terms and conditions as are specified in the regulations or as the Director thinks fit, any person or vehicle, or class of persons or vehicles, from any of the provisions of regulations made for the purposes specified in this subsection:
-- (g) Empowering the Director to revoke or vary (by notice in the *Gazette*), in whole or in part, any approval, authorisation, or exemption given by him pursuant to regulations made for the purposes specified in this subsection, or the terms and conditions relating thereto.
+- (d) Approving, or empowering the Agency to approve (by notice in the *Gazette*), on such terms and conditions as are specified in the regulations or as the Agency thinks fit, alternative fuel systems, and components thereof, and classes of such systems and components, for the purposes of fitting in vehicles:
+- (e) Authorising, or empowering the Agency to authorise (by notice in the *Gazette*), on such terms and conditions as are specified in the regulations or as the Agency thinks fit, persons or classes of persons, to fit, inspect, or repair alternative fuel systems or components thereof:
+- (f) Exempting, or empowering the Agency to exempt (by notice in the *Gazette*), on such terms and conditions as are specified in the regulations or as the Agency thinks fit, any person or vehicle, or class of persons or vehicles, from any of the provisions of regulations made for the purposes specified in this subsection:
+- (g) Empowering the Agency to revoke or vary (by notice in the *Gazette*), in whole or in part, any approval, authorisation, or exemption given by the Agency pursuant to regulations made for the purposes specified in this subsection, or the terms and conditions relating thereto.
 
 (3) Any regulations made under paragraph [(fb)](#DLM343978) or paragraph [(fd)](#DLM343978) of subsection (1) of this section may incorporate by reference any standard, specification, or code of practice published by or on behalf of a standards authority in New Zealand or in any other country, and the following provisions shall apply in relation to such standards, specifications, and codes of practice:
 
 - (a) The provisions of any standard, specification, or code of practice incorporated by reference in such regulations shall be deemed to form part of the regulations; and unless otherwise provided in the regulations, every amendment to any such standard, specification, or code of practice shall be deemed to be part of that standard, specification, or code of practice, as the case may be:
-- (b) The Director shall make available for inspection free of charge or purchase at a reasonable price at the head office of the Authority, copies of standards, specifications, and codes of practice, and any amendments thereto:
+- (b) The Agency shall make available for inspection free of charge or purchase at a reasonable price at the head office of the Agency, copies of standards, specifications, and codes of practice, and any amendments thereto:
 - (c) No amendment to any such standard, code of practice, or specification shall have effect until it is made available for inspection or purchase in accordance with paragraph [(b)](#DLM343978) of this subsection.
 
 <details><summary>Amendment history</summary>
@@ -3796,22 +3783,34 @@ If at any time the Minister has cause to believe that any road is not in a safe 
 - Subsection (1)(da) was inserted, as from 1 August 1987, by section 26(1) Transport Amendment Act 1987 (1987 No 96).
 - Subsection (1)(ee) was inserted, as from 24 November 1967, by section 11 Transport Amendment Act (No 2) 1967 (1967 No 153).
 - Subsection (1)(ef) was inserted, as from 1 October 1989, by section 19 Transport Amendment Act 1989 (1989 No 77).
+- Section 77(1)(ef): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(fa) was inserted, as from 19 November 1971, by section 13 Transport Amendment Act 1971 (1971 No 57).
 - Subsection (1)(fb) was inserted, as from 20 October 1972, by section 11 Transport Amendment Act 1972 (1972 No 129). It was substituted, as from 1 August 1987, by section 26(2) Transport Amendment Act 1987 (1987 No 96).
 - Subsection (1)(fb) was amended, as from 11 December 1988, by section 14(1) Transport Amendment Act (No 2) 1988 (1988 No 170) by inserting the words “, specifications, or codes of practice” in two places.
 - Subsection (1)(fb) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
+- Section 77(1)(fb)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(1)(fb)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Act 2008 (2008 No 47).
 - Subsection (1)(fc) to (fg) were inserted, as from 14 December 1992, by section 35 Transport Amendment Act (No 3) 1992 (1992 No 108).
+- Section 77(1)(fc): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(1)(fd)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(1)(fd)(iii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(1)(fd)(iv): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(fd)(iv) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by omitting the words “, and to recover costs incurred in respect of such inspections”.
+- Section 77(1)(fd)(v): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(ff) was substituted, as from 29 July 1995, by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44). *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
+- Section 77(1)(ff): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(fg) was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
 - Subsection (1)(fg)(iii) was amended, as from 29 July 1995, by section [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44) by omitting the words “paragraph (ff) of”. *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
 - Subsection (1)(fg) was repealed, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - Subsection (1)(g) was substituted, as from 30 July 1988, by section 2 Transport Amendment Act 1988 (1988 No 139).
 - Subsection (1)(g) was substituted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
+- Section 77(1)(g): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(ga) was inserted, as from 29 July 1995, by section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44). *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
+- Section 77(1)(ga): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(ja) was inserted, as from 1 October 1989, by section 19 Transport Amendment Act 1989 (1989 No 77).
 - Subsection (1)(p) was substituted, as from 20 October 1966, by section 18 Transport Amendment Act 1966 (1966 No 107).
 - Subsection (1)(p)(i), (ii) and (iii) was inserted, as from 1 August 1987, by section 26(4) Transport Amendment Act 1987 (1987 No 96).
+- Section 77(1)(p)(iii): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(p)(iii) was amended, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the words “Transit New Zealand” for the words “the National Roads Board”.
 - Subsection (1)(p)(i) and (ii) was repealed, as from 5 April 2004, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md) Transport Amendment Act 1997 (1997 No 3). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/39-transport-amendment-act-1997-commencement-order-2004.md) [Transport Amendment Act 1997 Commencement Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/39-transport-amendment-act-1997-commencement-order-2004.md) (SR 2004/39).
 - Subsection (1)(q) was amended, as from 19 December 2001, by section [14(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the expression “$1,000” for the expression “$100”. *See* also section [13](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128667) of that Act for the avoidance of doubt.
@@ -3827,10 +3826,18 @@ If at any time the Minister has cause to believe that any road is not in a safe 
 - Paragraph (y) was repealed, as from 1 December 1983, by section 25(2) Transport Amendment Act (No 3) 1983 (1983 No 35).
 - Subsection (1)(z) was inserted, as from 27 November 1971, by section 7 Transport Amendment Act (No 2) 1971 (1971 No 68). It was later substituted, as from 29 October 1974, by section 23(2) Transport Amendment Act 1974 (1974 No 61).
 - Subsection (1)(za) was inserted, as from by section 3(1) Transport Amendment Act 1976 (1976 No 126).
+- Section 77(1)(za): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(za) was amended, as from 1 August 1987, by section 26(5)(a) and (b) Transport Amendment Act 1987 (1987 No 96) as follows: (a) by omitting the words “or paragraphs (l) to (n) of section 186 of this Act”: (b) by inserting the words “or in the case of regulations made under the authority of paragraph (f) or paragraph (fa) of this subsection delegating to the Secretary, the local authority, or the person having control over the road, the”.
 - Subsection (1)(za) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by omitting the expression “paragraphs (a) to (fb) of”.
 - Subsection (2) was repealed, as from 1 March 1978, by section [26(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) Road User Charges Act 1977 (1977 No 124). The current subsection (2) was inserted, as from 17 December 1980, by section 12 Transport Amendment Act 1980 (1980 No 96).
+- Section 77(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(2)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(2)(e): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(2)(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(2)(g): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (3) was inserted, as from 14 December 1992, by section 35(2) Transport Amendment Act (No 3) 1992 (1992 No 108).
+- Section 77(3)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (3)(b) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the words “the head office of the Authority” for the words “offices of the Ministry”.
 
 </details>
@@ -3858,13 +3865,15 @@ If at any time the Minister has cause to believe that any road is not in a safe 
 
 <a id="DLM344220"></a>
 
-#### 77B Power of Director to approve child restraints and seat belts
+#### 77B Power of Agency to approve child restraints and seat belts
 
-The Director may, by notice in the *Gazette*, approve seat belts and child restraints (including restraints to be used in conjunction with seat belts) for the purposes of regulations made under this Act, whether by reference to specified standards or otherwise, and subject to such conditions as to fitting, dates of manufacture or purchase, use by persons of, under, or over specified ages or weights, periods of use, and use generally, and otherwise as are specified in the notice.
+The Agency may, by notice in the *Gazette*, approve seat belts and child restraints (including restraints to be used in conjunction with seat belts) for the purposes of regulations made under this Act, whether by reference to specified standards or otherwise, and subject to such conditions as to fitting, dates of manufacture or purchase, use by persons of, under, or over specified ages or weights, periods of use, and use generally, and otherwise as are specified in the notice.
 
 <details><summary>Amendment history</summary>
 
 - Sections 77A and 77B were inserted, as from 1 December 1983, by section 25 Transport Amendment Act (No 3) 1983 (1983 No 35).
+- Section 77B heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77B: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3874,18 +3883,20 @@ The Director may, by notice in the *Gazette*, approve seat belts and child restr
 
 (1) No person shall manufacture for the purposes of sale or import for sale or sell or offer or expose for sale or have in his possession for the purposes of sale any device or fitting or equipment which is or purports to be for use on or to be fitted to any motor vehicle or bicycle or for use by the driver of or any person in or on a motor vehicle or bicycle, if—
 
-- (a) Under any provision of this Act or of any regulations under this Act the device or fitting or equipment is of a kind that requires the approval of the Authority or the Director before it is used on or fitted to a motor vehicle or bicycle or, as the case may be, used by the driver of or any person in or on a motor vehicle or bicycle; and
+- (a) Under any provision of this Act or of any regulations under this Act the device or fitting or equipment is of a kind that requires the approval of the Agency before it is used on or fitted to a motor vehicle or bicycle or, as the case may be, used by the driver of or any person in or on a motor vehicle or bicycle; and
 - (b) That approval has not been given.
 
-(2) Notwithstanding subsection [(1)](#DLM344222) of this section and notwithstanding that regulations made under this Act may permit the use of seat belts and child restraints that have not been approved by the Director, no person shall manufacture for the purposes of sale, import for sale, sell, offer or expose for sale, or have in his possession for the purposes of sale any seat belt or child restraint which is or purports to be for use or fitting in any motor vehicle unless that seat belt or child restraint is for the time being approved by the Director by notice in the *Gazette* pursuant to section [77B](#DLM344220) of this Act.
+(2) Notwithstanding subsection [(1)](#DLM344222) of this section and notwithstanding that regulations made under this Act may permit the use of seat belts and child restraints that have not been approved by the Agency, no person shall manufacture for the purposes of sale, import for sale, sell, offer or expose for sale, or have in his possession for the purposes of sale any seat belt or child restraint which is or purports to be for use or fitting in any motor vehicle unless that seat belt or child restraint is for the time being approved by the Agency by notice in the *Gazette* pursuant to section [77B](#DLM344220) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 77C was inserted as “77A”, as from 20 October 1972, by section 12 Transport Amendment Act 1972 (1972 No 129).
 - Section 77C was renumbered from 77A, as from 1 December 1983, by section 26 Transport Amendment Act (No 3) 1983 (1983 No 35).
-- Subsection (2) was inserted, as from 3 April 1985, by section 18 Transport Amendment Act (No 2) 1985 (1985 No 76).
 - Subsection (1) was amended, as from 1 August 1987, by section 27 Transport Amendment Act 1987 (1987 No 96) by inserting the words “or bicycle” after the words “motor vehicle” in each of the 4 places where they occur.
 - Subsection (1) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister” wherever it occurred.
+- Section 77C(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Subsection (2) was inserted, as from 3 April 1985, by section 18 Transport Amendment Act (No 2) 1985 (1985 No 76).
+- Section 77C(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3893,7 +3904,7 @@ The Director may, by notice in the *Gazette*, approve seat belts and child restr
 
 #### 78 Experimental traffic control signs, lights, notices, and markings
 
-(1) The Authority may, by notice in the *Gazette*, approve or require the erection, marking, and maintenance, subject to conditions imposed by the Authority, of signs, lights, notices, or road markings for experimental purposes (in this section called **experimental signs, lights, notices, and markings**) that are in substitution for uniform signs, lights, notices, or road markings provided for or prescribed in regulations made pursuant to section [77(1)(r)](#DLM343978) of this Act or are considered necessary to evaluate possible changes to traffic laws; and may by notice in the *Gazette* do, in relation to experimental signs, lights, notices, and markings, anything (other than the prescription of offences) that may be done by regulations made pursuant to that section in relation to uniform signs, lights, notices, and road markings.
+(1) The Agency may, by notice in the *Gazette*, approve or require the erection, marking, and maintenance, subject to conditions imposed by the Agency, of signs, lights, notices, or road markings for experimental purposes (in this section called **experimental signs, lights, notices, and markings**) that are in substitution for uniform signs, lights, notices, or road markings provided for or prescribed in regulations made pursuant to section [77(1)(r)](#DLM343978) of this Act or are considered necessary to evaluate possible changes to traffic laws; and may by notice in the *Gazette* do, in relation to experimental signs, lights, notices, and markings, anything (other than the prescription of offences) that may be done by regulations made pursuant to that section in relation to uniform signs, lights, notices, and road markings.
 
 (2) Every notice given under subsection [(1)](#DLM344228) of this section shall specify—
 
@@ -3904,11 +3915,14 @@ The Director may, by notice in the *Gazette*, approve seat belts and child restr
 
 (3) Every experimental sign, light, notice, or marking shall for all purposes (including offences) be of the same effect as any equivalent uniform sign, light, notice, or marking.
 
+Section 50(1) of 2008 No 47 sought to substitute “Director” for “Authority” in s 78(2)(b). This word doesn't appear in that paragraph. It does appear in s 78(2)(c) but without a specific amendment to that paragraph, the compilation has not been made. An entry has been made in the queries database. (CB)
+
 <details><summary>Amendment history</summary>
 
 - Section 78 was repealed, as from 1 March 1978, by section [26(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) Road User Charges Act 1977.
 - A new section 78 was inserted, as from 1 August 1987, by section 28 Transport Amendment Act 1987 (1987 No 96).
 - Section 78 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
+- Section 78(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3916,13 +3930,14 @@ The Director may, by notice in the *Gazette*, approve seat belts and child restr
 
 #### 78A Piloting fees
 
-(1) In any case where the Director gives written permission under any regulations made under this Part of this Act for the use on any road of any motor vehicle which, or the load of which, exceeds any maximum dimension prescribed by the regulations, he may, as a condition of that permission, require that the motor vehicle be used only under the supervision of one or more constables or traffic officers who are non-sworn members of the Police and that the person to whom the permission is given pay to the Commissioner such fee as the Commissioner fixes to cover the costs incurred by the Police in providing that supervision.
+(1) In any case where the Agency gives written permission under any regulations made under this Part of this Act for the use on any road of any motor vehicle which, or the load of which, exceeds any maximum dimension prescribed by the regulations, he may, as a condition of that permission, require that the motor vehicle be used only under the supervision of one or more constables or traffic officers who are non-sworn members of the Police and that the person to whom the permission is given pay to the Commissioner such fee as the Commissioner fixes to cover the costs incurred by the Police in providing that supervision.
 
 (2) Any fee payable to the Commissioner under subsection [(1)](#DLM344233) of this section shall constitute a debt due to the Crown and may be recovered accordingly in any Court of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
 - Section 78A was inserted, as from 1 January 1969, by section 18 Transport Amendment Act 1968 (1968 No 148).
+- Section 78A(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1) was amended, as from 1 July 1992, by section 26(1)(a) Transport Amendment Act (No 2) 1992 (1992 No 67) by substituting the words “constables or traffic officers who are non-sworn members of the Police” for the words “traffic officers of the Department”.
 - Subsection (1) was amended, as from 1 July 1992, by section 26(1)(b) Transport Amendment Act (No 2) 1992 (1992 No 67) by substituting the word “Commissioner” for the word “Secretary” where it secondly and thirdly occurred.
 - Subsection (1) was amended, as from 1 July 1992, by section 26(1)(c) Transport Amendment Act (No 2) 1992 (1992 No 67) by substituting the word “Commissioner” for the word “Secretary”.
@@ -3999,7 +4014,7 @@ The Director may, by notice in the *Gazette*, approve seat belts and child restr
 
 #### 80 Inspection of vehicles required to have certificates of fitness or permits
 
-(1) Any employee of the Authority authorised by the Director, or any constable or any traffic officer (being a traffic officer who is a non-sworn member of the Police) authorised by the Commissioner, may, at any reasonable time,—
+(1) Any employee of the Agency authorised by the Agency, or any constable or any traffic officer (being a traffic officer who is a non-sworn member of the Police) authorised by the Commissioner, may, at any reasonable time,—
 
 - (a) Require the owner or person for the time being in charge of any vehicle to which section [79](#DLM344240) of this Act applies to produce any current certificate of fitness or permit in his possession in respect of that vehicle:
 - (b) Stop, enter, and inspect any such vehicle while it is in use on any road:
@@ -4008,17 +4023,19 @@ The Director may, by notice in the *Gazette*, approve seat belts and child restr
 
 (2) Every person commits an offence who—
 
-- (a) Obstructs or hinders, or incites any person to obstruct or hinder, any employee of the Authority or any constable or any traffic officer who is a non-sworn member of the Police in the exercise of his powers under subsection [(1)](#DLM344273) of this section:
+- (a) Obstructs or hinders, or incites any person to obstruct or hinder, any employee of the Agency or any constable or any traffic officer who is a non-sworn member of the Police in the exercise of his powers under subsection [(1)](#DLM344273) of this section:
 - (b) Fails to comply with any requirement under subsection [(1)](#DLM344273) of this section.
 
 <details><summary>Amendment history</summary>
 
 - Sections 79 to 82 and the preceding heading were inserted, as from 1 November 1983, by section 2 Transport Amendment Act (No 2) 1983 (1983 No 33).
-- Subsection (1) was amended, as from 1 July 1992, by section 29(1) Transport Amendment Act (No 2) 1992 (1992 No 67) by inserting the words “, or any constable or any traffic officer (being a traffic officer who is a non-sworn member of the Police) authorised by the Commissioner,”.
-- Subsection (2)(a) was amended, as from 1 July 1992, by section 29(2) Transport Amendment Act (No 2) 1992 (1992 No 67) by inserting the words “or any constable or any traffic officer who is a non-sworn member of the Police”.
 - Section 80 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
+- Section 80(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Department”.
 - Subsections (1) and (2)(a) were amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “employee of the Authority” for the words “officer of the Authority”.
+- Subsection (1) was amended, as from 1 July 1992, by section 29(1) Transport Amendment Act (No 2) 1992 (1992 No 67) by inserting the words “, or any constable or any traffic officer (being a traffic officer who is a non-sworn member of the Police) authorised by the Commissioner,”.
+- Section 80(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Subsection (2)(a) was amended, as from 1 July 1992, by section 29(2) Transport Amendment Act (No 2) 1992 (1992 No 67) by inserting the words “or any constable or any traffic officer who is a non-sworn member of the Police”.
 
 </details>
 
@@ -4364,21 +4381,25 @@ Every indemnity surcharge payment made by an owner under this Part of this Act i
 
 <a id="DLM344449"></a>
 
-#### 90O Statement to be supplied to Director by insurance companies
+#### 90O Statement to be supplied to Agency by insurance companies
 
-(1) On or before the 31st day of August 1974 each insurance company to which this Part of this Act applies shall forward to the Director in respect of each claims year up to and including the claims year ending with the 31st day of March 1974 a statement showing:
+(1) On or before the 31st day of August 1974 each insurance company to which this Part of this Act applies shall forward to the Agency in respect of each claims year up to and including the claims year ending with the 31st day of March 1974 a statement showing:
 
 - (a) The details of all claims for which it is or may be liable on the 1st day of April 1974 under a contract of insurance entered into under Part [6](#DLM344294) of this Act and in respect of which liability for any payment is still outstanding:
 - (b) An estimate of the amount which it may be liable to pay in respect of the claims referred to in paragraph [(a)](#DLM344449) of this subsection:
 - (c) The details of all claims for which it was liable on the 1st day of April 1974 under a contract of insurance entered into under Part [6](#DLM344294) of this Act, and in respect of which full payment has subsequently been made by the insurance company pursuant to a final settlement or a final determination by a Court of competent jurisdiction.
 
-(2) On or before the 28th day of February 1975, and at the end of each period of 6 months thereafter until all claims made pursuant to all contracts of insurance under Part [6](#DLM344294) of this Act have been settled, or finally determined by a Court of competent jurisdiction, and paid by the insurance company, each insurance company to which this Part of this Act applies shall send to the Director a further statement containing the details set out in subsection [(1)](#DLM344449) of this section.
+(2) On or before the 28th day of February 1975, and at the end of each period of 6 months thereafter until all claims made pursuant to all contracts of insurance under Part [6](#DLM344294) of this Act have been settled, or finally determined by a Court of competent jurisdiction, and paid by the insurance company, each insurance company to which this Part of this Act applies shall send to the Agency a further statement containing the details set out in subsection [(1)](#DLM344449) of this section.
 
-(3) If in the opinion of the Director the amount finally paid in respect of any claim reported by an insurance company in accordance with the provisions of this section differs substantially from the estimate given by that insurance company in respect of that claim, the Director may require the insurance company to explain to his satisfaction the reason for that difference; and, pending such an explanation, payment of any money from the Fund to the insurance company may be withheld to the extent of the amount of that claim, if the Director thinks fit.
+(3) If in the opinion of the Agency the amount finally paid in respect of any claim reported by an insurance company in accordance with the provisions of this section differs substantially from the estimate given by that insurance company in respect of that claim, the Agency may require the insurance company to explain to his satisfaction the reason for that difference; and, pending such an explanation, payment of any money from the Fund to the insurance company may be withheld to the extent of the amount of that claim, if the Agency thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Part 6A, comprising sections 90J to 90S, was inserted, as from 16 November 1973, by section 7 Transport Amendment Act 1973 (1973 No 35).
+- Section 90O heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90O(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90O(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90O(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - This section was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
 
 </details>
@@ -4395,9 +4416,9 @@ Every indemnity surcharge payment made by an owner under this Part of this Act i
 
 **Premium income**, in respect of any claims year, means the amount of the premiums paid to an insurance company by the Deputy Registrar pursuant to section [88](#DLM344406) of this Act.
 
-(2) When all claims incurred by an insurance company in respect of a claims year have been finally settled, or determined by a Court of competent jurisdiction, and paid by that insurance company, or at such earlier time as the Minister may (by notice in writing to the company) require in relation to a specified claims year, that company shall, as soon as practicable, submit to the Director an audited statement setting out its income and the payments relating to that year.
+(2) When all claims incurred by an insurance company in respect of a claims year have been finally settled, or determined by a Court of competent jurisdiction, and paid by that insurance company, or at such earlier time as the Minister may (by notice in writing to the company) require in relation to a specified claims year, that company shall, as soon as practicable, submit to the Agency an audited statement setting out its income and the payments relating to that year.
 
-(3) Where a statement is submitted to the Director by an insurance company in accordance with subsection [(2)](#DLM344452) of this section,—
+(3) Where a statement is submitted to the Agency by an insurance company in accordance with subsection [(2)](#DLM344452) of this section,—
 
 - (a) If the statement shows an excess of income over payments and the amount of that excess is greater than 2 ½ percent of the premium income for the year to which the statement relates, the amount by which that excess is greater than 2 ½ percent of the premium income shall forthwith be paid into the Fund by the insurance company:
 
@@ -4415,8 +4436,8 @@ Every indemnity surcharge payment made by an owner under this Part of this Act i
 
 (4A) Without in any way derogating from the provisions of this section, where all claims incurred by an insurance company in respect of a claims year have not been finally settled, or determined by a Court of competent jurisdiction, but the payments already made in respect of that year by the company exceed the income of the company in respect of that year,—
 
-- (a) The company may submit to the Director an audited statement setting out its income and the payments already made by it in respect of that year; and
-- (b) There shall be paid from the Fund to the company such part (if any) of the excess of payments over income disclosed in the statement as the Director, in his absolute discretion, determines.
+- (a) The company may submit to the Agency an audited statement setting out its income and the payments already made by it in respect of that year; and
+- (b) There shall be paid from the Fund to the company such part (if any) of the excess of payments over income disclosed in the statement as the Agency, in its absolute discretion, determines.
 
 Any amount paid to the company from the Fund pursuant to paragraph [(b)](#DLM344452) of this subsection shall be taken into account in any later statement under this section relating to that year.
 
@@ -4425,20 +4446,26 @@ Any amount paid to the company from the Fund pursuant to paragraph [(b)](#DLM344
 <details><summary>Amendment history</summary>
 
 - Part 6A, comprising sections 90J to 90S, was inserted, as from 16 November 1973, by section 7 Transport Amendment Act 1973 (1973 No 35).
-- This section was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
+- Section 90P(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90P(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4A) was inserted, as from 9 December 1976, by section 2 Transport Amendment Act 1976 (1976 No 126).
+- Section 90P(4A)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90P(4A)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- This section was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
 
 </details>
 
 <a id="DLM344462"></a>
 
-#### 90Q Director may inspect accounts
+#### 90Q Agency may inspect accounts
 
-The Director may from time to time inspect the accounts relating to any claims year of any insurance company to which this Part of this Act applies, and the insurance company shall make available to the Director all accounts and documents required by him for the inspection.
+The Agency may from time to time inspect the accounts relating to any claims year of any insurance company to which this Part of this Act applies, and the insurance company shall make available to the Agency all accounts and documents required by him for the inspection.
 
 <details><summary>Amendment history</summary>
 
 - Part 6A, comprising sections 90J to 90S, was inserted, as from 16 November 1973, by section 7 Transport Amendment Act 1973 (1973 No 35).
+- Section 90Q heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90Q: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - This section was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
 
 </details>
@@ -4465,13 +4492,14 @@ The Director may from time to time inspect the accounts relating to any claims y
 (1) Without limiting the general power to make regulations conferred by section [199](#DLM344887) of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) Prescribing the amount of the indemnity surcharge to be paid in respect of motor vehicles under this Part of this Act:
-- (b) Prescribing or authorising the Director to prescribe the forms of notices, accounts, or other forms required in relation to this Part of this Act.
+- (b) Prescribing or authorising the Agency to prescribe the forms of notices, accounts, or other forms required in relation to this Part of this Act.
 
 (2) Regulations prescribing indemnity surcharges payable for the purposes of this Part of this Act may differentiate between different classes of motor vehicles, and may differentiate between motor vehicles, having regard to the purposes for which they are used or are intended to be used.
 
 <details><summary>Amendment history</summary>
 
 - Part 6A, comprising sections 90J to 90S, was inserted, as from 16 November 1973, by section 7 Transport Amendment Act 1973 (1973 No 35).
+- Section 90S(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - This section was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
 
 </details>
@@ -6090,7 +6118,7 @@ may be given in evidence by that constable or traffic officer and shall be admis
   - (i) A passenger service vehicle; or
   - (ii) A heavy motor vehicle; or
   - (iii) A goods service vehicle used for commercial purposes; and
-- (b) Is made to an employee of the Authority authorised for the purpose in writing by the Director; and
+- (b) Is made to an employee of the Agency authorised for the purpose in writing by the Agency; and
 - (c) Relates to any matter that is or ought to be specified in any logbook—
 
 may be given in evidence by that authorised officer, and shall be admissible in any proceedings for an offence against this Act as evidence of the matters referred to in the statement.
@@ -6100,6 +6128,7 @@ may be given in evidence by that authorised officer, and shall be admissible in 
 - Section 196A was inserted, as from 1 August 1987, by section 35 Transport Amendment Act 1987 (1987 No 96)
 - Section 196A was amended, as from 1 July 1992, by section 31 Transport Amendment Act (No 2) 1992 (1992 No 67) by inserting the words “constable or”.
 - Subsection (2) was inserted, as from 29 July 1995, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44). *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
+- Section 196A(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(b) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “employee of the Authority” for the words “officer of the Authority”.
 
 </details>
@@ -6108,7 +6137,7 @@ may be given in evidence by that authorised officer, and shall be admissible in 
 
 #### 196B Evidence of certain documents
 
-(1) In any proceedings for an offence against this Act or the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), or any regulations made under this Act or that Act, a document purporting to be issued by the Director, or an employee of the Authority authorised by the Director for the purpose, and certified by that person to be a true copy of—
+(1) In any proceedings for an offence against this Act or the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), or any regulations made under this Act or that Act, a document purporting to be issued by an employee of the Agency authorised by the Agency for the purpose, and certified by that person to be a true copy of—
 
 - (a) An application for a road user licence; or
 - (b) A road user licence; or
@@ -6116,13 +6145,15 @@ may be given in evidence by that authorised officer, and shall be admissible in 
 
 shall, in the absence of evidence to the contrary, be sufficient evidence of the facts stated in the copy.
 
-(2) Any employee of the Authority who certifies such a copy as a true copy shall, in the absence of proof to the contrary, be presumed to be authorised to certify it.
+(2) Any employee of the Agency who certifies such a copy as a true copy shall, in the absence of proof to the contrary, be presumed to be authorised to certify it.
 
 <details><summary>Amendment history</summary>
 
 - Section 196B was inserted by section 37 Transport Amendment Act (No 3) 1992 (1992 No 108).
 - Section 196B was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
 - Section 196B was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Director”.
+- Section 196B(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 196B(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsections (1) and (2) were further amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “employee of the Authority” for the words “officer of the Authority”.
 
 </details>
@@ -6234,24 +6265,29 @@ shall, in the absence of evidence to the contrary, be sufficient evidence of the
 
 #### 199B Transfer of functions and powers of Secretary
 
-(1) Notwithstanding anything in this Act or any other Act, but subject to this section, the Secretary may from time to time, either generally or particularly, after consultation with the Commissioner transfer to the Commissioner all or any of the functions or powers of the Secretary under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or under any regulations made under either of those Acts, and the Director may in like manner transfer to the Commissioner all or any of the functions or powers of the Director under this Act or that Act, or under any such regulations.
+(1) Notwithstanding anything in this Act or any other Act, but subject to this section, the Secretary may from time to time, either generally or particularly, after consultation with the Commissioner transfer to the Commissioner all or any of the functions or powers of the Secretary under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or under any regulations made under either of those Acts, and the Agency may in like manner transfer to the Commissioner all or any of the functions or powers of the Agency under this Act or that Act, or under any such regulations.
 
-(2) Every transfer under subsection [(1)](#DLM345103) of this section shall be effected by an instrument in writing signed by the Secretary or the Director, as the case may be.
+(2) Every transfer under subsection [(1)](#DLM345103) of this section shall be effected by an instrument in writing signed by the Secretary or the Agency, as the case may be.
 
 (3) Where a function or power has been transferred under subsection [(1)](#DLM345103) of this section, the Commissioner or any sworn or non-sworn member of the Police authorised by the Commissioner for the purpose may carry out the function or exercise the power as if the function or power had been conferred or imposed on him or her directly by this Act and not by transfer.
 
-(4) After consultation with the Commissioner, the Secretary or the Director, as the case may be, may at any time, by an instrument in writing, resume on a date specified by the Secretary or the Director, as the case may be, all or any of the functions or powers transferred under subsection [(1)](#DLM345103) of this section; and, in that case, neither the Commissioner nor any sworn or non-sworn member of the Police may carry out functions or exercise powers resumed under this subsection.
+(4) After consultation with the Commissioner, the Secretary or the Agency, as the case may be, may at any time, by an instrument in writing, resume on a date specified by the Secretary or the Agency, as the case may be, all or any of the functions or powers transferred under subsection [(1)](#DLM345103) of this section; and, in that case, neither the Commissioner nor any sworn or non-sworn member of the Police may carry out functions or exercise powers resumed under this subsection.
 
-(5) Except as otherwise provided in an instrument under subsection [(1)](#DLM345103) of this section, the Secretary or the Director, as the case may be, shall not carry out any function or exercise any power that has been transferred under that subsection.
+(5) Except as otherwise provided in an instrument under subsection [(1)](#DLM345103) of this section, the Secretary or the Agency, as the case may be, shall not carry out any function or exercise any power that has been transferred under that subsection.
 
-(6) Any such transfer, until it is revoked, shall have effect according to its tenor, notwithstanding that the Secretary or the Director, as the case may be, by whom it was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of the Secretary or the Director, as the case may be.
+(6) Any such transfer, until it is revoked, shall have effect according to its tenor, notwithstanding that the Secretary or the Agency, as the case may be, by whom it was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of the Secretary or the Agency, as the case may be.
 
 (7) Nothing in this section limits or affects the functions, duties, or powers that may be carried out or are exercisable by any person appointed as an agent under section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).
 
 <details><summary>Amendment history</summary>
 
 - Section 199B was inserted, as from 1 July 1992, by section 34 Transport Amendment Act (No 2) 1992 (1992 No 67).
+- Section 199B(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by inserting the words “, and the Director may in like manner transfer to the Commissioner all or any of the functions or powers of the Director under this Act or that Act, or under any such regulations.”.
+- Section 199B(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199B(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199B(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199B(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsections (2), (4), (5), and (6) were amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by inserting the words “or the Director, as the case may be,” after the word “Secretary” wherever it occurs.
 
 </details>
@@ -6681,13 +6717,14 @@ Section [42A](#DLM342910)
 
 - Parts 1, 2, 5, 7, 8, 9, and 10 were substituted, as from 1 March 1999, by section [215(2)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - Part 10 was amended, as from 3 May 1999, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/94-transport-offences-order-1999.md) Transport (Offences) Order 1999 (SR 1999/94) by omitting the item relating to the Transport (Drivers Licensing) Regulations 1987 (SR 1987/94).
+- Schedule 2 Part 10 Government Roading Powers Act 1989: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - The item relating to section 87(1)(a) Transit New Zealand Act 1989 was inserted, as from 22 June 2005, by section [94(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352996) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](../1998/110-land-transport-act-1998.md#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 
 </details>
 
 | Provision | Brief Description of Offence | Infringement Fee $ |
 | --- | --- | --- |
-| Section [87(1)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175462), [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) | Acts in contravention of or fails to comply in any respect with any provision of section [82](../1989/75-transit-new-zealand-act-1989.md#DLM175457) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) (restrictions on use of motorways). | 250 |
+| Section [87(1)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175462), Government Roading Powers Act 1989 | Acts in contravention of or fails to comply in any respect with any provision of section [82](../1989/75-transit-new-zealand-act-1989.md#DLM175457) of the Government Roading Powers Act 1989 (restrictions on use of motorways). | 250 |
 | Section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | Using, etc, unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in the prescribed manner \_\_\_\_ | 200 |
 | Section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | Unauthorised, deceptive, or obscured registration plates or unauthorised licence, etc \_\_\_\_ | 200 |
 | Regulations [11(1)](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM2046), [(2)](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM2046), and [(3)](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM2046) and 18, [Goods Service Vehicle (Constructional) Regulations 1936](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM1987) | Failure to comply with any provision of the regulations, and related offences \_\_\_\_ | 280 |
@@ -6850,61 +6887,18 @@ The Transport Licensing Regulations 1960: Regulations 7, 13, and 18 (SR 1960/21)
 
 The Transport Licensing Regulations 1960, Amendment No 4: Regulation 2 (SR 1961/75).
 
-**Land Transport Amendment Act 2005**
-
-21 June 2005
-
-see section 2
-
-#### 1 Title
-
-(1) This Act is the Land Transport Amendment Act 2005.
-
-(2) In this Act, the Land Transport Act 1998 is called “the principal Act”.
-
-#### 2 Commencement
-
-(1) Sections [11 to 16](../2005/77-land-transport-amendment-act-2005.md#DLM352371), [21](../2005/77-land-transport-amendment-act-2005.md#DLM352549), [24](../2005/77-land-transport-amendment-act-2005.md#DLM352553), [30(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352563), [31 to 34](../2005/77-land-transport-amendment-act-2005.md#DLM352565), [36](../2005/77-land-transport-amendment-act-2005.md#DLM352570), [43](../2005/77-land-transport-amendment-act-2005.md#DLM352908), [44](../2005/77-land-transport-amendment-act-2005.md#DLM352909), [46 to 50](../2005/77-land-transport-amendment-act-2005.md#DLM352926), [52 to 55](../2005/77-land-transport-amendment-act-2005.md#DLM352934), [65](../2005/77-land-transport-amendment-act-2005.md#DLM352954), [75](../2005/77-land-transport-amendment-act-2005.md#DLM352969), [81](../2005/77-land-transport-amendment-act-2005.md#DLM352977), [82(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352978), [(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351794), [(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), and [(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352363), [84](../2005/77-land-transport-amendment-act-2005.md#DLM352981), [95(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), and [(9)](../2005/77-land-transport-amendment-act-2005.md#DLM352368), [95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [98](../1998/110-land-transport-act-1998.md#DLM353505), and [99](../1998/110-land-transport-act-1998.md#DLM353506) come into force—
-
-- (a) on 16 January 2006; or
-- (b) on an earlier date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
-
-(2) Sections [4(1)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [4(5) to (8)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [4(13)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [5](../2005/77-land-transport-amendment-act-2005.md#DLM352363), [18](../2005/77-land-transport-amendment-act-2005.md#DLM352389), [19](../2005/77-land-transport-amendment-act-2005.md#DLM352532), [29](../2005/77-land-transport-amendment-act-2005.md#DLM352562), [38 to 40](../2005/77-land-transport-amendment-act-2005.md#DLM352573), [42](../2005/77-land-transport-amendment-act-2005.md#DLM352907), [45](../2005/77-land-transport-amendment-act-2005.md#DLM352911), [51](../2005/77-land-transport-amendment-act-2005.md#DLM352932), [56](../2005/77-land-transport-amendment-act-2005.md#DLM352941), [61 to 63](../1998/110-land-transport-act-1998.md#DLM352946), [66 to 69](../2005/77-land-transport-amendment-act-2005.md#DLM352955), [71 to 73](../2005/77-land-transport-amendment-act-2005.md#DLM352963), [77](../2005/77-land-transport-amendment-act-2005.md#DLM352971), [78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972), [79](../2005/77-land-transport-amendment-act-2005.md#DLM352973), [82(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352978), [83](../2005/77-land-transport-amendment-act-2005.md#DLM352979), [85](../2005/77-land-transport-amendment-act-2005.md#DLM352984), [86](../2005/77-land-transport-amendment-act-2005.md#DLM352985), [91(2) to (6)](../2005/77-land-transport-amendment-act-2005.md#DLM352993), [91(8)](../2005/77-land-transport-amendment-act-2005.md#DLM352993), [91(9)](../2005/77-land-transport-amendment-act-2005.md#DLM352993), [93](../2005/77-land-transport-amendment-act-2005.md#DLM352995), [94(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352996), [95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) and [(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [96](../1998/110-land-transport-act-1998.md#DLM353503), [97](../1998/110-land-transport-act-1998.md#DLM353504), and [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
-
-(3) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): sections 4(1), 4(3), 4(5) to (8), 4(13), 5, 18, 19, 29, 38 to 40, 42, 45, 51, 56, 61 to 63, 66 to 69, 71 to 73, 77, 78(2), 79, 82(2), 83, 85, 86, 91(2) to (6), 91(8), 91(9), 93, 94(1), 95(3) and (4), 95(6), 95(8), 95(11), 96, 97, and 100 brought into force, on 1 October 2007, by the [Land Transport Amendment Act 2005 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/232-land-transport-amendment-act-2005-commencement-order-2007.md#DLM445702) (SR 2007/232).
-
-</details>
-
-## Part 2 Amendments to principal Act
-
-### Subpart 2 Repeals, amendments, and transitional and savings provisions
-
-### Transitional and savings provisions
-
-#### 100 Transitional provision for holders of exemptions in respect of driving hours or logbooks
-
-Every variation or exemption granted under [section 70B](#DLM343743) or [section 70C](#DLM343757) of the Transport Act 1962 ceases to have effect 6 months after the date of commencement of this section.
-
-2008-08-01
-
-Transport Act 1962
-
-This amends note just means take this skeleton out sometime after 1 April 2008.
-
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Transport Act 1962. It incorporates all the amendments to the Transport Act 1962 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Transport Act 1962. It incorporates all the amendments to the Transport Act 1962 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Land Transport Amendment Act 2005 (2005 No 77): [sections 91(2)-(6), (8), (9),](../2005/77-land-transport-amendment-act-2005.md#DLM352993) [93](../2005/77-land-transport-amendment-act-2005.md#DLM352995), [94(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352996)
