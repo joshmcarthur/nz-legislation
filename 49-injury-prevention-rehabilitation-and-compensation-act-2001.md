@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 19 September 2001
 
@@ -458,6 +458,11 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 </details>
 
+**nurse practitioner** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of nurse practitioner functions; and
+- (b) holds a current practising certificate
+
 **occupational therapist** means a health practitioner who—
 
 - (a) is, or is deemed to be, registered with the Occupational Therapy Board continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of occupational therapy; and
@@ -631,15 +636,9 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **registered health professional**—
 
-- (a) means a chiropractor, clinical dental technician, dental technician, dentist, medical laboratory technologist, medical practitioner, medical radiation technologist, midwife, nurse, occupational therapist, optometrist, pharmacist, physiotherapist, or podiatrist; and
+- (a) means a chiropractor, clinical dental technician, dental technician, dentist, medical laboratory technologist, medical practitioner, medical radiation technologist, midwife, nurse, nurse practitioner, occupational therapist, optometrist, pharmacist, physiotherapist, or podiatrist; and
 - (b) includes any person referred to in paragraph (a) who holds an interim practising certificate but only when acting in accordance with any conditions of such interim certificate; and
 - (c) includes a member of any occupational group included in the definition of **registered health professional** by regulations made under section [322](#DLM103482)
-
-<details><summary>Amendment history</summary>
-
-- registered health professional: this definition was substituted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
 
 **registered medical practitioner**
 
@@ -730,14 +729,8 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **treatment provider**—
 
-- (a) means an acupuncturist, audiologist, chiropractor, counsellor, dentist, medical laboratory technologist, nurse, occupational therapist, optometrist, osteopath, physiotherapist, podiatrist, medical practitioner, or speech therapist; and
+- (a) means an acupuncturist, audiologist, chiropractor, counsellor, dentist, medical laboratory technologist, nurse, nurse practitioner, occupational therapist, optometrist, osteopath, physiotherapist, podiatrist, medical practitioner, or speech therapist; and
 - (b) includes a member of any occupational group included in the definition of **treatment provider** by regulations made under section [322](#DLM103482)
-
-<details><summary>Amendment history</summary>
-
-- treatment provider: paragraph (a) of this definition was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
 
 **vocational independence**, in relation to a claimant, means the claimant's capacity, as determined under section [107](#DLM101466), to engage in work—
 
@@ -788,12 +781,17 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - employer: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
 - Section 6(1) **employer** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - employer: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “paragraph (b)(ix) or (xi) to (xvi) of the definition of **salary or wages** in section OB 1 of the Income Tax Act 2004” for the words “paragraphs (f), (g), (h), (i), (ia), (ib), or (iba) of the definition of salary or wages in section OB 1 of the Income Tax Act 1994”.
+- Section 6(1) **nurse practitioner**: inserted, on 1 August 2008, by [section 4(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 6(1) **PAYE income payment**: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **private domestic worker** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - private domestic worker: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- registered health professional: this definition was substituted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 6(1) **registered health professional** paragraph (a): amended, on 1 August 2008, by [section 4(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 6(1) **source deduction payment**: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - tax year: this definition was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **tax year**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **treatment provider** paragraph (a): amended, on 1 August 2008, by [section 4(3)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- treatment provider: paragraph (a) of this definition was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 
 </details>
 
@@ -1199,7 +1197,7 @@ This Part uses and defines the following key terms:
 (3) Subsections [(1)](#DLM100687) and [(2)](#DLM100687) are subject to the following qualifications:
 
 - (a) section [23](#DLM100901) denies cover to some persons otherwise potentially within the scope of subsection [(1)](#DLM100687):
-- (b) section [24](#DLM100902) denies cover to some persons otherwise potentially within the scope of subsections [(1)](#DLM100687) and [(2)(d)](#DLM100687).
+- (b) section [24](#DLM100902) denies cover to some persons otherwise potentially within the scope of subsections [(1)](#DLM100687) and [(2)(e)](#DLM100687).
 
 (4) A person who suffers personal injury that is mental injury in circumstances described in section [21](#DLM100693) has cover under section [21](#DLM100693), but not under this section.
 
@@ -1212,6 +1210,7 @@ This Part uses and defines the following key terms:
 - Subsection (2)(d) was substituted, as from 1 July 2005, by section [7(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347076) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subsection (2)(f) was substituted, as from 1 July 2005, by section [7(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347076) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subsection (2)(i) was substituted, as from 1 July 2005, by section [7(5)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347076) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 20(3)(b): amended, on 1 August 2008, by [section 5(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107503) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -1510,6 +1509,8 @@ This Part uses and defines the following key terms:
 - (b) caused by a gradual process, disease, or infection; and
 - (c) caused in the circumstances described in subsection [(2)](#DLM100926).
 
+(1A) Subsection (1)(c) is subject to subsection (2A).
+
 (2) The circumstances are—
 
 - (a) the person—
@@ -1517,13 +1518,23 @@ This Part uses and defines the following key terms:
   - (ii) is employed in an environment that has a particular property or characteristic; and
 - (b) the particular property or characteristic—
   - (i) causes, or contributes to the cause of, the personal injury; and
-  - (ii) is not found to any material extent in the non-employment activities or environment of the person; and
+  - (ii) *\[Repealed\]*
   - (iii) may or may not be present throughout the whole of the person's employment; and
-- (c) the risk of suffering the personal injury—
-  - (i) is significantly greater for persons who perform the employment task than for persons who do not perform it; or
-  - (ii) is significantly greater for persons who are employed in that type of environment than for persons who are not.
+- (c) that, if the particular property or characteristic is present in both the person’s employment tasks or environment and non-employment activities or environment, it is more likely that the person’s personal injury was caused as a result of the employment tasks or environment rather than the non-employment activities or environment.
 
-(3) **Personal injury caused by a work-related gradual process, disease, or infection** includes personal injury that is of a type described in Schedule [2](#DLM105458) that is suffered by a person who is or has been in employment involving exposure to agents, dusts, compounds, substances, radiation, or things (as the case may be) described in that schedule in relation to that type of personal injury.
+(2A) However, even if it is established that a claimant’s personal injury was caused in the circumstances described in subsection (2), the Corporation may decline the claim if the Corporation establishes that the risk of suffering the personal injury is not significantly greater for persons who—
+
+- (a) perform the employment task than it is for persons who do not perform it; or
+- (b) are employed in that type of environment than it is for persons who are not.
+
+(3) **Personal injury caused by a work-related gradual process, disease, or infection** includes personal injury that is—
+
+- (a) of a type described in [Schedule 2](#DLM105458); and
+- (b) suffered by a person who is or has been in employment—
+  - (i) that involves exposure, or the prescribed level or extent of exposure, to agents, dusts, compounds, substances, radiation, or things (as the case may be) described in that schedule in relation to that type of personal injury; or
+  - (ii) in an occupation, industry, or process described in that schedule in relation to that type of personal injury.
+
+(3A) To avoid doubt, where a claim is lodged for cover for a work-related gradual process, disease, or infection, [section 57](#DLM100984) applies to require, among other things, the Corporation to investigate the claim at its own expense.
 
 (4) Personal injury of a type described in subsection [(3)](#DLM100926) does not require an assessment of causation under subsection [(1)(b)](#DLM100926) or [(c)](#DLM100926).
 
@@ -1548,6 +1559,12 @@ This Part uses and defines the following key terms:
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1A): inserted, on 1 August 2008, by [section 10(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107510) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 30(2)(b)(ii): repealed, on 1 August 2008, by [section 10(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107510) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 30(2)(c): substituted, on 1 August 2008, by [section 10(3)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107510) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 30(2A): inserted, on 1 August 2008, by [section 10(4)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107510) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 30(3): substituted, on 1 August 2008, by [section 10(5)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107510) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 30(3A): inserted, on 1 August 2008, by [section 10(6)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107510) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (4A) was inserted, as from 1 July 2005, by section [12](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347083) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
 </details>
@@ -1730,7 +1747,7 @@ This Part uses and defines the following key terms:
 
 (1) The date on which a person suffers personal injury caused by a work-related gradual process, disease, or infection is the earlier of the following dates:
 
-- (a) the date on which the person first receives treatment from a medical practitioner for that personal injury as that personal injury:
+- (a) the date on which the person first receives treatment from a medical practitioner or nurse practitioner for that personal injury as that personal injury:
 - (b) the date on which the personal injury first results in the person's incapacity.
 
 (2) Subsection [(1)](#DLM100954) applies subject to subsection [(3)](#DLM100954).
@@ -1745,6 +1762,7 @@ This Part uses and defines the following key terms:
 
 <details><summary>Amendment history</summary>
 
+- Section 37(1)(a): amended, on 1 August 2008, by [section 13](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107514) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (1)(a) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 
 </details>
@@ -2853,13 +2871,14 @@ First week compensation is salary or wages payable to the employee for the purpo
 
 (2) In determining any such question, the Corporation—
 
-- (a) must consider an assessment undertaken by a medical practitioner; and
+- (a) must consider an assessment undertaken by a medical practitioner or nurse practitioner; and
 - (b) may obtain any professional, technical, specialised, or other advice from any person it considers appropriate.
 
 1998 No 114 s 84
 
 <details><summary>Amendment history</summary>
 
+- Section 102(2)(a): amended, on 1 August 2008, by [section 18](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107519) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (2)(a) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 
 </details>
@@ -2905,11 +2924,11 @@ If the Corporation determines under section [103(2)](#DLM101458) that the claima
 
 <a id="DLM101462"></a>
 
-#### 105 Corporation to determine incapacity of claimant who, at time of incapacity, had ceased to be an employee, was a potential earner, or had purchased weekly compensation under section [223](#DLM102844)
+#### 105 Corporation to determine incapacity of certain claimants who, at time of incapacity, had ceased to be in employment, were potential earners, or had purchased weekly compensation under section 223
 
 (1) The Corporation must determine under this section the incapacity of a claimant who—
 
-- (a) is deemed under clause [43](#DLM104879) of Schedule 1 to continue to be an employee; or
+- (a) is deemed under clause [43](#DLM104879) of Schedule 1 to continue to be an employee, a self-employed person, or a shareholder-employee, as the case may be; or
 - (b) is a potential earner; or
 - (c) has purchased the right to receive weekly compensation under section [223](#DLM102844).
 
@@ -2923,6 +2942,8 @@ If the Corporation determines under section [103(2)](#DLM101458) that the claima
 
 <details><summary>Amendment history</summary>
 
+- Section 105 heading: substituted, on 1 August 2008, by [section 19(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107520) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 105(1)(a): amended, on 1 August 2008, by [section 19(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107520) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsections (3) and (4) were inserted, as from 11 May 2005, by section [22](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347206) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
 </details>
@@ -3204,21 +3225,13 @@ If the Corporation determines under section [107](#DLM101466) that a claimant ha
 
 #### 119 Disentitlement for wilfully self-inflicted personal injuries and suicide
 
-(1) The Corporation must not provide any entitlement (except treatment) under Schedule [1](#DLM104541) for—
-
-- (a) a personal injury that a claimant wilfully inflicts on himself or herself or, with intent to injure himself or herself, causes to be inflicted upon himself or herself; or
-- (b) the death of a claimant due to an injury inflicted in the circumstances described in paragraph [(a)](#DLM101487); or
-- (c) the death of a claimant due to suicide.
-
-(2) This section does not excuse the Corporation from liability to provide a claimant with entitlements if the personal injury or death was the result of mental injury.
-
-1998 No 114 s 120
-
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 11 May 2005, by section [60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by substituting the words “must not” for the words “is not liable to”.
+- Section 119: repealed, on 1 August 2008, by [section 20(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107521) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM101489"></a>
 
@@ -4215,13 +4228,14 @@ An appeal under section [149](#DLM101842) is dealt with in accordance with the D
 
 (2) A levy must relate to a prescribed period.
 
-(3) An employer must pay the levy by the date specified for payment, whether in an invoice or other appropriate document given to the employer by the Corporation or an agent of the Corporation, being a date not less than 2 months after the date of the invoice or other appropriate document.
+(3) An employer must pay the levy by the date specified for payment, whether in an invoice or other appropriate document given to the employer by the Corporation or an agent of the Corporation, being a date not less than 30 days after the date of the invoice or other appropriate document.
 
 1998 No 114 s 281B
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “Work Account” for “Employers' Account”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
+- Section 168(3): amended, on 1 August 2008, by [section 21](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107522) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -4233,7 +4247,7 @@ An appeal under section [149](#DLM101842) is dealt with in accordance with the D
 
 (2) A levy must relate to a prescribed period.
 
-(3) A private domestic worker must pay the levy by the date specified for payment, whether in an invoice or another appropriate document given to the private domestic worker by the Corporation or an agent of the Corporation, being a date not less than 2 months after the date of the invoice or other appropriate document.
+(3) A private domestic worker must pay the levy by the date specified for payment, whether in an invoice or another appropriate document given to the private domestic worker by the Corporation or an agent of the Corporation, being a date not less than 30 days after the date of the invoice or other appropriate document.
 
 (4) *\[Repealed\]*
 
@@ -4245,6 +4259,7 @@ An appeal under section [149](#DLM101842) is dealt with in accordance with the D
 
 - Section 168A was inserted, as from 1 July 2005, by section [31](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347216) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subsection (1) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “Work Account” for “Employers' Account”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
+- Section 168A(3): amended, on 1 August 2008, by [section 22](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107523) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (4) was repealed, as from 1 April 2007, by section [13(2)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8). *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
 - Subsection (5) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “a Work Account levy” for “an employer levy”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
 
@@ -4258,11 +4273,12 @@ An appeal under section [149](#DLM101842) is dealt with in accordance with the D
 
 (2) A levy must relate to a prescribed period.
 
-(3) A self-employed person must pay the levy by the date specified for payment, whether in an invoice or other appropriate document given to the self-employed person by the Corporation or an agent of the Corporation, being a date not less than 2 months after the date of the invoice or other appropriate document.
+(3) A self-employed person must pay the levy by the date specified for payment, whether in an invoice or other appropriate document given to the self-employed person by the Corporation or an agent of the Corporation, being a date not less than 30 days after the date of the invoice or other appropriate document.
 
 <details><summary>Amendment history</summary>
 
 - Section 168B was inserted, as from 1 April 2007, by section [5](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405290) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8). *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
+- Section 168B(3): amended, on 1 August 2008, by [section 23](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107524) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -5483,23 +5499,29 @@ Regulations made under this Act may establish a system for differential levies i
 (3) The application must specify—
 
 - (a) the date on which the right to receive weekly compensation will start, which may be the date on which the application is made or any later date; and
-- (b) the period for which the application is applicable, which may not be less than 3 months nor more than 2 years; and
+- (b) the period for which the application is applicable, which may not be more than 2 years; and
 - (c) an amount that is to be regarded as the earnings of the person for the purpose of the application, which may not exceed the weekly earnings of the person calculated under Schedule [1](#DLM104541) as if—
-  - (i) the person were in permanent employment; and
-  - (ii) the incapacity of the person commenced more than 5 weeks before the date of the application; and
+  - (i) the person were in employment; and
+  - (ii) the person had an incapacity that commenced on the last full day of the employment referred to in subsection (2)(a) and that resulted from a personal injury for which he or she had cover; and
+  - (iia) the weekly earnings were to be calculated for a period of incapacity after the first 5 weeks of incapacity; and
   - (iii) the person would have continued to derive earnings from that employment but for that incapacity.
 
 (4) The application has no effect in respect of any personal injury suffered before the application is made.
 
 (5) A person who has cover under this section for any period is entitled to renew his or her cover if he or she does not return to work before that cover period expires.
 
-(6) A person who is on parental leave within the meaning of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103), or who has had an application for parental leave approved under that Act, is regarded for the purposes of this section as having had at least 12 months continuous employment and, for the purposes of subsection [(3)(c)](#DLM102844), the reference to 5 weeks before the date of the application is to be read as a reference to 5 weeks before the date the person's parental leave commenced.
+(6) A person who is on parental leave within the meaning of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103), or who has had an application for parental leave approved under that Act, is regarded as being still in employment for the purposes of subsection (2) and, for the purposes of subsection (3)(c), the person’s weekly earnings are to be calculated as if the period of incapacity was before the commencement of the person’s parental leave.
 
 1998 No 114 s 286
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was substituted, as from 1 July 2005, by section [38](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347226) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 223(3)(b): amended, on 1 August 2008, by [section 24(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107525) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 223(3)(c)(i): amended, on 1 August 2008, by [section 24(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107525) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 223(3)(c)(ii): substituted, on 1 August 2008, by [section 24(3)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107525) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 223(3)(c)(iia): inserted, on 1 August 2008, by [section 24(3)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107525) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 223(6): substituted, on 1 August 2008, by [section 24(4)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107525) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -6044,9 +6066,9 @@ SR 1999/196 r 26
 
 #### 250 Penalties and interest due to Corporation in respect of unpaid levies
 
-(1) This section applies if any levy payable under this Act or any former Act is unpaid on the day after the date on which payment is due.
+(1) This section applies if any levy payable under this Act or any former Act is unpaid on the day that is 30 days after the date on which payment is due.
 
-(2) The due date for payment may not be less than 2 months after the date of the notice advising that the levy is payable.
+(2) The due date for payment may not be less than 30 days after the date of the notice advising that the levy is payable.
 
 (3) A person who owes such a levy to the Corporation is liable to pay to the Corporation interest assessed at the rate and applied by the method (if any) prescribed by regulations made under this Act, which is payable on—
 
@@ -6054,7 +6076,7 @@ SR 1999/196 r 26
 - (b) any unpaid instalment payment in respect of any levy; and
 - (c) any unpaid interest that has been charged already.
 
-(4) If the total amount referred to in subsection [(3)(a) to (c)](#DLM103117) has not been paid within 6 months after the due date, the person is liable to pay to the Corporation a further penalty at the rate of 10% in respect of the total unpaid amount; and, every 6 months after that first 6-month period, the person is liable to pay to the Corporation a further penalty at the rate of 10% in respect of the total amount that remains unpaid.
+(4) If the total amount referred to in subsection [(3)(a) to (c)](#DLM103117) has not been paid within 210 days after the due date, the person is liable to pay to the Corporation a further penalty at the rate of 10% in respect of the total unpaid amount; and, every 180 days after that 210-day period, the person is liable to pay to the Corporation a further penalty at the rate of 10% in respect of the total amount that remains unpaid.
 
 (5) The Corporation must give a person to whom subsection [(4)](#DLM103117) applies at least 15 days' notice of—
 
@@ -6073,6 +6095,16 @@ SR 1999/196 r 26
 (10) References in this section to a levy under a former Act include a premium under a former Act.
 
 1998 No 114 s 322
+
+<details><summary>Amendment history</summary>
+
+- Section 250(1): amended, on 1 August 2008, by [section 25(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 250(2): amended, on 1 August 2008, by [section 25(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 250(4): amended, on 1 August 2008, by [section 25(3)(a)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 250(4): amended, on 1 August 2008, by [section 25(3)(b)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 250(4): amended, on 1 August 2008, by [section 25(3)(c)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 ### Recovery of payments
 
@@ -6333,12 +6365,18 @@ All money received by the Corporation for injury prevention purposes under secti
 - (c) the service being provided is one that is consistent with the role and functions of the Corporation under this Act; and
 - (d) any decision to provide the service, and the provision of the service, is consistent with any relevant policy direction given by the Minister under section [103](../2004/115-crown-entities-act-2004.md#DLM330351) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
+(1A) To avoid doubt, the Corporation may provide services under subsection (1)—
+
+- (a) that are outside the functions of the Corporation under [section 262](#DLM103141), provided that the services are consistent with the purposes of the Act:
+- (b) whether or not the services are provided to a person who would not otherwise have cover under this Act.
+
 (2) This section applies despite section [97(a)](../2004/115-crown-entities-act-2004.md#DLM330342) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) and (b) were amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “Crown entity” before the word “subsidiary”.
 - Subsection (1)(d) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 103 of the Crown Entities Act 2004” for the expression “section 270”.
+- Section 265(1A): inserted, on 1 August 2008, by [section 26](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107527) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -6537,7 +6575,7 @@ The provisions set out in Schedule [5](#DLM106143) apply in relation to the Corp
 
 (3A) The costs of claims for personal injury caused by work-related gradual process, disease, or infection to which section [167(3)(b)](#DLM101870) or section [192(6)](#DLM102452) applies may be apportioned to the Work Account and the Residual Claims Account in a way that the Corporation considers appropriate having regard to the exposure period of the claimant to the injury-causing agent.
 
-(3B) The Minister may, without complying with section [270(2)](#DLM103163), direct the Corporation to attribute in full, or apportion in part, to the Non-Earners' Account the costs of lump sum compensation for permanent impairment caused by gradual process, disease, or infection.
+(3B) The Minister may, without complying with [section 115(2)](../2004/115-crown-entities-act-2004.md#DLM330364) of the Crown Entities Act 2004, direct the Corporation to attribute in full, or apportion in part, to the Non-Earners' Account the costs of lump sum compensation for permanent impairment caused by gradual process, disease, or infection.
 
 (4) The Corporation must take all reasonable steps to ensure that the administration costs in relation to the management of the Accounts are fairly apportioned among the Accounts.
 
@@ -6554,6 +6592,7 @@ The provisions set out in Schedule [5](#DLM106143) apply in relation to the Corp
 - Subsection (3A) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “167(3)(b)” for “167(4)”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
 - Subsection (3A) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by omitting “or section 201(4)”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
 - Subsection (3A) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “Work Account and the Residual Claims Account” for “Employers' Account, the Residual Claims Account, and the Self-Employed Work Account”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
+- Section 274(3B): amended, on 1 August 2008, by [section 27](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107528) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (5)(a) and (b) were amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting “section 103 of the Crown Entities Act 2004” for “section 270” in each case.
 
 </details>
@@ -7563,15 +7602,7 @@ A person who commits an offence against this Act or any regulations made under i
 - (c) prescribing the circumstances in which, and the method by which, the Corporation may make arrangements, and make contributions, for rehabilitation:
 - (d) prescribing the persons to whom those payments may be made.
 
-(2) The Minister must not make any recommendation under subsection [(1)](#DLM103487) without first receiving a recommendation from the Corporation and consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations, and that obligation to consult is satisfied if—
-
-- (a) the Corporation publicly notifies its intention to recommend to the Minister that such regulations be made by publishing in the *Gazette*, and in a daily newspaper circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin, a notice—
-  - (i) stating that the Corporation is proposing to recommend that such regulations be made; and
-  - (ii) *\[Repealed\]*
-  - (iii) explaining the Corporation's proposal to recommend the making of the proposed regulations, or stating where a copy of that explanation may be obtained; and
-  - (iv) inviting members of the public to make written submissions on the proposed regulations; and
-  - (v) stating the last date on which the Corporation will receive written submissions on the proposed regulations (which date must be not less than 28 days after the date of the publication of the notice in the *Gazette*); and
-- (b) the Corporation considers all submissions on the proposed regulations that are received by the Corporation not later than the date stated under paragraph [(a)(v)](#DLM103487).
+(2) The Minister must not make any recommendation under subsection (1) without first receiving a recommendation from the Corporation and consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed regulations.
 
 (3) Without limiting the matters that may be prescribed by regulations, regulations made under subsection [(1)](#DLM103487) may—
 
@@ -7611,8 +7642,28 @@ A person who commits an offence against this Act or any regulations made under i
 
 <details><summary>Amendment history</summary>
 
+- Section 324(2): substituted, on 1 August 2008, by [section 28](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107529) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (2)(a)(ii) was repealed, as from 11 May 2005, by section [54](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347245) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subsection (3)(d)(i) was amended, as from 11 May 2005, by section [60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by substituting the words “must not” for the words “is not liable to”.
+
+</details>
+
+<a id="DLM1663041"></a>
+
+#### 324A Annual review of amounts prescribed by regulations made under section 324
+
+(1) The Corporation must conduct an annual review of the amounts, prescribed by regulations made under [section 324](#DLM103487), that the Corporation is liable to pay for the entitlement of rehabilitation.
+
+(2) The purpose of the review is to assess whether adjustment to any of the amounts is required to take into account changes in costs of rehabilitation.
+
+(3) The Corporation must, by 1 December each year,—
+
+- (a) provide a report on the results of the review to the Minister; and
+- (b) include in that report any recommendations for change that it may have.
+
+<details><summary>Amendment history</summary>
+
+- Section 324A: inserted, on 1 August 2008, by [section 29](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107530) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -7885,10 +7936,18 @@ The Governor-General may, on the recommendation of the Minister, by Order in Cou
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend Schedule [2](#DLM105458) by—
 
-- (a) adding the description of any occupational disease; or
+- (a) adding or varying the description of a personal injury, together with the corresponding—
+  - (i) agents, dusts, compounds, substances, radiation, or things (as the case may be) and, if appropriate, the relevant level or extent of exposure to such agents, dusts, compounds, substances, radiation, or things; or
+  - (ii) occupations, industries, or processes; or
 - (b) updating the schedule in order that the schedule may conform with the terminology or recommended practices of any international organisation.
 
 (2) The Minister must not make any recommendation under subsection [(1)](#DLM104115) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject-matter of the proposed order.
+
+<details><summary>Amendment history</summary>
+
+- Section 336(1)(a): substituted, on 1 August 2008, by [section 30](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107532) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 ### Consequential amendments, repeals, and revocations
 
@@ -8326,11 +8385,17 @@ Schedule 1 of the Accident Insurance Act 1998 continues to apply to treatment if
 (1) This section applies to a claimant who, immediately before 1 April 2002,—
 
 - (a) is entitled to weekly compensation for loss of potential earning capacity under clause 22 of Schedule 1 of the Accident Insurance Act 1998 or section 46 of the Accident Rehabilitation and Compensation Insurance Act 1992; or
-- (b) had weekly earnings less than the minimum weekly earnings determined under clause [42(3)](#DLM104874) of Schedule 1, and was, immediately before his or her incapacity commenced,—
+- (b) was not receiving weekly compensation calculated under the Accident Compensation Act 1972 or the Accident Compensation Act 1982, and had weekly earnings less than the minimum weekly earnings determined under clause [42(3)](#DLM104874) of Schedule 1, and was, immediately before his or her incapacity commenced,—
   - (i) in full-time employment; or
   - (ii) liable to pay the minimum annual earner premium.
 
 (2) For the purpose of calculating weekly compensation for loss of earnings payable to the claimant, the claimant is deemed to have had, immediately before 1 April 2002, the minimum weekly earnings as determined, at the commencement of this Act, under clause [42(3)](#DLM104874) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 366(1)(b): amended, on 1 August 2008, by [section 31](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107533) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM104176"></a>
 
@@ -8635,6 +8700,8 @@ On or after 1 April 2002, a funeral grant is payable under clause [64](#DLM10542
 
 (1) Section 446 of the Accident Insurance Act 1998 continues to apply in respect of the spouse or de facto partner of a deceased person who was entitled to receive, immediately before 1 April 2002, compensation under that section.
 
+(1A) However, despite subsection (1), the spouse or de facto partner may choose to convert the entitlement to compensation under section 446 of the Accident Insurance Act 1998 to 1 or more aggregated payments and, in those circumstances, [clause 67](#DLM105436) of Schedule 1 applies as if the entitlement to compensation were an entitlement to weekly compensation under [clause 66](#DLM105430) of Schedule 1.
+
 (2) For the purposes of subsection [(1)](#DLM104506), section 446 continues to apply as if subsection (3) of that section provided as follows:
 
 > (3) The compensation ceases on the earlier of the following dates:
@@ -8659,6 +8726,7 @@ On or after 1 April 2002, a funeral grant is payable under clause [64](#DLM10542
 
 - The heading to section 384 was amended, as from 26 April 2005, by section [6(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335971) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12) by inserting the words “or de facto partners” after the word “spouses”.
 - Subsection (1) was amended, as from 26 April 2005, by section [6(2)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335971) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12) by inserting the words “or de facto partner” after the word “spouse”.
+- Section 384(1A): inserted, on 1 August 2008, by [section 32](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107534) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (2A) was inserted, as from 22 October 2003, by section [9](../2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md#DLM217624) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2003 (2003 No 80).
 
 </details>
@@ -9732,37 +9800,34 @@ If the Corporation is determining earnings under this Part in relation to a self
 
 <a id="DLM104831"></a>
 
-###### Employee in permanent employment
+###### Employee claimant
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM104832"></a>
 
-#### 33 Weekly earnings if earner had earnings as an employee in permanent employment immediately before incapacity commenced: application of clause [34](#DLM104833)
+#### 33 Weekly earnings if earner had earnings as employee immediately before incapacity commenced: application of clause 34
 
-(1) Clause [34](#DLM104833) applies to a claimant who—
+(1) [Clause 34](#DLM104833) applies to a claimant who—
 
 - (a) was an earner immediately before his or her incapacity commenced; and
-- (b) was in permanent employment at that time; and
-- (c) had earnings as an employee from that permanent employment at that time.
+- (b) had earnings as an employee at that time.
 
-(2) If the claimant had permanent employment with more than 1 employer at that time, the weekly earnings of the claimant, in respect of each permanent employer he or she had at that time, are as calculated separately under clause [34](#DLM104833) and aggregated under clause [41](#DLM104871).
+(2) If the claimant had employment with more than 1 employer at that time, the weekly earnings of the claimant, in respect of each employer he or she had at that time, are as calculated separately under [clause 34](#DLM104833) and aggregated under [clause 41](#DLM104871).
 
-(3) For the purposes of this clause and clause [34](#DLM104833), the claimant is regarded as having been in permanent employment if, in the opinion of the Corporation, he or she would have continued to receive earnings from that employment for a continuous period of more than 12 months after the date on which his or her incapacity commenced, if he or she had not suffered the personal injury.
+<details><summary>Amendment history</summary>
 
-(4) Subclause [(5)](#DLM104832) applies if—
+- Schedule 1 clause 33: substituted, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
-- (a) the claimant was in permanent employment (that was full-time employment) as an employee immediately before his or her incapacity commenced; and
-- (b) before that employment, the claimant was employed by the same employer for less than 30 hours per week.
-
-(5) The weekly earnings of the claimant is the greater of—
-
-- (a) the claimant's weekly earnings calculated in accordance with clause [34](#DLM104833):
-- (b) the claimant's weekly earnings calculated in accordance with clause [36](#DLM104840), as if the claimant were not in permanent employment immediately before his or her incapacity commenced.
-
-1998 No 114 Schedule 1 cl 8
+</details>
 
 <a id="DLM104833"></a>
 
-#### 34 Weekly earnings if earner had earnings as an employee in permanent employment immediately before incapacity commenced: calculations
+#### 34 Weekly earnings if earner had earnings as an employee immediately before incapacity commenced: calculations
 
 (1) This subclause applies to each of the 4 weeks after the first week of incapacity. The claimant's weekly earnings for each of the 4 weeks are calculated using the following formula:
 
@@ -9774,7 +9839,7 @@ If the Corporation is determining earnings under this Part in relation to a self
 
 where—
 
-- (a) is the claimant's earnings as an employee (from that permanent employment) in the 4 weeks immediately before his or her incapacity commenced
+- (a) is the claimant's earnings as an employee (from the claimant’s employment immediately before the claimant’s incapacity commenced) in the 4 weeks immediately before his or her incapacity commenced
 - (b) is the number of full or part weeks during which the claimant earned those earnings as an employee in those 4 weeks.
 
 (2) This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause [(1)](#DLM104833). The claimant's weekly earnings for any such weekly period are calculated using the following formula:
@@ -9787,7 +9852,7 @@ where—
 
 where—
 
-- (a) is the claimant's earnings as an employee (from employment with that employer) in the 52 weeks immediately before his or her incapacity commenced
+- (a) is the claimant's earnings as an employee (from the claimant’s employment immediately before the claimant’s incapacity commenced) in the 52 weeks immediately before his or her incapacity commenced
 - (b) is the number of full or part weeks during which the claimant earned those earnings as an employee.
 
 (3) For the purposes of this clause the following must be disregarded in calculating weekly earnings:
@@ -9797,74 +9862,41 @@ where—
 
 1998 No 114 Schedule 1 cl 9
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 34 heading: amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 34(1) item a: amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 34(2) item a: amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
+
 <a id="DLM104838"></a>
 
 ###### Employee not in permanent employment
 
 <a id="DLM104839"></a>
 
-#### 35 Weekly earnings if earner had earnings as an employee not in permanent employment immediately before incapacity commenced: application of clause [36](#DLM104840)
+#### 35 Weekly earnings if earner had earnings as an employee not in permanent employment immediately before incapacity commenced: application of clause 36
 
-(1) Clause [36](#DLM104840) applies to a claimant who—
+<details><summary>Amendment history</summary>
 
-- (a) was an earner immediately before his or her incapacity commenced; and
-- (b) had at that time earnings as an employee (from employment that was not permanent employment).
+- Schedule 1 clause 35: repealed, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
-(2) For the purposes of this clause and clause [36](#DLM104840), employment is not permanent employment if, in the opinion of the Corporation, the claimant would have not continued to receive earnings from that employment for a continuous period of more than 12 months after the date on which his or her incapacity commenced, if he or she had not suffered the personal injury.
+</details>
 
-1998 No 114 Schedule 1 cl 10
+*\[Repealed\]*
 
 <a id="DLM104840"></a>
 
 #### 36 Weekly earnings if earner had earnings as an employee not in permanent employment immediately before incapacity commenced: calculations
 
-(1) This subclause applies to each of the 4 weeks after the first week of incapacity. The claimant's weekly earnings for each of the 4 weeks are calculated using the following formula:
-
-|  |
-| --- |
-| a |
-| — |
-| b |
-
-where—
-
-- (a) is the claimant's earnings as an employee (from all employment that was not permanent employment) in the 4 weeks immediately before his or her incapacity commenced
-- (b) is the number of full or part weeks during which the claimant earned those earnings as an employee in the 4 weeks immediately before his or her incapacity commenced.
-
-(2) This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause [(1)](#DLM104840). The claimant's weekly earnings for any such weekly period are calculated using the following formula:
-
-|  |
-| --- |
-| a |
-| — |
-| b |
-
-where—
-
-- (a) is the claimant's earnings as an employee (from all employment that was not permanent employment) in the 52 weeks immediately before his or her incapacity commenced—
-- (b) is 52 or such smaller number, if adjustments are required under subclause [(4)](#DLM104840).
-
-(3) For the purposes of this clause the following must be disregarded in calculating weekly earnings:
-
-- (a) any period during which the claimant was entitled to weekly compensation:
-- (b) any continuous period of unpaid sick leave, during a period of employment, of more than 1 week:
-- (c) any period during which—
-  - (i) the claimant did not receive earnings as an employee; and
-  - (ii) the claimant did receive earnings as a self-employed person or as a shareholder-employee; and
-  - (iii) those earnings ceased before the commencement of the claimant's incapacity:
-- (d) any earnings in respect of any period under paragraph [(a)](#DLM104840) or paragraph [(b)](#DLM104840) or paragraph [(c)](#DLM104840).
-
-(4) In subclause [(2)(b)](#DLM104840), the expression 52 is adjusted by deducting from it any number of weekly periods that subclause [(3)(a)](#DLM104840) or [(b)](#DLM104840) or [(c)](#DLM104840) applies to.
-
-(5) For the purposes of subclause [(3)(c)](#DLM104840), the Corporation may determine the number of weeks that fairly and reasonably represent the period during which the claimant received earnings as a self-employed person or as a shareholder- employee.
-
-1998 No 114 Schedule 1 cl 11
-
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was amended, as from 1 July 2005, by section [60(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by inserting the expression “or (c)” after the expression “or (b)”.
+- Schedule 1 clause 36: repealed, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM104846"></a>
 
@@ -9941,14 +9973,21 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - (a) the amount calculated under subclause [(2)](#DLM104848) with the inclusion of earnings as an employee in the calculation; and
 - (b) the amount calculated under subclause [(2)](#DLM104848) with the exclusion of earnings as an employee from the calculation.
 
-(5) If the claimant's weekly earnings are calculated under subclause [(2)](#DLM104848) with the inclusion of his or her earnings as an employee, the claimant is not also eligible to have his or her weekly earnings calculated under clauses [33 to 36](#DLM104832).
+(5) If the claimant's weekly earnings are calculated under subclause [(2)](#DLM104848) with the inclusion of his or her earnings as an employee, the claimant is not also eligible to have his or her weekly earnings calculated under clauses [33](#DLM104832) and [34](#DLM104833).
 
 (6) This clause applies to claims for weekly compensation made on or after 1 July 2005, whether made in respect of a period of incapacity that started before the day on which this clause comes into force or that starts on or after that day.
+
+(7) To avoid doubt, if a claim for weekly compensation is made in respect of a period of incapacity that commenced before 1 July 2005, this clause—
+
+- (a) applies only to the calculation of weekly earnings for the purposes of weekly compensation that is payable for a period commencing on or after 1 July 2005; and
+- (b) does not authorise an increase to the rate of weekly compensation that is payable for a period before 1 July 2005.
 
 <details><summary>Amendment history</summary>
 
 - Clause 38 was substituted, as from 1 July 2005, by section [60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45). *See* section [60(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of that Act as to this amendment applying only to claims for weekly compensation that are made on or after 1 July 2005.
 - Subclause (3) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “section 168B” for “section 202”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
+- Schedule 1 clause 38(5): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 38(7): added, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -9981,7 +10020,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (1) The weekly earnings of a claimant who had earnings as a shareholder-employee immediately before his or her incapacity commenced are the higher of—
 
-- (a) the relevant amount calculated under clause [34](#DLM104833) or clause [36](#DLM104840), whichever is applicable; and
+- (a) the relevant amount calculated under clause [34](#DLM104833); and
 - (b) the relevant amount calculated under subclause [(2)](#DLM104860).
 
 (2) The amounts to be calculated under this subclause are,—
@@ -10019,15 +10058,24 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - (a) the amount calculated under subclause [(2)](#DLM104860) with the inclusion of earnings as an employee in the calculation; and
 - (b) the amount calculated under subclause [(2)](#DLM104860) with the exclusion of earnings as an employee from the calculation.
 
-(4) If the claimant's weekly earnings are calculated under subclause [(2)](#DLM104860) with the inclusion of their earnings as an employee, the claimant is not also eligible to have his or her weekly earnings calculated under clauses [33 to 36](#DLM104832).
+(4) If the claimant's weekly earnings are calculated under subclause [(2)](#DLM104860) with the inclusion of their earnings as an employee, the claimant is not also eligible to have his or her weekly earnings calculated under clauses [33](#DLM104832) and [34](#DLM104833).
 
-(5) If a claimant's weekly earnings as a shareholder employee are calculated under subclause [(2)](#DLM104860), the same earnings cannot be used as earnings as an employee for the purposes of clauses [33 to 36](#DLM104832).
+(5) If a claimant's weekly earnings as a shareholder employee are calculated under subclause [(2)](#DLM104860), the same earnings cannot be used as earnings as an employee for the purposes of clauses [33](#DLM104832) and [34](#DLM104833).
 
 (6) This clause applies to claims for weekly compensation made on or after 1 July 2005, whether made in respect of a period of incapacity that started before the day on which this clause comes into force or that starts on or after that day.
+
+(7) To avoid doubt, if a claim for weekly compensation is made in respect of a period of incapacity that commenced before 1 July 2005, this clause—
+
+- (a) applies only to the calculation of weekly earnings for the purposes of weekly compensation that is payable for a period commencing on or after 1 July 2005; and
+- (b) does not authorise an increase to the rate of weekly compensation that is payable for a period before 1 July 2005.
 
 <details><summary>Amendment history</summary>
 
 - Clause 39 was substituted, as from 1 July 2005, by section [60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45). *See* section [60(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of that Act as to this amendment applying only to claims for weekly compensation that are made on or after 1 July 2005.
+- Schedule 1 clause 39(1)(a): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 39(4): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 39(5): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 39(7): added, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -10058,27 +10106,33 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 #### 41 Calculations for multiple employment situations
 
-(1) Claimants to whom clause [38](#DLM104848) applies, and to whom clauses [33 to 36](#DLM104832) apply because they have earnings as an employee at the time their incapacity commences, may—
+(1) Claimants to whom clause [38](#DLM104848) applies, and to whom clauses [33](#DLM104832) and [34](#DLM104833) apply because they have earnings as an employee at the time their incapacity commences, may—
 
 - (a) have their weekly earnings calculated under clause [38](#DLM104848) with the inclusion of their earnings as an employee; or
-- (b) have their weekly earnings calculated under clause [38](#DLM104848) excluding their earnings as an employee, but may also have their employee earnings calculated under clauses [33 to 36](#DLM104832) and aggregated under subclause [(5)](#DLM104871).
+- (b) have their weekly earnings calculated under clause [38](#DLM104848) excluding their earnings as an employee, but may also have their employee earnings calculated under clauses [33](#DLM104832) and [34](#DLM104833) and aggregated under subclause [(5)](#DLM104871).
 
 (2) If a claimant's weekly earnings are calculated in accordance with subclause [(1)(a)](#DLM104871), the same earnings cannot be used as earnings as an employee for the purposes of any other calculation of an amount of weekly earnings.
 
-(3) Claimants to whom clause [39](#DLM104860) applies, and to whom clauses [33 to 36](#DLM104832) apply because they have earnings as an employee at the time their incapacity commences, may—
+(3) Claimants to whom clause [39](#DLM104860) applies, and to whom clauses [33](#DLM104832) and [34](#DLM104833) apply because they have earnings as an employee at the time their incapacity commences, may—
 
 - (a) have their weekly earnings calculated under clause [39](#DLM104860) with the inclusion of their earnings as an employee; or
-- (b) have their weekly earnings calculated under clause [39](#DLM104860) excluding their earnings as an employee, but may also have their employee earnings calculated under clauses [33 to 36](#DLM104832) and aggregated under subclause [(5)](#DLM104871).
+- (b) have their weekly earnings calculated under clause [39](#DLM104860) excluding their earnings as an employee, but may also have their employee earnings calculated under clauses [33](#DLM104832) and [34](#DLM104833) and aggregated under subclause [(5)](#DLM104871).
 
 (4) If a claimant's weekly earnings are calculated in accordance with subclause [(3)(a)](#DLM104871), the same earnings cannot be used as earnings as an employee for the purposes of any other calculation of an amount of weekly earnings.
 
-(5) If a claimant is not prohibited from doing so by subclause [(2)](#DLM104871) or subclause [(4)](#DLM104871), and would have more than 1 amount of weekly earnings from different employment situations because of the operation of clause [34](#DLM104833) or clause [36](#DLM104840) or clause [38](#DLM104848) or clause [39](#DLM104860), the claimant's weekly earnings are to be calculated by doing the relevant calculations under those clauses separately and then aggregating the results.
+(5) If a claimant is not prohibited from doing so by subclause [(2)](#DLM104871) or subclause [(4)](#DLM104871), and would have more than 1 amount of weekly earnings from different employment situations because of the operation of clause [34](#DLM104833) or clause [38](#DLM104848) or clause [39](#DLM104860), the claimant's weekly earnings are to be calculated by doing the relevant calculations under those clauses separately and then aggregating the results.
 
-(6) However, a claimant's weekly earnings calculated under clause [34](#DLM104833) or clause [36](#DLM104840) must not be aggregated with the claimant's weekly earnings under clause [39](#DLM104860) if the claimant's weekly earnings under clause [39](#DLM104860) are his or her earnings under clause [34](#DLM104833) or clause [36](#DLM104840).
+(6) However, a claimant's weekly earnings calculated under clause [34](#DLM104833) must not be aggregated with the claimant's weekly earnings under clause [39](#DLM104860) if the claimant's weekly earnings under clause [39](#DLM104860) are his or her earnings under clause [34](#DLM104833).
 
 <details><summary>Amendment history</summary>
 
 - Clause 41 was substituted, as from 1 July 2005, by section [60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45). *See* section [60(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of that Act as to this amendment applying only to claims for weekly compensation that are made on or after 1 July 2005.
+- Schedule 1 clause 41(1): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 41(1)(b): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 41(3): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 41(3)(b): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 41(5): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 41(6): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -10095,10 +10149,10 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - (a) was, immediately before his or her incapacity commenced,—
   - (i) in the category of earners liable to pay the minimum levy set in regulations made for the purposes of section [168B](#DLM101883); or
   - (ii) an earner in full-time employment; and
-- (b) had weekly earnings calculated under clause [41](#DLM104871) or, if that clause does not apply, under any of clauses [34](#DLM104833), [36](#DLM104840), [38](#DLM104848), or [39](#DLM104860) of less than the minimum weekly earnings as determined under subclause [(3)](#DLM104874); and
-- (c) is incapacitated for more than 5 weeks after the incapacity first commenced.
+- (b) had weekly earnings calculated under clause [41](#DLM104871) or, if that clause does not apply, under any of clauses [34](#DLM104833), [38](#DLM104848), or [39](#DLM104860) of less than the minimum weekly earnings as determined under subclause [(3)](#DLM104874); and
+- (c) is incapacitated for more than 1 week after the incapacity first commenced.
 
-(2) For the purpose of calculating weekly compensation for loss of earnings payable to the claimant for any period after the 5-week period, the claimant is deemed to have had, immediately before his or her incapacity commenced, the minimum weekly earnings as determined under subclause [(3)](#DLM104874).
+(2) For the purpose of calculating weekly compensation for loss of earnings payable to the claimant for any period after the first week of incapacity, the claimant is deemed to have had, immediately before his or her incapacity commenced, the minimum weekly earnings as determined under subclause [(3)](#DLM104874).
 
 (3) The minimum weekly earnings are—
 
@@ -10128,6 +10182,9 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 <details><summary>Amendment history</summary>
 
 - Subclause (1)(a)(i) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “section 168B” for “section 202”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
+- Schedule 1 clause 42(1)(b): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 42(1)(c): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 42(2): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subclause (3) was substituted, as from 1 July 2005, by section [60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(3)(a)(i): substituted, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Schedule 1 clause 42(3)(b): amended, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
@@ -10142,38 +10199,43 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 <a id="DLM104879"></a>
 
-#### 43 Weekly earnings if employee's employment ended before commencement of incapacity
+#### 43 Weekly earnings if employment ended before commencement of incapacity
 
-(1) Subclause [(2)](#DLM104879) applies to a claimant who has ceased to be an employee before his or her incapacity commenced.
+(1) Subclause (2) applies to a claimant who, before his or her incapacity commenced, has ceased to be in employment.
 
-(2) The claimant is deemed to continue to be an employee for the purposes of this schedule for the longer of—
+(2) The claimant is deemed to continue to be in employment and have earnings from that employment for the purposes of this schedule for the longer of—
 
-- (a) 14 days from the date he or she ceased to be an employee, if he or she—
-  - (i) had been an employee within 14 days before his or her incapacity commenced; and
-  - (ii) would have been an employee within the period specified in subclause [(3)](#DLM104879) after the date on which his or her incapacity commenced, but for the incapacity; or
-- (b) the period for which payments—
-  - (i) that the claimant is entitled to receive on ceasing employment; and
-  - (ii) on which earner levy is payable—
+- (a) 28 days from the date he or she ceased to be in employment, if he or she—
+  - (i) had been in employment within 28 days before his or her incapacity commenced; and
+  - (ii) would have been an employee within the period specified in subclause (3) after the date on which his or her incapacity commenced, but for the incapacity; or
+- (b) the period for which payments that the claimant is entitled to receive on ceasing employment and on which earner levy is payable constitute earnings under subclause (4).
 
-  constitute earnings under subclause [(4)](#DLM104879).
+(3) For the purposes of subclause (2)(a)(ii), the period is,—
 
-(3) For the purposes of subclause [(2)(a)(ii)](#DLM104879) the period is—
-
-- (a) unless paragraph [(b)](#DLM104879) applies, 3 months if the employee had entered into an employment agreement, or had arranged to enter into an employment agreement, before the incapacity commenced; or
+- (a) unless paragraph (b) applies, 3 months if the claimant had entered into an employment agreement, or had arranged to enter into an employment agreement, before the incapacity commenced; or
 - (b) 12 months if—
-  - (i) the employee was employed in seasonal employment with the same employer as he or she had been employed in the 2 seasons before the employee's incapacity commenced; and
-  - (ii) the employer confirms that the employee could reasonably have expected to be re-employed in the season after the employee's incapacity commenced.
+  - (i) the claimant was employed in seasonal employment with the same employer as he or she had been employed in the 2 seasons before the claimant’s incapacity commenced; and
+  - (ii) the employer confirms that the claimant could reasonably have expected to be re-employed in the season after the claimant’s incapacity commenced.
 
-(4) A claimant deemed by subclause [(2)(b)](#DLM104879) to continue to be an employee is deemed to be deriving earnings at the same rate as he or she derived earnings while in employment immediately before he or she ceased to be an employee.
+(4) A claimant, who is deemed by subclause (2)(b) to continue to be in employment, is also deemed to be deriving earnings at the same rate as he or she derived earnings while in employment immediately before he or she ceased to be an employee, a self-employed person, or a shareholder-employee, as the case may be.
 
-(5) For the purposes of calculating the claimant's weekly earnings, the date his or her incapacity commenced is deemed to be the last date of employment.
+(5) For the purposes of calculating the claimant’s weekly earnings, the date his or her incapacity commenced is deemed to be the last date on which the claimant was in employment.
 
-(6) Depending on the circumstances of the personal injury, payments under this clause come from the Earners' Account, the Motor Vehicle Account, or the Treatment Injury Account.
+(6) Unless the personal injury is a motor vehicle injury, a work-related personal injury, or a treatment injury, payments under this clause come from the Earners’ Account.
 
-1998 No 114 Schedule 1 cl 19
+(7) In this clause—
+
+**employee** includes an employee who is on unpaid leave that is not unpaid parental leave
+
+**employment** means employment as—
+
+- (a) an employee; or
+- (b) a self-employed person; or
+- (c) a shareholder-employee.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 43: substituted, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subclause (3)(a) was substituted, as from 1 July 2005, by section [60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subclause (6) was amended, as from 1 April 2007, by section [13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8) by substituting “Treatment Injury Account” for “Medical Misadventure Account”. *See* sections [14 to 16](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405606) of that Act for the transitional provisions.
 
@@ -10224,7 +10286,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (2) This clause applies while the Corporation cannot readily ascertain the claimant's actual weekly earnings.
 
-(3) For the purposes of clause [38](#DLM104848) or clause [39](#DLM104860), in order to calculate the claimant's weekly earnings under this Part, the Corporation may estimate an amount that represents reasonable remuneration for the claimant until the earlier of—
+(3) For the purposes of clauses [38 to 40](#DLM104848), in order to calculate the claimant's weekly earnings under this Part, the Corporation may estimate an amount that represents reasonable remuneration for the claimant until the earlier of—
 
 - (a) the income tax return for the relevant year is available; or
 - (b) 3 months have passed after the incapacity commenced.
@@ -10246,6 +10308,12 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 the Corporation may recover the difference, either as a debt due to it or by deducting it from any entitlement otherwise payable to the claimant (whether or not in respect of the same personal injury).
 
 1998 No 114 Schedule 1 cl 20
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 45(3): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM104888"></a>
 
@@ -10277,11 +10345,16 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - (d) is not engaged in full-time study or training; and
 - (e) does not have earnings in excess of the amount of minimum weekly earnings determined under clause [42(3)](#DLM104874).
 
+(1A) For the purposes of subclause (1)(d), **full-time study or training**—
+
+- (a) includes any full-time course or training leading to an educational or vocational qualification approved by the New Zealand Qualifications Authority that would be likely to enhance the employment prospects, either generally or in respect of any particular profession or occupation, of a person who has attained that qualification; but
+- (b) does not include full-time study or training in living or social skills.
+
 (2) The weekly compensation payable is 80% of the claimant's weekly earnings calculated under this clause.
 
 (3) The weekly compensation is payable when the claimant has been incapacitated for at least 6 months.
 
-(4) For the purpose of calculating the claimant's weekly compensation, the claimant is deemed to have the amount of minimum weekly earnings determined under clause [42(3)](#DLM104874).
+(4) For the purpose of calculating the claimant's weekly compensation, the claimant’s weekly earnings are deemed to be the amount of weekly earnings determined under [clause 42(3)](#DLM104874) multiplied by 125%.
 
 (5) This clause does not apply if the claimant has an entitlement under any other provision of this schedule to weekly compensation for loss of earnings that is greater than the claimant's entitlement under this clause.
 
@@ -10290,6 +10363,13 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 (7) This clause is subject to clauses [49 to 53](#DLM104895).
 
 1998 No 114 Schedule 1 cl 22
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 47(1A): inserted, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 47(4): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM104892"></a>
 
@@ -10316,16 +10396,13 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 #### 49 Earnings definitions for purposes of clause [51](#DLM105402)
 
-(1) In clause [51(1)](#DLM105402), **earnings** does not include weekly compensation or any other entitlement payable under this schedule.
+(1) *\[Repealed\]*
 
-(2) In clause [51(1)](#DLM105402), **earnings** includes any payment (in addition to a payment for work actually undertaken by the claimant) made by the claimant's employer during the claimant's incapacity that exceeds the difference between—
+(2) *\[Repealed\]*
 
-- (a) the level of the claimant's actual earnings immediately before his or her incapacity commenced; and
-- (b) the level of the claimant's weekly compensation.
+(3) In [clause 51(2)](#DLM105402), **earnings** does not include any payment made on the termination of employment in respect of leave entitlements.
 
-(3) In clause [51(1)](#DLM105402) and [(2)](#DLM105402), **earnings** includes any payment made on the termination of employment in respect of leave entitlements. The Corporation must treat such a payment as having been derived after the termination of employment for a period that is equal to the total period that the claimant could have taken as leave if the claimant had not received the payment.
-
-(4) In clause [51(1)](#DLM105402) and [(2)](#DLM105402)—
+(4) In clause [51(2)](#DLM105402)—
 
 - (a) **earnings** includes payments—
   - (i) whether made in New Zealand or overseas:
@@ -10335,6 +10412,15 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 (5) Payments made in an overseas currency must be treated as having been converted into New Zealand currency at the average rate of foreign exchange offered, at the date of payment, by registered banks in New Zealand.
 
 1998 No 114 Schedule 1 cl 23
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 49(1): repealed, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 49(2): repealed, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 49(3): substituted, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 49(4): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM105401"></a>
 
@@ -10359,18 +10445,23 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 #### 51 Abatement of compensation
 
-(1) In calculating weekly compensation under this Part, the Corporation must reduce the amount of weekly compensation paid to a claimant by—
+(1) *\[Repealed\]*
 
-- (a) 24 cents for every $1 of earnings derived during the period of incapacity in excess of $56.67 a week, but not in excess of $90.62 a week; and
-- (b) 56 cents for every $1 of earnings derived during the period of incapacity in excess of $90.62 a week.
+(2) In calculating weekly compensation under this Part, the Corporation must reduce the amount of weekly compensation paid to a claimant so as to ensure that the total of the claimant's weekly compensation and earnings after his or her incapacity commences does not exceed the claimant's weekly earnings as calculated under clauses [33 to 45](#DLM104832) or [47](#DLM104891).
 
-(2) The Corporation must also reduce the amount of weekly compensation paid so as to ensure that the total of the claimant's weekly compensation and earnings after his or her incapacity commences does not exceed the claimant's weekly earnings as calculated under clauses [33 to 45](#DLM104832) or [47](#DLM104891).
-
-(3) The weekly amounts in subclause [(1)](#DLM105402) must be adjusted in the manner provided in section [115](#DLM101478).
+(3) *\[Repealed\]*
 
 (4) The amount of a claimant's weekly earnings under subclause [(2)](#DLM105402) must be adjusted in the manner provided in section [115](#DLM101478).
 
 1998 No 114 Schedule 1 cl 24
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 51(1): repealed, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 51(2): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 51(3): repealed, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM105403"></a>
 
@@ -10466,10 +10557,136 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (5) This clause overrides sections [36 to 38](#DLM100952).
 
+(6) Subclauses (2), (4), and (5) apply subject to [clauses 55A to 55D](#DLM1663927).
+
 <details><summary>Amendment history</summary>
 
 - Subclause (2)(c) was inserted, as from 1 July 2005, by section [60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subclause (3) was substituted, as from 1 July 2005, by section [60(5)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 55(6): added, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
+
+<a id="DLM1663927"></a>
+
+#### 55A Certain persons may elect to receive either lump sum compensation or independence allowance: assessment, notification, and election
+
+(1) The Corporation must, to enable a person to make an election under subclause (4), determine whether the person meets the criteria for entitlement to both lump sum compensation (under [clauses 57 to 60](#DLM105415)) and an independence allowance (under clauses 58 to 60 of Schedule 1 of the Accident Insurance Act 1998).
+
+We don't seem to have the repealed Accident Insurance Act 1998 in the collection. (CB)
+
+(2) However, a determination under subclause (1) is required only if the person—
+
+- (a) suffered a personal injury caused by a work-related gradual process, disease, or infection in the circumstances described in [section 30(2)](#DLM100926); and
+- (b) last performed the task or was employed in the environment in those circumstances before 1 April 2002; and
+- (c) suffered the personal injury on or after the date on which [section 33](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008came into force.
+
+(3) The Corporation must, after complying with subclause (1),—
+
+- (a) make a decision (which, to avoid doubt, is to be treated as a single decision) as to whether the person has, for the purposes of an election under subclause (4), an entitlement to both lump sum compensation and an independence allowance; and
+- (b) notify the person of its decision, in accordance with [section 64](#DLM100994), and include with that notification information about—
+  - (i) the Corporation’s assessment of the person’s degree of whole-person impairment; and
+  - (ii) the amounts of lump sum compensation and independence allowance that the person would, if he or she elected to receive that compensation or allowance, be entitled to receive; and
+  - (iii) the Corporation’s estimate of the period for which the person would need to receive an independence allowance for that allowance to equal the value of the lump sum compensation that would be payable to the person, calculated using appropriate actuarial methodology; and
+- (c) inform the person—
+  - (i) that he or she is entitled to elect which of the entitlements he or she wishes to receive; and
+  - (ii) of the matters specified in subclause (4).
+
+(4) A person who is assessed as having an entitlement to either lump sum compensation or an independence allowance—
+
+- (a) may, within 60 days of being given notification in accordance with [section 64](#DLM100994), elect which entitlement he or she wishes to receive; or
+- (b) is, if no election is made within 60 days, deemed to have elected to receive an independence allowance.
+
+(5) An election under subclause (4)(a) must be made in writing to the Corporation.
+
+(6) [Section 37](#DLM100954) applies for the purposes of subclause (2)(c).
+
+(7) [Section 64](#DLM100994) applies to a notification by the Corporation under this clause as if the notification were a notice of a decision on a claim.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55A: inserted, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
+
+<a id="DLM1663928"></a>
+
+#### 55B Certain persons may elect to receive either lump sum compensation or independence allowance: persons not entitled to make election under clause 55A
+
+(1) If the result of the Corporation’s determination under [clause 55A(1)](#DLM1663927) is that the person does not meet the criteria for entitlement to both lump sum compensation and an independence allowance, the following provisions apply:
+
+- (a) if the person meets the criteria for entitlement to lump sum compensation but not an independence allowance, the person may not exercise the right of election under [clause 55A(4)](#DLM1663927) but is entitled to receive lump sum compensation:
+- (b) if the person meets the criteria for entitlement to an independence allowance but not lump sum compensation, the person may not exercise the right of election under [clause 55A(4)](#DLM1663927) but is entitled to receive an independence allowance:
+- (c) if the person does not meet the criteria for entitlement to lump sum compensation or an independence allowance, the person may not exercise the right of election under [clause 55A(4)](#DLM1663927) and the Corporation must decline the person’s claims to those entitlements.
+
+(2) However, the Corporation must again comply with [clause 55A(1)](#DLM1663927) in relation to a person if—
+
+- (a) the person has been reassessed under clause 61 of Schedule 1 of the Accident Insurance Act 1998, and the reassessment indicates that the person’s degree of whole-person impairment has changed; or
+- (b) a review of the Corporation’s decision (under [section 134](#DLM101820)), or an appeal (under [section 149](#DLM101842)), has resulted in a change to the assessment of the person’s degree of whole-person impairment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55B: inserted, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
+
+<a id="DLM1663929"></a>
+
+#### 55C Certain persons may elect to receive either lump sum compensation or independence allowance: reassessment, notification, and further election
+
+(1) A person may make a further election if—
+
+- (a) the person has elected, or is deemed to have elected, to receive (or continue to receive) an independence allowance; and
+- (b) either of the situations in subclause (2) apply.
+
+(2) The situations are that—
+
+- (a) the person has been reassessed under clause 61 of Schedule 1 of the Accident Insurance Act 1998, and the reassessment indicates that the person’s degree of whole-person impairment has changed:
+- (b) a review of the Corporation’s decision (under [section 134](#DLM101820)), or an appeal (under [section 149](#DLM101842)), has resulted in a change to the assessment of the person’s degree of whole-person impairment.
+
+(3) If either of the situations in subclause (2) apply, the Corporation must—
+
+- (a) provide the person with the information specified in [clause 55A(3)(b)](#DLM1663927), updated to take account of the change in circumstances; and
+- (b) inform the person—
+  - (i) that he or she is entitled to make a further election, in light of the reassessment, as to which of the entitlements he or she wishes to receive; and
+  - (ii) of the matters specified in subclause (4).
+
+(4) A person to whom either of the situations in subclause (2) applies—
+
+- (a) may, within 60 days of being given the information specified in subclause (3), make a further election as to which entitlement he or she wishes to receive; or
+- (b) is, if no election is made within 60 days, deemed to have elected to continue to receive an independence allowance.
+
+(5) An election under subclause (4)(a) must be made in writing to the Corporation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55C: inserted, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
+
+<a id="DLM1663930"></a>
+
+#### 55D Certain persons may elect to receive either lump sum compensation or independence allowance: general
+
+(1) The information referred to in [clause 55C(3)(a)](#DLM1663929) must, in relation to the amount of lump sum compensation payable, take into account any amount of independence allowance paid to the person following his or her initial election, or deemed election, as the case may be, under [clause 55A(4)](#DLM1663927) or [55C(4)](#DLM1663929).
+
+(2) If a claimant makes a further election, in accordance with [clause 55C(4)(a)](#DLM1663929), in which he or she elects to receive lump sum compensation, the amount of lump sum compensation payable must be reduced by any amount of independence allowance paid to the person—
+
+- (a) following his or her initial election, or deemed election, as the case may be, under [clause 55A(4)](#DLM1663927) or [55C(4)](#DLM1663929):
+- (b) in accordance with [clause 55B(1)(b)](#DLM1663928).
+
+(3) A person is not entitled to receive both a lump sum payment and an independence allowance in respect of the same personal injury.
+
+(4) However, subclause (3) does not apply to a person who has received—
+
+- (a) both entitlements (at different times) as a result of a further election made in accordance with [clause 55C](#DLM1663929):
+- (b) an independence allowance before any right to election arose.
+
+(5) Part 4 of Schedule 1 of the Accident Insurance Act 1998 applies for the purposes of deciding whether a person has an entitlement to an independence allowance for the purposes of [clauses 55A](#DLM1663927) and [55C](#DLM1663929).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55D: inserted, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -10674,7 +10891,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 - (a) the end of 5 consecutive years from the date on which it first became payable:
 - (b) the surviving spouse or partner ceasing to have the care of all of the children who are under the age of 18 years:
-- (c) the youngest of the children of the deceased who were in the care of the surviving spouse or partner turning 18 years:
+- (c) the youngest of the children of the deceased who is in the care of the surviving spouse or partner turning 18 years:
 - (d) the surviving spouse or partner ceasing to have the care of all other dependants of the deceased claimant who were in the surviving spouse's or partner's care.
 
 1998 No 114 Schedule 1 cl 67
@@ -10686,6 +10903,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 - Subclause (4)(a) was substituted, as from 26 April 2005, by section [7](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335972) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Subclause (4)(b) was repealed, as from 26 April 2005, by section [7](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335972) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Subclauses (4) and (5) were amended, as from 26 April 2005, by section [8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12) by inserting the words “or partner's” after the word “spouse's”.
+- Schedule 1 clause 66(5)(c): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -12628,7 +12846,7 @@ s [339](#DLM104119)
 
 ### 1 General
 
-This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
