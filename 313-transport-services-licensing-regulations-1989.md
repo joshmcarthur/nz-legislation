@@ -10,9 +10,9 @@ gazetted: "1989-10-31"
 
 # Transport Services Licensing Regulations 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/313/en/2008-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/313/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 May 2008
+**Version as at:** 1 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -104,11 +104,11 @@ Terms defined in the Act have the meanings so defined.
 
 #### 6 Fees
 
-(1) There shall be paid to the Director in respect of the matters specified in the second column of [Schedule 1](#DLM133364) the appropriate fees specified in the third column of that Schedule. Any such fees shall be payable by the appropriate persons specified in the fourth column of that Schedule.
+(1) There shall be paid to the Agency in respect of the matters specified in the second column of [Schedule 1](#DLM133364) the appropriate fees specified in the third column of that Schedule. Any such fees shall be payable by the appropriate persons specified in the fourth column of that Schedule.
 
 (2) The fees payable in respect of any application for a driver identification card shall be the appropriate fee specified in [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999.
 
-(3) The Director may remit or refund the whole or part of any fee payable under this regulation (including a fee referred to in subclause [(2)](#DLM133346) of this regulation) on any of the following grounds:
+(3) The Agency may remit or refund the whole or part of any fee payable under this regulation (including a fee referred to in subclause [(2)](#DLM133346) of this regulation) on any of the following grounds:
 
 - (a) That the application or matter in respect of which the fee has been paid has been withdrawn or nullified:
 - (b) That the application or other matter is of a minor nature and that the work and expense of the Authority is reduced to an extent that justifies the remission or refund:
@@ -118,8 +118,10 @@ Terms defined in the Act have the meanings so defined.
 <details><summary>Amendment history</summary>
 
 - Regulation 6 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary” wherever it occurred, and by substituting the word “Authority” for the words “Ministry, or of the Transitional Licensing Authority,”.
+- Regulation 6(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 6(1): amended, on 1 October 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) of the Transport Services Licensing Amendment Regulations 2007 (SR 2007/233).
 - Regulation 6(2): amended, on 1 October 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) of the Transport Services Licensing Amendment Regulations 2007 (SR 2007/233).
+- Regulation 6(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -127,11 +129,11 @@ Terms defined in the Act have the meanings so defined.
 
 #### 7 Annual licence fee
 
-(1) Subject to the provisions of this regulation, on and after the first day of November 1989 there shall be payable to the Director in respect of each transport service licence an annual licence fee at the rate of $55 for each motor vehicle and each trailer, other than a light trailer, operated under the licence.
+(1) Subject to the provisions of this regulation, on and after the first day of November 1989 there shall be payable to the Agency in respect of each transport service licence an annual licence fee at the rate of $55 for each motor vehicle and each trailer, other than a light trailer, operated under the licence.
 
 (2) Any such fee shall be paid to the Registrar of Motor Vehicles when application is made for an annual licence for the vehicle under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).
 
-(3) The Director may remit or refund the whole or part of any fee payable under this regulation to the extent that the Director is satisfied that any vehicle has not been operated under the transport service licence for a full 12 months.
+(3) The Agency may remit or refund the whole or part of any fee payable under this regulation to the extent that the Agency is satisfied that any vehicle has not been operated under the transport service licence for a full 12 months.
 
 (4) For the purposes of this regulation,—
 
@@ -142,9 +144,11 @@ Terms defined in the Act have the meanings so defined.
 <details><summary>Amendment history</summary>
 
 - Regulation 7 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary” wherever it occurred.
+- Regulation 7(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 7(1): amended, on 1 October 2007, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) of the Transport Services Licensing Amendment Regulations 2007 (SR 2007/233).
 - Regulation 7(1): amended, on 1 October 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) of the Transport Services Licensing Amendment Regulations 2007 (SR 2007/233).
 - Subclause (1) was amended, as from 4 August 1997, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/120-transport-services-licensing-amendment-regulations-1997.md) Transport Services Licensing Amendment Regulations 1997 (SR 1997/120) by substituting the expression “$24” for the expression “$10”.
+- Regulation 7(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 7(4): added, on 1 October 2007, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) of the Transport Services Licensing Amendment Regulations 2007 (SR 2007/233).
 
 </details>
@@ -287,13 +291,15 @@ Date of notification in *Gazette*: 31 October 1989.
 
 ### 1 General
 
-This is an eprint of the Transport Services Licensing Regulations 1989. It incorporates all the amendments to the Transport Services Licensing Regulations 1989 as at 22 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Transport Services Licensing Regulations 1989. It incorporates all the amendments to the Transport Services Licensing Regulations 1989 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Transport Services Licensing Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/109-transport-services-licensing-amendment-regulations-2008.md) (SR 2008/109)
 
