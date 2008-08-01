@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 20 March 2006
 
@@ -32,6 +32,12 @@ This Act is the Lawyers and Conveyancers Act 2006.
 #### 2 Commencement
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Lawyers and Conveyancers Act 2006 brought into force, on 1 August 2008 by the [Lawyers and Conveyancers Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md#DLM1403219) (SR 2008/182).
+
+</details>
 
 <a id="DLM364944"></a>
 
@@ -207,7 +213,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) persons who are administrators of the estates of persons who, at the time of their death, were lawyers of the kind described in paragraph (b); and
 - (d) has as its shareholders, in respect of shares that do not confer voting rights, no persons other than—
   - (i) lawyers of the kind described in paragraph (b); or
-  - (ii) persons who are relatives of lawyers of the kind described in paragraph (; or
+  - (ii) persons who are relatives of lawyers of the kind described in paragraph (b); or
   - (iii) persons who are administrators of the estates of persons who, at the time of their death, were shareholders of the kind described in subparagraph (i) or subparagraph (ii)
 
 **investigator** means an investigator appointed under [section 144](#DLM366182)
@@ -6305,9 +6311,11 @@ the New Zealand Law Society must so inform the Minister and submit to the Minist
 
 (2) This section comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-2008-08-01
+OIC
 
 [s 363 to 369](#DLM364938)
+
+Awaiting another OIC for the repeal of these sections to come into force. Commencement Order (SR 2008/182) did not effect the enforcement of repeal of these sections
 
 ### Transitional provisions relating to barristers and solicitors
 
@@ -8070,13 +8078,15 @@ Part [6](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379).
 
 ### 1 General
 
-This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Lawyers and Conveyancers Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md#DLM1403219) (SR 2008/182)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
