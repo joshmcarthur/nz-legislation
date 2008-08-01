@@ -9,9 +9,15 @@ assent: "1986-04-30"
 
 # Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/6/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/6/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 30 April 1986
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport
 
@@ -35,27 +41,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **Articulated vehicle** means any motor vehicle with a semi-trailer attached so that part of the trailer is superimposed upon the motor vehicle and a substantial part of the weight of the trailer and of its load is borne by the motor vehicle
 
-**Authority** means Land Transport New Zealand established by section [66](../2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
-
-<details><summary>Amendment history</summary>
-
-- Authority: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
-- Authority: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “continued by section 184 of the Land Transport Act 1998” for the words “established by section 15 of the Land Transport Act 1993”.
-- Authority: this definition was substituted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
-
 **Design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
-
-**Director** means the Director of Land Transport appointed under section [186](../1998/110-land-transport-act-1998.md#DLM435466) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
-- Director: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110), by substituting the words “section 186 of the Land Transport Act 1998” for the words “section 24 of the Land Transport Act 1993”.
-- Director: this definition was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
 
 **Disabled person's vehicle**
 
@@ -120,24 +106,8 @@ Provided that for the purposes of this Act and of any regulations under this Act
 - (e) A vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
 - (f) A pedestrian-controlled machine designed to perform some mechanical operation and not designed for the carriage of persons or goods; or
 - (g) A pedestrian-controlled forklift; or
-- (h) a vehicle that the Director has declared is not a motor vehicle under section [168A](../1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); or
+- (h) a vehicle that the Agency has declared is not a motor vehicle under section [168A](../1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); or
 - (i) a mobility device
-
-<details><summary>Amendment history</summary>
-
-- Motor vehicle: paragraph (b) of this definition was repealed, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraph (g) of this definition was amended, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraphs (h) and (i) were inserted, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-
-</details>
-
-**Officer of the Authority** includes an employee of the Authority
-
-<details><summary>Amendment history</summary>
-
-- Officer of the Authority: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
-
-</details>
 
 **Owner**, in relation to a motor vehicle, means the person lawfully entitled to possession of the motor vehicle, except where—
 
@@ -154,17 +124,10 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 </details>
 
-**Registrar** means the Secretary, and includes, where appropriate,—
+**Registrar** means the person appointed by the Minister to be the Registrar of Motor Vehicles, and includes, where appropriate,—
 
-- (a) Any person to whom the Secretary has delegated any of the powers, duties, or functions of the Registrar under this Act:
-- (b) Any person for the time being authorised by the Secretary to perform any specified function of the Registrar under this Act:
-
-<details><summary>Amendment history</summary>
-
-- Registrar: this definition was substituted, as from 1 April 1987, by section [32(1)](124-state-owned-enterprises-act-1986.md#DLM98437) State Owned-Enterprises Act 1986 (1986 No 124).
-- Registrar: this definition was substituted, as from 30 April 1997, by section [2(1)](../1997/2-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1997.md#DLM407494) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
-
-</details>
+- (a) any person to whom the Registrar has delegated any of the powers, duties, or functions of the Registrar under this Act:
+- (b) any person for the time being authorised by the Registrar to perform any specified function of the Registrar under this Act
 
 **Registration plate** means any registration plate issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or this Act
 
@@ -232,6 +195,21 @@ in which case **owner** means the person who, but for the bailment or letting on
 </details>
 
 (2) Except in proceedings for an offence against this Act or any regulations under this Act, if any question arises whether any vehicle is designed as a motorcar, a goods-service vehicle, or any other type of motor vehicle for the purposes of this Act or of any regulations under this Act, that question shall be determined by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Motor vehicle: paragraph (b) of this definition was repealed, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraph (g) of this definition was amended, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraphs (h) and (i) were inserted, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Section 2(1) **motor vehicle** paragraph (h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **Officer of the Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **Registrar**: substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Registrar: this definition was substituted, as from 1 April 1987, by section [32(1)](124-state-owned-enterprises-act-1986.md#DLM98437) State Owned-Enterprises Act 1986 (1986 No 124).
+- Registrar: this definition was substituted, as from 30 April 1997, by section [2(1)](../1997/2-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1997.md#DLM407494) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
+
+</details>
 
 <a id="DLM91417"></a>
 
@@ -1087,15 +1065,34 @@ Any person to whom section [30](#DLM91632) of this Act applies may use on any ro
 
 <a id="DLM91653"></a>
 
-#### 36 Application of fees and charges
+#### 36 Land transport revenue to be paid into national land transport fund
 
-All prescribed fees (not being fines or other penalties) received on behalf of the Crown under this Part of this Act shall be paid into the Crown Bank Account and credited to the National Roads Account.
+All fees and charges (excluding applicable refunds and goods and services tax) identified in regulations made for the purposes of [Part 1](#DLM91418) of this Act as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) must be paid into a Crown Bank Account and treated as land transport revenue.
 
 <details><summary>Amendment history</summary>
 
+- Section 36: substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - This section was substituted, as from 1 October 1989, by section 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1989 (1989 No 78).
 - This section was amended, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the words “National Roads Account” for the words “Land Transport Fund”.
 - Section 36 was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “prescribed fees” for the words “fees and charges”.
+
+</details>
+
+<a id="DLM1481910"></a>
+
+#### 36AA Other prescribed fees received under this Act
+
+(1) This section applies to prescribed fees that are received under this Act and that are not referred to in [section 36](#DLM91653).
+
+(2) Prescribed fees to which this section applies must be paid to the relevant prescribed recipient.
+
+(3) However, if there is no prescribed recipient to whom any prescribed fees to which this section applies must be paid, those prescribed fees must be paid into a Crown Bank Account.
+
+(4) For the purposes of this section, **prescribed recipient** means the person who is specified in regulations made under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) as the person to whom any fees or charges, or both, are payable.
+
+<details><summary>Amendment history</summary>
+
+- Section 36AA: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1571,3 +1568,17 @@ Section [58(1)](#DLM92157)
 - 1983, No 35-The Transport Amendment Act (No 3) 1983: Subsections (1), (2), and (3) of section 4 sections 22, 23, and 24. (RS Vol 16, p 942.)
 - 1985, No 50-The Transport Amendment Act 1985: Sections 2 to 5. (RS Vol 16, p 946.)
 - 1985, No 76-The Transport Amendment Act (No 2) 1985: Sections 2 to 10 and 22. (RS Vol 16, p 947.)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Transport (Vehicle and Driver Registration and Licensing) Act 1986. It incorporates all the amendments to the Transport (Vehicle and Driver Registration and Licensing) Act 1986 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
