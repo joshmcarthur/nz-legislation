@@ -9,9 +9,9 @@ assent: "1991-12-09"
 
 # Proceeds of Crime Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 9 December 1991
 
@@ -2099,13 +2099,20 @@ Nothing in section [69](#DLM251686) or section [72](#DLM251690) of this Act over
 - (b) It is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
 - (c) It is not made or brought into existence for the purpose of committing or furthering the commission of some illegal or wrongful act.
 
-(3) Where the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, his or her client, or any other person), it shall not be a privileged communication if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+(3) Where the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, his or her client, or any other person), it shall not be a privileged communication if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
 (4) Where any person refuses to disclose any information or document on the ground that it is a privileged communication under this section, the Commissioner of Police or that person may apply to a Judge of the High Court for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the Judge may require the information or document to be produced to him or her.
 
-(5) For the purposes of this section the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm in which he or she is a partner or is held out to be a partner.
+(5) For the purposes of this section, the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or an incorporated law firm (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) in which he or she is, or is held out to be, a partner, director, or shareholder.
 
 [1990 No 51](../1990/51-serious-fraud-office-act-1990.md#DLM210989) s [24](../1990/51-serious-fraud-office-act-1990.md#DLM211455)
+
+<details><summary>Amendment history</summary>
+
+- Section 74(3): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 74(5): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
 
 <a id="DLM251695"></a>
 
@@ -2390,14 +2397,16 @@ Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 to 
 
 ### 1 General
 
-This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Proceeds of Crime Act 1991 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Proceeds of Crime Act 1991 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
