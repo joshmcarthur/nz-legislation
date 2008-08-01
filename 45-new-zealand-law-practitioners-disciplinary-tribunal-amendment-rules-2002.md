@@ -2,6 +2,7 @@
 title: "New Zealand Law Practitioners Disciplinary Tribunal Amendment Rules 2002"
 work: "secondary-legislation/pco-drafted/2002/45"
 number: "SR 2002/45"
+made: "2002-02-12"
 gazetted: "2002-02-28"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2002-02-28"
 
 # New Zealand Law Practitioners Disciplinary Tribunal Amendment Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/45-new-zealand-law-practitioners-disciplinary-tribunal-amendment-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/45-new-zealand-law-practitioners-disciplinary-tribunal-amendment-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/45-new-zealand-law-practitioners-disciplinary-tribunal-amendment-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/45/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/45-new-zealand-law-practitioners-disciplinary-tribunal-amendment-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/45-new-zealand-law-practitioners-disciplinary-tribunal-amendment-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/45-new-zealand-law-practitioners-disciplinary-tribunal-amendment-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/45/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-PURSUANT to section [130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), the New Zealand Law Practitioners Disciplinary Tribunal makes the following rules.
+**Version as at:** 1 August 2008
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Law Practitioners Disciplinary Tribunal Amendment Rules 2002: revoked, on 1 August 2008, pursuant to [section 349](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+</details>
+
+PURSUANT to [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), the New Zealand Law Practitioners Disciplinary Tribunal makes the following rules.
 
 <a id="DLM113165"></a>
 
@@ -31,9 +42,9 @@ These rules come into force on 1 May 2002.
 
 #### 3 Notice of hearing
 
-(1) Rule [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by omitting the words “shall fix a day, time and place” from subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md), and substituting the words “must fix the place, time, and day or days”.
+(1) [Rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by omitting the words “shall fix a day, time and place” from subclause (1), and substituting the words “must fix the place, time, and day or days”.
 
-(2) Rule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by adding the following subclauses:
+(2) [Rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by adding the following subclauses:
 
 > (3) If the notice under subclause (2) does not specify the time, place, and day or days for the hearing of any charge, the Secretary must, not less than 21 clear days before the hearing, serve or cause to be served on the person charged a separate notice stating the time, place, and day or days for the hearing.
 >
@@ -43,7 +54,7 @@ These rules come into force on 1 May 2002.
 
 #### 4 New rule 5A inserted
 
-The principal rules are amended by inserting, after Rule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md), the following rule:
+The principal rules are amended by inserting, after [Rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md), the following rule:
 
 > #### 5A Written response
 >
@@ -59,13 +70,13 @@ The principal rules are amended by inserting, after Rule [5](https://github.com/
 
 #### 5 Further affidavits and documents relied on
 
-Rule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by omitting the expression “10” wherever it occurs and substituting in each case the expression “15”.
+[Rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by omitting the expression “10” wherever it occurs and substituting in each case the expression “15”.
 
 <a id="DLM113172"></a>
 
 #### 6 Deputy Chairman
 
-Rule [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by revoking subclause [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md), and substituting the following subclauses:
+[Rule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by revoking subclause (3), and substituting the following subclauses:
 
 > (3) The Chairman may, by oral, written, or other notice to the Secretary, nominate another member of the Tribunal to act as the Chairman in relation to 1 or more specific proceedings.
 >
@@ -79,13 +90,13 @@ Rule [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-le
 
 #### 7 Number of copies to be lodged
 
-Rule [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by omitting the expression “17” and substituting the expression “10”.
+[Rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by omitting the expression “17” and substituting the expression “10”.
 
 <a id="DLM113174"></a>
 
 #### 8 Leave to withdraw proceedings
 
-Rule [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by revoking subclauses [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md), and substituting the following subclause:
+[Rule 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by revoking subclauses (2) and (3), and substituting the following subclause:
 
 > (2) On any application for leave to withdraw, the Tribunal may—
 >
@@ -96,7 +107,7 @@ Rule [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-le
 
 #### 9 Adjournments
 
-Rule [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by revoking subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md), and substituting the following subclause:
+[Rule 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by revoking subclause (2), and substituting the following subclause:
 
 > (2) At any time before a hearing, the Chairman may adjourn the hearing if it appears that in the special circumstances of the case it is necessary or expedient to do so.
 
@@ -104,13 +115,13 @@ Rule [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-le
 
 #### 10 Enlargement or abridgement of time
 
-Rule [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by inserting, after the words “The Tribunal”, the words “or the Chairman”.
+[Rule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by inserting, after the words “The Tribunal”, the words “or the Chairman”.
 
 <a id="DLM113177"></a>
 
 #### 11 Giving of directions
 
-Rule [34A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by adding the following paragraphs:
+[Rule 34A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules is amended by adding the following paragraphs:
 
 > - (f) direct any party or all parties to lodge with the Tribunal and serve written submissions within the time or times that the Chairman thinks fit:
 > - (g) give any other directions that the Chairman thinks fit for the purposes referred to in rule 34A(1).
@@ -119,13 +130,13 @@ Rule [34A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondar
 
 #### 12 New forms 1 and 2 substituted
 
-The [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) to the principal rules is amended by revoking forms [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md), and substituting the forms 1 and 2 set out in the [Schedule](#DLM113179).
+The Schedule to the principal rules is amended by revoking [forms 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md), and substituting the forms 1 and 2 set out in the [Schedule](#DLM113179).
 
 <a id="DLM113179"></a>
 
 ## Schedule New forms 1 and 2 substituted
 
-Rule [12](#DLM113178)
+[Rule 12](#DLM113178)
 
 > ### 1 Notice of hearing (to District council or complaints committee)
 >
@@ -203,28 +214,42 @@ These rules were made by the New Zealand Law Practitioners Disciplinary Tribunal
 
 *This note is not part of the rules, but is intended to indicate their general effect.*
 
-These rules were made by the New Zealand Law Practitioners Disciplinary Tribunal pursuant to section [130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), and amend the [New Zealand Law Practitioners Disciplinary Tribunal Rules 1984](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md).
+These rules were made by the New Zealand Law Practitioners Disciplinary Tribunal pursuant to [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982, and amend the [New Zealand Law Practitioners Disciplinary Tribunal Rules 1984](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md).
 
-*Rule [3](#DLM113168)* amends Rule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules to allow more than 1 day to be fixed for a hearing and to allow formal service of charges before a hearing date is fixed.
+*[Rule 3](#DLM113168)* amends [Rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules to allow more than 1 day to be fixed for a hearing and to allow formal service of charges before a hearing date is fixed.
 
-*Rule [4](#DLM113169)* inserts into the principal rules a *new Rule [5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md)* which requires a person who has been charged to file and serve a response to each charge.
+*[Rule 4](#DLM113169)* inserts into the principal rules a *new Rule 5A* which requires a person who has been charged to file and serve a response to each charge.
 
-*Rule [5](#DLM113171)* amends Rule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules so that affidavits and other documents are required to be filed at least 15 days before a hearing.
+*[Rule 5](#DLM113171)* amends [Rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules so that affidavits and other documents are required to be filed at least 15 days before a hearing.
 
-*Rule [6](#DLM113172)* amends Rule [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules so that the Chairman may nominate another member of the Tribunal to act as Chairman for specific proceedings.
+*[Rule 6](#DLM113172)* amends [Rule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules so that the Chairman may nominate another member of the Tribunal to act as Chairman for specific proceedings.
 
-*Rule [7](#DLM113173)* amends Rule [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules by reducing to 10 the number of copies of documents to be lodged with the Tribunal.
+*[Rule 7](#DLM113173)* amends [Rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules by reducing to 10 the number of copies of documents to be lodged with the Tribunal.
 
-*Rule [8](#DLM113174)* amends Rule [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules to allow applications for leave to withdraw proceedings to be made at any time.
+*[Rule 8](#DLM113174)* amends [Rule 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules to allow applications for leave to withdraw proceedings to be made at any time.
 
-*Rule [9](#DLM113175)* amends Rule [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules so that the Chairman can determine both contested and uncontested adjournment applications.
+*[Rule 9](#DLM113175)* amends [Rule 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules so that the Chairman can determine both contested and uncontested adjournment applications.
 
-*Rule [10](#DLM113176)* amends Rule [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules so that the Chairman can determine applications for enlargement or abridgement of time.
+*[Rule 10](#DLM113176)* amends [Rule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules so that the Chairman can determine applications for enlargement or abridgement of time.
 
-*Rule [11](#DLM113177)* amends Rule [34A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules to increase the scope of directions that may be given by the Chairman at a conference.
+*[Rule 11](#DLM113177)* amends [Rule 34A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) of the principal rules to increase the scope of directions that may be given by the Chairman at a conference.
 
-*Rule [12](#DLM113178)* amends the principal rules by omitting forms [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) from the Schedule and substituting *new forms 1 and 2*.
+*[Rule 12](#DLM113178)* amends the principal rules by omitting [forms 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) from the Schedule and substituting *new forms 1 and 2*.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 February 2002.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the New Zealand Law Practitioners Disciplinary Tribunal Amendment Rules 2002 that incorporates all the amendments to that rules as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
