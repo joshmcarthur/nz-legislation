@@ -9,9 +9,15 @@ assent: "1979-11-02"
 
 # Litter Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
 
 **Assent:** 2 November 1979
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs
 
@@ -64,16 +70,9 @@ This Act may be cited as the Litter Act 1979.
 
 **Public authority** means—
 
-- (a) A territorial authority, Transit New Zealand, the Auckland Regional Authority, the Wellington Regional Water Board, the Auckland Harbour Bridge Authority, a harbour board, an airport authority within the meaning of section [2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823), and an administering body within the meaning of section [2](../1977/66-reserves-act-1977.md#DLM444310) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
+- (a) A territorial authority, the New Zealand Transport Agency, the Auckland Regional Authority, the Wellington Regional Water Board, the Auckland Harbour Bridge Authority, a harbour board, an airport authority within the meaning of section [2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823), and an administering body within the meaning of section [2](../1977/66-reserves-act-1977.md#DLM444310) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (b) In relation to any cemetery, any persons for the time being holding office as trustees of that cemetery under the [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078):
 - (c) All other bodies or classes of bodies which by any Act, or by the Governor-General in Council, are from time to time declared to be public authorities for the purposes of this Act:
-
-<details><summary>Amendment history</summary>
-
-- Public authority: paragraph (a) of this definition was amended, as from 1 April 1981, by section [80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66) by omitting the words “a Board constituted under section 15 of the National Parks Act 1952”.
-- Public Authority: the words “Transit New Zealand” in paragraph (a) were substituted, as from 1 October 1989, for the words “National Roads Board” pursuant to section [116(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75). This amendment was repealed, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42).
-
-</details>
 
 **Public place** includes—
 
@@ -119,6 +118,14 @@ but does not include any site for the disposal of litter, or any receptacle inst
 (2) Any appointment made by the Governor-General in Council pursuant to paragraph (c) of the definition of the term **public authority** in subsection [(1)](#DLM33087) of this section may, in like manner, be varied or revoked at any time.
 
 1968 No 134 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **public authority** paragraph (a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Public authority: paragraph (a) of this definition was amended, as from 1 April 1981, by section [80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66) by omitting the words “a Board constituted under section 15 of the National Parks Act 1952”.
+- Public Authority: the words “Transit New Zealand” in paragraph (a) were substituted, as from 1 October 1989, for the words “National Roads Board” pursuant to section [116(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75). This amendment was repealed, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42).
+
+</details>
 
 <a id="DLM33423"></a>
 
@@ -614,3 +621,17 @@ Section [14(4)](#DLM33463)
 - This Schedule was repealed, as from 1 November 1987, by section [17](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122239) Summary Proceedings Amendment Act 1987 (1987 No 165).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Litter Act 1979. It incorporates all the amendments to the Litter Act 1979 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
