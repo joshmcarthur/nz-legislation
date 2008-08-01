@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 July 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 4 August 1908
 
@@ -4806,13 +4806,14 @@ Numbers shall be expressed in figures and not in words.
 No solicitor may file a document on behalf of a party unless the solicitor is
 
 - (a) authorised by, or on behalf of, the party to file the document; and
-- (b) the holder of a current practising certificate as a solicitor or as a barrister and solicitor issued under section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+- (b) the holder of a current practising certificate as a barrister and solicitor issued under [section 39](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006.
 
 <details><summary>Amendment history</summary>
 
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Rules 40 and 41 were substituted, as from 1 October 1991, by rule 3(1) High Court Amendment Rules 1991 (SR 1991/132).
 - Rule 41 was substituted, as from 1 February 2003, by rule [4](../../../secondary-legislation/pco-drafted/2002/410-high-court-amendment-rules-no-2-2002.md#DLM176388) High Court Amendment Rules (No 2) 2002 (SR 2002/410).
+- Schedule 2 rule 41(b): amended, on 1 August 2008, by [rule 4](../../../secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md#DLM1405507) of the High Court (Lawyers and Conveyancers Act 2006) Amendment Rules 2008 (SR 2008/196).
 
 </details>
 
@@ -5840,13 +5841,14 @@ has the right, without payment of a fee, to search, inspect, and take a copy of 
 
 #### 67 Search of rolls of barristers and solicitors
 
-The rolls of barristers and solicitors kept pursuant to section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) may be searched, inspected, and copied by any person during office hours without payment of any fee.
+The rolls of barristers and solicitors kept pursuant to [section 56](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365776) of the Lawyers and Conveyancers Act 2006 may be searched, inspected, and copied by any person during office hours without payment of any fee.
 
 1908 No 89 Schedule 2 r 582B; SR 1973/39 r 2
 
 <details><summary>Amendment history</summary>
 
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Schedule 2 rule 67: amended, on 1 August 2008, by [rule 5](../../../secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md#DLM1405508) of the High Court (Lawyers and Conveyancers Act 2006) Amendment Rules 2008 (SR 2008/196).
 
 </details>
 
@@ -15513,8 +15515,9 @@ SR 1956/216 r 10
   - (x) Section [10A](81-industrial-and-provident-societies-act-1908.md#DLM144495) of the [Industrial and Provident Societies Act 1908](81-industrial-and-provident-societies-act-1908.md#DLM144405):
   - (xi) Section [56](#DLM146660) of the [Judicature Act 1908](#DLM144692):
   - (xii) Sections [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [216](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [217](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
-  - (xiii) Sections [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), and [149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md):
+  - (xiii) [section 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (as continued by [section 361(5)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367864) of the Lawyers and Conveyancers Act 2006):
   - (xiv) Section [9A(3)](../1936/31-law-reform-act-1936.md#DLM219581) of the [Law Reform Act 1936](../1936/31-law-reform-act-1936.md#DLM219549):
+  - (xv) [sections 30](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739), [37](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365748), and [52](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365771) of the Lawyers and Conveyancers Act 2006:
   - (xv) *\[Repealed\]*
   - (xvi) Section [12(1) (a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md):
   - (xvia) sections [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599):
@@ -15557,7 +15560,9 @@ SR 1956/216 r 10
 - Subclause (1)(a)(vi) was substituted, as from 1 July 1994, by rule [13](../../../secondary-legislation/pco-drafted/1994/135-high-court-amendment-rules-1994.md#DLM192161) High Court Amendment Rules 1994 (SR 1994/135).
 - Subclause (1)(a)(via) was inserted, as from 1 July 1994, by rule [13](../../../secondary-legislation/pco-drafted/1994/135-high-court-amendment-rules-1994.md#DLM192161) High Court Amendment Rules 1994 (SR 1994/135).
 - Schedule 2 Rule 458D(1)(a)(viiaa): inserted, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Schedule 2 Rule 458D(1)(a)(xiii): substituted, on 1 August 2008, by [rule 6(1)](../../../secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md#DLM1405509) of the High Court (Lawyers and Conveyancers Act 2006) Amendment Rules 2008 (SR 2008/196).
 - Subclause (1)(a)(xiva) was inserted, as from 1 January 1993, by rule 11 High Court Amendment Rules (No 2) 1992 (SR 1992/318).
+- Schedule 2 Rule 458D(1)(a) first subparagraph (xv): inserted, on 1 August 2008, by [rule 6(2)](../../../secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md#DLM1405509) of the High Court (Lawyers and Conveyancers Act 2006) Amendment Rules 2008 (SR 2008/196).
 - Schedule 2 rule 458D(1)(a)(xviii): substituted, on 1 January 2008, by [rule 5](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061649) of the High Court (Property Law Act 2007) Amendment Rules 2007 (SR 2007/386).
 - Subclause (1)(ba) was inserted, as from 1 January 1989, by rule 16(2) High Court Amendment Rules (No 2) 1988 (SR 1988/269).
 - Subclause (1)(bb) was inserted, as from 1 June 1990, by rule 10 High Court Amendment Rules 1990 (SR 1990/66).
@@ -30499,13 +30504,15 @@ Date of notification in *Gazette*: 18 October 2007.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 24 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[High Court (Lawyers and Conveyancers Act 2006) Amendment Rules 2008](../../../secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md#DLM1405500) (SR 2008/196)
 
 [High Court (Property Law Act 2007) Amendment Rules 2007](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061639) (SR 2007/386)
 
