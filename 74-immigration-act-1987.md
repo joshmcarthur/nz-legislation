@@ -9,9 +9,9 @@ assent: "1987-04-21"
 
 # Immigration Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/74-immigration-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/74-immigration-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/74/en/2008-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/74-immigration-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/74-immigration-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/74/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 May 2008
+**Version as at:** 1 August 2008
 
 **Assent:** 21 April 1987
 
@@ -8087,7 +8087,7 @@ Section [64](#DLM111520)
 |  |  |
 | The department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |  |
 |  |  |
-| Land Transport New Zealand |  |
+| New Zealand Transport Agency |  |
 | Power supply authorities | Customer names and addresses |
 | Local authorities | Customer names and addresses |
 | Energy companies under the [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121) | Customer names and addresses |
@@ -8098,8 +8098,10 @@ Section [64](#DLM111520)
 - Department of Work and Income: this item was omitted, as from 1 October 2001, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
 - The department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964: this item was inserted, as from 1 October 2001, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
 - Department of Social Welfare: this item was omitted, as from 1 October 2001, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 1 Land Transport New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Land Transport New Zealand: this item was inserted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
 - Land Transport Safety Authority: this item was omitted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- Schedule 1 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -8747,8 +8749,8 @@ Section [151(1)](#DLM114322)
 - Labour Department Act 1954: omitted, as from 16 October 1989, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/82-labour-department-act-repeal-act-1989.md) Labour Department Act Repeal Act 1989 (1989 No 82).
 - Passports Act 1980: omitted, as from 13 October 1992, by section [41(c)](../1992/92-passports-act-1992.md#DLM278343) Passports Act 1992 (1992 No 92).
 - Criminal Justice Act 1985: omitted, as from 1 September 1993, by section [43(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md) Criminal Justice Amendment Act 1993 (1993 No 43).
-- Electoral Act 1956: omitted, as from 1 July 1994, by section [284](../1993/87-electoral-act-1993.md#DLM310833) Electoral Act 1993 (1993 No 87).
-- The Electoral Amendment Act 1980 (1980 No 29) was repealed, as from 1 July 1994, by section [284](../1993/87-electoral-act-1993.md#DLM310833) Electoral Act 1993 (1993 No 87).
+- Schedule 4 item Electoral Act 1956: repealed, on 1 July 1994, by [section 284](../1993/87-electoral-act-1993.md#DLM310833) of the Electoral Act 1993 (1993 No 87).
+- Schedule 4 item Electoral Amendment Act 1980 (1980 No 29): repealed, on 1 July 1994, by [section 284](../1993/87-electoral-act-1993.md#DLM310833) of the Electoral Act 1993 (1993 No 87).
 
 </details>
 
@@ -9379,12 +9381,14 @@ A copy of the present Protocol, of which the Chinese, English, French, Russian a
 
 ### 1 General
 
-This is an eprint of the Immigration Act 1987. It incorporates all the amendments to the Immigration Act 1987 as at 4 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Immigration Act 1987. It incorporates all the amendments to the Immigration Act 1987 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): [section 95](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407614)
