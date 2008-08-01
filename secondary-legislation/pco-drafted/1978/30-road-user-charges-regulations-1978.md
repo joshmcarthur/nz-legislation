@@ -2,6 +2,7 @@
 title: "Road User Charges Regulations 1978"
 work: "secondary-legislation/pco-drafted/1978/30"
 number: "SR 1978/30"
+made: "1978-02-20"
 gazetted: "1978-02-23"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1978-02-23"
 
 # Road User Charges Regulations 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/30/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/30/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Transport.
 
@@ -31,22 +38,9 @@ In these regulations, unless the context otherwise requires,—
 
 **The Act** means the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
 
-**Automotive surveyor** means a person authorised by the Director to perform any functions and exercise any powers of an automotive surveyor under these regulations
+**Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
-<details><summary>Amendment history</summary>
-
-- Automotive surveyor: this definition was substituted, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
-
-</details>
-
-**Director** means the Director of Land Transport appointed under section 24 of the Land Transport Act 1993
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was inserted, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
-- Director: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
+**Automotive surveyor** means a person authorised by the Agency to perform any functions and exercise any powers of an automotive surveyor under these regulations
 
 **Hubodometer** means a hubodometer manufactured under the brand name “Accu-Trak type AT”, “Argo”, “Chicago Rawhide”, “Engler”, “Jost”, “Macro”, “Mechanex”, “Stemco”, “Trailmark”, or “Veeder-Root” that records in kilometres and has on its face—
 
@@ -80,19 +74,31 @@ In these regulations, unless the context otherwise requires,—
 
 Other expressions defined in the Act have the meanings so defined.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Automotive surveyor: this definition was substituted, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
+- Regulation 2 **Automotive surveyor**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Director: this definition was inserted, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
+- Director: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+
+</details>
+
 <a id="DLM61071"></a>
 
 #### 3 Vehicles exempted from Act
 
 The following motor vehicles are hereby exempted from Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Act:
 
-- (a) All motor vehicles that are exempted vehicles (as defined in regulation 2(1) of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998):
+- (a) all motor vehicles that are exempted vehicles (as defined in [regulation 3(1)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276777) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004):
 - (b) Two-wheeled motor vehicles whose gross laden weight is 1 tonne or less:
 - (c) Trailers designed and used exclusively as part of the armament of any of Her Majesty's Forces (other than trailers designed solely for the carriage of goods).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 was substituted by regulation 3 Road User Charges Regulations 1978, Amendment No 1 (SR 1978/177).
+- Regulation 3(a): substituted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Paragraph (a) was substituted, as from 1 April 1993, by regulation 3 Road User Charges Regulations 1978, Amendment No 8 (SR 1993/71).
 - Paragraph (a) was amended, as from 1 May 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/72-road-user-charges-amendment-regulations-2003.md) Road User Charges Amendment Regulations 2003 (SR 2003/72) by substituting the words “regulation 2(1) of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998” for the words “section 99 of the Transit New Zealand Act 1989”.
 
@@ -336,3 +342,17 @@ Regulation [8](#DLM61091) prescribes the administration fee payable on applicati
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 23 February 1978.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Road User Charges Regulations 1978. It incorporates all the amendments to the Road User Charges Regulations 1978 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
