@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Transport Services Licensing Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/74-transport-services-licensing-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/74-transport-services-licensing-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/74/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/74-transport-services-licensing-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/74-transport-services-licensing-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/74/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 August 2008
 
 **Assent:** 28 September 1989
 
@@ -48,6 +48,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
+**Agency** means the New Zealand Transport Agency established under [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
+
 **Approved safety system**
 
 <details><summary>Amendment history</summary>
@@ -57,17 +59,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
-**Approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Director under section [21](#DLM172105) of this Act
-
-**Authority** means Land Transport New Zealand established by section [66](../2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
-
-<details><summary>Amendment history</summary>
-
-- Authority: this definition was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-- Authority: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “continued by section 184 of the Land Transport Act 1998” for the words “established by section 15 of the Land Transport Act 1993”.
-- Authority: this definition was substituted, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
+**Approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Agency under section [21](#DLM172105) of this Act
 
 **Business location**, in relation to any matter required by this Act to be displayed on any vehicle, means—
 
@@ -78,26 +70,12 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Designated stand** means an area designated by a territorial authority as an area in which small passenger service vehicles, being vehicles that are identified by signs as taxis and that are indicating their availability for hire, may wait for hires
 
-**Director** means the Director of Land Transport appointed under section [186](../1998/110-land-transport-act-1998.md#DLM435466) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
-
-<details><summary>Amendment history</summary>
-
-- Director: this definition was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-- Director: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “section 186 of the Land Transport Act 1998” for the words “section 24 of the Land Transport Act 1993”.
-- Director: this definition was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-
-</details>
-
 **Driver identification card** means the driver identification card required by section [19](#DLM171690) of this Act to be held by the driver of a small passenger service vehicle or a vehicle recovery service vehicle
 
-**Enforcement officer** means the Director or any constable or traffic officer; and includes any officer of the Authority acting pursuant to a delegation from the Director. Any person claiming or appearing to be acting pursuant to any such delegation shall, in the absence of evidence to the contrary, be presumed to be so acting
+**enforcement officer**—
 
-<details><summary>Amendment history</summary>
-
-- Enforcement officer: this definition was amended, as from 1 July 1992, by section 2(1) Transport Services Licensing Amendment Act (No 2) 1992 (1992 No 69) by substituting the word “constable” for the words “member of the Police”.
-- Enforcement officer: this definition was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Ministry”.
-
-</details>
+- (a) means any constable or traffic officer; and
+- (b) includes any officer of the Agency acting pursuant to a delegation from the Agency, and any person claiming or appearing to be acting pursuant to any such delegation is, in the absence of evidence to the contrary, presumed to be so acting
 
 **Goods service**—
 
@@ -294,14 +272,6 @@ but does not include any service specified as an exempt service in Part [1](#DLM
 
 </details>
 
-**Transit** means the body corporate called Transit that is continued by section [75](../2003/118-land-transport-management-act-2003.md#DLM228007) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
-
-<details><summary>Amendment history</summary>
-
-- Transit: this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118).
-
-</details>
-
 **Transit New Zealand**
 
 <details><summary>Amendment history</summary>
@@ -363,7 +333,7 @@ but does not include any service specified as an exempt service in Part [1](#DLM
   - (i) The towing or carrying is not carried out directly or indirectly for reward; and
   - (ii) The towing or carrying vehicle is not designed or adapted for the purpose of towing or carrying motor vehicles; or
 - (c) The towing or carrying of a vehicle by a person who owns the vehicle; or
-- (d) Any service where the Director has in writing notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
+- (d) Any service where the Agency has in writing notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
 - (e) Any service specified as an exempt service in Part [1](#DLM171600) of Schedule 1 to this Act or in regulations referred to in that Part:
 
 **Vehicle recovery service licence** means a licence granted or deemed to be granted under section [8](#DLM171648) or section [9](#DLM171654) of this Act that authorises its holder to carry on a vehicle recovery service
@@ -377,6 +347,15 @@ but does not include any service specified as an exempt service in Part [1](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 2 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the words “Secretary” and “Secretary for Transport”, wherever either term occurred.
+- Section 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **approved taxi organisation**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **enforcement officer**: substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Enforcement officer: this definition was amended, as from 1 July 1992, by section 2(1) Transport Services Licensing Amendment Act (No 2) 1992 (1992 No 69) by substituting the word “constable” for the words “member of the Police”.
+- Enforcement officer: this definition was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Ministry”.
+- Section 2(1) **Transit**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **vehicle recovery service** paragraph (d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “the Land Transport Act 1998” for the words “the Transport Act 1962”.
 
 </details>
@@ -392,13 +371,14 @@ but does not include any service specified as an exempt service in Part [1](#DLM
 - (a) The Armed Forces; or
 - (b) The Fire Services Commission; or
 - (c) The Police; or
-- (d) Any emergency service organisation approved by the Director for the purposes of this section,—
+- (d) Any emergency service organisation approved by the Agency for the purposes of this section,—
 
 shall be capable of being suspended or revoked for any reason.
 
 <details><summary>Amendment history</summary>
 
 - Section 3 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
+- Section 3(2)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1433,7 +1413,7 @@ and includes a contracted service
 
 #### 48 Passenger services operated on or after 1 July 1991 to be notified to regional council
 
-(1) Except as provided in subsection [(4)](#DLM172661) of this section, every person who proposes to operate a passenger service on or after the 1st day of July 1991 shall, not later than 21 days before the service is to be commenced, and earlier if possible, notify details of the service, including routes or areas of operation, timetables or operating hours, fares, and such other matters as may be required by the Director or the regional council, to every regional council in whose region the service is to operate.
+(1) Except as provided in subsection [(4)](#DLM172661) of this section, every person who proposes to operate a passenger service on or after the 1st day of July 1991 shall, not later than 21 days before the service is to be commenced, and earlier if possible, notify details of the service, including routes or areas of operation, timetables or operating hours, fares, and such other matters as may be required by the Agency or the regional council, to every regional council in whose region the service is to operate.
 
 (2) Except in the case of notices to which section [56(3A)](#DLM172686) of this Act applies, no notice under this section shall be given before the 1st day of December 1990.
 
@@ -1455,6 +1435,7 @@ and includes a contracted service
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1) was amended, as from 31 August 1990, by section 5(1) Transport Services Licensing Amendment Act 1990 (1990 No 123) by substituting the word “person” for the words “holder of a passenger service licence”.
 - Subsections (2) and (3) were substituted, as from 31 August 1990, by section 5(2) Transport Services Licensing Amendment Act 1990 (1990 No 123).
 - Subsection (5) was inserted, as from 31 August 1990, by section 5(3) Transport Services Licensing Amendment Act 1990 (1990 No 123).
@@ -1697,7 +1678,7 @@ Every regional council that registers details of any service under this Part of 
 
 #### 62 Information for offences
 
-(1) Every information for an offence against Part [1](#DLM171600) of this Act shall be laid by the Director or an enforcement officer.
+(1) Every information for an offence against Part [1](#DLM171600) of this Act shall be laid by the Agency or an enforcement officer.
 
 (2) In the absence of proof to the contrary it shall be presumed that every information for an offence against Part [1](#DLM171600) of this Act has been laid by a person authorised to do so under subsection [(1)](#DLM172697) of this section.
 
@@ -1706,6 +1687,7 @@ Every regional council that registers details of any service under this Part of 
 <details><summary>Amendment history</summary>
 
 - Section 62 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the words “Secretary” and “Secretary for Transport”, wherever either term occurred.
+- Section 62(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1716,10 +1698,10 @@ Every regional council that registers details of any service under this Part of 
 In any proceedings for an offence against this Act—
 
 - (a) If it is proved that passengers or goods were carried in or on any motor vehicle, the passengers or goods shall be deemed to have been carried in such a manner as to bring the motor vehicle under the requirements of this Act unless the defendant satisfies the Court to the contrary:
-- (b) Any licence or other document issued under this Act or any regulations in force under this Act may be proved by the production of a copy of the licence or document certified to be correct and signed by the Director or by an officer of the Authority authorised in that behalf by the Director:
-- (c) Evidence of the contents of the register maintained under section [29](#DLM172134) of this Act may be given by a certificate signed by the Director or any officer of the Authority authorised in that behalf by the Director; and every such certificate shall be sufficient evidence of the matters stated in it, until the contrary is proved:
-- (d) The production of a certificate signed by the Director or by an officer of the Authority authorised in that behalf by the Director to the effect that on a specified date a person was or was not the holder of any transport service licence or any specified type of transport service licence shall be sufficient evidence of the matter certified, until the contrary is proved:
-- (e) Until the contrary is proved, it shall be presumed that every certificate purporting to have been certified or given under this section has been certified or given by the Director or by an officer of the Authority authorised by the Director to certify documents or give certificates under this section.
+- (b) Any licence or other document issued under this Act or any regulations in force under this Act may be proved by the production of a copy of the licence or document certified to be correct and signed by an officer of the Agency authorised in that behalf by the Agency:
+- (c) Evidence of the contents of the register maintained under section [29](#DLM172134) of this Act may be given by a certificate signed by an officer of the Agency authorised in that behalf by the Agency; and every such certificate shall be sufficient evidence of the matters stated in it, until the contrary is proved:
+- (d) The production of a certificate signed by an officer of the Agency authorised in that behalf by the Agency to the effect that on a specified date a person was or was not the holder of any transport service licence or any specified type of transport service licence shall be sufficient evidence of the matter certified, until the contrary is proved:
+- (e) Until the contrary is proved, it shall be presumed that every certificate purporting to have been certified or given under this section has been certified or given by an officer of the Agency authorised by the Agency to certify documents or give certificates under this section.
 
 [1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -1728,6 +1710,10 @@ In any proceedings for an offence against this Act—
 - Paragraph (a) was amended, as from 20 August 1993, by section 24 Transport Services Licensing Amendment Act (No 3) 1992 (1992 No 109) by inserting in two places the words “or rail service vehicle”.
 - Paragraph (a) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by omitting the words “or rail service vehicle” in both places where they appear. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 - Section 63 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Ministry” wherever it occurred, and by substituting the word “Director” for the words “Secretary” and “Secretary for Transport”, wherever either term occurred.
+- Section 63(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 63(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 63(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 63(e): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1757,12 +1743,13 @@ The provisions of this Act are in addition to and shall not derogate from the pr
 
 #### 65 Application of fees, etc
 
-All fees and other money (not being fines, infringement fees, or other penalties) received or recovered for the purposes of this Act shall be paid or credited to the Authority.
+All fees and other money (not being fines, infringement fees, or other penalties) received or recovered for the purposes of this Act shall be paid or credited to the Agency.
 
 [1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [177](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 65: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 65 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the words “shall be paid or credited to the Authority” for the words “and payable to the Crown shall by paid or credited to the Ministry's Departmental Bank Account”.
 - Section 65 was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110), by substituting the words “for the purposes of this Act” for the words “under this Act”.
 
@@ -1890,13 +1877,14 @@ The Governor-General may from time to time, by Order in Council, amend Schedule 
 
 (5) Any proceedings under section [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or section [141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that have not been completed before the 1st day of November 1989 shall stand referred to and may be continued before the Transitional Licensing Authority as if that Authority were the Licensing Authority before which the proceedings were commenced.
 
-(6) Nothing in subsection [(4)](#DLM172822) or subsection [(5)](#DLM172822) of this section shall derogate from or affect the power of the Director under this Act to revoke, suspend, or otherwise deal with in accordance with the provisions of this Act any licence that is the subject of proceedings referred to in those subsections.
+(6) Nothing in subsection [(4)](#DLM172822) or subsection [(5)](#DLM172822) of this section shall derogate from or affect the power of the Agency under this Act to revoke, suspend, or otherwise deal with in accordance with the provisions of this Act any licence that is the subject of proceedings referred to in those subsections.
 
 (7) This section shall come into force on the 1st day of November 1989.
 
 <details><summary>Amendment history</summary>
 
 - Section 70 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the words “Secretary” and “Secretary for Transport”, wherever either term occurred.
+- Section 70(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -2040,12 +2028,14 @@ see section 2
 
 ### 1 General
 
-This is an eprint of the Transport Services Licensing Act 1989. It incorporates all the amendments to the Transport Services Licensing Act 1989 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Transport Services Licensing Act 1989. It incorporates all the amendments to the Transport Services Licensing Act 1989 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(3)](#DLM353501)
