@@ -10,17 +10,19 @@ gazetted: "2002-09-30"
 
 # Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/315/en/2008-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/315/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2008
+**Version as at:** 1 August 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered in the Securities Commission.
+This notice is administered by the Securities Commission.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
+
+**Notice**
 
 <a id="DLM162337"></a>
 
@@ -61,9 +63,9 @@ This notice expires on the close of 30 September 2012.
 **computer register** means—
 
 - (a) a computer register within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; or
-- (b) a certificate of title issued under the Land Transfer Act 1952 or the Unit Titles Act 1972
+- (b) a certificate of title issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
-**generally accepted accounting practice** has the meaning given to that term by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+**generally accepted accounting practice** has the meaning given to that term by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
 **key event** means,—
 
@@ -78,8 +80,9 @@ This notice expires on the close of 30 September 2012.
 
 **offeror** means a person who offers specified participatory securities to the public for subscription by or through a person who is—
 
-- (a) the holder of a licence issued in accordance with Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md); or
-- (b) a trustee corporation
+- (a) the holder of a licence issued in accordance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976; or
+- (b) a trustee corporation; or
+- (c) a lawyer, an incorporated law firm, a conveyancing practitioner, or an incorporated conveyancing firm (within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006)
 
 **proportionate ownership scheme** means—
 
@@ -90,7 +93,7 @@ This notice expires on the close of 30 September 2012.
 **real property** means,—
 
 - (a) in relation to a unit title pooled scheme or an undivided unit title scheme, the units on the unit plan that form part of the scheme; or
-- (b) in relation to an undivided property scheme, the estate or interest in land capable of registration under the Land Transfer Act 1952 that is to be purchased for the purposes of the scheme
+- (b) in relation to an undivided property scheme, the estate or interest in land capable of registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that is to be purchased for the purposes of the scheme
 
 **registered valuer** means a person who is a registered valuer within the meaning of the [Valuers Act 1948](../../../act/public/1948/63-valuers-act-1948.md#DLM249941)
 
@@ -101,7 +104,7 @@ This notice expires on the close of 30 September 2012.
 - (a) in relation to a subscriber for specified participatory securities in a unit title pooled scheme or an undivided unit title scheme, the period of 36 months from the date that the subscription is received by, or on behalf of, the offeror; or
 - (b) in relation to a subscriber for specified participatory securities in an undivided property scheme, the period of 36 months from the date referred to in [clause 1](#DLM162362) of Schedule 1 specified in the written statement that is provided to the subscriber under [clause 5(2)(e)](#DLM162360)
 
-**specified participatory security** means a participatory security issued by an offeror in respect of a proportionate ownership scheme.
+**specified participatory security** means a participatory security issued by an offeror in respect of a proportionate ownership scheme
 
 **specified units** has the meaning set out in [clause 4(a)](#DLM162809) of Schedule 2
 
@@ -126,7 +129,7 @@ This notice expires on the close of 30 September 2012.
 **unit title pooled scheme**—
 
 - (a) means a contributory scheme that involves the investment of money in circumstances where each subscriber for specified participatory securities will acquire a stratum estate in a unit on a unit plan through the issue or creation of a computer register in the subscriber's name for the relevant stratum estate; but
-- (b) does not include an undivided unit title scheme
+- (b) does not include an undivided unit title scheme.
 
 (2) For the purposes of this notice, a registered valuer is not an independent registered valuer if—
 
@@ -143,18 +146,20 @@ This notice expires on the close of 30 September 2012.
 - Clause 4(1) **certificate of title**: revoked, on 2 November 2007, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
 - Clause 4(1) **computer register**: inserted, on 2 November 2007, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
 - Clause 4(1) **key event**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **offeror** paragraph (b): amended, on 1 August 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **offeror** paragraph (c): added, on 1 August 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
 - Clause 4(1) **proportionate ownership scheme**: substituted, on 2 November 2007, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
 - Clause 4(1) **real property**: substituted, on 2 November 2007, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
 - Clause 4(1) **settlement period**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Clause 4(1) **specified units**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Clause 4(1) **stratum estate**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Clause 4(1) **subscription contract**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Clause 4(1) **undivided property scheme**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Clause 4(1) **undivided unit title scheme**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Clause 4(1) **unit**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Clause 4(1) **unit plan**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Clause 4(1) **unit title pooled scheme**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
-- Subclause (2)(a) was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union partner, or de facto partner” after the word “spouse” in both places where it appears.
+- Clause 4(1) **specified units**: added, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **stratum estate**: added, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **subscription contract**: added, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **undivided property scheme**: added, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **undivided unit title scheme**: added, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **unit**: added, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **unit plan**: added, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **unit title pooled scheme**: added, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(2)(a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -162,7 +167,7 @@ This notice expires on the close of 30 September 2012.
 
 #### 5 Exemption
 
-(1) Every offeror and every person acting on behalf of that offeror are exempted from sections [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities.
+(1) Every offeror and every person acting on behalf of that offeror are exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities.
 
 (2) The exemption granted by subclause (1) is subject to the following conditions:
 
@@ -185,15 +190,15 @@ This notice expires on the close of 30 September 2012.
   - (iv) to the relevant subscriber in accordance with paragraph (j); or
   - (v) to the relevant subscriber in accordance with any other right to have the relevant subscription repaid; and
 - (d) that the trust account referred to in paragraph (c) is maintained by—
-  - (i) a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and the money held in the trust account is money to which section [169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) applies; or
-  - (ii) a trustee corporation or a person approved by the Commission to act as a trustee under section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the trust account is audited at least annually; or
-  - (iii) a person who is the holder of a licence issued in accordance with Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) and the trust account is audited at least annually; and
-- (e) that every subscriber for specified participatory securities has, before entering into the contract referred to in paragraph [(a)](#DLM162360), been provided with a written statement that sets out the matters referred to in Schedule [1](#DLM162361) and that is signed by the offeror or, if the offeror is a body corporate, the directors of the offeror and dated not more than 2 months before the subscriber's receipt of the written statement; and
-- (f) that the offeror's written statement contains or has attached a copy of a report by an independent registered valuer that sets out the matters referred to in Schedule [2](#DLM162805) and that is signed by the registered valuer and dated not more than 4 months before the date of the offeror's written statement; and
+  - (i) a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and the money held in the trust account is money to which [section 169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 applies; or
+  - (ii) a trustee corporation or a person approved by the Commission to act as a trustee under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the trust account is audited at least annually; or
+  - (iii) a person who is the holder of a licence issued in accordance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976 and the trust account is audited at least annually; and
+- (e) that every subscriber for specified participatory securities has, before entering into the contract referred to in paragraph (a), been provided with a written statement that sets out the matters referred to in [Schedule 1](#DLM162361) and that is signed by the offeror or, if the offeror is a body corporate, the directors of the offeror and dated not more than 2 months before the subscriber's receipt of the written statement; and
+- (f) that the offeror's written statement contains or has attached a copy of a report by an independent registered valuer that sets out the matters referred to in [Schedule 2](#DLM162805) and that is signed by the registered valuer and dated not more than 4 months before the date of the offeror's written statement; and
 - (fa) that no advertisement in respect of the proportionate ownership scheme may contain prospective financial information about the scheme unless that prospective financial information is set out in the offeror's written statement; and
 - (fb) that every advertisement in respect of the proportionate ownership scheme refers to the offeror's written statement; and
-- (g) that every subscriber for specified participatory securities is provided with audited annual financial statements in respect of the performance, financial position, and cash flows of the proportionate ownership scheme (being financial statements that comply with the Financial Reporting Act 1993) no later than 3 months after each balance date of the proportionate ownership scheme; and
-- (h) that, in the case of an undivided unit title scheme, every subscriber for specified participatory securities is provided with audited annual financial statements in respect of the performance, financial position, and cash flows of the unit on the unit plan in which the subscriber has an interest no later than 3 months after each balance date of the proportionate ownership scheme (being financial statements that comply with the Financial Reporting Act 1993 and are prepared on the basis that the unit is a separate fund of the scheme in terms of [section 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act); and
+- (g) that every subscriber for specified participatory securities is provided with audited annual financial statements in respect of the performance, financial position, and cash flows of the proportionate ownership scheme (being financial statements that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)) no later than 3 months after each balance date of the proportionate ownership scheme; and
+- (h) that, in the case of an undivided unit title scheme, every subscriber for specified participatory securities is provided with audited annual financial statements in respect of the performance, financial position, and cash flows of the unit on the unit plan in which the subscriber has an interest no later than 3 months after each balance date of the proportionate ownership scheme (being financial statements that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and are prepared on the basis that the unit is a separate fund of the scheme in terms of [section 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act); and
 - (i) that, if the key event has not occurred in relation to a subscriber for specified participatory securities within the settlement period, no specified participatory securities may be allotted to the relevant subscriber in relation to the subscription paid by the relevant subscriber and that subscription must promptly be returned to the relevant subscriber, unless, before the end of the settlement period,—
   - (i) the offeror has given the relevant subscriber written notice that the key event will not occur before the end of the settlement period and that the subscriber is entitled to have that subscription returned at the end of the settlement period; and
   - (ii) the subscriber and the offeror have both signed a written agreement that clearly states that the settlement period is to be extended and specifies the period of time by which the settlement period is to be extended; and
@@ -217,7 +222,7 @@ This notice expires on the close of 30 September 2012.
 
 ## Schedule 1 Matters to be specified or contained in offeror's statement
 
-r [5(2)(e)](#DLM162360)
+[r 5(2)(e)](#DLM162360)
 
 <a id="DLM162362"></a>
 
@@ -225,9 +230,9 @@ r [5(2)(e)](#DLM162360)
 
 In a prominent place, the date as at which the offeror's statement is prepared.
 
-<a id="DLM162363"></a>
+<a id="DLM2476106"></a>
 
-###### Important information for investors
+##### Important information for investors
 
 <a id="DLM162364"></a>
 
@@ -235,9 +240,9 @@ In a prominent place, the date as at which the offeror's statement is prepared.
 
 A statement in the following form (to be set out at the front of the offeror's statement):
 
-IMPORTANT INFORMATION
+“**IMPORTANT INFORMATION**
 
-(The information in this section is required under the Securities Act 1978).
+(The information in this section is required under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).)
 
 Investment decisions are very important. They often have long-term consequences. Read all documents carefully. Ask questions. Seek advice before committing yourself.
 
@@ -290,7 +295,7 @@ The adviser must also tell you about fees and remuneration before giving you adv
 - the nature and level of the fees you will be charged for receiving the advice; and
 - whether the adviser will or may receive a commission or other benefit from advising you.
 
-An investment adviser commits an offence if he or she does not provide you with the information required.
+An investment adviser commits an offence if he or she does not provide you with the information required.”
 
 <details><summary>Amendment history</summary>
 
@@ -300,7 +305,7 @@ An investment adviser commits an offence if he or she does not provide you with 
 
 <a id="DLM162365"></a>
 
-###### What sort of investment is this?
+##### What sort of investment is this?
 
 <a id="DLM162366"></a>
 
@@ -364,7 +369,7 @@ A description of any existing or proposed covenants, conditions, restrictions, a
 
 #### 7 Land information memorandum relating to real property
 
-Any material matters referred to in a land information memorandum under section [44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) that have been referred to the independent registered valuer for the purposes of the valuation report referred to in clause [5(2)(f)](#DLM162360) of this notice, and a description of those matters.
+Any material matters referred to in a land information memorandum under [section 44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987 that have been referred to the independent registered valuer for the purposes of the valuation report referred to in [clause 5(2)(f)](#DLM162360) of this notice, and a description of those matters.
 
 <a id="DLM162371"></a>
 
@@ -391,7 +396,7 @@ A description of any option, buyback, or similar arrangement, and any rental gua
 
 <a id="DLM162373"></a>
 
-###### Who is involved in providing it for me?
+##### Who is involved in providing it for me?
 
 <a id="DLM162374"></a>
 
@@ -401,7 +406,7 @@ The names and addresses of the following persons associated with the proportiona
 
 - (a) the offeror and the directors of the offeror; and
 - (b) the manager of the scheme and, if that person was not the person first appointed as the manager of the scheme, the person first appointed as the manager of the scheme; and
-- (c) the person referred to in clause [5(2)(d)(i) to (iii)](#DLM162360) of the notice; and
+- (c) the person referred to in [clause 5(2)(d)(i) to (iii)](#DLM162360) of the notice; and
 - (d) the sales organisation (if any) through which the offer of specified participatory securities is made to the subscriber; and
 - (e) the names and addresses of any promoters.
 
@@ -427,7 +432,7 @@ The qualifications and experience of the manager of the proportionate ownership 
 
 #### 13 Interests of offeror, manager, promoter, and others
 
-(1) The following information if any of the circumstances in subclause [(2)](#DLM162377) exist:
+(1) The following information if any of the circumstances in subclause (2) exist:
 
 - (a) the names of the parties to the transaction and the date of the transaction; and
 - (b) a brief description of the material terms of the transaction; and
@@ -443,13 +448,13 @@ The qualifications and experience of the manager of the proportionate ownership 
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(d) was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union partner, or de facto partner” after the word “spouse”.
+- Schedule 1 clause 13(2)(d): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
 <a id="DLM162379"></a>
 
-###### How much do I pay?
+##### How much do I pay?
 
 <a id="DLM162380"></a>
 
@@ -469,7 +474,7 @@ The purchase price to be paid by—
 
 <a id="DLM162381"></a>
 
-###### What are the charges?
+##### What are the charges?
 
 <a id="DLM162382"></a>
 
@@ -496,9 +501,9 @@ The purchase price to be paid by—
 
 #### 16 Amount of charges
 
-(1) If a charge, or the minimum or maximum amount of a charge, referred to in clause [15(1)](#DLM162382) can, at the date of the offeror's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement of the dollar amount (or of the percentage and a description of the other dollar amount).
+(1) If a charge, or the minimum or maximum amount of a charge, referred to in [clause 15(1)](#DLM162382) can, at the date of the offeror's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement of the dollar amount (or of the percentage and a description of the other dollar amount).
 
-(2) If a charge, or the minimum or maximum amount of a charge, referred to in clause [15(1)](#DLM162382) cannot, at the date of the offeror's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement describing how the charge will be calculated and what procedure is available to the subscriber to ascertain the amount at the time of, and following, the subscription.
+(2) If a charge, or the minimum or maximum amount of a charge, referred to in [clause 15(1)](#DLM162382) cannot, at the date of the offeror's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement describing how the charge will be calculated and what procedure is available to the subscriber to ascertain the amount at the time of, and following, the subscription.
 
 <a id="DLM162384"></a>
 
@@ -508,7 +513,7 @@ The remuneration and other benefits the offeror will receive for establishing an
 
 <a id="DLM162385"></a>
 
-###### What returns will I get?
+##### What returns will I get?
 
 <a id="DLM162386"></a>
 
@@ -552,7 +557,7 @@ To the extent that it is in the possession or control of the offeror or can reas
 
 <a id="DLM162389"></a>
 
-###### What are my risks?
+##### What are my risks?
 
 <a id="DLM162390"></a>
 
@@ -562,7 +567,7 @@ A description and, where practicable, quantification of all liabilities (includi
 
 <a id="DLM162391"></a>
 
-###### Can the investment be altered?
+##### Can the investment be altered?
 
 <a id="DLM162392"></a>
 
@@ -572,7 +577,7 @@ A brief description of any right of a subscriber, the offeror, or any other pers
 
 <a id="DLM162393"></a>
 
-###### How do I cash in my investment?
+##### How do I cash in my investment?
 
 <a id="DLM162394"></a>
 
@@ -590,7 +595,7 @@ A brief description of any right of the offeror, a subscriber, or any other pers
 
 <a id="DLM162396"></a>
 
-###### Who do I contact with enquiries about my investment?
+##### Who do I contact with enquiries about my investment?
 
 <a id="DLM162397"></a>
 
@@ -600,7 +605,7 @@ The names or descriptions of officers, employees, or agents of the offeror to wh
 
 <a id="DLM162398"></a>
 
-###### Is there anyone to whom I can complain if I have problems with the investment?
+##### Is there anyone to whom I can complain if I have problems with the investment?
 
 <a id="DLM162399"></a>
 
@@ -614,7 +619,7 @@ The names or descriptions of officers, employees, or agents of the offeror to wh
 
 <a id="DLM162800"></a>
 
-###### What other information can I obtain about this investment?
+##### What other information can I obtain about this investment?
 
 <a id="DLM162801"></a>
 
@@ -634,7 +639,7 @@ A statement—
 
 <a id="DLM162803"></a>
 
-###### Other information
+##### Other information
 
 <a id="DLM162804"></a>
 
@@ -646,7 +651,7 @@ Any other information that would be material to a prospective subscriber's decis
 
 ## Schedule 2 Matters to be specified in independent registered valuer's report
 
-r [5(2)(f)](#DLM162360)
+[r 5(2)(f)](#DLM162360)
 
 <a id="DLM162806"></a>
 
@@ -797,32 +802,13 @@ Any other matters concerning the real property that the registered valuer consid
 
 A statement that the registered valuer has consented to the distribution of the registered valuer's report to prospective subscribers for specified participatory securities and that, as at the date of the report, the registered valuer has not withdrawn that consent.
 
+Dated at Wellington this 27th day of September 2002.
+
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-L A J Kavanagh,
+\[Seal\]
 
-Member.
-
-\[LS\]
-
-<a id="DLM162821"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which replaces the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 1997, comes into force on 1 October 2002 and expires on 30 September 2007. The previous notice applied to offers of participatory securities in certain contributory schemes for the ownership of undivided interests in real property.
-
-The notice exempted those offers, subject to conditions, from the prospectus and investment statement requirements and various other requirements of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
-
-These conditions included a requirement for investors to be supplied with a written statement containing the information specified in *Schedule [1](#DLM162361)* and with a report by a registered valuer that contains the information specified in *Schedule [2](#DLM162805)*.
-
-The provisions of the previous notice have been carried forward with the following changes:
-
-- • the condition relating to auditing of the subscription money held in a trust account at least annually has been omitted as the random rolling audit conducted by the New Zealand Law Society is considered to be sufficient to protect investors:
-- • a condition that the trust account to be maintained by a solicitor of the High Court of New Zealand is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and the money held in the trust account is money to which section [169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) applies:
-- • clarification of certain matters relating to the value of the property in *Schedule [2](#DLM162805)*:
-- • the date of the valuer's report is now required to be 4 months instead of 5 months before the date of the offeror's statement.
+L A J Kavanagh,<br>Member.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -830,15 +816,17 @@ Date of notification in *Gazette*: 30 September 2002.
 
 **Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007**
 
-Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+
+**Notice**
 
 #### 1 Title
 
-This notice is the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007.
+This notice is the [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md).
 
 #### 2 Commencement
 
-(1) [Clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) comes into force on the commencement of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
+(1) Clause 4(2) comes into force on the commencement of section 6 of the Lawyers and Conveyancers Act 2006.
 
 (2) The rest of this notice comes into force on the day after the date of its notification in the *Gazette*.
 
@@ -849,7 +837,7 @@ If, before the commencement of this clause, an offeror has offered specified par
 - (a) the principal notice as amended by this notice; or
 - (b) the principal notice as in force immediately before the commencement of this clause.
 
-Dated at Wellington this 27th day of September 2002.
+Dated at Wellington this 30th day of October 2002.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
@@ -859,46 +847,55 @@ The Common Seal of the Securities Commission was affixed in the presence of:
 
 Date of notification in *Gazette*: 1 November 2007.
 
-**Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008**
-
-**Notice**
-
-#### 1 Title
-
-This notice is the Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008.
-
-#### 2 Commencement
-
-This notice comes into force on the day after the date of its notification in the *Gazette*.
-
-#### 4 Transitional provision
-
-The amendments made by this notice only apply to documents that are distributed on or after 30 April 2008.
-
-Dated at Wellington this 28th day of February 2008.
-
-The Common Seal of the Securities Commission was affixed in the presence of:
-
-<br>\[Seal\]
-
-<br>J Diplock,<br>Chairperson.
-
-Date of notification in *Gazette*: 6 March 2008.
-
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002 as at 7 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 1 August 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md)
 
 [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) (SR 2007/337)
 
 [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) (SR 2007/289)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
