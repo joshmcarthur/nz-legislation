@@ -10,7 +10,7 @@ gazetted: "2008-08-07"
 
 # Armed Forces Discipline Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/236/en/2008-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/236/en/2008-08-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Anand Satyanand, Governor-General
 
@@ -128,12 +128,18 @@ If a member of the Armed Forces is convicted of an offence by a civil court, the
 
 #### 9 Forfeiture of pay on service conviction for period after conviction
 
-(1) If a member of the Armed Forces is convicted of an offence by the Court Martial and is sentenced to imprisonment, or to dismissal from Her Majesty's Service, the member forfeits—
+(1) If a member of the Armed Forces is convicted of an offence by the Court Martial and is sentenced to imprisonment, or to dismissal from His Majesty's Service, the member forfeits—
 
 - (a) 1 day's basic pay and allowances for each day during which the member is in civil custody or service custody in respect of the offence after the conviction; and
 - (b) 1 day's allowances for each day during which the member is suspended from duty in respect of the offence after the conviction.
 
 (2) If a member of the Armed Forces is convicted of an offence by the Court Martial or is found guilty by a disciplinary officer and is sentenced to detention, the member must forfeit 1 half-day's basic pay for each day during which the member is in civil or service custody in respect of the offence after the conviction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): editorial change made by the PCO, on 21 November 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM1454634"></a>
 
@@ -194,7 +200,7 @@ This Part applies to the following work, done on or after 1 July 2009:
 
 #### 15 Certified scale of fees
 
-(1) The Chief of Defence Force must, before the start of each year, prepare and certify a scale of the fees, travelling expenses, and allowances payable in accordance with [regulations 16](#DLM1454641), [18 to 20](#DLM1454643), [21(1)(b)](#DLM1454646) and (c), and [22](#DLM1454647) in respect of work to which this Part applies.
+(1) The Chief of Defence Force must, before the start of each year, prepare and certify a scale of the fees, travelling expenses, and allowances payable in accordance with [regulations 16](#DLM1454641), [18 to 20](#DLM1454643), [21(1)(b) and (c)](#DLM1454646), and [22](#DLM1454647) in respect of work to which this Part applies.
 
 (2) A copy of the scale must be given to each certifying officer.
 
