@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2008-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 4 August 2008
 
 **Assent:** 20 March 2006
 
@@ -179,6 +179,11 @@ In this Act, unless the context otherwise requires,—
 - (a) in relation to the New Zealand Defence Force, a member of the Armed Forces; and
 - (b) in relation to the Police of New Zealand, a member of the police
 
+**employer organisation** means an organisation—
+
+- (a) whose members consist of employers; and
+- (b) whose purpose is or includes the promotion of the interests of its members as employers
+
 **executive director of the New Zealand Law Society** means the person for the time being appointed to hold that position by the Council of the New Zealand Law Society
 
 **fundamental obligations** means,—
@@ -187,6 +192,13 @@ In this Act, unless the context otherwise requires,—
 - (b) in relation to conveyancing practitioners, the fundamental obligations set out in [section 5](#DLM364947)
 
 **government-related organisation** has the meaning given to it by [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002
+
+**health professional organisation** means an organisation—
+
+- (a) whose members consist of health practitioners within the meaning of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311); and
+- (b) whose purpose is or includes the promotion of—
+  - (i) the professional standards of its members; and
+  - (ii) the interests of its members in their capacity as health practitioners
 
 **High Court** means the High Court of New Zealand; and includes a Judge of that Court
 
@@ -391,6 +403,14 @@ whether of New Zealand or any other country
 
 **trustee company** means a trustee company within the meaning of the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179)
 
+**union**—
+
+- (a) has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000; and
+- (b) includes an organisation—
+  - (i) whose members consist of unions; and
+  - (ii) whose purpose is or includes the promotion of the interests of its members as unions; and
+- (c) includes a health professional organisation
+
 **unsatisfactory conduct** has,—
 
 - (a) in relation to a lawyer (whether in practice on his or her own account or not), the meaning given to it by [section 12](#DLM365712); and
@@ -400,6 +420,14 @@ whether of New Zealand or any other country
 - (e) in relation to a person who is not a practitioner but who is an employee of a practitioner or an incorporated firm, the meaning given to it by [section 14](#DLM365716).
 
 1982 No 123 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 6 **employer organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 **health professional organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 **union**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+
+</details>
 
 <a id="DLM365705"></a>
 
@@ -468,7 +496,30 @@ whether of New Zealand or any other country
 - (e) by the Legal Services Agency; or
 - (f) by Public Trust; or
 - (g) by the Maori Trustee; or
-- (h) by a trustee company.
+- (h) by a trustee company; or
+- (i) by an employer organisation; or
+- (j) by a union.
+
+(1A) Despite subsection (1), a lawyer is guilty of misconduct if, in the course of his or her employment—
+
+- (a) by an employer organisation, he or she provides—
+  - (i) legal services to a person other than the organisation or a member of the organisation; or
+  - (ii) legal services to a member of the organisation that are not relevant to his or her or its membership of the organisation; or
+  - (iii) regulated services that are not legal services to any person; or
+- (b) by a union, he or she provides—
+  - (i) legal services to a person other than the union or a member of the union; or
+  - (ii) legal services to a member of the union that are not relevant to his or her or its membership of the union; or
+  - (iii) regulated services that are not legal services to any person.
+
+(1B) For the purposes of subsection (1A), legal services provided to a member of an employer organisation or, as the case requires, a union are relevant to his or her or its membership of the employer organisation or union if the legal services relate to—
+
+- (a) the member's rights, obligations, or liabilities in his or her capacity—
+  - (i) as a member of the employer organisation or union; or
+  - (ii) as an employer or employee; or
+- (b) any matter concerning or arising out of any employment relationship (within the meaning of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)), including any former or prospective relationship of that kind; or
+- (c) any claim or action by or against the member under any enactment specified in [section 236(4)](../2000/24-employment-relations-act-2000.md#DLM61477) of the Employment Relations Act 2000; or
+- (d) compliance with any enactment or other requirement governing the performance of the duties of the member in the conduct of the member's normal business or profession; or
+- (e) any question or matter concerning the member's professional liability, entitlement under any contract of insurance relating to professional liability, or compliance with professional standards.
 
 (2) A conveyancing practitioner is guilty of misconduct who, being an employee, provides regulated services to the public other than in the course of his or her employment—
 
@@ -484,15 +535,25 @@ whether of New Zealand or any other country
 
 (3) This section is subject to section [10](#DLM365709).
 
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(h): amended (with effect from 1 August 2008), on 4 August 2008, by [section 6(1)](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375418) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1)(i): added (with effect from 1 August 2008), on 4 August 2008, by [section 6(1)](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375418) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1)(j): added (with effect from 1 August 2008), on 4 August 2008, by [section 6(1)](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375418) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1A): inserted (with effect from 1 August 2008), on 4 August 2008, by [section 6(2)](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375418) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1B): inserted (with effect from 1 August 2008), on 4 August 2008, by [section 6(2)](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375418) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+
+</details>
+
 <a id="DLM365709"></a>
 
 #### 10 Exceptions to section 9
 
 (1) Nothing in section [9](#DLM365708) prevents—
 
-- (a) a lawyer from being employed by a person other than a person described in paragraphs [(a) to (h)](#DLM365708) of section 9(1); or
+- (a) a lawyer from being employed by a person other than a person described in paragraphs (a) to (j) of section 9(1); or
 - (b) a conveyancing practitioner from being employed by a person other than a person described in paragraphs [(a) to (i)](#DLM365708) of section 9(2); or
-- (c) a lawyer who is employed by a person other than a person described in paragraphs [(a) to (h)](#DLM365708) of section 9(1) from providing in the course of his or her employment regulated services to his or her employer; or
+- (c) a lawyer who is employed by a person other than a person described in paragraphs (a) to (j) of section 9(1) from providing in the course of his or her employment regulated services to his or her employer; or
 - (d) a conveyancing practitioner who is employed by a person other than a person described in paragraphs [(a) to (i)](#DLM365708) of section 9(2) from providing in the course of his or her employment regulated services to his or her employer; or
 - (e) a lawyer to whom paragraph [(c)](#DLM365709) of this subsection applies from assisting or enabling his or her employer to provide to the public regulated services that are not—
   - (i) legal services that come within the definition of reserved areas of work; or
@@ -511,7 +572,7 @@ whether of New Zealand or any other country
 
 (3) Nothing in section [9](#DLM365708) prevents a lawyer who is both an employee and a lawyer practising on his or her own account from providing regulated services to the public in his or her capacity as a lawyer practising on his or her own account.
 
-(4) Despite subsections [(1) to (3)](#DLM365709), nothing in section [9](#DLM365708) or this section permits a lawyer who is employed by a person other than a person described in paragraphs [(a) to (h)](#DLM365708) of section 9(1) to assist or enable his or her employer to provide regulated services to a person with whom the lawyer has a lawyer and client relationship.
+(4) Despite subsections [(1) to (3)](#DLM365709), nothing in section [9](#DLM365708) or this section permits a lawyer who is employed by a person other than a person described in paragraphs (a) to (j) of section 9(1) to assist or enable his or her employer to provide regulated services to a person with whom the lawyer has a lawyer and client relationship.
 
 (5) Nothing in section [9](#DLM365708) prevents a lawyer who is not an employee of a community law centre or citizens advice bureau from providing legal services to the public under the auspices of a community law centre or citizens advice bureau.
 
@@ -519,6 +580,14 @@ whether of New Zealand or any other country
 
 - (a) the application of section [7](#DLM365705) to a lawyer who is an employee or statutory officer; or
 - (b) the application of section [8](#DLM365707) to a conveyancing practitioner who is an employee or statutory officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(a): amended (with effect from 1 August 2008), on 4 August 2008, by [section 7](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375419) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 10(1)(c): amended (with effect from 1 August 2008), on 4 August 2008, by [section 7](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375419) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 10(4): amended (with effect from 1 August 2008), on 4 August 2008, by [section 7](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375419) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+
+</details>
 
 <a id="DLM365710"></a>
 
@@ -734,7 +803,18 @@ unless the first-mentioned person or, as the case requires, that other person is
 - (a) who, for gain or reward (whether direct or indirect) and not being a lawyer or an incorporated law firm, carries out work of a kind described in paragraph (a) of the definition of **reserved areas of work** (as set out in section 6); or
 - (b) who, not being a lawyer, carries out work of a kind described in paragraph (b) or paragraph (c) or paragraph (d) of the definition of **reserved areas of work** (as set out in section 6).
 
+(1A) For the purposes of subsection (1), an employer organisation or a union does not carry out work of the kind referred to in paragraph (a) or (b) of that subsection merely because—
+
+- (a) the employer organisation employs a lawyer who carries out work of that kind for members of the organisation, whether or not the organisation receives any gain or reward for that work:
+- (b) the union employs a lawyer who carries out work of that kind for members of the union, whether or not the union receives any gain or reward for that work.
+
 (2) This section is subject to the exceptions set out in sections [25(2)](#DLM365730) and [27](#DLM365736).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1A): inserted (with effect from 1 August 2008), on 4 August 2008, by [section 8](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375420) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+
+</details>
 
 <a id="DLM365730"></a>
 
@@ -2100,11 +2180,17 @@ The rules to which section [100](#DLM366128) applies and amendments to any such 
 
 #### 107 Effect of practice rules
 
-(1) The practice rules of the New Zealand Law Society are binding on all lawyers and former lawyers, whether or not they are members of the New Zealand Law Society, but are not binding on other persons.
+(1) The practice rules of the New Zealand Law Society are binding on all lawyers and former lawyers, whether or not they are members of the New Zealand Law Society, and on all incorporated law firms and former incorporated law firms, but are not binding on other persons.
 
 (2) The practice rules of the New Zealand Society of Conveyancers are binding on all conveyancing practitioners and former conveyancing practitioners, whether or not they are members of the New Zealand Society of Conveyancers, but are not binding on other persons.
 
 (3) No partnership deed, employment agreement, or other legal arrangement governing the manner in which a practitioner is in practice, business, or employment may require a practitioner to act in breach of the practice rules and any part of a deed, condition of employment, agreement, or other legal arrangement that purports to require such conduct is void.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(1): amended (with effect from 1 August 2008), on 4 August 2008, by [section 10](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1460500) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+
+</details>
 
 <a id="DLM366136"></a>
 
@@ -5337,9 +5423,19 @@ In this Part, unless the context otherwise requires,—
   - (ii) legal services under a scheme within the meaning of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); or
 - (b) acts as an employee of the Legal Services Agency; or
 - (c) provides legal services to the public under a scheme within the meaning of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); or
-- (d) provides to the public, in his or her capacity as an employee of Public Trust or of the Maori Trustee or of a trustee company, regulated services that his or her employer is entitled to provide to the public.
+- (d) provides to the public, in his or her capacity as an employee of Public Trust or of the Maori Trustee or of a trustee company, regulated services that his or her employer is entitled to provide to the public; or
+- (e) provides, in his or her capacity as an employee of an employer organisation, regulated services to that organisation or to a member of that organisation; or
+- (f) provides, in his or her capacity as an employee of a union, regulated services to that union or to a member of that union.
 
 [1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 307(4)(d): amended (with effect from 1 August 2008), on 4 August 2008, by [section 9](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375421) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 307(4)(e): added (with effect from 1 August 2008), on 4 August 2008, by [section 9](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375421) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 307(4)(f): added (with effect from 1 August 2008), on 4 August 2008, by [section 9](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375421) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+
+</details>
 
 <a id="DLM367384"></a>
 
@@ -8078,13 +8174,15 @@ Part [6](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379).
 
 ### 1 General
 
-This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 4 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Lawyers and Conveyancers Amendment Act 2008](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375400) (2008 No 54)
 
 [Lawyers and Conveyancers Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md#DLM1403219) (SR 2008/182)
 
