@@ -9,9 +9,21 @@ assent: "1896-10-12"
 
 # Bishop Suter Art Gallery Trustees Act 1896
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/local/1896/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/local/1896/12/en/2008-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2008
 
 **Assent:** 12 October 1896
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Bishop Suter Art Gallery Trustees Act 1896: repealed, on 7 August 2008, by [section 11](../2008/4-bishop-suter-art-gallery-governance-restructuring-act-2008.md#DLM1146928) of the Bishop Suter Art Gallery Governance Restructuring Act 2008 (2008 No 4 (L)).
+
+</details>
 
 An Act to vest certain Lands, situated in the Provincial District of Nelson, in the Trustees for the time being of the Bishop Suter Art Gallery.
 
@@ -92,3 +104,17 @@ All that parcel of land, containing by admeasurement 100 links in width, towards
 #### 5
 
 All that parcel of land, containing by admeasurement 1 acre, more or less, situated in the Survey District of Waimea, being part of Section No 7 on the plan of the said district; and bounded on the north-east and south-east by public roads, and on the south-west and north-west by other parts of the said Section No 7.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Bishop Suter Art Gallery Trustees Act 1896. It incorporates all the amendments to the Bishop Suter Art Gallery Trustees Act 1896 as at 7 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Bishop Suter Art Gallery Governance Restructuring Act 2008 (2008 No 4 (L)): [section 11](../2008/4-bishop-suter-art-gallery-governance-restructuring-act-2008.md#DLM1146928)
