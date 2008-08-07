@@ -2,6 +2,7 @@
 title: "Family Courts Rules 2002"
 work: "secondary-legislation/pco-drafted/2002/261"
 number: "SR 2002/261"
+made: "2002-09-16"
 gazetted: "2002-09-19"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2008-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice and the Department for Courts.
 
@@ -156,6 +163,11 @@ In these rules, unless the context otherwise requires,—
 
 **family law Act** means an Act that provides for proceedings to be heard and determined by a Court
 
+**incapacitated person** means a person who, by reason of physical, intellectual, or mental impairment, whether temporary or permanent, is—
+
+- (a) not capable of understanding the issues on which his or her decision would be required as a litigant conducting proceedings; or
+- (b) unable to give sufficient instructions to issue, defend, or compromise proceedings
+
 **interlocutory application** —
 
 - (a) means an application in proceedings or intended proceedings for an order or a direction relating to a matter of procedure or for some relief ancillary to the orders or declarations sought in the proceedings or intended proceedings; and
@@ -174,6 +186,13 @@ In these rules, unless the context otherwise requires,—
 **jurat** has the meaning given to it in rule [158(3)](#DLM144103)
 
 **lawyer** means a barrister or solicitor, as those terms are defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+**litigation guardian**—
+
+- (a) means—
+  - (i) a person who is appointed under [rule 90](#DLM144786) to conduct a proceeding; or
+  - (ii) a person who is authorised by or under any enactment to conduct proceedings in the name of, or on behalf of, an incapacitated person or a minor (but only in a proceeding to which the authority extends); and
+- (b) has the same meaning as the expression “guardian *ad litem*”
 
 **manager** means a manager of the kind specified in rule [91(1)](#DLM142998)
 
@@ -206,11 +225,14 @@ In these rules, unless the context otherwise requires,—
 
 **representative** means—
 
-- (a) a person appointed as a guardian *ad litem* to a minor under rule [90(1)](#DLM142998); or
+- (a) a person appointed as a litigation guardian to a minor under rule [90(1)](#DLM142998); or
 - (b) a person treated as appointed as a next friend to a minor under rule [90(4)](#DLM144105); or
-- (c) a person appointed under rule [90(2)](#DLM144101) as a guardian *ad litem* to a person to whom section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) applies (that is, a person lacking capacity); or
+- (c) a person appointed under rule [90(2)](#DLM144101) as a litigation guardian to a person to whom section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) applies (that is, a person lacking capacity); or
+- (ca) a person appointed as a litigation guardian under [rule 90(3A)](#DLM144786); or
 - (d) a person appointed under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) as a representative to a person who is unable to make an application personally by reason of physical incapacity or fear of harm or other sufficient cause; or
-- (e) a person appointed as a guardian *ad litem* to a mentally disordered person under section [10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+- (da) a person appointed as the representative of another person under [section 13](../../../act/public/1997/92-harassment-act-1997.md#DLM417749) of the Harassment Act 1997; or
+- (e) a person appointed as a guardian *ad litem* to a person under section [10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) ; or
+- (f) a person appointed as an attorney to another person under an enduring power of attorney for the purpose of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988 (but only if that enduring power of attorney authorises the attorney to bring or defend proceedings on behalf of the person, and only in a proceeding to which that authority extends)
 
 **Social Worker** has the same meaning as in section [2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
@@ -219,6 +241,20 @@ In these rules, unless the context otherwise requires,—
 **working day**, in relation to a Court, means a day on which the Court office is not closed under rule [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) or rule [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (and rule [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of those rules applies accordingly).
 
 SR 1992/109 r [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 8 **incapacitated person**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **litigation guardian**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative** paragraph (a): amended, on 7 August 2008, by [rule 4(2)(a)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative** paragraph (c): amended, on 7 August 2008, by [rule 4(2)(a)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative** paragraph (ca): inserted, on 7 August 2008, by [rule 4(2)(b)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative** paragraph (da): inserted, on 7 August 2008, by [rule 4(2)(c)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative** paragraph (e): amended, on 7 August 2008, by [rule 4(2)(d)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative** paragraph (e): amended, on 7 August 2008, by [rule 4(2)(e)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8 **representative** paragraph (f): added, on 7 August 2008, by [rule 4(2)(e)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM144156"></a>
 
@@ -327,11 +363,13 @@ SR 1981/261 r [5(6)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 
 #### 17 Failure to comply with rules
 
-(1) The fact that these rules have not been fully complied with at some stage of proceedings does not in itself invalidate—
+(1) If these rules have not been complied with in beginning or purporting to begin any proceedings, or at any stage in the course of or in connection with any proceedings, that failure to comply—
 
-- (a) the proceedings; or
-- (b) any step taken in them; or
-- (c) any document, judgment, or order in them.
+- (a) must be treated as an irregularity; and
+- (b) does not nullify—
+  - (i) the proceedings; or
+  - (ii) any step taken in the proceedings; or
+  - (iii) any document, judgment, or order in the proceedings.
 
 (2) If these rules have not been fully complied with at some stage of any proceedings,—
 
@@ -352,6 +390,12 @@ SR 1981/261 r [5(6)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 (5) Subclause [(4)](#DLM144167) does not prevent the Judge from making an order on his or her own initiative (whether or not a party has made an interlocutory application for the purpose).
 
 SR 1992/109 r [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 17(1): substituted, on 7 August 2008, by [rule 5](../2008/207-family-courts-amendment-rules-2008.md#DLM1425813) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM144168"></a>
 
@@ -592,7 +636,15 @@ An application must be filed in accordance with rules [75](#DLM144765) and [76](
 - (a) decline to accept them for filing; or
 - (b) decline to accept them for filing, but explain to the applicant, and ask the applicant to do, what is necessary to put them in order for filing.
 
+(1A) An information sheet required to be filed under [rule 20(1)(b)](#DLM144174) that is not on yellow paper is in order and must, when presented for filing, be accepted by the Registrar.
+
 (2) A person who is dissatisfied with a Registrar's decision under subclause [(1)](#DLM144193) may make an interlocutory application without notice to a Judge to have the decision varied or rescinded.
+
+<details><summary>Amendment history</summary>
+
+- Rule 31(1A): inserted, on 7 August 2008, by [rule 6](../2008/207-family-courts-amendment-rules-2008.md#DLM1425814) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM144194"></a>
 
@@ -747,7 +799,17 @@ A person served under rule [35](#DLM144199) with an application may, if permitte
 A notice of defence or notice of intention to appear must be filed and served by a person served under rule [35](#DLM144199) with an application—
 
 - (a) within 21 days (or any other period specified for the purposes of this paragraph by any special rules in Part [5](#DLM147518) that apply to the proceedings) after the person receives service of the application and notice to respondent (or similar notice) completed under rule [32(2)(b)](#DLM144194); or
-- (b) if the person resides outside New Zealand, or is the subject of an order for substituted service (*see* rule [126](#DLM145646)), within the time that the Judge or Registrar must fix on an interlocutory application that the applicant must make for the purpose.
+- (b) if the person resides outside New Zealand, unless the Court orders otherwise, within—
+  - (i) 30 days if the person is served within the Commonwealth of Australia; or
+  - (ii) 50 days if the person is served elsewhere; or
+- (c) if the person is the subject of an order for substituted service (*see* [rule 126](#DLM145646)), within the time that the Judge or Registrar must fix on an interlocutory application that the applicant must make for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Rule 41(b): substituted, on 7 August 2008, by [rule 7](../2008/207-family-courts-amendment-rules-2008.md#DLM1425815) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 41(c): added, on 7 August 2008, by [rule 7](../2008/207-family-courts-amendment-rules-2008.md#DLM1425815) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM144709"></a>
 
@@ -1455,8 +1517,12 @@ SR 1992/109 r [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2) A person must not take part in proceedings in his or her own name, but must take part in proceedings through a representative if the person is—
 
 - (a) a minor; or
-- (b) mentally disordered within the meaning of section [2(1)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (b) *\[Revoked\]*
 - (c) a person who a Court, on its own initiative or on an interlocutory application with or without notice for the purpose, orders is a person who needs a representative.
+
+(2A) An incapacitated person must have a litigation guardian as his or her representative in any proceeding, unless the Court orders otherwise.
+
+(2B) If a person becomes an incapacitated person during a proceeding, a party must not take any step in the proceeding without the permission of the Court until the incapacitated person has a litigation guardian.
 
 (3) A person must not take part in proceedings in his or her own name, but must take part in proceedings through a manager if—
 
@@ -1476,7 +1542,7 @@ SR 1992/109 r [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (e) section [31(2)(e)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317453) of the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
 - (f) section [52](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441913) of the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944).
 
-(5) Nothing in subclause [(2)](#DLM144783) or subclause [(3)](#DLM144783) limits or affects—
+(5) Nothing in this rule limits or affects—
 
 - (a) any power to appoint a lawyer for a party; or
 - (b) any requirement that a lawyer be appointed for a party.
@@ -1485,7 +1551,11 @@ SR 1992/109 r [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 89(2)(b): revoked, on 7 August 2008, by [rule 8(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 89(2A): inserted, on 7 August 2008, by [rule 8(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 89(2B): inserted, on 7 August 2008, by [rule 8(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Subclause (4)(e) was substituted, as from 1 July 2005, by rule [12](../2005/101-family-courts-amendment-rules-2005.md#DLM326618) Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 89(5): amended, on 7 August 2008, by [rule 8(3)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425816) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
 
@@ -1493,31 +1563,61 @@ SR 1992/109 r [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 90 Appointment of representatives
 
-(1) The Court or Registrar may appoint a person as a guardian *ad litem* to a minor who is a party in proceedings or intended proceedings if an interlocutory application for the purpose has been made, with or without notice,—
+(1) The Court or Registrar may appoint a person as a litigation guardian to a minor who is a party in proceedings or intended proceedings if an interlocutory application for the purpose has been made, with or without notice,—
 
-- (a) by the proposed guardian *ad litem* ; or
+- (a) by the proposed litigation guardian; or
 - (b) by the party or intended party to the proceedings.
 
-(2) The Court or a Registrar may appoint a person as a guardian *ad litem* to a person to whom section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) applies (that is, a person lacking capacity, and includes a person to whom that section applies by virtue of section [22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act) if an interlocutory application for the purpose has been made with or without notice, in form [DV 7](#DLM151527),—
+(2) The Court or a Registrar may appoint a person as a litigation guardian to a person to whom section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) applies (that is, a person lacking capacity, and includes a person to whom that section applies by virtue of section [22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act) if an interlocutory application for the purpose has been made with or without notice, in form [DV 7](#DLM151527),—
 
 - (a) by the proposed guardian; or
 - (b) by a party to the proceedings; or
 - (c) with the leave of the Court, any other person.
 
-(3) The Court or Registrar may only appoint a person as the guardian *ad litem* to a minor under subclause [(1)](#DLM144786) or to a person lacking capacity under subclause [(2)](#DLM144786) if, in the case of a minor, no next friend is acting for the party and, in either case, the person to be appointed—
+(3) The Court or Registrar may only appoint a person as the litigation guardian to a minor under subclause [(1)](#DLM144786) or to a person lacking capacity under subclause [(2)](#DLM144786) if, in the case of a minor, no next friend is acting for the party and, in either case, the person to be appointed—
 
 - (a) consents in writing to the appointment; and
 - (b) is not unable to perform the functions of the office; and
 - (c) is unlikely to have any interests in the subject matter of the proceedings that conflict with the party's interests in the subject matter of the proceedings.
+
+(3A) The Court or a Registrar may appoint a litigation guardian for a person if the Court or Registrar is satisfied that—
+
+- (a) the person for whom the litigation guardian is to be appointed—
+  - (i) is an incapacitated person; and
+  - (ii) does not have a litigation guardian; and
+- (b) the litigation guardian—
+  - (i) is able fairly and competently to conduct proceedings on behalf of the incapacitated person; and
+  - (ii) does not have interests adverse to those of the incapacitated person; and
+  - (iii) consents to being a litigation guardian.
+
+(3B) In deciding whether to appoint a litigation guardian under subclause (3A), the Court or Registrar may have regard to any matters the Court or Registrar considers appropriate, including the views of the person for whom the litigation guardian is to be appointed.
+
+(3C) The Court or a Registrar may appoint a litigation guardian under subclause (3A) at any time—
+
+- (a) on the Court's or Registrar's own initiative; or
+- (b) on the application of any person, including a person seeking to be appointed as litigation guardian.
 
 (4) A person must be treated as appointed as the next friend to a minor if the person has filed in the Court—
 
 - (a) an affidavit showing that he or she is not unable to perform the functions of the office and that there is unlikely to be any conflict between his or her interests in the subject matter of the proceedings and the minor's interests in the subject matter of the proceedings; and
 - (b) an undertaking to be responsible for any costs awarded in the proceedings against the minor.
 
-(5) A person appointed as a guardian *ad litem* to a mentally disordered person under section [10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) must file in the Court a copy of the order appointing him or her in that capacity unless rule [92](#DLM144788) applies.
+(5) A person appointed as a guardian *ad litem* to a person under section [10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) must file in the Court a copy of the order appointing him or her in that capacity unless rule [92](#DLM144788) applies.
 
 SR 1992/109 rr [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [85(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [94(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 1996/148 r [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 90(1): amended, on 7 August 2008, by [rule 9(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 90(1)(a): amended, on 7 August 2008, by [rule 9(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 90(2): amended, on 7 August 2008, by [rule 9(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 90(3): amended, on 7 August 2008, by [rule 9(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 90(3A): inserted, on 7 August 2008, by [rule 9(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 90(3B): inserted, on 7 August 2008, by [rule 9(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 90(3C): inserted, on 7 August 2008, by [rule 9(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 90(5): amended, on 7 August 2008, by [rule 9(3)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425817) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM144787"></a>
 
@@ -1538,14 +1638,20 @@ SR 1992/109 rr [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM144788"></a>
 
-#### 92 Family Courts appointing guardians ad litem or managers for proceedings in District Courts
+#### 92 Family Courts appointing guardians *ad litem* or managers for proceedings in District Courts
 
-If, for the purpose of particular proceedings in a District Court, a Family Court makes an order under section [10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) appointing a guardian *ad litem* to, or a manager for, a mentally disordered person,—
+If, for the purpose of particular proceedings in a District Court, a Family Court makes an order under section [10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) appointing a guardian *ad litem* to, or a manager for, a person,—
 
 - (a) the Registrar of the Family Court must send a copy of that order to the Registrar of the District Court in which the proceedings are to be, or have been, commenced; and
 - (b) the guardian *ad litem* or manager need not comply with the duty under rule [90(5)](#DLM144786) or rule [91(1)](#DLM144787) to file a copy of the order.
 
 SR 1992/109 r [94(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 92: amended, on 7 August 2008, by [rule 10](../2008/207-family-courts-amendment-rules-2008.md#DLM1425818) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM144789"></a>
 
@@ -1553,11 +1659,17 @@ SR 1992/109 r [94(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) A document or affidavit intended for use in proceedings and required to be signed or sworn by a party may be signed or sworn by the party's representative or manager unless the Court or a Registrar directs otherwise.
 
-(2) An affidavit of a party who is 16 years old or older and not mentally disordered must be made by the party and not by the party's representative.
+(2) An affidavit of a party who is 16 years old or older and not an incapacitated person must be made by the party and not by the party's representative.
 
 (3) Subclause [(2)](#DLM144789) overrides subclause [(1)](#DLM144789).
 
 SR 1992/109 r [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 93(2): amended, on 7 August 2008, by [rule 11](../2008/207-family-courts-amendment-rules-2008.md#DLM1425819) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM144790"></a>
 
@@ -1582,15 +1694,22 @@ SR 1992/109 r [125](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - (a) not be responsible for any costs awarded against the party he or she represents; or
 - (b) recover costs paid or incurred by him or her while acting as a representative (including solicitor and client costs),—
-  - (i) if the party is mentally disordered, from the party's property; or
+  - (i) if the party is an incapacitated person, from the party's property; or
   - (ii) if the party is a minor, from the party's estate.
 
 (4) In proceedings to decide whether an order under subclause [(3)](#DLM144791) should be made, the party may be represented by—
 
 - (a) a lawyer appointed by the Court; or
-- (b) in the case of a mentally disordered person, a manager.
+- (b) in the case of a person for whom a manager has been appointed, a manager.
 
 SR 1992/109 rr [84(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [94(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 95(3)(b)(i): amended, on 7 August 2008, by [rule 12(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425820) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 95(4)(b): amended, on 7 August 2008, by [rule 12(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425820) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM144792"></a>
 
@@ -1635,7 +1754,7 @@ SR 1992/109 r [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) a person who was a minor but who has turned 20 years of age:
 - (b) a minor taking part in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) if the minor marries or enters into a civil union or turns 17 years of age:
 - (c) a person for whom a representative is appointed under rule [90(2)](#DLM144786) or section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) if the person ceases to be a person to whom section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act applies:
-- (d) a person who has been mentally disordered if the person is no longer mentally disordered:
+- (d) a person who has been an incapacitated person if the person is no longer incapacitated:
 - (e) a person who, under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), has a manager empowered to take part in the proceedings for the person if, under section [34](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127026) of that Act,—
   - (i) the person ceases to be subject to a property order; or
   - (ii) the manager ceases to have power to take part in the proceedings for the person.
@@ -1652,6 +1771,7 @@ SR 1992/109 r [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Subclause (1)(b) was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or enters into a civil union” after the word “marries”.
+- Rule 98(1)(d): substituted, on 7 August 2008, by [rule 13](../2008/207-family-courts-amendment-rules-2008.md#DLM1425821) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
 
@@ -1721,12 +1841,18 @@ SR 1981/261 r [39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
 - (c) by service at the person's address for service (*see* rules [115 to 121](#DLM145630)); or
 - (d) by service on the person in the manner specified in an agreement (*see* rule [122](#DLM145639)); or
 - (e) if a representative or manager has been appointed or is acting for the person, by service on the person's representative or manager (*see* rule [123](#DLM145641)); or
-- (f) if the person to be served is mentally disordered, by service in the manner directed by the Court or a Registrar (*see* rule [124](#DLM145643)); or
+- (f) if the person to be served is an incapacitated person, by service in the manner directed by the Court or a Registrar (*see* rule [124](#DLM145643)); or
 - (g) by service in a manner and at a place the Court or Registrar directs.
 
 (3) If all reasonable efforts have been made to serve documents in a manner required or (as the case requires) a manner permitted by these rules, but the documents have not been served in that manner, in certain circumstances the Court or a Registrar may, under rule [126](#DLM145646), make an order for substituted service (that is, an order dispensing with, or changing, the service required by these rules).
 
 [SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) rr [214(1)(a)-(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 102(2)(f): amended, on 7 August 2008, by [rule 14](../2008/207-family-courts-amendment-rules-2008.md#DLM1425822) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM145603"></a>
 
@@ -1889,12 +2015,13 @@ SR 1992/109 r [222](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) on the minor's representative appointed under these rules; or
 - (b) if no representative has been appointed under these rules, on any adult person with whom the minor resides and under whose care the minor is.
 
-(2) If a minor is or has been married or in a civil union and is not a mentally disordered person, service effected in accordance with rule [107(1)](#DLM145615) on the minor is sufficient service.
+(2) If a minor is or has been married or in a civil union and is not an incapacitated person, service effected in accordance with rule [107(1)](#DLM145615) on the minor is sufficient service.
 
 SR 1992/109 r [228](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 112(2): amended, on 7 August 2008, by [rule 15](../2008/207-family-courts-amendment-rules-2008.md#DLM1425823) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Subclause (2) was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or in a civil union” after the word “married”.
 
 </details>
@@ -2049,7 +2176,13 @@ SR 1992/109 r [44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1992/109 r [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
-### Service: on representatives, managers, and mentally disordered persons
+### Service: on representatives, managers, and incapacitated persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 7 August 2008, by [rule 16](../2008/207-family-courts-amendment-rules-2008.md#DLM1425824) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM145641"></a>
 
@@ -2066,19 +2199,20 @@ SR 1992/109 r [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM145643"></a>
 
-#### 124 Directions about service on mentally disordered parties
+#### 124 Directions about service on incapacitated persons
 
-(1) On an interlocutory application for the purpose, the Court may give directions about service of 1 or more documents on a person—
+(1) On an interlocutory application for the purpose, the Court may give directions about service of 1 or more documents on an incapacitated person.
 
-- (a) who is undergoing compulsory assessment and treatment under Part [I](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
-- (b) who is subject to a compulsory treatment order under Part [II](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
-- (c) who lacks, wholly or partly, the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his or her personal care or welfare; or
-- (d) who has the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his or her personal care or welfare, but is incapable of communicating those decisions.
+(2) No direction under subclause (1) may override—
 
-(2) No direction under subclause [(1)](#DLM145643) may override—
+- (a) [section 223(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM257335) of the Child Support Act 1991:
+- (b) [section 156(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41824) of the Family Proceedings Act 1980.
 
-- (a) section [223(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM257335) of the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
-- (b) section [156(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41824) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722).
+<details><summary>Amendment history</summary>
+
+- Rule 124: substituted, on 7 August 2008, by [rule 17](../2008/207-family-courts-amendment-rules-2008.md#DLM1425825) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM145644"></a>
 
@@ -2161,7 +2295,7 @@ Proof that a document has been served (by substituted service) through publishin
 
 <a id="DLM145650"></a>
 
-#### 129 Attaching copy of document to affidavit of service
+#### 129 Attaching copy of document to affidavit of service or certificate of service
 
 (1) An affidavit of service of a document need not have a copy of the document attached to it as an exhibit if—
 
@@ -2170,11 +2304,26 @@ Proof that a document has been served (by substituted service) through publishin
   - (i) enables the document to be identified; and
   - (ii) if the document is dated, includes the date of the document.
 
-(2) The Court may direct a party to attach a copy of a document to an affidavit of service.
+(1A) Despite [Rule 127(4)(a)(ii)](#DLM145648), a certificate of service under that rule need not have a copy of the document attached to it if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the Court; and
+- (b) the certificate of service contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(2) The Court may direct a party to attach a copy of a document to an affidavit of service or certificate of service.
 
 (3) A direction under subclause [(2)](#DLM145650) overrides subclause [(1)](#DLM145650).
 
 SR 1992/109 r [218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 129 heading: amended, on 7 August 2008, by [rule 18(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425827) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 129(1A): inserted, on 7 August 2008, by [rule 18(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425827) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 129(2): amended, on 7 August 2008, by [rule 18(3)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425827) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 ### Service: on party out of New Zealand
 
@@ -2216,9 +2365,16 @@ SR 1992/109 r [218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM145657"></a>
 
-#### 131 [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) apply
+#### 131 Translations into Māori and speaking in Māori
 
-Rules [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) apply, so far as applicable and with all necessary modifications, to proceedings in a Court.
+[Rules 65 to 68B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 apply, so far as applicable and with all necessary modifications, to proceedings in a Court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 131 heading: substituted, on 7 August 2008, by [rule 19(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425828) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 131: amended, on 7 August 2008, by [rule 19(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425828) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 ### Changing times by which rules or orders require things to be done
 
@@ -2727,11 +2883,18 @@ SR 1992/109 r [508](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 160 Affidavit in language other than English
 
-(1) An affidavit in a language other than English must have annexed to it an English translation.
+(1) An affidavit in a language other than English (**non-English-language affidavit**) may be filed in a proceeding.
 
-(2) The English translation must be verified by an affidavit of the interpreter of the document.
+(2) The non-English-language affidavit must be accompanied by an affidavit by an interpreter, to which is exhibited—
 
-SR 1992/109 r [510](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- (a) a copy of the non-English-language affidavit; and
+- (b) the interpreter's translation of the non-English-language affidavit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 160: substituted, on 7 August 2008, by [rule 20](../2008/207-family-courts-amendment-rules-2008.md#DLM1425829) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM145694"></a>
 
@@ -4151,10 +4314,17 @@ SR 1992/58 r [18(2)](../1992/58-child-support-rules-1992.md#DLM152698)
 (2) The documents are those required to be filed to make an application under the following sections of the Act:
 
 - (a) section [99](../../../act/public/1991/142-child-support-act-1991.md#DLM255325) (declarations in respect of step-parents):
+- (aa) [section 103B](../../../act/public/1991/142-child-support-act-1991.md#DLM255336) (appeal by respondent from determination under [Part 6A](../../../act/public/1991/142-child-support-act-1991.md#DLM255138)):
 - (b) section [104](../../../act/public/1991/142-child-support-act-1991.md#DLM255345) (application for departure from formula assessment in special circumstances):
 - (c) section [108](../../../act/public/1991/142-child-support-act-1991.md#DLM255359) (application for order for provision of child support in form of lump sum):
 - (d) section [112](../../../act/public/1991/142-child-support-act-1991.md#DLM255369) (discharge, suspension, revival, and variation of orders):
 - (e) section [113](../../../act/public/1991/142-child-support-act-1991.md#DLM255374) (power to set aside agreements).
+
+<details><summary>Amendment history</summary>
+
+- Rule 262(2)(aa): inserted, on 7 August 2008, by [rule 21](../2008/207-family-courts-amendment-rules-2008.md#DLM1425832) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM147559"></a>
 
@@ -6285,7 +6455,7 @@ SR 1992/109 r [444(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 (1) On an application being made under rule [380(2)](#DLM149164), the Court may make any order for service or representation that it thinks fit and, in particular, may make orders regarding the representation of—
 
 - (a) a minor; or
-- (b) a mentally disordered person; or
+- (b) an incapacitated person; or
 - (c) a person who is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
 (2) An appointment under subclause [(1)](#DLM149166) may be made without the appointment of a representative under rule [90](#DLM144786) if the Court considers that an appointment of that kind is not necessary.
@@ -6293,6 +6463,12 @@ SR 1992/109 r [444(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 (3) The effect of every order for directions as to service or for representation made under this rule must be noted on the list (*see* rule [20(1)(a)](#DLM144174)) of names and addresses of the persons on whom the application is required or intended to be served.
 
 SR 1992/109 r [444(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 382(1)(b): substituted, on 7 August 2008, by [rule 22](../2008/207-family-courts-amendment-rules-2008.md#DLM1425833) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM149167"></a>
 
@@ -7163,18 +7339,133 @@ r [20(1)(a)](#DLM144174)
 
 <a id="DLM150174"></a>
 
-### G 7 Information sheet to accompany certain applications (including certain applications made without notice)
+### G 7 Information sheet to accompany certain applications(including certain applications made without notice)
 
 r [20(1)(b)](#DLM144174)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_208_v3.jpg)
+In the Family Court
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_209_v3.jpg)
+at \[*place*\]
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_210_v3.jpg)
+No: FAM-
+
+This information sheet accompanies applications for the following order(s): \[*list orders*\]
+
+###### Applicant's full name:
+
+\*Home address:
+
+\*Work address:
+
+\*Contact phone No: \[*home, work, mobile*\]
+
+Date of birth:
+
+Age:
+
+Gender:
+
+Occupation:
+
+Ethnic origin: \[*select from the following list*\]
+
+- New Zealand European
+- Māori
+- Samoan
+- Cook Island Māori
+- Tongan
+- Niuean
+- Chinese
+- Indian
+- Other: \[*specify*\]
+
+\* Country of residence:
+
+Interpreter required: Yes/No
+
+Language: \[*specify*\]
+
+|  |
+| --- |
+| \*The applicant may delete these items from copies to be served. |
+
+###### Full name of other party (*or* other applicant (in the case of a joint application)):
+
+Relationship to applicant:
+
+Home address:
+
+Work address:
+
+Contact phone No: \[*home, work, mobile*\]
+
+Date of birth:
+
+Age:
+
+Gender:
+
+Occupation:
+
+Ethnic origin: \[*select from the following list*\]
+
+- New Zealand European
+- Māori
+- Samoan
+- Cook Island Māori
+- Tongan
+- Niuean
+- Chinese
+- Indian
+- Other: \[*specify*\]
+
+Country of residence:
+
+Interpreter required: Yes/No
+
+Language: \[*specify*\]
+
+###### Date of marriage or civil union:
+
+Place of marriage or civil union:
+
+Date by which de facto relationship had begun:
+
+###### Children affected by the application:
+
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Full name of each child | Age | Date of birth | M/F | Ethnic origin\* | Name of person with whom each child is living at time of application and relationship (if any) of that person to child | Relationship of applicant to child | Relationship of respondent to child |
+|  |  |  |  |  |  |  |  |
+
+|  |  |
+| --- | --- |
+| \*Select ethnic origin from the following list: |  |
+| 1 | New Zealand European |
+| 2 | Māori |
+| 3 | Samoan |
+| 4 | Cook Island Māori |
+| 5 | Tongan |
+| 6 | Niuean |
+| 7 | Chinese |
+| 8 | Indian |
+| 9 | Other: \[*specify*\] |
+|  |  |
+|  |  |
+
+Previous applications: \[*give the file number of any previous applications between the parties, and the court where they were filed*\]
+
+Date stamp:
+
+The accompanying applications are filed by:
+
+Address for service:
+
+Email address:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 7: substituted, on 7 August 2008, by [rule 23](../2008/207-family-courts-amendment-rules-2008.md#DLM1425834) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Form G 7 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 - Form G 7 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union or” after the words “married to, or in a” where they first appear.
 - Form G 7 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “, or the joint applicants, are married to or in a civil union or de facto relationship with each other” for the words “are married to each other or in a de facto relationship, or if joint applicants are married to each other or in a de facto relationship”.
@@ -7441,7 +7732,13 @@ rr [62(2)](#DLM144748), [255](#DLM147551)
 
 rr [72(1)(a)](#DLM144760), [225](#DLM146798)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_245_v2.jpg)
+![Form CS1 Front page for certain documents filed in Court under Child Support Act 1991](261-family-courts-rules-2002/familysch3formcs1.jpg) In the Family Court at \[place\] CS no: ............ Appellant \[full name, address, and occupation of objector\] Respondent \[full name, address, and occupation of respondent(s)\] \[Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.\] This document is filed by \[name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form CS 1: amended, on 7 August 2008, by [rule 24](../2008/207-family-courts-amendment-rules-2008.md#DLM1425835) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM150853"></a>
 
@@ -7449,7 +7746,13 @@ rr [72(1)(a)](#DLM144760), [225](#DLM146798)
 
 rr [73(1)(a)](#DLM144760), [225](#DLM146798)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_246_v1.jpg)
+![Form CS2 Heading for certain documents issued by Court or Registrar under Child Support Act 1991](261-family-courts-rules-2002/familysch3formcs2.jpg) In the Family Court at \[place\] CS no: . Appellant \[full name, address, and occupation of objector\] Respondent \[full name, address, and occupation of respondent(s)\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form CS 2: amended, on 7 August 2008, by [rule 25](../2008/207-family-courts-amendment-rules-2008.md#DLM1425836) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+
+</details>
 
 <a id="DLM150855"></a>
 
@@ -9591,12 +9894,13 @@ r [406](#DLM150111)
 
 ###### Section [11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_523_v4.jpg)
+![Form PPPR 5 Application for order to administer property of applicant, p1](261-family-courts-rules-2002/familysch9formpppr5g1.jpg) \[Note: This form may be used only if the applicant seeks the order in respect of himself or herself.\] (Front page—Form PPPR 1) I, \[full name\], apply for an order appointing a person to administer, on my behalf, the following property (or income or benefit) belonging to me (or to which I may become entitled): \[specify the property, income, or benefit that you wish to have administered\] This application is made on the following ground: either \*I wholly or partly lack the capacity to understand the nature, and to foresee the consequences of, decisions relating to my personal care and welfare. or \* I have the capacity to understand the nature, and to foresee the consequences of, decisions in respect of matters relating to my personal care and welfare, but I wholly lack the capacity to communicate decisions in respect of those matters. I say: 1I am of or over the age of 18 years. or \*1I am under the age of 18 years and I am (or have been) married or in a civil union. 2I am not subject to a property order. 3No item of property in respect of which an order is sought exceeds $5,000 in value. 4No income or benefit in respect of which an order is sought exceeds $20,000 in any 1 year. †5The proposed appointee is \[full name\], of \[address\], \[occupation\]. †6The proposed appointee is of or over the age of 20 years (or a trustee corporation).
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_524_v1.jpg)
+![Form PPPR 5 Application for order to administer property of applicant, p2](261-family-courts-rules-2002/familysch9formpppr5g2.jpg) 7 The proposed appointee is not the superintendent, licensee,supervisor, or other person in charge of a hospital, home, or other institution in which I am a patient or resident. 8 Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application. Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately. Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. Information sheet A duly completed information sheet (in form PPPR 14) must accompany this application
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 5: amended, on 7 August 2008, by [rule 26](../2008/207-family-courts-amendment-rules-2008.md#DLM1425837) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Form PPPR 5 was amended, as from 1 July 2004, by rule [9(1)(a)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$2,000” for “$1,000”.
 - Form PPPR 5 was amended, as from 1 July 2004, by rule [9(1)(b)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) Family Court Amendment Rules 2004 (SR 2004/165) by substituting “$20,000” for “$10,000”.
 - Form PPPR 5 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married”.
@@ -9639,12 +9943,13 @@ r [406](#DLM150111)
 
 ###### Section [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_528_v4.jpg)
+![Form PPPR 7 Application for appointment of welfare guardian for applicant, p1](261-family-courts-rules-2002/familysch9formpppr7g1.jpg) Note This form may be used only if the applicant seeks the order in respect of himself or herself. I, \[full name\], apply for an order appointing a welfare guardian for me in relation to the following aspect(s) of my personal care and welfare: \[specify each aspect of your personal care and welfare for which you seek the assistance of a welfare guardian\] This application is made on the grounds that— I wholly lack the capacity to make or to communicate decisions relating to the aspects of my personal care and welfare specified above; and the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of my personal care and welfare specified above. I say:1 I am of or over the age of 18 years. or 1 I am under the age of 18 years and I am (or have been) married or in a civil union. or 1 I am under the age of 18 years, I have never been married, or in a civil union and I have no parent or guardian living (or in regular contact) with me. 2 The proposed appointee is \[full name\] of \[address\], \[occupation\]. 3 The proposed appointee is of or over the age of 20 years. 4 Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application. \*Delete if inapplicable. †Delete if no proposed appointee is named in the application.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_529_v1.jpg)
+![Form PPPR 7 Application for appointment of welfare guardian for applicant, p2](261-family-courts-rules-2002/familysch9formpppr7g2.jpg) Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately. Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. Information sheet A duly completed information sheet (in form PPPR 14) must accompany this application. Number of welfare guardians The Court must not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the Court is satisfied that it would be in the interests of that person to do so. Wishes of the person in respect of whom the application is made So far as is practicable in the circumstances, a Court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian. Periodic reviews of order If the Court makes an order, it will be required to specify in it a date by which the welfare guardian must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 7: amended, on 7 August 2008, by [rule 27](../2008/207-family-courts-amendment-rules-2008.md#DLM1425838) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Form PPPR 7 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
 - Form PPPR 7 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
 
@@ -9658,14 +9963,15 @@ r [406](#DLM150111)
 
 ###### Section [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_530_v1.jpg)
+![PPPR 8 Application for appointment of welfare guardian, p1](261-family-courts-rules-2002/familysch9formpppr8g1.jpg) Note: This form may be used only if the applicant seeks the order in respect of some other person. I, \[full name\], apply for an order appointing a welfare guardian for name of the person in respect of whom the application is made in relation to the following aspect(s) of his (or her) personal care and welfare. specify each aspect of that person’s personal care and welfare for which you seek the appointment of a welfare guardian This application is made on the grounds that— (a) name of the person in respect of whom the application is made \] wholly lacks the capacity to make or to communicate decisions relating to the aspects of his (or her) personal care and welfare specified above; and (b) the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of his (or her) personal care and welfare specified above. I make this application in my capacity as—(a) a specified relative of name of the person in respect of whom the application is made (b) the attorney of name of the person in respect of whom the application is made (c) a social worker employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989. (d) a medical practitioner. (e) a representative of \[name of group \], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section 6 of the Act. (f) the superintendent (or licensee, or supervisor, or other person in charge) of \[name of institution\], being the hospital (or home or other institution) in which \[name of the person in
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_531_v4.jpg)
+![PPPR 8 Application for appointment of welfare guardian, p2](261-family-courts-rules-2002/familysch9formpppr8g2.jpg) respect of whom the application is made\] is a patient (or resident) (g) the manager of the property of \[name of the person in respect of whom the application is made (h) a person granted leave of the Court to make this application. I say: (1) \[Name of the person in respect of whom the application is made\] is of or over the age of 18 years. (1) Name of the person in respect of whom the application is made is under the age of 20 years and is (or has been) married or in a civil union. (1) Name of the person in respect of whom the application is made is under the age of 20 years and has never been married or in a civil union. and has no parent or guardian living (or in in regular contact) with him (or her). (2) The proposed appointee is \[name\], \[address\], \[occupation\]. (3) The proposed appointee is of or over the age of 20 years. (4) Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to the application. Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_532_v2.jpg)
+![PPPR 8 Application for appointment of welfare guardian, p3](261-family-courts-rules-2002/familysch9formpppr8g3.jpg) Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. Information sheet A duly completed information sheet (in form PPPR 14) must accompany this application. Meaning of the term relative. The term relative, in relation to nay person, means, (a) the spouse, civil union partner, or de facto partner of that person; and (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a). Number of welfare guardians The Court must not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the Court is satisfied that it would be in the interests of that person to do so. Wishes of the person in respect of whom the application is made So far as is practicable in the circumstances, a Court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian. Periodic reviews of order If the Court makes an order, it will be required to specify in it a date by which the welfare guardian must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order,
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 8: amended, on 7 August 2008, by [rule 28](../2008/207-family-courts-amendment-rules-2008.md#DLM1425839) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Form PPPR 8 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
 - relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
 - Form PPPR 8 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
@@ -9724,14 +10030,16 @@ r [406](#DLM150111)
 
 ###### Sections [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) and [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_540_v4.jpg)
+![Form PPPR 12 Application for appointment of welfare guardian and manager in respect of applicant, p1](261-family-courts-rules-2002/familysch9formpppr12g1.jpg) \[Note: This form may be used only if the applicant seeks the order in respect of himself or herself.(Front page—Form PPPR 1) I, full name, apply, (a) for an order appointing a welfare guardian for me in relation to the following aspect(s) of my personal care and welfare: specify each aspect of your personal care and welfare for which you seek the assistance of a welfare guardian ; and (b) an order appointing 1 or more suitable persons (whether or not the person or persons proposed in this application) to act as manager of my property ( or as the manager of the following property of mine): specify the property that you wish to have managed This application is made on the grounds that— (a) I wholly lack the capacity to make or to communicate deci- sions relating to the aspects of my personal care and welfare specified above; and (b) the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of my personal care and welfare specified above; and (c) I wholly or partly) lack the competence to manage my own affairs in relation to my property. I say: (1) I am of or over the age of 18 years. Or (1) I am under the age of 18 years and I am (or have been) married or in a civil union. Or (1) I am under the age of 18 years, I have never been married, or in a civil union and I have no parent or guardian living (or in regular contact) with me. (2) I am domiciled (or ordinarily resident) in New Zealand.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_541_v2.jpg)
+![PPPR 12 Application for appointment of welfare guardian and manager in respect of applicant, p2](261-family-courts-rules-2002/familysch9formpppr12g2.jpg) or (2) I am neither domiciled nor ordinarily resident in New Zealand, but all of the property in respect of which I seek the order is situated in New Zealand. (3) The proposed appointee as a welfare guardian is \[full name\], or \[address\], \[occupation\], who is of or over the age of 20 years. (4) The proposed appointee as a manager is \[\[full name\], or \[address\], \[occupation\], who is of or over the age of 20 years. or (4) The proposed appointees as managers are \[full name of each of the proposed appointees. State, in respect of each of the proposed appointees, either that the proposed appointee is of or over the age of 20 years or that the proposed appointee is a trustee corporation\] (5) The proposed appointee as manager is not (or None of the proposed appointees as managers is) the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which I am a patient or resident. (6) Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_542_v2.jpg)
+![Form PPPR 12 Application for appointment of welfare guardian and manager in respect of applicant, p3](261-family-courts-rules-2002/familysch9formpppr12g3.jpg) Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately.If you need help, consult a lawyer or contact a Family Court office immediately. The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. A duly completed information sheet (in form PPPR 14) must accompany this application. Meaning of the term relative. The term relative, in relation to nay person, means, (a) the spouse, civil union partner, or de facto partner of that person; and (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a). Two or more managers If the Court appoints 2 or more managers, their responsibility is jointly held unless the Court orders otherwise. Periodic reviews of order If the Court makes an order, it will be required to specify a date by which the welfare or guardian or the manager (or managers or the welfare guardian and the manager(s)) must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 12: amended, on 7 August 2008, by [rule 29(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425840) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Schedule 9 form PPPR 12: amended, on 7 August 2008, by [rule 29(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425840) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Form PPPR 12 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
 - relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
 - Form PPPR 12 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
@@ -9746,16 +10054,18 @@ r [406](#DLM150111)
 
 ###### Sections [12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) and [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010), [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_543_v1.jpg)
+![Form PPPR 13 Application for appointment of welfare guardian and manager, p1](261-family-courts-rules-2002/familysch9formpppr13g1.jpg) \[Note: This form may be used only if the applicant seeks the order in respect of some other person. I, \[full name\], apply (a) for an order appointing a welfare guardian for \[name of the person in respect of whom the application is made\] in relation to the following aspect(s) of his (or her) personal care and welfare: specify each aspect of that person’s personal care and welfare for which you seek the appointment of a welfare guardian\]; and (b) for an order appointing 1 or more suitable persons (whether or not the person or persons proposed in this application) to act as manager of the property of \[name of the person in respect of whom the application is made\] (or to act as the manager of the following property belonging to him (or her): specify the property in respect of which you seek the appointment of a manager. This application is made on the following grounds: (a) name of the person in respect of whom the application is made \] wholly lacks the capacity to make or to communicate decisions relating to the aspects of his (or her) personal care and welfare specified above; and (b) that the appointment of a welfare guardian is the only satisfactory way to ensure that appropriate decisions are made relating to the aspects of the personal care and welfare of \[name of the person in respect of whom the application is made \]; and (c) \[name of the person in respect of whom the application is made\] wholly (or partly) lacks the competence to manage his (or her) affairs in relation to his (or her) property.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_544_v4.jpg)
+![Form PPPR 13 Application for appointment of welfare guardian and manager, p2](261-family-courts-rules-2002/familysch9formpppr13g2.jpg) I make this application in my capacity as— (a) a \[specified relative\] of \[name of the person in respect of whom the application is made\] (b) the attorney of \[name of the person in respect of whom the application is made\] (c) a social worker employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989. (d) a medical practitioner. (e) a representative of \[name of group \], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section 6 of the Act. (f) the superintendent (or licensee, or supervisor, or other person in charge) of \[name of institution\], being the hospital (or home or other institution) in which \[name of the person in respect of whom the application is made\], (g) a person granted leave of the Court to make this application. I say: 1 \[Name of the person in respect of whom the application is made\] is of or over the age of 18 years. or 1 Name of the person in respect of whom the application is made is under the age of 20 years and is (or has been) married or in a civil union. or 1 Name of the person in respect of whom the application is made is under the age of 20 years and has never been married or in a civil union. and has no parent or guardian living (or in regular contact) with him (or her). 2 Name of the person in respect of whom the application is made is domiciled (or ordinarily resident) in New Zealand. or
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_545_v2.jpg)
+![Form PPPR 13 Application for appointment of welfare guardian and manager, p3](261-family-courts-rules-2002/familysch9formpppr13g3.jpg) 2 Name of the person in respect of whom the application is made is neither domiciled nor ordinarily resident in New Zealand, but all of the property in respect of which I seek the order is situated in New Zealand. 3 The proposed appointee as a welfare guardian is \[full name\], or \[address\], \[occupation\], who is of or over the age of 20 years. 4 The proposed appointee as a manager is \[\[full name\], or \[address\], \[occupation\], who is of or over the age of 20 years. or 4 The proposed appointees as managers are \[full name of each of the proposed appointees. State, in respect of each of the proposed appointees, either that the proposed appointee is of or over the age of 20 years or that the proposed appointee is a trustee corporation 5 The proposed appointee as manager is not (or None of the proposed appointees as managers is) the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which Name of the person in respect of whom the application is madeis a patient or resident. 6 Set out sufficient information to inform the Court of the facts relied on to support the application. If you have any medical, psychiatric, or other reports that you wish the Court to consider, attach them to this application. Notes Advice If you need help, consult a lawyer or contact a Family Court office immediately.
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_546_v2.jpg)
+![Form PPPR 13 Application for appointment of welfare guardian and manager, p4](261-family-courts-rules-2002/familysch9formpppr13g4.jpg) Office hours The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive. Information sheet A duly completed information sheet (in form PPPR 14) must accompany this application. Meaning of the term relative. The term relative, in relation to nay person, means, (a) the spouse, civil union partner, or de facto partner of that person; and (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a). Two or more managers If the Court appoints 2 or more managers, their responsibility must be jointly held unless the Court orders otherwise. Periodic reviews of order If the Court makes an order, it will be required to specify in it a date by which the welfare guardian or the manager(s) (or the welfare guardian and the manager(s)) must apply to the Court for a review of the order. That date cannot be later than 3 years after the date of the order,
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 13: amended, on 7 August 2008, by [rule 30(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425841) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Schedule 9 form PPPR 13: amended, on 7 August 2008, by [rule 30(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425841) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Form PPPR 13 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “or in a civil union” after “married” in both places it appears.
 - relative: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3).
 - Form PPPR 13 was amended, as from 1 August 2007, by rule [4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) Family Courts Amendment Rules 2007 (SR 2007/197) by substituting “18 years” for “20 years” in each place it appears.
@@ -9881,3 +10191,17 @@ These rules, which come into force on 21 October 2002, regulate the practice and
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 19 September 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the Family Courts Rules 2002 as at 7 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Family Courts Amendment Rules 2008](../2008/207-family-courts-amendment-rules-2008.md#DLM1425800) (SR 2008/207)
