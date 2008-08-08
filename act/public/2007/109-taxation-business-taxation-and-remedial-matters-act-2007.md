@@ -9,9 +9,9 @@ assent: "2007-12-19"
 
 # Taxation (Business Taxation and Remedial Matters) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2008
+**Version as at:** 8 August 2008
 
 **Assent:** 19 December 2007
 
@@ -149,13 +149,13 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 2008-04-01
 
-[Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443) [Health (Drinking Water) Amendment Act 2007](92-health-drinking-water-amendment-act-2007.md#DLM969834) Income Tax Act 2007
+[Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443) [Health (Drinking Water) Amendment Act 2007](92-health-drinking-water-amendment-act-2007.md#DLM969834) [Income Tax Act 2007](97-income-tax-act-2007.md#DLM1512300)
 
 (21) Sections [14](#DLM1171726), [15](#DLM1171730), [21](#DLM1171740), [36](#DLM1171771), [37](#DLM1171772), [137](#DLM1171982), [182(32)](#DLM1172067), [183](#DLM1172135), [197(1) to (3)](#DLM1172156), [198](#DLM1172157), [303](#DLM1172348), [319](#DLM1172377), [320](#DLM1172380), [329](#DLM1172397), [343](#DLM1172426), [438(2)](#DLM1172636), [539](#DLM1172918), [550(42)](#DLM1172953), and come into force on 1 July 2008.
 
 2008-07-01
 
-[Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Income Tax (Withholding Payments) Regulations 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) Income Tax Act 2007
+[Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Income Tax (Withholding Payments) Regulations 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) [Income Tax Act 2007](97-income-tax-act-2007.md#DLM1512300)
 
 (22) Sections [220(1)](#DLM1172188), [293](#DLM1172310), [297](#DLM1172336), and [298](#DLM1172337) come into force on the earlier of the following:
 
@@ -179,6 +179,7 @@ OIC or date below, whichever is earlier 2010-04-01
 
 - Section 2(20): amended (with effect from 19 December 2007), on 29 May 2008, by [section 60(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 2(21): amended (with effect from 19 December 2007), on 29 May 2008, by [section 60(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 2(22): sections 220(1), 293, 297 and 296 brought into force, on 8 August 2008, by the [Taxation (Business Taxation and Remedial Matters) Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/242-taxation-business-taxation-and-remedial-matters-act-commencement-order-2008.md#DLM1475200) (SR 2008/242).
 
 </details>
 
@@ -12265,12 +12266,14 @@ In the Income Tax Act 2007, the reference to the title of schedule 1 “Basic ta
 
 ### 1 General
 
-This is an eprint of the Taxation (Business Taxation and Remedial Matters) Act 2007. It incorporates all the amendments to the Taxation (Business Taxation and Remedial Matters) Act 2007 as at 29 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 25 February 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Taxation (Business Taxation and Remedial Matters) Act 2007. It incorporates all the amendments to the Taxation (Business Taxation and Remedial Matters) Act 2007 as at 8 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 25 February 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Taxation (Business Taxation and Remedial Matters) Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/242-taxation-business-taxation-and-remedial-matters-act-commencement-order-2008.md#DLM1475200) (SR 2008/242)
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 60(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117)
