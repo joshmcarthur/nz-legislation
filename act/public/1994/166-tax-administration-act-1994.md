@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 8 August 2008
 
 **Assent:** 20 December 1994
 
@@ -8986,6 +8986,10 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 - (fb) communicating to any person, being a member, an employee, or an agent of the Charities Commission, any information, being information—
   - (i) that the person is authorised by the Charities Commission to receive; and
   - (ii) that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the Charities Commission's powers or the performance of its functions and duties:
+- (fc) communicating to a person who is a member, employee, or agent, of the New Zealand Customs Service, information that—
+  - (i) the person is authorised by the New Zealand Customs Service to receive; and
+  - (ii) relates to a person who is liable to pay financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
+  - (iii) the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in [sections 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
 - (g) Communicating to any authorised person under section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) any information required for the purpose specified in subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [(2AA)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), or [(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of that section:
 - (gb) communicating to the chief executive of the New Zealand Customs Service under section [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) any information specified in subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of that section for the purpose set out in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of that section.
 - (h) Communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the Department) or any other function that may from time to time be lawfully conferred on the Commissioner:
@@ -9051,6 +9055,7 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 - Subsection (4)(f)(ii) was amended, as from 26 September 2006, by section [51(1)](../2006/42-child-support-amendment-act-2006.md#DLM381381) Child Support Amendment Act 2006 (2006 No 42) by adding the words “or section 85K”.
 - Subsection (4)(fa) was inserted, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114).
 - Subsection (4)(fb) was inserted, as from 1 November 2006, by section [71](../2005/39-charities-act-2005.md#DLM345513) Charities Act 2005 (2005 No 39). *See* clause [2](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410927) [Charities Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410920) (SR 2006/300).
+- Section 81(4)(fc): inserted, on 8 August 2008, by [section 220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (4)(g) was amended, as from 26 November 1998, by section [27](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433492) Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the expression “or (2A)”.
 - Subsection (4)(g) was amended, as from 15 December 2000, by section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/96-student-loan-scheme-amendment-act-no-2-2000.md) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) by inserting, after the expression “subsection (2)”, the expression “, (2AA),”.
 - Subsection (4)(gb) was inserted, as from 28 March 2007, by section [44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13).
@@ -21941,7 +21946,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 8 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
