@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 8 August 2008
 
 **Assent:** 17 May 1993
 
@@ -2328,6 +2328,8 @@ and the adverse action shall not be taken until the expiration of those 5 workin
 
 and the other adverse action must not be taken until expiration of those 5 working days.
 
+(1C) Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under [section 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
 (2) Nothing in subsection [(1)](#DLM297962) or subsection [(1A)](#DLM297962) or subsection [(1B)](#DLM297962) of this section prevents an agency from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
 (2A) Nothing in subsection [(1)](#DLM297962) prevents any sworn member of the police or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under section [280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and if, before executing the warrant, the individual concerned is—
@@ -2375,6 +2377,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - Subsection (1A) was amended, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96), by substituting the words “department for the time being responsible for the administration of the Social Security Act 1964” for the words “Department of Social Welfare”.
 - Subsection (1B) was inserted, as from 1 April 2005, by section [24(2)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(1B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 103(1C): inserted, on 8 August 2008, by [section 297](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172336) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) was amended, as from 30 June 1993, by section 2 Privacy Amendment Act 1993 (1993 No 59) by inserting the expression “or subsection (1A)” after the expression “subsection (1)”.
 - Subsection (2) was amended, as from 1 April 2005, by section [24(3)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) Taxation (Working for Families) Act 2004 (2004 No 52) by inserting the words “or subsection (1B)” after the expression “subsection (1A)”.
 - Subsection (2A) was inserted, as from 10 April 2006, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) Privacy Amendment Act 2006 (2006 No 11).
@@ -3195,7 +3198,7 @@ Section [97](#DLM297916)
 | [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | Section [78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) | Section [26A](../1977/61-citizenship-act-1977.md#DLM444014) |
 | [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) | Sections [180 to 180D](../2004/50-corrections-act-2004.md#DLM296572), [181](../2004/50-corrections-act-2004.md#DLM296574), [182](../2004/50-corrections-act-2004.md#DLM296576), and [204](../2004/50-corrections-act-2004.md#DLM297127) |
-| [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) \_\_\_\_ | Sections [280 to 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
+| [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) \_\_\_\_ | Sections [280 to 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
 | [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) \_\_\_\_ | Sections [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md),  and [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
 | [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) \_\_\_\_ | Section [263A](87-electoral-act-1993.md#DLM310476) and [263B](87-electoral-act-1993.md#DLM310479) |
 | [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) | Section [68](../1992/76-housing-restructuring-act-1992.md#DLM269892) |
@@ -3217,8 +3220,9 @@ Section [97](#DLM297916)
 - The item relating to the Births, Deaths, and Marriages Registration Act 1995 was inserted, as from 19 December 2002, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/59-births-deaths-and-marriages-registration-amendment-act-2002.md) Births, Deaths, and Marriages Registration Amendment Act 2002 (2002 No 59).
 - The item relating to the Citizenship Act 1977 was inserted, as from 19 December 2002, by section [4](../2002/62-citizenship-amendment-act-2002.md#DLM167886) Citizenship Amendment Act 2002 (2002 No 62).
 - The item relating to the Corrections Act 2004 was inserted, as from 1 June 2005, by section [205(2)(a)](../2004/50-corrections-act-2004.md#DLM297131) Corrections Act 2004 (2004 No 50). *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-- Schedule 3 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 by: (1) substituting “Customs and Excise Act 1996” for “Customs Act 1966” in the first column; and; (2) substituting “Section 280” for “Section 305B” in the second column.
 - Schedule 3 Corrections Act 2004: amended, on 9 April 2008, by [section 7(3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Schedule 3 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 by: (1) substituting “Customs and Excise Act 1996” for “Customs Act 1966” in the first column; and; (2) substituting “Section 280” for “Section 305B” in the second column.
+- Schedule 3 Customs and Excise Act 1996: amended, on 8 August 2008, by [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The item relating to the Customs and Excise Act 1996 was amended, as from 27 April 2002, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8), by substituting “Sections 280 and 280B” for “Section 280”.
 - The item relating to the Customs and Excise Act 1996 was amended, as from 10 April 2006, by section [5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) Privacy Amendment Act 2006 (2006 No 11) by substituting “Sections 280 to 280D” for “Sections 280 and 280B”.
 - The item relating to the Customs and Excise Act 1996 was amended, as from 28 March 2007, by section [43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting “Sections 280 to 280D and 280H” for “Sections 280 to 280D”.
@@ -3693,7 +3697,7 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 8 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3706,6 +3710,8 @@ Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../20
 Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914)
 
 Limited Partnerships Act 2008 (2008 No 1): [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 296 to 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172335)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
