@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 8 August 2008
 
 **Assent:** 4 June 1996
 
@@ -7702,6 +7702,107 @@ In sections [280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 </details>
 
+<a id="DLM1507300"></a>
+
+#### 280J Defined terms for sections 280K and 280L
+
+In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context otherwise requires,—
+
+**Commissioner** means the Commissioner of Inland Revenue as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
+**Department** means the Inland Revenue Department
+
+**financial support debt** means an amount owing to the Commissioner of—
+
+- (a) financial support as defined in [section 2](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991:
+- (b) a penalty or interest under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
+
+**identifying information** means personal information that identifies an individual
+
+**officer of the Department** has the meaning given to it by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
+**serious default** means the state of having an amount of financial support debt due and owing to the Commissioner of Inland Revenue and satisfying criteria agreed by the Commissioner and the Privacy Commissioner in consultation with the Chief Executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 280J: inserted, on 8 August 2008, by [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM1507313"></a>
+
+#### 280K Disclosure of arrival and departure information for purposes of Child Support Act 1991
+
+(1) The purpose of this section is to facilitate the exchange of information between the Customs and the Department for the purpose of assisting the Commissioner to—
+
+- (a) locate any person who is in serious default in the payment of any financial support debt; and
+- (b) take appropriate debt recovery action against that person.
+
+(2) For the purpose of this section, the Commissioner may supply any identifying information to the Chief Executive.
+
+(3) If, in relation to a person who is in serious default, identifying information is supplied in accordance with subsection (2), the Chief Executive may compare that information with any arrival and departure information held by the Customs that may relate to that person.
+
+(4) If the Customs has arrival or departure information relating to a person who is in serious default, the Chief Executive may, for the purpose of this section, supply to the Commissioner any of the following information held by the Customs:
+
+- (a) the person's name:
+- (b) the person's date of birth:
+- (c) the person's tax file number:
+- (d) the time and date on which the person arrived in New Zealand or, as the case may be, departed from New Zealand:
+- (e) information provided by the person when arriving in New Zealand or, as the case may be, departing from New Zealand.
+
+(5) The Chief Executive and the Commissioner may, for the purpose of this section, determine by written agreement between them—
+
+- (a) the frequency with which information may be supplied:
+- (b) the form in which information may be supplied:
+- (c) the method by which information may be supplied.
+
+<details><summary>Amendment history</summary>
+
+- Section 280K: inserted, on 8 August 2008, by [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM1507314"></a>
+
+#### 280L Direct access to arrival and departure information for purposes of Child Support Act 1991
+
+(1) The purpose of this section is to facilitate the Department's access to information stored in a database for the purpose of assisting the Commissioner to—
+
+- (a) locate any person who is in serious default in the payment of any financial support debt:
+- (b) take appropriate debt recovery action against that person.
+
+(2) The Chief Executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the Chief Executive and the Commissioner.
+
+(3) In accessing a database for the purpose of this section, the Commissioner—
+
+- (a) may only search for arrival or departure information relating to preselected persons who are of interest to the Commissioner; and
+- (b) must not search for—
+  - (i) any information other than arrival or departure information:
+  - (ii) any information about a person who is not in serious default.
+
+(4) The Commissioner must take all reasonable steps to ensure that—
+
+- (a) only persons with appropriate powers delegated to them by the Commissioner—
+  - (i) have access to the database; and
+  - (ii) use the database; and
+- (b) a record is kept of—
+  - (i) every occasion on which persons access a database; and
+  - (ii) the reason for accessing the database; and
+  - (iii) the identity of the person who accessed the database; and
+- (c) every person who accesses a database for the purpose of this section complies with subsection (3).
+
+(5) In this section,—
+
+**access a database** includes remote access to a database
+
+**database** means any information recording system used by the Customs to store arrival or departure information.
+
+<details><summary>Amendment history</summary>
+
+- Section 280L: inserted, on 8 August 2008, by [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM380152"></a>
 
 #### 281 Disclosure of information overseas
@@ -9127,7 +9228,7 @@ Section [308](#DLM380210)
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 8 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -9142,6 +9243,8 @@ Land Transport Management Amendment Act 2008 (2008 No 47) [section 49](../2008/4
 Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md)
 
 [Customs and Excise (Social Assistance) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) (2008 No 25)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310)
 
 Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md)
 
