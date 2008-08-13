@@ -9,11 +9,19 @@ assent: "2000-06-27"
 
 # Parliamentary Service Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2008-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 August 2008
 
 **Assent:** 27 June 2000
 
-The Parliament of New Zealand enacts as follows:
+**Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Parliamentary Service.
 
 <a id="DLM55843"></a>
 
@@ -42,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the building known as Bowen House situated on the corner of Lambton Quay and Bowen Street in Wellington; or
 - (b) any land adjoining that building
 
-**department** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**department** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
 **Deputy Speaker** means—
 
@@ -53,23 +61,23 @@ In this Act, unless the context otherwise requires,—
 
 **Leader of the House** means the Leader of the House of Representatives
 
-**Parliamentary Corporation** or **Corporation** means the body corporate established by section [27](#DLM56312)
+**Parliamentary Corporation** or **Corporation** means the body corporate established by [section 27](#DLM56312)
 
-**parliamentary precincts** means all of the following
+**parliamentary precincts** means all of the following:
 
-- (a) the land described in Schedule [3](#DLM56370):
+- (a) the land described in [Schedule 3](#DLM56370):
 - (b) land and premises that are subject to the Bowen House lease:
-- (c) any other land or premises added to the parliamentary precincts by a resolution of the House of Representatives under section [25](#DLM56309)
+- (c) any other land or premises added to the parliamentary precincts by a resolution of the House of Representatives under [section 25](#DLM56309)
 
-**Parliamentary Service** or **Service** means the Parliamentary Service continued by section [6](#DLM55883)
+**Parliamentary Service** or **Service** means the Parliamentary Service continued by [section 6](#DLM55883)
 
-**Parliamentary Service Commission** or **Commission** means the Parliamentary Service Commission established by section [13](#DLM55894)
+**Parliamentary Service Commission** or **Commission** means the Parliamentary Service Commission established by [section 13](#DLM55894)
 
-**Public Service** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**Public Service** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
 **recognised party** means a political party for the time being recognised for parliamentary purposes under the Standing Orders of the House of Representatives
 
-**review committee** means a committee that is for the time being established under section [20](#DLM56302)
+**review committee** means a committee that is for the time being established under [section 20](#DLM56302)
 
 **Speaker** means—
 
@@ -100,7 +108,7 @@ This Act binds the Crown.
 
 ## Part 2 Delivery of services and funding entitlements for House of Representatives and its members
 
-### Parliamentary service
+### Parliamentary Service
 
 <a id="DLM55883"></a>
 
@@ -131,12 +139,12 @@ The principal duties of the Parliamentary Service are—
 
 (1) The Speaker must, in each financial year, give the Parliamentary Service written directions as to both—
 
-- (a) the nature of the services to be provided, under section [7(a)](#DLM55884), in the next financial year; and
+- (a) the nature of the services to be provided, under [section 7(a)](#DLM55884), in the next financial year; and
 - (b) the objectives to be achieved by the Service by providing those services.
 
 (2) The Service must act in accordance with those directions.
 
-(3) Whenever the Speaker proposes to give directions under subsection [(1)](#DLM55885) or section [7](#DLM55884), the Speaker must take into account any relevant advice and any relevant recommendation given or made by the Parliamentary Service Commission under section [14(1)(a)](#DLM55895) or [(b)](#DLM55895).
+(3) Whenever the Speaker proposes to give directions under subsection (1) or [section 7](#DLM55884), the Speaker must take into account any relevant advice and any relevant recommendation given or made by the Parliamentary Service Commission under [section 14(1)(a) or (b)](#DLM55895).
 
 <a id="DLM55886"></a>
 
@@ -154,6 +162,95 @@ The principal duties of the Parliamentary Service are—
 (3) This Act does not limit the provision to the House of Representatives or to members of Parliament of administrative and support services by any other department or other instrument of the Crown.
 
 1985 No 128 s 4
+
+<a id="DLM1509601"></a>
+
+#### 9A Application of section 9C to electoral candidates
+
+(1) If a person vacates the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of a polling day but is a candidate in the general election concerned, [section 9C](#DLM1509603) applies to him or her at any time if (and only if) the time is between the close of the polling day and—
+
+- (a) in the case of a person who is a candidate for a seat in the House of Representatives representing an electoral district, the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district:
+- (b) in the case of a person whose name is specified in a party list, the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Chief Electoral Officer declares candidates to be elected in the election.
+
+(2) If a candidate at a by-election is the former member of Parliament whose vacation of the seat concerned caused the by-election to be required, [section 9C](#DLM1509603) applies to him or her at any time if (and only if) the time is between the close of the polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district concerned.
+
+(3) If a candidate at a general election for a seat in the House of Representatives representing an electoral district did not vacate the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of the polling day for the election, [section 9C](#DLM1509603) applies to him or her at any time if (and only if)—
+
+- (a) the preliminary results made available by the Chief Electoral Officer on polling day or the day after indicate that—
+  - (i) he or she received more votes than any other candidate for the seat; or
+  - (ii) he or she is one of 2 or more candidates who received a number of votes that is equal, and greater than the number of votes received by any other candidate for the seat; and
+- (b) the time is between the close of polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district.
+
+(4) If a candidate at a general election whose name is specified in a party list did not vacate the office of member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 at the close of the polling day for the election, [section 9C](#DLM1509603) applies to him or her at any time if (and only if)—
+
+- (a) the preliminary results made available by the Chief Electoral Officer on polling day or the day after indicate that the Chief Electoral Officer would under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993 declare him or her to be elected in the election if the results of the official count were the same as those preliminary results; and
+- (b) the time is between the close of polling day and the day on which, under [section 193(5)](../1993/87-electoral-act-1993.md#DLM310045) of the Electoral Act 1993, the Chief Electoral Officer declares candidates to be elected in the election.
+
+(5) If a candidate at a by-election is neither a member of Parliament nor the former member of Parliament whose vacation of the seat concerned caused the by-election to be required, [section 9C](#DLM1509603) applies to him or her at any time if (and only if)—
+
+- (a) the preliminary results made available by the Chief Electoral Officer on polling day or the day after indicate that—
+  - (i) he or she received more votes than any other candidate for the seat; or
+  - (ii) he or she is one of 2 or more candidates who received a number of votes that is equal, and greater than the number of votes received by any other candidate for the seat; and
+- (b) the time is between the close of polling day and the day on which a person (whether that person or some other person) is, under [section 179](../1993/87-electoral-act-1993.md#DLM309893) of the Electoral Act 1993, declared elected to represent the district.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 13 August 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) of the Parliamentary Service Amendment Act 2008 (2008 No 57).
+
+</details>
+
+<a id="DLM1509602"></a>
+
+#### 9B Speaker may give directions for provision of services and funding for parliamentary purposes in relation to certain electoral candidates
+
+(1) The Speaker may give directions on the extent to which administrative and support services are to be provided, and how the payment of funding entitlements for parliamentary purposes is to be administered, in relation to people to whom [section 9C](#DLM1509603) applies.
+
+(2) Directions—
+
+- (a) may apply to all people to whom [section 9C](#DLM1509603) applies, or may apply differently to—
+  - (i) people of different descriptions:
+  - (ii) the holders or former holders of different offices; and
+- (b) may state criteria to which the General Manager is to have regard in providing services and administering the payment of funding entitlements for parliamentary purposes.
+
+(3) A direction may provide that the General Manager is to determine whether some or all of the criteria stated in it have been met.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 13 August 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) of the Parliamentary Service Amendment Act 2008 (2008 No 57).
+
+</details>
+
+<a id="DLM1509603"></a>
+
+#### 9C Provision of services and funding for parliamentary purposes in relation to certain electoral candidates
+
+While (by virtue of [section 9A](#DLM1509601)) this section applies to a person,—
+
+- (a) administrative and support services must be provided in respect of him or her in accordance with directions under [section 9B(1)](#DLM1509602); and
+- (b) the payment of funding entitlements for parliamentary purposes must be administered accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 9C: inserted, on 13 August 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) of the Parliamentary Service Amendment Act 2008 (2008 No 57).
+
+</details>
+
+<a id="DLM1509604"></a>
+
+#### 9D Speaker to take into account advice and recommendations of Commission
+
+(1) It is a function of the Parliamentary Service Commission to advise the Speaker on—
+
+- (a) the nature of the services to be provided under [section 9C(a)](#DLM1509603); and
+- (b) the objectives to be achieved by the Service by providing those services.
+
+(2) In giving directions under [section 9B(1)](#DLM1509602), the Speaker must take into account any relevant advice and any relevant recommendation given or made by the Parliamentary Service Commission under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 9D: inserted, on 13 August 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) of the Parliamentary Service Amendment Act 2008 (2008 No 57).
+
+</details>
 
 ### General Manager of Parliamentary Service
 
@@ -176,7 +273,7 @@ The General Manager is responsible to the Speaker for each of the following matt
 - (c) the general conduct of the Service:
 - (d) the efficient, effective, and economical management of the activities of the Service.
 
-[1988 No 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) s [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+1988 No 20 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 ### Further provisions relating to Parliamentary Service
 
@@ -184,7 +281,7 @@ The General Manager is responsible to the Speaker for each of the following matt
 
 #### 12 Further provisions relating to Parliamentary Service
 
-Schedule [1](#DLM56330) applies in relation to the Parliamentary Service.
+[Schedule 1](#DLM56330) applies in relation to the Parliamentary Service.
 
 <a id="DLM55892"></a>
 
@@ -233,24 +330,24 @@ There is a commission called the Parliamentary Service Commission.
 - (a) the Speaker:
 - (b) the Leader of the House or a member of Parliament nominated from time to time by the Leader of the House:
 - (c) the Leader of the Opposition or a member of Parliament nominated from time to time by the Leader of the Opposition:
-- (d) such number of members of Parliament as are appointed from time to time by resolution of the House of Representatives, that number to be determined in accordance with subsection [(2)](#DLM55896).
+- (d) such number of members of Parliament as are appointed from time to time by resolution of the House of Representatives, that number to be determined in accordance with subsection (2).
 
-(2) The number of members to be appointed under subsection [(1)(d)](#DLM55896) is to be determined as follows:
+(2) The number of members to be appointed under subsection (1)(d) is to be determined as follows:
 
 - (a) one member for each recognised party that is represented in the House of Representatives by 1 or more members; and
 - (b) an additional member for each recognised party that—
   - (i) is represented in the House of Representatives by 30 or more members; and
   - (ii) does not include among its members the Speaker, the Leader of the House, or the Leader of the Opposition.
 
-(3) No person who holds office as a Minister of the Crown or as a Parliamentary Under-Secretary may be appointed under subsection [(1)(d)](#DLM55896) as a member of the Commission.
+(3) No person who holds office as a Minister of the Crown or as a Parliamentary Under-Secretary may be appointed under subsection (1)(d) as a member of the Commission.
 
-(4) No person may be appointed under subsection [(1)(d)](#DLM55896) unless the person is a member of the recognised party in respect of which the appointment is made.
+(4) No person may be appointed under subsection (1)(d) unless the person is a member of the recognised party in respect of which the appointment is made.
 
 (5) Past service on the Commission is no bar to nomination or appointment as a member of the Commission.
 
 (6) To avoid any doubt, every member of Parliament who acts as a member of the Commission is, in so acting, acting in his or her official capacity as a member of Parliament.
 
-1985 No 128 s 7; [1996 No 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) s [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+1985 No 128 s 7; 1996 No 46 [s 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
 
 <a id="DLM55897"></a>
 
@@ -264,13 +361,13 @@ There is a commission called the Parliamentary Service Commission.
 
 #### 17 Vacation of office by nominated or appointed members
 
-(1) A member of the Parliamentary Service Commission who holds office because of a nomination under section [15(1)(b)](#DLM55896) or [(c)](#DLM55896) ceases to be a member of the Commission if 1 of the following events occurs:
+(1) A member of the Parliamentary Service Commission who holds office because of a nomination under [section 15(1)(b) or (c)](#DLM55896) ceases to be a member of the Commission if one of the following events occurs:
 
 - (a) the person by whom that member was nominated revokes the nomination of that member or nominates, instead of that member, another member of Parliament:
 - (b) Parliament is dissolved or expires:
 - (c) the member ceases to be a member of Parliament before Parliament is dissolved or expires.
 
-(2) A member of the Commission who holds office under section [15(1)(d)](#DLM55896) ceases to be a member of the Commission if 1 of the following events occurs:
+(2) A member of the Commission who holds office under [section 15(1)(d)](#DLM55896) ceases to be a member of the Commission if one of the following events occurs:
 
 - (a) the House of Representatives rescinds the resolution by which the member was appointed or resolves to appoint to the Commission, instead of that member, another member of Parliament:
 - (b) the member is appointed as a Minister of the Crown or as a Parliamentary Under-Secretary:
@@ -291,9 +388,9 @@ There is a commission called the Parliamentary Service Commission.
 - (b) the Leader of the House or a person nominated from time to time by the Leader of the House:
 - (c) the Leader of the Opposition or a person nominated from time to time by the Leader of the Opposition.
 
-(2) No person may be nominated under subsection [(1)(b)](#DLM55899) or [(c)](#DLM55899) unless the person is a member of Parliament or was, at the dissolution or expiry of the Parliament, a member of Parliament.
+(2) No person may be nominated under subsection (1)(b) or (c) unless the person is a member of Parliament or was, at the dissolution or expiry of the Parliament, a member of Parliament.
 
-(3) The Speaker continues to be the chairperson of the Commission throughout the period specified in subsection [(1)](#DLM55899).
+(3) The Speaker continues to be the chairperson of the Commission throughout the period specified in subsection (1).
 
 1985 No 128 s 10
 
@@ -301,7 +398,7 @@ There is a commission called the Parliamentary Service Commission.
 
 #### 19 Further provisions relating to Commission
 
-Schedule [2](#DLM56356) applies in relation to the Parliamentary Service Commission.
+[Schedule 2](#DLM56356) applies in relation to the Parliamentary Service Commission.
 
 ### Review committee
 
@@ -319,7 +416,7 @@ Schedule [2](#DLM56356) applies in relation to the Parliamentary Service Commiss
 (3) Before appointing a person to the review committee, the Speaker must—
 
 - (a) consult with the Parliamentary Service Commission about the proposed appointment; and
-- (b) take into account any relevant recommendation made by the Commission under section [14(1)(c)](#DLM55895).
+- (b) take into account any relevant recommendation made by the Commission under [section 14(1)(c)](#DLM55895).
 
 (4) The Speaker may appoint persons to the review committee on any terms and conditions, including terms and conditions as to remuneration and travelling allowances, that the Speaker considers appropriate.
 
@@ -364,10 +461,10 @@ Schedule [2](#DLM56356) applies in relation to the Parliamentary Service Commiss
 
 #### 23 Parliament grounds
 
-The land described in Schedule [3](#DLM56370) is declared—
+The land described in [Schedule 3](#DLM56370) is declared—
 
 - (a) to be vested in fee simple in Her Majesty the Queen for parliamentary purposes; and
-- (b) to be held under the [Public works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) as if the whole of that land had been set apart for those purposes under that Act.
+- (b) to be held under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) as if the whole of that land had been set apart for those purposes under that Act.
 
 <a id="DLM56308"></a>
 
@@ -375,7 +472,7 @@ The land described in Schedule [3](#DLM56370) is declared—
 
 (1) On the commencement of this Act, the interests, licences, and rights of the Parliamentary Service Commission under the Bowen House lease cease to be vested in the Parliamentary Service Commission, and vest instead in the Parliamentary Corporation.
 
-(2) No person is entitled to terminate, alter, or otherwise affect in any way the interests, licences, and rights vested in the Parliamentary Corporation by subsection [(1)](#DLM56308), simply because of the vesting under that subsection.
+(2) No person is entitled to terminate, alter, or otherwise affect in any way the interests, licences, and rights vested in the Parliamentary Corporation by subsection (1), simply because of the vesting under that subsection.
 
 (3) The General Manager must keep a copy of the lease at the General Manager's office.
 
@@ -390,11 +487,11 @@ The land described in Schedule [3](#DLM56370) is declared—
 - (a) add any land or premises to the parliamentary precincts; or
 - (b) exclude from the parliamentary precincts any land or premises that are part of the parliamentary precincts by virtue of this Act.
 
-(2) The House of Representatives may at any time revoke, vary, or modify a resolution under subsection [(1)](#DLM56309).
+(2) The House of Representatives may at any time revoke, vary, or modify a resolution under subsection (1).
 
 (3) No land or premises may be added under this section to the parliamentary precincts unless the Crown or the Parliamentary Corporation holds, on the date on which the resolution takes effect, an interest in the land or premises.
 
-(4) Any resolution made under subsection [(1)](#DLM56309) must be printed and published in accordance with the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), but is not a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(4) Any resolution made under subsection (1) must be printed and published in accordance with the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), but is not a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <a id="DLM56310"></a>
 
@@ -416,7 +513,7 @@ The land described in Schedule [3](#DLM56370) is declared—
 
 (3) The Parliamentary Corporation may exercise its powers only for the purpose of performing its functions.
 
-(4) Subsection [(2)](#DLM56312) is subject to section [31](#DLM56316).
+(4) Subsection (2) is subject to [section 31](#DLM56316).
 
 <a id="DLM56313"></a>
 
@@ -435,16 +532,16 @@ The Parliamentary Corporation has the following functions:
 
 - (a) the Speaker:
 - (b) the General Manager:
-- (c) two members of the Parliamentary Service Commission (other than the Speaker) appointed by the Commission.
+- (c) 2 members of the Parliamentary Service Commission (other than the Speaker) appointed by the Commission.
 
-(2) A member of the Corporation who holds office under subsection [(1)(c)](#DLM56314) ceases to be a member if 1 of the following events occurs:
+(2) A member of the Corporation who holds office under subsection (1)(c) ceases to be a member if one of the following events occurs:
 
 - (a) the Parliamentary Service Commission revokes the appointment of the member or appoints, instead of that member, another person:
 - (b) the member ceases to be a member of the Parliamentary Service Commission.
 
-(3) Despite subsection [(2)(b)](#DLM56314), a member of the Corporation who holds office under subsection [(1)(c)](#DLM56314) immediately before the dissolution or expiry of Parliament continues to hold office until the first meeting of the House of Representatives after the general election of its members.
+(3) Despite subsection (2)(b), a member of the Corporation who holds office under subsection (1)(c) immediately before the dissolution or expiry of Parliament continues to hold office until the first meeting of the House of Representatives after the general election of its members.
 
-(4) A member of the Corporation who holds office under subsection [(1)(c)](#DLM56314) may, by written notice to the chairperson of the Corporation, resign the office at any time.
+(4) A member of the Corporation who holds office under subsection (1)(c) may, by written notice to the chairperson of the Corporation, resign the office at any time.
 
 <a id="DLM56315"></a>
 
@@ -462,7 +559,7 @@ The Parliamentary Corporation has the following functions:
 - (b) grant leases, tenancies, sub-leases, licences, or sub-licences over land or buildings or parts of buildings held by the Parliamentary Corporation, and create easements and restrictive covenants over such land or buildings, and accept surrenders or partial surrenders of interests granted by the Corporation:
 - (c) incur other obligations relevant to the duties and functions of the Parliamentary Service.
 
-(2) This section does not limit the generality of section [27](#DLM56312).
+(2) This section does not limit the generality of [section 27](#DLM56312).
 
 1985 No 128 s 6A
 
@@ -476,7 +573,7 @@ The Parliamentary Corporation has no power to borrow money.
 
 #### 32 Further provisions relating to Parliamentary Corporation
 
-Schedule [4](#DLM56372) applies in relation to the Parliamentary Corporation.
+[Schedule 4](#DLM56372) applies in relation to the Parliamentary Corporation.
 
 <a id="DLM56318"></a>
 
@@ -509,7 +606,7 @@ When there is a vacancy in the office of Speaker or when the Speaker is (for wha
 
 #### 35 Status of delegations
 
-(1) The Speaker is not prevented from exercising or performing any function, duty, or power delegated under section [34](#DLM56321).
+(1) The Speaker is not prevented from exercising or performing any function, duty, or power delegated under [section 34](#DLM56321).
 
 (2) The Speaker may revoke a delegation at any time by written notice to the delegate.
 
@@ -524,27 +621,27 @@ When there is a vacancy in the office of Speaker or when the Speaker is (for wha
 
 <a id="DLM56324"></a>
 
-#### 36 Amendment to [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
+#### 36 Amendment to Ombudsmen Act 1975
 
-Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) is amended by omitting the item “The Parliamentary Service Commission.”, and substituting the item “The Parliamentary Service.”
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431296).*
 
 <a id="DLM56325"></a>
 
-#### 37 Amendment to [Higher Salaries Commission Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636)
+#### 37 Amendment to Higher Salaries Commission Act 1977
 
-Schedule [4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452) of the [Higher Salaries Commission Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) is amended by inserting, after the item relating to the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives, the item “General Manager of the Parliamentary Service.”
+*Amendment(s) incorporated in the [Act(s)](../1977/110-higher-salaries-commission-act-1977.md#DLM16452).*
 
 <a id="DLM56326"></a>
 
-#### 38 Amendment to [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
+#### 38 Amendment to Official Information Act 1982
 
-Section [2(1)](../1982/156-official-information-act-1982.md#DLM64790) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) is amended by omitting from paragraph (a) of the definition of **organisation** the words “(other than the Parliamentary Service Commission)”, and substituting the words “(other than the Parliamentary Service)”.
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM64790).*
 
 <a id="DLM56327"></a>
 
-#### 39 Amendment to [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
+#### 39 Amendment to Public Finance Act 1989
 
-Section [82(3)](../1989/44-public-finance-act-1989.md#DLM163164) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) is amended by omitting the expression “9(2)(i)”, and substituting the expression “9(2A)(f)”.
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163164).*
 
 ### Repeals
 
@@ -552,7 +649,7 @@ Section [82(3)](../1989/44-public-finance-act-1989.md#DLM163164) of the [Public 
 
 #### 40 Repeals
 
-(1) The enactments specified in Schedule [5](#DLM56384) are repealed.
+(1) The enactments specified in [Schedule 5](#DLM56384) are repealed.
 
 (2) Without limiting the provisions of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), it is declared that the repeal of the Parliamentary Service Amendment Act 1991 does not affect the rights that any person has by virtue of section 9 of that Act.
 
@@ -560,11 +657,9 @@ Section [82(3)](../1989/44-public-finance-act-1989.md#DLM163164) of the [Public 
 
 ## Schedule 1 Provisions applying in respect of Parliamentary Service
 
-s [12](#DLM55891)
+[s 12](#DLM55891)
 
-<a id="DLM56331"></a>
-
-###### General Manager and acting General Manager
+### General Manager and Acting General Manager
 
 <a id="DLM56332"></a>
 
@@ -576,7 +671,7 @@ s [12](#DLM55891)
 - (b) a member of the Parliamentary Service Commission appointed for the purpose by the Leader of the House:
 - (c) a member of the Parliamentary Service Commission appointed for the purpose by the Leader of the Opposition:
 - (d) the State Services Commissioner:
-- (e) not more than 2 additional members appointed by the members specified in paragraphs [(a) to (d)](#DLM56332), if those members decide, in a particular case, that the exercise of the power conferred by this paragraph is appropriate.
+- (e) not more than 2 additional members appointed by the members specified in paragraphs (a) to (d), if those members decide, in a particular case, that the exercise of the power conferred by this paragraph is appropriate.
 
 (2) The committee may examine applicants and seek advice from any sources it considers relevant.
 
@@ -590,7 +685,7 @@ s [12](#DLM55891)
 - (a) may from time to time invite any person it thinks fit to assist it in its deliberations; and
 - (b) may, except as otherwise specified in this clause, regulate its own procedure.
 
-1985 No 128 s 35(2)-(6)
+1985 No 128 s 35(2)–(6)
 
 <a id="DLM56333"></a>
 
@@ -608,11 +703,11 @@ No person may be appointed as the General Manager of the Parliamentary Service u
 
 (2) The terms and conditions of employment of the General Manager (other than remuneration) are determined from time to time by the State Services Commissioner with the agreement of the Speaker.
 
-[1988 No 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) s [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
+1988 No 126 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission” in both places where they appear.
+- Schedule 1 clause 3(1): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -622,12 +717,12 @@ No person may be appointed as the General Manager of the Parliamentary Service u
 
 (1) The General Manager is appointed for a term of 5 years; but is eligible for reappointment from time to time.
 
-(2) When the term for which a person has been appointed as General Manager expires, that person, unless sooner vacating or removed from office under clause [5](#DLM56337), continues to hold office until—
+(2) When the term for which a person has been appointed as General Manager expires, that person, unless sooner vacating or removed from office under [clause 5](#DLM56337), continues to hold office until—
 
 - (a) that person is reappointed; or
 - (b) a successor to that person is appointed.
 
-[1988 No 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
+1988 No 126 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
 
 <a id="DLM56337"></a>
 
@@ -645,36 +740,34 @@ The State Services Commissioner may, with the agreement of the Speaker, for just
 
 (2) A person whom the Speaker directs must be an employee of the Parliamentary Service or an employee of a department.
 
-(3) The Speaker may give a direction before the occurrence of any vacancy or absence referred to in subclause [(1)](#DLM56338) or while the vacancy or absence continues.
+(3) The Speaker may give a direction before the occurrence of any vacancy or absence referred to in subclause (1) or while the vacancy or absence continues.
 
 (4) No direction and no act done by a person acting under a direction given under this clause may, in a proceeding, be questioned on the ground that the occasion for the direction had not arisen or had ceased or on the ground that the person had not been appointed to a position to which the direction relates.
 
 1985 No 128 s 34
 
-<a id="DLM56339"></a>
-
-###### Employment in Parliamentary Service
+### Employment in Parliamentary Service
 
 <a id="DLM56340"></a>
 
-#### 7 Application of [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+#### 7 Application of State Sector Act 1988
 
-(1) The provisions of Parts [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) apply in respect of employment within the Parliamentary Service as if—
+(1) The provisions of [Parts 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply in respect of employment within the Parliamentary Service as if—
 
 - (a) the Service were a department; and
 - (b) all references to the chief executive were references to the General Manager.
 
 (2) Nothing in any other Part of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) applies in respect of the Service or persons employed in the Service.
 
-(3) Subclause [(2)](#DLM56340) is subject to clause [15](#DLM56352).
+(3) Subclause (2) is subject to [clause 15](#DLM56352).
 
-(4) Despite section [68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the General Manager is responsible for negotiating a collective agreement under the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316) and the General Manager must consult with the State Services Commissioner about the conditions of employment to be included in the collective agreement.
+(4) Despite [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the General Manager is responsible for negotiating a collective agreement under the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316) and the General Manager must consult with the State Services Commissioner about the conditions of employment to be included in the collective agreement.
 
 1985 No 128 s 39
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was inserted, as from 25 January 2005, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Schedule 1 clause 7(4): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 </details>
 
@@ -696,13 +789,13 @@ The State Services Commissioner may, with the agreement of the Speaker, for just
 
 (4) Every person appearing to act under a delegation is, in the absence of proof to the contrary, to be regarded as acting in accordance with the terms of the delegation.
 
-1985 No 128 s 31(1)-(4)
+1985 No 128 s 31(1)–(4)
 
 <a id="DLM56343"></a>
 
 #### 9 Status of delegations
 
-(1) The General Manager is not prevented from exercising or performing any function, duty, or power delegated under clause [8](#DLM56342).
+(1) The General Manager is not prevented from exercising or performing any function, duty, or power delegated under [clause 8](#DLM56342).
 
 (2) The General Manager may revoke a delegation at any time by written notice to the delegate.
 
@@ -723,9 +816,7 @@ For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-sup
 
 1985 No 128 s 44
 
-<a id="DLM56345"></a>
-
-###### Parliamentary library
+### Parliamentary Library
 
 <a id="DLM56346"></a>
 
@@ -739,9 +830,9 @@ The Parliamentary Library forms part of the Parliamentary Service.
 
 #### 12 Functions of Parliamentary Library
 
-(1) The general function of the Parliamentary Library is to provide to the persons specified in subclause [(2)](#DLM56347) the library, information, research, and reference services required by the General Manager.
+(1) The general function of the Parliamentary Library is to provide to the persons specified in subclause (2) the library, information, research, and reference services required by the General Manager.
 
-(2) The Parliamentary Library must provide the services referred to in subclause [(1)](#DLM56347) to the following persons:
+(2) The Parliamentary Library must provide the services referred to in subclause (1) to the following persons:
 
 - (a) members of Parliament:
 - (b) officers of the House of Representatives:
@@ -758,27 +849,23 @@ The Parliamentary Library forms part of the Parliamentary Service.
 
 (1) The head of the Parliamentary Library (called the Parliamentary Librarian) is an employee of the Parliamentary Service.
 
-(2) Before appointing a person to the position of Parliamentary Librarian, the General Manager must consult with any committee, established under clause [8](#DLM56342) of Schedule [2](#DLM56356), that is responsible for providing advice on the Parliamentary Library.
+(2) Before appointing a person to the position of Parliamentary Librarian, the General Manager must consult with any committee, established under [clause 8](#DLM56342) of Schedule 2, that is responsible for providing advice on the Parliamentary Library.
 
 (3) The holder of the position of Parliamentary Librarian is responsible to the General Manager.
 
 1985 No 128 s 51
 
-<a id="DLM56349"></a>
-
-###### Audits and reviews of Parliamentary Service
+### Audits and reviews of Parliamentary Service
 
 <a id="DLM56350"></a>
 
 #### 14 Audit
 
-The Parliamentary Service Commission is a public entity as defined in section [4](../2001/10-public-audit-act-2001.md#DLM88548) of the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) and, in accordance with that Act, the Auditor-General is its auditor.
-
-1985 No 128 s 55
+The Parliamentary Service Commission is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 <details><summary>Amendment history</summary>
 
-- Clause 14 was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+- Schedule 1 clause 14: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -786,18 +873,16 @@ The Parliamentary Service Commission is a public entity as defined in section [4
 
 #### 15 Functions of State Services Commissioner in relation to Parliamentary Service
 
-(1) The State Services Commissioner may from time to time, at the request of the Speaker, exercise in respect of the Parliamentary Service any of the functions conferred on the State Services Commissioner by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) The State Services Commissioner may from time to time, at the request of the Speaker, exercise in respect of the Parliamentary Service any of the functions conferred on the State Services Commissioner by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
-(2) For the purposes of this clause, section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) applies, with all necessary modifications, as if—
+(2) For the purposes of this clause, [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies, with all necessary modifications, as if—
 
 - (a) the Service were a department; and
 - (b) the General Manager of the Service were the chief executive of that department.
 
-[1988 No 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
+1988 No 126 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
 
-<a id="DLM56353"></a>
-
-###### Assets of Parliamentary Corporation notionally owned by parliamentary service
+### Assets of Parliamentary Corporation notionally owned by Parliamentary Service
 
 <a id="DLM56354"></a>
 
@@ -806,13 +891,14 @@ The Parliamentary Service Commission is a public entity as defined in section [4
 All assets and liabilities of the Parliamentary Corporation must be treated as the assets and liabilities of the Parliamentary Service for each of the following purposes:
 
 - (a) the audit of the Service:
-- (b) the information that is required to be provided by the Service under section [14](../1989/44-public-finance-act-1989.md#DLM161614) or section [15](../1989/44-public-finance-act-1989.md#DLM161617) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808):
+- (b) the information that is required to be provided by the Service under [section 14](../1989/44-public-finance-act-1989.md#DLM161614) or [section 15](../1989/44-public-finance-act-1989.md#DLM161617) of the Public Finance Act 1989:
 - (c) the reports and information required to be prepared under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808):
-- (d) any other matter done under, or in connection with, the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+- (d) any other matter done under, or in connection with, the Public Finance Act 1989.
 
 <details><summary>Amendment history</summary>
 
-- Paragraphs (b) and (c) were substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 1 clause 16(b): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 1 clause 16(c): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -820,11 +906,9 @@ All assets and liabilities of the Parliamentary Corporation must be treated as t
 
 ## Schedule 2 Provisions applying in respect of Parliamentary Service Commission
 
-s [19](#DLM56300)
+[s 19](#DLM56300)
 
-<a id="DLM56357"></a>
-
-###### Meetings of Commission
+### Meetings of Commission
 
 <a id="DLM56358"></a>
 
@@ -832,7 +916,7 @@ s [19](#DLM56300)
 
 (1) Meetings of the Parliamentary Service Commission are held at times and places appointed from time to time by the Commission or its chairperson.
 
-(2) The chairperson, or any 3 members, may at any time call a special meeting. When the membership of the Commission consists of the persons specified in section [18](#DLM55899), [1](#DLM55843) member of the Commission may call a special meeting at any time.
+(2) The chairperson, or any 3 members, may at any time call a special meeting. When the membership of the Commission consists of the persons specified in [section 18](#DLM55899), 1 member of the Commission may call a special meeting at any time.
 
 1985 No 128 s 11(1), (2)
 
@@ -842,7 +926,7 @@ s [19](#DLM56300)
 
 (1) At all meetings of the Parliamentary Service Commission, the chairperson, if present, presides.
 
-(2) If the chairperson is absent from a meeting and there is no deputy appointed under clause [7](#DLM56364) attending for the chairperson, the members present must appoint 1 of their number to be the chairperson of that meeting.
+(2) If the chairperson is absent from a meeting and there is no deputy appointed under [clause 7](#DLM56364) attending for the chairperson, the members present must appoint one of their number to be the chairperson of that meeting.
 
 1985 No 128 s 11(3)
 
@@ -855,9 +939,9 @@ s [19](#DLM56300)
 - (a) if there is an even number of such parties, the quorum is half that number plus 1:
 - (b) if there is an odd number of such parties, the quorum is half that number, rounded up to the nearest whole number.
 
-(2) The quorum determined in accordance with subclause [(1)](#DLM56360) must include at least 1 member who is a member of a recognised party in Opposition.
+(2) The quorum determined in accordance with subclause (1) must include at least 1 member who is a member of a recognised party in Opposition.
 
-(3) At all meetings of the Commission that are held while the Commission consists of the persons specified in section [18](#DLM55899), 2 members form a quorum.
+(3) At all meetings of the Commission that are held while the Commission consists of the persons specified in [section 18](#DLM55899), 2 members form a quorum.
 
 <a id="DLM56361"></a>
 
@@ -865,7 +949,7 @@ s [19](#DLM56300)
 
 (1) Each question arising at any meeting of the Parliamentary Service Commission is decided by a majority of the valid votes recorded on the question.
 
-(2) The manner of voting at meetings of the Commission must be in accordance with clause [5](#DLM56362) or clause [6](#DLM56363), as the case may require.
+(2) The manner of voting at meetings of the Commission must be in accordance with [clause 5](#DLM56362) or [clause 6](#DLM56363), as the case may require.
 
 1985 No 128 s 11(4)
 
@@ -887,7 +971,7 @@ s [19](#DLM56300)
 
 #### 6 Voting at meetings held between Parliaments
 
-At a meeting held while the Parliamentary Service Commission consists of the persons specified in section [18](#DLM55899), each of those persons has 1 vote, and, if the votes are equal, the chairperson or other person presiding also has a casting vote.
+At a meeting held while the Parliamentary Service Commission consists of the persons specified in [section 18](#DLM55899), each of those persons has 1 vote, and, if the votes are equal, the chairperson or other person presiding also has a casting vote.
 
 1985 No 128 s 11(5)
 
@@ -897,7 +981,7 @@ At a meeting held while the Parliamentary Service Commission consists of the per
 
 (1) A member of the Parliamentary Service Commission may, by notice in writing, appoint a member of Parliament to attend 1 or more meetings of the Commission as the deputy of that member.
 
-(2) No person who holds office as a Minister of the Crown or as a Parliamentary Under-Secretary may be appointed as the deputy of a member of the Commission who holds office under section [15(1)(d)](#DLM55896).
+(2) No person who holds office as a Minister of the Crown or as a Parliamentary Under-Secretary may be appointed as the deputy of a member of the Commission who holds office under [section 15(1)(d)](#DLM55896).
 
 (3) The appointment of a deputy ceases if—
 
@@ -909,13 +993,11 @@ At a meeting held while the Parliamentary Service Commission consists of the per
 - (a) has and may exercise all the rights, privileges, and duties of that member; and
 - (b) is to be regarded as a member of the Commission.
 
-(5) The powers conferred by this clause may not be exercised at any time while the Commission consists of the persons specified in section [18](#DLM55899).
+(5) The powers conferred by this clause may not be exercised at any time while the Commission consists of the persons specified in [section 18](#DLM55899).
 
 1985 No 128 s 9(1), (2), (2A)
 
-<a id="DLM56365"></a>
-
-###### Committees and reports
+### Committees and reports
 
 <a id="DLM56366"></a>
 
@@ -957,33 +1039,33 @@ As soon as practicable after the end of each year ending with 30 June, the Parli
 
 ## Schedule 3 Description of land vested in Her Majesty the Queen for parliamentary purposes
 
-s [23](#DLM56307)
+[s 23](#DLM56307)
 
-All that parcel of land containing 4.5592 hectares, more or less, being Section 1 , SO Plan 38114 and shown on SO Plan 38114 as—
+All that parcel of land containing 4.5592 hectares, more or less, being Section 1, S.O. Plan 38114 and shown on S.O. Plan 38114 as—
 
-| Area |  | Former Description |
+| **Area** |  | **Former description** |
 | --- | --- | --- |
-| A | 423 m² | Part Section 505, Town of Wellington |
-| B | 19 m² | Part Section 505, Town of Wellington |
-| C | 2651 m² | Part Section 526, Town of Wellington |
-| D | 3616 m² | Part Section 527, Town of Wellington |
-| E | 60 m² | Part Section 528, Town of Wellington |
-| F | 79 m² | Closed road |
-| G | 737 m² | Part Section 1, SO Plan 20883 |
-| H | 1209 m² | Part Section 2, SO Plan 20883 |
-| I | 244 m² | Part Section 3, SO Plan 20883 |
-| J | 613 m² | Section 1, SO Plan 20910 |
+| A | 423 m<sup>2</sup> | Part Section 505, Town of Wellington |
+| B | 19 m<sup>2</sup> | Part Section 505, Town of Wellington |
+| C | 2651 m<sup>2</sup> | Part Section 526, Town of Wellington |
+| D | 3616 m<sup>2</sup> | Part Section 527, Town of Wellington |
+| E | 60 m<sup>2</sup> | Part Section 528, Town of Wellington |
+| F | 79 m<sup>2</sup> | Closed road |
+| G | 737 m<sup>2</sup> | Part Section 1, S.O. Plan 20883 |
+| H | 1209 m<sup>2</sup> | Part Section 2, S.O. Plan 20883 |
+| I | 244 m<sup>2</sup> | Part Section 3, S.O. Plan 20883 |
+| J | 613 m<sup>2</sup> | Section 1, S.O. Plan 20910 |
 | K | 1.1072 ha | Section 1210, Town of Wellington |
 | L | 2.2793 ha | Section 1211, Town of Wellington |
-| M | 13 m² | Section 1, SO Plan 28137 |
-| N | 30 m² | Section 2, SO Plan 28137 |
-| O | 2033 m² | Part Section 2, SO Plan 36836 |
+| M | 13 m<sup>2</sup> | Section 1, S.O. Plan 28137 |
+| N | 30 m<sup>2</sup> | Section 2, S.O. Plan 28137 |
+| O | 2033 m<sup>2</sup> | Part Section 2, S.O. Plan 36836 |
 
 <a id="DLM56372"></a>
 
 ## Schedule 4 Provisions applying in respect of Parliamentary Corporation
 
-s [32](#DLM56317)
+[s 32](#DLM56317)
 
 <a id="DLM56373"></a>
 
@@ -1009,9 +1091,9 @@ s [32](#DLM56317)
 
 (2) Every meeting of the Corporation requires the presence of—
 
-- (a) the chairperson or a deputy appointed, under clause [5](#DLM56377), by the chairperson; and
-- (b) the General Manager or a deputy appointed, under clause [5](#DLM56377), by the General Manager; and
-- (c) one member appointed under section [29(1)(c)](#DLM56314) or a deputy appointed, under clause [5](#DLM56377), by such a member.
+- (a) the chairperson or a deputy appointed, under [clause 5](#DLM56377), by the chairperson; and
+- (b) the General Manager or a deputy appointed, under [clause 5](#DLM56377), by the General Manager; and
+- (c) 1 member appointed under [section 29(1)(c)](#DLM56314) or a deputy appointed, under [clause 5](#DLM56377), by such a member.
 
 <a id="DLM56376"></a>
 
@@ -1019,7 +1101,7 @@ s [32](#DLM56317)
 
 (1) At all meetings of the Corporation, the chairperson, if present, presides.
 
-(2) If the chairperson is absent from a meeting and there is no deputy, appointed under clause [5](#DLM56377) by the chairperson, the members present must appoint 1 of their number to be the chairperson of that meeting.
+(2) If the chairperson is absent from a meeting and there is no deputy, appointed under [clause 5](#DLM56377) by the chairperson, the members present must appoint one of their number to be the chairperson of that meeting.
 
 <a id="DLM56377"></a>
 
@@ -1065,11 +1147,11 @@ Subject to the provisions of this Act, the Corporation may regulate its procedur
 
 (1) The Corporation must provide for the safe custody of the common seal of the Corporation, which must be in a form that the Corporation decides.
 
-(2) The common seal may be used only by the authority of a resolution of the Corporation, and each document to which the seal is affixed must, subject to subclauses [(3)](#DLM56381) and [(4)](#DLM56381), be signed by 2 members of the Corporation.
+(2) The common seal may be used only by the authority of a resolution of the Corporation, and each document to which the seal is affixed must, subject to subclauses (3) and (4), be signed by 2 members of the Corporation.
 
-(3) A member of Parliament may sign, in the place of the Speaker, a document to which the common seal is affixed if that member is authorised by a delegation, given under section [34](#DLM56321), to sign the document or documents of that kind.
+(3) A member of Parliament may sign, in the place of the Speaker, a document to which the common seal is affixed if that member is authorised by a delegation, given under [section 34](#DLM56321), to sign the document or documents of that kind.
 
-(4) An employee of the Parliamentary Service may sign, in the place of the General Manager, a document to which the common seal is affixed if that employee is authorised by a delegation, given under clause [8](#DLM56342) of Schedule [1](#DLM56330), to sign the document or documents of that kind.
+(4) An employee of the Parliamentary Service may sign, in the place of the General Manager, a document to which the common seal is affixed if that employee is authorised by a delegation, given under [clause 8](#DLM56342) of Schedule 1, to sign the document or documents of that kind.
 
 (5) The seal of the Corporation must be judicially noticed in all courts and for all purposes.
 
@@ -1083,11 +1165,11 @@ Subject to the provisions of this Act, the Corporation may regulate its procedur
 - (b) an obligation that, if entered into by a natural person, would be required to be in writing may be entered into on behalf of the Corporation in writing by a person acting under the Corporation's express or implied authority:
 - (c) an obligation that, if entered into by a natural person, would not be required to be in writing may be entered into on behalf of the Corporation in writing or orally by a person acting under the Corporation's express or implied authority.
 
-(2) Subclause [(1)(b)](#DLM56382) and [(c)](#DLM56382) do not prevent the Corporation from entering into any obligation in accordance with paragraph [(a)](#DLM56382) of that subclause.
+(2) Subclause (1)(b) and (c) do not prevent the Corporation from entering into any obligation in accordance with paragraph (a) of that subclause.
 
-(3) Despite subclause [(1)](#DLM56382), no obligation entered into by or on behalf of the Corporation, under the authority of a general or specific resolution of the Corporation, is invalid only because the obligation was not entered into in accordance with this clause.
+(3) Despite subclause (1), no obligation entered into by or on behalf of the Corporation, under the authority of a general or specific resolution of the Corporation, is invalid only because the obligation was not entered into in accordance with this clause.
 
-[1959 No 98](../1959/98-public-bodies-contracts-act-1959.md#DLM324218) s [3](../1959/98-public-bodies-contracts-act-1959.md#DLM324229); [1993 No 105](../1993/105-companies-act-1993.md#DLM319569) s [180(1)](../1993/105-companies-act-1993.md#DLM320845)
+1959 No 98 [s 3](../1959/98-public-bodies-contracts-act-1959.md#DLM324229); 1993 No 105 [s 180(1)](../1993/105-companies-act-1993.md#DLM320845)
 
 <a id="DLM56383"></a>
 
@@ -1099,50 +1181,95 @@ The Corporation must keep a record of all decisions made by the Corporation, but
 
 ## Schedule 5 Enactments repealed
 
-s [40](#DLM56329)
+[s 40](#DLM56329)
 
-<a id="DLM56385"></a>
+<a id="DLM2337229"></a>
 
-###### [Clerk of the House of Representatives Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) (1988 No 126)
+#### Clerk of the House of Representatives Act 1988 (1988 No 126)
 
-Sections [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) and [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md).*
 
-<a id="DLM56386"></a>
+<a id="DLM2337230"></a>
 
-###### [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203) (1986 No 114)
+#### Constitution Act 1986 (1986 No 114)
 
-So much of Schedule [1](#DLM56330) as relates to the Parliamentary Service Act 1985.
+*Amendment(s) incorporated in the [Act(s)](../1986/114-constitution-act-1986.md#DLM94264).*
 
-<a id="DLM56387"></a>
+<a id="DLM2337231"></a>
 
-###### Parliamentary Service Act 1985 (1985 No 128)
+#### Parliamentary Service Act 1985 (1985 No 128)
 
-<a id="DLM56388"></a>
+<a id="DLM2337232"></a>
 
-###### Parliamentary Service Amendment Act 1988 (1988 No 29)
+#### Parliamentary Service Amendment Act 1988 (1988 No 29)
 
-<a id="DLM56389"></a>
+<a id="DLM2337233"></a>
 
-###### Parliamentary Service Amendment Act 1991 (1991 No 146)
+#### Parliamentary Service Amendment Act 1991 (1991 No 146)
 
-<a id="DLM56390"></a>
+<a id="DLM2337234"></a>
 
-###### [Reserves and Other Lands Disposal Act 1974](../1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM425998) (1974 No 139)
+#### Reserves and Other Lands Disposal Act 1974 (1974 No 139)
 
-Section [2](../1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM430404).
+*Amendment(s) incorporated in the [Act(s)](../1974/139-reserves-and-other-lands-disposal-act-1974.md#DLM430404).*
 
-<a id="DLM56391"></a>
+<a id="DLM2337235"></a>
 
-###### [Reserves and Other Lands Disposal Act 1980](../1980/62-reserves-and-other-lands-disposal-act-1980.md#DLM36902) (1980 No 62)
+#### Reserves and Other Lands Disposal Act 1980 (1980 No 62)
 
-Section [8](../1980/62-reserves-and-other-lands-disposal-act-1980.md#DLM36915).
+*Amendment(s) incorporated in the [Act(s)](../1980/62-reserves-and-other-lands-disposal-act-1980.md#DLM36915).*
 
-**Legislative history**
+**Notes**
 
-20 September 1999 Introduction, first reading and referral to Government Administration Committee (Bill 324-1)
+### 1 General
 
-29 May 2000 Reported from Government Administration Committee (Bill 324-2)
+This is a reprint of the Parliamentary Service Act 2000. The reprint incorporates all the amendments to the Act as at 13 August 2008, as specified in the list of amendments at the end of these notes.
 
-13 June 2000 Consideration of report
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-22 June 2000 Second reading, third reading
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Parliamentary Service Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) (2008 No 57)
+
+State Sector Amendment Act (No 2) 2004 (2004 No 114): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md)
+
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
+
+Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
+
+Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
