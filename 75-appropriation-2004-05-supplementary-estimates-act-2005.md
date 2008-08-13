@@ -9,9 +9,21 @@ assent: "2005-06-16"
 
 # Appropriation (2004/05 Supplementary Estimates) Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/75-appropriation-2004-05-supplementary-estimates-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/75-appropriation-2004-05-supplementary-estimates-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/75-appropriation-2004-05-supplementary-estimates-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/75/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/75-appropriation-2004-05-supplementary-estimates-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/75-appropriation-2004-05-supplementary-estimates-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/75-appropriation-2004-05-supplementary-estimates-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/75/en/2008-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 August 2008
 
 **Assent:** 16 June 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2004/05 Supplementary Estimates) Act 2005: repealed, on 13 August 2008, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/55-appropriation-2008-09-estimates-act-2008.md) of the Appropriation (2008/09 Estimates) Act 2008 (2008 No 55).
+
+</details>
 
 <a id="DLM351732"></a>
 
@@ -227,10 +239,16 @@ s [11](#DLM351773)
 
 </details>
 
-**Legislative history**
+**Notes**
 
-19 May 2005 Introduction (Bill 266-1)
+### 1 General
 
-9 June 2005 First reading
+This is an eprint of the Appropriation (2004/05 Supplementary Estimates) Act 2005. It incorporates all the amendments to the Appropriation (2004/05 Supplementary Estimates) Act 2005 as at 13 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-14 June 2005 Second reading, third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Appropriation (2008/09 Estimates) Act 2008 (2008 No 55): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/55-appropriation-2008-09-estimates-act-2008.md)
