@@ -9,9 +9,9 @@ assent: "2007-08-17"
 
 # Appropriation (2007/08 Estimates) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/31/en/2008-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/31/en/2008-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2008
+**Version as at:** 13 August 2008
 
 **Assent:** 17 August 2007
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Appropriation (2007/08 Estimates) Act 2007 is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2007/08 Estimates) Act 2007: repealed, on 13 August 2008, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/55-appropriation-2008-09-estimates-act-2008.md) of the Appropriation (2008/09 Estimates) Act 2008 (2008 No 55).
+
+</details>
 
 <a id="DLM411900"></a>
 
@@ -1141,9 +1147,9 @@ The appropriations and classes of outputs, or that part of the appropriations an
 | --- | --- | --- | --- |
 | **Column 1** | **Column 2** | **Column 3** | **Column 4** |
 | **Vote** | **Page reference in the Estimates (B.5)** | **Appropriation** | **Expenses and capital expenditure$(000)** |
-| **Communications Security and Intelligence** | Volume I 177 | **Expenses and capital expenditure incurred by an intelligence and security department** |  |
+| **Communications Security and Intelligence** | Volume I <br>177 | **Expenses and capital expenditure incurred by an intelligence and security department** |  |
 |  |  | Communications Security and Intelligence | 39,288 |
-| **Security Intelligence** | Volume II 1067 | **Expenses and capital expenditure incurred by an intelligence and security department** |  |
+| **Security Intelligence** | Volume II<br> 1067 | **Expenses and capital expenditure incurred by an intelligence and security department** |  |
 |  |  | Security Intelligence | 33,595 |
 
 <a id="DLM411941"></a>
@@ -1287,17 +1293,17 @@ The appropriations and classes of outputs, or that part of the appropriations an
 
 [s 12](#DLM411933)
 
-[Appropriation (2004/05 Estimates) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/73-appropriation-2004-05-estimates-act-2004.md) (2004 No 73)
+**[Appropriation (2004/05 Estimates) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/73-appropriation-2004-05-estimates-act-2004.md) (2004 No 73)**
 
-[Appropriation (2006/07 Estimates) Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/35-appropriation-2006-07-estimates-act-2006.md) (2006 No 35)
+**[Appropriation (2006/07 Estimates) Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/35-appropriation-2006-07-estimates-act-2006.md) (2006 No 35)**
 
-[Appropriation (2005/06 Financial Review) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/10-appropriation-2005-06-financial-review-act-2007.md) (2007 No 10)
+**[Appropriation (2005/06 Financial Review) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/10-appropriation-2005-06-financial-review-act-2007.md) (2007 No 10)**
 
-[Appropriation (2006/07 Supplementary Estimates) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/22-appropriation-2006-07-supplementary-estimates-act-2007.md) (2007 No 22)
+**[Appropriation (2006/07 Supplementary Estimates) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/22-appropriation-2006-07-supplementary-estimates-act-2007.md) (2007 No 22)**
 
-Imprest Supply (First for 2006/07) Act 2006 (2006 No 22)
+**Imprest Supply (First for 2006/07) Act 2006 (2006 No 22)**
 
-Imprest Supply (Second for 2006/07) Act 2006 (2006 No 36)
+**Imprest Supply (Second for 2006/07) Act 2006 (2006 No 36)**
 
 These two Acts not in the system
 
@@ -1305,7 +1311,7 @@ These two Acts not in the system
 
 ### 1 General
 
-This is a reprint of the Appropriation (2007/08 Estimates) Act 2007. The reprint incorporates all the amendments to the Appropriation (2007/08 Estimates) Act 2007 as at 16 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Appropriation (2007/08 Estimates) Act 2007. The reprint incorporates all the amendments to the Appropriation (2007/08 Estimates) Act 2007 as at 13 August 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1345,3 +1351,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Appropriation (2008/09 Estimates) Act 2008 (2008 No 55): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/55-appropriation-2008-09-estimates-act-2008.md)
