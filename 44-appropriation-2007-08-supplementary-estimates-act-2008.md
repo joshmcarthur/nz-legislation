@@ -9,11 +9,25 @@ assent: "2008-06-26"
 
 # Appropriation (2007/08 Supplementary Estimates) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/44-appropriation-2007-08-supplementary-estimates-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/44-appropriation-2007-08-supplementary-estimates-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/44-appropriation-2007-08-supplementary-estimates-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/44/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/44-appropriation-2007-08-supplementary-estimates-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/44-appropriation-2007-08-supplementary-estimates-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/44-appropriation-2007-08-supplementary-estimates-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/44/en/2008-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 August 2008
 
 **Assent:** 26 June 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+The Appropriation (2007/08 Supplementary Estimates) Act 2008 is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2007/08 Supplementary Estimates) Act 2008: repealed, on 13 August 2008, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/55-appropriation-2008-09-estimates-act-2008.md) of the Appropriation (2008/09 Estimates) Act 2008 (2008 No 55).
+
+</details>
 
 <a id="DLM1328125"></a>
 
@@ -83,7 +97,7 @@ The purpose of this Act is to—
 
 #### 6 Appropriations additional to, or in reduction of, other appropriations
 
-The appropriations authorised by [sections 7 and 8](#DLM1328153) are additional to, or in reduction of, those authorised for this year by the Appropriation (2007/08 Estimates) Act 2007.
+The appropriations authorised by [sections 7 and 8](#DLM1328153) are additional to, or in reduction of, those authorised for this year by the [Appropriation (2007/08 Estimates) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md).
 
 <a id="DLM1328153"></a>
 
@@ -93,14 +107,14 @@ The appropriations authorised by [sections 7 and 8](#DLM1328153) are additional 
 
 - (a) the categories of output expenses set out in column 3 of [Schedule 1](#DLM1328158):
 - (b) the categories of benefits or other unrequited expenses set out in column 3 of [Schedule 1](#DLM1328158):
-- (c) the categories of other expenses set out in column 3 of Schedule 1:
+- (c) the categories of other expenses set out in column 3 of [Schedule 1](#DLM1328158):
 - (d) the categories of capital expenditure set out in column 3 of [Schedule 1](#DLM1328158).
 
 (2) Each appropriation provided by subsection (1) is limited to—
 
 - (a) either—
-  - (i) the amount authorised by the Appropriation (2007/08 Estimates) Act 2007 for the relevant appropriation as varied by the amount specified in column 4 of [Schedule 1](#DLM1328158) alongside the relevant appropriation; or
-  - (ii) if no amount was authorised by the Appropriation (2007/08 Estimates) Act 2007 for the relevant appropriation, the amount specified in column 4 of [Schedule 1](#DLM1328158) alongside the relevant appropriation; and
+  - (i) the amount authorised by the [Appropriation (2007/08 Estimates) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) for the relevant appropriation as varied by the amount specified in column 4 of [Schedule 1](#DLM1328158) alongside the relevant appropriation; or
+  - (ii) if no amount was authorised by the [Appropriation (2007/08 Estimates) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) for the relevant appropriation, the amount specified in column 4 of [Schedule 1](#DLM1328158) alongside the relevant appropriation; and
 - (b) the scope shown in the Supplementary Estimates for the relevant appropriation.
 
 (3) The appropriations provided by subsection (1) include the expenses and capital expenditure that have been incurred—
@@ -116,7 +130,7 @@ The appropriations authorised by [sections 7 and 8](#DLM1328153) are additional 
 
 (2) Each appropriation provided by subsection (1) is limited to—
 
-- (a) the amount authorised by the Appropriation (2007/08 Estimates) Act 2007 for the relevant appropriation as varied by the amount specified in column 4 of [Schedule 2](#DLM1328160) alongside the relevant appropriation; and
+- (a) the amount authorised by the [Appropriation (2007/08 Estimates) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/31-appropriation-2007-08-estimates-act-2007.md) for the relevant appropriation as varied by the amount specified in column 4 of [Schedule 2](#DLM1328160) alongside the relevant appropriation; and
 - (b) the scope shown in the Supplementary Estimates for the relevant appropriation.
 
 (3) The appropriations provided by subsection (1) include the expenses and capital expenditure that have been incurred—
@@ -1188,14 +1202,49 @@ The appropriations and classes of outputs, or that part of the appropriations an
 | Education | Curriculum Support |
 | Labour | Pay and Employment Equity Contestable Fund |
 
-**Legislative history**
+**Notes**
 
-2008-05-22 Introduction (Bill 214–1)
+### 1 General
 
-2008-05-29 First reading
+This is a reprint of the Appropriation (2007/08 Supplementary Estimates) Act 2008. The reprint incorporates all the amendments to the Appropriation (2007/08 Supplementary Estimates) Act 2008 as at 13 August 2008, as specified in the list of amendments at the end of these notes.
 
-2008-06-24 Second reading, third reading
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2008-06-26 Royal assent
+### 2 Status of reprints
 
-This Act is administered by the Treasury.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Appropriation (2008/09 Estimates) Act 2008 (2008 No 55): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/55-appropriation-2008-09-estimates-act-2008.md)
