@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2008-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 15 August 2008
 
 **Assent:** 21 December 2004
 
@@ -2943,10 +2943,18 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>S [161](#DLM330566) | S [162](#DLM330567) | S [163](#DLM330568) | S [164](#DLM330569) | **Exemption from section [165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
-| Crown Research Institutes | ✓ | ✓ | ✓ | ✓ | ✓ |
-| New Zealand Venture Investment Fund Limited | ✓ | ✓ | ✓ |  | ✓ |
-| Radio New Zealand Limited |  |  |  |  | ✓ |
-| Television New Zealand Limited | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Crown Research Institutes | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
+| New Zealand Venture Investment Fund Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
+| New Zealand Fast Forward Fund Limited |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
+| Radio New Zealand Limited |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
+| Television New Zealand Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 New Zealand Fast Forward Fund Limited: inserted, on 15 August 2008, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2008/248-crown-entities-new-zealand-fast-forward-fund-limited-order-2008.md#DLM1462206) of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2008 (SR 2008/248).
+- Schedule 2 New Zealand Fast Forward Fund Limited: amended, on 15 August 2008, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2008/248-crown-entities-new-zealand-fast-forward-fund-limited-order-2008.md#DLM1462206) of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2008 (SR 2008/248).
+
+</details>
 
 <a id="DLM331127"></a>
 
@@ -9621,13 +9629,15 @@ Repeal clauses [26 to 34](../1990/99-transport-accident-investigation-commission
 
 ### 1 General
 
-This is an eprint of the Crown Entities Act 2004. It incorporates all the amendments to the Crown Entities Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crown Entities Act 2004. It incorporates all the amendments to the Crown Entities Act 2004 as at 15 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Crown Entities (New Zealand Fast Forward Fund Limited) Order 2008](../../../secondary-legislation/pco-drafted/2008/248-crown-entities-new-zealand-fast-forward-fund-limited-order-2008.md#DLM1462200) (SR 2008/248)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
