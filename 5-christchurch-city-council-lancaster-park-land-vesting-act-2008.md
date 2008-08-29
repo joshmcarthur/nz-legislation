@@ -1,0 +1,236 @@
+---
+title: "Christchurch City Council (Lancaster Park) Land Vesting Act 2008"
+work: "act/local/2008/5"
+number: "2008 No 5"
+assent: "2008-08-29"
+---
+
+<a id="DLM1143800"></a>
+
+# Christchurch City Council (Lancaster Park) Land Vesting Act 2008
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/5/en/2008-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 29 August 2008
+
+**Commencement:** see section 2
+
+The Parliament of New Zealand enacts as follows:
+
+<a id="DLM1143805"></a>
+
+#### 1 Title
+
+This Act is the Christchurch City Council (Lancaster Park) Land Vesting Act 2008.
+
+<a id="DLM1143806"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+### Preliminary provisions
+
+<a id="DLM1143808"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to—
+
+- (a) vest Lancaster Park land in the Christchurch City Council to be held in trust for certain purposes:
+- (b) dissolve the Victory Park Board:
+- (c) repeal the Victory Park Act 1919:
+- (d) provide for related matters.
+
+<a id="DLM1143809"></a>
+
+#### 4 Interpretation
+
+In this Act, unless the context otherwise requires,—
+
+**Board** means the Victory Park Board established by the Victory Park Act 1919
+
+**Council** means the Christchurch City Council
+
+**property** means—
+
+- (a) every type of property; and
+- (b) includes—
+  - (i) every type of estate and interest in property; and
+  - (ii) money; but
+- (c) excludes the land described in [Schedules 1 and 2](#DLM1143828).
+
+### Vesting of Lancaster Park land in Council
+
+<a id="DLM1143817"></a>
+
+#### 5 Land vested in Council
+
+(1) The fee simple and registered leasehold estates in the land described in [Schedules 1 and 2](#DLM1143828) are vested in the Council.
+
+(2) The land continues to be subject to all leases, licences, reservations, restrictions, encumbrances, and interests in existence at the commencement of this Act.
+
+(3) However, the land in [Schedule 1](#DLM1143828) is no longer—
+
+- (a) subject to the trusts, reservations, and restrictions imposed by the Victory Park Act 1919; or
+- (b) under the management, control, or direction of the Board.
+
+<a id="DLM1143818"></a>
+
+#### 6 Council to hold land on certain trusts
+
+(1) The Council must hold the land described in [Schedules 1 and 2](#DLM1143828) in trust for the following purposes:
+
+- (a) rugby union:
+- (b) cricket:
+- (c) all other sports:
+- (d) recreation:
+- (e) entertainment:
+- (f) public assembly:
+- (g) ancillary purposes.
+
+(2) In subsection (1)(g), **ancillary purposes**—
+
+- (a) means purposes ancillary to the purposes specified in subsection (1)(a) to (f); and
+- (b) includes any commercial development and use on the land described in [Schedules 1 and 2](#DLM1143828) that generate income for the benefit of, and do not detract from, the purposes specified in subsection (1)(a) to (f).
+
+<a id="DLM1143819"></a>
+
+#### 7 Council’s powers in relation to land
+
+(1) The Council may grant a lease, tenancy or licence of any part of the land described in [Schedules 1 and 2](#DLM1143828) on such terms and conditions as it thinks fit.
+
+(2) The Council may exercise its power under subsection (1) only for 1 or more of the purposes set out in [section 6](#DLM1143818).
+
+(3) No lease, tenancy or licence granted under subsection (1) (including rights of renewal or extensions, whether in the lease, tenancy or licence or granted separately) may be for a term of 50 years or longer.
+
+<a id="DLM1466506"></a>
+
+#### 8 War memorial gates
+
+In exercising its powers for the purposes of this Act, the Council must have regard to the significance of the war memorial gates at the Stevens Street boundary of the land described in [Schedules 1 and 2](#DLM1143828) as a permanent memorial to the Canterbury soldiers who lost their lives in the First World War.
+
+<a id="DLM1143820"></a>
+
+#### 9 Application of Ngāi Tahu Claims Settlement Act 1998
+
+(1) On and from the commencement of this Act, [Part 9](../../public/1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429720) of the Ngāi Tahu Claims Settlement Act 1998 applies to the land described in [Schedule 1](#DLM1143828) as if the Council were the Crown and the land were relevant land, and Part 9 of that Act applies accordingly with all necessary modifications.
+
+(2) For the purposes of subsection (1), the Council is to be treated as if it had disposed of the land if—
+
+- (a) it is using the land for a purpose not specified in [section 6](#DLM1143818); and
+- (b) it has not ceased to use the land for a purpose not specified in [section 6](#DLM1143818) within 20 working days after receiving a notice in writing from Te Rūnanga o Ngāi Tahu requiring it to cease using the land for a purpose not specified in section 6.
+
+(3) Subsection (2) does not limit subsection (1).
+
+### Dissolution of Board
+
+<a id="DLM1143822"></a>
+
+#### 10 Dissolution of Board
+
+(1) The Board is dissolved.
+
+(2) The property, rights, contracts, engagements, authorities, duties, and liabilities of the Board vest in the Council.
+
+(3) All actions, arbitrations, and proceedings and all causes of actions, arbitrations, and proceedings by or against the Board may be continued by or against the Council.
+
+(4) Unless the context otherwise requires, a reference to the Board in an enactment, deed, instrument, application, notice, or any other document is to be read as a reference to the Council.
+
+<a id="DLM1143823"></a>
+
+#### 11 Final accounts of Board
+
+(1) Despite [sections 10](#DLM1143822) and [14](#DLM1143827), the Board continues in existence to complete its obligations under subsection (2).
+
+(2) The Board must, within 3 months after the commencement of this Act,―
+
+- (a) complete its accounts; and
+- (b) prepare a balance sheet showing the Board’s receipts and disbursements and its actual financial position as at the commencement of this Act; and
+- (c) publish its balance sheet in a daily newspaper circulating in Christchurch.
+
+(3) The costs and expenses of the Board completing its obligations under subsection (2) must be paid by the Council.
+
+### Miscellaneous provisions
+
+<a id="DLM1143825"></a>
+
+#### 12 Vesting of land not a gift, supply of services, or disposition, for certain purposes
+
+To avoid doubt, the vesting of land and property by this Act is not—
+
+- (a) a dutiable gift for the purposes of the Estate and Gift Duties Act 1968:
+- (b) a supply of goods and services for the purposes of the Goods and Services Act 1985:
+- (c) a sale, distribution, or transfer of property or liability for the purposes of the Income Tax Act 2007.
+
+<a id="DLM1143826"></a>
+
+#### 13 Powers of Registrar-General of Land
+
+(1) The Registrar-General of Land is authorised and directed to make such entries in the registers under the Land Transfer Act 1952 and to do all such other things as may be necessary to give effect to the provisions of this Act.
+
+(2) The Registrar must—
+
+- (a) cancel on the certificate of title for the land described in [Schedule 1](#DLM1143828) the words entered under [section 98](../../public/1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429814) of the Ngāi Tahu Claims Settlement Act 1998; and
+- (b) enter on that certificate of title the following words:
+
+  “Subject to Part 9 of the Ngāi Tahu Claims Settlement Act 1998, as applied by section 9 of the Christchurch City Council (Lancaster Park) Land Vesting Act 2008.”
+
+(3) Subsection (2) does not limit subsection (1).
+
+<a id="DLM1143827"></a>
+
+#### 14 Repeal
+
+The [Victory Park Act 1919](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1919/4-victory-park-act-1919.md) is repealed.
+
+2008-08-30
+
+[Victory Park Act 1919](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1919/4-victory-park-act-1919.md)
+
+<a id="DLM1143828"></a>
+
+## Schedule 1 Land of the Crown (subject to the Victory Park Act 1919) vested in Council
+
+ss [4](#DLM1143809), [5](#DLM1143817), [6](#DLM1143818), [7](#DLM1143819), [9](#DLM1143820), [13(2)](#DLM1143826)
+
+| **Area** | **Description** | **Certificate of title** |
+| --- | --- | --- |
+| 6.3251 ha | Lots 1 and 2 DP 18992 | CB27K/1155 |
+|  | Lots 20-30 and Lot 50 DP 1384 |  |
+|  | Part Lots 57-60 and |  |
+|  | Part Lots 62-63 DP 631 |  |
+|  | Part Rural Section 62 |  |
+
+<a id="DLM1143830"></a>
+
+## Schedule 2 Board land vested in Council
+
+ss [4](#DLM1143809), [5](#DLM1143817), [6](#DLM1143818), [7](#DLM1143819)
+
+| **Area** |  | **Description** | **Certificate of title** |
+| --- | --- | --- | --- |
+| 1. | 933m² | Part Lot 53 DP 631 | CB420/156 |
+| 2. | 908m² | Part Lot 54 DP 631 | CB23B/374 |
+| 3. | 908m² | Part Lot 55 DP 631 | CB378/27 |
+| 4. | 908m² | Part Lot 56 DP 631 | CB25B/1087 |
+| 5. | 908m² | Part Lot 65 DP 631 | CB33B/1210 |
+| 6. | 908m² | Part Rural Section 62 | CB21A/118 |
+| 7. | 513m² | Part Rural Section 62 | CB350/166 |
+| 8. | 513m² | Part Rural Section 62 | CB357/275 |
+| 9. | 483m² | Part Lot 31 DP 1384 | CB15K/760 |
+| 10. | 483m² | Part Lot 31 DP 1384 | CB15K/761 |
+| 11. | 417m² | Part Lot 31 DP 1384 | CB333/32 |
+| 12. | 753m² | Lot 1 DP 301352 | CB5892 |
+
+**Legislative history**
+
+2008-02-13 Introduction (Bill 196–1)
+
+2008-04-16 First reading and referral to Local Government and Environment Committee
+
+2008-08-05 Reported from Local Government and Environment Committee (Bill 196–2)
+
+2008-08-27 Second reading, third reading
+
+2008-08-29 Royal assent
