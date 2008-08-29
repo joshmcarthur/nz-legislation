@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2008-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 28 August 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1379,9 +1379,9 @@ r [18](#DLM260352)
 
 <a id="DLM260859"></a>
 
-#### 1 Combined income not more than $360 for week
+#### 1 Combined income not more than $371.46 for week
 
-(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $360.
+(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $371.46.
 
 |  |  |  |
 | --- | --- | --- |
@@ -1391,24 +1391,27 @@ r [18](#DLM260352)
 | 3 | The student's spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant; and the student is childless | 219.25 |
 | 4 | The student's spouse or partner is enrolled in more than half of a full-time course and receives, or is eligible for, a grant | 180.54 |
 
-(2) However, if the student's personal income exceeds $180 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student's personal income exceeds $185.73 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 1 heading: amended (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
+- Schedule 2 clause 1(1): amended (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Subclause (1) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “353.01”, “301.44”, “206.28” and “170.49” for “341.77”, “291.78”, “199.53” and “165.27”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/57-student-allowances-amendment-regulations-2007.md) Student Allowances Amendment Regulations 2007 (SR 2007/57) by substituting “362.66”, “309.73”, “212.06” and “174.98” for “353.01”, “301.44”, “206.28” and “170.49”.
 - Schedule 2 clause 1(1) item 1: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Schedule 2 clause 1(1) item 2: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Schedule 2 clause 1(1) item 3: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Schedule 2 clause 1(1) item 4: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 1(2): amended (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 
 </details>
 
 <a id="DLM260863"></a>
 
-#### 2 Combined income between $360 and $750 for week
+#### 2 Combined income between $371.46 and $773.85 for week
 
-(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $360.
+(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $371.46.
 
 |  |  |  |
 | --- | --- | --- |
@@ -1416,16 +1419,20 @@ r [18](#DLM260352)
 | 1 | The student is not living with his or her spouse or partner | 116.60 |
 | 2 | The student is living with his or her spouse or partner | 78.27 |
 
-(2) However, if the student's personal income exceeds $180 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student's personal income exceeds $185.73 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
-(3) Despite subclause [(1)](#DLM260863), the basic grant is not payable for the week if the student's combined income for the week is $750 or more.
+(3) Despite subclause [(1)](#DLM260863), the basic grant is not payable for the week if the student's combined income for the week is $773.85 or more.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 2 heading: substituted (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
+- Schedule 2 clause 2(1): amended (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Subclause (1) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “110.12” and “73.92” for “106.74” and “71.66”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/57-student-allowances-amendment-regulations-2007.md) Student Allowances Amendment Regulations 2007 (SR 2007/57) by substituting “113.01” and “75.86” for “110.12” and “73.92”.
 - Schedule 2 clause 2(1) item 1: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Schedule 2 clause 2(1) item 2: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 2(2): amended (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
+- Schedule 2 clause 2(3): amended (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 
 </details>
 
@@ -1448,7 +1455,7 @@ r [18](#DLM260352)
 | 4 | The student is under 25, childless, and not living in a parental home | 180.54 |
 | 5 | The student is under 25, childless, and living in a parental home | 144.44 |
 
-(2) However, if the student's personal income exceeds $180 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student's personal income exceeds $185.73 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
 (3) Despite subclause [(1)](#DLM260868), if the student is childless and under 25, and the weekly parental income of the student's parents or parent exceeds 879.69 for the week, the value of the basic grant for the week is reduced by 29.41176% of that excess.
 
@@ -1467,6 +1474,7 @@ r [18](#DLM260352)
 - Schedule 2 clause 3(1) item 3: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Schedule 2 clause 3(1) item 4: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Schedule 2 clause 3(1) item 5: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
+- Schedule 2 clause 3(2): amended (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Schedule 2 clause 3(3): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Schedule 2 clause 3(3): amended, on 1 September 2007, by [regulation 7](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972190) of the Student Allowances Amendment Regulations (No 2) 2007 (SR 2007/253).
 - Subclause (3) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “686.53” for “665.50” in both places where it occurs.
@@ -1487,13 +1495,14 @@ r [18](#DLM260352)
 
 (1) The value of an independent circumstances grant payable for a week to a student is $180.54.
 
-(2) However, if the student's personal income exceeds $180 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student's personal income exceeds $185.73 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 4(1): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) of the Student Allowances Amendment Regulations 2008 (SR 2008/55).
 - Subclause (1) was amended, as from 1 April 2006, by regulation 3 Student Allowances Amendment Regulations 2006 (SR 2006/49) by substituting “170.49” for “165.27”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/57-student-allowances-amendment-regulations-2007.md) Student Allowances Amendment Regulations 2007 (SR 2007/57) by substituting “174.98” for “170.49”.
+- Schedule 2 clause 4(2): amended (with effect from 1 April 2008), on 28 August 2008, by [regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 
 </details>
 
@@ -1693,18 +1702,20 @@ Date of notification in *Gazette*: 30 August 2007.
 
 ### 1 General
 
-This is an eprint of the Student Allowances Regulations 1998. It incorporates all the amendments to the Student Allowances Regulations 1998 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Student Allowances Regulations 1998. It incorporates all the amendments to the Student Allowances Regulations 1998 as at 28 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Student Allowances Amendment Regulations (No 2) 2008](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486400) (SR 2008/282)
 
 [Student Allowances Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/55-student-allowances-amendment-regulations-2008.md) (SR 2008/55)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Student Allowances Amendment Regulations (No 2) 2007](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972178) (SR 2007/253).
