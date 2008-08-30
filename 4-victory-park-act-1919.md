@@ -9,9 +9,21 @@ assent: "1919-11-04"
 
 # Victory Park Act 1919
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1919/4-victory-park-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1919/4-victory-park-act-1919.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1919/4-victory-park-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/local/1919/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1919/4-victory-park-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1919/4-victory-park-act-1919.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1919/4-victory-park-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/local/1919/4/en/2008-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 August 2008
 
 **Assent:** 4 November 1919
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Victory Park Act 1919: repealed, on 30 August 2008, by [section 14](../2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md#DLM1143827) of the Christchurch City Council (Lancaster Park) Land Vesting Act 2008 (2008 No 5 (L)).
+
+</details>
 
 An Act to vest certain Land, formerly known as Lancaster Park, in His Majesty the King, in trust as a Recreation-ground, and to provide for the Control and Management of the same by a Board of Trustees.
 
@@ -215,3 +227,17 @@ ALL the land in certificate of title, Volume 78, folio 229, situate in the Syden
 | Charles Reginald Clark, Auctioneer. | William Simpson, Tobacconist. |
 | Francis Thomas Evans, Schoolmaster. | Frederick Wilding, Solicitor. |
 | Francis David Kesteven, Agent. | Samuel Frederick Wilson, Merchant. |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Victory Park Act 1919. It incorporates all the amendments to the Victory Park Act 1919 as at 30 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Christchurch City Council (Lancaster Park) Land Vesting Act 2008 (2008 No 5 (L)): [section 14](../2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md#DLM1143827)
