@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2008-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 September 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -2561,8 +2561,8 @@ If a driver licence expires during the period while the licence is suspended, or
 (2) Before a New Zealand driver licence may be issued under subclause [(1)](#DLM281980), the person must—
 
 - (a) apply for a driver licence under clause [9](#DLM281324) and comply with the requirements of clauses [10 to 14](#DLM281326); and
-- (b) pass the appropriate theory test under clause [45](#DLM281531) for the class of driver licence that the person is applying for; and
-- (c) unless clause [89A(1)(b)](#DLM281983) applies, pass the appropriate practical driving test in accordance with clauses [48](#DLM281540), [51](#DLM281552), and [53](#DLM281558); and
+- (b) unless [clause 89A(3)](#DLM281983) applies, pass the appropriate theory test under clause [45](#DLM281531) for the class of driver licence that the person is applying for; and
+- (c) unless clause [89A(4)](#DLM281983) applies, pass the appropriate practical driving test in accordance with clauses [48](#DLM281540), [51](#DLM281552), and [53](#DLM281558); and
 - (d) produce his or her overseas driver licence or permit, as specified in clause [88(1)(a)](#DLM281967), and, if the overseas driver licence or permit is not in English, an accurate English translation of the overseas driver licence or permit; and
 - (e) sign a statement that—
   - (i) the person's overseas driver licence or permit is not suspended or revoked; and
@@ -2574,8 +2574,8 @@ If a driver licence expires during the period while the licence is suspended, or
 (3) A person is entitled to be issued with a licence under subclause [(4)](#DLM281980) if—
 
 - (a) subclause [(1)](#DLM281980) applies to that person; and
-- (b) he or she complies with subclause [(2)(b)](#DLM281980); and
-- (c) clause [89A(1)(b)](#DLM281983) does not apply to that person.
+- (b) [clause 89A(3)](#DLM281983) applies to that person or he or she complies with subclause [(2)(b)](#DLM281980); and
+- (c) clause [89A(4)](#DLM281983) does not apply to that person.
 
 (4) A person who satisfies the requirements of subclause [(3)](#DLM281980) is entitled to be issued, as appropriate, with either—
 
@@ -2587,7 +2587,11 @@ If a driver licence expires during the period while the licence is suspended, or
 <details><summary>Amendment history</summary>
 
 - Clause 89 was substituted, as from 1 June 2006, by clause [36](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376133) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 89(2)(b): amended, on 1 September 2008, by [clause 13(1)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317919) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+- Clause 89(2)(c): amended, on 1 September 2008, by [clause 13(2)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317919) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Subclause (2)(c) was amended, as from 4 December 2006, by clause [14](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386155) Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152) by omitting the expression “49,”.
+- Clause 89(3)(b): amended, on 1 September 2008, by [clause 13(3)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317919) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+- Clause 89(3)(c): amended, on 1 September 2008, by [clause 13(4)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317919) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
 </details>
 
@@ -2595,15 +2599,20 @@ If a driver licence expires during the period while the licence is suspended, or
 
 #### 89A Requirements not applying to overseas drivers
 
-(1) A person who applies for a New Zealand driver licence under clause [89](#DLM281980) is not required—
+(1) This clause applies to a person who applies for a New Zealand driver licence under [clause 89](#DLM281980).
 
-- (a) to comply with the minimum time requirements prescribed in the tables to clauses [15](#DLM281342), [17](#DLM281351), and [19](#DLM281356); or
-- (b) to sit the appropriate practical driving test required by clause [89(2)(c)](#DLM281980) if he or she has held, for at least 2 years, a valid overseas driver licence or permit issued in a country specified in Schedule [8](#DLM282614) or in any other country notified by the Agency in the *Gazette* in accordance with subclause [(2)](#DLM281983).
+(2) A person to whom this clause applies is not required to comply with the minimum time requirements prescribed in the tables to [clauses 15](#DLM281342), [17](#DLM281351), and [19](#DLM281356).
 
-(2) For the purpose of subclause [(1)(b)](#DLM281983), the Agency may approve, by notice in the *Gazette*, any country not specified in Schedule [8](#DLM282614).
+(3) A person to whom this clause applies is not required to sit the appropriate theory test required by [clause 89(2)(b)](#DLM281980) if—
+
+- (a) the appropriate theory test is in respect of a Class 1 or Class 6 licence; and
+- (b) that person has held a valid overseas driver licence or permit issued in a country specified in [Schedule 7A](#DLM1573020).
+
+(4) A person to whom this clause applies is not required to sit the appropriate practical driving test required by [clause 89(2)(c)](#DLM281980) if that person has, for at least 2 years, held a valid overseas driver licence or permit issued in a country specified in [Schedule 8](#DLM282614).
 
 <details><summary>Amendment history</summary>
 
+- Clause 89A: substituted, on 1 September 2008, by [clause 14](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317920) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 89A was inserted, as from 1 June 2006, by clause [36](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376133) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 89A(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 89A(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -3678,15 +3687,70 @@ The applicant—
 
 </details>
 
+<a id="DLM1573020"></a>
+
+## Schedule 7A Countries from which holders of driver licence or permit not required to sit theory test for Class 1 or 6 licence
+
+[cl 89A(3)](#DLM281983)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7A: inserted, on 1 September 2008, by [clause 15](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317922) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+
+</details>
+
+Australia
+
+Austria
+
+Belgium
+
+Canada
+
+Denmark
+
+Finland
+
+France
+
+Germany
+
+Greece
+
+Ireland
+
+Italy
+
+Luxembourg
+
+Norway
+
+Portugal
+
+South Africa
+
+Spain
+
+Sweden
+
+Switzerland
+
+The Netherlands
+
+United Kingdom
+
+United States of America
+
 <a id="DLM282614"></a>
 
 ## Schedule 8 Countries from which holders of driver licence or permit not required to sit practical driving test
 
-cl [89A(1)(b)](#DLM281983)
+[cl 89A(4)](#DLM281983)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 was inserted, as from 1 June 2006, by clause [43](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376146) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Schedule 8 heading: amended, on 1 September 2008, by [clause 16](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317923) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
 </details>
 
@@ -3770,7 +3834,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the Land Transport (Driver Licensing) Rule 1999 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the Land Transport (Driver Licensing) Rule 1999 as at 1 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
