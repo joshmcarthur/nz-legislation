@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2008-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 September 2008
 
 **Assent:** 26 July 1989
 
@@ -4954,7 +4954,7 @@ Section [86](#DLM163175)
 - Defence Act 1971 (1971 No 52): impliedly, by section [105(2)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28).
 - Earthquake and War Damage Act 1944 (1944 No 15): omitted, as from 1 January 1994, by section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) Earthquake Commission Act 1993 (1993 No 84).
 - Education Act 1964: omitted, as from 1 February 1990, by section [19(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
-- Electoral Act 1956: omitted, as from 1 July 1994, by section [284](../1993/87-electoral-act-1993.md#DLM308185) Electoral Act 1993 (1993 No 87).
+- Schedule 1 item Electoral Act 1956: repealed, on 1 July 1994, by [section 284](../1993/87-electoral-act-1993.md#DLM308185) of the Electoral Act 1993 (1993 No 87).
 - Electric Linemen Act 1959 (1959 No 46): omitted, as from 1 April 1993, by section [173(2)](../1992/122-electricity-act-1992.md#DLM284137) Electricity Act 1992 (1992 No 122).
 - Electrical Registration Act 1979 (1979 No 139): omitted, as from 1 April 1993, by section [173(2)](../1992/122-electricity-act-1992.md#DLM284137) Electricity Act (1992 No 122).
 - Electricity Act 1968 (1968 No 63): omitted, as from 1 April 1993, by section [173(2)](../1992/122-electricity-act-1992.md#DLM284137) Electricity Act 1992 (1992 No 122).
@@ -5056,9 +5056,10 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 | Name or description of organisation | SOI<br>139 | Annual report<br>150 | SSP<br>153 | Securities<br>161 | Borrowing<br>162 | Guarantees<br>163 | Derivatives<br>164 | Surplus<br>165 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
-| Asia New Zealand Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Leadership Development Centre Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Asia New Zealand Foundation |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Leadership Development Centre Trust |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Fast Forward Limited |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Game Bird Habitat Trust Board |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
@@ -5130,6 +5131,7 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 - Schedule 4 National Pacific Radio Trust: inserted, on 1 July 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374406) of the Public Finance (National Pacific Radio Trust) Order 2008 (SR 2008/167).
 - New Zealand Antarctic Institute: inserted, as from 1 July 1996, by section [18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) New Zealand Antarctic Institute Act 1996 (1996 No 38).
 - New Zealand Blood Service: inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Schedule 4 New Zealand Fast Forward Limited: inserted, on 1 September 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/265-public-finance-new-zealand-fast-forward-limited-order-2008.md) of the Public Finance (New Zealand Fast Forward Limited) Order 2008 (SR 2008/265).
 - New Zealand Fish and Game Council: inserted, as from 25 November 1994, by section 4 Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
 - New Zealand Game Bird Habitat Trust Board: inserted, as from 17 May 1993 by section 6 Wildlife Amendment Act 1993 (1993 No 39).
 - New Zealand Milk Authority: omitted, as from 1 July 1994, by section 51(1) Public Finance Amendment Act 1994 (1994 No 18).
@@ -5430,13 +5432,15 @@ Section [16](#DLM161621)
 
 ### 1 General
 
-This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Public Finance Act 1989 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Public Finance Act 1989 as at 1 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Public Finance (New Zealand Fast Forward Limited) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/265-public-finance-new-zealand-fast-forward-limited-order-2008.md) (SR 2008/265)
 
 [Public Finance (National Pacific Radio Trust) Order 2008](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374400) (SR 2008/167)
 
