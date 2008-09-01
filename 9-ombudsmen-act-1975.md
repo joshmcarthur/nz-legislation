@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 September 2008
 
 **Assent:** 26 June 1975
 
@@ -1091,6 +1091,7 @@ Section [13](#DLM431123)
 - New Zealand Blood Service
 - The New Zealand Conservation Authority
 - New Zealand Defence Force
+- New Zealand Fast Forward Limited
 - New Zealand Film Commission
 - The New Zealand Fire Service Commission
 - The New Zealand Fish and Game Council
@@ -1309,6 +1310,7 @@ Section [13](#DLM431123)
 - New Zealand Conservation Authority: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
 - New Zealand Council for Recreation and Sport: this item was omitted, as from 1 April 1987, by section [40(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) Recreation and Sport Act 1987 (1987 No 13).
 - New Zealand Army, New Zealand Defence Council, New Zealand Naval Board, New Zealand Naval Forces, and Royal New Zealand Air Force: these items were omitted, as from 1 July 1993, by section 5(2) Ombudsmen Amendment Act 1993 (1993 No 34).
+- Schedule 1 Part 2 New Zealand Fast Forward Limited: inserted, on 1 September 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/264-ombudsmen-act-schedule-1-order-2008.md#DLM1493206) of the Ombudsmen Act (Schedule 1) Order 2008 (SR 2008/264).
 - New Zealand Film Commission: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
 - New Zealand Fire Service Commission: this item was inserted, as from 1 April 1987, by section [24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
 - New Zealand Fish and Game: this item was inserted, as from 10 April 1990, by section [37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31).
@@ -1592,13 +1594,15 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Ombudsmen Act (Schedule 1) Order 2008](../../../secondary-legislation/pco-drafted/2008/264-ombudsmen-act-schedule-1-order-2008.md#DLM1493200) (SR 2008/264)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
