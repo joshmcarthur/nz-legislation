@@ -2,6 +2,7 @@
 title: "Freshwater Fish Farming Regulations 1983"
 work: "secondary-legislation/pco-drafted/1983/278"
 number: "SR 1983/278"
+made: "1983-12-19"
 gazetted: "1983-12-21"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1983-12-21"
 
 # Freshwater Fish Farming Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/278/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/278/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 September 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Fisheries.
 
@@ -264,8 +271,8 @@ Provided that—
 
 - (a) The licensee; or
 - (b) The personal representative of a deceased licensee; or
-- (c) The manager under the Mental Health Act 1969 of the estate of a licensee; or
-- (d) In the case of a licensee in respect of whom a protection order is in force under the Aged and Infirm Persons Protection Act 1912, the manager of his estate; or
+- (c) the manager under any of [sections 30 to 33](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 of the property of a licensee (or of part of it, if the licence relates to that part); or
+- (d) *\[Revoked\]*
 - (e) The assignee in bankruptcy of a licensee who has been adjudged a bankrupt; or
 - (f) The liquidator of a company which is a licensee,—
 
@@ -279,6 +286,13 @@ Provided that the Minister shall not approve any such transfer unless he is sati
 
 (4) No transfer of a licence shall have any force or effect unless and until it is approved by the Minister under this regulation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(c): substituted, on 10 September 2008, by [section 25(2)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404079) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Regulation 12(1)(d): revoked, on 10 September 2008, by [section 25(2)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404079) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
+
 <a id="DLM94119"></a>
 
 #### 13 Carrying on of fish farm by personal representative of deceased licensee, etc
@@ -286,14 +300,21 @@ Provided that the Minister shall not approve any such transfer unless he is sati
 (1) Any person being—
 
 - (a) The personal representative of a deceased licensee; or
-- (b) The manager under the Mental Health Act 1969 of the estate of a licensee; or
-- (c) In the case of a licensee in respect of whom a protection order is in force under the Aged and Infirm Persons Protection Act 1912, the manager of his estate; or
+- (b) the manager under any of [sections 30 to 33](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 of the property of a licensee (or of part of it, if the licence relates to that part); or
+- (c) *\[Revoked\]*
 - (d) The assignee in bankruptcy of a licensee who has been adjudged a bankrupt; or
 - (e) The liquidator of a company which is a licensee,—
 
 may, with the consent in writing of the Director-General, operate or appoint some other person to operate the fish farm, processing plant, or other premises, to which the licence relates for such period as the Director-General determines.
 
 (2) While any person operates a fish farm, processing plant, or other premises pursuant to this regulation, he shall, for the purposes of these regulations, be deemed to be the holder of the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1)(b): substituted, on 10 September 2008, by [section 25(3)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404079) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Regulation 13(1)(c): revoked, on 10 September 2008, by [section 25(3)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404079) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
 
 <a id="DLM94120"></a>
 
@@ -684,3 +705,17 @@ These regulations consolidate, with minor amendments, the Freshwater Fish Farmin
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 21 December 1983.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Freshwater Fish Farming Regulations 1983. It incorporates all the amendments to the Freshwater Fish Farming Regulations 1983 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 25](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404079)
