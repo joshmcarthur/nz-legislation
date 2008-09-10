@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 25 October 1956
 
@@ -790,7 +790,7 @@ Provided that this subsection shall not apply to any property of a wasting or sp
 - (i) Where the property includes a life policy and there is no money or insufficient money available for the payment of premiums on the policy, surrender the policy for money, or accept instead of the policy a fully paid up policy, or vary the terms of the policy in such manner as the trustee thinks fit:
 - (j) Appropriate any part of the property in or towards satisfaction of any legacy payable thereout or any share thereof (whether settled, contingent, or absolute) to which any person is entitled, and for that purpose value the whole or any part of the property in accordance with section [28](#DLM305237) of this Act:
 
-  Provided that before any such appropriation is effectual notice thereof shall be given to all persons of full age and full mental capacity who are interested in the appropriation, and any such person may within one calendar month after receipt of the notice apply to the Court to vary the same, and the appropriation shall be conclusive save as otherwise directed by the Court:
+  Provided that before any such appropriation is effectual notice thereof shall be given to all persons who are interested in the appropriation, and any such person may within one calendar month after receipt of the notice apply to the Court to vary the same, and the appropriation shall be conclusive save as otherwise directed by the Court:
 
   Provided also that where the person interested is out of the jurisdiction the said period of one month may be extended by the Court for such period as the Court thinks fit, on the application of the trustee or of any person interested:
 
@@ -807,6 +807,7 @@ Provided that this subsection shall not apply to any property of a wasting or sp
 - In subsection (1)(b) a proviso was repealed, as from 8 August 1977, by section 3 of the Trustee Amendment Act 1977 (1977 No 21).
 - In subsection (1)(e), section [4](../1978/50-fencing-act-1978.md#DLM21850) of the Fencing Act 1978 has been substituted, as from 1 April 1979, for section 6 of the repealed Fencing Act 1908.
 - The second proviso to subsection (1)(g) was substituted, as from 1 October 1988, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustee Amendment Act 1988 (1988 No 119).
+- Section 15(1)(j) first proviso: amended, on 10 September 2008, by [section 22(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404072) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -2719,13 +2720,15 @@ Section [89(2)](#DLM305825)
 
 ### 1 General
 
-This is an eprint of the Trustee Act 1956. It incorporates all the amendments to the Trustee Act 1956 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trustee Act 1956. It incorporates all the amendments to the Trustee Act 1956 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 22(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404072)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
