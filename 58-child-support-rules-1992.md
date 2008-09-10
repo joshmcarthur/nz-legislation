@@ -2,6 +2,7 @@
 title: "Child Support Rules 1992"
 work: "secondary-legislation/pco-drafted/1992/58"
 number: "SR 1992/58"
+made: "1992-03-23"
 gazetted: "1992-03-26"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1992-03-26"
 
 # Child Support Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 September 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Justice.
 
@@ -610,9 +617,18 @@ SR 1981/261, r [46](../1981/261-family-proceedings-rules-1981.md#DLM76366)
 
 #### 37 Service on persons under disability
 
-Subject to section [223](../../../act/public/1991/142-child-support-act-1991.md#DLM257335) of the Act, where a person who is mentally disordered within the meaning of the Mental Health Act 1969 is a respondent, service on the person with whom the respondent resides or in whose care he or she is, shall, unless the Court otherwise orders, be deemed good service on the mentally disordered person.
+Subject to section [223](../../../act/public/1991/142-child-support-act-1991.md#DLM257335) of the Act, where a person who poses a serious danger to the health or safety of others is a respondent, service on the person with whom the respondent resides or in whose care he or she is, shall, unless the Court otherwise orders, be deemed good service on the respondent.
+
+Note: this rule still had the words “Mental Health Act 1969” cited, rather than the corresponding enactment cited in the 2008 No 64 amendment (“Mental Health (Compulsory Assessment and Treatment) Act 1992”). Status had the new words in with an editorial note, Law Partner didn't . The amendment was made, accepting that the corresponding enactment could have been inserted (in accordance with COG 4.4 ff). (CB)
 
 SR 1981/261, r [47](../1981/261-family-proceedings-rules-1981.md#DLM76367)
+
+<details><summary>Amendment history</summary>
+
+- Rule 37: amended, on 10 September 2008, by [section 24(2)(a)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404077) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Rule 37: amended, on 10 September 2008, by [section 24(2)(b)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404077) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
 
 <a id="DLM153265"></a>
 
@@ -1348,3 +1364,17 @@ These rules, which come into force on 2 April 1992, prescribe the procedure to b
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 March 1992.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Child Support Rules 1992. It incorporates all the amendments to the Child Support Rules 1992 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 24(2)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404077)
