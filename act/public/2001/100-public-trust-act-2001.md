@@ -9,19 +9,19 @@ assent: "2001-12-14"
 
 # Public Trust Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 14 December 2001
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in Public Trust.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Parliament of New Zealand enacts as follows:
+This Act is administered by the Public Trust.
 
 <a id="DLM123402"></a>
 
@@ -33,11 +33,18 @@ This Act is the Public Trust Act 2001.
 
 #### 2 Commencement
 
-(1) This Act, except for section [167](#DLM124525), comes into force on a day to be fixed by the Governor-General by Order in Council.
+(1) This Act, except for [section 167](#DLM124525), comes into force on a day to be fixed by the Governor-General by Order in Council.
 
-(2) The Order in Council, or a separate Order in Council, may fix a different date for the commencement of section [71](#DLM123788).
+(2) The Order in Council, or a separate Order in Council, may fix a different date for the commencement of [section 71](#DLM123788).
 
-(3) Section [167](#DLM124525) comes into force on the day on which this Act receives the Royal assent.
+(3) [Section 167](#DLM124525) comes into force on the day on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): Public Trust Act 2001 (except sections 71 and 167) brought into force, on 1 March 2002, by the [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 2(2): section 71 brought into force, on 1 July 2002, by the [Public Trust Commencement Order (No 2) 2002](../../../secondary-legislation/pco-drafted/2002/197-public-trust-commencement-order-no-2-2002.md#DLM135705) (SR 2002/197).
+
+</details>
 
 <a id="DLM123404"></a>
 
@@ -68,21 +75,15 @@ In this Act, unless the context otherwise requires,—
 - (a) an executor before and after the probate has been granted; and
 - (b) Public Trust, in any case where it is deemed to be an executor or administrator by reason of having filed an election to administer
 
-**board** means the board of Public Trust established by section [14](#DLM123485)
+**board** means the board of Public Trust established by [section 14](#DLM123485)
 
 **chief executive** means the chief executive of Public Trust
 
-**Crown entity subsidiary** has the same meaning as in section [8(2)](../2004/115-crown-entities-act-2004.md#DLM329647) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
-
-<details><summary>Amendment history</summary>
-
-- Crown entity subsidiary: this definition was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-**common fund** means the common fund constituted under section [48](#DLM123762)
+**common fund** means the common fund constituted under [section 48](#DLM123762)
 
 **court**, in relation to any matter, means a court having jurisdiction in that matter; and includes a Judge of that court
+
+**Crown entity subsidiary** has the same meaning as in [section 8(2)](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004
 
 **estate** means any property administered or held, managed, or controlled by Public Trust, whether as administrator or other trustee or as guardian, committee, manager, liquidator, receiver, agent, or attorney, or in any other capacity
 
@@ -90,15 +91,7 @@ In this Act, unless the context otherwise requires,—
 
 **fiduciary** means an administrator, trustee, guardian, committee, manager, liquidator, receiver, agent, or attorney, or a fiduciary in any other capacity
 
-**good employer**
-
-<details><summary>Amendment history</summary>
-
-- good employer: this definition was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-**group investment fund** means a group investment fund established under section [63](#DLM123779) of this Act or section 42A of the Public Trust Office Act 1957
+**group investment fund** means a group investment fund established under [section 63](#DLM123779) of this Act or section 42A of the Public Trust Office Act 1957
 
 **instrument** includes any enactment
 
@@ -114,17 +107,11 @@ In this Act, unless the context otherwise requires,—
 
 **property** includes real and personal property, any estate or interest in real or personal property, any debt, any thing in action, and any other right or interest
 
-**Public Trust** means Public Trust established by section [7](#DLM123462); and includes a Crown entity subsidiary of Public Trust
+**Public Trust** means Public Trust established by [section 7](#DLM123462); and includes a Crown entity subsidiary of Public Trust
 
-<details><summary>Amendment history</summary>
+**related company** has the meaning set out in [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993; and, for that purpose, Public Trust is to be treated as if it were a company registered under that Act
 
-- Public Trust: this definition was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “Crown entity” before the word “subsidiary”.
-
-</details>
-
-**related company** has the meaning set out in section [2(3)](../1993/105-companies-act-1993.md#DLM319576) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and, for that purpose, Public Trust is to be treated as if it were a company registered under that Act
-
-**subsidiary** has the meaning set out in sections [5](../1993/105-companies-act-1993.md#DLM319999), [7](../1993/105-companies-act-1993.md#DLM320102), and [8](../1993/105-companies-act-1993.md#DLM320104) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and, for that purpose, Public Trust is to be treated as if it were a company registered under that Act
+**subsidiary** has the meaning set out in [sections 5](../1993/105-companies-act-1993.md#DLM319999), [7](../1993/105-companies-act-1993.md#DLM320102), and [8](../1993/105-companies-act-1993.md#DLM320104) of the Companies Act 1993; and, for that purpose, Public Trust is to be treated as if it were a company registered under that Act
 
 **trust**—
 
@@ -140,7 +127,10 @@ and **trustee** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4 **good employer**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 4 **portfolio investment entity**: inserted, on 1 October 2007, by [section 229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 4 **Public Trust**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -148,29 +138,29 @@ and **trustee** has a corresponding meaning.
 
 #### 5 Application of Act where Public Trust acts jointly
 
-(1) Except as provided in subsection [(3)](#DLM123457) or otherwise specifically provided in this Act, the provisions of this Act, so far as they are capable of doing so and with any necessary modifications, extend and apply to any case in which Public Trust is acting jointly with another person, or is appointed or proposes to act jointly with another person.
+(1) Except as provided in subsection (3) or otherwise specifically provided in this Act, the provisions of this Act, so far as they are capable of doing so and with any necessary modifications, extend and apply to any case in which Public Trust is acting jointly with another person, or is appointed or proposes to act jointly with another person.
 
 (2) Accordingly, in any such case,—
 
 - (a) references in this Act to Public Trust include references to Public Trust and the person or persons with whom Public Trust is acting, or is appointed to act or proposes to act:
-- (b) references in this Act to an estate administered by Public Trust extend to and include any estate in respect of which Public Trust is acting jointly with another person in any of the offices or positions mentioned in section [75(1)](#DLM123795).
+- (b) references in this Act to an estate administered by Public Trust extend to and include any estate in respect of which Public Trust is acting jointly with another person in any of the offices or positions mentioned in [section 75(1)](#DLM123795).
 
-(3) However, subsection [(1)](#DLM123457) does not extend or apply to—
+(3) However, subsection (1) does not extend or apply to—
 
-- (a) sections [82](#DLM124003) and [83](#DLM124004) (powers exercisable by Public Trust pending grant of probate or administration, and notice of exercise of those powers):
-- (b) section [84](#DLM124005) (Public Trust may oppose application for administration):
-- (c) section [85](#DLM124006) (payment of legacies of infants to Public Trust):
-- (d) Part [7](#DLM124022) (unclaimed property):
-- (e) section [130](#DLM124061) (deposit of wills).
+- (a) [sections 82](#DLM124003) and [83](#DLM124004) (powers exercisable by Public Trust pending grant of probate or administration, and notice of exercise of those powers):
+- (b) [section 84](#DLM124005) (Public Trust may oppose application for administration):
+- (c) [section 85](#DLM124006) (payment of legacies of infants to Public Trust):
+- (d) [Part 7](#DLM124022) (unclaimed property):
+- (e) [section 130](#DLM124061) (deposit of wills).
 
 (4) Nor do the provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or the following provisions of this Act confer any powers, authorities, functions, or prerogatives on a person acting jointly with Public Trust:
 
-- (a) Parts [2 to 4](#DLM123461), except sections [36(2)](#DLM123735) (operation of estate bank accounts) and [60](#DLM123775) (special investments):
-- (b) section [91](#DLM124013) (Public Trust entitled to costs out of estate, etc):
-- (c) section [118(e)](#DLM124048) and [(i)](#DLM124048) (special powers that may be exercised by Public Trust):
-- (d) sections [122 to 125](#DLM124053) (remuneration, etc):
-- (e) section [129](#DLM124060) (declaration of non-revocation not necessary where Public Trust executes as attorney):
-- (f) section [137](#DLM124069) (protection of Public Trust acting under power of attorney).
+- (a) [Parts 2 to 4](#DLM123461), except [sections 36(2)](#DLM123735) (operation of estate bank accounts) and [60](#DLM123775) (special investments):
+- (b) [section 91](#DLM124013) (Public Trust entitled to costs out of estate, etc):
+- (c) [section 118(e) and (i)](#DLM124048) (special powers that may be exercised by Public Trust):
+- (d) [sections 122 to 125](#DLM124053) (remuneration, etc):
+- (e) [section 129](#DLM124060) (declaration of non-revocation not necessary where Public Trust executes as attorney):
+- (f) [section 137](#DLM124069) (protection of Public Trust acting under power of attorney).
 
 (5) Nothing in this section restricts the jurisdiction of any court in relation to the granting of administration or the making of any other order.
 
@@ -178,7 +168,7 @@ and **trustee** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “the provisions of the Crown Entities Act 2004 or” after the word “do”.
+- Section 5(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -202,18 +192,19 @@ and **trustee** has a corresponding meaning.
 - (b) the rights, powers, and remedies conferred by this Act are in addition to and not in derogation of those other rights, powers, and remedies; and
 - (c) the rights, powers, and remedies conferred by this Act, and those other rights, powers, and remedies, are capable of being exercised either independently or in aid of one another.
 
-(4) Section [100](../2004/115-crown-entities-act-2004.md#DLM330345) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not apply to the exercise of any authority or power Public Trust has under any enactment, instrument, or law to—
+(4) [Section 100](../2004/115-crown-entities-act-2004.md#DLM330345) of the Crown Entities Act 2004 does not apply to the exercise of any authority or power Public Trust has under any enactment, instrument, or law to—
 
 - (a) invest any estate money, or invest the common fund, or invest any group investment fund; or
 - (b) settle, or be or appoint a trustee of, a trust.
 
-(5) Subsection [(4)](#DLM123459) does not limit subsection [(3)](#DLM123459).
+(5) Subsection (4) does not limit subsection (3).
 
 1957 No 36 s 139
 
 <details><summary>Amendment history</summary>
 
-- Subsections (4) and (5) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 6(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -231,23 +222,23 @@ and **trustee** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 7(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 <a id="DLM123464"></a>
 
-#### 7A Application of [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)
+#### 7A Application of Crown Entities Act 2004
 
-(1) Public Trust is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(1) Public Trust is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to Public Trust except to the extent that this Act expressly provides otherwise.
 
-(3) Sections [28(1)](../2004/115-crown-entities-act-2004.md#DLM329954), [29](../2004/115-crown-entities-act-2004.md#DLM329955), [37](../2004/115-crown-entities-act-2004.md#DLM329964), [96](../2004/115-crown-entities-act-2004.md#DLM330341), [100](../2004/115-crown-entities-act-2004.md#DLM330345), and [104](../2004/115-crown-entities-act-2004.md#DLM330352) and Part [4](../2004/115-crown-entities-act-2004.md#DLM330504) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply as if the reference in each of those provisions or Parts to the “responsible Minister” were replaced by a reference to “the responsible Minister acting with the agreement of the Minister of Finance”.
+(3) [Sections 28(1)](../2004/115-crown-entities-act-2004.md#DLM329954), [29](../2004/115-crown-entities-act-2004.md#DLM329955), [37](../2004/115-crown-entities-act-2004.md#DLM329964), [96](../2004/115-crown-entities-act-2004.md#DLM330341), [100](../2004/115-crown-entities-act-2004.md#DLM330345), and [104](../2004/115-crown-entities-act-2004.md#DLM330352) and [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004 apply as if the reference in each of those provisions or Parts to the “responsible Minister” were replaced by a reference to “the responsible Minister acting with the agreement of the Minister of Finance”.
 
 <details><summary>Amendment history</summary>
 
-- Section 7A was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 7A: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -262,9 +253,9 @@ and **trustee** has a corresponding meaning.
 - (c) carry out, perform, or otherwise fulfill other functions requested by the Minister, acting in agreement with the Minister of Finance, and agreed to by Public Trust; and
 - (d) develop, promote, conduct, or otherwise participate in such other business as Public Trust determines with the approval of the Minister, acting in agreement with the Minister of Finance.
 
-(1A) For the avoidance of doubt, a request under section [8(1)(c)](#DLM123466) is not a direction by the Minister for the purposes of section [112](../2004/115-crown-entities-act-2004.md#DLM330360) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(1A) For the avoidance of doubt, a request under [section 8(1)(c)](#DLM123466) is not a direction by the Minister for the purposes of [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
 
-(2) Any request by the Minister and agreement by Public Trust under subsection [(1)(c)](#DLM123466), and any determination of Public Trust and approval of the Minister under subsection [(1)(d)](#DLM123466), must be in writing.
+(2) Any request by the Minister and agreement by Public Trust under subsection (1)(c), and any determination of Public Trust and approval of the Minister under subsection (1)(d), must be in writing.
 
 (3) As soon as practicable after any such request or determination is made and is agreed or approved, the Minister must—
 
@@ -273,7 +264,7 @@ and **trustee** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 8(1A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -297,7 +288,7 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “or the Crown Entities Act 2004” after the words “in this Act”.
+- Section 10: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -316,14 +307,14 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
   - (iii) avoid or lessen any possible future liability of Public Trust; or
   - (iv) maximise Public Trust's current or future income (whether net or gross).
 
-(3) Subsection [(2)](#DLM123471) does not limit sections [16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3) Subsection (2) does not limit [sections 16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Public Trust may exercise its capacity or any of its rights, powers, and privileges” for the words “Public Trust is not to exercise its capacity or any of its rights, powers, and privileges except”.
-- Subsection (2)(a) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 11(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(2)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -331,7 +322,7 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
 
 #### 12 Method of contracting
 
-(1) A contract or other enforceable obligation may be entered into by Public Trust as provided in section [127](../2004/115-crown-entities-act-2004.md#DLM330394) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(1) A contract or other enforceable obligation may be entered into by Public Trust as provided in [section 127](../2004/115-crown-entities-act-2004.md#DLM330394) of the Crown Entities Act 2004.
 
 (2) *\[Repealed\]*
 
@@ -343,15 +334,17 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsections (2) to (4) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 12(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 12(5): repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
 <a id="DLM123479"></a>
 
-#### 13 Application of [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
+#### 13 Application of Public Finance Act 1989
 
 (1) *\[Repealed\]*
 
@@ -361,10 +354,10 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 13 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 13 heading: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -374,11 +367,11 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
 
 #### 14 Board of Public Trust
 
-The Board of the Public Trust must have no less than 5, and no more than 9, members.
+The board of the Public Trust must have no less than 5, and no more than 9, members.
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 14: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -388,7 +381,7 @@ The Board of the Public Trust must have no less than 5, and no more than 9, memb
 
 <details><summary>Amendment history</summary>
 
-- Sections 15 to 17 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 15: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -400,7 +393,7 @@ The Board of the Public Trust must have no less than 5, and no more than 9, memb
 
 <details><summary>Amendment history</summary>
 
-- Sections 15 to 17 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 16: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -412,7 +405,7 @@ The Board of the Public Trust must have no less than 5, and no more than 9, memb
 
 <details><summary>Amendment history</summary>
 
-- Sections 15 to 17 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -424,11 +417,11 @@ The Board of the Public Trust must have no less than 5, and no more than 9, memb
 
 #### 18 Delegations generally
 
-Sections [73(3)](../2004/115-crown-entities-act-2004.md#DLM330308) and [97(g)](../2004/115-crown-entities-act-2004.md#DLM330342) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (which limit a Crown entity's ability to delegate statutorily independent functions to a Crown entity subsidiary) do not apply to Public Trust.
+[Sections 73(3)](../2004/115-crown-entities-act-2004.md#DLM330308) and [97(g)](../2004/115-crown-entities-act-2004.md#DLM330342) of the Crown Entities Act 2004 (which limit a Crown entity's ability to delegate statutorily independent functions to a Crown entity subsidiary) do not apply to Public Trust.
 
 <details><summary>Amendment history</summary>
 
-- Section 18 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 18: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -436,10 +429,10 @@ Sections [73(3)](../2004/115-crown-entities-act-2004.md#DLM330308) and [97(g)](.
 
 #### 19 Delegation of powers to make affidavits, etc
 
-The powers of delegation conferred by section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) include power to authorise any delegate to—
+The powers of delegation conferred by [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 include power to authorise any delegate to—
 
 - (a) make an affidavit, oath, or declaration required to be made by Public Trust under any rules of court or otherwise:
-- (b) sign any document to be filed in any court, including any election to administer or any memorandum under Part [6](#DLM124015):
+- (b) sign any document to be filed in any court, including any election to administer or any memorandum under [Part 6](#DLM124015):
 - (c) verify any account:
 - (d) personally attend in any court.
 
@@ -447,7 +440,7 @@ The powers of delegation conferred by section [73](../2004/115-crown-entities-ac
 
 <details><summary>Amendment history</summary>
 
-- Section 19 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 73 of the Crown Entities Act 2004” for the expression “section 18”.
+- Section 19: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -455,7 +448,7 @@ The powers of delegation conferred by section [73](../2004/115-crown-entities-ac
 
 #### 20 Certain powers not to be delegated
 
-Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the board must not delegate any of the following powers:
+Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004, the board must not delegate any of the following powers:
 
 - (a) *\[Repealed\]*
 - (b) the power to acquire or dispose of real property (otherwise than in relation to an estate):
@@ -465,8 +458,8 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Section 20 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Despite section 73 of the Crown Entities Act 2004, the” for the word “The”.
-- Paragraph (a) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 20: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -476,7 +469,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 21 to 25 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 21: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -488,7 +481,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 21 to 25 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 22: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -500,7 +493,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 21 to 25 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -512,7 +505,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 21 to 25 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 24: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -524,7 +517,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 21 to 25 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 25: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -544,7 +537,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 26(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -554,7 +547,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 27 to 33 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -566,7 +559,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 27 to 33 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 28: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -574,13 +567,19 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 ### Employees of Public Trust
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM123719"></a>
 
 #### 29 Personnel policy
 
 <details><summary>Amendment history</summary>
 
-- Sections 27 to 33 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 29: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -592,7 +591,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 27 to 33 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 30: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -604,7 +603,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 27 to 33 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 31: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -616,7 +615,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 27 to 33 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 32: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -628,7 +627,7 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 <details><summary>Amendment history</summary>
 
-- Sections 27 to 33 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 33: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -651,7 +650,7 @@ Every member of the board of Public Trust, every member of a committee, and ever
 
 <details><summary>Amendment history</summary>
 
-- Section 34 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “appointed under section 17”.
+- Section 34: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -669,35 +668,36 @@ The funds of Public Trust consist of—
 
 - (a) all money appropriated by Parliament and paid to Public Trust; and
 - (b) all other money lawfully received by Public Trust for its purposes (not being money received or held by Public Trust in its fiduciary capacity); and
-- (c) all accumulations of income derived from the money referred to in paragraphs [(a)](#DLM123734) and [(b)](#DLM123734).
+- (c) all accumulations of income derived from the money referred to in paragraphs (a) and (b).
 
 <a id="DLM123735"></a>
 
 #### 36 Public Trust bank accounts
 
-(1) Section [158](../2004/115-crown-entities-act-2004.md#DLM330562) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Public Trust only in respect of its funds under section [35](#DLM123734).
+(1) [Section 158](../2004/115-crown-entities-act-2004.md#DLM330562) of the Crown Entities Act 2004 applies to the Public Trust only in respect of its funds under [section 35](#DLM123734).
 
-(2) In addition to any bank account opened under section [158](../2004/115-crown-entities-act-2004.md#DLM330562) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Public Trust may establish, maintain, and operate in connection with any estate a separate bank account (including an overseas bank account) in the name of—
+(2) In addition to any bank account opened under [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) of the Crown Entities Act 2004, the Public Trust may establish, maintain, and operate in connection with any estate a separate bank account (including an overseas bank account) in the name of—
 
 - (a) Public Trust; or
 - (b) the estate; or
 - (c) any beneficiary or beneficiaries of the estate.
 
-(2A) For the avoidance of doubt, section [158](../2004/115-crown-entities-act-2004.md#DLM330562) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not apply to an account opened, maintained, or operated under subsection [(2)](#DLM123735).
+(2A) For the avoidance of doubt, [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) of the Crown Entities Act 2004 does not apply to an account opened, maintained, or operated under subsection (2).
 
-(3) All money received by Public Trust, or for Public Trust by any member or by any employee of Public Trust, must be paid, as Public Trust determines, into a bank account opened, maintained and operated under section [158(1)](../2004/115-crown-entities-act-2004.md#DLM330562) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or subsection [(2)](#DLM123735).
+(3) All money received by Public Trust, or for Public Trust by any member or by any employee of Public Trust, must be paid, as Public Trust determines, into a bank account opened, maintained and operated under [section 158(1)](../2004/115-crown-entities-act-2004.md#DLM330562) of the Crown Entities Act 2004 or subsection (2).
 
-(3A) Subsection [(3)](#DLM123735) applies despite section [158](../2004/115-crown-entities-act-2004.md#DLM330562) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3A) Subsection (3) applies despite [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) of the Crown Entities Act 2004.
 
-(4) Public Trust must authorise the manner in which money is withdrawn or paid from any bank account opened, maintained, or operated under  subsection [(2)](#DLM123735).
+(4) Public Trust must authorise the manner in which money is withdrawn or paid from any bank account opened, maintained, or operated under subsection (2).
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 158(1) of the Crown Entities Act 2004” for the expression “subsection (1)”.
-- Subsection (3A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “subsection (1) or”.
+- Section 36(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 36(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 36(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 36(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 36(3A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 36(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -705,7 +705,7 @@ The funds of Public Trust consist of—
 
 #### 37 Investment of funds
 
-Any funds of Public Trust not immediately required must be invested in 1 or more of the forms of investment provided for in section [47](#DLM123760) as if they were funds belonging to an estate.
+Any funds of Public Trust not immediately required must be invested in 1 or more of the forms of investment provided for in [section 47](#DLM123760) as if they were funds belonging to an estate.
 
 <a id="DLM123742"></a>
 
@@ -715,15 +715,15 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 
 (2) Nothing in this section applies to—
 
-- (a) a transaction of the kind referred to in subsection [(1)](#DLM123742) undertaken or to be undertaken by Public Trust in relation to an estate; or
-- (b) the investment of money in the common fund under Part [4](#DLM123759).
+- (a) a transaction of the kind referred to in subsection (1) undertaken or to be undertaken by Public Trust in relation to an estate; or
+- (b) the investment of money in the common fund under [Part 4](#DLM123759).
 
-(3) This section applies despite section [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3) This section applies despite [section 17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “Despite anything in section 11,”.
-- Subsection (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 38(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 38(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -733,7 +733,7 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 
 <details><summary>Amendment history</summary>
 
-- Sections 39 and 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 39: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -745,7 +745,7 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 
 <details><summary>Amendment history</summary>
 
-- Sections 39 and 40 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 40: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -765,9 +765,15 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 
 #### 42 Deficiency payable out of Crown Bank Account
 
-(1) If at any time the funds of Public Trust are insufficient to meet its liabilities and commitments, the Minister of Finance may, without further appropriation than this section, advance out of the Crown Bank Account such sums as are necessary to meet those liabilities and commitments.
+(1) If at any time the funds of Public Trust are insufficient to meet its liabilities and commitments, the Minister of Finance may, without further appropriation than this section, advance out of a Crown Bank Account such sums as are necessary to meet those liabilities and commitments.
 
-(2) Advances under subsection [(1)](#DLM123751) must be repaid as soon as the funds of Public Trust are sufficient for the repayment.
+(2) Advances under subsection (1) must be repaid as soon as the funds of Public Trust are sufficient for the repayment.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM123752"></a>
 
@@ -780,7 +786,7 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 - (a) direct that an amount equal to that part of those funds be distributed to the Crown; and
 - (b) the board must comply with that direction.
 
-(3) The Minister of Finance must obtain the agreement of the Minister before giving a direction under subsection [(1)](#DLM123752) or subsection [(2)](#DLM123752).
+(3) The Minister of Finance must obtain the agreement of the Minister before giving a direction under subsection (1) or subsection (2).
 
 <a id="DLM123753"></a>
 
@@ -788,18 +794,18 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 
 (1) If, in respect of any financial year the Minister requests Public Trust to provide goods or services to any person, the Minister must enter into an agreement with Public Trust specifying the terms and conditions, including any payment to Public Trust by the Crown, on which those goods and services are to be provided.
 
-(2) The Minister may not enter into an agreement under subsection [(1)](#DLM123753) without the agreement of the Minister of Finance.
+(2) The Minister may not enter into an agreement under subsection (1) without the agreement of the Minister of Finance.
 
-(3) Payments by the Crown to Public Trust pursuant to an agreement under subsection [(1)](#DLM123753) must be made out of money appropriated by Parliament for the purpose.
+(3) Payments by the Crown to Public Trust pursuant to an agreement under subsection (1) must be made out of money appropriated by Parliament for the purpose.
 
-(4) An agreement under subsection [(1)](#DLM123753)—
+(4) An agreement under subsection (1)—
 
 - (a) is an output agreement for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) in respect of any outputs covered by the agreement; and
-- (b) must comply with section [170(2) to (5)](../2004/115-crown-entities-act-2004.md#DLM330577) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+- (b) must comply with [section 170(2) to (5)](../2004/115-crown-entities-act-2004.md#DLM330577) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 44(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -809,7 +815,7 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 
 <details><summary>Amendment history</summary>
 
-- Section 45 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 45: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -821,13 +827,13 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 
 (1) A request for information must be refused if the information is held by Public Trust in a fiduciary capacity.
 
-(2) Subsection [(1)](#DLM123757) does not limit section [134](../2004/115-crown-entities-act-2004.md#DLM330502) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) Subsection (1) does not limit [section 134](../2004/115-crown-entities-act-2004.md#DLM330502) of the Crown Entities Act 2004.
 
-(3) Subsection [(1)](#DLM123757) applies despite any other enactment or law.
+(3) Subsection (1) applies despite any other enactment or law.
 
 <details><summary>Amendment history</summary>
 
-- Section 46 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 46: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -841,10 +847,10 @@ Any funds of Public Trust not immediately required must be invested in 1 or more
 
 Public Trust is to invest all capital money and estate money held by it in 1 or more of the following forms of investment in accordance with this Part:
 
-- (a) the common fund of Public Trust, as provided in section [48](#DLM123762):
-- (b) separate investments on account of the estate, as provided in section [59](#DLM123774):
-- (c) special investments on account of the estate, as provided in section [60](#DLM123775):
-- (d) a group investment fund established by Public Trust, as provided in section [61](#DLM123776).
+- (a) the common fund of Public Trust, as provided in [section 48](#DLM123762):
+- (b) separate investments on account of the estate, as provided in [section 59](#DLM123774):
+- (c) special investments on account of the estate, as provided in [section 60](#DLM123775):
+- (d) a group investment fund established by Public Trust, as provided in [section 61](#DLM123776).
 
 ### Common fund of Public Trust
 
@@ -856,15 +862,15 @@ Public Trust is to invest all capital money and estate money held by it in 1 or 
 
 - (a) their investment in the common fund is expressly forbidden; or
 - (b) Public Trust, in its discretion, determines to invest an amount—
-  - (i) on separate account of an estate in accordance with section [59](#DLM123774); or
-  - (ii) in a group investment fund in accordance with section [61](#DLM123776); or
-- (c) Public Trust places or retains an amount in a separate bank account operated in connection with an estate in accordance with section [36(2)](#DLM123735).
+  - (i) on separate account of an estate in accordance with [section 59](#DLM123774); or
+  - (ii) in a group investment fund in accordance with [section 61](#DLM123776); or
+- (c) Public Trust places or retains an amount in a separate bank account operated in connection with an estate in accordance with [section 36(2)](#DLM123735).
 
-(2) The common fund is to be invested in the manner provided by section [49](#DLM123763).
+(2) The common fund is to be invested in the manner provided by [section 49](#DLM123763).
 
 (3) Investments made from the common fund are not made on account of, and do not belong to, any particular estate.
 
-(4) For the purposes of subsection [(1)(a)](#DLM123762), a power or direction to invest money in 1 or some only of any specified investments or classes of investments is not to be treated as an express prohibition against investment in the common fund, unless there is an express direction to the contrary.
+(4) For the purposes of subsection (1)(a), a power or direction to invest money in 1 or some only of any specified investments or classes of investments is not to be treated as an express prohibition against investment in the common fund, unless there is an express direction to the contrary.
 
 (5) Nothing in this section prevents Public Trust from applying money belonging to an estate constituting part of the common fund for any purpose involved in the exercise of any power or authority conferred on Public Trust by or under—
 
@@ -902,13 +908,13 @@ Money in the common fund must be invested in accordance with the provisions of t
 
 <a id="DLM123765"></a>
 
-#### 51 Public Trust acting under section [75](#DLM123795) as agent to invest in common fund
+#### 51 Public Trust acting under section 75 as agent to invest in common fund
 
-(1) The power given to Public Trust by section [75](#DLM123795) to act as agent is to be treated as including the power to act as agent for the investment of money in the common fund.
+(1) The power given to Public Trust by [section 75](#DLM123795) to act as agent is to be treated as including the power to act as agent for the investment of money in the common fund.
 
 (2) Any such investment is to be for such period and on such terms and conditions as are agreed on between Public Trust and the principal.
 
-(3) Despite anything in section [50](#DLM123764), Public Trust and the principal may agree on a rate of interest, and the intervals at which interest is payable, different from any rate or interval fixed or notified under that section; and the agreed rate and intervals then apply.
+(3) Despite anything in [section 50](#DLM123764), Public Trust and the principal may agree on a rate of interest, and the intervals at which interest is payable, different from any rate or interval fixed or notified under that section; and the agreed rate and intervals then apply.
 
 1957 No 36 s 37(1)
 
@@ -916,11 +922,17 @@ Money in the common fund must be invested in accordance with the provisions of t
 
 #### 52 Deficiency in common fund to be made good out of public money
 
-(1) If the common fund is insufficient to meet the lawful claims on it, the Minister of Finance must, without further appropriation than this section, pay out of the Crown Bank Account such amounts as may be necessary to meet the deficiency.
+(1) If the common fund is insufficient to meet the lawful claims on it, the Minister of Finance must, without further appropriation than this section, pay out of a Crown Bank Account such amounts as may be necessary to meet the deficiency.
 
 (2) All money paid by the Minister of Finance under the authority of this section constitutes a debt due by Public Trust to the Crown, and is recoverable accordingly.
 
 1957 No 36 s 36
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM123767"></a>
 
@@ -975,7 +987,7 @@ All land that constitutes an investment of the common fund, together with its bu
 
 (4) The sums advanced, and any interest payable on those sums, constitutes a charge on the real and personal property comprised in the estate. The charge ranks next in priority to any mortgage or charge registered against or secured on the property that Public Trust has notice of at the time of making the advance.
 
-(5) Public Trust may also under subsection [(1)](#DLM123770) make advances from the common fund to an estate managed or controlled by it as agent or attorney, and this section applies accordingly, except that the charge under subsection [(4)](#DLM123770) is upon the following property without need to execute any mortgage, charge, or assignment:
+(5) Public Trust may also under subsection (1) make advances from the common fund to an estate managed or controlled by it as agent or attorney, and this section applies accordingly, except that the charge under subsection (4) is upon the following property without need to execute any mortgage, charge, or assignment:
 
 - (a) if the power of attorney or other instruction of the person creating the agency is restricted to apply only to certain real and personal property of the person, upon all the property of the person to which the power of attorney or other instruction can relate, and the proceeds of the property:
 - (b) if the power of attorney or other instruction is not so restricted, upon the whole of the persons real and personal property, and the proceeds of the property.
@@ -1001,7 +1013,7 @@ All land that constitutes an investment of the common fund, together with its bu
 - (b) the money advanced, together with all interest, costs, charges, and expenses due in relation to the advance, is, in the absence of express agreement, repayable on demand, and may be recovered from the person in any court of competent jurisdiction; and
 - (c) Public Trust may at any time, without notice, sell, mortgage, charge, or otherwise deal with the share against which the advances are made, for the purpose of obtaining repayment of the money advanced and all associated interest, costs, charges, and expenses that have accrued.
 
-(5) If a person is beneficially entitled to a share in more than 1 estate administered by Public Trust, Public Trust may exercise the powers conferred by subsection [(4)(b)](#DLM123771) in respect of the person's share or interest in all or any of the estates.
+(5) If a person is beneficially entitled to a share in more than 1 estate administered by Public Trust, Public Trust may exercise the powers conferred by subsection (4)(b) in respect of the person's share or interest in all or any of the estates.
 
 (6) A certificate by Public Trust as to the following matters is sufficient evidence of the facts stated until the contrary is proved:
 
@@ -1027,19 +1039,25 @@ Nothing in this Act confers on any person acting jointly with Public Trust any r
 
 (1) Public Trust may, at its discretion, separately invest any estate money on account of the estate in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds, rather than including it in the common fund.
 
-(2) Subsection [(1)](#DLM123774) does not authorise an investment if the making of that investment, or an investment of that class, is expressly forbidden by—
+(2) Subsection (1) does not authorise an investment if the making of that investment, or an investment of that class, is expressly forbidden by—
 
 - (a) the instrument creating the trust; or
 - (b) the authority of Public Trust to administer, hold, or control the estate.
 
-(3) If Public Trust is acting as a co-trustee, the exercise of its discretion under subsection [(1)](#DLM123774) is subject to the consent of every other co-trustee of the estate who, at the time the investment is made,—
+(3) If Public Trust is acting as a co-trustee, the exercise of its discretion under subsection (1) is subject to the consent of every other co-trustee of the estate who, at the time the investment is made,—
 
 - (a) is acting in the trusts of that estate; and
-- (b) is not a special patient or subject to a compulsory treatment order that is an inpatient order under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+- (b) is neither subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988 nor a person for whom a trustee corporation is acting as manager under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act.
 
 (4) Amounts invested under this section are not part of the common fund, but nothing in this section prevents them from being reinvested in the common fund at a later time.
 
 1957 No 36 s 30A(1), (2), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(3)(b): substituted, on 10 September 2008, by [section 14(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404054) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
 
 <a id="DLM123775"></a>
 
@@ -1052,9 +1070,9 @@ Nothing in this Act confers on any person acting jointly with Public Trust any r
 - (a) in accordance with any powers or directions as to its investment contained in the instrument (if any) governing the trust; or
 - (b) to the extent that they are applicable, in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
 
-(3) Immediately upon receipt of such money, Public Trust must make all reasonable efforts to invest it in accordance with subsection [(2)](#DLM123775).
+(3) Immediately upon receipt of such money, Public Trust must make all reasonable efforts to invest it in accordance with subsection (2).
 
-(4) If the whole of the money cannot be so invested within 1 calendar month of its receipt, then, despite subsection [(2)](#DLM123775) and the express prohibition, Public Trust may temporarily place the money in the common fund pending its investment elsewhere.
+(4) If the whole of the money cannot be so invested within 1 calendar month of its receipt, then, despite subsection (2) and the express prohibition, Public Trust may temporarily place the money in the common fund pending its investment elsewhere.
 
 1957 No 36 s 31(1), (3), (4)
 
@@ -1069,7 +1087,7 @@ Nothing in this Act confers on any person acting jointly with Public Trust any r
   - (i) the money is not directed to be invested in some other specified manner; and
   - (ii) investment in a group investment fund is not inconsistent with the terms of the trust instrument or other authority governing the money.
 
-(2) If money of the kinds referred to in subsection [(1)](#DLM123776) is lawfully invested in an investment in which a group investment fund may be invested, Public Trust may—
+(2) If money of the kinds referred to in subsection (1) is lawfully invested in an investment in which a group investment fund may be invested, Public Trust may—
 
 - (a) transfer the investment to the group investment fund; and
 - (b) give credit in the group investment fund to the estate for the fair market value of the investment at the time of the transfer.
@@ -1081,18 +1099,24 @@ On any investment being so transferred, it ceases to belong to the estate that f
 - (a) for the purpose of investing the amount on the separate account of the estate, or in another group investment fund, or in the common fund; or
 - (b) for any other purpose relating to the exercise and discharge of its duties, powers, authorities, and functions.
 
-(4) If Public Trust is acting as a co-trustee in any case, the exercise of its discretion under subsection [(1)](#DLM123776) or subsection [(3)](#DLM123776) is subject to the consent of every other co-trustee of the estate who, at the time the investment is made,—
+(4) If Public Trust is acting as a co-trustee in any case, the exercise of its discretion under subsection (1) or subsection (3) is subject to the consent of every other co-trustee of the estate who, at the time the investment is made,—
 
 - (a) is acting in the trusts of that estate; and
-- (b) is not a special patient or subject to a compulsory treatment order that is an inpatient order under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+- (b) is neither subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988 nor a person for whom a trustee corporation is acting as manager under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act.
 
 1957 No 36 s 42A(3), (4), (5), (6), (8)
+
+<details><summary>Amendment history</summary>
+
+- Section 61(4)(b): substituted, on 10 September 2008, by [section 14(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404054) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
 
 <a id="DLM123777"></a>
 
 #### 62 Investments outside common fund not guaranteed
 
-(1) Investments made under any of sections [59 to 61](#DLM123774) are not entitled to the protection afforded by section [52](#DLM123766) to investments of the common fund (except to the extent they are temporarily placed in the common fund under section [60(4)](#DLM123775)).
+(1) Investments made under any of [sections 59 to 61](#DLM123774) are not entitled to the protection afforded by [section 52](#DLM123766) to investments of the common fund (except to the extent they are temporarily placed in the common fund under [section 60(4)](#DLM123775)).
 
 (2) Any loss or deficiency in relation to those investments is to be borne by the estate to which the investments, or money received from or arising from a realisation of the investments, belong or would belong if received or realised.
 
@@ -1142,22 +1166,22 @@ Public Trust must, in respect of every group investment fund,—
 
 (1) At least once in every month Public Trust must determine the capital value of the investments and funds comprising each group investment fund.
 
-(2) For the purposes of any such determination, Public Trust may accept as conclusive evidence of the value of any security listed on a Stock Exchange—
+(2) For the purposes of any such determination, Public Trust may accept as conclusive evidence of the value of any security listed on a stock exchange—
 
-- (a) a quotation published in respect of similar securities by a Stock Exchange—
+- (a) a quotation published in respect of similar securities by a stock exchange—
   - (i) on the day the determination is made; or
   - (ii) if there is no such quotation on that day, at any time in the preceding 7 days; or
-- (b) the market value of the security at the day of the determination as determined by a person authorised to undertake trading activities on the Stock Exchange.
+- (b) the market value of the security at the day of the determination as determined by a person authorised to undertake trading activities on the stock exchange.
 
-(3) In the case of securities valued under subsection [(2)(a)](#DLM123782) that have a fixed or optional maturity date and a fixed annual interest or dividend payment, Public Trust must determine the capital value of the security by making such adjustment as it thinks proper in respect of accrued interest.
+(3) In the case of securities valued under subsection (2)(a) that have a fixed or optional maturity date and a fixed annual interest or dividend payment, Public Trust must determine the capital value of the security by making such adjustment as it thinks proper in respect of accrued interest.
 
-(4) Subsection [(1)](#DLM123782) is subject to section [67](#DLM123784), in a case where a group investment fund's investments consist principally of investments in real property.
+(4) Subsection (1) is subject to [section 67](#DLM123784), in a case where a group investment fund's investments consist principally of investments in real property.
 
 1957 No 36 s 42C(1), (2), (5)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “person authorised to undertake trading activities on” for the words “registered member of”.
+- Section 66(2)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
 
@@ -1177,10 +1201,10 @@ Public Trust must, in respect of every group investment fund,—
 
 (1) An investment in or withdrawal from a group investment fund may be made only—
 
-- (a) on a date at which the capital value of the investments and funds of the fund is determined under section [66](#DLM123782) or section [67](#DLM123784), or within 2 working days after such a determination date; and
+- (a) on a date at which the capital value of the investments and funds of the fund is determined under [section 66](#DLM123782) or [section 67](#DLM123784), or within 2 working days after such a determination date; and
 - (b) on the basis of the valuation made as at that determination date.
 
-(2) On a withdrawal from a group investment fund, income is to be allowed in accordance with section [65(a)](#DLM123781) to the determination date by reference to which the withdrawal is made.
+(2) On a withdrawal from a group investment fund, income is to be allowed in accordance with [section 65(a)](#DLM123781) to the determination date by reference to which the withdrawal is made.
 
 1957 No 36 ss 42C(3), (4), 42CA(3), (4)
 
@@ -1209,13 +1233,13 @@ If an amount is withdrawn from a group investment fund,—
 
 #### 71 Management fees
 
-(1) Subject to subsection [(2)](#DLM123788), Public Trust may charge, demand, receive, or retain a reasonable fee or other remuneration for services rendered by it in the management or administration of a group investment fund (a **management fee**).
+(1) Subject to subsection (2), Public Trust may charge, demand, receive, or retain a reasonable fee or other remuneration for services rendered by it in the management or administration of a group investment fund (a **management fee**).
 
 (2) Public Trust may charge, demand, receive, or retain a management fee in respect of any estate money invested in a group investment fund only if—
 
 - (a) it makes initial disclosure to persons with a present interest in that money in accordance with regulations made under this Act; or
 - (b) regulations made under this Act dispense with the requirement for initial disclosure; or
-- (c) an investment statement in relation to the investment of that money in the fund has been issued in accordance with the requirements of sections [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and regulations made under that Act.
+- (c) an investment statement in relation to the investment of that money in the fund has been issued in accordance with the requirements of [sections 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 and regulations made under that Act.
 
 (3) Public Trust must make ongoing disclosure of any management fee charged or retained in accordance with regulations made under this Act.
 
@@ -1227,7 +1251,7 @@ If an amount is withdrawn from a group investment fund,—
 
 #### 72 Powers of Public Trust in respect of group investment funds
 
-Except as otherwise provided in section [61](#DLM123776) and sections [63 to 70](#DLM123779), Public Trust may exercise, in respect of the investments and funds comprising a group investment fund,—
+Except as otherwise provided in [section 61](#DLM123776) and [sections 63 to 70](#DLM123779), Public Trust may exercise, in respect of the investments and funds comprising a group investment fund,—
 
 - (a) all the powers that it could exercise if the investments and funds were not part of a group investment fund; and
 - (b) any further powers that may be conferred on Public Trust by a court, being powers that could be conferred on Public Trust by a court if the investments and funds were not part of a group investment fund.
@@ -1236,9 +1260,9 @@ Except as otherwise provided in section [61](#DLM123776) and sections [63 to 70]
 
 <a id="DLM123791"></a>
 
-#### 72B Powers to adjust interest in trust property of Fund that is portfolio investment entity
+#### 72B Powers to adjust interest in trust property of fund that is portfolio investment entity
 
-Where any investments and funds comprising a Group Investment Fund are employed in an activity that Public Trust is empowered or authorised to carry on as a portfolio investment entity, Public Trust may adjust the interests of the beneficiaries in the investments and funds in the way required by [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 despite any other provision in this Act
+Where any investments and funds comprising a group investment fund are employed in an activity that Public Trust is empowered or authorised to carry on as a portfolio investment entity, Public Trust may adjust the interests of the beneficiaries in the investments and funds in the way required by [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 despite any other provision in this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1250,7 +1274,7 @@ Where any investments and funds comprising a Group Investment Fund are employed 
 
 #### 73 Examination of group investment funds
 
-Section [83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) applies in respect of the examination of a group investment fund as if it were an estate, except that—
+[Section 83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies in respect of the examination of a group investment fund as if it were an estate, except that—
 
 - (a) an examination made under that section is to be restricted to an examination of—
   - (i) the investments and funds comprising the group investment fund; and
@@ -1263,9 +1287,9 @@ Section [83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM123793"></a>
 
-#### 74 Duties, etc, of Public Trust not affected by sections [63 to 73](#DLM123779)
+#### 74 Duties, etc, of Public Trust not affected by sections 63 to 73
 
-Except as otherwise expressly provided in sections [63 to 73](#DLM123779), nothing in those sections affects the rights, powers, and duties of Public Trust.
+Except as otherwise expressly provided in [sections 63 to 73](#DLM123779), nothing in those sections affects the rights, powers, and duties of Public Trust.
 
 1957 No 36 s 42G
 
@@ -1282,11 +1306,11 @@ Except as otherwise expressly provided in sections [63 to 73](#DLM123779), nothi
 - (a) appoint an executor, administrator, trustee, guardian, committee, manager, agent, attorney, or liquidator, or make any other appointment of a fiduciary nature; or
 - (b) create a trust and appoint a trustee for the purposes of the trust.
 
-(2) Without limiting the generality of subsection [(1)](#DLM123795), Public Trust may, if it consents, be appointed—
+(2) Without limiting the generality of subsection (1), Public Trust may, if it consents, be appointed—
 
 - (a) to be a guardian of an infant under any law relating to the guardianship and custody of infants, whether by deed or will or by an order of a court made on the application of Public Trust or another person:
 - (b) as next friend or as guardian *ad litem* of an infant, by order of a court:
-- (c) to act as agent for the purpose of resealing in New Zealand any probate or letters of administration (within the meaning of Part [2](../1969/52-administration-act-1969.md#DLM393088) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629)) granted outside New Zealand:
+- (c) to act as agent for the purpose of resealing in New Zealand any probate or letters of administration (within the meaning of [Part 2](../1969/52-administration-act-1969.md#DLM393088) of the Administration Act 1969) granted outside New Zealand:
 - (d) as a receiver, whether under the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) or any other Act or instrument providing for the appointment of a receiver, or in the exercise of a general jurisdiction of a court:
 - (e) as arbitrator for any dispute to which the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) applies:
 - (f) to represent any party in any proceedings, or any person or class of persons interested in the proceedings, on the appointment or direction of a court.
@@ -1296,9 +1320,9 @@ Except as otherwise expressly provided in sections [63 to 73](#DLM123779), nothi
 - (a) alone; or
 - (b) jointly with another person, if Public Trust consents.
 
-(4) If Public Trust is acting jointly, sections [5](#DLM123457) and [90](#DLM124012) apply.
+(4) If Public Trust is acting jointly, [sections 5](#DLM123457) and [90](#DLM124012) apply.
 
-(5) For the purposes of subsection [(1)](#DLM123795), **person or entity** includes the Crown, the Governor-General in Council, the Governor-General, and any court, Judge, public officer, public or private corporation or association, or person, whether in or out of New Zealand.
+(5) For the purposes of subsection (1), **person or entity** includes the Crown, the Governor-General in Council, the Governor-General, and any court, Judge, public officer, public or private corporation or association, or person, whether in or out of New Zealand.
 
 1957 No 36 ss 43(1), 54, 55, 56(1), 57(1)
 
@@ -1318,20 +1342,20 @@ Such an appointment may be made either before or after taking out probate.
 - (a) appoint Public Trust as sole administrator; or
 - (b) appoint as co-administrators Public Trust and any other person or persons (whether or not including the person making the appointment).
 
-(3) An appointment under subsection [(1)](#DLM123797) or subsection [(2)](#DLM123797) is subject to the approval of the appointee or appointees.
+(3) An appointment under subsection (1) or subsection (2) is subject to the approval of the appointee or appointees.
 
-(4) Where an appointment is made under subsection [(1)](#DLM123797) or subsection [(2)](#DLM123797) by an executor or by an administrator with a will annexed, Public Trust and any other person appointed are also, by virtue of the appointment, the sole trustee or co-trustees (as appropriate) in all cases where—
+(4) Where an appointment is made under subsection (1) or subsection (2) by an executor or by an administrator with a will annexed, Public Trust and any other person appointed are also, by virtue of the appointment, the sole trustee or co-trustees (as appropriate) in all cases where—
 
 - (a) the executor or administrator was trustee; or
 - (b) there was no trustee appointed by the trust instrument; or
 - (c) there was no trustee in existence at the date of the appointment under this section.
 
-(5) In any case where there is more than 1 executor, administrator, trustee, or person having power to appoint a trustee, any 1 of those persons may, with the consent of the proposed appointee or appointees, apply to the High Court—
+(5) In any case where there is more than 1 executor, administrator, trustee, or person having power to appoint a trustee, any one of those persons may, with the consent of the proposed appointee or appointees, apply to the High Court—
 
 - (a) to have Public Trust appointed as sole executor, administrator, or trustee; or
 - (b) to have appointed as co-executors, co-administrators, or co-trustees both Public Trust and any other person or persons (whether or not including all or any of the executors, administrators, trustees, or persons having power to appoint a trustee).
 
-(6) The High Court may make any order it thinks fit on an application under subsection [(5)](#DLM123797).
+(6) The High Court may make any order it thinks fit on an application under subsection (5).
 
 1957 No 36 s 44
 
@@ -1347,9 +1371,9 @@ Such an appointment may be made either before or after taking out probate.
 (2) Public Trust is then entitled as of right to the grant of administration, unless—
 
 - (a) the grant of administration is applied for by some other person in New Zealand who would be entitled to the grant of administration were it not for this section; and
-- (b) the Court grants administration to that person.
+- (b) the court grants administration to that person.
 
-(3) Public Trust need not give notice of an application under subsection [(1)](#DLM123798) to a person who would otherwise be entitled to the grant of administration, and the Court may not require Public Trust to do so.
+(3) Public Trust need not give notice of an application under subsection (1) to a person who would otherwise be entitled to the grant of administration, and the court may not require Public Trust to do so.
 
 1957 No 36 s 45
 
@@ -1386,23 +1410,23 @@ If the consent of any person is required for the appointment of an administrator
 - (a) a person dies testate; and
 - (b) application for probate or letters of administration with the will annexed is not made in New Zealand within 3 months after the date of the person's death.
 
-(2) The Court must make the grant applied for, unless the person entitled to probate or letters of administration with the will annexed either—
+(2) The court must make the grant applied for, unless the person entitled to probate or letters of administration with the will annexed either—
 
 - (a) applies for probate or letters of administration with the will annexed; or
-- (b) satisfies the Court that the delay in making the application has been and still is unavoidable or accidental.
+- (b) satisfies the court that the delay in making the application has been and still is unavoidable or accidental.
 
-(3) The Court may nevertheless, on application of the person or his or her attorney, grant probate or letters of administration to—
+(3) The court may nevertheless, on application of the person or his or her attorney, grant probate or letters of administration to—
 
 - (a) a person entitled to probate or letters of administration with the will annexed who—
   - (i) was out of New Zealand when the grant to Public Trust was made; and
   - (ii) has not renounced or refused probate or letters of administration; or
 - (b) the attorney of such a person.
 
-The grant may be in such manner and subject to such limitations or conditions as the Court thinks proper.
+The grant may be in such manner and subject to such limitations or conditions as the court thinks proper.
 
-(4) An application under subsection [(3)](#DLM124001) may be made only if at least 14 days' notice in writing of the intention to apply has been left at the office of Public Trust at Wellington.
+(4) An application under subsection (3) may be made only if at least 14 days' notice in writing of the intention to apply has been left at the office of Public Trust at Wellington.
 
-(5) Immediately on the grant to a person of any probate or letters of administration under subsection [(3)](#DLM124001),—
+(5) Immediately on the grant to a person of any probate or letters of administration under subsection (3),—
 
 - (a) all the functions, powers, authorities, discretions, rights, and duties of Public Trust in relation to the testator's estate (except the rights reserved by this subsection) pass to the person; and
 - (b) all liability of Public Trust under any contract entered into by it, or otherwise, affecting or relating to the estate, passes to the person, and no claim then lies against Public Trust in respect of that liability; and
@@ -1410,7 +1434,7 @@ The grant may be in such manner and subject to such limitations or conditions as
   - (i) all money due for commission or other remuneration, necessary outlay, disbursements, costs, charges, and expenses affecting the estate; and
   - (ii) Public Trust's costs of and incidental to the application for probate or letters of administration.
 
-(6) No costs may be awarded against Public Trust on an application under subsection [(1)](#DLM124001).
+(6) No costs may be awarded against Public Trust on an application under subsection (1).
 
 1957 No 36 s 51
 
@@ -1433,14 +1457,14 @@ The grant may be in such manner and subject to such limitations or conditions as
 - (a) the person had died intestate; and
 - (b) Public Trust had obtained administration.
 
-Before Public Trust so acts, however, it must give notice in accordance with section [83](#DLM124004).
+Before Public Trust so acts, however, it must give notice in accordance with [section 83](#DLM124004).
 
-(2) Subsection [(1)](#DLM124003) applies—
+(2) Subsection (1) applies—
 
 - (a) whether the person died testate or intestate; and
 - (b) even if some person other than Public Trust is appointed executor or is entitled to letters of administration.
 
-(3) Subsection [(1)](#DLM124003) does not authorise Public Trust to sell, lease, exchange, mortgage, or partition any portion of the property (other than property to which subsection [(4)](#DLM124003) applies) unless, on application of Public Trust, a Judge of the High Court makes an order under this section authorising the relevant action.
+(3) Subsection (1) does not authorise Public Trust to sell, lease, exchange, mortgage, or partition any portion of the property (other than property to which subsection (4) applies) unless, on application of Public Trust, a Judge of the High Court makes an order under this section authorising the relevant action.
 
 (4) Public Trust may nevertheless sell, without obtaining such an order, any portion of the personal estate that is—
 
@@ -1460,11 +1484,11 @@ The decision of Public Trust as to whether any portion of the personal estate is
 
 <a id="DLM124004"></a>
 
-#### 83 Notice of exercise of powers and authorities under section [82](#DLM124003) to person entitled to probate or administration
+#### 83 Notice of exercise of powers and authorities under section 82 to person entitled to probate or administration
 
-(1) Before acting under section [82](#DLM124003), Public Trust must give notice in writing of its intention to act under that section, unless the person immediately proceeds to apply for administration, to any person of full age who is capable of obtaining administration and who is known by Public Trust to be entitled to obtain administration.
+(1) Before acting under [section 82](#DLM124003), Public Trust must give notice in writing of its intention to act under that section, unless the person immediately proceeds to apply for administration, to any person of full age who is capable of obtaining administration and who is known by Public Trust to be entitled to obtain administration.
 
-(2) Public Trust may then proceed to exercise all or any of its powers and authorities under section [82](#DLM124003) only if—
+(2) Public Trust may then proceed to exercise all or any of its powers and authorities under [section 82](#DLM124003) only if—
 
 - (a) the person does not, within 21 days after the notice was posted or otherwise sent, give notice in writing to Public Trust at its Wellington office that the person intends to apply for administration; or
 - (b) the person gives such notice, but then either—
@@ -1473,7 +1497,7 @@ The decision of Public Trust as to whether any portion of the personal estate is
 
 (3) If more than 1 person is entitled to take out administration, it is sufficient for Public Trust to give notice to 1 of those persons only.
 
-(4) Nothing in this section prevents Public Trust from exercising its powers and authorities under section [82](#DLM124003), without having given notice under subsection [(1)](#DLM124004) of this section, if—
+(4) Nothing in this section prevents Public Trust from exercising its powers and authorities under [section 82](#DLM124003), without having given notice under subsection (1) of this section, if—
 
 - (a) it is not actually known to Public Trust that there is in New Zealand any person entitled to obtain administration; or
 - (b) Public Trust considers in its discretion that there is any emergency situation that requires it to act without giving notice.
@@ -1484,7 +1508,7 @@ The decision of Public Trust as to whether any portion of the personal estate is
 
 #### 84 Public Trust may oppose application for administration
 
-(1) Public Trust may lodge a caveat under section [60](../1969/52-administration-act-1969.md#DLM393001) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) against an application for administration, and apply ex parte to a Judge in Chambers for directions, if—
+(1) Public Trust may lodge a caveat under [section 60](../1969/52-administration-act-1969.md#DLM393001) of the Administration Act 1969 against an application for administration, and apply *ex parte* to a Judge in Chambers for directions, if—
 
 - (a) a person other than Public Trust has made application for administration of the estate of a deceased person who has left real or personal property situated in New Zealand; and
 - (b) Public Trust believes that—
@@ -1521,14 +1545,14 @@ The decision of Public Trust as to whether any portion of the personal estate is
 - (a) certify it as correct; and
 - (b) where applicable, furnish along with it a true copy of the will or trust instrument affecting the legacy or share.
 
-(4) Public Trust must act in accordance with the trusts in the will or instrument (if any) referred to in subsection [(3)(b)](#DLM124006), but—
+(4) Public Trust must act in accordance with the trusts in the will or instrument (if any) referred to in subsection (3)(b), but—
 
 - (a) is not under any obligation to inquire into the accuracy of the trustee's certificate; and
 - (b) does not incur any liability through acting upon any declaration contained in the certified written direction.
 
 (5) A certified written direction made in accordance with this section vests in Public Trust all the powers of the trustee in respect of the legacy or share, whether conferred by will, trust instrument, or statute, or in any other manner.
 
-(6) In addition to the powers vested in it by subsection [(5)](#DLM124006), Public Trust may exercise in respect of the legacy or share any power conferred on Public Trust by this Act.
+(6) In addition to the powers vested in it by subsection (5), Public Trust may exercise in respect of the legacy or share any power conferred on Public Trust by this Act.
 
 1957 No 36 s 65
 
@@ -1544,9 +1568,9 @@ The decision of Public Trust as to whether any portion of the personal estate is
   - (i) to have organised the appeal for the subscriptions; or
   - (ii) to have been appointed, authorised, or recognised as a committee by a substantial number of the subscribers:
 - (b) after conferring with the committee (if any), Public Trust may apply to the High Court for directions as to the administration of the fund, and for that purpose must submit a scheme of administration:
-- (c) the Court may approve the scheme with or without modification as it thinks fit:
+- (c) the court may approve the scheme with or without modification as it thinks fit:
 - (d) Public Trust must administer the fund in accordance with the scheme as approved:
-- (e) on the application of the Attorney-General, Public Trust, a member of the committee, or person claiming an interest in the fund, the Court may at any time—
+- (e) on the application of the Attorney-General, Public Trust, a member of the committee, or person claiming an interest in the fund, the court may at any time—
   - (i) vary the scheme so far as it relates to the powers of Public Trust in respect of the fund and the mode of administering the fund:
   - (ii) give directions on any point or question relating to the scheme or the fund:
 - (f) Public Trust must obey all such directions:
@@ -1554,13 +1578,13 @@ The decision of Public Trust as to whether any portion of the personal estate is
   - (i) all those persons; or
   - (ii) any 1 or more of them to the exclusion of the others,—
 
-in such shares and proportions and generally in such manner as Public Trust thinks fit. Public Trust may apply money in accordance with such provisions notwithstanding that only 1 of the persons remains alive.
+  in such shares and proportions and generally in such manner as Public Trust thinks fit. Public Trust may apply money in accordance with such provisions notwithstanding that only 1 of the persons remains alive.
 
 (3) If the fund does not exceed $40,000, or such higher amount as is prescribed by regulations,—
 
 - (a) instead of applying to the High Court for directions as to the administration of the fund, Public Trust may, with the consent of the committee (if any) or the majority of its members, settle a scheme of administration; and
 - (b) the scheme may be incorporated in a declaration of trust by Public Trust, which is to be treated as the settlor of the trust for the purposes of the trust instrument; and
-- (c) any statements or recitals in the trust instrument are sufficient evidence of their truth, and, subject to paragraph [(d)](#DLM124007), the provisions of the declaration of trust are final and binding on all persons, whether or not beneficially interested under the trust; and
+- (c) any statements or recitals in the trust instrument are sufficient evidence of their truth, and, subject to paragraph (d), the provisions of the declaration of trust are final and binding on all persons, whether or not beneficially interested under the trust; and
 - (d) Public Trust may if it thinks fit, with the consent of all or a majority of the surviving members of the committee (if any) in New Zealand, modify the scheme so far as it relates to Public Trust's powers in respect of the fund and the mode of its administration, and the declaration of trust must be amended accordingly.
 
 1957 No 36 s 67
@@ -1571,7 +1595,7 @@ in such shares and proportions and generally in such manner as Public Trust thin
 
 #### 87 Public Trust on appointment to have same rights, etc, as private person
 
-(1) When appointed or acting under this Act or any other Act in any of the capacities mentioned in sections [75 to 78](#DLM123795), Public Trust has the same rights, powers, duties, and immunities as a private person acting in any of those capacities would have.
+(1) When appointed or acting under this Act or any other Act in any of the capacities mentioned in [sections 75 to 78](#DLM123795), Public Trust has the same rights, powers, duties, and immunities as a private person acting in any of those capacities would have.
 
 (2) This section is subject to the express provisions of this Act or any other Act.
 
@@ -1595,7 +1619,7 @@ in such shares and proportions and generally in such manner as Public Trust thin
 
 (2) On such an application, in the absence of evidence to the contrary, no further proof of the death or testacy or intestacy of any person is required than an affidavit that, after due inquiries, Public Trust is satisfied that the person has died either testate or intestate, as appropriate.
 
-(3) Subsection [(2)](#DLM124011) applies whether the person was domiciled in New Zealand or elsewhere, and whether the person died in New Zealand or elsewhere.
+(3) Subsection (2) applies whether the person was domiciled in New Zealand or elsewhere, and whether the person died in New Zealand or elsewhere.
 
 1957 No 36 s 52
 
@@ -1603,7 +1627,7 @@ in such shares and proportions and generally in such manner as Public Trust thin
 
 #### 90 Public Trust acting jointly with another person
 
-Where Public Trust is acting jointly with another person in any office or position referred to in section [75](#DLM123795),—
+Where Public Trust is acting jointly with another person in any office or position referred to in [section 75](#DLM123795),—
 
 - (a) all money coming under their control jointly is to be dealt with by them in the same manner as money coming under the control of Public Trust alone; and
 - (b) the written receipt of Public Trust alone for any money, securities, movable property, or document that is deliverable to Public Trust and the other person jointly—
@@ -1630,9 +1654,9 @@ Where Public Trust is acting jointly with another person in any office or positi
 (3) Where Public Trust is appointed or directed by any court to represent any party or person or class of persons in any proceedings, the costs and expenses of the representation as between solicitor and client, together with a reasonable fee for Public Trust's services, are to be paid to Public Trust—
 
 - (a) out of the estate or funds or property the subject of the proceedings; or
-- (b) in such other manner as the Court directs.
+- (b) in such other manner as the court directs.
 
-(4) Subject to this section, Public Trust may charge, demand, and receive remuneration, fees, or other amounts for its services in accordance with sections [122 to 125](#DLM124053).
+(4) Subject to this section, Public Trust may charge, demand, and receive remuneration, fees, or other amounts for its services in accordance with [sections 122 to 125](#DLM124053).
 
 1957 No 36 ss 56(2), 57(2), 58, 60(2)
 
@@ -1642,8 +1666,8 @@ Where Public Trust is acting jointly with another person in any office or positi
 
 Nothing in this Part restricts the operation of—
 
-- (a) section [46(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) (which imposes a duty on Public Trust to act as trustee in certain cases); or
-- (b) section [63](../1969/52-administration-act-1969.md#DLM393013) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) (which prevents the granting of administration to companies other than trustee companies).
+- (a) [section 46(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 (which imposes a duty on Public Trust to act as trustee in certain cases); or
+- (b) [section 63](../1969/52-administration-act-1969.md#DLM393013) of the Administration Act 1969 (which prevents the granting of administration to companies other than trustee companies).
 
 1957 No 36 s 43(3)
 
@@ -1659,8 +1683,8 @@ Nothing in this Part restricts the operation of—
 
 - (a) a person has died leaving property situated in New Zealand to be administered (whether the person died testate or intestate, and whether in or out of New Zealand); and
 - (b) the gross value of the property, as estimated by Public Trust at the time of the election under this section, does not exceed $120,000, or such higher amount as is prescribed by regulations; and
-- (c) No person has obtained a grant of administration in New Zealand; and
-- (d) Public Trust would under Part [5](#DLM123794) be entitled to obtain a grant of administration.
+- (c) no person has obtained a grant of administration in New Zealand; and
+- (d) Public Trust would under [Part 5](#DLM123794) be entitled to obtain a grant of administration.
 
 (2) In such a case Public Trust may, instead of obtaining a grant of administration, file in the High Court an election in writing to administer the estate of the deceased person.
 
@@ -1684,7 +1708,7 @@ Nothing in this Part restricts the operation of—
 (7) If, after filing the election, the gross value of property situated in New Zealand to be administered is found to exceed $150,000 or such higher amount as is prescribed by regulations, Public Trust must—
 
 - (a) as soon as practicable file a memorandum stating that fact, in the registry of the High Court in which the election was filed; and
-- (b) then proceed in the ordinary manner to obtain a grant of administration in New Zealand (for which purpose Public Trust may uplift from the Court any will or exemplification filed with the election).
+- (b) then proceed in the ordinary manner to obtain a grant of administration in New Zealand (for which purpose Public Trust may uplift from the court any will or exemplification filed with the election).
 
 (8) An election may be filed under this section relating to a written informal will to which [subpart 3](../2007/36-wills-act-2007.md#DLM413545) of Part 2 of the Wills Act 2007 or the Wills Amendment Act 1955 applies. This section does not apply to any other informal will.
 
@@ -1705,7 +1729,7 @@ Nothing in this Part restricts the operation of—
 - (a) a grant of administration has been made in New Zealand in respect of the estate of a deceased person; and
 - (b) the persons to whom the original grant or any substituted grant of administration was made have died leaving part of the estate unadministered; and
 - (c) the gross value of the property situated in New Zealand left unadministered, as estimated by Public Trust at the time of the election under this section, does not exceed $120,000, or such higher amount as is prescribed by regulations; and
-- (d) No person has, since the death of the last administrator, taken out letters of administration *de bonis non* in New Zealand in respect of the estate.
+- (d) no person has, since the death of the last administrator, taken out letters of administration *de bonis non* in New Zealand in respect of the estate.
 
 (2) In such a case Public Trust may, instead of applying for an order to administer *de bonis non* in New Zealand, file in the High Court an election in writing to administer the part of the estate left unadministered.
 
@@ -1720,15 +1744,15 @@ Nothing in this Part restricts the operation of—
 (5) If, after filing the election, the gross value of the property situated in New Zealand to be administered by Public Trust is found to exceed $150,000 or such higher amount as is prescribed by regulations, Public Trust must—
 
 - (a) as soon as practicable file in the same registry of the High Court a memorandum stating that fact; and
-- (b) then proceed in the ordinary manner to obtain in New Zealand an order to administer *de bonis non* in respect of the estate (for which purpose Public Trust may uplift from the Court any will or exemplification filed with the election).
+- (b) then proceed in the ordinary manner to obtain in New Zealand an order to administer *de bonis non* in respect of the estate (for which purpose Public Trust may uplift from the court any will or exemplification filed with the election).
 
 1957 No 36 s 73
 
 <a id="DLM124018"></a>
 
-#### 95 Operation of election under section [93](#DLM124016) or section [94](#DLM124017) as regards property overseas
+#### 95 Operation of election under section 93 or section 94 as regards property overseas
 
-For the purposes of elections under sections [93](#DLM124016) and [94](#DLM124017),—
+For the purposes of elections under [sections 93](#DLM124016) and [94](#DLM124017),—
 
 - (a) in determining the value of property situated in New Zealand, no account is to be taken of property that is situated out of New Zealand at the time of the filing of the election (whether or not the property is later transferred to New Zealand to Public Trust or any other person in due course of administration, or for any other purpose); but
 - (b) in all other respects, the elections extend and apply to and include property situated out of New Zealand in the same manner and to the same extent in all respects as a grant of administration obtained by Public Trust would, in the circumstances of each particular case, extend or apply to or include that property.
@@ -1741,7 +1765,7 @@ For the purposes of elections under sections [93](#DLM124016) and [94](#DLM12401
 
 (1) This section applies in a case where—
 
-- (a) Public Trust has filed an election to administer an estate under section [93](#DLM124016) or section [94](#DLM124017); and
+- (a) Public Trust has filed an election to administer an estate under [section 93](#DLM124016) or [section 94](#DLM124017); and
 - (b) it subsequently discovers that the election is invalid or ineffective because of—
   - (i) the discovery of a will or a later will; or
   - (ii) the revocation or invalidity of a will; or
@@ -1763,7 +1787,7 @@ For the purposes of elections under sections [93](#DLM124016) and [94](#DLM12401
 
 #### 97 Elections to administer jointly with another person
 
-(1) In any case where Public Trust and another person or persons are entitled to elect to administer the estate of a deceased person, the execution of the election to administer, or of any memorandum under section [93(7)](#DLM124016) or section [94(5)](#DLM124017) or section [96(2)](#DLM124019), by the other person or persons does not need to be attested in any way.
+(1) In any case where Public Trust and another person or persons are entitled to elect to administer the estate of a deceased person, the execution of the election to administer, or of any memorandum under [section 93(7)](#DLM124016) or [section 94(5)](#DLM124017) or [section 96(2)](#DLM124019), by the other person or persons does not need to be attested in any way.
 
 (2) A statement in an election to administer to the effect that an executor or co-executor—
 
@@ -1779,7 +1803,7 @@ is to be accepted by all courts and persons as sufficient evidence of that fact 
 
 #### 98 Copy of election
 
-A copy of an election under this Part that is certified as a correct copy under the seal of the High Court or a Registrar of the Court is for all purposes equivalent to an exemplification of that election.
+A copy of an election under this Part that is certified as a correct copy under the seal of the High Court or a Registrar of the court is for all purposes equivalent to an exemplification of that election.
 
 1957 No 36 s 77(2)
 
@@ -1801,7 +1825,7 @@ A copy of an election under this Part that is certified as a correct copy under 
   - (i) whether the owner has any agent or administrator in New Zealand with authority to take possession of and administer the property; or
   - (ii) where the agent or administrator is; or
   - (iii) whether the agent or administrator is alive or dead:
-- (c) when the property would vest in the Crown if it were not subject to a trust for another person, whether under section [324](../1993/105-companies-act-1993.md#DLM322850) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or otherwise, and after due inquiry it is not known whether it is subject to such a trust.
+- (c) when the property would vest in the Crown if it were not subject to a trust for another person, whether under [section 324](../1993/105-companies-act-1993.md#DLM322850) of the Companies Act 1993 or otherwise, and after due inquiry it is not known whether it is subject to such a trust.
 
 (2) Public Trust may not be appointed or become manager under this Part of—
 
@@ -1814,13 +1838,13 @@ A copy of an election under this Part that is certified as a correct copy under 
 
 #### 100 Mode of appointment
 
-(1) The Court may appoint Public Trust as manager of any property under this Part, on application made ex parte by Public Trust, if satisfied that the appointment is advisable—
+(1) The court may appoint Public Trust as manager of any property under this Part, on application made *ex parte* by Public Trust, if satisfied that the appointment is advisable—
 
 - (a) in the interests of the owner of the property; or
 - (b) in the interests of any other person; or
 - (c) to secure the development or better utilisation of land.
 
-(2) If the Court considers that due inquiry has not been made for the owner of the property or the owner's agent or administrator, or as to whether the property is subject to any trust, it may, before making an order,—
+(2) If the court considers that due inquiry has not been made for the owner of the property or the owner's agent or administrator, or as to whether the property is subject to any trust, it may, before making an order,—
 
 - (a) require further inquiry to be made or advertisements published or notice given; and
 - (b) adjourn the application to enable this to be done.
@@ -1843,7 +1867,7 @@ A copy of an election under this Part that is certified as a correct copy under 
 
 (2) Before making the election, Public Trust must advertise its intention to do so in a newspaper circulating in the locality where the property is situated (if appropriate) or in 1 or more newspapers circulating in the main metropolitan areas.
 
-(3) On notification of the election in the *Gazette*, Public Trust becomes the manager of the property without need for an order of the Court under section [100](#DLM124024).
+(3) On notification of the election in the *Gazette*, Public Trust becomes the manager of the property without need for an order of the court under [section 100](#DLM124024).
 
 (4) No property vests in Public Trust by reason only of the fact that it becomes manager of the property under this section.
 
@@ -1853,7 +1877,7 @@ A copy of an election under this Part that is certified as a correct copy under 
 
 #### 102 Order vesting property in Public Trust or other person
 
-On application by Public Trust, the Court may make an order vesting in Public Trust or in any other person any property of which Public Trust is for the time being manager under this Part.
+On application by Public Trust, the court may make an order vesting in Public Trust or in any other person any property of which Public Trust is for the time being manager under this Part.
 
 1957 No 36 s 80(4)
 
@@ -1875,8 +1899,8 @@ On application by Public Trust, the Court may make an order vesting in Public Tr
 - (h) exercise any power of sale or other powers or rights conferred upon the owner by any mortgage, lease, enactment, or instrument:
 - (i) in the name of the owner, or in Public Trust's own name, bring any action or other proceeding relating to the property, and defend, confess, compromise, or submit to judgment in any action, claim, demand, or proceeding touching the property:
 - (j) exercise as if it were the trustee of the property all powers that, as trustee, it could exercise without court consent under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment or law:
-- (k) exercise in respect of the property all other powers that may be conferred on it by the Court (whether or not powers that could be conferred on a trustee under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment or law):
-- (l) pay or retain expenditure incurred by it as manager of the property and fees, remuneration, and charges in accordance with sections [122 to 125](#DLM124053).
+- (k) exercise in respect of the property all other powers that may be conferred on it by the court (whether or not powers that could be conferred on a trustee under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment or law):
+- (l) pay or retain expenditure incurred by it as manager of the property and fees, remuneration, and charges in accordance with [sections 122 to 125](#DLM124053).
 
 (2) Any money that Public Trust wishes to raise for the purpose of exercising its powers under this section may be advanced from the common fund or borrowed from any other source.
 
@@ -1884,7 +1908,7 @@ On application by Public Trust, the Court may make an order vesting in Public Tr
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b)(i) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “(including civil union partner)” after the word “partner”.
+- Section 103(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333764) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1907,14 +1931,14 @@ On application by Public Trust, the Court may make an order vesting in Public Tr
 
 (1) Where Public Trust, as manager of any land under this Part, sells the land to its occupier,—
 
-- (a) in fixing the price of the land, Public Trust may make an allowance under section [104](#DLM124029) for any improvements made by—
+- (a) in fixing the price of the land, Public Trust may make an allowance under [section 104](#DLM124029) for any improvements made by—
   - (i) the occupier; or
   - (ii) any person by or through or under whom the occupier claims possession of the land:
 - (b) Public Trust is not under any liability for failing to recover any money or damages payable in respect of the occupation of the land.
 
-(2) Nothing in subsection [(1)](#DLM124030)—
+(2) Nothing in subsection (1)—
 
-- (a) limits or affects the generality of sections [104](#DLM124029) and [110](#DLM124039); or
+- (a) limits or affects the generality of [sections 104](#DLM124029) and [110](#DLM124039); or
 - (b) affects the liability of the occupier to the owner of the land.
 
 (3) Public Trust may transfer land it manages under this Part to the person equitably entitled to it, if it is satisfied that the registered proprietor of the land has—
@@ -1922,7 +1946,7 @@ On application by Public Trust, the Court may make an order vesting in Public Tr
 - (a) sold the land; and
 - (b) received payment of all amounts to which he or she is entitled on sale.
 
-(4) In the case of a transfer under subsection [(3)](#DLM124030),—
+(4) In the case of a transfer under subsection (3),—
 
 - (a) Public Trust may, before the transfer, require the payment of an appropriate fee, plus charges and expenses incurred or payable by Public Trust:
 - (b) the transfer may be made without requiring any payment on behalf of the registered proprietor:
@@ -1949,7 +1973,7 @@ the property, money, damages, or profits are, after payment out of all money aut
 
 (1) Public Trust ceases to be the manager of any property under this Part on the happening of any of the following events:
 
-- (a) if the Court so orders, on application served on Public Trust that is made by—
+- (a) if the court so orders, on application served on Public Trust that is made by—
   - (i) the owner of the property; or
   - (ii) the owner's administrator or duly authorised agent; or
   - (iii) a person having an interest in the property or any part of it:
@@ -1961,7 +1985,7 @@ the property, money, damages, or profits are, after payment out of all money aut
 - (a) any charge acquired by Public Trust under this Part; or
 - (b) the validity of any act or thing done by Public Trust while it was manager of the property.
 
-(3) Unless Public Trust consents, the Court may not make an order under subsection [(1)(a)](#DLM124032) until Public Trust has been paid—
+(3) Unless Public Trust consents, the court may not make an order under subsection (1)(a) until Public Trust has been paid—
 
 - (a) all amounts to which it is entitled under this Part in respect of all expenditure, fees, costs, commission, charges, interest, and expenses incurred by or payable to Public Trust as manager of the property; and
 - (b) all costs incurred by Public Trust of and incidental to the application for the order.
@@ -1977,20 +2001,27 @@ the property, money, damages, or profits are, after payment out of all money aut
 (1) If, after 20 years from the date of the publication in the *Gazette* of the order or election or other act by which Public Trust was appointed or became manager of any land under this Part, no person has established a claim to the land, and Public Trust has not become aware of the existence and whereabouts of any person who has a claim to the land,—
 
 - (a) the land vests in the Crown as Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), if it has not been sold by Public Trust in the exercise of its powers under this Part; and
-- (b) all money held by Public Trust and derived from the land must be paid to the Crown Bank Account in accordance with section [74](../1989/44-public-finance-act-1989.md#DLM163141) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+- (b) all money held by Public Trust and derived from the land must be paid to a Crown Bank Account in accordance with [section 74](../1989/44-public-finance-act-1989.md#DLM163141) of the Public Finance Act 1989.
 
 (2) If, after 7 years from the date of the publication in the *Gazette* of the order or election or other Act by which Public Trust was appointed or became manager of any property under this Part other than land, no person has established a claim to the property, and Public Trust has not become aware of the existence and whereabouts of any person who has a claim to the property,—
 
 - (a) the property vests in the Crown, if it has not been sold by Public Trust in the exercise of its powers under this Part; and
-- (b) all money held by Public Trust and derived from the property must be paid to the Crown Bank Account in accordance with section [74](../1989/44-public-finance-act-1989.md#DLM163141) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+- (b) all money held by Public Trust and derived from the property must be paid to a Crown Bank Account in accordance with [section 74](../1989/44-public-finance-act-1989.md#DLM163141) of the Public Finance Act 1989.
 
 1957 No 36 s 91(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 108(1)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 108(2)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM124034"></a>
 
 #### 109 Land, etc, becoming property of Crown may be vested in local authority
 
-(1) The Governor-General may, by Order in Council, transfer any land or money derived from land that becomes the property of the Crown under section [108](#DLM124033) to—
+(1) The Governor-General may, by Order in Council, transfer any land or money derived from land that becomes the property of the Crown under [section 108](#DLM124033) to—
 
 - (a) a local authority within whose district or region the land to which the order relates is situated; or
 - (b) a body controlled by such a local authority.
@@ -2000,14 +2031,14 @@ the property, money, damages, or profits are, after payment out of all money aut
 - (a) the purposes for which the transfer is made:
 - (b) the powers that may be exercised in relation to the land or money transferred.
 
-(3) In this section, **local authority** means a local authority as defined in section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+(3) In this section, **local authority** means a local authority as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 1957 No 36 s 92
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by inserting the words “or region” after the word “district”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (3) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 109(1)(a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 109(3): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -2021,22 +2052,22 @@ the property, money, damages, or profits are, after payment out of all money aut
 
 (2) Where Public Trust is manager of any property under this Part—
 
-- (a) it has complete discretion, subject to any direction of the Court, as to whether or not it exercises any of the powers conferred on it by this Part; and
+- (a) it has complete discretion, subject to any direction of the court, as to whether or not it exercises any of the powers conferred on it by this Part; and
 - (b) it is not liable for anything done or omitted to be done by it in good faith in exercise of its discretion or powers under this Part.
 
 1957 No 36 s 84
 
 <a id="DLM124040"></a>
 
-#### 111 Public Trust may apply to Court for directions
+#### 111 Public Trust may apply to court for directions
 
-(1) Public Trust may apply ex parte to the Court for directions concerning—
+(1) Public Trust may apply *ex parte* to the court for directions concerning—
 
 - (a) any property it manages under this Part; or
 - (b) the management or administration of the property; or
 - (c) the exercise of any power or discretion vested in it as manager.
 
-(2) The Court may order the application to be served on any persons it thinks appropriate.
+(2) The court may order the application to be served on any persons it thinks appropriate.
 
 1957 No 36 s 85
 
@@ -2055,9 +2086,15 @@ the property, money, damages, or profits are, after payment out of all money aut
 - (a) all expenditure incurred by it as manager of any property under this Part; and
 - (b) all fees, costs, commission, charges, interest, and expenses incurred by or payable to it as manager of the property,—
 
-the amount of the deficiency is to be met out of the Crown Bank Account without further appropriation than this section.
+the amount of the deficiency is to be met out of a Crown Bank Account without further appropriation than this section.
 
 1957 No 36 s 87
+
+<details><summary>Amendment history</summary>
+
+- Section 112(4): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM124042"></a>
 
@@ -2085,10 +2122,10 @@ An order or notice made or published under this Part, or anything done in pursua
 
 #### 115 Evidence in respect of unclaimed property
 
-In any case where the Court or Public Trust is acting under this Part,—
+In any case where the court or Public Trust is acting under this Part,—
 
 - (a) they may accept and act upon and be satisfied with any evidence, whether or not it is strictly legal evidence; and
-- (b) the Court may make an order declaring, or Public Trust may acknowledge, a claimant to be the owner or entitled to the possession of any property, despite the claimant being unable to adduce evidence that would entitle him or her to judgment in an action of ejectment or a decree in an action for specific performance; and
+- (b) the court may make an order declaring, or Public Trust may acknowledge, a claimant to be the owner or entitled to the possession of any property, despite the claimant being unable to adduce evidence that would entitle him or her to judgment in an action of ejectment or a decree in an action for specific performance; and
 - (c) they may have regard to the circumstances of each case in determining the character and sufficiency of the evidence of title adduced.
 
 1957 No 36 s 90
@@ -2101,7 +2138,7 @@ Nothing in this Part affects the Crown in respect of its property or rights.
 
 <a id="DLM124046"></a>
 
-#### 117 [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) not affected
+#### 117 Limitation Act 1950 not affected
 
 Nothing in this Part affects the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) or any other enactment by which a period of limitation is prescribed.
 
@@ -2151,7 +2188,7 @@ Where Public Trust is executor, administrator, or trustee, or is guardian, or is
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4)(a) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union,” after the words “marriage,”.
+- Section 119(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333764) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -2161,7 +2198,7 @@ Where Public Trust is executor, administrator, or trustee, or is guardian, or is
 
 (1) Despite any rule of law or practice to the contrary, Public Trust acting in one capacity may commence proceedings against itself acting in another capacity.
 
-(2) If it does so, however, Public Trust must obtain the directions of the Court as to the manner in which the opposing interests are to be represented.
+(2) If it does so, however, Public Trust must obtain the directions of the court as to the manner in which the opposing interests are to be represented.
 
 1957 No 36 s 101
 
@@ -2176,7 +2213,7 @@ Where Public Trust is executor, administrator, or trustee, or is guardian, or is
 - (a) Public Trust had not been a fiduciary in respect of the estate; and
 - (b) Public Trust were not, in respect of the other party, a related company.
 
-(3) A payment to which subsection [(2)](#DLM124052) applies must be clearly identified in the account rendered in respect of the estate.
+(3) A payment to which subsection (2) applies must be clearly identified in the account rendered in respect of the estate.
 
 <a id="DLM124053"></a>
 
@@ -2184,18 +2221,18 @@ Where Public Trust is executor, administrator, or trustee, or is guardian, or is
 
 (1) Public Trust may charge, demand, and receive for services provided by it in managing or administering an estate such remuneration by way of commission or otherwise as may from time to time be fixed by Public Trust.
 
-(2) Remuneration charged, demanded, or received by Public Trust under subsection [(1)](#DLM124053) must not exceed the greater of the following amounts:
+(2) Remuneration charged, demanded, or received by Public Trust under subsection (1) must not exceed the greater of the following amounts:
 
 - (a) an amount equal to 5% of the total of the value of the assets of the estate and the income received by Public Trust in respect of the estate:
 - (b) $100, or such greater amount as is from time to time prescribed by the Governor-General by Order in Council.
 
-1957 No 36 s 18
+1967 No 35 [s 18](../1967/35-trustee-companies-act-1967.md#DLM381473)
 
 <a id="DLM124054"></a>
 
 #### 123 Special services
 
-(1) In addition to the remuneration authorised by section [122](#DLM124053), Public Trust may charge, demand, and receive a reasonable fee or other remuneration for any of the following services provided by it in managing or administering an estate:
+(1) In addition to the remuneration authorised by [section 122](#DLM124053), Public Trust may charge, demand, and receive a reasonable fee or other remuneration for any of the following services provided by it in managing or administering an estate:
 
 - (a) preparing and lodging returns for the purpose of, or in connection with, the assessment of any duties or taxes:
 - (b) managing property, including arranging tenancies and leases and renewals and assignments of tenancies and leases, and arranging and supervising repairs, maintenance, renovations, or extensions of or to the property:
@@ -2204,21 +2241,21 @@ Where Public Trust is executor, administrator, or trustee, or is guardian, or is
 - (e) carrying on a business pending realisation:
 - (f) any other matter of an unusual or special nature.
 
-(2) Any fee or other remuneration charged under subsection [(1)](#DLM124054) must be clearly identified in the account rendered in respect of the estate.
+(2) Any fee or other remuneration charged under subsection (1) must be clearly identified in the account rendered in respect of the estate.
 
-1957 No 36 s 18
+1967 No 35 [s 18](../1967/35-trustee-companies-act-1967.md#DLM381473)
 
 <a id="DLM124055"></a>
 
 #### 124 Review of charges
 
-(1) Despite anything in this Act or any other enactment, if the Court is of the opinion that any commission, fee, or remuneration charged by Public Trust is excessive, the Court may reduce the amount of the commission, fee, or remuneration.
+(1) Despite anything in this Act or any other enactment, if the court is of the opinion that any commission, fee, or remuneration charged by Public Trust is excessive, the court may reduce the amount of the commission, fee, or remuneration.
 
 (2) Application for the reduction of any commission, fee, or remuneration of Public Trust may be made by or on behalf of any person who would receive a greater benefit from the capital or income of the estate out of which the commission, fee, or remuneration is payable in the event of the commission, fee, or remuneration being reduced.
 
-(3) No application to the Court under this section may be made by or on behalf of any person after the expiration of 6 months from the date of delivery to that person of accounts in which are shown the commission, fee, or remuneration to which the application relates.
+(3) No application to the court under this section may be made by or on behalf of any person after the expiration of 6 months from the date of delivery to that person of accounts in which are shown the commission, fee, or remuneration to which the application relates.
 
-1957 No 36 s 19
+1967 No 35 [s 19](../1967/35-trustee-companies-act-1967.md#DLM381476)
 
 <a id="DLM124056"></a>
 
@@ -2230,15 +2267,15 @@ Where Public Trust is executor, administrator, or trustee, or is guardian, or is
 - (b) takes an active part (through a representative or otherwise) in the management or direction of any company; or
 - (c) considers that other circumstances have arisen which justify additional remuneration,—
 
-it may apply to the Court to fix, in addition to any commission, fee, or remuneration to which it is otherwise entitled, either an additional fee or an additional commission by way of percentage.
+it may apply to the court to fix, in addition to any commission, fee, or remuneration to which it is otherwise entitled, either an additional fee or an additional commission by way of percentage.
 
-(2) The Court may on an application under subsection [(1)](#DLM124056) allow to Public Trust such additional fee or additional commission by way of percentage as it thinks fit, having regard to—
+(2) The court may on an application under subsection (1) allow to Public Trust such additional fee or additional commission by way of percentage as it thinks fit, having regard to—
 
 - (a) the work, care, skill, and responsibility involved in administering the estate or carrying on or managing or directing the business, undertaking, or company; and
 - (b) the extent of the interest of the estate in the business, undertaking, or company; and
 - (c) the amount of the estate's share in the profits or income from the business, undertaking, or company.
 
-1957 No 36 s 19
+1967 No 35 [s 19](../1967/35-trustee-companies-act-1967.md#DLM381476)
 
 <a id="DLM124057"></a>
 
@@ -2267,7 +2304,7 @@ If, under this Act or any other enactment, Public Trust is directed to make a pa
 - (a) the claim is barred on the expiry of that period, and the money, chattels, or things become irrecoverable; and
 - (b) Public Trust may proceed to administer and distribute the estate disregarding the claim.
 
-(4) The powers given by this section are in addition to the powers conferred by section [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+(4) The powers given by this section are in addition to the powers conferred by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
 
 1957 No 36 s 105
 
@@ -2283,7 +2320,7 @@ If, under this Act or any other enactment, Public Trust is directed to make a pa
 
 (2) Public Trust may direct the person to give up possession of the land if—
 
-- (a) the person fails to observe any of the duties or obligations attaching to the person as tenant for life, or imposed by Public Trust or the Court; or
+- (a) the person fails to observe any of the duties or obligations attaching to the person as tenant for life, or imposed by Public Trust or the court; or
 - (b) for any other reason Public Trust determines it to be necessary or expedient to enter into possession of the land.
 
 (3) The direction must—
@@ -2297,9 +2334,9 @@ If, under this Act or any other enactment, Public Trust is directed to make a pa
 - (b) Public Trust may take the necessary legal proceedings to have the person ejected; and
 - (c) it is no defence in such proceedings that the person sought to be ejected is a legal or equitable life tenant of the land.
 
-(5) The application of this section in any particular case is subject to any order of the Court.
+(5) The application of this section in any particular case is subject to any order of the court.
 
-(6) Subsection [(1)](#DLM124059) does not authorise Public Trust to impose terms and conditions other than those that the Court could impose on an appropriate application.
+(6) Subsection (1) does not authorise Public Trust to impose terms and conditions other than those that the court could impose on an appropriate application.
 
 1957 No 36 s 108
 
@@ -2310,7 +2347,7 @@ If, under this Act or any other enactment, Public Trust is directed to make a pa
 (1) Where Public Trust executes a document as attorney,—
 
 - (a) it is not necessary for Public Trust to furnish evidence by way of statutory declaration that no notice or information of the revocation of the power of attorney by death or otherwise has been received by it; and
-- (b) No person may require Public Trust to furnish such evidence.
+- (b) no person may require Public Trust to furnish such evidence.
 
 (2) The execution by Public Trust of a document as attorney is to be accepted by all persons as conclusive proof of the non-revocation of the power of attorney at the time when the document was executed.
 
@@ -2350,7 +2387,7 @@ If, under this Act or any other enactment, Public Trust is directed to make a pa
 - (d) is a corporation or association, and the deceased person is the registered proprietor of any of its shares; or
 - (e) is indebted to the deceased person.
 
-(2) If the relevant property, money, shares, or debts referred to in subsection [(1)](#DLM124062) are to become vested in or belong to Public Trust, the person or body to whom that subsection applies must, on becoming aware of the death and of Public Trust's interest in the property, immediately notify Public Trust of the extent, nature, and situation of the property, money, shares, or debts.
+(2) If the relevant property, money, shares, or debts referred to in subsection (1) are to become vested in or belong to Public Trust, the person or body to whom that subsection applies must, on becoming aware of the death and of Public Trust's interest in the property, immediately notify Public Trust of the extent, nature, and situation of the property, money, shares, or debts.
 
 1957 No 36 s 114
 
@@ -2374,7 +2411,7 @@ If, under this Act or any other enactment, Public Trust is directed to make a pa
 
 #### 133 No notice of trust to arise merely from dealing with Public Trust
 
-The fact that Public Trust is the person, or 1 of the persons, dealt with in any dealing with property does not of itself constitute notice of a trust.
+The fact that Public Trust is the person, or one of the persons, dealt with in any dealing with property does not of itself constitute notice of a trust.
 
 1957 No 36 s 125
 
@@ -2392,7 +2429,7 @@ The fact that Public Trust is the person, or 1 of the persons, dealt with in any
 - (b) the shares are vested in Public Trust under the terms of a trust instrument; or
 - (c) the shares are purchased by Public Trust in the exercise of a trust, direction, or authority imposed or conferred upon it.
 
-(4) Upon registration, Public Trust is for all purposes other than the liability referred to in subsection [(5)](#DLM124065) to be treated as the registered proprietor of the shares, and no person is concerned to see or inquire whether any sales, dealings, or transactions by or with Public Trust as to the shares are or are not within its powers.
+(4) Upon registration, Public Trust is for all purposes other than the liability referred to in subsection (5) to be treated as the registered proprietor of the shares, and no person is concerned to see or inquire whether any sales, dealings, or transactions by or with Public Trust as to the shares are or are not within its powers.
 
 (5) Where Public Trust is registered as the proprietor of shares as trustee or other representative,—
 
@@ -2418,9 +2455,9 @@ The fact that Public Trust is the person, or 1 of the persons, dealt with in any
 - (b) grant easements in respect of the estate, share, or interest to itself in another capacity:
 - (c) enter into covenants and agreements in respect of any such transaction with itself in the one capacity so as to bind itself in the other capacity.
 
-(2) The covenants and agreements referred to in subsection [(1)(c)](#DLM124067) are binding upon or (as the case may be) operative in favour of an assignee from Public Trust taking from it in the relevant capacity.
+(2) The covenants and agreements referred to in subsection (1)(c) are binding upon or (as the case may be) operative in favour of an assignee from Public Trust taking from it in the relevant capacity.
 
-(3) Upon any transfer, assignment, conveyance, mortgage, lease, or grant of easement referred to in subsection [(1)](#DLM124067) being presented in proper order for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar must register it in accordance with that Act, even though the transfer, assignment, conveyance, mortgage, lease, or grant may—
+(3) Upon any transfer, assignment, conveyance, mortgage, lease, or grant of easement referred to in subsection (1) being presented in proper order for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar must register it in accordance with that Act, even though the transfer, assignment, conveyance, mortgage, lease, or grant may—
 
 - (a) contain notice of or evidence a trust in respect of the estate, share, or interest affected; or
 - (b) contain notice of or evidence the fact that Public Trust takes the transfer, assignment, conveyance, mortgage, lease, or grant in the capacity of a trustee.
@@ -2454,7 +2491,7 @@ Public Trust is not liable for acting or paying money in good faith under or in 
 
 #### 138 Protection of Public Trust acting under order of court
 
-(1) Where Public Trust acts under or in pursuance of any judgment or order of a court or Judge, Public Trust is to be treated as having discharged its duty in connection with the subject-matter of the judgment or order, even if the judgment or order is later invalidated, over-ruled, set aside, or otherwise rendered of no effect.
+(1) Where Public Trust acts under or in pursuance of any judgment or order of a court or Judge, Public Trust is to be treated as having discharged its duty in connection with the subject matter of the judgment or order, even if the judgment or order is later invalidated, overruled, set aside, or otherwise rendered of no effect.
 
 (2) This section does not indemnify Public Trust in respect of any act if it has been guilty of any fraud or wilful concealment or misrepresentation—
 
@@ -2495,7 +2532,7 @@ Public Trust is not liable for acting or paying money in good faith under or in 
 
 <details><summary>Amendment history</summary>
 
-- Section 140 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 140: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2505,11 +2542,11 @@ Public Trust is not liable for acting or paying money in good faith under or in 
 
 #### 141 Limitation of liability
 
-The immunity in section [121](../2004/115-crown-entities-act-2004.md#DLM330373) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not extend to any injury or loss occasioned by or arising out of any act or thing done or omitted by a person acting jointly with Public Trust in any of the offices or positions referred to in section [75(1)](#DLM123795), except to the extent that the Public Trust, or any board member, committee member, office holder, or employee of Public Trust has contributed to the injury or loss, or could by the exercise of reasonable diligence have averted it.
+The immunity in [section 121](../2004/115-crown-entities-act-2004.md#DLM330373) of the Crown Entities Act 2004 does not extend to any injury or loss occasioned by or arising out of any act or thing done or omitted by a person acting jointly with Public Trust in any of the offices or positions referred to in [section 75(1)](#DLM123795), except to the extent that the Public Trust, or any board member, committee member, office holder, or employee of Public Trust has contributed to the injury or loss, or could by the exercise of reasonable diligence have averted it.
 
 <details><summary>Amendment history</summary>
 
-- Section 141 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 141: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2519,7 +2556,7 @@ The immunity in section [121](../2004/115-crown-entities-act-2004.md#DLM330373) 
 
 If the office solicitor acts for both parties in a conveyancing transaction between Public Trust and any person, or if he or she acts in any matter incidental to his or her duties, the liability that the office solicitor would incur if acting on his or her own account is to be borne by Public Trust.
 
-s 1957 No 36 137
+1957 No 36 s 137
 
 <a id="DLM124077"></a>
 
@@ -2571,9 +2608,9 @@ is to be accepted by all courts and persons as sufficient evidence, without furt
 
 #### 145 Certificate where Public Trust acting jointly
 
-(1) In any case where Public Trust is acting jointly with another person in any of the capacities mentioned in section [144](#DLM124078), a certificate by Public Trust issued in accordance with that section or section [88](#DLM124010) is to be accepted by all courts and persons as sufficient evidence, without further proof, of—
+(1) In any case where Public Trust is acting jointly with another person in any of the capacities mentioned in [section 144](#DLM124078), a certificate by Public Trust issued in accordance with that section or [section 88](#DLM124010) is to be accepted by all courts and persons as sufficient evidence, without further proof, of—
 
-- (a) the facts set out in the certificate that are authorised to be set out in it by section [144](#DLM124078) or section [88](#DLM124010); and
+- (a) the facts set out in the certificate that are authorised to be set out in it by [section 144](#DLM124078) or [section 88](#DLM124010); and
 - (b) the appointment of Public Trust and the other person; and
 - (c) the right of Public Trust and the other person to administer or act.
 
@@ -2589,7 +2626,7 @@ is to be accepted by all courts and persons as sufficient evidence, without furt
 
 (1) Where under this Act notice is required to be given by Public Trust, or notice is given by Public Trust or any employee or person acting under this Act or in good faith purporting to act under this Act, it is sufficient if the notice is sent by registered letter addressed to the person to whom the notice is to be given at the person's then known or last known place of residence or business.
 
-(2) If a notice is sent by post in the manner described in subsection [(1)](#DLM124080), it will be treated in the absence of proof to the contrary as having been given at the time when the letter would have been delivered in the ordinary course of post.
+(2) If a notice is sent by post in the manner described in subsection (1), it will be treated in the absence of proof to the contrary as having been given at the time when the letter would have been delivered in the ordinary course of post.
 
 1957 No 36 s 138
 
@@ -2599,24 +2636,24 @@ is to be accepted by all courts and persons as sufficient evidence, without furt
 
 (1) The Governor-General may by Order in Council make regulations prescribing—
 
-- (a) amounts for the purposes of sections [86(3)](#DLM124007), [93(1)(b)](#DLM124016) and [(7)](#DLM124016), [94(1)(c)](#DLM124017) and [(5)](#DLM124017), [101(1)](#DLM124025), [126](#DLM124057), and [127(1)](#DLM124058):
-- (b) the form of the declaration of fidelity and secrecy for the purposes of section [34](#DLM123730):
-- (c) for the purposes of any initial disclosure or ongoing disclosure of expenses and management fees in relation to a group investment fund required by sections [70](#DLM123787) and [71](#DLM123788),—
+- (a) amounts for the purposes of [sections 86(3)](#DLM124007), [93(1)(b) and (7)](#DLM124016), [94(1)(c) and (5)](#DLM124017), [101(1)](#DLM124025), [126](#DLM124057), and [127(1)](#DLM124058):
+- (b) the form of the declaration of fidelity and secrecy for the purposes of [section 34](#DLM123730):
+- (c) for the purposes of any initial disclosure or ongoing disclosure of expenses and management fees in relation to a group investment fund required by [sections 70](#DLM123787) and [71](#DLM123788),—
   - (i) the persons to whom the disclosures must be made; and
   - (ii) when they must be made; and
   - (iii) the information to be disclosed:
 - (d) the fee payable to the Registrar of the High Court for—
-  - (i) the filing of an election under Part [6](#DLM124015):
-  - (ii) certifying as a correct copy under the seal of the Court a copy of an election under Part [6](#DLM124015):
+  - (i) the filing of an election under [Part 6](#DLM124015):
+  - (ii) certifying as a correct copy under the seal of the court a copy of an election under [Part 6](#DLM124015):
 - (e) such other matters as may be contemplated by or necessary or desirable for the purposes of this Act.
 
-(2) Regulations made under subsection [(1)(c)](#DLM124081) may—
+(2) Regulations made under subsection (1)(c) may—
 
 - (a) prescribe different disclosure requirements for different classes of investment or fund or investor:
 - (b) dispense with disclosure requirements in appropriate cases, whether because of the temporary nature of an investment or for other good reason, and specify conditions to which any dispensation from disclosure requirements may be subject:
 - (c) specify the consequences of any failure to disclose or late disclosure (which may include a prohibition on the charging or reimbursing of any fees or expenses until disclosure is made):
-- (d) prescribe acceptable manners of notification (which need not be in accordance with section [146](#DLM124080)), and prescribe when notification will be treated as having been received:
-- (e) make special provision in relation to existing funds within the meaning of section [171](#DLM124530).
+- (d) prescribe acceptable manners of notification (which need not be in accordance with [section 146](#DLM124080)), and prescribe when notification will be treated as having been received:
+- (e) make special provision in relation to existing funds within the meaning of [section 171](#DLM124530).
 
 <a id="DLM124082"></a>
 
@@ -2628,7 +2665,7 @@ is to be accepted by all courts and persons as sufficient evidence, without furt
 
 In this Part, unless the context otherwise requires,—
 
-**appointed day** means the day on which this Part comes into force under section [2(1)](#DLM123403)
+**appointed day** means the day on which this Part comes into force under [section 2(1)](#DLM123403)
 
 **existing undertaking**—
 
@@ -2639,17 +2676,17 @@ In this Part, unless the context otherwise requires,—
   - (i) the Investment Fluctuation Reserve Fund; and
   - (ii) the Assurance and Reserve Fund; and
   - (iii) the General Legal Expenses Reserve Fund; but
-- (c) does not include any amount to which section [167](#DLM124525) applies
+- (c) does not include any amount to which [section 167](#DLM124525) applies
 
 **fiduciary rights and liabilities** includes all rights, capacities, authorities, discretions, duties, and liabilities of the Public Trustee as a fiduciary
 
 **liabilities** means liabilities, debts, charges, duties, and obligations (whether present or future, actual or contingent, or payable or to be observed or performed in New Zealand or elsewhere)
 
-**Public Trust** means Public Trust established by section [7](#DLM123462)
-
-**Public Trustee** means the Public Trustee constituted under the Public Trust Office Act 1957, as that Act was in force immediately before the appointed day
+**Public Trust** means Public Trust established by [section 7](#DLM123462)
 
 **Public Trust Office** means the Public Trust Office referred to in the Public Trust Office Act 1957 as that Act was in force immediately before the appointed day
+
+**Public Trustee** means the Public Trustee constituted under the Public Trust Office Act 1957, as that Act was in force immediately before the appointed day
 
 **transferred employee** means a person employed in the Public Trust Office immediately before the appointed day who becomes an employee of Public Trust on the appointed day.
 
@@ -2684,13 +2721,13 @@ Except as expressly provided by this Act, on and from the appointed day the fidu
 - (a) the corresponding employee of Public Trust; or
 - (b) if there is no corresponding employee, such other employee of Public Trust as it thinks fit.
 
-(3) This section is subject to section [170](#DLM124529).
+(3) This section is subject to [section 170](#DLM124529).
 
 <a id="DLM124505"></a>
 
 #### 153 Status of contracts and other instruments
 
-(1) Contracts, agreements, conveyances, deeds, leases, licences, and other instruments, undertakings, and notices (whether in writing or not), entered into by, made with, given to or by, or addressed to the Public Trustee or the Public Trust Office (whether alone or with another person) before the appointed day and having effect immediately before the appointed day (**contracts and other instruments**) are subject to subsection [(2)](#DLM124505).
+(1) Contracts, agreements, conveyances, deeds, leases, licences, and other instruments, undertakings, and notices (whether in writing or not), entered into by, made with, given to or by, or addressed to the Public Trustee or the Public Trust Office (whether alone or with another person) before the appointed day and having effect immediately before the appointed day (**contracts and other instruments**) are subject to subsection (2).
 
 (2) The contracts and other instruments are binding on, and enforceable by, against, or in favour of, Public Trust as if Public Trust and not the Public Trustee or the Public Trust Office had been the person by whom they were entered into, with whom they were made, or to or by whom they were given or addressed.
 
@@ -2731,7 +2768,7 @@ Nothing effected or authorised by this Act—
 
 (1) A document, matter, or thing that would have been admissible in evidence for or against the Public Trustee or the Public Trust Office is, on and after the appointed day, admissible in evidence for or against Public Trust.
 
-(2) For the purpose of this section, **document** has the meaning given to it by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the [Evidence Amendment Act (No 2) 1980](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md).
+(2) For the purpose of this section, **document** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980.
 
 <a id="DLM124511"></a>
 
@@ -2739,7 +2776,7 @@ Nothing effected or authorised by this Act—
 
 (1) A Registrar of Deeds, Registrar General of Land, or any other person charged with keeping books or registers is not required to change the name of the Public Trustee or the Public Trust Office to Public Trust in the books or registers, or in a document, solely because of the provisions of this Act.
 
-(2) If Public Trust presents an instrument referred to in subsection [(3)](#DLM124511) to a registrar or other person, the presentation of that instrument by Public Trust is, in the absence of proof to the contrary, sufficient evidence that the property is vested in Public Trust.
+(2) If Public Trust presents an instrument referred to in subsection (3) to a Registrar or other person, the presentation of that instrument by Public Trust is, in the absence of proof to the contrary, sufficient evidence that the property is vested in Public Trust.
 
 (3) For the purposes of this section, the instrument need not be an instrument of transfer, but must—
 
@@ -2772,7 +2809,7 @@ On the appointed day, each employee of the Public Trust Office (excluding the Pu
 
 (1) The employment of a transferred employee must be on terms and conditions no less favourable to the transferred employee than those applying to the employee immediately before the appointed day.
 
-(2) Subsection [(1)](#DLM124515)—
+(2) Subsection (1)—
 
 - (a) continues to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee and Public Trust; and
 - (b) does not apply to a transferred employee who receives any subsequent appointment with Public Trust.
@@ -2799,13 +2836,13 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 #### 164 Contributors to Government Superannuation Fund
 
-(1) A transferred employee who, immediately before the appointed day, was a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is, for the purposes of that Act, to be treated as if he or she were employed in the Government service so long as that person continues to be an employee of Public Trust.
+(1) A transferred employee who, immediately before the appointed day, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Act 1956 is, for the purposes of that Act, to be treated as if he or she were employed in the Government service so long as that person continues to be an employee of Public Trust.
 
 (2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the transferred employee in all respects as if that employee's service as an employee with Public Trust were Government service.
 
 (3) A transferred employee who ceases to be a contributor to the Government Superannuation Fund is not subsequently entitled to again become a contributor.
 
-(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) in accordance with subsection [(2)](#DLM124518), **controlling authority**, in relation to that employee, means Public Trust.
+(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) in accordance with subsection (2), **controlling authority**, in relation to that employee, means Public Trust.
 
 (5) In this section, **employee** includes the Public Trustee.
 
@@ -2820,19 +2857,19 @@ A transferred employee is not entitled to receive any payment or any other benef
 - (a) Public Trust is to be regarded as the same person as the Public Trustee—
   - (i) when determining the adjusted tax value of depreciable assets, and in calculating disposal gains and losses in respect of depreciable assets; and
   - (ii) in relation to the treatment of accrual expenditure in respect of which there is an unexpired portion within the meaning of section EF 1 of the Income Tax Act 1994; and
-- (b) the vesting of financial arrangements under section [149](#DLM124500) of this Act is to be treated as a sale of those arrangements.
+- (b) the vesting of financial arrangements under [section 149](#DLM124500) of this Act is to be treated as a sale of those arrangements.
 
-(2) Nothing in subsection [(1)](#DLM124521) applies in respect of the depreciable assets, accrual expenditure, or financial arrangements of any estate.
+(2) Nothing in subsection (1) applies in respect of the depreciable assets, accrual expenditure, or financial arrangements of any estate.
 
 ### Application of Securities Act 1978
 
 <a id="DLM124523"></a>
 
-#### 166 Application of [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+#### 166 Application of Securities Act 1978
 
-(1) For the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), Public Trust is to be treated as a Government department until the expiry of 3 months after the appointed day.
+(1) For the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), Public Trust is to be treated as a government department until the expiry of 3 months after the appointed day.
 
-(2) Despite subsection [(1)](#DLM124523),—
+(2) Despite subsection (1),—
 
 - (a) Public Trust is entitled, during the 3-month period, to deliver for registration under that Act any prospectus, trust deed, or deed of participation, and the Registrar may register the prospectus or deed; and
 - (b) once registered, all the provisions of that Act then apply to the securities offered in the registered prospectus or deed.
@@ -2843,13 +2880,20 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 #### 167 Amount of reserves to be paid to the Crown before appointed day
 
-(1) The Minister of Finance may, with the agreement of the Minister, determine the amount of any reserves of the Public Trust Office that the Public Trustee must pay into the Crown Bank Account, and must notify that determination in the *Gazette* as soon as practicable.
+(1) The Minister of Finance may, with the agreement of the Minister, determine the amount of any reserves of the Public Trust Office that the Public Trustee must pay into a Crown Bank Account, and must notify that determination in the *Gazette* as soon as practicable.
 
-(2) The Public Trustee must pay that amount into the Crown Bank Account on the working day immediately preceding the appointed day.
+(2) The Public Trustee must pay that amount into a Crown Bank Account on the working day immediately preceding the appointed day.
 
 (3) A payment made under this section is the absolute property of the Crown.
 
 (4) This section prevails over section 23 of the Public Trust Office Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 167(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 167(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM124526"></a>
 
@@ -2873,7 +2917,7 @@ A transferred employee is not entitled to receive any payment or any other benef
 - (b) Public Trust Office Regulations 1958 (SR 1958/66):
 - (c) Public Trust Office (Investments) Order 1969 (SR 1969/122).
 
-(2) Despite subsection [(1)(b)](#DLM124528), regulations 4 and 8 and Schedule 1 of the Public Trust Office Regulations 1958 continue to have effect, until revoked by regulations made under this Act, as if—
+(2) Despite subsection (1)(b), regulations 4 and 8 and Schedule 1 of the Public Trust Office Regulations 1958 continue to have effect, until revoked by regulations made under this Act, as if—
 
 - (a) references in those provisions to the Public Trustee, the Public Trust Office, and the Public Trust Investment Board were references to Public Trust; and
 - (b) references to provisions of the Public Trust Act 1957 were references to the equivalent provisions of this Act.
@@ -2882,13 +2926,13 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 #### 170 Amendments to other enactments
 
-(1) The Acts specified in Schedule [2](#DLM124535) are amended in the manner indicated in that schedule.
+(1) The Acts specified in [Schedule 2](#DLM124535) are amended in the manner indicated in that schedule.
 
-(2) The local Acts specified in Schedule [3](#DLM124929) are amended in the manner indicated in that schedule.
+(2) The local Acts specified in [Schedule 3](#DLM124929) are amended in the manner indicated in that schedule.
 
-(3) The private Acts specified in Schedule [4](#DLM124936) are amended in the manner indicated in that schedule.
+(3) The private Acts specified in [Schedule 4](#DLM124936) are amended in the manner indicated in that schedule.
 
-(4) The regulations specified in Schedule [5](#DLM124943) are amended in the manner indicated in that schedule.
+(4) The regulations specified in [Schedule 5](#DLM124943) are amended in the manner indicated in that schedule.
 
 <a id="DLM124530"></a>
 
@@ -2896,11 +2940,11 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 (1) This section applies in respect of funds (**existing funds**) invested in a group investment fund before the date on which regulations prescribing initial disclosure requirements for funds invested in a group investment fund (the **disclosure regulations**) come into force.
 
-(2) Nothing in section [70](#DLM123787) prevents any reimbursement of expenses in respect of existing funds before initial disclosure has been made, except to the extent otherwise provided in the disclosure regulations.
+(2) Nothing in [section 70](#DLM123787) prevents any reimbursement of expenses in respect of existing funds before initial disclosure has been made, except to the extent otherwise provided in the disclosure regulations.
 
-(3) Public Trust may not, however, charge, demand, receive, or retain any management fees under section [71](#DLM123788) in respect of any existing funds until it has made initial disclosure of the fees in accordance with the disclosure regulations, except in circumstances where—
+(3) Public Trust may not, however, charge, demand, receive, or retain any management fees under [section 71](#DLM123788) in respect of any existing funds until it has made initial disclosure of the fees in accordance with the disclosure regulations, except in circumstances where—
 
-- (a) section [71(2)(b)](#DLM123788) applies (investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)); or
+- (a) [section 71(2)(b)](#DLM123788) applies (investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)); or
 - (b) the disclosure regulations dispense with the requirement for initial disclosure of management fees.
 
 (4) The making of initial disclosure in respect of any existing funds does not authorise the charging of a management fee in relation to services rendered in respect of those existing funds during any period prior to the date of the initial disclosure, except as otherwise provided in the disclosure regulations.
@@ -2909,31 +2953,30 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 #### 172 Financial statement and report on operations for period commencing 1 July 2001
 
-(1) As soon as possible after the day on which this Act comes into force under section [2(1)](#DLM123403), Public Trust must prepare a balance sheet, profit and loss account, and profit and loss appropriation account relating to the operations of the Public Trust Office for the period commencing on 1 July 2001 and ending with the close of the day preceding that on which this Act comes into force (the **broken period**), as if—
+(1) As soon as possible after the day on which this Act comes into force under [section 2(1)](#DLM123403), Public Trust must prepare a balance sheet, profit and loss account, and profit and loss appropriation account relating to the operations of the Public Trust Office for the period commencing on 1 July 2001 and ending with the close of the day preceding that on which this Act comes into force (the **broken period**), as if—
 
 - (a) section 22 of the Public Trust Office Act 1957 were still in force; and
 - (b) Public Trust were the Public Trustee; and
 - (c) the broken period were a financial year.
 
-(2) The balance sheet and accounts referred to in subsection [(1)](#DLM124531) must be provided by Public Trust to the Controller and Auditor-General who, after auditing them, must transmit them and any report on them to the Minister.
+(2) The balance sheet and accounts referred to in subsection (1) must be provided by Public Trust to the Controller and Auditor-General who, after auditing them, must transmit them and any report on them to the Minister.
 
-(3) As soon as possible after the day on which this Act comes into force under section [2(1)](#DLM123403), the Minister must cause to be prepared a report on the operations of the Public Trust Office during the broken period.
+(3) As soon as possible after the day on which this Act comes into force under [section 2(1)](#DLM123403), the Minister must cause to be prepared a report on the operations of the Public Trust Office during the broken period.
 
 (4) The Minister must, within 12 sitting days after receiving them, present to the House of Representatives copies of—
 
-- (a) the audited balance sheet and accounts referred to in subsection [(1)](#DLM124531), and any report on them by the Controller and Auditor-General; and
-- (b) the report on the operations of the Public Trust Office referred to in subsection [(3)](#DLM124531).
+- (a) the audited balance sheet and accounts referred to in subsection (1), and any report on them by the Controller and Auditor-General; and
+- (b) the report on the operations of the Public Trust Office referred to in subsection (3).
 
 <a id="DLM124532"></a>
 
 ## Schedule 1 Provisions relating to board
 
-s [14(2)](#DLM123485)
+[s 14(2)](#DLM123485)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Clause 5(1)(d) was to be amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse, civil union partner, or de facto partner” for the words “or spouse”. However, this amendment appears to be redundant as Schedule 1 had already been repealed, see above.
+- Schedule 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2941,1003 +2984,569 @@ s [14(2)](#DLM123485)
 
 ## Schedule 2 Amendments to other Acts
 
-s [170(1)](#DLM124529)
+[s 170(1)](#DLM124529)
 
-<a id="DLM124536"></a>
+<a id="DLM1999800"></a>
 
-###### Accident Insurance Act 1998 (1998 No 114)
+#### Accident Insurance Act 1998 (1998 No 114)
 
-Omit from section 208(1)(a) the word “the”.
+*Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM124537"></a>
+<a id="DLM1999801"></a>
 
-###### [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) (1969 No 52)
+#### Administration Act 1969 (1969 No 52)
 
-Omit from the definition of **trustee corporation** in section [2(1)](../1969/52-administration-act-1969.md#DLM392635), and also from sections [9B(4)(c)](../1969/52-administration-act-1969.md#DLM392807), [19](../1969/52-administration-act-1969.md#DLM392828), [20](../1969/52-administration-act-1969.md#DLM392830), [58](../1969/52-administration-act-1969.md#DLM392894), and [61(f)](../1969/52-administration-act-1969.md#DLM393004), the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../1969/52-administration-act-1969.md#DLM392629)*.
 
-Omit from the headings to sections [20](../1969/52-administration-act-1969.md#DLM392830) and [58](../1969/52-administration-act-1969.md#DLM392894) the words “Public Trustee” and substitute the words “Public Trust”.
+<a id="DLM1999802"></a>
 
-Omit from sections [20(1)(a)](../1969/52-administration-act-1969.md#DLM392830) and [84(5)](../1969/52-administration-act-1969.md#DLM393346) the words “Public Trust Office Act 1957” and substitute the words “Public Trust Act 2001”.
+#### Archives Act 1957 (1957 No 13)
 
-Omit from the heading to Schedule [2](../1969/52-administration-act-1969.md#DLM393353) the words “Public Trustee” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM124538"></a>
+<a id="DLM1999803"></a>
 
-###### Archives Act 1957 (1957 No 13)
+#### Charitable Trusts Act 1957 (1957 No 18)
 
-*\[Repealed\]*
+*Amendment(s) incorporated in the [Act(s)](../1957/18-charitable-trusts-act-1957.md#DLM308795)*.
 
-<details><summary>Amendment history</summary>
+<a id="DLM1999804"></a>
 
-- The item relating to the Archives Act 1957 was repealed, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
+#### Child Support Act 1991 (1991 No 142)
 
-</details>
+*Amendment(s) incorporated in the [Act(s)](../1991/142-child-support-act-1991.md#DLM253150)*.
 
-<a id="DLM124540"></a>
+<a id="DLM1999805"></a>
 
-###### [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795) (1957 No 18)
+#### Companies Act 1993 (1993 No 105)
 
-Omit from section [41(2)](../1957/18-charitable-trusts-act-1957.md#DLM309971) the words “section 67 of the Public Trust Office Act 1957” and substitute the words “section 86 of the Public Trust Act 2001”.
+*Amendment(s) incorporated in the [Act(s)](../1993/105-companies-act-1993.md#DLM319569)*.
 
-Omit from section [51(2)(d)](../1957/18-charitable-trusts-act-1957.md#DLM309983) the words “The Public Trustee” and substitute the words “Public Trust”.
+<a id="DLM1999806"></a>
 
-<a id="DLM124541"></a>
+#### Copyright Act 1994 (1994 No 143)
 
-###### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+*Amendment(s) incorporated in the [Act(s)](../1994/143-copyright-act-1994.md#DLM345633)*.
 
-Omit from sections [187(1)](../1991/142-child-support-act-1991.md#DLM257040) and [188(10)](../1991/142-child-support-act-1991.md#DLM257043) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+<a id="DLM1999808"></a>
 
-Omit from section [188(10)](../1991/142-child-support-act-1991.md#DLM257043) the words “section 39 of the Public Trust Office Act 1957” and substitute the words “section 56 of the Public Trust Act 2001”.
+#### Crown Minerals Act 1991 (1991 No 70)
 
-Repeal section [188(12)](../1991/142-child-support-act-1991.md#DLM257043) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM242535)*.
 
-> (12) Despite subsection (11), if the receiver is Public Trust, the remuneration of the receiver is to be determined in accordance with Public Trust's scale of charges.
+<a id="DLM1999809"></a>
 
-<a id="DLM124542"></a>
+#### Crown Proceedings Act 1950 (1950 No 54)
 
-###### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+*Amendment(s) incorporated in the [Act(s)](../1950/54-crown-proceedings-act-1950.md#DLM261466)*.
 
-Omit from section [316(1)](../1993/105-companies-act-1993.md#DLM322815), [(2)](../1993/105-companies-act-1993.md#DLM322815), [(5)](../1993/105-companies-act-1993.md#DLM322815), and [(6)](../1993/105-companies-act-1993.md#DLM322815) the words “the Public Trustee” and substitute the words “Public Trust”.
+<a id="DLM1999811"></a>
 
-<a id="DLM124543"></a>
+#### Deaths by Accidents Compensation Act 1952 (1952 No 35)
 
-###### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
+*Amendment(s) incorporated in the [Act(s)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265835)*.
 
-Repeal paragraph (c) of the definition of **Government department** in section [2(1)](../1994/143-copyright-act-1994.md#DLM345639) and substitute:
+<a id="DLM1999812"></a>
 
-> - (c) Public Trust:.
+#### Defence Act 1990 (1990 No 28)
 
-<a id="DLM124544"></a>
+*Amendment(s) incorporated in the [Act(s)](../1990/28-defence-act-1990.md#DLM204972)*.
 
-###### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+<a id="DLM1999813"></a>
 
-Omit from sections [78](../1991/70-crown-minerals-act-1991.md#DLM246743) and [79](../1991/70-crown-minerals-act-1991.md#DLM246746) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+#### Education Act 1989 (1989 No 80)
 
-Omit from sections [78(1)](../1991/70-crown-minerals-act-1991.md#DLM246743) and [79(1)](../1991/70-crown-minerals-act-1991.md#DLM246746) the words “he or she” and substitute the word “it”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)*.
 
-Omit from section [79(4)](../1991/70-crown-minerals-act-1991.md#DLM246746) the words “the Public Trust Office” and substitute the words “Public Trust”.
+<a id="DLM1999814"></a>
 
-Omit from section [79(4)](../1991/70-crown-minerals-act-1991.md#DLM246746) the words “him or her” wherever they occur and substitute the word “it”.
+#### Evidence Amendment Act 1952 (1952 No 50)
 
-<a id="DLM124545"></a>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/50-evidence-amendment-act-1952.md)*.
 
-###### [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (1950 No 54)
+<a id="DLM1999816"></a>
 
-Omit from the definition of **Government Department** in section [2(1)](../1950/54-crown-proceedings-act-1950.md#DLM261472) the words “the Public Trustee”, and substitute the words “Public Trust”.
+#### Family Proceedings Act 1980 (1980 No 94)
 
-Repeal section [35(2)(I)](../1950/54-crown-proceedings-act-1950.md#DLM261994).
+*Amendment(s) incorporated in the [Act(s)](../1980/94-family-proceedings-act-1980.md#DLM39722)*.
 
-<a id="DLM124546"></a>
+<a id="DLM1999817"></a>
 
-###### [Deaths by Accidents Compensation Act 1952](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265835) (1952 No 35)
+#### Finance Act 1961 (1961 No 120)
 
-Omit from sections [10(3)(b)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265867), [11(a)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265871), [17](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265882), and [19(d)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265887) the words “the Public Trustee” (or “The Public Trustee”) and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/120-finance-act-1961.md)*.
 
-Omit from sections [17](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265882) and [21](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265892) the words “section 66 of the Public Trust Office Act 1957” and substitute the words “Part 9A of the Protection of Personal and Property Rights Act 1988”.
+<a id="DLM1999818"></a>
 
-<a id="DLM124547"></a>
+#### Finance Act 1962 (1962 No 131)
 
-###### [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) (1990 No 28)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/131-finance-act-1962.md)*.
 
-Omit from section [96](../1990/28-defence-act-1990.md#DLM206924) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+<a id="DLM1999819"></a>
 
-Omit from section [96(1)](../1990/28-defence-act-1990.md#DLM206924) the words “the Common Fund of the Public Trust Office” and substitute the words “its common fund”.
+#### Finance Act 1968 (1968 No 54)
 
-<a id="DLM124548"></a>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/54-finance-act-1968.md)*.
 
-###### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+<a id="DLM1999820"></a>
 
-Omit from sections [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [154(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [156C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+#### Finance Act (No 2) 1940 (1940 No 19)
 
-Omit from section [113(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “and Public Trustee” and substitute the words “and Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1940/19-finance-act-no-2-1940.md)*.
 
-<a id="DLM124549"></a>
+<a id="DLM1999821"></a>
 
-###### [Evidence Amendment Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/50-evidence-amendment-act-1952.md) (1952 No 50)
+#### Fire Service Act 1975 (1975 No 42)
 
-Omit from the definition of **Government** in section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/50-evidence-amendment-act-1952.md) the words “the Public Trustee,”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)*.
 
-<a id="DLM124550"></a>
+<a id="DLM1999822"></a>
 
-###### [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (1980 No 94)
+#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
-Repeal section [93(5)](../1980/94-family-proceedings-act-1980.md#DLM41212) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)*.
 
-> (5) A maintenance order providing for the payment of a lump sum may direct that the money be paid to Public Trust, or to any other trustee approved by the Court, to be held and dealt with by Public Trust or the trustee in accordance with the order.
+<a id="DLM1999823"></a>
 
-Repeal section [93(7)](../1980/94-family-proceedings-act-1980.md#DLM41212) and substitute:
+#### Goods and Services Tax Act 1985 (1985 No 141)
 
-> (7) Public Trust must invest all money paid to it under an order under subsection (5) in its common fund, and must apply that money and the income arising from it in accordance with the order.
+*Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)*.
 
-Omit from sections [93(9)](../1980/94-family-proceedings-act-1980.md#DLM41212), [156](../1980/94-family-proceedings-act-1980.md#DLM41824), and [185(4)](../1980/94-family-proceedings-act-1980.md#DLM42202) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+<a id="DLM1999825"></a>
 
-<a id="DLM124551"></a>
+#### Government Superannuation Fund Act 1956 (1956 No 47)
 
-###### [Finance Act 1961](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/120-finance-act-1961.md) (1961 No 120)
+*Amendment(s) incorporated in the [Act(s)](../1956/47-superannuation-act-1956.md#DLM446000)*.
 
-Repeal section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/120-finance-act-1961.md).
+<a id="DLM1999826"></a>
 
-<a id="DLM124552"></a>
+#### Health and Disability Commissioner Act 1994 (1994 No 88)
 
-###### [Finance Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/131-finance-act-1962.md) (1962 No 131)
+*Amendment(s) incorporated in the [Act(s)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583)*.
 
-Repeal section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/131-finance-act-1962.md).
+<a id="DLM1999827"></a>
 
-<a id="DLM124553"></a>
+#### Health Reforms (Transitional Provisions) Act 1993 (1993 No 23)
 
-###### [Finance Act 1968](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/54-finance-act-1968.md) (1968 No 54)
+*Amendment(s) incorporated in the Act(s)*.
 
-Repeal section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/54-finance-act-1968.md).
+<a id="DLM1999828"></a>
 
-<a id="DLM124554"></a>
+#### Howard Estate Act 1978 (1978 No 74)
 
-###### [Finance Act (No 2) 1940](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1940/19-finance-act-no-2-1940.md) (1940 No 19)
+*Amendment(s) incorporated in the [Act(s)](../1978/74-howard-estate-act-1978.md#DLM24092)*.
 
-Repeal section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1940/19-finance-act-no-2-1940.md).
+<a id="DLM1999830"></a>
 
-<a id="DLM124555"></a>
+#### Human Rights Act 1993 (1993 No 82)
 
-###### [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (1975 No 42)
+*Amendment(s) incorporated in the [Act(s)](../1993/82-human-rights-act-1993.md#DLM304211)*.
 
-Omit from sections [57(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and [58A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+<a id="DLM1999831"></a>
 
-<a id="DLM124556"></a>
+#### Income Tax Act 1994 (1994 No 164)
 
-###### [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) (1982 No 118)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)*.
 
-Omit from section [58](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59897) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+<a id="DLM1999832"></a>
 
-Omit from section [58(3)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59897) the words “he or”.
+#### Insolvency Act 1967 (1967 No 54)
 
-<a id="DLM124557"></a>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)*.
 
-###### [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) (1985 No 141)
+<a id="DLM1999833"></a>
 
-Omit from the definition of **trustee** in section [2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) the words “the Public Trustee” and substitute the words “Public Trust”.
+#### Insurance Companies' Deposits Act 1953 (1953 No 50)
 
-<a id="DLM124558"></a>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md)*.
 
-###### [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) (1956 No 47)
+<a id="DLM1999834"></a>
 
-Omit from sections [47(3)](../1956/47-superannuation-act-1956.md#DLM446661), [49](../1956/47-superannuation-act-1956.md#DLM446695), [61O(2)](../1956/47-superannuation-act-1956.md#DLM446940), [61Q(5)](../1956/47-superannuation-act-1956.md#DLM446947), [81N(2)](../1956/47-superannuation-act-1956.md#DLM447466), [81O(4)(c)](../1956/47-superannuation-act-1956.md#DLM447471), [85A(3)](../1956/47-superannuation-act-1956.md#DLM447640), [86D(3)](../1956/47-superannuation-act-1956.md#DLM447679), and [86E(6)(c)](../1956/47-superannuation-act-1956.md#DLM447685) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+#### Kitchener Memorial Scholarship Trust Act 1941 (1941 No 20)
 
-<a id="DLM124559"></a>
+*Amendment(s) incorporated in the [Act(s)](../1941/20-kitchener-memorial-scholarship-trust-act-1941.md#DLM232891)*.
 
-###### [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) (1994 No 88)
+<a id="DLM1999835"></a>
 
-Omit from section [57(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334121), [(4)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334121), and [(6)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334121) the words “the Public Trustee” and substitute the words “Public Trust”.
+#### Land Act 1948 (1948 No 64)
 
-Repeal section [57(6)(b)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334121) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1948/64-land-act-1948.md#DLM250585)*.
 
-> - (b) sections 108D, 108F, and 108G of the Protection of Personal and Property Rights Act 1988 apply, with any necessary modifications, in the case of a person referred to in subsection (4) or subsection (5)(b) of this section; and
-> - (c) section 108E of the Protection of Personal and Property Rights Act 1988 applies, with any necessary modifications, in the case of a person referred to in subsection (5)(a) of this section.
+<a id="DLM1999838"></a>
 
-<a id="DLM124560"></a>
+#### Land Drainage Act 1908 (1908 No 96)
 
-###### [Health Reforms (Transitional Provisions) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) (1993 No 23)
+*Amendment(s) incorporated in the [Act(s)](../1908/96-land-drainage-act-1908.md#DLM160976)*.
 
-Omit from section [11(2)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295111), [(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295111), [(5)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295111), and [(10)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295111) the words “the Public Trustee” (or “The Public Trustee”) and substitute the words “Public Trust”.
+<a id="DLM1999839"></a>
 
-Omit from section [11(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295111) the words “he or she” and substitute the word “it”.
+#### Land Transfer Act 1952 (1952 No 52)
 
-<a id="DLM124561"></a>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)*.
 
-###### [Howard Estate Act 1978](../1978/74-howard-estate-act-1978.md#DLM24092) (1978 No 74)
+<a id="DLM1999840"></a>
 
-Omit from the definition of **Estate** in section [2](../1978/74-howard-estate-act-1978.md#DLM24098), and also from sections [4](../1978/74-howard-estate-act-1978.md#DLM24517), [5](../1978/74-howard-estate-act-1978.md#DLM24520), [6](../1978/74-howard-estate-act-1978.md#DLM24527), [8](../1978/74-howard-estate-act-1978.md#DLM24533), [9](../1978/74-howard-estate-act-1978.md#DLM24535), [11](../1978/74-howard-estate-act-1978.md#DLM24539), [13](../1978/74-howard-estate-act-1978.md#DLM24544), [15](../1978/74-howard-estate-act-1978.md#DLM24547), [16](../1978/74-howard-estate-act-1978.md#DLM24549), [18](../1978/74-howard-estate-act-1978.md#DLM24553), [25](../1978/74-howard-estate-act-1978.md#DLM24568), [28](../1978/74-howard-estate-act-1978.md#DLM24574), [29](../1978/74-howard-estate-act-1978.md#DLM24578), [30](../1978/74-howard-estate-act-1978.md#DLM24580), [31](../1978/74-howard-estate-act-1978.md#DLM24582), and [32](../1978/74-howard-estate-act-1978.md#DLM24584) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+#### Law Reform Act 1936 (1936 No 31)
 
-Omit from the headings to sections [5](../1978/74-howard-estate-act-1978.md#DLM24520), [6](../1978/74-howard-estate-act-1978.md#DLM24527), [11](../1978/74-howard-estate-act-1978.md#DLM24539), and [28](../1978/74-howard-estate-act-1978.md#DLM24574) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
+*Amendment(s) incorporated in the [Act(s)](../1936/31-law-reform-act-1936.md#DLM219549)*.
 
-Repeal section [3](../1978/74-howard-estate-act-1978.md#DLM24515) and substitute:
+<a id="DLM1999841"></a>
 
-> #### 3 Public Trust to hold property as endowment
->
-> Subject to the provisions of this Act, Public Trust must hold, as a permanent endowment for the purposes of this Act,—
->
-> - (a) all property held by the Public Trustee under the Howard Estate Act 1919 immediately before the commencement of this Act; and
-> - (b) all property subsequently acquired under this Act by the Public Trustee or Public Trust; and
-> - (c) all income derived from the property referred to in paragraphs (a) and (b).
+#### Layout Designs Act 1994 (1994 No 116)
 
-Omit from sections [4(3)](../1978/74-howard-estate-act-1978.md#DLM24517), [5(1)(b)](../1978/74-howard-estate-act-1978.md#DLM24520), [(d)](../1978/74-howard-estate-act-1978.md#DLM24520), [(g)](../1978/74-howard-estate-act-1978.md#DLM24520), and [(i)](../1978/74-howard-estate-act-1978.md#DLM24520), [6(a)](../1978/74-howard-estate-act-1978.md#DLM24527), [8](../1978/74-howard-estate-act-1978.md#DLM24533), [28](../1978/74-howard-estate-act-1978.md#DLM24574), [29](../1978/74-howard-estate-act-1978.md#DLM24578), and [32](../1978/74-howard-estate-act-1978.md#DLM24584) the words “he” and “him” wherever they occur and substitute in each case the word “it”.
+*Amendment(s) incorporated in the [Act(s)](../1994/116-layout-designs-act-1994.md#DLM341480)*.
 
-Omit from sections [6(a)](../1978/74-howard-estate-act-1978.md#DLM24527) and [30](../1978/74-howard-estate-act-1978.md#DLM24580) the word “his” and substitute the word “its”.
+<a id="DLM1999843"></a>
 
-Omit from section [6](../1978/74-howard-estate-act-1978.md#DLM24527) the words “and the Minister of Agriculture and Fisheries”.
+#### Life Insurance Act 1908 (1908 No 105)
 
-Repeal section [7](../1978/74-howard-estate-act-1978.md#DLM24531) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1908/105-life-insurance-act-1908.md#DLM169542)*.
 
-> #### 7 Power of investment
->
-> Despite section 48 of the Public Trust Act 2001, and despite the terms of any trust or endowment to which it is subject, Public Trust may invest any money forming part of the Estate that is not immediately required for the objects for which it holds the Estate—
->
-> - (a) in the common fund of Public Trust; or
-> - (b) in any securities for the time being authorised by the law of New Zealand for the investment of trust funds; or
-> - (c) with the prior consent of the Minister, in any other manner or securities.
+<a id="DLM1999844"></a>
 
-Repeal section [10](../1978/74-howard-estate-act-1978.md#DLM24537) and substitute:
+#### Local Government Act 1974 (1974 No 66)
 
-> #### 10 Application of Public Trust Act 2001
->
-> (1) The Estate is deemed to be an estate administered by Public Trust under the Public Trust Act 2001; and, except as provided in this Act, all the provisions of that Act, so far as they are applicable and with the necessary modifications, apply to the Estate and its administration accordingly.
->
-> (2) All expenses incurred by Public Trust under this Act are charged against and payable out of the Estate.
->
-> (3) There is also payable to Public Trust out of the Estate remuneration in accordance with Public Trust's scale of charges.
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531)*.
 
-Repeal section [28(2)(a)](../1978/74-howard-estate-act-1978.md#DLM24574) and substitute:
+<a id="DLM1999845"></a>
 
-> - (a) by way of advance out of the common fund of Public Trust under section 56 of the Public Trust Act 2001; or.
+#### Maori Affairs Restructuring Act 1989 (1989 No 68)
 
-Omit from section [30](../1978/74-howard-estate-act-1978.md#DLM24580) the words “the Minister of Agriculture and Fisheries,”.
+*Amendment(s) incorporated in the [Act(s)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979)*.
 
-<a id="DLM124565"></a>
+<a id="DLM1999846"></a>
 
-###### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Maori Housing Act 1935 (1935 No 34)
 
-Omit from section [92N(1)](../1993/82-human-rights-act-1993.md#DLM304951), [(2)](../1993/82-human-rights-act-1993.md#DLM304951), [(3)(b)](../1993/82-human-rights-act-1993.md#DLM304951), and [(4)](../1993/82-human-rights-act-1993.md#DLM304951) the words “the Public Trustee” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../1935/34-native-housing-act-1935.md#DLM219026)*.
 
-Repeal section [92N(4)(b)](../1993/82-human-rights-act-1993.md#DLM304951) and substitute:
+<a id="DLM1999847"></a>
 
-> - (b) sections 108D, 108F, and 108G of the Protection of Personal and Property Rights Act 1988 apply, with any necessary modifications, in the case of a person referred to in subsection (2) or subsection (3)(b) of this section; and
-> - (c) section 108E of the Protection of Personal and Property Rights Act 1988 applies, with any necessary modifications, in the case of a person referred to in subsection (3)(a) of this section.
+#### Maori Trustee Act 1953 (1953 No 95)
 
-<a id="DLM124566"></a>
+*Amendment(s) incorporated in the [Act(s)](../1953/95-maori-trustee-act-1953.md#DLM282037)*.
 
-###### Income Tax Act 1994 (1994 No 164)
+<a id="DLM1999848"></a>
 
-*\[Repealed\]*
+#### Minors' Contracts Act 1969 (1969 No 41)
 
-<details><summary>Amendment history</summary>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md)*.
 
-- The item relating to the Income Tax Act 1994 was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+<a id="DLM1999849"></a>
 
-</details>
+#### Mutual Insurance Act 1955 (1955 No 23)
 
-<a id="DLM124568"></a>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md)*.
 
-###### [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) (1967 No 54)
+<a id="DLM1999850"></a>
 
-Omit from the headings to sections [134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
+#### Niue Act 1966 (1966 No 38)
 
-Omit from sections [134(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and [160(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../1966/38-niue-act-1966.md#DLM374780)*.
 
-Omit from section [134(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) the words “into the Public Trust Office” and substitute the words “to Public Trust”.
+<a id="DLM1999851"></a>
 
-Omit from section [134(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) the words “in the Public Trust Office” and substitute the words “with Public Trust”.
+#### Oaths and Declarations Act 1957 (1957 No 88)
 
-Omit from section [134(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) the words “that Office” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../1957/88-oaths-and-declarations-act-1957.md#DLM314552)*.
 
-Omit from section [134(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) the words “the Public Trust Office” and substitute the words “Public Trust”.
+<a id="DLM1999852"></a>
 
-Omit from section [60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) the words “the Public Trustee” in the 1st, 2nd, 3rd, and 5th places they occur and substitute the words “Public Trust”.
+#### Official Information Act 1982 (1982 No 156)
 
-Insert in section [60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), before the words “the Public Trustee” in the 4th place they occur, the words “Public Trust or”.
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM64784)*.
 
-Insert in section [160(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), after the words “Part IV of the Public Trust Office Act 1957” the words “or Part 6 of the Public Trust Act 2001”.
+<a id="DLM1999854"></a>
 
-Omit from section [160(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) the words “Part IV of the Public Trust Office Act 1957” and substitute the words “Part 6 of the Public Trust Act 2001”.
+#### Ombudsmen Act 1975 (1975 No 9)
 
-Repeal section [160(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM430983)*.
 
-<a id="DLM124569"></a>
+<a id="DLM1999855"></a>
 
-###### [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) (1953 No 50)
+#### Pacific Islands Polynesian Education Foundation Act 1972 (1972 No 138)
 
-Omit from the definition of **depositor** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), and also from sections [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [4A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [6B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [12C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), and [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../1972/138-pacific-islands-polynesian-education-foundation-act-1972.md#DLM409224)*.
 
-Omit from the headings to sections [4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), and [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
+<a id="DLM1999856"></a>
 
-Omit from sections [3A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), and [19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) the word “he” wherever it occurs and substitute the word “it”.
+#### Privacy Act 1993 (1993 No 28)
 
-Omit from section [9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) the word “him” and substitute the words “it”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
 
-Omit from sections [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) and [19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) the word “his” and substitute the word “its”.
+<a id="DLM1999859"></a>
 
-Repeal section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md).
+#### Property Law Act 1952 (1952 No 51)
 
-Omit from section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) the words “money or”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)*.
 
-Repeal section [14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md).
+<a id="DLM1999857"></a>
 
-Omit from section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) the words “the Public Trustee's” wherever they occur and substitute the words “Public Trust's”.
+#### Protection of Personal and Property Rights Act 1988 (1988 No 4)
 
-<a id="DLM124570"></a>
+*Amendment(s) incorporated in the [Act(s)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)*.
 
-###### [Kitchener Memorial Scholarship Trust Act 1941](../1941/20-kitchener-memorial-scholarship-trust-act-1941.md#DLM232891) (1941 No 20)
+<a id="DLM1999860"></a>
 
-Omit from sections [3](../1941/20-kitchener-memorial-scholarship-trust-act-1941.md#DLM234101) and [5](../1941/20-kitchener-memorial-scholarship-trust-act-1941.md#DLM234108) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+#### Public Finance Act 1989 (1989 No 44)
 
-Omit from the heading to section [3](../1941/20-kitchener-memorial-scholarship-trust-act-1941.md#DLM234101) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808)*.
 
-Omit from section [3(5)](../1941/20-kitchener-memorial-scholarship-trust-act-1941.md#DLM234101) the words “the Public Trust Office” and substitute the words “Public Trust”.
+<a id="DLM1999861"></a>
 
-<a id="DLM124571"></a>
+#### Public Works Act 1981 (1981 No 35)
 
-###### [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (1948 No 64)
+*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426)*.
 
-Add to paragraph (c) of the definition of **Crown land** in section [2](../1948/64-land-act-1948.md#DLM250592) the words “or section 108 of the Public Trust Act 2001”.
+<a id="DLM1999862"></a>
 
-Omit from paragraph (c) of the definition of **member** in section [50A(7)](../1948/64-land-act-1948.md#DLM251464) the words “the Public Trustee” and substitute the words “Public Trust”.
+#### Rating Powers Act 1988 (1988 No 97)
 
-<a id="DLM124572"></a>
+*Amendment(s) incorporated in the Act(s)*.
 
-###### [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) (1908 No 96)
+<a id="DLM1999863"></a>
 
-Omit from section [48A(3)(c)](../1908/96-land-drainage-act-1908.md#DLM167063) the words “the Public Trust Office” and substitute the words “Public Trust”.
+#### Reserves and Other Lands Disposal Act 1940 (1940 No 13)
 
-<a id="DLM124573"></a>
+*Amendment(s) incorporated in the [Act(s)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846)*.
 
-###### [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) (1952 No 52)
+<a id="DLM1999864"></a>
 
-Omit from section [20(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the words “the Public Trustee” and substitute the words “Public Trust”.
+#### River Boards Act 1908 (1908 No 165)
 
-<a id="DLM124574"></a>
+*Amendment(s) incorporated in the [Act(s)](../1908/165-river-boards-act-1908.md#DLM172771)*.
 
-###### [Law Reform Act 1936](../1936/31-law-reform-act-1936.md#DLM219549) (1936 No 31)
+<a id="DLM1999865"></a>
 
-Omit from section [9A](../1936/31-law-reform-act-1936.md#DLM219581) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+#### Seamen's Union Funds Act 1971 (1971 No 71)
 
-Omit from section [9A(4)](../1936/31-law-reform-act-1936.md#DLM219581) the word “him” and substitute the word “it”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md)*.
 
-Omit from section [9A(5)](../1936/31-law-reform-act-1936.md#DLM219581) the word “his” and substitute the word “its”.
+<a id="DLM1999867"></a>
 
-<a id="DLM124575"></a>
+#### Secondhand Dealers Act 1963 (1963 No 10)
 
-###### [Layout Designs Act 1994](../1994/116-layout-designs-act-1994.md#DLM341480) (1994 No 116)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md)*.
 
-Omit from the definition of **department** in section [2(1)](../1994/116-layout-designs-act-1994.md#DLM341487) the words “the Public Trust Office” and substitute the words “Public Trust”.
+<a id="DLM1999868"></a>
 
-<a id="DLM124576"></a>
+#### Securities Act 1978 (1978 No 103)
 
-###### [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) (1908 No 105)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)*.
 
-Omit from sections [3](../1908/105-life-insurance-act-1908.md#DLM169574), [3A](../1908/105-life-insurance-act-1908.md#DLM169587), [4](../1908/105-life-insurance-act-1908.md#DLM169594), [4A](../1908/105-life-insurance-act-1908.md#DLM169597), [6](../1908/105-life-insurance-act-1908.md#DLM169704), [6A](../1908/105-life-insurance-act-1908.md#DLM169707), [8](../1908/105-life-insurance-act-1908.md#DLM169713), [8A](../1908/105-life-insurance-act-1908.md#DLM169716), [11](../1908/105-life-insurance-act-1908.md#DLM169728), [12](../1908/105-life-insurance-act-1908.md#DLM169733), [13A](../1908/105-life-insurance-act-1908.md#DLM169739), [30B](../1908/105-life-insurance-act-1908.md#DLM170003), [40K](../1908/105-life-insurance-act-1908.md#DLM170065), [69](../1908/105-life-insurance-act-1908.md#DLM170372), [70](../1908/105-life-insurance-act-1908.md#DLM170376), [72](../1908/105-life-insurance-act-1908.md#DLM170381), and [73](../1908/105-life-insurance-act-1908.md#DLM170383) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+<a id="DLM1999871"></a>
 
-Omit from the headings to sections [8A](../1908/105-life-insurance-act-1908.md#DLM169716), [13A](../1908/105-life-insurance-act-1908.md#DLM169739), [40K](../1908/105-life-insurance-act-1908.md#DLM170065), [69](../1908/105-life-insurance-act-1908.md#DLM170372), and [70](../1908/105-life-insurance-act-1908.md#DLM170376) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
+#### Securities Amendment Act 1988 (1988 No 234)
 
-Omit from sections [6A(1)](../1908/105-life-insurance-act-1908.md#DLM169707) and [(2)](../1908/105-life-insurance-act-1908.md#DLM169707) and [70](../1908/105-life-insurance-act-1908.md#DLM170376) the word “he” wherever it occurs and substitute the word “it”.
+*Amendment(s) incorporated in the Act(s)*.
 
-Repeal section [7](../1908/105-life-insurance-act-1908.md#DLM169711) and substitute:
+<a id="DLM1999873"></a>
 
-> #### 7 Value of approved securities
->
-> Public Trust (as constituted under the Public Trust Act 2001) is the sole judge of the value of approved securities for the purposes of this Act, and its decision is final and conclusive.
+#### Stamp and Cheque Duties Act 1971 (1971 No 51)
 
-Omit from sections [11(2)](../1908/105-life-insurance-act-1908.md#DLM169728) and [12(2)](../1908/105-life-insurance-act-1908.md#DLM169733) the words “his” and “he” and substitute, respectively, the words “its” and “it”.
+*Amendment(s) incorporated in the [Act(s)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728)*.
 
-Omit from section [13A](../1908/105-life-insurance-act-1908.md#DLM169739) the words “the Public Trustee's” wherever they occur and substitute the words “Public Trust's”.
+<a id="DLM1999874"></a>
 
-Repeal section [71](../1908/105-life-insurance-act-1908.md#DLM170379) and substitute:
+#### State Sector Act 1988 (1988 No 20)
 
-> #### 71 Trustee may apply money of minors, etc, for their maintenance, etc
->
-> Public Trust (whether acting under section 69(1) or by special appointment), or any other trustee of money payable under a policy to or for the benefit of a minor or other person incapable of exercising his or her rights, unless directed otherwise by the appointing instrument, may apply all or part of the corpus or the interest of the money, in such mode as Public Trust or the trustee in their discretion think fit, for the maintenance, education, protection, or advancement in life of any minor or of any other person on whose behalf Public Trust or the trustee holds the money.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)*.
 
-<a id="DLM124579"></a>
+<a id="DLM1999875"></a>
 
-###### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
-<details><summary>Amendment history</summary>
+*Amendment(s) incorporated in the [Act(s)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897)*.
 
-- The item relating to the Local Government Act 1974 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+<a id="DLM1999878"></a>
 
-</details>
+#### Trustee Act 1956 (1956 No 61)
 
-<a id="DLM124581"></a>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)*.
 
-###### [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) (1989 No 68)
+<a id="DLM1999879"></a>
 
-Repeal section [86A(8)(a)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170922) and substitute:
+#### Trustee Companies Management Act 1975 (1975 No 25)
 
-> - (a) Public Trust:.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)*.
 
-<a id="DLM124582"></a>
+<a id="DLM1999880"></a>
 
-###### [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) (1935 No 34)
+#### Unit Trusts Act 1960 (1960 No 99)
 
-Omit from section [6(1)](../1935/34-native-housing-act-1935.md#DLM219064) the words “the Public Trustee” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)*.
 
-<a id="DLM124583"></a>
+<a id="DLM1999883"></a>
 
-###### [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) (1953 No 95)
+#### Wills Amendment Act 1969 (1969 No 40)
 
-Omit from section [12DA(3)](../1953/95-maori-trustee-act-1953.md#DLM282086) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-<a id="DLM124584"></a>
-
-###### [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) (1969 No 41)
-
-Omit from section [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) the words “the Public Trustee or” and substitute the words “Public Trust or the”.
-
-Omit from section [12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-Repeal section [12(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
-
-Insert in section [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), after the words “section 66 of the Public Trust Office Act 1957” the words “or Part 9A of the Protection of Personal and Property Rights Act 1988”.
-
-<a id="DLM124585"></a>
-
-###### [Mutual Insurance Act 1955](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) (1955 No 23)
-
-Omit from sections [4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
-
-Omit from section [15(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) the word “him” and substitute the word “it”.
-
-<a id="DLM124586"></a>
-
-###### [Niue Act 1966](../1966/38-niue-act-1966.md#DLM374780) (1966 No 38)
-
-Omit from section [680(3)](../1966/38-niue-act-1966.md#DLM377680) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-<a id="DLM124587"></a>
-
-###### [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) (1957 No 88)
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- An item relating to the Oaths and Declarations Act 1957 was repealed, as from 19 December 2002, by section [4(3)](../2002/71-oaths-and-declarations-amendment-act-2002.md#DLM169214) Oaths and Declarations Amendment Act 2002 (2002 No 71).
-
-</details>
-
-<a id="DLM124589"></a>
-
-###### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
-
-Repeal paragraph (g) of the definition of **official information** in section [2(1)](../1982/156-official-information-act-1982.md#DLM64790) and substitute:
-
-> - (g) does not include any information held by Public Trust or the Maori Trustee—
->   - (i) in their capacity as trustee within the meaning of the Trustee Act 1956; or
->   - (ii) in any other fiduciary capacity; and
-
-Repeal section [22(6)](../1982/156-official-information-act-1982.md#DLM65622) and substitute:
-
-> (6) Nothing in this section authorises or permits Public Trust or the Maori Trust Office to make available any information that is contained in a document to which subsection (1) relates but that relates to the making of decisions or recommendations by Public Trust or the Maori Trustee—
->
-> - (a) in their capacity as trustee within the meaning of the Trustee Act 1956; or
-> - (b) in any other fiduciary capacity.
-
-Repeal section [23(5)](../1982/156-official-information-act-1982.md#DLM65628) and substitute:
-
-> (5) Nothing in this section applies in respect of any decision or recommendation by Public Trust or the Maori Trustee—
->
-> - (a) in their capacity as trustee within the meaning of the Trustee Act 1956; or
-> - (b) in any other fiduciary capacity.
-
-Repeal section [24(5)](../1982/156-official-information-act-1982.md#DLM65637) and substitute:
-
-> (5) Nothing in this section gives any person the right to be given access to any personal information about the person that is held by Public Trust or the Maori Trustee—
->
-> - (a) in their capacity as trustee within the meaning of the Trustee Act 1956; or
-> - (b) in any other fiduciary capacity.
-
-Repeal section [52(2)(a)](../1982/156-official-information-act-1982.md#DLM65917) and substitute:
-
-> - (a) the affairs of any estate under administration by Public Trust or in the Maori Trust Office; or.
-
-Omit from Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) the item “Public Trust Office Investment Board” and substitute the item “Public Trust”.
-
-<a id="DLM124590"></a>
-
-###### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- The item relating to the Ombudsmen Act 1975 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM124592"></a>
-
-###### [Pacific Islands Polynesian Education Foundation Act 1972](../1972/138-pacific-islands-polynesian-education-foundation-act-1972.md#DLM409224) (1972 No 138)
-
-Omit from section [17(3)](../1972/138-pacific-islands-polynesian-education-foundation-act-1972.md#DLM409265) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
-
-Omit from section [17(3)](../1972/138-pacific-islands-polynesian-education-foundation-act-1972.md#DLM409265) the word “him” and substitute the word “it”.
-
-<a id="DLM124593"></a>
-
-###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
-
-Omit from section [88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-Omit from section [88(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) the words “Section 66 of the Public Trust Office Act 1957” and substitute the words “Part 9A of the Protection of Personal and Property Rights Act 1988”.
-
-<a id="DLM124594"></a>
-
-###### [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (1988 No 4)
-
-Repeal the definition of **Court** in section [2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533) and substitute:
-
-> **Court**,—
->
-> - (a) for the purposes of Part 9A has the meaning given to it by section 108A:
-> - (b) for any other purpose of this Act, means a Family Court.
-
-Omit from the definition of **trustee corporation** in section [2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533), and also from sections [37](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127030), [39](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127034), [40](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127037), [46](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127049), and [91](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127549) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
-
-Omit from the headings to sections [39](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127034), [46](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127049), and [91](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127549) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
-
-Omit from section [39](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127034) the words “the Public Trustee's” and substitute the words “Public Trust's”.
-
-Omit from the heading to section [40](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127037) the words “**Public Trust Office Act 1957**” and substitute the words “**Public Trust Act 2001**”.
-
-Omit from section [40(1)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127037) the words “Public Trust Office Act 1957”, and substitute the words “Public Trust Act 2001”.
-
-Omit from section [40(1)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127037) the words “the Public Trust Office” and substitute the words “Public Trust”.
-
-Omit from section [40(2)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127037) all the words after the words “payable in respect of that property” and substitute the words “remuneration and amounts in accordance with Public Trust's scale of charges”.
-
-Repeal section [51](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127056).
-
-Omit from section [59(5)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127075) the words “section 39 of the Public Trust Office Act 1957 or affect any charge created by subsection (3) of that section” and substitute the words “section 56 of the Public Trust Act 2001 or affect any charge created by subsection (4) of that section”.
-
-Insert at the end of Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), after section [108](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127572):
-
-> ## Part 9A Payment of money or damages
->
-> #### 108A Interpretation
->
-> In this Part,—
->
-> **court** means,—
->
-> - (a) where a claim of a specified person could be the subject of proceedings in New Zealand, a court in which proceedings could be taken to enforce the claim; or
-> - (b) where the claim could not be the subject of proceedings in New Zealand, a court in which proceedings could be taken to enforce a similar claim in New Zealand
->
-> **specified person** means a person who is incapable of managing his or her own affairs.
->
-> #### 108B Approval of court required to settle claims of specified persons—
->
-> (1) This section applies where money or damages are claimed by or on behalf of a specified person, whether alone or in conjunction with another person.
->
-> (2) If the claim is not the subject of proceedings before a court, an agreement for the comprise or settlement of the claim entered into by the specified person, or on his or her behalf by a person who, in the opinion of a court, is a fit and proper person to do so, is binding on the specified person if the agreement, or a release of the claim, is in writing and is approved by the court under section 108C.
->
-> (3) If the claim has not been compromised or settled in accordance with subsection (2), and has become the subject of proceedings before a court, a settlement, compromise, or payment, or acceptance of money paid into court, whenever entered into or made, is valid so far as it relates to the specified person's claim only with the approval of the court under section 108C.
->
-> 1957 No 36 s 66(1)
->
-> #### 108C Applications for approval of court
->
-> (1) An application for the approval of a court under this section may be made by or on behalf of a specified person, or by any other party to the agreement or proceedings.
->
-> (2) On an application for its approval under this section, the court, in its discretion, may—
->
-> - (a) refuse the application; or
-> - (b) grant its approval unconditionally; or
-> - (c) grant its approval subject to any conditions and directions that it thinks fit, including conditions and directions as to—
->   - (i) the terms of the agreement, compromise, or settlement; or
->   - (ii) the amount, payment, security, application, or protection of the money paid, or to be paid; or
->   - (iii) any other relevant matter.
->
-> 1957 No 36 s 66(2), (3)
->
-> #### 108D Money or damages may be held upon trust—
->
-> (1) Without limiting section 108C, this section applies where the court directs that all or part of any money or damages awarded to a specified person, or of money to which the person is entitled under an agreement, compromise, or settlement approved under section 108C, must be held on trust for the person under this section by a trustee corporation or any other person
->
-> (2) The amount must be invested and held by the trustee upon trust—
->
-> - (a) to make payments to any person out of the income and capital of the amount as directed by the court; and
-> - (b) to apply the income and capital of the amount, or so much of the income and capital as the trustee from time to time thinks fit, for or towards the maintenance or education (including past maintenance or education) or the advancement or benefit of the specified person
->
-> (3) The specified person has no power, either alone or in conjunction with any other person or persons, to terminate the trusts upon which the amount is held or to modify or extinguish those trusts.
->
-> (4) The interest of the specified person in the income and capital of the amount must not, while it remains in the hands of the trustee, be alienated or pass by bankruptcy, or be liable to be seized, sold, attached, or taken in execution by process of law.
->
-> (5) This section applies subject to—
->
-> - (a) any direction of the court that an immediate payment be made from the money or damages; and
-> - (b) any other direction or condition given or imposed by the court.
->
-> 1957 No 36 s 66(4)
->
-> #### 108E Money or damages held by manager
->
-> (1) Without limiting section 108C(2), where there is a manager of the estate of the specified person under this Act, the court may direct that all or part of any money or damages awarded to that person, or of any money to which the person is entitled under an agreement, compromise, or settlement approved under section 108C, must be held by the manager as if it were part of the specified person's estate.
->
-> (2) A manager who holds money or damages under a direction given under subsection (1) does so with and subject to the powers and discretion conferred upon a manager by this Act.
->
-> 1957 No 36 s 66(5)
->
-> #### 108F Termination of trust
->
-> (1) Where a specified person attains the capacity to manage his or her own affairs while any amount is held on trust for his or her benefit under section 108D, the balance of that amount and of the income from that amount remaining in the hands of the trustee must be paid to the specified person.
->
-> (2) At any time before the payment is made, the court may order that the whole or any part of the amount must continue to be held on trust under section 108D.
->
-> (3) Where the trustee has made an application or received notice that an application has been made to the court for an order that the amount must continue to be held on trust, the trustee must not make any payment under this section until the application has been disposed of.
->
-> 1957 No 36 s 66(6).
->
-> #### 108G Part does not affect Deaths by Accidents Compensation Act 1952
->
-> Nothing in this Part limits or affects the Deaths by Accidents Compensation Act 1952.
->
-> 1957 No 36 s 66(9).
-
-Omit from Schedule 2 the words “the Public Trustee” (or “PUBLIC TRUSTEE”) wherever they occur and substitute the words “Public Trust”.
-
-Omit from Schedule 2 the words “section 39 of the Public Trust Office Act 1957” and substitute the words “section 56 of the Public Trust Act 2001”.
-
-<a id="DLM124909"></a>
-
-###### [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (1952 No 51)
-
-Omit from section [75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) the words “Public Trustee” and substitute the words “Public Trust”.
-
-Omit from section [75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) the words “Part V of the Public Trust Office Act 1957” and substitute “Part 7 of the Public Trust Act 2001”.
-
-Omit from section [75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-Omit from section [75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) the word “him” and substitute the word “it”.
-
-Omit from section [87(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
-
-Omit from section [87(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) the word “his” wherever it occurs and substitute the word “its”.
-
-Omit from section [87(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) and [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) the words “the Public Trustee's” and substitute the words “Public Trust's”.
-
-Omit from section [87(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) the words “him” and “he” wherever they occur and substitute in each case the word “it”.
-
-<a id="DLM124910"></a>
-
-###### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
-
-Omit from the definition of **department** in section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) the words “or the Public Trust Office,”.
-
-Insert in Schedules [4](../1989/44-public-finance-act-1989.md#DLM163544), [5](../1989/44-public-finance-act-1989.md#DLM163652), [6](../1989/44-public-finance-act-1989.md#DLM163731), and [7](../1989/44-public-finance-act-1989.md#DLM163806), in its appropriate alphabetical order, the item “Public Trust.”
-
-<a id="DLM124911"></a>
-
-###### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
-
-Omit from sections [17(6)](../1981/35-public-works-act-1981.md#DLM45778), [18(8)](../1981/35-public-works-act-1981.md#DLM45783), [81](../1981/35-public-works-act-1981.md#DLM46922), [96(a)](../1981/35-public-works-act-1981.md#DLM46945), [(b)](../1981/35-public-works-act-1981.md#DLM46945), and [(d)](../1981/35-public-works-act-1981.md#DLM46945), [97(1)(c)](../1981/35-public-works-act-1981.md#DLM46950) and [(d)](../1981/35-public-works-act-1981.md#DLM46950), and [98](../1981/35-public-works-act-1981.md#DLM46953) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
-
-Omit from the headings to sections [81](../1981/35-public-works-act-1981.md#DLM46922) and [98](../1981/35-public-works-act-1981.md#DLM46953) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
-
-Omit from sections [81(1)](../1981/35-public-works-act-1981.md#DLM46922) and [(3)](../1981/35-public-works-act-1981.md#DLM46922), and [96(d)](../1981/35-public-works-act-1981.md#DLM46945) the words “he” and “him” wherever they occur and substitute in each case the word “it”.
-
-Omit from sections [81(5)](../1981/35-public-works-act-1981.md#DLM46922), [95(2)](../1981/35-public-works-act-1981.md#DLM46943), [96(a)](../1981/35-public-works-act-1981.md#DLM46945) and [(b)](../1981/35-public-works-act-1981.md#DLM46945), and [97(1)(c)](../1981/35-public-works-act-1981.md#DLM46950) and [(d)](../1981/35-public-works-act-1981.md#DLM46950), the words “into the Public Trust Office” and substitute the words “to Public Trust”.
-
-Omit from the heading to section [96](../1981/35-public-works-act-1981.md#DLM46945) the words “**into Public Trust Office**” and substitute the words “**to Public Trust**”.
-
-Omit from section [98](../1981/35-public-works-act-1981.md#DLM46953) the words “in the Public Trust Office” and substitute the words “with Public Trust”.
-
-Omit from section [98](../1981/35-public-works-act-1981.md#DLM46953) the words “the Common Fund of that office” and substitute the words “its common fund”.
-
-<a id="DLM124912"></a>
-
-###### Rating Powers Act 1988 (1988 No 97)
-
-Omit from section 145 the words “into the Public Trust Office” where they appear after paragraph (g) and substitute the words “to Public Trust”.
-
-Omit from section 145 the words “the Public Trustee” and substitute the words “Public Trust”.
-
-<a id="DLM124913"></a>
-
-###### [Reserves and Other Lands Disposal Act 1940](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228823) (1940 No 13)
-
-Omit from section [16(1)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), [(2)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), [(3)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), [(3A)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), [(3B)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), [(4)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), and [(5)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
-
-Omit from section [16(1)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), [(2)(e)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), and [(5)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846) the words “him” and substitute the word “it”.
-
-Omit from section [16(2)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846) the word “his” and substitute the words “its”.
-
-Omit from section [16(2)(a)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), [(b)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), [(e)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846), and [(f)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846) the word “he” and substitute the word “it”.
-
-Omit from section [16(4)](../1940/13-reserves-and-other-lands-disposal-act-1940.md#DLM228846) the words “the Public Trust Office” and substitute the words “Public Trust”.
-
-<a id="DLM124914"></a>
-
-###### [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771) (1908 No 165)
-
-Omit from section [113A(3)](../1908/165-river-boards-act-1908.md#DLM173908) the words “the Public Trust Office” and substitute the words “Public Trust”.
-
-<a id="DLM124915"></a>
-
-###### [Seamen's Union Funds Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md) (1971 No 71)
-
-Omit from the definition of **Manager** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md), and also from sections [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md), [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md), and [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md), the words “the Public Trustee” (or “The Public Trustee”) and substitute the words “Public Trust”.
-
-Repeal section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md) and substitute:
-
-> #### 4 Vesting of assets
->
-> (1) All assets of the Union are vested in Public Trust, and must be held by it upon trust to manage and administer the assets until they are vested in a new union under section 7.
->
-> (2) A certificate of Public Trust to the effect that an asset described in the certificate has vested in Public Trust under subsection (1) must be accepted by all courts, registrars, and other persons as sufficient evidence that the asset has vested in Public Trust.
->
-> (3) The registrar or other person responsible for keeping a register of instruments of title must register Public Trust as proprietor of an asset on production of—
->
-> - (a) a certificate under subsection (2) that relates to the asset; and
-> - (b) an application by Public Trust for registration as proprietor of the asset in place of the proprietor named in the instrument of title to the asset.
-
-Repeal section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md) and substitute:
-
-> (2) The remuneration of Public Trust as Manager of the Union must—
->
-> - (a) subject to the approval of the Minister, be determined in accordance with Public Trust's scale of charges; and
-> - (b) be paid out of the assets of the Union to the credit of Public Trust.
-
-Repeal section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md) and substitute:
-
-> (3) Where Public Trust has not been registered as the proprietor of an asset of the Union, a certificate of Public Trust to the effect that the asset is vested in Public Trust under section 4(1) must be accepted by all courts, registrars, and other persons as sufficient evidence that subsection (2) applies to the asset.
-
-<a id="DLM124917"></a>
-
-###### Secondhand Dealers Act 1963 (1963 No 10)
-
-Omit from section 11(1)(d) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
-
-<a id="DLM124918"></a>
-
-###### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
-
-Repeal the definition of **Government department** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and substitute:
-
-> **Government department** includes—
->
-> - (a) the Maori Trustee; and
-> - (b) Public Trust, but in relation only to money constituted in the common fund of Public Trust that is entitled to the protection against deficiency afforded by section 52 of the Public Trust Act 2001.
-
-Omit from the definition of **trustee corporation** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-<a id="DLM124921"></a>
-
-###### [Securities Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
-
-Omit from the definition of **trustee corporation** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-<a id="DLM124922"></a>
-
-###### [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728) (1971 No 51)
-
-Omit from section [80(1)(a)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400688) the words “The Public Trustee” and substitute the words “Public Trust”.
-
-<a id="DLM124923"></a>
-
-###### [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (1988 No 20)
-
-Omit from Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) the item “Public Trust Office”.
-
-<a id="DLM124924"></a>
-
-###### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
-
-Repeal paragraph (a) of the definition of **State Loan Department** in section [4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) and substitute:
-
-> - (a) Public Trust:.
-
-Omit from the definitions of **administration** and **administrator** in section [99(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291210) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-Repeal section [222(1)(e)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292101) and substitute:
-
-> - (e) Public Trust:.
-
-Repeal section [224(h)(i)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292104) and substitute:
-
-> - (i) where 1 of the responsible trustees is the Maori Trustee, by or under regulations made under the Maori Trustee Act 1953; or
-> - (ia) where 1 of the responsible trustees is Public Trust, in accordance with Public Trust's scale of charges; or.
-
-Repeal section [225(k)(i)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292106) and substitute:
-
-> - (i) where the custodian trustee is the Maori Trustee, by or under regulations made under the Maori Trustee Act 1953; or
-> - (ia) where the custodian trustee is Public Trust, in accordance with Public Trust's scale of charges; or.
-
-<a id="DLM124925"></a>
-
-###### [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) (1956 No 61)
-
-Omit from the definition of **trustee corporation** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), and also from sections [46(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), [83B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), (3), and (10) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
-
-Repeal section [49(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and substitute:
-
-> - (a) where the responsible trustee is the Maori Trustee, by or under regulations made under the Maori Trustee Act 1953:
-> - (aa) where the responsible trustee is Public Trust, in accordance with Public Trust's scale of charges:.
-
-Repeal section [50(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and substitute:
-
-> - (a) as regards the custodian trustee in any case where the custodian trustee is the Maori Trustee, by or under regulations made under the Maori Trustee Act 1953:
-> - (aa) as regards the custodian trustee in any case where the custodian trustee is Public Trust, in accordance with Public Trust's scale of charges:.
-
-Omit from section [83B(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) the words “the Public Trustee's” and substitute the words “Public Trust's”.
-
-Omit from section [83B(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) the second sentence of that provision.
-
-<a id="DLM124926"></a>
-
-###### [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) (1975 No 25)
-
-Repeal section [5(3)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md).
-
-<a id="DLM124927"></a>
-
-###### [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) (1960 No 99)
-
-Omit from paragraph (b) of the definition of **unit trust** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) the words “the Public Trustee” and substitute the words “Public Trust”.
-
-Insert in the definition of **unit trust** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md), after paragraph (d):
-
-> - (da) any group investment fund established under the Public Trust Office Act 1957 or the Public Trust Act 2001; or.
-
-<a id="DLM124928"></a>
-
-###### [Wills Amendment Act 1969](../1969/40-wills-amendment-act-1969.md#DLM392336) (1969 No 40)
-
-Omit from section [2(2)](../1969/40-wills-amendment-act-1969.md#DLM392342) and [(3)](../1969/40-wills-amendment-act-1969.md#DLM392342) the words “the Public Trustee” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../1969/40-wills-amendment-act-1969.md#DLM392336)*.
 
 <a id="DLM124929"></a>
 
 ## Schedule 3 Local Acts amended
 
-s [170(2)](#DLM124529)
+[s 170(2)](#DLM124529)
 
-<a id="DLM124930"></a>
+<a id="DLM1999884"></a>
 
-###### [Auckland Education Reserves Act 1912](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM37696) (1912 no 5(L))
+#### Auckland Education Reserves Act 1912 (1912 No 5 (L))
 
-Omit from the headings to sections [2](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38302), [4](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38309), and [5](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38315) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
+*Amendment(s) incorporated in the [Act(s)](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM37696)*.
 
-Omit from sections [2](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38302), [3(3)](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38307), [4](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38309), and [5](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38315) the words “Public Trustee” wherever they occur and substitute the words “Public Trust”.
+<a id="DLM1999885"></a>
 
-Omit from sections [2(4)](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38302) and [5(1)](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38315) the word “him” wherever it occurs and substitute the word “it”.
+#### Auckland Metropolitan Drainage Act 1960 (1960 No 15 (L))
 
-Omit from the heading to section [4](../../local/1912/5-auckland-education-reserves-act-1912.md#DLM38309) the word “**him**” and substitute the word “**it**”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md)*.
 
-<a id="DLM124931"></a>
+<a id="DLM1999886"></a>
 
-###### [Auckland Metropolitan Drainage Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) (1960 no 15(L))
+#### Christchurch District Drainage Act 1951 (1951 No 21 (L))
 
-Omit from section [94(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md) the words “the Public Trust Office” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../../local/1951/21-christchurch-district-drainage-act-1951.md#DLM54088)*.
 
-<a id="DLM124932"></a>
+<a id="DLM1999887"></a>
 
-###### [Christchurch District Drainage Act 1951](../../local/1951/21-christchurch-district-drainage-act-1951.md#DLM54088) (1951 no 21(L))
+#### Hutt Valley Drainage Act 1967 (1967 No 3 (L))
 
-Omit from the definition of **owner** in section [2](../../local/1951/21-christchurch-district-drainage-act-1951.md#DLM54094) the words “the Public Trustee” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM64669)*.
 
-<a id="DLM124933"></a>
+<a id="DLM1999888"></a>
 
-###### [Hutt Valley Drainage Act 1967](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM64669) (1967 no 3(L))
+#### Masterton Borough Council Staff Retiring Fund Act 1962 (1962 No 9 (L))
 
-Omit from section [67(2)(c)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65247) the words “the Public Trust Office” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../../local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md#DLM59474)*.
 
-<a id="DLM124934"></a>
+<a id="DLM1999889"></a>
 
-###### [Masterton Borough Council Staff Retiring Fund Act 1962](../../local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md#DLM59474) (1962 no 9(L))
+#### North Shore Drainage Act 1963 (1963 No 15 (L))
 
-Omit from section [6(d)](../../local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md#DLM59492) the words “the Public Trust Office” and substitute the words “Public Trust”.
-
-<a id="DLM124935"></a>
-
-###### [North Shore Drainage Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/15-north-shore-drainage-act-1963.md) (1963 no 15(L))
-
-Omit from section [55A(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/15-north-shore-drainage-act-1963.md) the words “the Public Trust Office” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/15-north-shore-drainage-act-1963.md)*.
 
 <a id="DLM124936"></a>
 
 ## Schedule 4 Private Acts amended
 
-s [170(3)](#DLM124529)
+[s 170(3)](#DLM124529)
 
-<a id="DLM124937"></a>
+<a id="DLM1999890"></a>
 
-###### [Carter Trust Act 1961](../../private/1961/4-carter-trust-act-1961.md#DLM103568) (1961 no 4(P))
+#### Carter Trust Act 1961 (1961 No 4 (P))
 
-Omit from the definition of **trust lands** in section [2](../../private/1961/4-carter-trust-act-1961.md#DLM103576), and also from sections [3 to 11](../../private/1961/4-carter-trust-act-1961.md#DLM103590) and section [15](../../private/1961/4-carter-trust-act-1961.md#DLM103820), the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../../private/1961/4-carter-trust-act-1961.md#DLM103568)*.
 
-Omit from sections [3(2)](../../private/1961/4-carter-trust-act-1961.md#DLM103590), [5(1)(a)](../../private/1961/4-carter-trust-act-1961.md#DLM103596), [7(b)](../../private/1961/4-carter-trust-act-1961.md#DLM103802) and [(c)](../../private/1961/4-carter-trust-act-1961.md#DLM103802), [8(1)](../../private/1961/4-carter-trust-act-1961.md#DLM103806), [9(3)](../../private/1961/4-carter-trust-act-1961.md#DLM103809), [10](../../private/1961/4-carter-trust-act-1961.md#DLM103812), and [15(1)](../../private/1961/4-carter-trust-act-1961.md#DLM103820) the word “he” and the word “him” wherever they occur and substitute in each case the word “it”.
+<a id="DLM1999891"></a>
 
-Omit from sections [6(1)](../../private/1961/4-carter-trust-act-1961.md#DLM103599) and [7(b)](../../private/1961/4-carter-trust-act-1961.md#DLM103802) the word “his” and substitute the word “its”.
+#### John Fuller Trust Act 1951 (1951 No 6 (P))
 
-Omit from section [8(1)](../../private/1961/4-carter-trust-act-1961.md#DLM103806) the words “section 39 of the Public Trust Office Act 1957” and substitute the words “section 56 of the Public Trust Act 2001”.
+*Amendment(s) incorporated in the [Act(s)](../../private/1951/6-john-fuller-trust-act-1951.md#DLM100861)*.
 
-<a id="DLM124938"></a>
+<a id="DLM1999892"></a>
 
-###### [John Fuller Trust Act 1951](../../private/1951/6-john-fuller-trust-act-1951.md#DLM100861) (1951 no 6(P))
+#### Kirkpatrick Masonic Trust Empowering Act 1998 (1998 No 1 (P))
 
-Omit from sections [4](../../private/1951/6-john-fuller-trust-act-1951.md#DLM100875), [5](../../private/1951/6-john-fuller-trust-act-1951.md#DLM100877), and [6](../../private/1951/6-john-fuller-trust-act-1951.md#DLM100880) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118547)*.
 
-Omit from the heading to section [5](../../private/1951/6-john-fuller-trust-act-1951.md#DLM100877) the words “**the Public Trustee**” and substitute the words “**Public Trust**”.
+<a id="DLM1999894"></a>
 
-Omit from the heading to section [6](../../private/1951/6-john-fuller-trust-act-1951.md#DLM100880) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
+#### Thomas George Macarthy Trust Act 1936 (1936 No 4 (P))
 
-Omit from section [6](#DLM123459) the words “his absolute discretion” and substitute the words “its absolute discretion”.
-
-<a id="DLM124939"></a>
-
-###### [Kirkpatrick Masonic Trust Empowering Act 1998](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118547) (1998 no 1(P))
-
-Omit the definition of **Public Trustee** in section [2](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118557) and substitute:
-
-> **Public Trust** means Public Trust constituted under the Public Trust Act 2001.
-
-Omit from the definition of **residuary estate** in section [2](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118557), and also from sections [4](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118577), [7](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118581), [8](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118583), [9](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118585), and [14](../../private/1998/1-kirkpatrick-masonic-trust-empowering-act-1998.md#DLM118591) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
-
-<a id="DLM124942"></a>
-
-###### [Thomas George Macarthy Trust Act 1936](../../private/1936/4-thomas-george-macarthy-trust-act-1936.md#DLM96659) (1936 no 4(P))
-
-Omit from sections [2](../../private/1936/4-thomas-george-macarthy-trust-act-1936.md#DLM96670), [3](../../private/1936/4-thomas-george-macarthy-trust-act-1936.md#DLM96672), and [4](../../private/1936/4-thomas-george-macarthy-trust-act-1936.md#DLM96675) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [Act(s)](../../private/1936/4-thomas-george-macarthy-trust-act-1936.md#DLM96659)*.
 
 <a id="DLM124943"></a>
 
 ## Schedule 5 Regulations amended
 
-s [170(4)](#DLM124529)
+[s 170(4)](#DLM124529)
 
-<a id="DLM124944"></a>
+<a id="DLM1999895"></a>
 
-###### Accident Rehabilitation and Compensation Insurance (Experience Rating) Regulations 1993 (SR 1993/310)
+#### Accident Rehabilitation and Compensation Insurance (Experience Rating) Regulations 1993 (SR 1993/310)
 
-Omit from the definition of **public authority** in regulation 2(1) the words “the Public Trustee” and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the regulations*.
 
-<a id="DLM124945"></a>
+<a id="DLM1999897"></a>
 
-###### [Mutual Insurance Regulations 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/69-mutual-insurance-regulations-1956.md) (SR 1956/69)
+#### Mutual Insurance Regulations 1956 (SR 1956/69)
 
-Omit from regulations [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/69-mutual-insurance-regulations-1956.md) and [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/69-mutual-insurance-regulations-1956.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/69-mutual-insurance-regulations-1956.md) the words “the Public Trustee” (or “The Public Trustee”) wherever they occur and substitute the words “Public Trust”.
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/69-mutual-insurance-regulations-1956.md)*.
 
-<a id="DLM124946"></a>
+<a id="DLM1999898"></a>
 
-###### [Protection of Personal and Property Rights Regulations 1988](../../../secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md#DLM126901) (SR 1988/229)
+#### Protection of Personal and Property Rights Regulations 1988 (SR 1988/229)
 
-Omit from the heading to regulation [6](../../../secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md#DLM126911) the words “**Public Trustee**” and substitute the words “**Public Trust**”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md#DLM126901)*.
 
-Omit from regulation [6(1)](../../../secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md#DLM126911) the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
+<a id="DLM1999899"></a>
 
-<a id="DLM124947"></a>
+#### Trust Estates Audit Regulations 1958 (SR 1958/71)
 
-###### [Trust Estates Audit Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) (SR 1958/71)
-
-Omit from regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) and from form [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) in the Schedule the words “the Public Trustee” wherever they occur and substitute the words “Public Trust”.
-
-Omit from form [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) in the Schedule the words “the Public Trustee's” and substitute the words “Public Trust's”.
-
-Omit from form [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) in the Schedule the words “I hereby appoint you” and substitute the words “you are appointed”.
-
-Omit from the attestation part of forms [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) in the Schedule the words “Public Trustee” and substitute the words “for Public Trust”.
-
-Omit from form [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) in the Schedule the words “by me” and substitute the words “by Public Trust”.
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md)*.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Public Trust Act 2001. It incorporates all the amendments to the Public Trust Act 2001 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Public Trust Act 2001. The reprint incorporates all the amendments to the Act as at 10 September 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 14](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404054)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [231](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401683)
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677), [230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
+
+[Public Trust Commencement Order (No 2) 2002](../../../secondary-legislation/pco-drafted/2002/197-public-trust-commencement-order-no-2-2002.md#DLM135705) (SR 2002/197)
+
+[Public Trust Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
