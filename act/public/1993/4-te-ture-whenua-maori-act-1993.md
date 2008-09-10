@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993/Maori Land Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 21 March 1993
 
@@ -5179,17 +5179,18 @@ In this Part of this Act, unless the context otherwise requires,—
 **Person under disability** means any person (not being a patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175))—
 
 - (a) Who is a minor; or
-- (b) Who is mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (b) *\[Repealed\]*
 - (c) Who is detained in a prison; or
 - (d) Who by reason of age or of physical or mental disablement, lacks, wholly or partly, in the opinion of the Court, the competence to manage his or her own affairs in relation to his or her property:
 
+**Responsible trustee**, in relation to any trust constituted under this Part of this Act, means a trustee who is responsible for the administration of the trust, whether or not the trust property is vested in that trustee.
+
 <details><summary>Amendment history</summary>
 
+- Section 210 **person under disability** paragraph (b): repealed, on 10 September 2008, by [section 21(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Person under disability: paragraph (c) of this definition was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
-
-**Responsible trustee**, in relation to any trust constituted under this Part of this Act, means a trustee who is responsible for the administration of the trust, whether or not the trust property is vested in that trustee.
 
 ### Constitution of trusts
 
@@ -6393,15 +6394,28 @@ and the Court, on being satisfied that sufficient cause has been shown, may remo
 
 (2) Without limiting the powers of the Court under section [269(4)](#DLM292500) of this Act, no person shall be appointed or elected or shall continue to hold office as a member of a committee of management who is or becomes—
 
-- (a) A person who is, or is deemed to be, subject to a compulsory treatment order made under Part [2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (a) a person who is subject to a personal order or a property order made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) or for whom a trustee corporation is acting as manager under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act; or
 - (b) A bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired or is subject to conditions not yet fulfilled; or
 - (c) A person convicted of any offence punishable by imprisonment for a term of 6 months or more, unless that person has served the sentence or otherwise suffered the penalty imposed upon that person.
+
+(3) However, if a property order is made in respect of a member of a committee of management under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988,—
+
+- (a) the member does not cease to hold office as a member of the committee by virtue only of the making of that order; but
+- (b) while that order remains in force, the member is suspended from office.
+
+(4) A member who is suspended from office under subsection (3)—
+
+- (a) is deemed to have been granted leave of absence; and
+- (b) is not capable of acting as a member of the committee during the period of suspension.
 
 1967 No 124 s 53(1)-(3)
 
 <details><summary>Amendment history</summary>
 
+- Section 272(2)(a): substituted, on 10 September 2008, by [section 21(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (2)(b) was amended, as from 1 July 2002, by section [37](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144321) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by substituting the word “fulfilled” for the word “fufilled”.
+- Section 272(3): added, on 10 September 2008, by [section 21(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 272(4): added, on 10 September 2008, by [section 21(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -8445,17 +8459,55 @@ Section [362(2)](#DLM293026)
 - 1991, No 71—The Legal Services Act 1991: So much of Schedule 2 as relates to the Maori Affairs Act 1953.
 - 1991, No 145—The [Ministry of Maori Development Act 1991](../1991/145-ministry-of-maori-development-act-1991.md#DLM257769): So much of the [Schedule](../1991/145-ministry-of-maori-development-act-1991.md#DLM257788) as relates to the Maori Affairs Act 1953.
 
+**Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008**
+
+2008-09-09
+
+see section 2
+
+<a id="DLM1605948"></a>
+
+#### 1 Title
+
+This Act is the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008.
+
+<a id="DLM1605949"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 1 Amendments to Statutes
+
+### Amendments to Te Ture Whenua Maori Act 1993
+
+<a id="DLM1605951"></a>
+
+#### 21 Amendments to Te Ture Whenua Maori Act 1993
+
+(1) This section amends Te Ture Whenua Maori Act 1993.
+
+(2) *Amendment incorporated in the principal Act.*
+
+(3) *Amendment incorporated in the principal Act.*
+
+(4) *Amendments incorporated in the principal Act.*
+
+(5) Subsection (2) of this section does not apply to a kai tiaki trust constituted under [Part 12](#DLM291869) of Te Ture Whenua Maori Act 1993 before the commencement of this section.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to Te Ture Whenua Maori Act 1993/Maori Land Act 1993 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to Te Ture Whenua Maori Act 1993/Maori Land Act 1993 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 21](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
