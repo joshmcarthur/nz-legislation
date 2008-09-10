@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 10 September 2008
 
 **Assent:** 10 August 1993
 
@@ -1135,12 +1135,33 @@ by reason of any of the prohibited grounds of discrimination.
 
 by reason of any of the prohibited grounds of discrimination.
 
-(3) Nothing in subsection [(1)](#DLM304606) or subsection [(2)](#DLM304606) of this section shall prevent the fixing of reasonable terms and conditions in relation to a partner or prospective partner who, by reason of disability or age,—
+(2A) It is unlawful for a firm, or for persons jointly promoting the formation of a firm, to fail to provide special services or facilities that could reasonably be provided by the firm, or those persons, in the circumstances and that, if provided, would enable a person with a disability—
 
-- (a) Has a restricted capacity to participate or to continue to participate in the partnership; or
-- (b) Requires special conditions if he or she is to participate or to continue to participate in the partnership.
+- (a) to be accepted as a partner and remain in partnership; or
+- (b) to be offered the same terms and conditions as a partner (including terms and conditions as to status in the firm or entitlements to shares in capital or profits) that are made available to other members or prospective members of the firm.
+
+(3) Nothing in this section prevents the fixing of reasonable terms and conditions in relation to a partner or prospective partner, who by reason of disability or age—
+
+- (a) has a restricted capacity to participate or continue to participate in the partnership, that cannot be restored to normal by the provision of any special services or facilities required to be provided under subsection (2A); or
+- (b) requires special conditions if he or she is to participate or continue to participate in the partnership, even if any special services or facilities required to be provided under subsection (2A) are provided.
+
+(4) Nothing in this section applies in respect of a person with a disability, if the disability of the person is such that—
+
+- (a) there would be a risk of harm to that person or others, including the risk of infecting others with an illness if that person were to accept or remain in partnership or be given the same terms and conditions as a partner (including terms and conditions as to status in the firm or entitlement to shares in capital or profits) that were made available to other members or prospective members of the firm; and
+- (b) it is not reasonable to take that risk.
+
+(5) Subsection (4) does not apply if the firm, or persons jointly promoting the formation of a firm, could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
 1977 No 49 s 19; 1992 No 16 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2A): inserted, on 10 September 2008, by [section 4(1)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 36(3): substituted, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 36(4): added, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 36(5): added, on 10 September 2008, by [section 4(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582305) of the Human Rights Amendment Act 2008  (2008 No 65).
+
+</details>
 
 ### Discrimination by industrial and professional associations, qualifying bodies, and vocational training bodies
 
@@ -1156,11 +1177,31 @@ by reason of any of the prohibited grounds of discrimination.
 
 by reason of any of the prohibited grounds of discrimination.
 
+(1A) It is unlawful for an organisation to which this section applies, or for any person acting or purporting to act on behalf of any such organisation, to fail to provide special services or facilities that could reasonably be provided by the organisation in the circumstances and that, if provided, would enable a person with a disability to—
+
+- (a) be accepted and remain in membership; or
+- (b) be given equal access to benefits, facilities, or services provided by the organisation (including the right to stand for election and hold office).
+
 (2) Nothing in this section shall prevent an organisation to which this section applies from charging different fees to persons in different age groups.
+
+(2A) Nothing in this section applies in respect of a person with a disability, if the disability of the person is such that—
+
+- (a) there would be a risk of harm to that person or others, including the risk of infecting others with an illness if that person were to accept or remain in membership or be given equal access to benefits, facilities, or services provided by the organisation (including the right to stand for election and hold office); and
+- (b) it is not reasonable to take that risk.
+
+(2B) Subsection (2A) does not apply if the organisation could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
 (3) This section applies to an organisation of employees, an organisation of employers, or any other organisation that exists for the purposes of members who carry on a particular profession, trade, or calling.
 
 1977 No 49 s 20; 1992 No 16 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1A): inserted, on 10 September 2008, by [section 5(1)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 37(2A): inserted, on 10 September 2008, by [section 5(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 37(2B): inserted, on 10 September 2008, by [section 5(2)](../2008/65-human-rights-amendment-act-2008.md#DLM1582306) of the Human Rights Amendment Act 2008  (2008 No 65).
+
+</details>
 
 <a id="DLM304609"></a>
 
@@ -1190,12 +1231,23 @@ by reason of any of the prohibited grounds of discrimination.
 - (b) The environment in which the duties required of a person who holds the approval, authorisation, or qualification are to be performed or the nature of those duties, or of some of them, are such that, if that approval, authorisation, or qualification were granted to or retained by the person with a disability, there would be a risk of harm to that person or others, including the risk of infecting others with an illness, and it is not reasonable to take that risk; or
 - (c) Conditions placed on the granting of the approval, authorisation, or qualification to any person or on the retention of the approval, authorisation, or qualification by any person are reasonably related to the disability of that person.
 
+(2A) For the purposes of applying subsection (2)(a) and (b), an authority or body referred to in [section 38](#DLM304609) must,—
+
+- (a) in the case of subsection (2)(a), take account of whether a disabled person could perform the required duties if he or she was provided with special services or facilities that could reasonably be provided by an employer or by any other relevant person:
+- (b) in the case of subsection (2)(b), take account of whether the risk of harm referred to in that paragraph could be reduced to a normal level, without unreasonable disruption to an employer or to any other relevant person.
+
 (3) Nothing in section [38](#DLM304609) of this Act shall apply where—
 
 - (a) The authority or body imposes a reasonable and appropriate minimum age under which the approval, authorisation, or qualification will not be conferred; or
 - (b) The authority or body imposes reasonable and appropriate terms and conditions on the grant or retention of the approval, authorisation, or qualification by reason of the age of the person seeking or holding it.
 
 1977 No 49 s 21(2), (2A); 1992 No 16 s 10(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2A): inserted, on 10 September 2008, by [section 6](../2008/65-human-rights-amendment-act-2008.md#DLM1582307) of the Human Rights Amendment Act 2008  (2008 No 65).
+
+</details>
 
 <a id="DLM304612"></a>
 
@@ -1227,7 +1279,22 @@ by reason of any of the prohibited grounds of discrimination.
 
 (6) Nothing in section [40](#DLM304612) of this Act shall prevent an organisation or association from charging different fees to persons in different age groups.
 
+(7) Nothing in [section 40](#DLM304612) makes it unlawful to fail to provide special services or facilities designed for a specified purpose if those special services or facilities cannot reasonably be provided in the circumstances.
+
+(8) In subsection (7), a **specified purpose** means 1 or more of the following purposes:
+
+- (a) to enable a person with a disability to undergo and remain in training; or
+- (b) to provide a person with a disability with facilities or opportunities for training; or
+- (c) to provide a person with a disability with facilities or opportunities for training on no less favourable terms and conditions than would otherwise be made available.
+
 1977 No 49 s 22(3), (4), (5), (6); 1992 No 16 s 11(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(7): added, on 10 September 2008, by [section 7](../2008/65-human-rights-amendment-act-2008.md#DLM1582308) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 41(8): added, on 10 September 2008, by [section 7](../2008/65-human-rights-amendment-act-2008.md#DLM1582308) of the Human Rights Amendment Act 2008  (2008 No 65).
+
+</details>
 
 ### Discrimination in access to places, vehicles, and facilities
 
@@ -1419,6 +1486,14 @@ Nothing in section [53](#DLM304632) of this Act shall apply to accommodation in 
 
 (2) Subsection [(1)](#DLM304635) of this section shall not apply if the person in charge of the accommodation could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
+(3) Nothing in [section 53](#DLM304632) makes it unlawful to fail to provide special services or facilities designed to make accommodation suitable for occupation by a person with a disability, if those special services or facilities cannot reasonably be provided in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(3): added, on 10 September 2008, by [section 8](../2008/65-human-rights-amendment-act-2008.md#DLM1582310) of the Human Rights Amendment Act 2008  (2008 No 65).
+
+</details>
+
 ### Discrimination in access to educational establishments
 
 <a id="DLM304637"></a>
@@ -1464,13 +1539,20 @@ Nothing in section [57](#DLM304637) of this Act shall prevent the holding or pro
 
 #### 60 Further exceptions in relation to disability
 
-(1) Nothing in section [57](#DLM304637) of this Act makes it unlawful to refuse admission to an educational establishment to a person whose disability is such that that person requires special services or facilities that in the circumstances cannot reasonably be made available (being services or facilities that are required to enable the person to participate in the educational programme of that establishment or to enable the person to derive substantial benefits from that programme).
+(1) Nothing in section [57](#DLM304637) applies to a person whose disability is such that that person requires special services or facilities that in the circumstances cannot reasonably be made available (being services or facilities that are required to enable the person to participate in the educational programme of an establishment referred to in that section or to enable the person to derive substantial benefits from that programme).
 
 (2) Subject to subsection [(3)](#DLM304641) of this section, nothing in section [57](#DLM304637) of this Act shall apply where the person's disability is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to be admitted to an educational establishment and it is not reasonable to take that risk.
 
 (3) Nothing in subsection [(2)](#DLM304641) of this section shall apply if the person in charge of the educational establishment could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
 Equal Opportunity Act 1984, s 28(5) (Victoria)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 10 September 2008, by [section 9(a)](../2008/65-human-rights-amendment-act-2008.md#DLM1582311) of the Human Rights Amendment Act 2008  (2008 No 65).
+- Section 60(1): amended, on 10 September 2008, by [section 9(b)](../2008/65-human-rights-amendment-act-2008.md#DLM1582311) of the Human Rights Amendment Act 2008  (2008 No 65).
+
+</details>
 
 ### Other forms of discrimination
 
@@ -4622,13 +4704,15 @@ Section [146](#DLM305712)
 
 ### 1 General
 
-This is an eprint of the Human Rights Act 1993. It incorporates all the amendments to the Human Rights Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Human Rights Act 1993. It incorporates all the amendments to the Human Rights Act 1993 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Human Rights Amendment Act 2008](../2008/65-human-rights-amendment-act-2008.md#DLM1582300) (2008 No 65)
 
 [Human Rights Amendment Act 2007](../2007/64-human-rights-amendment-act-2007.md#DLM968347) (2007 No 64)
 
