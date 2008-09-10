@@ -9,9 +9,15 @@ assent: "1955-10-07"
 
 # Mutual Insurance Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/23-mutual-insurance-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/23-mutual-insurance-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/23/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/23-mutual-insurance-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/23-mutual-insurance-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/23/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 September 2008
 
 **Assent:** 7 October 1955
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -727,10 +733,15 @@ Provided that an officer shall not be liable under this subsection by reason onl
 - (a) Ceases to be a member of the association or to have property insured against fire with the association to the amount of $1,000 at least; or
 - (b) Without the consent of the association in general meeting, holds any other office of profit under the association; or
 - (c) Becomes bankrupt or makes any arrangement or composition with his creditors generally; or
-- (d) Becomes a mentally disordered person within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or becomes a person subject to a property order within the meaning of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+- (d) Becomes a person subject to a property order within the meaning of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (other than an order under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of that Act); or
 - (e) Resigns his office by notice in writing to the association; or
 - (f) Fails to declare, in accordance with section [30B](#DLM289052) of this Act, the nature of his interest in a contract or proposed contract with the association.
 - (g) Absents himself from 3 consecutive regular meetings of the Board without leave being granted by resolution recorded in the minutes.
+
+(10A) A person's office as director is suspended while the director is subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders) and, during that period,—
+
+- (a) the person is deemed to have been granted leave of absence by the Board; and
+- (b) the person is not capable of acting as a director.
 
 (11) *\[Repealed\]*
 
@@ -749,10 +760,13 @@ Provided that an officer shall not be liable under this subsection by reason onl
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 25 November 1977, by section 4 Mutual Insurance Amendment Act 1977 (1977 No 74) by substituting the words “6 nor more than 14” for the words “six nor more than twelve”.
+- Section 30(10)(d): amended, on 10 September 2008, by [section 11(2)(a)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404048) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 30(10)(d): amended, on 10 September 2008, by [section 11(2)(b)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404048) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - The words “mentally disordered person within the meaning of the Mental Health Act 1969” in subsection (10)(d) were substituted for the words “mentally defective person within the meaning of the Mental Health Act 1911”, as from 1 April 1970, pursuant to section 129(4) Mental Health Act 1969 (1969 No 16) by substituting the reference to a “mentally disordered person” for a reference to a “mentally defective person”.
 - A reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) in subsection (10)(d) was substituted for a reference to the Mental Health Act 1969 pursuant to section [137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - The words “a person subject to a property order within the meaning of the Protection of Personal and Property Rights Act 1988” in section 10(d) were substituted, as from 1 October 1988, for the words “a protected person under the Aged and Infirm Persons Protection Act” pursuant to section [117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Subsection (10)(f) was substituted, as from 21 October 1982, by section 9(1) Mutual Insurance Amendment Act 1982 (1982 No 30).
+- Section 30(10A): inserted, on 10 September 2008, by [section 11(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404048) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsections (11) and (13)(a) were repealed, as from 21 October 1982, by section 9(2) Mutual Insurance Amendment Act 1982 (1982 No 30).
 
 </details>
@@ -1217,3 +1231,17 @@ Section [29B](#DLM289039)
 ### 2 Form in relation to a resolution
 
 ![Image](23-mutual-insurance-act-1955/act_nzl_pub.1955_023_end_sch.fourth_frm.2_gph.88_v1.jpg) \[Name of Association\] I/We, ............, of ............, ............, being a member/members of the above-named association, hereby appoint ............, of............, ............, or failing him, ............, of ............, ............, as my/our proxy to vote for me/us on my/our behalf at the \[annual or extraordinary, as the case may be\] general meeting of the association to be held on the ............ day of ............ 19....., and at any adjournment thereof. Signed this ............ day of ............ 19...... \*This form is to be used †in favour of/against the resolution. \*Unless otherwise instructed, the proxy will vote as he thinks fit. †Strike out whichever is not desired.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Mutual Insurance Act 1955. It incorporates all the amendments to the Mutual Insurance Act 1955 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 11](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404048)
