@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 11 October 2001
 
@@ -455,8 +455,8 @@ SR 1993/250 cl 4
 
 (6) However, the chief executive may, at the chief executive's discretion,—
 
-- (a) pay to any patient to whom subsection (4) applies a higher rate than the rate stated in clause [3](#DLM115004) of Schedule 1 after having regard to the patient's personal financial circumstances; or
-- (b) pay to any of those patients a lower rate than the rate so stated after having regard to the patient's capacity to appreciate the payments.
+- (a) pay to any patient to whom subsection (4) applies a higher rate than the rate stated in clause [3](#DLM115004) of Schedule 1 after having regard to the patient's personal financial circumstances.
+- (b) *\[Repealed\]*
 
 (7) If, after 13 weeks' hospitalisation, the New Zealand superannuation of a person who is married or in a civil union or in a de facto relationship is reduced under subsection [(4)](#DLM114237) or subsection (6)(b), and that person's spouse or partner is either not in hospital or has been in hospital for less than 13 weeks, any New Zealand superannuation payable to or for the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
 
@@ -474,7 +474,9 @@ SR 1993/250 cl 4
 <details><summary>Amendment history</summary>
 
 - Section 19(5): amended, on 20 September 2007, by [section 4(1)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
+- Section 19(6)(a): amended, on 10 September 2008, by [section 13(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404052) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 19(6)(a): amended, on 20 September 2007, by [section 4(2)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
+- Section 19(6)(b): repealed, on 10 September 2008, by [section 13(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404052) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 19(7): amended, on 20 September 2007, by [section 4(3)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
 - Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union and who has no dependent children, and a single” for “married person with no dependent children and an unmarried”.
 - Subsection (2) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union”.
@@ -2769,16 +2771,18 @@ Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [C
 
 ### 1 General
 
-This is an eprint of the New Zealand Superannuation and Retirement Income Act 2001. It incorporates all the amendments to the New Zealand Superannuation and Retirement Income Act 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the New Zealand Superannuation and Retirement Income Act 2001. It incorporates all the amendments to the New Zealand Superannuation and Retirement Income Act 2001 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 13](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404052)
+
 Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2007](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968418) (2007 No 70)
