@@ -9,23 +9,27 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 20 December 1989
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered by the Reserve Bank of New Zealand
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-An Act to consolidate and amend the law constituting and relating to the Reserve Bank of New Zealand and, in particular,—
+This Act is administered by the Reserve Bank of New Zealand.
 
-- (a) To provide, while continuing to recognise the Crown's right to determine economic policy, for the Reserve Bank of New Zealand, as the central bank, to be responsible for formulating and implementing monetary policy designed to promote stability of the general level of prices; and
-- (b) To confer on the Reserve Bank of New Zealand certain other functions and powers; and
-- (c) To repeal the Reserve Bank of New Zealand Act 1964
+Title *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 10 September 2008, by [section 4](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106237) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM199368"></a>
 
@@ -33,11 +37,29 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 
 (1) This Act may be cited as the Reserve Bank of New Zealand Act 1989.
 
-(2) Except as provided in section [181(5)](#DLM202430) and [(9)](#DLM202430) of this Act, this Act shall come into force on the 1st day of February 1990.
+(2) Except as provided in [section 181(5)](#DLM202430) and (9), this Act shall come into force on 1 February 1990.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 24 March 1995, by section 12 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5) by omitting the words “sections 85, 87 to 92, and”.
+- Section 1(2): amended, on 24 March 1995, by section 12 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+
+</details>
+
+<a id="DLM1606600"></a>
+
+#### 1A Purpose
+
+(1) The purpose of this Act is to provide for the Reserve Bank of New Zealand, as the central bank, to be responsible for—
+
+- (a) formulating and implementing monetary policy designed to promote stability in the general level of prices, while recognising the Crown’s right to determine economic policy; and
+- (b) promoting the maintenance of a sound and efficient financial system; and
+- (c) carrying out other functions, and exercising powers, specified in this Act.
+
+(2) This section does not limit the functions or powers given to the Bank by any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 10 September 2008, by [section 5](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106238) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -47,169 +69,80 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Bank note** or **note** means any negotiable instrument used or circulated, or intended for use or circulation, as currency
+**bank note** or **note** means any negotiable instrument used or circulated, or intended for use or circulation, as currency
 
-**banking group** has the meaning given to it in the Orders in Council made under section [81](#DLM200387)
-
-<details><summary>Amendment history</summary>
-
-- banking group: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
+**banking group** has the meaning given to it in the Orders in Council made under [section 81](#DLM200387)
 
 **clearing house** means a person that provides clearing or settlement services for a payment system
-
-<details><summary>Amendment history</summary>
-
-- clearing house: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
 
 **Deputy Chief Executive** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors of the Bank, the Deputy Governor designated by the Board as the Deputy Chief Executive
 
 **Deputy Governor** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors, each of those persons
 
-**designated payment system** has the meaning set out in section [156L](#DLM202004)
-
-<details><summary>Amendment history</summary>
-
-- designated payment system: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
+**designated payment system** has the meaning set out in [section 156L](#DLM202004)
 
 **director**, except in relation to the Bank, means—
 
 - (a) a person occupying the position of director by whatever name called:
 - (b) in the case of an entity that does not have directors as such, any trustee, manager, or other person who acts in relation to that entity in the same or a similar fashion as a director would act were that entity a company incorporated in New Zealand under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
-<details><summary>Amendment history</summary>
+**disclosure statement** means the document referred to in [section 81(2)(a)](#DLM200387)
 
-- director: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+**document** means a document in any form, whether signed or initialled or otherwise authenticated by its maker or not; and includes—
 
-</details>
+- (a) any writing on any material:
+- (b) any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
+- (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
+- (d) any book, map, plan, graph, or drawing:
+- (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-**disclosure statement** means the document referred to in section [81(2)(a)](#DLM200387)
+**financial institution** means any person including a body of persons whether incorporated or not, who carries on the business of borrowing and lending money, or providing financial services, or both, and without limiting the generality of the foregoing includes—
 
-<details><summary>Amendment history</summary>
+- (a) a life insurance company, being a company as defined in [section 2](../1908/105-life-insurance-act-1908.md#DLM169550) of the Life Insurance Act 1908; and includes any branch, division, or office of that company; and
+- (b) a building society as defined in [section 2](../1965/22-building-societies-act-1965.md#DLM367774) of the Building Societies Act 1965; and
+- (c) a registered bank; and
+- (d) a specified person or class of persons (including a body or bodies of persons, whether incorporated or not) who is or are declared by the Governor-General, by Order in Council, to be a financial institution or institutions for the purposes of this Act
 
-- disclosure statement: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+**financial year** has the meaning given to it by [section 157](#DLM202068)
 
-</details>
+**foreign exchange** means—
 
-**Document** means a document in any form, whether signed or initialled or otherwise authenticated by its maker or not; and includes—
-
-- (a) Any writing on any material:
-- (b) Any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
-- (c) Any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
-- (d) Any book, map, plan, graph, or drawing:
-- (e) Any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced:
-
-**Financial institution** means any person including a body of persons whether incorporated or not, who carries on the business of borrowing and lending money, or providing financial services, or both, and without limiting the generality of the foregoing includes—
-
-- (a) A life insurance company, being a company as defined in section [2](../1908/105-life-insurance-act-1908.md#DLM169550) of the [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542); and includes any branch, division, or office of that company; and
-- (b) A building society as defined in section [2](../1965/22-building-societies-act-1965.md#DLM367774) of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767); and
-- (c) A registered bank; and
-- (d) A specified person or class of persons (including a body or bodies of persons, whether incorporated or not) who is or are declared by the Governor-General, by Order in Council, to be a financial institution or institutions for the purposes of this Act:
-
-<details><summary>Amendment history</summary>
-
-- Financial institution: paragraph (d) of this definition was amended, as from 1 November 2006, by section [4](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384892) Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51) by omitting the words “engaged in the business of borrowing and lending money, or providing financial services, or both,”
-
-</details>
-
-**financial year** has the meaning given to it by section [157](#DLM202068)
-
-<details><summary>Amendment history</summary>
-
-- financial year: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
-
-**Foreign exchange** means—
-
-- (a) The bank notes or other currency, postal notes, or money orders of any country other than New Zealand:
-- (b) Promissory notes and bills of exchange payable otherwise than in New Zealand currency:
-- (c) A right to receive payment in the currency of a country other than New Zealand:
-- (d) An obligation to make payment in the currency of a country other than New Zealand:
-- (e) A security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency:
+- (a) the bank notes or other currency, postal notes, or money orders of any country other than New Zealand:
+- (b) promissory notes and bills of exchange payable otherwise than in New Zealand currency:
+- (c) a right to receive payment in the currency of a country other than New Zealand:
+- (d) an obligation to make payment in the currency of a country other than New Zealand:
+- (e) a security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency
 
 **Governor** means the Governor of the Bank appointed under this Act
 
-**Holding company** means a holding company within the meaning of sections 158 and 158A of the Companies Act 1955 or sections [5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be
+**holding company** means a holding company within the meaning of sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may be
 
-<details><summary>Amendment history</summary>
-
-- Holding company: this definition was inserted, as from 24 March 1995, by section 2 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-
-</details>
-
-**home country supervisor** means any central bank, authority, or body in any country other than New Zealand that exercises functions in relation to a parent bank or an overseas incorporated registered bank that correspond with, or are similar to, those conferred on the Bank under Part [5](#DLM200324)
-
-<details><summary>Amendment history</summary>
-
-- home country supervisor: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
+**home country supervisor** means any central bank, authority, or body in any country other than New Zealand that exercises functions in relation to a parent bank or an overseas incorporated registered bank that correspond with, or are similar to, those conferred on the Bank under [Part 5](#DLM200324)
 
 **home jurisdiction** means,—
 
 - (a) in the case of an overseas person that is a body corporate, the country in which that body is incorporated:
 - (b) in the case of an overseas person that is an unincorporated body, the country in which that body has its head office or principal place of business
 
-<details><summary>Amendment history</summary>
+**Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
-- home jurisdiction: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
-
-**Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act.
-
-<details><summary>Amendment history</summary>
-
-- Minister: this definition was substituted, as from 25 June 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) Treasurer (Statutory References) Act 1997 (1997 No 20).
-
-</details>
-
-**net income**, in relation to a financial year, means the total revenue of the Bank reported in its statement of financial performance for that year calculated after deducting all expenses incurred by the Bank in that year.
-
-<details><summary>Amendment history</summary>
-
-- net income: this definition was inserted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
-
-</details>
+**net income**, in relation to a financial year, means the total revenue of the Bank reported in its statement of financial performance for that year calculated after deducting all expenses incurred by the Bank in that year
 
 **New Zealand chief executive officer**, in relation to an overseas incorporated registered bank, means—
 
 - (a) the most senior officer of that bank who is ordinarily resident in New Zealand; or
 - (b) another person who may be nominated by that bank and agreed to in writing by the Bank; or
-- (c) if section [82(3)](#DLM200398) applies, an employee of that bank who has been specified by the Bank under that section
-
-<details><summary>Amendment history</summary>
-
-- New Zealand chief executive officer: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
+- (c) if [section 82(3)](#DLM200398) applies, an employee of that bank who has been specified by the Bank under that section
 
 **non-voting security**, in relation to any body, means a specified security that does not confer a voting right
-
-<details><summary>Amendment history</summary>
-
-- non-voting security: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
 
 **operating expenses**, in relation to a financial year,—
 
 - (a) includes all expenses incurred by the Bank and reported in its statement of financial performance for that year; but
 - (b) does not include—
   - (i) interest, foreign exchange losses, and losses (or provision for losses) on financial instruments or revaluation of financial instruments; or
-  - (ii) any payments made to the Crown under section [21](#DLM200008).
-
-<details><summary>Amendment history</summary>
-
-- operating expenses: this definition was inserted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
-
-</details>
+  - (ii) any payments made to the Crown under [section 21](#DLM200008); or
+  - (iii) any expenses agreed by the Minister and the Bank not to be operating expenses
 
 **operator**, in relation to a payment system, means—
 
@@ -217,49 +150,19 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 - (b) a settlement agent; or
 - (c) any other person that provides clearing, settlement, or processing services to participants in that payment system
 
-<details><summary>Amendment history</summary>
-
-- operator: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
-
 **overseas bank** means any person that is formed, licensed, or registered as a bank in any country other than New Zealand
-
-<details><summary>Amendment history</summary>
-
-- overseas bank: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
 
 **overseas person** means—
 
 - (a) a body corporate incorporated outside New Zealand; or
 - (b) an unincorporated body that has its head office or principal place of business outside New Zealand
 
-<details><summary>Amendment history</summary>
-
-- overseas person: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
-
 **parent bank** means an overseas bank that is a holding company of a registered bank
-
-<details><summary>Amendment history</summary>
-
-- parent bank: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
 
 **participant**, in relation to a payment system,—
 
 - (a) means a person that participates in the payment system in accordance with the rules of that payment system; and
-- (b) in the case of a designated payment system, includes an operator of the designated payment system if the designation under section [156M](#DLM202023) so provides
-
-<details><summary>Amendment history</summary>
-
-- participant: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
+- (b) in the case of a designated payment system, includes an operator of the designated payment system if the designation under [section 156M](#DLM202023) so provides
 
 **payment system**—
 
@@ -267,12 +170,6 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
   - (i) the clearing or settlement of payment obligations; or
   - (ii) the processing of payment instructions; and
 - (b) includes any instruments, rules, and procedures that relate to the matters referred to in paragraph (a)
-
-<details><summary>Amendment history</summary>
-
-- payment system: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
 
 **qualifying interest**, in relation to a specified security, means—
 
@@ -282,66 +179,29 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 - (d) the power to control the acquisition or disposition of the specified security by another person; or
 - (e) the powers referred to in paragraphs (b) to (d) under, or by virtue of, any trust, agreement, arrangement, or understanding relating to the specified security
 
-<details><summary>Amendment history</summary>
-
-- qualifying interest: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
-
-**Registered bank** means a person whose name is entered in the register maintained under section [69](#DLM200340) of this Act or who continues to be a registered bank by virtue of the provisions of section [76](#DLM200365) of this Act
+**Registered bank** means a person whose name is entered in the register maintained under [section 69](#DLM200340) or who continues to be a registered bank by virtue of the provisions of [section 76](#DLM200365)
 
 **Reserve Bank** or **the Bank** means the Reserve Bank of New Zealand constituted under this Act
 
 **restricted word**—
 
-- (a) means the words **bank**, **banker**, and **banking**; and
+- (a) means the words “bank”, “banker”, and “banking”; and
 - (b) includes—
   - (i) any of those words as part of any other word:
   - (ii) a translation of those words into another language (whether or not the translation of those words is part of any other word)
 
-<details><summary>Amendment history</summary>
-
-- restricted word: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
-
-**Security** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+**Security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
 **significant influence**, in relation to a registered bank, means—
 
 - (a) the ability to directly or indirectly appoint 25% or more of the board of directors (or other persons exercising powers of management, however described) of the registered bank; or
 - (b) a direct or indirect qualifying interest in 10% or more of the voting securities issued or allotted by the registered bank
 
-<details><summary>Amendment history</summary>
+**specified security** has the meaning given to security in [section 6(1)](../2005/82-overseas-investment-act-2005.md#DLM356891) of the Overseas Investment Act 2005
 
-- significant influence: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+**subsidiary** means a subsidiary within the meaning of section 158(1)(a)(ii) and (b) of the Companies Act 1955 or [section 5(1)(a)(iii) and (b)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, as the case may be
 
-</details>
-
-**specified security** has the meaning given to **security** in section [6(1)](../2005/82-overseas-investment-act-2005.md#DLM356891) of the Overseas Investment Act 2005
-
-<details><summary>Amendment history</summary>
-
-- specified security: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- specified security: this definition was substituted, as from 25 August 2005, by section [75](../2005/82-overseas-investment-act-2005.md#DLM358540) Overseas Investment Act (2005 No 82). *See* sections [76 to 79](../2005/82-overseas-investment-act-2005.md#DLM358542) of that Act as to the transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md#DLM341362) [Overseas Investment Act Commencement Order](../../../secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md#DLM341357) 2005 (SR 2005/219).
-
-</details>
-
-**Subsidiary** means a subsidiary within the meaning of section 158(1)(a)(ii) and (b) of the Companies Act 1955 or section [5(1)(a)(iii)](../1993/105-companies-act-1993.md#DLM319999) and [(b)](../1993/105-companies-act-1993.md#DLM319999) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
-
-<details><summary>Amendment history</summary>
-
-- Subsidiary: this definition was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-
-</details>
-
-**trade mark** has the meaning given to it by section [5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)
-
-<details><summary>Amendment history</summary>
-
-- trade mark: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
+**trade mark** has the meaning given to it by [section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002
 
 **voting right**, in relation to any body,—
 
@@ -356,27 +216,21 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 
 **voting security**, in relation to any body, means a specified security that confers a voting right.
 
-<details><summary>Amendment history</summary>
-
-- voting security: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
-
-(2) For the purposes of section [36](#DLM200025), Parts [4](#DLM200079) and [5](#DLM200324), and sections [179](#DLM202421) and [179A](#DLM202425), a person is an associated person of a financial institution or a registered bank, as the case may be, if—
+(2) For the purposes of [section 36](#DLM200025), [Parts 4](#DLM200079) and [5](#DLM200324), and [sections 179](#DLM202421) and [179A](#DLM202425), a person is an **associated person** of a financial institution or a registered bank, as the case may be, if—
 
 - (a) that person directly or indirectly controls the management of the financial institution or registered bank; or
 - (b) that person has a direct or indirect qualifying interest in 20% or more of the voting or non-voting securities issued by the financial institution or registered bank; or
 - (c) that financial institution or registered bank directly or indirectly controls the management of that person; or
 - (d) that financial institution or registered bank has a direct or indirect qualifying interest in 20% or more of the voting or non-voting securities issued by that person.
 
-(3) For the purposes of section [77A](#DLM200374), transaction includes the—
+(3) For the purposes of [section 77A](#DLM200374), **transaction** includes the—
 
 - (a) sale or transfer of property or securities; and
 - (b) issue or allotment of securities; and
 - (c) entering into, or giving effect to a provision in, a contract or arrangement; and
 - (d) arriving at, or giving effect to, an understanding.
 
-(4) For the purposes of Part [5](#DLM200324), a holding company of a registered bank has a substantial interest in a body if—
+(4) For the purposes of [Part 5](#DLM200324), a holding company of a registered bank has a **substantial interest** in a body if—
 
 - (a) that holding company directly or indirectly controls the management of that body; or
 - (b) that holding company has a direct or indirect qualifying interest in 20% or more of the voting securities issued by that body.
@@ -385,12 +239,42 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **banking group**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **clearing house**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **designated payment system**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **director**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **disclosure statement**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **financial institution** paragraph (d): amended, on 1 November 2006, by [section 4](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384892) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 2(1) **financial year**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **holding company**: inserted, on 24 March 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 2(1) **home country supervisor**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **home jurisdiction**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **Minister**: substituted, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
+- Section 2(1) **net income**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **New Zealand chief executive officer**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **non-voting security**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **operating expenses**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **operating expenses** paragraph (b)(ii): amended, on 10 September 2008, by [section 6](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411001) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 2(1) **operating expenses** paragraph (b)(iii): added, on 10 September 2008, by [section 6](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411001) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 2(1) **operator**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **overseas bank**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **overseas person**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **parent bank**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **participant**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **payment system**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **qualifying interest**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **restricted word**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **significant influence**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **specified security**: substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) **subsidiary**: substituted, 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **trade mark**: inserted, 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **voting right**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **voting right** paragraph (b)(iii): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **voting right** paragraph (b)(v): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
-- voting right: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (2) was substituted, as from 21 August 2003, by section [3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsections (3) and (4) were inserted, as from 21 August 2003, by section [3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 2(1) **voting security**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(2): substituted, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(3): added, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(4): added, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -400,8 +284,8 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 
 For the purposes of this Act, a reference to information or data that is false or misleading includes a reference to information or data that is false or misleading by reason of—
 
-- (a) The form or context in which it is published or supplied; or
-- (b) The omission of any other information that is material in the form and context in which it is published or supplied.
+- (a) the form or context in which it is published or supplied; or
+- (b) the omission of any other information that is material in the form and context in which it is published or supplied.
 
 <a id="DLM199884"></a>
 
@@ -463,20 +347,20 @@ The primary function of the Bank is to formulate and implement monetary policy d
 
 (1) The Minister shall, before appointing, or reappointing, any person as Governor, fix, in agreement with that person, policy targets for the carrying out by the Bank of its primary function during that person's term of office, or next term of office, as Governor.
 
-(2) In the case of a person who is deemed to have been appointed as Governor under section [191(1)](#DLM202452) of this Act, policy targets for that person's term of office shall be fixed by the Minister, in agreement with the Governor, within 30 days after the commencement of this Act.
+(2) In the case of a person who is deemed to have been appointed as Governor under [section 191(1)](#DLM202452), policy targets for that person's term of office shall be fixed by the Minister, in agreement with the Governor, within 30 days after the commencement of this Act.
 
 (3) Policy targets may be fixed for the term of office of the Governor, or for specified periods during the term of office of the Governor, or for both.
 
 (4) The Minister and the Governor may, from time to time,—
 
-- (a) Review or alter any policy targets fixed under this section; or
-- (b) Substitute new policy targets for targets fixed under this section.
+- (a) review or alter any policy targets fixed under this section; or
+- (b) substitute new policy targets for targets fixed under this section.
 
 (5) Where policy targets are fixed under this section,—
 
-- (a) The Minister shall ensure that they are recorded in writing; and
-- (b) The Governor shall ensure that they are tabled at the first Board meeting held after the date on which they are fixed; and
-- (c) The Minister shall, as soon as practicable after they are fixed, publish them in the *Gazette* and lay a copy of them before the House of Representatives.
+- (a) the Minister shall ensure that they are recorded in writing; and
+- (b) the Governor shall ensure that they are tabled at the first Board meeting held after the date on which they are fixed; and
+- (c) the Minister shall, as soon as practicable after they are fixed, publish them in the *Gazette* and lay a copy of them before the House of Representatives.
 
 <a id="DLM199894"></a>
 
@@ -484,45 +368,45 @@ The primary function of the Bank is to formulate and implement monetary policy d
 
 In formulating and implementing monetary policy the Bank shall—
 
-- (a) Have regard to the efficiency and soundness of the financial system:
-- (b) Consult with, and give advice to, the Government and such persons or organisations as the Bank considers can assist it to achieve and maintain the economic objective of monetary policy.
+- (a) have regard to the efficiency and soundness of the financial system:
+- (b) consult with, and give advice to, the Government and such persons or organisations as the Bank considers can assist it to achieve and maintain the economic objective of monetary policy.
 
 <a id="DLM199895"></a>
 
 #### 11 Governor to ensure policy targets followed
 
-It is the duty of the Governor to ensure that the actions of the Bank in implementing monetary policy are consistent with the policy targets fixed under section [9](#DLM199893) of this Act.
+It is the duty of the Governor to ensure that the actions of the Bank in implementing monetary policy are consistent with the policy targets fixed under [section 9](#DLM199893).
 
 <a id="DLM199896"></a>
 
 #### 12 Bank may be directed to formulate and implement monetary policy for different economic objective
 
-(1) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister, direct the Bank to formulate and implement monetary policy for any economic objective, other than the economic objective specified in section [8](#DLM199892) of this Act, for such period not exceeding 12 months as shall be specified in the order.
+(1) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister, direct the Bank to formulate and implement monetary policy for any economic objective, other than the economic objective specified in [section 8](#DLM199892), for such period not exceeding 12 months as shall be specified in the order.
 
-(2) Notwithstanding anything in section [8](#DLM199892) of this Act, the Bank shall formulate and implement monetary policy in accordance with any economic objective specified in an Order in Council in force under subsection [(1)](#DLM199896) of this section.
+(2) Notwithstanding anything in [section 8](#DLM199892), the Bank shall formulate and implement monetary policy in accordance with any economic objective specified in an Order in Council in force under subsection (1).
 
-(3) The Governor-General may, by Order in Council, on the advice of the Minister, before the period specified in an Order in Council made under subsection [(1)](#DLM199896) of this section expires, extend the period specified in that order for a period, which shall be specified in the order, not exceeding 12 months, and may in the same manner extend that period on successive occasions.
+(3) The Governor-General may, by Order in Council, on the advice of the Minister, before the period specified in an Order in Council made under subsection (1) expires, extend the period specified in that order for a period, which shall be specified in the order, not exceeding 12 months, and may in the same manner extend that period on successive occasions.
 
-(4) Every Order in Council made under subsection [(1)](#DLM199896) of this section shall expire with the close of the last day of the period specified in the order or any extension of that period.
+(4) Every Order in Council made under subsection (1) shall expire with the close of the last day of the period specified in the order or any extension of that period.
 
-(5) An Order in Council made under subsection [(1)](#DLM199896) of this section may be revoked.
+(5) An Order in Council made under subsection (1) may be revoked.
 
 (6) The Minister shall, as soon as practicable after the making of an Order in Council under this section, publish a copy of the order in the *Gazette* and lay a copy of the order before the House of Representatives.
 
-(7) While an Order in Council made under subsection [(1)](#DLM199896) of this section remains in force,—
+(7) While an Order in Council made under subsection (1) remains in force,—
 
-- (a) The policy targets fixed under section [9](#DLM199893) of this Act shall cease to have effect; and
-- (b) The Minister and the Governor shall,—
-  - (i) Within 30 days of the making of the order, or the making of an Order in Council under subsection [(3)](#DLM199896) of this section, as the case may be, fix new policy targets for the period that the order remains in force; and
-  - (ii) Within 30 days of the expiry or revocation of the order, fix new policy targets for the carrying out by the Bank of its primary function.
+- (a) the policy targets fixed under [section 9](#DLM199893) shall cease to have effect; and
+- (b) the Minister and the Governor shall,—
+  - (i) within 30 days of the making of the order, or the making of an Order in Council under subsection (3), as the case may be, fix new policy targets for the period that the order remains in force; and
+  - (ii) within 30 days of the expiry or revocation of the order, fix new policy targets for the carrying out by the Bank of its primary function.
 
-(8) Subsections [(4)](#DLM199893) and [(5)](#DLM199893) of section [9](#DLM199893) of this Act shall apply in relation to any policy targets fixed under subsection [(7)(b)](#DLM199896) of this section.
+(8) Subsections (4) and (5) of [section 9](#DLM199893) shall apply in relation to any policy targets fixed under subsection (7)(b) of this section.
 
 <a id="DLM199897"></a>
 
 #### 13 Bank's primary function not affected
 
-Except as provided in sections [9 to 12](#DLM199893) of this Act, nothing in this Act or in any other Act whether passed before or after the commencement of this Act limits or affects the obligation of the Bank to carry out its primary function.
+Except as provided in [sections 9 to 12](#DLM199893), nothing in this Act or in any other Act whether passed before or after the commencement of this Act limits or affects the obligation of the Bank to carry out its primary function.
 
 <a id="DLM199898"></a>
 
@@ -530,32 +414,34 @@ Except as provided in sections [9 to 12](#DLM199893) of this Act, nothing in thi
 
 Where the Bank gives advice to the Minister under any provision of this Act and the Governor considers that giving effect to that advice would, or would be likely to, affect the monetary policy of the Bank, the Governor shall advise the Minister of—
 
-- (a) The effect, or likely effects, on monetary policy; and
-- (b) Any action that may be taken by the Bank in implementing the Bank's monetary policy if effect is given to that advice.
+- (a) the effect, or likely effects, on monetary policy; and
+- (b) any action that may be taken by the Bank in implementing the Bank's monetary policy if effect is given to that advice.
 
 <a id="DLM199899"></a>
 
 #### 15 Policy statements
 
-(1) The Bank shall deliver to the Minister and publish, in accordance with subsection [(1A)](#DLM199899) of this section, policy statements for the period of 6 months from and after the date of publication.
+(1) The Bank shall deliver to the Minister and publish, in accordance with subsection (1A), policy statements for the period of 6 months from and after the date of publication.
 
-(1A) The Bank shall deliver and publish a policy statement on or before the 1st day of October 1990 and thereafter at intervals not exceeding 6 months from the date of publication of each preceding statement.
+(1A) The Bank shall deliver and publish a policy statement on or before 1 October 1990 and thereafter at intervals not exceeding 6 months from the date of publication of each preceding statement.
 
-(1B) The Bank shall, if directed to do so by the Minister, in addition to its obligation under subsection [(1)](#DLM199899) of this section, deliver to the Minister and publish policy statements at such intervals and for such periods as may be specified in the direction.
+(1B) The Bank shall, if directed to do so by the Minister, in addition to its obligation under subsection (1), deliver to the Minister and publish policy statements at such intervals and for such periods as may be specified in the direction.
 
 (2) The policy statement shall be signed by the Governor and shall—
 
-- (a) Specify the policies and means by which the Bank intends to achieve the policy targets fixed under section [9](#DLM199893) of this Act:
-- (b) State the reasons for adopting those policies and means:
-- (c) Contain a statement of how the Bank proposes monetary policy might be formulated and implemented during the next 5 years:
-- (d) Contain a review and assessment of the implementation by the Bank of monetary policy during the period to which the preceding policy statement relates.
+- (a) specify the policies and means by which the Bank intends to achieve the policy targets fixed under [section 9](#DLM199893):
+- (b) state the reasons for adopting those policies and means:
+- (c) contain a statement of how the Bank proposes monetary policy might be formulated and implemented during the next 5 years:
+- (d) contain a review and assessment of the implementation by the Bank of monetary policy during the period to which the preceding policy statement relates.
 
 (3) Every policy statement stands referred, by virtue of this section, to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 8 August 1990, and subsections (1A) and (1B) were inserted, as from 8 August 1990, by section 2 Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Subsection (3) was substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 15(1): substituted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 15(1A): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 15(1B): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 15(3): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -565,7 +451,16 @@ Where the Bank gives advice to the Minister under any provision of this Act and 
 
 #### 16 Dealing in foreign exchange by Bank
 
-For the purposes of performing its functions and fulfilling its obligations under this Act or any other Act, the Bank may, from time to time, deal in foreign exchange with such persons, including the Crown, and on such terms and conditions as the Bank thinks fit.
+For the purposes of performing its functions and fulfilling its obligations under this Act or any other enactment, the Bank may deal in foreign exchange, on such terms and conditions as it thinks fit,—
+
+- (a) with any person, including the Crown; and
+- (b) on behalf of any person, including the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: substituted, on 10 September 2008, by [section 7](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106240) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM200004"></a>
 
@@ -573,9 +468,9 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 (1) The Minister may, for the purpose of influencing the exchange rate or exchange rate trends, from time to time, by notice in writing to the Bank, direct the Bank to deal in foreign exchange within guidelines prescribed by the Minister in the notice.
 
-(2) Notwithstanding section [16](#DLM200003) of this Act, while the direction remains in force all foreign exchange dealing by the Bank shall comply with the direction.
+(2) Notwithstanding [section 16](#DLM200003), while the direction remains in force all foreign exchange dealing by the Bank shall comply with the direction.
 
-(3) The Minister may, from time to time, by notice in writing to the Bank, vary or revoke any direction given under subsection [(1)](#DLM200004) of this section.
+(3) The Minister may, from time to time, by notice in writing to the Bank, vary or revoke any direction given under subsection (1).
 
 <a id="DLM200005"></a>
 
@@ -583,17 +478,17 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 (1) Subject to this section, the Minister may from time to time, by notice in writing to the Bank,—
 
-- (a) Direct that all foreign exchange dealing by the Bank shall be at rates of exchange, or within a range of rates of exchange, specified by the Minister in the direction:
-- (b) Direct the Bank to deal in foreign exchange at those rates or within that range of rates with such persons or class or classes of persons as may be specified by the Minister in the direction.
+- (a) direct that all foreign exchange dealing by the Bank shall be at rates of exchange, or within a range of rates of exchange, specified by the Minister in the direction:
+- (b) direct the Bank to deal in foreign exchange at those rates or within that range of rates with such persons or class or classes of persons as may be specified by the Minister in the direction.
 
-(2) Notwithstanding sections [16](#DLM200003) and [17](#DLM200004) of this Act, the Bank shall, on receiving a direction under this section,—
+(2) Notwithstanding [sections 16](#DLM200003) and [17](#DLM200004), the Bank shall, on receiving a direction under this section,—
 
-- (a) Conduct its foreign exchange dealing at the rates, or within the range of rates, specified:
-- (b) Deal in foreign exchange at those rates, or within that range of rates, with such of the persons or class or classes of persons specified in the direction as may require the Bank to do so.
+- (a) conduct its foreign exchange dealing at the rates, or within the range of rates, specified:
+- (b) deal in foreign exchange at those rates, or within that range of rates, with such of the persons or class or classes of persons specified in the direction as may require the Bank to do so.
 
-(3) The Minister may from time to time, by notice in writing to the Bank, vary or revoke any direction given under subsection [(1)](#DLM200005) of this section.
+(3) The Minister may from time to time, by notice in writing to the Bank, vary or revoke any direction given under subsection (1).
 
-(4) The Minister shall not give a direction under subsection [(1)](#DLM200005) of this section unless the Minister has been authorised to do so by the Governor- General by Order in Council within 30 days before the direction is given and a separate authorisation shall be required for each separate occasion on which a direction is given.
+(4) The Minister shall not give a direction under subsection (1) unless the Minister has been authorised to do so by the Governor-General by Order in Council within 30 days before the direction is given and a separate authorisation shall be required for each separate occasion on which a direction is given.
 
 (5) The Minister shall give notice in the *Gazette* of the fact that a direction has been given and that a direction has been revoked.
 
@@ -601,28 +496,28 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 #### 19 Effect of directions on policy targets
 
-(1) If the Governor considers that the giving effect to by the Bank of a direction under either section [17](#DLM200004) or section [18](#DLM200005) of this Act would, while not being inconsistent with the economic objective of monetary policy, be inconsistent with achieving the policy targets fixed under section [9](#DLM199893) of this Act, the Governor may, by notice in writing to the Minister, advise the Minister that the Bank will, in giving effect to the direction, be unable to achieve those policy targets and request new policy targets to be fixed.
+(1) If the Governor considers that the giving effect to by the Bank of a direction under either [section 17](#DLM200004) or [section 18](#DLM200005) would, while not being inconsistent with the economic objective of monetary policy, be inconsistent with achieving the policy targets fixed under [section 9](#DLM199893), the Governor may, by notice in writing to the Minister, advise the Minister that the Bank will, in giving effect to the direction, be unable to achieve those policy targets and request new policy targets to be fixed.
 
 (2) Where a notice is given under this section—
 
-- (a) The Bank is not required to achieve the existing policy targets:
-- (b) The Minister and the Governor shall, within 1 month after the notice is given, substitute new policy targets in accordance with section [9(4)(b)](#DLM199893) of this Act and, in that event, the provisions of section [9(5)](#DLM199893) of this Act shall apply to those policy targets.
+- (a) the Bank is not required to achieve the existing policy targets:
+- (b) the Minister and the Governor shall, within 1 month after the notice is given, substitute new policy targets in accordance with [section 9(4)(b)](#DLM199893) and, in that event, the provisions of section 9(5) shall apply to those policy targets.
 
 <a id="DLM200007"></a>
 
 #### 20 Effect of directions on monetary policy
 
-(1) If the Governor considers that the giving effect to by the Bank of a direction under either section [17](#DLM200004) or section [18](#DLM200005) of this Act would be inconsistent with the economic objective of monetary policy the Governor may, by notice in writing, advise the Minister that the Bank does not propose to give effect to the direction.
+(1) If the Governor considers that the giving effect to by the Bank of a direction under either [section 17](#DLM200004) or [section 18](#DLM200005) would be inconsistent with the economic objective of monetary policy the Governor may, by notice in writing, advise the Minister that the Bank does not propose to give effect to the direction.
 
-(2) Where a notice is given under this section the Bank shall not, unless an Order in Council is made under section [12](#DLM199896) of this Act that requires the Bank to formulate and implement monetary policy in accordance with an economic objective that is consistent with the direction, be required to comply with that direction.
+(2) Where a notice is given under this section the Bank shall not, unless an Order in Council is made under [section 12](#DLM199896) that requires the Bank to formulate and implement monetary policy in accordance with an economic objective that is consistent with the direction, be required to comply with that direction.
 
 <a id="DLM200008"></a>
 
 #### 21 Foreign exchange gains and losses
 
-(1) The Bank shall pay into the Crown Bank Account any exchange gains (whether realised or unrealised) made by the Bank as a result of dealing in foreign exchange under sections [17](#DLM200004) and [18](#DLM200005) of this Act.
+(1) The Bank shall pay into the Crown Bank Account any exchange gains (whether realised or unrealised) made by the Bank as a result of dealing in foreign exchange under [sections 17](#DLM200004) and [18](#DLM200005).
 
-(2) The Minister shall, without further appropriation, pay to the Bank out of the Crown Bank Account the amount of any exchange losses (whether realised or unrealised) incurred by the Bank as a result of dealing in foreign exchange under sections [17](#DLM200004) and [18](#DLM200005) of this Act.
+(2) The Minister shall, without further appropriation, pay to the Bank out of the Crown Bank Account the amount of any exchange losses (whether realised or unrealised) incurred by the Bank as a result of dealing in foreign exchange under [sections 17](#DLM200004) and [18](#DLM200005).
 
 <a id="DLM200009"></a>
 
@@ -630,12 +525,12 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 (1) The Governor may, if the Governor is satisfied that it is necessary to avoid disorder in the foreign exchange market, from time to time, by notice in writing to all registered banks, direct that, subject to any exceptions specified in the notice, no registered bank shall, except with permission granted by the Bank, deal until further notice in any foreign exchange or foreign exchange of such kinds as are specified in the notice.
 
-(2) The Governor shall, as soon as practicable, give notice in writing to the Minister of the exercise of the power conferred under subsection [(1)](#DLM200009) of this section.
+(2) The Governor shall, as soon as practicable, give notice in writing to the Minister of the exercise of the power conferred under subsection (1).
 
-(3) Every notice under subsection [(1)](#DLM200009) of this section shall remain in force until it is revoked—
+(3) Every notice under subsection (1) shall remain in force until it is revoked—
 
-- (a) By Order in Council; or
-- (b) By notice in writing given by the Governor to all registered banks.
+- (a) by Order in Council; or
+- (b) by notice in writing given by the Governor to all registered banks.
 
 (4) An obligation on a person to do a thing on a day on which that person is prevented from doing it by a notice under this section, or is unable to do it by reason of any such notice, shall be deemed to be complied with if that person does it as soon as practicable after the notice is revoked.
 
@@ -649,10 +544,10 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 The Bank shall, from time to time, advise the Minister on—
 
-- (a) Foreign exchange rate systems:
-- (b) The management of foreign reserves:
-- (c) The operation of the foreign exchange market:
-- (d) Any other matters relating to foreign exchange.
+- (a) foreign exchange rate systems:
+- (b) the management of foreign reserves:
+- (c) the operation of the foreign exchange market:
+- (d) any other matters relating to foreign exchange.
 
 <a id="DLM200011"></a>
 
@@ -660,11 +555,13 @@ The Bank shall, from time to time, advise the Minister on—
 
 (1) The Minister shall, from time to time, in consultation with the Bank, determine the level at which, or the levels within which, foreign reserves shall be maintained for the purpose of enabling the Bank to exercise the powers conferred by this Act.
 
-(2) The Bank shall hold and maintain foreign reserves at that level or within those levels and, for that purpose, but without limiting the powers of the Bank under this Act, may—
+(2) The Bank must hold and maintain foreign reserves at that level or within those levels.
 
-- (a) Acquire and deal in foreign currency:
-- (b) Deal in foreign currency on behalf of the Crown:
-- (c) Appoint any person to acquire and deal in foreign currency on behalf of the Crown or the Bank.
+<details><summary>Amendment history</summary>
+
+- Section 24(2): substituted, on 10 September 2008, by [section 8](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106242) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 ### Currency
 
@@ -678,7 +575,7 @@ The Bank shall, from time to time, advise the Minister on—
 
 (3) Every bank note issued by the Bank before the commencement of this Act, and every coin issued by the Minister under the [Decimal Currency Act 1964](../1964/27-decimal-currency-act-1964.md#DLM351232) or under the Coinage Act 1933 by virtue of the [Decimal Currency Act 1964](../1964/27-decimal-currency-act-1964.md#DLM351232), which is legal tender at the commencement of this Act shall be deemed for all purposes to have been made or issued under this Act.
 
-1964 No 134 s 20(1), (3); [1964 No 27](../1964/27-decimal-currency-act-1964.md#DLM351232) s [10](../1964/27-decimal-currency-act-1964.md#DLM351272)
+1964 No 27 [s 10](../1964/27-decimal-currency-act-1964.md#DLM351272); 1964 No 134 s 20(1), (3)
 
 <a id="DLM200014"></a>
 
@@ -694,7 +591,7 @@ The Bank shall, from time to time, advise the Minister on—
 
 (5) The Bank shall be liable to pay any coin issued by the Minister before the commencement of this Act which has ceased to be legal tender before the commencement of this Act, on presentation at the head office of the Bank.
 
-1964 No 134 s 22; [1964 No 27](../1964/27-decimal-currency-act-1964.md#DLM351232) s [12](../1964/27-decimal-currency-act-1964.md#DLM351280)
+1964 No 27 [s 12](../1964/27-decimal-currency-act-1964.md#DLM351280); 1964 No 134 s 22
 
 <a id="DLM200015"></a>
 
@@ -704,14 +601,14 @@ The Bank shall, from time to time, advise the Minister on—
 
 (2) A tender of payment of money, to the extent that it is made in coins issued, or deemed to be issued, under this Act, shall be a legal tender,—
 
-- (a) In the case of coins of a denomination of $10 or more, for the payment of any amount:
-- (b) In the case of coins of a denomination of $1 or more but less than $10, for the payment of any amount not exceeding $100:
-- (c) In the case of coins of the denomination of 5 cents or more, but less than $1, for the payment of an amount not exceeding $5:
-- (d) In the case of any coins of the denomination of less than 5 cents, for the payment of an amount not exceeding 20 cents.
+- (a) in the case of coins of a denomination of $10 or more, for the payment of any amount:
+- (b) in the case of coins of a denomination of $1 or more but less than $10, for the payment of any amount not exceeding $100:
+- (c) in the case of coins of the denomination of 5 cents or more, but less than $1, for the payment of an amount not exceeding $5:
+- (d) in the case of any coins of the denomination of less than 5 cents, for the payment of an amount not exceeding 20 cents.
 
-(3) The references to coins and bank notes in subsections [(1)](#DLM200015) and [(2)](#DLM200015) of this section do not include references to coins and bank notes that have been called in.
+(3) The references to coins and bank notes in subsections (1) and (2) do not include references to coins and bank notes that have been called in.
 
-1964 No 134 s 20(2); [1964 No 27](../1964/27-decimal-currency-act-1964.md#DLM351232) s [14](../1964/27-decimal-currency-act-1964.md#DLM351286)
+1964 No 27 [s 14](../1964/27-decimal-currency-act-1964.md#DLM351286); 1964 No 134 s 20(2)
 
 <a id="DLM200016"></a>
 
@@ -721,15 +618,15 @@ The Bank shall, from time to time, advise the Minister on—
 
 (2) No person who is a party to the defacement, disfigurement, or mutilation of any bank note, shall—
 
-- (a) Pay away; or
-- (b) Part with; or
-- (c) Put in circulation; or
-- (d) Demand payment of; or
-- (e) Deposit or offer to deposit in any bank,—
+- (a) pay away; or
+- (b) part with; or
+- (c) put in circulation; or
+- (d) demand payment of; or
+- (e) deposit or offer to deposit in any bank,—
 
 that bank note.
 
-(3) Every person who contravenes subsection [(1)](#DLM200016) or subsection [(2)](#DLM200016) of this section commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000.
+(3) Every person who contravenes subsection (1) or subsection (2) commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000.
 
 1964 No 134 s 23
 
@@ -739,10 +636,10 @@ that bank note.
 
 (1) No person shall make or issue any bank note or coin, other than a bank note or coin issued under this Act.
 
-(2) Every person who contravenes subsection [(1)](#DLM200017) of this section commits an offence against this Act and shall be liable on conviction on indictment,—
+(2) Every person who contravenes subsection (1) commits an offence against this Act and shall be liable on conviction on indictment,—
 
-- (a) In the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000:
-- (b) In the case of a body corporate, to a fine not exceeding $300,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000:
+- (b) in the case of a body corporate, to a fine not exceeding $300,000.
 
 <a id="DLM200018"></a>
 
@@ -750,18 +647,18 @@ that bank note.
 
 (1) No person shall, without the prior consent of the Bank,—
 
-- (a) Make, design, engrave, print, or reproduce; or
-- (b) Use, issue, or publish—
+- (a) make, design, engrave, print, or reproduce; or
+- (b) use, issue, or publish—
 
 any article or thing resembling a bank note or coin or so nearly resembling or having such a likeness to a bank note or coin as to be likely to be confused with or mistaken for it.
 
-(2) Every person who contravenes subsection [(1)](#DLM200018) of this section commits an offence against this Act.
+(2) Every person who contravenes subsection (1) commits an offence against this Act.
 
-(3) Where a person is convicted of an offence against subsection [(2)](#DLM200018) of this section, the Court may order—
+(3) Where a person is convicted of an offence against subsection (2), the court may order—
 
-- (a) The article or thing:
-- (b) Any copy of it:
-- (c) Any plates, blocks, dies, and other instruments used or capable of being used for printing or reproducing it—
+- (a) the article or thing:
+- (b) any copy of it:
+- (c) any plates, blocks, dies, and other instruments used or capable of being used for printing or reproducing it—
 
 in the possession of that person to be destroyed.
 
@@ -783,9 +680,19 @@ The Bank may provide settlement account services for financial institutions on s
 
 <a id="DLM200022"></a>
 
-#### 33 Financial sector policy advice
+#### 33 Policy advice
 
-The Bank shall, from time to time, advise the Minister on matters relating to the operation of the financial system.
+(1) On request by the Minister, the Bank must provide advice to the Minister on any matter specified in the request that is connected with the functions of the Bank.
+
+(2) A request may not be made under subsection (1) that may limit the Bank in exercising its primary function in [section 8](#DLM199892).
+
+(3) The Bank may also provide advice to the Minister, at any time, on any matters or subjects within the responsibility of the Bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: substituted, on 10 September 2008, by [section 9](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106243) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM200023"></a>
 
@@ -803,9 +710,9 @@ The Bank shall, from time to time, advise the Minister on matters relating to th
 
 (1) The Bank may provide securities registry services for any person including services in connection with—
 
-- (a) The issue, registration, exchange, transfer, or replacement of securities:
-- (b) The calling and acceptance of tenders for securities:
-- (c) The making or receiving of payment in respect of any security.
+- (a) the issue, registration, exchange, transfer, or replacement of securities:
+- (b) the calling and acceptance of tenders for securities:
+- (c) the making or receiving of payment in respect of any security.
 
 (2) Securities registry services may be provided for such remuneration, and on such terms and conditions, as may be agreed by the Bank and the person for whom they are provided.
 
@@ -813,9 +720,9 @@ The Bank shall, from time to time, advise the Minister on matters relating to th
 
 #### 36 Bank may require financial institution to supply information
 
-(1) For the purposes of enabling the Bank to carry out the functions and exercise the powers conferred on it by this Part of this Act, the Bank may, from time to time, by notice in writing to any financial institution, or by notice in the *Gazette* applying to any specified class of financial institutions, require the institution or, as the case may be, institutions of that class, to supply to the Bank such information and data relating to the business of the institution or institutions of that class for such periods, and in such form, as may be specified in the notice.
+(1) For the purposes of enabling the Bank to carry out the functions and exercise the powers conferred on it by this Part, the Bank may, from time to time, by notice in writing to any financial institution, or by notice in the *Gazette* applying to any specified class of financial institutions, require the institution or, as the case may be, institutions of that class, to supply to the Bank such information and data relating to the business of the institution or institutions of that class for such periods, and in such form, as may be specified in the notice.
 
-(2) Without limiting subsection [(1)](#DLM200025) of this section, a notice may require information and data to be supplied relating to the assets and liabilities, income and expenditure (including interest rates charged and payable), fees and charges, obligations and commitments, and risk exposures of, and classes of transactions entered into by, that institution or class of institutions and any associated person and, where specified, in consolidated form, in respect of business carried on in New Zealand or elsewhere and whether as principal, broker, agent, or intermediary.
+(2) Without limiting subsection (1), a notice may require information and data to be supplied relating to the assets and liabilities, income and expenditure (including interest rates charged and payable), fees and charges, obligations and commitments, and risk exposures of, and classes of transactions entered into by, that institution or class of institutions and any associated person and, where specified, in consolidated form, in respect of business carried on in New Zealand or elsewhere and whether as principal, broker, agent, or intermediary.
 
 (3) A notice given pursuant to this section may, by a subsequent notice, be revoked, varied, or amended by the Bank.
 
@@ -823,7 +730,15 @@ The Bank shall, from time to time, advise the Minister on matters relating to th
 
 (5) A financial institution shall not be required to supply data or information under this section relating to the affairs of a particular customer or client.
 
+(6) [Sections 156G to 156I](#DLM201590) and [156J(2)(c) and (d)](#DLM201597) (which relate to the publication or disclosure of information or data supplied to the Bank) apply with all necessary modifications in respect of information and data supplied to the Bank under this section as if for each reference to [section 156C](#DLM201581) in [sections 156G(1) and (3)](#DLM201590) and [156J(2)(c)](#DLM201597) there were substituted a reference to [section 36](#DLM200025).
+
 1964 No 134 s 38H(1), (2), (4)–(6); 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 36(6): added, on 10 September 2008, by [section 10](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411003) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM200026"></a>
 
@@ -831,8 +746,8 @@ The Bank shall, from time to time, advise the Minister on matters relating to th
 
 Every financial institution commits an offence against this Act if, without lawful justification or excuse, it—
 
-- (a) Fails to comply in any respect with any of the provisions of section [36](#DLM200025) of this Act or of any requirements of the Bank under that section; or
-- (b) Supplies any information or data which it is required to supply under section [36](#DLM200025) of this Act which is false or misleading in any material particular.
+- (a) fails to comply in any respect with any of the provisions of [section 36](#DLM200025) or of any requirements of the Bank under that section; or
+- (b) supplies any information or data which it is required to supply under [section 36](#DLM200025) which is false or misleading in any material particular.
 
 1964 No 134 s 38H(7); 1986 No 131 s 10
 
@@ -840,9 +755,9 @@ Every financial institution commits an offence against this Act if, without lawf
 
 #### 38 Requirement that information be audited
 
-(1) Where the Bank believes that any information or data supplied by a financial institution pursuant to section [36](#DLM200025) of this Act is, or may be, inadequate or inaccurate, it may, by notice in writing to that financial institution, require that information or data to be audited by an auditor approved by the Bank.
+(1) Where the Bank believes that any information or data supplied by a financial institution pursuant to [section 36](#DLM200025) is, or may be, inadequate or inaccurate, it may, by notice in writing to that financial institution, require that information or data to be audited by an auditor approved by the Bank.
 
-(2) Every financial institution commits an offence against this Act if, without lawful justification or excuse, it fails to comply with a requirement under subsection [(1)](#DLM200027) of this section.
+(2) Every financial institution commits an offence against this Act if, without lawful justification or excuse, it fails to comply with a requirement under subsection (1).
 
 1964 No 134 s 38H(3); 1986 No 131 s 10
 
@@ -850,14 +765,14 @@ Every financial institution commits an offence against this Act if, without lawf
 
 #### 39 Powers
 
-Without limiting section [5](#DLM199886) or any other provision of this Act, the Bank has power, whether in New Zealand or elsewhere, to—
+Without limiting [section 5](#DLM199886) or any other provision of this Act, the Bank has power, whether in New Zealand or elsewhere, to—
 
-- (a) Carry on the business of banking:
-- (b) Issue securities:
-- (c) Give a fixed or floating charge over all or any part of the undertaking or property of the Bank:
-- (d) If the Bank ceases to carry out any function, make provision, whether or not it is in the Bank's interest to do so, for the benefit of employees of the Bank, or former employees, or their dependants:
-- (e) Enter into agreements or arrangements and obtain assurances necessary or desirable for carrying out its functions and exercising its powers:
-- (f) Carry on any business or exercise any powers, not inconsistent with any other function of the Bank, which can be conveniently carried on, or exercised in conjunction with its functions and the exercise of its powers.
+- (a) carry on the business of banking:
+- (b) issue securities:
+- (c) give a fixed or floating charge over all or any part of the undertaking or property of the Bank:
+- (d) if the Bank ceases to carry out any function, make provision, whether or not it is in the Bank's interest to do so, for the benefit of employees of the Bank, or former employees, or their dependants:
+- (e) enter into agreements or arrangements and obtain assurances necessary or desirable for carrying out its functions and exercising its powers:
+- (f) carry on any business or exercise any powers, not inconsistent with any other function of the Bank, which can be conveniently carried on, or exercised in conjunction with its functions and the exercise of its powers.
 
 <a id="DLM200029"></a>
 
@@ -889,8 +804,8 @@ Without limiting section [5](#DLM199886) or any other provision of this Act, the
 
 (2) The conditions of employment of the Governor, including remuneration, shall be—
 
-- (a) Determined by agreement between the Minister and the Governor after consultation with the Board; and
-- (b) Tabled at the first Board meeting after they are agreed.
+- (a) determined by agreement between the Minister and the Governor after consultation with the Board; and
+- (b) tabled at the first Board meeting after they are agreed.
 
 (3) No condition of the agreement shall have effect if it is inconsistent with the Bank's functions or limits or prevents the Governor from ensuring that those functions are carried out.
 
@@ -918,7 +833,7 @@ Without limiting section [5](#DLM199886) or any other provision of this Act, the
 
 (1) The Board may, on the recommendation of the Governor, remove any Deputy Governor from office.
 
-(2) A recommendation under subsection [(1)](#DLM200036) of this section may be made only on the grounds specified for that purpose in the conditions of employment of the Deputy Governor to whom the recommendation relates.
+(2) A recommendation under subsection (1) may be made only on the grounds specified for that purpose in the conditions of employment of the Deputy Governor to whom the recommendation relates.
 
 <a id="DLM200037"></a>
 
@@ -926,26 +841,29 @@ Without limiting section [5](#DLM199886) or any other provision of this Act, the
 
 (1) No person shall be appointed or reappointed, or continue to hold office, as Governor, Deputy Governor, or a Deputy Governor, if that person—
 
-- (a) Is a member of Parliament; or
-- (b) Is an employee of a registered bank; or
-- (c) Is 70 years of age or over; or
-- (d) Is a chief executive of a Government department or an employee of a Government department, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
-- (e) Is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
-- (f) Is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
-- (g) Is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
-- (h) Is a person who would, but for the repeal of section 188 or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or in any way whether directly or indirectly taking part in the management of, a company within the meaning of that Act:
+- (a) is a member of Parliament; or
+- (b) is an employee of a registered bank or of a deposit taker as defined in [section 157C](#DLM1607346); or
+- (c) is 70 years of age or over; or
+- (d) is a chief executive of a Government department or an employee of a Government department, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (e) is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
+- (f) is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
+- (g) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
+- (h) is a person who would, but for the repeal of section 188 or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or in any way whether directly or indirectly taking part in the management of, a company within the meaning of that Act:
 - (i) *\[Repealed\]*
-- (j) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
-- (k) Is a mentally disordered person within the meaning of the Mental Health Act 1969.
+- (j) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
+- (k) *\[Repealed\]*
 
 (2) The Governor, the Deputy Governor, or a Deputy Governor, as the case may be, shall be deemed to have resigned office if that person is prohibited from continuing to hold office under this section.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(d) was amended, as from 25 January 2005, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) State Sector Amendment Act (No 2) 2004 (2004 No 114) by omitting the words “, or a member of the senior executive service,”.
-- Subsection (1)(h), (i) and (j) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (1)(i) was repealed, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
-- Subsection (1)(j) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 46(1)(b): amended, on 10 September 2008, by [section 11](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411004) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 46(1)(d): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 46(1)(h): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 46(1)(i): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 46(1)(j): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 46(1)(j): amended, on 10 September 2008, by [section 15(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 46(1)(k): repealed, on 10 September 2008, by [section 15(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -957,15 +875,15 @@ Without limiting section [5](#DLM199886) or any other provision of this Act, the
 
 (2) In the case of the absence or incapacity of the Governor and the Deputy Chief Executive, the Minister shall, on the recommendation of the Board, appoint—
 
-- (a) A director of the Bank; or
-- (b) An officer of the Bank—
+- (a) a director of the Bank; or
+- (b) an officer of the Bank—
 
 to act as Governor.
 
-(3) If the Minister is unable to make an appointment under subsection [(2)](#DLM200042) of this section by reason of the fact that, in the circumstances, it is impracticable for a meeting of the Board to be held, the Minister shall appoint—
+(3) If the Minister is unable to make an appointment under subsection (2) by reason of the fact that, in the circumstances, it is impracticable for a meeting of the Board to be held, the Minister shall appoint—
 
-- (a) A director of the Bank; or
-- (b) An officer of the Bank—
+- (a) a director of the Bank; or
+- (b) an officer of the Bank—
 
 to act as Governor for a period not exceeding 28 days.
 
@@ -980,7 +898,7 @@ to act as Governor for a period not exceeding 28 days.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was substituted, as from 21 August 2003, by section [4](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202110) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 47(5): substituted, on 21 August 2003, by [section 4](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202110) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -990,13 +908,13 @@ to act as Governor for a period not exceeding 28 days.
 
 (1) If the office of Governor becomes vacant, the Minister shall, on the recommendation of the Board, appoint—
 
-- (a) A director of the Bank; or
-- (b) An officer of the Bank; or
-- (c) Any other person—
+- (a) a director of the Bank; or
+- (b) an officer of the Bank; or
+- (c) any other person—
 
 to act as Governor for a period not exceeding 6 months or for the remainder of the Governor's term, whichever is less.
 
-(2) Pending the appointment of a person to act as Governor under subsection [(1)](#DLM200044) of this section, the Deputy Chief Executive shall act as Governor for a period of 28 days or until a person is appointed under that subsection, whichever is less.
+(2) Pending the appointment of a person to act as Governor under subsection (1), the Deputy Chief Executive shall act as Governor for a period of 28 days or until a person is appointed under that subsection, whichever is less.
 
 (3) The person appointed to act as Governor or the Deputy Chief Executive, as the case may be, shall, so long as that person acts as Governor, have all the duties, responsibilities and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act.
 
@@ -1008,23 +926,29 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 (1) The Governor-General may, by Order in Council, on the advice of the Minister, remove the Governor from office.
 
-(2) The Minister may tender advice under subsection [(1)](#DLM200045) of this section if the Minister is satisfied—
+(2) The Minister may tender advice under subsection (1) if the Minister is satisfied—
 
-- (a) That the Bank is not adequately carrying out its functions; or
-- (b) That the Governor has not adequately discharged the responsibilities of office; or
-- (c) That the Governor has obstructed, hindered, or prevented the Board from discharging its responsibilities under this Act; or
-- (d) That the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under section [9](#DLM199893) or section [12(7)(b)](#DLM199896) of this Act has been inadequate; or
-- (e) That, in a case where section [9(2)](#DLM199893) or subparagraph [(i)](#DLM199896) or subparagraph [(ii)](#DLM199896) of section 12(7)(b) of this Act applies, the Minister and the Governor have not been able, within the time prescribed, to agree on new policy targets; or
-- (f) That a policy statement made pursuant to section [15](#DLM199899) of this Act is inconsistent in a material respect with the Bank's primary function or any policy target fixed under section [9](#DLM199893) or section [12(7)(b)](#DLM199896) of this Act; or
-- (g) That the resources of the Bank have not been properly or effectively managed; or
-- (h) That the Governor, except as provided in his or her conditions of employment, has, while holding office as Governor,—
-  - (i) Held any other office of profit; or
-  - (ii) Engaged in any other occupation for reward; or
-  - (iii) Had an interest in a registered bank; or
-  - (iv) Had an interest in a bank carrying on business outside New Zealand; or
-- (i) That the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty or misconduct.
+- (a) that the Bank is not adequately carrying out its functions; or
+- (b) that the Governor has not adequately discharged the responsibilities of office; or
+- (c) that the Governor has obstructed, hindered, or prevented the Board from discharging its responsibilities under this Act; or
+- (d) that the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896) has been inadequate; or
+- (e) that, in a case where [section 9(2)](#DLM199893) or subparagraph (i) or subparagraph (ii) of [section 12(7)(b)](#DLM199896) applies, the Minister and the Governor have not been able, within the time prescribed, to agree on new policy targets; or
+- (f) that a policy statement made pursuant to [section 15](#DLM199899) is inconsistent in a material respect with the Bank's primary function or any policy target fixed under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896); or
+- (g) that the resources of the Bank have not been properly or effectively managed; or
+- (h) that the Governor, except as provided in his or her conditions of employment, has, while holding office as Governor,—
+  - (i) held any other office of profit; or
+  - (ii) engaged in any other occupation for reward; or
+  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346); or
+  - (iv) had an interest in a bank carrying on business outside New Zealand; or
+- (i) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty or misconduct.
 
-(3) The Minister may tender advice under this section whether or not the Board has made a recommendation under section [53(3)](#DLM200051) of this Act that the Governor be removed from office.
+(3) The Minister may tender advice under this section whether or not the Board has made a recommendation under [section 53(3)](#DLM200051) that the Governor be removed from office.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2)(h)(iii): amended, on 10 September 2008, by [section 12](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411005) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM200046"></a>
 
@@ -1032,22 +956,23 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 (1) The Governor-General may, by Order in Council, on the advice of the Minister, remove the Deputy Governor or a Deputy Governor from office.
 
-(2) The Minister may tender advice under subsection [(1)](#DLM200046) of this section if the Minister is satisfied that the Deputy Governor—
+(2) The Minister may tender advice under subsection (1) if the Minister is satisfied that the Deputy Governor—
 
 - (a) *\[Repealed\]*
-- (b) Has been guilty of misconduct; or
-- (c) Has obstructed, hindered, or prevented the Governor from discharging the responsibilities of the Governor under this Act; or
-- (d) Except as provided in his or her conditions of employment, has, while holding office as Deputy Governor,—
-  - (i) Held any other office of profit; or
-  - (ii) Engaged in any other occupation for reward; or
-  - (iii) Had an interest in a registered bank; or
-  - (iv) Had an interest in a bank carrying on business outside New Zealand.
+- (b) has been guilty of misconduct; or
+- (c) has obstructed, hindered, or prevented the Governor from discharging the responsibilities of the Governor under this Act; or
+- (d) except as provided in his or her conditions of employment, has, while holding office as Deputy Governor,—
+  - (i) held any other office of profit; or
+  - (ii) engaged in any other occupation for reward; or
+  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346); or
+  - (iv) had an interest in a bank carrying on business outside New Zealand.
 
 (3) If a person who holds office as the Deputy Governor or as a Deputy Governor is removed from office under this section, that person shall, unless that person's conditions of employment provide for that person to cease to be employed as an officer of the Bank in the event of removal from office of Deputy Governor under this section, continue to be employed by the Bank.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was repealed, as from 21 August 2003, by section [5](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202111) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* section [49](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to Deputy Governors ceasing to be directors of the Bank. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 50(2)(a): repealed, on 21 August 2003, by [section 5](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202111) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 50(2)(d)(iii): amended, on 10 September 2008, by [section 13](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411006) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -1055,12 +980,12 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 #### 51 Delegation
 
-(1) The Governor may, at any time, delegate to the Deputy Chief Executive any of the Governor's functions and powers including the power of delegation under subsection [(2)](#DLM200048) of this section.
+(1) The Governor may, at any time, delegate to the Deputy Chief Executive any of the Governor's functions and powers including the power of delegation under subsection (2).
 
 (2) The Governor may, at any time, delegate any of the Governor's functions and powers—
 
-- (a) If there is more than 1 Deputy Governor of the Bank, to the Deputy Governor who is not the Deputy Chief Executive:
-- (b) To any officer of the Bank.
+- (a) if there is more than 1 Deputy Governor of the Bank, to the Deputy Governor who is not the Deputy Chief Executive:
+- (b) to any officer of the Bank.
 
 (3) The fact that the Deputy Chief Executive exercises any powers or functions of the Governor shall be conclusive proof of the authority to do so, and no person shall be concerned to inquire whether the occasion for doing so has arisen or has ceased.
 
@@ -1090,35 +1015,45 @@ There shall be a board of directors of the Bank.
 
 (1) Subject to this Act, the Board of the Bank shall—
 
-- (a) Keep under constant review the performance of the Bank in carrying out its functions:
-- (b) Keep under constant review the performance of the Governor in discharging the responsibilities of that office:
-- (c) Keep under constant review the performance of the Governor in ensuring that the Bank achieves the policy targets agreed to with the Minister under section [9](#DLM199893) or section [12(7)(b)](#DLM199896) of this Act:
-- (d) Determine whether policy statements made pursuant to section [15](#DLM199899) of this Act are consistent with the Bank's primary function and the policy targets agreed to with the Minister under section [9](#DLM199893) or section [12(7)(b)](#DLM199896) of this Act:
-- (e) Keep under constant review the use of the Bank's resources.
+- (a) keep under constant review the performance of the Bank in carrying out—
+  - (i) its primary function; and
+  - (ii) its functions relating to promoting the maintenance of a sound and efficient financial system; and
+  - (iii) its other functions under this Act or any other enactment:
+- (b) keep under constant review the performance of the Governor in discharging the responsibilities of that office:
+- (c) keep under constant review the performance of the Governor in ensuring that the Bank achieves the policy targets agreed to with the Minister under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896):
+- (d) determine whether policy statements made pursuant to [section 15](#DLM199899) are consistent with the Bank's primary function and the policy targets agreed to with the Minister under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896):
+- (e) keep under constant review the use of the Bank's resources.
 
 (2) The Board may give advice to the Governor on any matter relating to the performance of the Bank's functions and the exercise of its powers.
 
 (3) If the Board is satisfied—
 
-- (a) That the Bank is not adequately carrying out its functions; or
-- (b) That the Governor has not adequately discharged the responsibilities of that office; or
-- (c) That the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under section [9](#DLM199893) or section [12(7)(b)](#DLM199896) of this Act has been inadequate; or
-- (d) That a policy statement made pursuant to section [15](#DLM199899) of this Act is inconsistent in a material respect with the Bank's primary function or any policy target fixed under section [9](#DLM199893) or section [12(7)(b)](#DLM199896) of this Act; or
-- (e) That the resources of the Bank have not been properly or effectively managed; or
-- (f) That the Governor, except as provided in his or her conditions of employment has, while holding office as Governor,—
-  - (i) Held any other office of profit; or
-  - (ii) Engaged in any other occupation for reward; or
-  - (iii) Had an interest in a registered bank; or
-  - (iv) Had an interest in a bank carrying on business outside New Zealand; or
-- (g) That the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct,—
+- (a) that the Bank is not adequately carrying out its functions; or
+- (b) that the Governor has not adequately discharged the responsibilities of that office; or
+- (c) that the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896) has been inadequate; or
+- (d) that a policy statement made pursuant to [section 15](#DLM199899) is inconsistent in a material respect with the Bank's primary function or any policy target fixed under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896); or
+- (e) that the resources of the Bank have not been properly or effectively managed; or
+- (f) that the Governor, except as provided in his or her conditions of employment has, while holding office as Governor,—
+  - (i) held any other office of profit; or
+  - (ii) engaged in any other occupation for reward; or
+  - (iii) had an interest in a registered bank or a deposit taker as defined in [section 157C](#DLM1607346); or
+  - (iv) had an interest in a bank carrying on business outside New Zealand; or
+- (g) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct,—
 
 the Board shall advise the Minister in writing and may recommend to the Minister that the Governor be removed from office.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1)(a): substituted, on 10 September 2008, by [section 14(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106245) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 53(3)(f)(iii): amended, on 10 September 2008, by [section 14(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106245) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM200052"></a>
 
 #### 53A Board must prepare annual report
 
-(1) The Board must prepare, for each financial year, a report setting out the Board's assessment of the matters referred to in section [53(1)](#DLM200051).
+(1) The Board must prepare, for each financial year, a report setting out the Board's assessment of the matters referred to in [section 53(1)](#DLM200051).
 
 (2) The report must—
 
@@ -1129,8 +1064,8 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 
 <details><summary>Amendment history</summary>
 
-- Section 53A was inserted, as from 21 August 2003, by section [6](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202112) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3) was substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 53A: inserted, on 21 August 2003, by [section 6](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202112) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 53A(3): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -1151,13 +1086,13 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 
 - (a) any vacancy in its membership; or
 - (b) any defect in the appointment of a director; or
-- (c) the fact that any non-executive director is disqualified from appointment under section [58](#DLM200060).
+- (c) the fact that any non-executive director is disqualified from appointment under [section 58](#DLM200060).
 
-(5) Subsection [(3)](#DLM200055) is subject to sections [47](#DLM200042) and [48](#DLM200044).
+(5) Subsection (3) is subject to [sections 47](#DLM200042) and [48](#DLM200044).
 
 <details><summary>Amendment history</summary>
 
-- Section 54 was substituted, as from 21 August 2003, by section [7](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202114) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 54: substituted, on 21 August 2003, by [section 7](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202114) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1165,7 +1100,7 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 
 #### 55 Term of office of non-executive directors
 
-(1) Except as provided in subsection [(2)](#DLM200057) of this section and in sections [57 to 59](#DLM200059) of this Act, every non-executive director shall hold office for a term of 5 years.
+(1) Except as provided in subsection (2) and in [sections 57 to 59](#DLM200059), every non-executive director shall hold office for a term of 5 years.
 
 (2) The first non-executive directors of the Bank appointed under this Act shall be appointed for terms, not exceeding 5 years, which ensure that not more than 2 of those directors retire in the same year.
 
@@ -1179,8 +1114,8 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 
 In considering the appointment or reappointment of a person to the office of non-executive director of the Bank, the Minister shall have regard, in relation to that office, to—
 
-- (a) That person's knowledge, skill, and experience; and
-- (b) The likelihood of any conflict between the interests of the Bank and any interests which that person has or represents.
+- (a) that person's knowledge, skill, and experience; and
+- (b) the likelihood of any conflict between the interests of the Bank and any interests which that person has or represents.
 
 <a id="DLM200059"></a>
 
@@ -1190,10 +1125,10 @@ In considering the appointment or reappointment of a person to the office of non
 
 (2) A non-executive director shall be deemed to have resigned office if that director—
 
-- (a) Is prohibited by section [58](#DLM200060) of this Act from holding office as a director; or
-- (b) Fails, without the Board's consent, to attend 3 consecutive meetings of the Board.
+- (a) is prohibited by [section 58](#DLM200060) from holding office as a director; or
+- (b) fails, without the Board's consent, to attend 3 consecutive meetings of the Board.
 
-(3) The manner of filling an extraordinary vacancy shall be the manner prescribed by section [54](#DLM200055) of this Act.
+(3) The manner of filling an extraordinary vacancy shall be the manner prescribed by [section 54](#DLM200055).
 
 (4) A person who is appointed to fill an extraordinary vacancy shall be appointed for the residue of the term of the vacating director.
 
@@ -1203,23 +1138,24 @@ In considering the appointment or reappointment of a person to the office of non
 
 No person shall be appointed, or reappointed, to the office of non-executive director of the Bank, or hold that office, if that person—
 
-- (a) Is a member of Parliament; or
-- (b) Is an employee of a registered bank; or
-- (c) Is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
-- (d) Is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
-- (e) Is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
-- (f) Is a person who would, but for the repeal of section 188 or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or in any way whether directly or indirectly taking part in the management of, a company within the meaning of that Act:
+- (a) is a member of Parliament; or
+- (b) is an employee of a registered bank; or
+- (c) is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
+- (d) is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
+- (e) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
+- (f) is a person who would, but for the repeal of section 188 or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or in any way whether directly or indirectly taking part in the management of, a company within the meaning of that Act:
 - (g) *\[Repealed\]*
-- (h) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
-- (i) Is a mentally disordered person within the meaning of the Mental Health Act 1969.
+- (h) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
+- (i) *\[Repealed\]*
 
 1964 No 134 s 5; 1986 No 131 s 5
 
 <details><summary>Amendment history</summary>
 
-- Paragraphs (f) to (h) were substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Paragraph (g) was repealed, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
-- Paragraph (h) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 58(f): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 58(g): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 58(h): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 58(i): repealed, on 10 September 2008, by [section 15(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -1229,11 +1165,11 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 (1) The Governor-General may, by Order in Council, on the advice of the Minister, remove a non-executive director of the Bank from office.
 
-(2) The Minister may tender advice under subsection [(1)](#DLM200064) of this section if the Minister is satisfied that the director—
+(2) The Minister may tender advice under subsection (1) if the Minister is satisfied that the director—
 
-- (a) Is unable, or has failed, to perform the duties of a director of the Bank under this Act; or
-- (b) Has been guilty of misconduct; or
-- (c) Has obstructed, hindered, or prevented the Governor from discharging the responsibilities of the Governor under this Act.
+- (a) is unable, or has failed, to perform the duties of a director of the Bank under this Act; or
+- (b) has been guilty of misconduct; or
+- (c) has obstructed, hindered, or prevented the Governor from discharging the responsibilities of the Governor under this Act.
 
 <a id="DLM200065"></a>
 
@@ -1252,11 +1188,11 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 - (a) is eligible for reappointment so long as he or she continues to be a non-executive director; and
 - (b) continues to hold that office until a successor is appointed.
 
-(4) A vacancy in the office of chairperson must be filled as soon as practicable in the manner set out in subsection [(1)](#DLM200065).
+(4) A vacancy in the office of chairperson must be filled as soon as practicable in the manner set out in subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 59A was inserted, as from 21 August 2003, by section [8](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202116) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 59A: inserted, on 21 August 2003, by [section 8](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202116) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1278,7 +1214,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 <details><summary>Amendment history</summary>
 
-- Section 60 was substituted, as from 21 August 2003, by section [9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 60: substituted, on 21 August 2003, by [section 9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1289,13 +1225,13 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 A resolution is as valid and effectual as if it had been passed at a meeting of the Board duly called and constituted if—
 
 - (a) a telephone or video conference of at least 4 directors is held; and
-- (b) notice of the conference has been given under section [60B](#DLM200071) and all reasonable efforts have been made to enable every director to participate in the conference; and
+- (b) notice of the conference has been given under [section 60B](#DLM200071) and all reasonable efforts have been made to enable every director to participate in the conference; and
 - (c) each director who participates in the conference is able to individually express his or her views, and vote, on any question arising during the meeting; and
 - (d) the resolution is assented to by a majority of the directors participating in the conference.
 
 <details><summary>Amendment history</summary>
 
-- Sections 60A to 60C were inserted, as from 21 August 2003, by section [9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 60A: inserted, on 21 August 2003, by [section 9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1315,13 +1251,13 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 (3) A notice in writing may be given by personal delivery, by post, or by electronic transmission (for example, by fax or email).
 
-(4) At a meeting of the Board, any director may, with the leave of the chairperson or the majority of the directors present, raise any matter for the consideration of the Board, even though that matter has not been included in the notice of meeting under subsection [(2)(a)](#DLM200071).
+(4) At a meeting of the Board, any director may, with the leave of the chairperson or the majority of the directors present, raise any matter for the consideration of the Board, even though that matter has not been included in the notice of meeting under subsection (2)(a).
 
-(5) For the purposes of subsection [(1)](#DLM200071), it is enough if the person or persons calling a meeting made all reasonable efforts to ensure each director was given the notice by the time required under that subsection.
+(5) For the purposes of subsection (1), it is enough if the person or persons calling a meeting made all reasonable efforts to ensure each director was given the notice by the time required under that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Sections 60A to 60C were inserted, as from 21 August 2003, by section [9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 60B: inserted, on 21 August 2003, by [section 9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1337,11 +1273,11 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 - (b) there is no chairperson; or
 - (c) the chairperson is present, but is unwilling or unable to preside.
 
-(3) The person appointed under subsection [(2)](#DLM200073) has and may exercise all the powers, duties, and functions of the chairperson for the purposes of that meeting.
+(3) The person appointed under subsection (2) has and may exercise all the powers, duties, and functions of the chairperson for the purposes of that meeting.
 
 <details><summary>Amendment history</summary>
 
-- Sections 60A to 60C were inserted, as from 21 August 2003, by section [9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 60C: inserted, on 21 August 2003, by [section 9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1353,14 +1289,14 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 (2) A director who is interested in a contract or proposed contract or in the exercise or proposed exercise of a power—
 
-- (a) Is not entitled to vote on a resolution that relates to the contract or proposed contract or the exercise or proposed exercise of the power:
-- (b) Shall not be counted for the purpose of determining whether a quorum is present when—
-  - (i) The contract or proposed contract or the exercise or proposed exercise of the power is considered by the Board; or
-  - (ii) A resolution relating to the contract or proposed contract or the exercise or proposed exercise of the power is voted on.
+- (a) is not entitled to vote on a resolution that relates to the contract or proposed contract or the exercise or proposed exercise of the power:
+- (b) shall not be counted for the purpose of determining whether a quorum is present when—
+  - (i) the contract or proposed contract or the exercise or proposed exercise of the power is considered by the Board; or
+  - (ii) a resolution relating to the contract or proposed contract or the exercise or proposed exercise of the power is voted on.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted by section 3 Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 61(2): substituted, on 8 August 1990, by section 3 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
 
 </details>
 
@@ -1372,8 +1308,8 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 (2) The Board may from time to time—
 
-- (a) Discharge, alter, or reconstitute a committee; or
-- (b) Discharge a member of a committee and appoint another member in that member's place.
+- (a) discharge, alter, or reconstitute a committee; or
+- (b) discharge a member of a committee and appoint another member in that member's place.
 
 (3) Subject to any direction given by the Board, the functions and powers delegated to a committee may be performed or exercised with the same effect as if they had been conferred by this Act and not by delegation.
 
@@ -1399,15 +1335,21 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 <a id="DLM200079"></a>
 
-## Part 4 Use of words **bank**, **banker**, and **banking**
+## Part 4 Use of words ‘bank’, ‘banker’, and ‘banking’
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). The heading to the previous Part 4 read “Use of Words **bank**, **banker**, and **banking**”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Part 4: substituted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Limit on use of restricted words in name or title
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
 
 <a id="DLM200082"></a>
 
@@ -1419,26 +1361,26 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 - (b) change a person's name or title to a name or title that includes a restricted word; or
 - (c) carry on any activity directly or indirectly in New Zealand (whether through an agent or otherwise) using a name or title that includes a restricted word.
 
-(2) Subsection [(1)](#DLM200082) does not apply to—
+(2) Subsection (1) does not apply to—
 
 - (a) the Bank; or
 - (b) a registered bank; or
-- (c) any person who is authorised by the Bank under section [65](#DLM200085) to use a name or title that includes a restricted word but only to the extent that the person is acting within the scope of that authorisation; or
-- (d) any person who is exempted under section [66](#DLM200089) but only to the extent that the person is acting within the scope of that exemption.
+- (c) any person who is authorised by the Bank under [section 65](#DLM200085) to use a name or title that includes a restricted word but only to the extent that the person is acting within the scope of that authorisation; or
+- (d) any person who is exempted under [section 66](#DLM200089) but only to the extent that the person is acting within the scope of that exemption.
 
-(3) Despite subsection [(2)(b)](#DLM200082), a registered bank must not use, without an authorisation from the Bank under section [65(1)(e)](#DLM200085), a name or title that includes a restricted word in respect of a unit trust of which the registered bank is a trustee or a manager within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).
+(3) Despite subsection (2)(b), a registered bank must not use, without an authorisation from the Bank under [section 65(1)(e)](#DLM200085), a name or title that includes a restricted word in respect of a unit trust of which the registered bank is a trustee or a manager within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).
 
-(4) Subsection [(2)(b)](#DLM200082) does not extend to a person carrying on any activity by means of, or through the agency of, a registered bank.
+(4) Subsection (2)(b) does not extend to a person carrying on any activity by means of, or through the agency of, a registered bank.
 
 (5) A person commits an offence if the person contravenes this section.
 
-(6) The penalty for an offence against this section is set out in section [66M](#DLM200322).
+(6) The penalty for an offence against this section is set out in [section 66M](#DLM200322).
 
-(7) In this section (except subsection [(1)(a) to (c)](#DLM200082)) and sections [65](#DLM200085) and [66](#DLM200089), **use**, in relation to a restricted word, means act in a manner prohibited by subsection [(1)(a) to (c)](#DLM200082) (as the context requires).
+(7) In this section (except subsection (1)(a) to (c)) and [sections 65](#DLM200085) and [66](#DLM200089), **use**, in relation to a restricted word, means act in a manner prohibited by subsection (1)(a) to (c) (as the context requires).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 64: substituted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1457,24 +1399,24 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 - (e) a registered bank or an associated person of a registered bank that intends to use a name or title that includes a restricted word in respect of a unit trust of which the registered bank or the associated person is a trustee or manager within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md):
 - (f) a person that is not a financial institution.
 
-(2) In the case of an authorisation under subsection [(1)(a)](#DLM200085), the Bank must—
+(2) In the case of an authorisation under subsection (1)(a), the Bank must—
 
 - (a) give the authorisation by notice in writing to the person; and
 - (b) impose both of the following conditions:
-- (i) the condition that the person use a particular name or title approved by the Bank; and
-- (ii) the condition that the person carry on in New Zealand only those activities specified by the Bank in the notice.
+  - (i) the condition that the person use a particular name or title approved by the Bank; and
+  - (ii) the condition that the person carry on in New Zealand only those activities specified by the Bank in the notice.
 
-(3) In the case of an authorisation under subsection [(1)(b)](#DLM200085), the Bank must—
+(3) In the case of an authorisation under subsection (1)(b), the Bank must—
 
 - (a) give the authorisation by notice in the *Gazette* ; and
 - (b) impose the condition that each member of the class of persons carries on in New Zealand only those activities specified by the Bank in the notice in the *Gazette* in respect of the class to which that member belongs.
 
-(4) In the case of an authorisation under subsection [(1)(c) to (f)](#DLM200085), the Bank must—
+(4) In the case of an authorisation under subsection (1)(c) to (f), the Bank must—
 
 - (a) give the authorisation by notice in writing to the person; and
 - (b) impose the condition that the person uses a particular name or title approved by the Bank.
 
-(5) Nothing in subsections [(2) to (4)](#DLM200085) prevents the Bank from imposing any other conditions to the authorisation that it thinks fit.
+(5) Nothing in subsections (2) to (4) prevents the Bank from imposing any other conditions to the authorisation that it thinks fit.
 
 (6) The Bank may, at any time, revoke an authorisation, or vary or remove a condition of an authorisation, or add a condition of an authorisation, by,—
 
@@ -1485,49 +1427,53 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (2): pursuant to section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21), as from 8 April 1992, nothing in this section applies to a company to which the Private Savings Bank Act 1983 has ceased to apply.
-- The original subsection (9) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* section [50](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203002) of that Act for savings relating to the use of a restricted word. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 65: substituted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200089"></a>
 
-#### 66 Certain persons exempt from application of section [64](#DLM200082)
+#### 66 Certain persons exempt from application of section 64
 
-Nothing in section [64(1)](#DLM200082) applies to a person using a name or title that includes a restricted word if—
+Nothing in [section 64(1)](#DLM200082) applies to a person using a name or title that includes a restricted word if—
 
 - (a) the restricted word signifies a geographic place name or the name of a natural person; and
 - (b) the name or title is not used in respect of a financial institution, or could not reasonably be mistaken for the name or title of a financial institution.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66: substituted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200091"></a>
 
-#### 66A Application of [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+#### 66A Application of Companies Act 1993
 
-Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the following sections of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+Nothing in [sections 65](#DLM200085) and [66](#DLM200089) affects or limits the following sections of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 
-- (a) sections [20 to 24](../1993/105-companies-act-1993.md#DLM320123) (which relate to company names):
-- (b) section [333](../1993/105-companies-act-1993.md#DLM322865) (which relates to the reservation of the name of an overseas company).
+- (a) [sections 20 to 24](../1993/105-companies-act-1993.md#DLM320123) (which relate to company names):
+- (b) [section 333](../1993/105-companies-act-1993.md#DLM322865) (which relates to the reservation of the name of an overseas company).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66A: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Limit on use of restricted words in advertisement
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
 <a id="DLM200094"></a>
 
 #### 66B Limit on use of restricted words in advertisement
 
-(1) No specified person may use a restricted word in any advertisement unless the advertisement contains a statement that complies with subsection [(2)](#DLM200094).
+(1) No specified person may use a restricted word in any advertisement unless the advertisement contains a statement that complies with subsection (2).
 
 (2) The statement must—
 
@@ -1536,9 +1482,9 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 (3) A specified person commits an offence if the specified person contravenes this section.
 
-(4) The penalty for an offence against this section is set out in section [66M](#DLM200322).
+(4) The penalty for an offence against this section is set out in [section 66M](#DLM200322).
 
-(5) In this section and sections [66D](#DLM200303) and [66M](#DLM200322),—
+(5) In this section and [sections 66D](#DLM200303) and [66M](#DLM200322),—
 
 **advertisement** —
 
@@ -1555,32 +1501,38 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66B: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Powers of Bank in relation to use of restricted words
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
 <a id="DLM200301"></a>
 
 #### 66C Power to obtain information
 
-(1) If the Bank believes or has reasonable grounds for believing that there has been a contravention of section [64](#DLM200082) or section [66B](#DLM200094), the Bank, for the purpose of determining whether there has been a contravention of either of those sections, may, by notice in writing, require any person to—
+(1) If the Bank believes or has reasonable grounds for believing that there has been a contravention of [section 64](#DLM200082) or [section 66B](#DLM200094), the Bank, for the purpose of determining whether there has been a contravention of either of those sections, may, by notice in writing, require any person to—
 
 - (a) produce to the Bank a document in the person's possession, custody, or control:
 - (b) supply the Bank with information or an explanation about any information.
 
-(2) The Bank may exercise the power in subsection [(1)](#DLM200301) only if the Bank has reasonable cause to believe that the person may have information or documents relevant to the purpose of that subsection.
+(2) The Bank may exercise the power in subsection (1) only if the Bank has reasonable cause to believe that the person may have information or documents relevant to the purpose of that subsection.
 
 (3) A person to whom a notice is given must comply with the notice within the period of time specified by the Bank (which period must be reasonable in the circumstances).
 
 (4) A person commits an offence if, without lawful justification or excuse, the person fails to comply with this section.
 
-(5) The penalty for an offence against this section is set out in section [66M](#DLM200322).
+(5) The penalty for an offence against this section is set out in [section 66M](#DLM200322).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66C: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1588,7 +1540,7 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 #### 66D Power to require change of name, etc
 
-(1) If the Bank is satisfied on reasonable grounds that a person has contravened, or is contravening, section [64](#DLM200082) or section [66B](#DLM200094), it may, by notice in writing, require that person to—
+(1) If the Bank is satisfied on reasonable grounds that a person has contravened, or is contravening, [section 64](#DLM200082) or [section 66B](#DLM200094), it may, by notice in writing, require that person to—
 
 - (a) change that person's name or title to a name or title that does not include a restricted word:
 - (b) cease using a restricted word in an advertisement:
@@ -1600,11 +1552,11 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 (4) A person commits an offence if the person fails to comply with this section.
 
-(5) The penalty for an offence against this section is set out in section [66M](#DLM200322).
+(5) The penalty for an offence against this section is set out in [section 66M](#DLM200322).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66D: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1614,23 +1566,23 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 (1) This section applies if the Bank has reasonable cause to believe—
 
-- (a) that any information or documents supplied to the Bank under section [66C](#DLM200301) or section [66D(2)](#DLM200303) are false or misleading in a material particular; or
-- (b) that a person has failed to comply with any requirement to supply information or documents under section [66C](#DLM200301) or section [66D(2)](#DLM200303).
+- (a) that any information or documents supplied to the Bank under [section 66C](#DLM200301) or [section 66D(2)](#DLM200303) are false or misleading in a material particular; or
+- (b) that a person has failed to comply with any requirement to supply information or documents under [section 66C](#DLM200301) or [section 66D(2)](#DLM200303).
 
 (2) If this section applies, the Bank may appoint, in writing, any suitably qualified person to enter and search any premises.
 
-(3) A person appointed under subsection [(2)](#DLM200305) may—
+(3) A person appointed under subsection (2) may—
 
 - (a) inspect, remove, and take copies of any documents relating to the use of a restricted word that may be in the possession, custody, or control of any person; and
 - (b) if necessary, require the reproduction in usable form of any information recorded or stored in those documents.
 
-(4) A person commits an offence if, without lawful justification or excuse, the person hinders, obstructs, or delays the conduct of any search by a person appointed under subsection [(2)](#DLM200305).
+(4) A person commits an offence if, without lawful justification or excuse, the person hinders, obstructs, or delays the conduct of any search by a person appointed under subsection (2).
 
-(5) The penalty for an offence against this section is set out in section [66M](#DLM200322).
+(5) The penalty for an offence against this section is set out in [section 66M](#DLM200322).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66E: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1638,10 +1590,10 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 #### 66F Requirements on entering and searching premises
 
-(1) A person appointed under section [66E(2)](#DLM200305) must not enter and search any premises, or inspect, remove, or take copies of any documents in the possession, custody, or control of any person, or require the reproduction in usable form of any information recorded or stored in any documents, unless—
+(1) A person appointed under [section 66E(2)](#DLM200305) must not enter and search any premises, or inspect, remove, or take copies of any documents in the possession, custody, or control of any person, or require the reproduction in usable form of any information recorded or stored in any documents, unless—
 
 - (a) the occupier of the premises, or the person who has possession, custody, or control of the documents, agrees; or
-- (b) the person appointed under section [66E(2)](#DLM200305) obtains a warrant under section [66I](#DLM200313).
+- (b) the person appointed under [section 66E(2)](#DLM200305) obtains a warrant under [section 66I](#DLM200313).
 
 (2) A person authorised to enter and search any premises under a warrant must, on first entering those premises and, if requested, at any subsequent time, produce—
 
@@ -1650,7 +1602,7 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66F: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1660,7 +1612,7 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 (1) This section applies to information or documents supplied or disclosed to, or obtained by, the Bank for the purposes of, or in connection with, the exercise of powers conferred by this Part.
 
-(2) The Bank, any officer or employee of the Bank, or a person appointed under section [66E(2)](#DLM200305) must not publish or disclose any information or documents to which this section applies except—
+(2) The Bank, any officer or employee of the Bank, or a person appointed under [section 66E(2)](#DLM200305) must not publish or disclose any information or documents to which this section applies except—
 
 - (a) with the consent of the person to whom the information relates or of the person to whom the information is confidential; or
 - (b) to the extent that the information is available to the public under any Act, including the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or is otherwise publicly available; or
@@ -1669,44 +1621,44 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 - (e) to any central bank, authority, or body in any other country that exercises functions that correspond with, or are similar to, those conferred on the Bank under this Act for the purposes of the exercise by that central bank, authority, or body of those functions; or
 - (f) to any person who the Bank is satisfied has a proper interest in receiving the information.
 
-(3) The Bank, any officer or employee of the Bank, or a person appointed under section [66E(2)](#DLM200305) must not publish or disclose any information or documents under subsection [(2)(e)](#DLM200309) or [(f)](#DLM200309) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or those documents.
+(3) The Bank, any officer or employee of the Bank, or a person appointed under [section 66E(2)](#DLM200305) must not publish or disclose any information or documents under subsection (2)(e) or (f) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or those documents.
 
-(4) A person referred to in subsection [(5)](#DLM200309) commits an offence if the person contravenes this section.
+(4) A person referred to in subsection (5) commits an offence if the person contravenes this section.
 
 (5) The persons are—
 
 - (a) any officer or employee of the Bank; or
-- (b) a person appointed under section [66E(2)](#DLM200305).
+- (b) a person appointed under [section 66E(2)](#DLM200305).
 
-(6) The penalty for an offence against this section is set out in section [66M](#DLM200322).
+(6) The penalty for an offence against this section is set out in [section 66M](#DLM200322).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66G: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200311"></a>
 
-#### 66H Limits on further disclosure of information or documents published or disclosed under section [66G](#DLM200309)
+#### 66H Limits on further disclosure of information or documents published or disclosed under section 66G
 
-(1) A person to whom any information or documents are published or disclosed under section [66G](#DLM200309) must not publish, disclose, or use that information or those documents unless the publication, disclosure, or use is,—
+(1) A person to whom any information or documents are published or disclosed under [section 66G](#DLM200309) must not publish, disclose, or use that information or those documents unless the publication, disclosure, or use is,—
 
-- (a) in the case of a publication or disclosure under section [66G(2)(a)](#DLM200309), in accordance with the terms and conditions of the consent referred to in that paragraph:
-- (b) in the case of a publication or disclosure under section [66G(2)(c)](#DLM200309),—
+- (a) in the case of a publication or disclosure under [section 66G(2)(a)](#DLM200309), in accordance with the terms and conditions of the consent referred to in that paragraph:
+- (b) in the case of a publication or disclosure under [section 66G(2)(c)](#DLM200309),—
   - (i) for the purposes of, or in connection with, the exercise of powers conferred by this Part; and
   - (ii) in accordance with any conditions that the Bank may have imposed:
-- (c) in the case of a publication or disclosure under section [66G(2)(f)](#DLM200309),—
+- (c) in the case of a publication or disclosure under [section 66G(2)(f)](#DLM200309),—
   - (i) authorised by the Bank and in accordance with any conditions that the Bank may have imposed; or
   - (ii) necessary or desirable for the performance of any function or exercise of any power conferred by any enactment.
 
 (2) A person commits an offence if the person contravenes this section.
 
-(3) The penalty for an offence against this section is set out in section [66M](#DLM200322).
+(3) The penalty for an offence against this section is set out in [section 66M](#DLM200322).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66H: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1714,14 +1666,14 @@ Nothing in sections [65](#DLM200085) and [66](#DLM200089) affects or limits the 
 
 #### 66I Procedure for obtaining warrants
 
-A Judge of the High Court may issue a warrant to a person appointed under section [66E(2)](#DLM200305) if the Judge is satisfied, on application in writing made on oath, that there are reasonable grounds for believing —
+A Judge of the High Court may issue a warrant to a person appointed under [section 66E(2)](#DLM200305) if the Judge is satisfied, on application in writing made on oath, that there are reasonable grounds for believing —
 
-- (a) that any information or documents supplied to the Bank under section [66C](#DLM200301) or section [66D(2)](#DLM200303) are false or misleading in a material particular; or
-- (b) that a person has failed to comply with any requirement to supply information or documents under section [66C](#DLM200301) or section [66D(2)](#DLM200303).
+- (a) that any information or documents supplied to the Bank under [section 66C](#DLM200301) or [section 66D(2)](#DLM200303) are false or misleading in a material particular; or
+- (b) that a person has failed to comply with any requirement to supply information or documents under [section 66C](#DLM200301) or [section 66D(2)](#DLM200303).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66I: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1741,7 +1693,7 @@ A Judge of the High Court may issue a warrant to a person appointed under sectio
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66J: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1749,23 +1701,23 @@ A Judge of the High Court may issue a warrant to a person appointed under sectio
 
 #### 66K Effect of proceedings
 
-(1) If any person commences any proceedings in any court in respect of the exercise of any powers conferred by section [66E](#DLM200305), until a final decision in relation to those proceedings is given, the powers may be, or may continue to be, exercised as if the proceedings had not been commenced, and no person is excused from fulfilling any obligation under that section by reason of those proceedings.
+(1) If any person commences any proceedings in any court in respect of the exercise of any powers conferred by [section 66E](#DLM200305), until a final decision in relation to those proceedings is given, the powers may be, or may continue to be, exercised as if the proceedings had not been commenced, and no person is excused from fulfilling any obligation under that section by reason of those proceedings.
 
 (2) This section applies despite the provisions of any other Act or any rule of law.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66K: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200319"></a>
 
-#### 66L Effect of final decision that exercise of powers under section [66E](#DLM200305) unlawful
+#### 66L Effect of final decision that exercise of powers under section 66E unlawful
 
 (1) This section applies if—
 
-- (a) any power conferred by section [66E](#DLM200305) has been exercised; and
+- (a) any power conferred by [section 66E](#DLM200305) has been exercised; and
 - (b) that exercise has been declared to be unlawful in a final decision given in proceedings in respect of the exercise of that power.
 
 (2) The Bank must ensure that, as soon as practicable after the decision is given,—
@@ -1777,34 +1729,40 @@ A Judge of the High Court may issue a warrant to a person appointed under sectio
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66L: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Penalty for offences against this Part
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
 <a id="DLM200322"></a>
 
 #### 66M Penalty for offences
 
-(1) A person who commits an offence against any of the provisions listed in subsection [(2)](#DLM200322) is liable, on summary conviction,—
+(1) A person who commits an offence against any of the provisions listed in subsection (2) is liable, on summary conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $100,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $1,000,000.
 
 (2) The provisions are—
 
-- (a) section [64](#DLM200082) (which relates to the use of restricted words in a name or title):
-- (b) section [66B](#DLM200094) (which relates to the use of restricted words in an advertisement):
-- (c) section [66C](#DLM200301) (which relates to failing to produce a document or supply information to the Bank after being required to do so):
-- (d) section [66D](#DLM200303) (which relates to failing to change a person's name or title or cease using a restricted word in an advertisement or cease carrying on any activity after being required to do so):
-- (e) section [66E](#DLM200305) (which relates to obstructing a person appointed to conduct a search):
-- (f) section [66G](#DLM200309) (which relates to breaches of confidentiality provisions):
-- (g) section [66H](#DLM200311) (which relates to further disclosures of information).
+- (a) [section 64](#DLM200082) (which relates to the use of restricted words in a name or title):
+- (b) [section 66B](#DLM200094) (which relates to the use of restricted words in an advertisement):
+- (c) [section 66C](#DLM200301) (which relates to failing to produce a document or supply information to the Bank after being required to do so):
+- (d) [section 66D](#DLM200303) (which relates to failing to change a person's name or title or cease using a restricted word in an advertisement or cease carrying on any activity after being required to do so):
+- (e) [section 66E](#DLM200305) (which relates to obstructing a person appointed to conduct a search):
+- (f) [section 66G](#DLM200309) (which relates to breaches of confidentiality provisions):
+- (g) [section 66H](#DLM200311) (which relates to further disclosures of information).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section [10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 66M: inserted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1824,11 +1782,11 @@ In this Part, unless the context otherwise requires,—
 
 **outsourcing arrangement** means an arrangement for business, or functions relating to any business, of an authorised deposit-taking institution to be carried on by a person other than that authorised deposit-taking institution
 
-**prescribed Australian financial authority** means an Australian public authority prescribed by regulations made under section [68A](#DLM200337).
+**prescribed Australian financial authority** means an Australian public authority prescribed by regulations made under [section 68A](#DLM200337).
 
 <details><summary>Amendment history</summary>
 
-- Section 67A was inserted, as from 15 December 2006, by section [5](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384893) Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51). *See* clause [2](../../../secondary-legislation/pco-drafted/2006/372-reserve-bank-of-new-zealand-amendment-act-2006-commencement-order-2006.md#DLM420915) [Reserve Bank of New Zealand Amendment Act 2006 Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/372-reserve-bank-of-new-zealand-amendment-act-2006-commencement-order-2006.md#DLM420908) (SR 2006/372).
+- Section 67A: inserted, on 15 December 2006, by [section 5](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384893) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 
 </details>
 
@@ -1836,10 +1794,10 @@ In this Part, unless the context otherwise requires,—
 
 #### 67 Registration and prudential supervision
 
-The Bank shall in accordance with this Part of this Act—
+The Bank shall in accordance with this Part—
 
-- (a) Register banks; and
-- (b) Undertake prudential supervision of registered banks.
+- (a) register banks; and
+- (b) undertake prudential supervision of registered banks.
 
 1964 No 134 s 38I; 1986 No 131 s 10
 
@@ -1847,10 +1805,10 @@ The Bank shall in accordance with this Part of this Act—
 
 #### 68 Exercise of powers under this Part
 
-The powers conferred on the Governor-General, the Minister, and the Bank by this Part of this Act shall be exercised for the purposes of—
+The powers conferred on the Governor-General, the Minister, and the Bank by this Part shall be exercised for the purposes of—
 
-- (a) Promoting the maintenance of a sound and efficient financial system; or
-- (b) Avoiding significant damage to the financial system that could result from the failure of a registered bank.
+- (a) promoting the maintenance of a sound and efficient financial system; or
+- (b) avoiding significant damage to the financial system that could result from the failure of a registered bank.
 
 1964 No 134 s 38J; 1986 No 131 s 10
 
@@ -1863,17 +1821,46 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 - (a) support prescribed Australian financial authorities in meeting their statutory responsibilities relating to prudential regulation and financial system stability in Australia; and
 - (b) to the extent reasonably practicable, avoid any action that is likely to have detrimental effect on financial system stability in Australia.
 
-(2) Subsection [(3)](#DLM200337) applies where the Bank has reasonable cause to believe that an action it proposes to take is an action that is likely to have a detrimental effect on financial system stability in Australia.
+(2) Subsection (3) applies where the Bank has reasonable cause to believe that an action it proposes to take is an action that is likely to have a detrimental effect on financial system stability in Australia.
 
 (3) The Bank must, to the extent it considers reasonably practicable in the circumstances having regard to urgency or other similar constraint, consult with and consider the advice of every prescribed Australian financial authority it considers to be relevant in the circumstances before taking the proposed action.
 
 (4) No performance of a function or duty or exercise of a power is invalid by reason only of a failure to comply with the provisions of this section.
 
-(5) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing Australian financial authorities for the purposes of this section and section [121A](#DLM201243).
+(5) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing Australian financial authorities for the purposes of this section and [section 121A](#DLM201243).
 
 <details><summary>Amendment history</summary>
 
-- Section 68A was inserted, as from 15 December 2006, by section [6](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385203) Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51). *See* clause [2](../../../secondary-legislation/pco-drafted/2006/372-reserve-bank-of-new-zealand-amendment-act-2006-commencement-order-2006.md#DLM420915) [Reserve Bank of New Zealand Amendment Act 2006 Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/372-reserve-bank-of-new-zealand-amendment-act-2006-commencement-order-2006.md#DLM420908) (SR 2006/372).
+- Section 68A: inserted, on 15 December 2006, by [section 6](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385203) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+
+</details>
+
+<a id="DLM1607304"></a>
+
+#### 68B Bank to have regard to directions about government policy objectives
+
+(1) The Minister may direct the Bank to have regard to a government policy that relates to the Bank’s functions under this Part and [Parts 5B to 5D](#DLM201575).
+
+(2) The Bank must have regard to every direction given by the Minister under this section.
+
+(3) The Minister must consult with the Bank before giving a direction.
+
+(4) A direction must—
+
+- (a) be set out in a written statement signed by the Minister; and
+- (b) as soon as practicable after it is given, be—
+  - (i) presented to the House of Representatives by the Minister; and
+  - (ii) published in the *Gazette*.
+
+(5) The Minister may not give a direction that requires the performance or non-performance of a particular act by the Bank, or any employee or office holder of the Bank, or the bringing about of a particular result, in respect of a particular person.
+
+(6) A direction may be amended, revoked, or replaced in the same way as it may be given.
+
+2004 No 115 ss [104(1)](../2004/115-crown-entities-act-2004.md#DLM330352), [113(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330361), [114](../2004/115-crown-entities-act-2004.md#DLM330363), [115(2)](../2004/115-crown-entities-act-2004.md#DLM330364)
+
+<details><summary>Amendment history</summary>
+
+- Section 68B: inserted, on 10 September 2008, by [section 15](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106246) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -1891,7 +1878,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 <details><summary>Amendment history</summary>
 
-- Section 69 was substituted, as from 1 November 2006, by section [7](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385205) Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 69: substituted, on 1 November 2006, by [section 7](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385205) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 
 </details>
 
@@ -1903,20 +1890,21 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 (2) Applications to be registered as a registered bank shall be—
 
-- (a) Made in such manner as may be specified by the Bank; and
-- (b) Accompanied by payment of such fee as may be determined by the Bank from time to time and approved by the Minister by notice in the *Gazette*.
+- (a) made in such manner as may be specified by the Bank; and
+- (b) accompanied by payment of such fee as may be determined by the Bank from time to time and approved by the Minister by notice in the *Gazette*.
 
 (3) Every person who makes an application under this section shall furnish to the Bank such information as may be required by the Bank to assist it in determining the application.
 
 (4) A person commits an offence if the person provides false or misleading information to the Bank for the purposes of an application.
 
-(5) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(5) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 1964 No 134 s 38C(3), (4), (5); 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
 
-- Subsections (4) and (5) were inserted, as from 21 August 2003, by section [11](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202152) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 70(4): added, on 21 August 2003, by [section 11](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202152) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 70(5): added, on 21 August 2003, by [section 11](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202152) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1933,31 +1921,31 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 - (a) remove the name of the registered bank from the register on the date specified in the notice; and
 - (b) within 7 days after that date, arrange for the publication in the *Gazette* of a notice that indicates the removal of that name.
 
-(4) Except with the consent of the Bank, a registered bank shall not give a notice under subsection [(1)](#DLM200344) of this section if—
+(4) Except with the consent of the Bank, a registered bank shall not give a notice under subsection (1) if—
 
-- (a) A notice has been given to that registered bank under section [99(2)(a)](#DLM200760) of this Act; or
-- (b) A person has been appointed under section [99(2)(b)](#DLM200760) of this Act to exercise, in relation to that registered bank, the powers conferred by that paragraph; or
-- (c) A person has been appointed under section [101](#DLM200765) of this Act to carry out an investigation of the affairs of that registered bank; or
-- (d) A direction is in force under section [113](#DLM201206) of this Act in relation to that registered bank; or
-- (e) The registered bank is subject to statutory management.
+- (a) a notice has been given to that registered bank under [section 99(2)(a)](#DLM200760); or
+- (b) a person has been appointed under [section 99(2)(b)](#DLM200760) to exercise, in relation to that registered bank, the powers conferred by that paragraph; or
+- (c) a person has been appointed under [section 101](#DLM200765) to carry out an investigation of the affairs of that registered bank; or
+- (d) a direction is in force under [section 113](#DLM201206) in relation to that registered bank; or
+- (e) the registered bank is subject to statutory management.
 
 (5) The Bank may refuse to remove the name of a registered bank from the register if—
 
-- (a) A notice has been given to the registered bank under section [99(2)(a)](#DLM200760) of this Act; or
-- (b) A person has been appointed under section [99(2)(b)](#DLM200760) of this Act to exercise, in relation to that registered bank, the powers conferred by that paragraph; or
-- (c) A person has been appointed under section [101](#DLM200765) of this Act to carry out an investigation into the affairs of that registered bank; or
-- (d) A direction is in force undersection [113](#DLM201206) of this Act in relation to that registered bank; or
-- (e) The registered bank is subject to statutory management.
+- (a) a notice has been given to the registered bank under [section 99(2)(a)](#DLM200760); or
+- (b) a person has been appointed under [section 99(2)(b)](#DLM200760) to exercise, in relation to that registered bank, the powers conferred by that paragraph; or
+- (c) a person has been appointed under [section 101](#DLM200765) to carry out an investigation into the affairs of that registered bank; or
+- (d) a direction is in force under [section 113](#DLM201206) in relation to that registered bank; or
+- (e) the registered bank is subject to statutory management.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 21 August 2003, by section [12](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202153) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4)(a) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “section 99(2)(a)” for the expression “section 99(1)(d)”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4)(b) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “section 99(2)(b)” for the expression “section 99(1)(e)”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4)(d) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “direction is in force under section 113” for the words “notice is in force under section 111”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (5)(a) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “section 99(2)(a)” for the expression “section 99(1)(d)”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (5)(b) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “section 99(2)(b)” for the expression “section 99(1)(e)”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (5)(d) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “direction is in force under section 113” for the words “notice is in force under section 111”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 71(3): substituted, on 21 August 2003, by [section 12](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202153) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(4)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(4)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(4)(d): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(5)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(5)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(5)(d): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1970,11 +1958,11 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 - (a) is not a registered bank; and
 - (b) uses any name, title, trade mark, style, designation, or description that represents or implies that the person is a registered bank.
 
-(2) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(2) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Section 72 was substituted, as from 21 August 2003, by section [13](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202154) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 72: substituted, on 21 August 2003, by [section 13](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202154) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1984,7 +1972,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 (1) The Bank shall not register any person as a registered bank unless it is satisfied that the business carried on, or proposed to be carried on, by the applicant consists of, or to a substantial extent consists of, or will, or will to a substantial extent, consist of, the borrowing and lending of money, or the provision of other financial services, or both.
 
-(2) In determining an application under section [70](#DLM200342), the Bank must have regard to all of the following:
+(2) In determining an application under [section 70](#DLM200342), the Bank must have regard to all of the following:
 
 - (a) the incorporation and ownership structure of the applicant; and
 - (b) the size and nature of the applicant's business or proposed business, or any part of the applicant's business or proposed business; and
@@ -1994,7 +1982,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 - (f) the standing of the owner of the applicant in the financial markets; and
 - (g) any other matters that may be prescribed in regulations.
 
-(3) For the purposes of subsection [(2)(g)](#DLM200354) of this section, the Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing additional matters to which the Bank shall have regard in considering applications for registration.
+(3) For the purposes of subsection (2)(g), the Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing additional matters to which the Bank shall have regard in considering applications for registration.
 
 (4) The Bank shall give notice in the *Gazette* of the registration of any person as a registered bank under this section.
 
@@ -2002,7 +1990,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 21 August 2003, by section [14](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202156) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 73(2): substituted, on 21 August 2003, by [section 14](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202156) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2010,11 +1998,11 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 #### 73A Further matters to which Bank must have regard if applicant is overseas person
 
-In determining an application from an overseas person, the Bank must, in addition to the matters set out in section [73(2)](#DLM200354), have regard to all of the following:
+In determining an application from an overseas person, the Bank must, in addition to the matters set out in [section 73(2)](#DLM200354), have regard to all of the following:
 
 - (a) the law and regulatory requirements of the applicant's home jurisdiction that relate to—
   - (i) the recognition and priorities of claims of creditors or classes of creditors in the event of the insolvency of the applicant; and
-  - (ii) the disclosure by the applicant of financial and other information of the kind that a registered bank must disclose under section [81](#DLM200387); and
+  - (ii) the disclosure by the applicant of financial and other information of the kind that a registered bank must disclose under [section 81](#DLM200387); and
   - (iii) the accounting and auditing standards applicable to the applicant; and
   - (iv) the duties and powers of directors of the applicant; and
   - (v) the licensing, registration, authorisation, and supervision of the applicant; and
@@ -2022,7 +2010,7 @@ In determining an application from an overseas person, the Bank must, in additio
 
 <details><summary>Amendment history</summary>
 
-- Sections 73A and 73A were inserted, as from 21 August 2003, by section [15](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202157) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 73A: inserted, on 21 August 2003, by [section 15](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202157) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2030,10 +2018,10 @@ In determining an application from an overseas person, the Bank must, in additio
 
 #### 73B Further matters to which Bank must have regard if applicant is subsidiary of overseas person
 
-In determining an application from a subsidiary of an overseas person, the Bank must, in addition to the matters set out in section [73(2)](#DLM200354), have regard to all of the following:
+In determining an application from a subsidiary of an overseas person, the Bank must, in addition to the matters set out in [section 73(2)](#DLM200354), have regard to all of the following:
 
 - (a) the law and regulatory requirements of the home jurisdiction of the overseas person that relate to—
-  - (i) the disclosure by the overseas person of financial and other information of the kind that a registered bank must disclose under section [81](#DLM200387); and
+  - (i) the disclosure by the overseas person of financial and other information of the kind that a registered bank must disclose under [section 81](#DLM200387); and
   - (ii) the accounting and auditing standards applicable to the overseas person; and
   - (iii) the duties and powers of the directors of the overseas person; and
   - (iv) the licensing, registration, authorisation, and supervision of the overseas person; and
@@ -2041,7 +2029,7 @@ In determining an application from a subsidiary of an overseas person, the Bank 
 
 <details><summary>Amendment history</summary>
 
-- Sections 73A and 73A were inserted, as from 21 August 2003, by section [15](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202157) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 73B: inserted, on 21 August 2003, by [section 15](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202157) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2056,7 +2044,7 @@ In determining an application from a subsidiary of an overseas person, the Bank 
 - (a) impose conditions of registration (whether or not the registration of the bank is subject to conditions); or
 - (b) vary, remove, add to, or substitute any conditions of registration.
 
-(3) The Bank must not exercise a power referred to in subsection [(2)](#DLM200360) unless—
+(3) The Bank must not exercise a power referred to in subsection (2) unless—
 
 - (a) the Bank gives the registered bank not less than 7 days' notice in writing of the Bank's intention to do so; and
 - (b) the notice contains, or is accompanied by, a statement of the Bank's reasons; and
@@ -2065,19 +2053,17 @@ In determining an application from a subsidiary of an overseas person, the Bank 
 
 (4) The Bank may impose conditions that relate to any of the following matters:
 
-- (a) the matters to which the Bank must have regard under sections [73 to 73B](#DLM200354) in determining an application for registration, including any matters prescribed by regulations made under section [73(2)(g)](#DLM200354); and
-- (b) the matters referred to in section [78](#DLM200378), including any matters prescribed by regulations made under that section; and
-- (c) the matters referred to in section [81](#DLM200387), including any matters prescribed by an Order in Council made under that section.
+- (a) the matters to which the Bank must have regard under [sections 73 to 73B](#DLM200354) in determining an application for registration, including any matters prescribed by regulations made under section 73(2)(g); and
+- (b) the matters referred to in [section 78](#DLM200378), including any matters prescribed by regulations made under that section; and
+- (c) the matters referred to in [section 81](#DLM200387), including any matters prescribed by an Order in Council made under that section.
 
 (5) A registered bank commits an offence if the registered bank fails to comply with a condition of registration imposed by the Bank under this section.
 
-(6) The penalty for an offence against this section is set out in section [156AB](#DLM201565).
+(6) The penalty for an offence against this section is set out in [section 156AB](#DLM201565).
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (2) was substituted, as from 24 March 1995, by section 3 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- The original subsection (3) was substituted, as from 24 March 1995, by section 3 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 74 was substituted, as from 21 August 2003, by section [16](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202160) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 74: substituted, on 21 August 2003, by [section 16](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202160) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2087,8 +2073,8 @@ In determining an application from a subsidiary of an overseas person, the Bank 
 
 The Bank shall publish the principles on which it acts, or proposes to act,—
 
-- (a) In determining applications for registration; and
-- (b) In imposing, varying, removing, or adding to conditions of registration.
+- (a) in determining applications for registration; and
+- (b) in imposing, varying, removing, or adding to conditions of registration.
 
 <a id="DLM200365"></a>
 
@@ -2096,9 +2082,9 @@ The Bank shall publish the principles on which it acts, or proposes to act,—
 
 (1) Every person, that immediately before the commencement of this Act, was a registered bank, or deemed to be a registered bank, pursuant to Part 5A of the Reserve Bank of New Zealand Act 1964, shall continue to be a registered bank as if that person had been registered under this Act.
 
-(2) If that person was registered, or deemed to have been registered, under that Act subject to any conditions, those conditions shall continue to apply as if they had been imposed under section [74](#DLM200360) of this Act.
+(2) If that person was registered, or deemed to have been registered, under that Act subject to any conditions, those conditions shall continue to apply as if they had been imposed under [section 74](#DLM200360) of this Act.
 
-(3) Nothing in subsection [(1)](#DLM200365) or subsection [(2)](#DLM200365) of this section limits any other provisions of this Part of this Act.
+(3) Nothing in subsection (1) or subsection (2) limits any other provisions of this Part.
 
 <a id="DLM200366"></a>
 
@@ -2106,55 +2092,56 @@ The Bank shall publish the principles on which it acts, or proposes to act,—
 
 (1) The Minister may, by notice in writing to the Bank given in accordance with a recommendation of the Bank, direct the Bank to cancel the registration of a registered bank.
 
-(2) The Bank shall not make a recommendation under subsection [(1)](#DLM200366) of this section unless it is satisfied—
+(2) The Bank shall not make a recommendation under subsection (1) unless it is satisfied—
 
-- (a) That the registered bank was registered on information that was false or misleading in a material particular; or
+- (a) that the registered bank was registered on information that was false or misleading in a material particular; or
 - (b) that, in relation to a registered bank,—
-  - (i) there has been a change in any of the matters to which the Bank must have regard under section [73](#DLM200354) (including a change in any of the matters prescribed by regulations made under section [73(2)(g)](#DLM200354)); and
+  - (i) there has been a change in any of the matters to which the Bank must have regard under [section 73](#DLM200354) (including a change in any of the matters prescribed by regulations made under section 73(2)(g)); and
   - (ii) the Bank considers the change to be materially adverse to the registered bank's standing or financial position; or
 - (ba) that, in relation to a registered bank,—
   - (i) there has been a transfer of direct or indirect control of the registered bank; and
   - (ii) the Bank considers the transfer to be materially adverse to the registered bank's standing or financial position; or
 - (bb) that, in relation to a registered bank,—
-  - (i) there has been a change in any of the matters to which the Bank must have regard under section [73A](#DLM200356) or section [73B](#DLM200358); and
+  - (i) there has been a change in any of the matters to which the Bank must have regard under [section 73A](#DLM200356) or [section 73B](#DLM200358); and
   - (ii) the Bank considers the change to be materially adverse; or
-- (c) If the registered bank is a body corporate—
-  - (i) That an order has been made for the winding up of that body corporate; or
-  - (ii) That a resolution has been passed for the voluntary winding up of that body corporate; or
-  - (iii) That a receiver has been appointed in respect of that body corporate; or
+- (c) if the registered bank is a body corporate—
+  - (i) that an order has been made for the winding up of that body corporate; or
+  - (ii) that a resolution has been passed for the voluntary winding up of that body corporate; or
+  - (iii) that a receiver has been appointed in respect of that body corporate; or
 - (d) *\[Repealed\]*
-- (e) That a condition of registration has not been complied with; or
-- (f) That the registered bank has not carried on its business in a prudent manner; or
-- (g) That the registered bank has failed to comply with an obligation imposed under this Act or imposed by regulations made under this Act.
+- (e) that a condition of registration has not been complied with; or
+- (f) that the registered bank has not carried on its business in a prudent manner; or
+- (g) that the registered bank has failed to comply with an obligation imposed under this Act or imposed by regulations made under this Act.
 
-(3) The Bank shall not make a recommendation under subsection [(1)](#DLM200366) of this section unless—
+(3) The Bank shall not make a recommendation under subsection (1) unless—
 
-- (a) The Bank gives the registered bank not less than 7 days' notice in writing of the Bank's intention to consider making the recommendation; and
-- (b) The notice contains or is accompanied by a statement of the Bank's reasons; and
-- (c) The registered bank has a reasonable opportunity to make submissions to the Bank; and
-- (d) The Bank has regard to those submissions.
+- (a) the Bank gives the registered bank not less than 7 days' notice in writing of the Bank's intention to consider making the recommendation; and
+- (b) the notice contains or is accompanied by a statement of the Bank's reasons; and
+- (c) the registered bank has a reasonable opportunity to make submissions to the Bank; and
+- (d) the Bank has regard to those submissions.
 
 (4) A copy of any written submission made by the registered bank shall be sent to the Minister together with any recommendation by the Bank.
 
-(5) The Bank must, as soon as practicable after receiving a notice from the Minister under subsection [(1)](#DLM200366),—
+(5) The Bank must, as soon as practicable after receiving a notice from the Minister under subsection (1),—
 
 - (a) inform the registered bank in writing of—
   - (i) the fact that the Minister has directed the Bank to cancel the registration of the registered bank; and
-    - (ii) the grounds on which the Bank's recommendation to cancel the registration of the registered bank was made; and
+  - (ii) the grounds on which the Bank's recommendation to cancel the registration of the registered bank was made; and
   - (iii) the date of cancellation of the registration of the registered bank; and
 - (b) publish a notice of the cancellation in the *Gazette*.
 
-1964 No 134 s 38F(1), (2), (3)(a)-(e), (g), (4), (5); 1986 No 131 s 10
+1964 No 134 s 38F(1), (2), (3)(a)–(e), (g), (4), (5); 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 21 August 2003, by section [17(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2)(b) was substituted, as from 21 August 2003, by section [17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2)(ba) and (2)(bb) was inserted, as from 21 August 2003, by section [17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2)(d) was repealed, as from 21 August 2003, by section [17(3)(a)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2)(g) was amended, as from 21 August 2003, by section [17(3)(b)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or imposed by regulations made under this Act”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3) was substituted, as from 24 March 1995, by section 4 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Subsection (5) was substituted, as from 21 August 2003, by section [17(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 77(1): substituted, on 21 August 2003, by [section 17(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(2)(b): substituted, on 21 August 2003, by [section 17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(2)(ba): inserted, on 21 August 2003, by [section 17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(2)(bb): inserted, on 21 August 2003, by [section 17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(2)(d): repealed, on 21 August 2003, by [section 17(3)(a)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(2)(g): amended, on 21 August 2003, by [section 17(3)(b)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(3): substituted, on 24 March 1995, by section 4 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 77(5): substituted, on 21 August 2003, by [section 17(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2178,27 +2165,27 @@ The Bank shall publish the principles on which it acts, or proposes to act,—
 - (a) a consent given under this section; or
 - (b) any term or condition of a consent.
 
-(4) A person commits an offence if the person fails to comply with subsection [(1)](#DLM200374).
+(4) A person commits an offence if the person fails to comply with subsection (1).
 
-(5) The penalty for an offence against this section is set out in section [156AA](#DLM201563).
+(5) The penalty for an offence against this section is set out in [section 156AA](#DLM201563).
 
 (6) For the purposes of this section, a reference to a registered bank is a reference to a registered bank that is not an overseas person.
 
 <details><summary>Amendment history</summary>
 
-- Sections 77A and 77B were inserted, as from 21 August 2003, by section [18](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202163) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 77A: inserted, on 21 August 2003, by [section 18](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202163) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200376"></a>
 
-#### 77B Effect of section [77A](#DLM200374) on contracts, etc
+#### 77B Effect of section 77A on contracts, etc
 
-Nothing in section [77A](#DLM200374) invalidates any contract, or transfer of ownership, made without the written consent of the Bank.
+Nothing in [section 77A](#DLM200374) invalidates any contract, or transfer of ownership, made without the written consent of the Bank.
 
 <details><summary>Amendment history</summary>
 
-- Sections 77A and 77B were inserted, as from 21 August 2003, by section [18](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202163) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 77B: inserted, on 21 August 2003, by [section 18](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202163) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2208,28 +2195,29 @@ Nothing in section [77A](#DLM200374) invalidates any contract, or transfer of ow
 
 (1) In—
 
-- (a) Having regard, under section [73(2)(c)](#DLM200354) of this Act, to the ability of an applicant for registration as a registered bank to carry on its business or proposed business in a prudent manner; or
-- (b) Determining under section [77(2)(f)](#DLM200366) or section [113(1)(e)](#DLM201206) of this Act that a registered bank has not carried on its business in a prudent manner,—
+- (a) having regard, under [section 73(2)(c)](#DLM200354), to the ability of an applicant for registration as a registered bank to carry on its business or proposed business in a prudent manner; or
+- (b) determining under [section 77(2)(f)](#DLM200366) or [section 113(1)(e)](#DLM201206) that a registered bank has not carried on its business in a prudent manner,—
 
 the Bank shall confine its consideration to the following matters:
 
-- (c) Capital in relation to the size and nature of the business or proposed business:
-- (d) Loan concentration or proposed loan concentration and risk exposures or proposed risk exposures:
-- (e) Separation of the business or proposed business from other business and from other interests of any person owning or controlling the applicant or registered bank:
-- (f) Internal controls and accounting systems or proposed internal controls and accounting systems:
+- (c) capital in relation to the size and nature of the business or proposed business:
+- (d) loan concentration or proposed loan concentration and risk exposures or proposed risk exposures:
+- (e) separation of the business or proposed business from other business and from other interests of any person owning or controlling the applicant or registered bank:
+- (f) internal controls and accounting systems or proposed internal controls and accounting systems:
 - (fa) risk management systems and policies or proposed risk management systems and policies:
 - (fb) arrangements for any business, or functions relating to any business, of the applicant or registered bank to be carried on by any person other than the applicant or the registered bank:
-- (g) Such other matters as may from time to time be prescribed in regulations.
+- (g) such other matters as may from time to time be prescribed in regulations.
 
-(2) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing additional matters for the purposes of subsection [(1)(g)](#DLM200378) of this section.
+(2) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing additional matters for the purposes of subsection (1)(g).
 
-(3) The Governor may, from time to time, issue, in such manner as the Governor may determine, guidelines for the purpose of interpreting any of the matters referred to in paragraphs [(c) to (g)](#DLM200378) of subsection (1) of this section.
+(3) The Governor may, from time to time, issue, in such manner as the Governor may determine, guidelines for the purpose of interpreting any of the matters referred to in paragraphs (c) to (g) of subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 21 August 2003, by section [19(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202166) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or section 113(1)(e)” after the expression “section 77(2)(f)”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1)(fa) and (1)(fb) was inserted, as from 21 August 2003, by section [19(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202166) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3) was amended, as from 24 March 1995, by section 5 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5) by substituting the word “may” for the word “shall”.
+- Section 78(1)(b): amended, on 21 August 2003, by [section 19(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202166) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 78(1)(fa): inserted, on 21 August 2003, by [section 19(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202166) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 78(1)(fb): inserted, on 21 August 2003, by [section 19(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202166) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 78(3): amended, on 24 March 1995, by section 5 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2239,7 +2227,7 @@ the Bank shall confine its consideration to the following matters:
 
 <details><summary>Amendment history</summary>
 
-- Section 79 was repealed, as from 1 January 1996, by section 6(1) Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5). *See* clause 2 Reserve Bank of New Zealand Amendment Act Commencement Order 1995 (SR 1995/249).
+- Section 79: repealed, on 1 January 1996, by section 6(1) of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2252,17 +2240,17 @@ the Bank shall confine its consideration to the following matters:
 (1) The Bank may, by notice in writing to any registered bank or to all registered banks or to all members of any class of registered banks, require each of those banks to—
 
 - (a) obtain a rating of its creditworthiness or financial condition by a person or organisation nominated or approved by the Bank; and
-- (b) maintain a current rating of the type referred to in paragraph [(a)](#DLM200384).
+- (b) maintain a current rating of the type referred to in paragraph (a).
 
 (2) The Bank may require a registered bank to publish the registered bank's current rating, and all the qualifications to that rating, in the manner and with the frequency that the Bank directs.
 
 (3) A person commits an offence if the person fails to comply with this section.
 
-(4) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(4) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Section 80 was substituted, as from 21 August 2003, by section [20](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202167) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 80: substituted, on 21 August 2003, by [section 20](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202167) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2272,7 +2260,7 @@ the Bank shall confine its consideration to the following matters:
 
 #### 81 Public disclosure of information or data by registered banks
 
-(1) The Governor-General may, by Order in Council made on the advice of the Minister that is given in accordance with a recommendation of the Bank, prescribe information or data that must be published by
+(1) The Governor-General may, by Order in Council made on the advice of the Minister that is given in accordance with a recommendation of the Bank, prescribe information or data that must be published by—
 
 - (a) all registered banks; or
 - (b) any class of registered banks specified in the order.
@@ -2291,12 +2279,11 @@ the Bank shall confine its consideration to the following matters:
 
 (4) The Order in Council must be published in the *Gazette*.
 
-(5) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) applies to the Order in Council as if the order were a regulation within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act.
+(5) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) applies to the Order in Council as if the order were a regulation within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 81 was substituted, and section 81A was inserted, as from 24 March 1995, by section 7 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 81 was substituted, as from 21 August 2003, by section [21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 81: substituted, on 21 August 2003, by [section 21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2304,27 +2291,34 @@ the Bank shall confine its consideration to the following matters:
 
 #### 81AA Further matters that maybe prescribed
 
-(1) An Order in Council made under section [81](#DLM200387) may, in addition to the matters referred to in section [81(3)](#DLM200387), require a registered bank to disclose information or data—
+(1) An Order in Council made under [section 81](#DLM200387) may, in addition to the matters referred to in section 81(3), require a registered bank to disclose information or data—
 
 - (a) about an associated person of the registered bank if the associated person is incorporated, domiciled, or resident in New Zealand:
 - (b) about an associated person of the registered bank if the information or data is publicly available in the country in which the associated person is incorporated, domiciled, or resident and if that country is not New Zealand:
 - (c) about any individual member of its banking group, whether or not the member is incorporated, domiciled, or resident in New Zealand:
-  - (d) about a body incorporated in New Zealand, or an overseas company registered under section [337](../1993/105-companies-act-1993.md#DLM322869) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), in which a holding company of the registered bank has a substantial interest.
+- (d) about a body incorporated in New Zealand, or an overseas company registered under [section 337](../1993/105-companies-act-1993.md#DLM322869) of the Companies Act 1993, in which a holding company of the registered bank has a substantial interest.
 
-(2) An Order in Council made under section [81](#DLM200387) may also—
+(2) An Order in Council made under [section 81](#DLM200387) may also—
 
-- (a) prescribe the information that is required to be contained in accordance with generally accepted accounting practice (within the meaning of section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)) in financial statements:
+- (a) prescribe the information that is required to be contained in accordance with generally accepted accounting practice (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) in financial statements:
 - (b) require the publication of financial statements and notes to those statements for any period or periods specified in the order:
 - (c) require the information to be published in consolidated form:
 - (d) require financial information that is required to be published to be taken from audited financial statements:
 - (e) require the information that is required to be published to be audited and to be accompanied by an auditor's report:
 - (f) require a disclosure statement to contain any statements specified in the order that are made by—
   - (i) the directors of the registered bank or persons authorised in writing by the directors of the bank; and
-  - (ii) in the case of an overseas incorporated registered bank, its New Zealand chief executive officer.
+  - (ii) in the case of an overseas incorporated registered bank, its New Zealand chief executive officer:
+- (g) incorporate by reference a framework, standard, specification, or requirement that is published by, or on behalf of, any body or person in any country—
+  - (i) in whole or in part; and
+  - (ii) with any modifications, additions, or variations specified in the Order in Council.
+
+(3) [Schedule 3](#DLM1608204) applies to any material incorporated by reference in an Order in Council made under [section 81](#DLM200387).
 
 <details><summary>Amendment history</summary>
 
-- Sections 81AA to 81AC were inserted, as from 21 August 2003, by section [21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 81AA: inserted, on 21 August 2003, by [section 21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 81AA(2)(g): added, on 10 September 2008, by [section 16(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411007) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 81AA(3): added, on 10 September 2008, by [section 16(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411007) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -2332,19 +2326,19 @@ the Bank shall confine its consideration to the following matters:
 
 #### 81AB Disclosure statement not required to include information or data about customers or clients of registered banks
 
-(1) Despite sections [81](#DLM200387) and [81AA](#DLM200390), a registered bank is not required to publish in a disclosure statement any information or data about the affairs of a particular customer or client of—
+(1) Despite [sections 81](#DLM200387) and [81AA](#DLM200390), a registered bank is not required to publish in a disclosure statement any information or data about the affairs of a particular customer or client of—
 
 - (a) the registered bank; or
 - (b) an associated person of the registered bank; or
 - (c) a company in which a holding company of the registered bank has a substantial interest.
 
-(2) Nothing in subsection [(1)](#DLM200392) applies to the publication by a registered bank of information or data about transactions with related parties of—
+(2) Nothing in subsection (1) applies to the publication by a registered bank of information or data about transactions with related parties of—
 
 - (a) the registered bank; or
 - (b) an associated person of the registered bank; or
 - (c) a company in which a holding company of the registered bank has a substantial interest.
 
-(3) Subsection [(1)](#DLM200392) does not extend to the publication of the following matters:
+(3) Subsection (1) does not extend to the publication of the following matters:
 
 - (a) the amount of any loan or risk exposure (without disclosing the identity of the particular customer or client to whom it relates); or
 - (b) the number of loans or risk exposures that fall within a specified range of amounts and the actual amounts of those loans or risk exposures; or
@@ -2352,7 +2346,7 @@ the Bank shall confine its consideration to the following matters:
 
 <details><summary>Amendment history</summary>
 
-- Sections 81AA to 81AC were inserted, as from 21 August 2003, by section [21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 81AB: inserted, on 21 August 2003, by [section 21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2363,20 +2357,20 @@ the Bank shall confine its consideration to the following matters:
 (1) This section applies to—
 
 - (a) an associated person of a registered bank; and
-- (b) a body incorporated in New Zealand, or an overseas company registered under section [337](../1993/105-companies-act-1993.md#DLM322869) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), in which a holding company of a registered bank has a substantial interest.
+- (b) a body incorporated in New Zealand, or an overseas company registered under [section 337](../1993/105-companies-act-1993.md#DLM322869) of the Companies Act 1993, in which a holding company of a registered bank has a substantial interest.
 
-(2) A person to whom this section applies must, on being required by a registered bank to do so for the purpose of enabling the registered bank to comply with an Order in Council made under section [81](#DLM200387), supply the registered bank with any information or data that the registered bank may be required to disclose under section [81AA](#DLM200390) if that information or data—
+(2) A person to whom this section applies must, on being required by a registered bank to do so for the purpose of enabling the registered bank to comply with an Order in Council made under [section 81](#DLM200387), supply the registered bank with any information or data that the registered bank may be required to disclose under [section 81AA](#DLM200390) if that information or data—
 
 - (a) is in the possession, custody, or control of that person; and
 - (b) is not in the possession, custody, or control of the registered bank.
 
 (3) A person to whom this section applies commits an offence if, without lawful justification or excuse, the person fails to comply with a requirement of a registered bank under this section.
 
-(4) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(4) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Sections 81AA to 81AC were inserted, as from 21 August 2003, by section [21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 81AC: inserted, on 21 August 2003, by [section 21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2384,22 +2378,22 @@ the Bank shall confine its consideration to the following matters:
 
 #### 81A Bank to consult
 
-(1) Before making a recommendation under section [81(1)](#DLM200387) of this Act (including a recommendation to amend any Order in Council made under that subsection) the Bank must—
+(1) Before making a recommendation under [section 81(1)](#DLM200387) (including a recommendation to amend any Order in Council made under that subsection) the Bank must—
 
-- (a) Consult with—
-  - (i) The Securities Commission; and
-  - (ii) Registered banks that will be affected by any Order in Council made under that subsection; and
-  - (iii) Such other persons as the Bank considers will be substantially affected by any Order in Council made under that subsection or organisations representing those persons; and
-- (b) Ensure that the persons referred to in paragraph [(a)](#DLM200396) of this subsection have a reasonable opportunity to make submissions to the Bank; and
-- (c) Have regard to those submissions.
+- (a) consult with—
+  - (i) the Securities Commission; and
+  - (ii) registered banks that will be affected by any Order in Council made under that subsection; and
+  - (iii) such other persons as the Bank considers will be substantially affected by any Order in Council made under that subsection or organisations representing those persons; and
+- (b) ensure that the persons referred to in paragraph (a) have a reasonable opportunity to make submissions to the Bank; and
+- (c) have regard to those submissions.
 
-(2) Failure to comply with subsection [(1)](#DLM200396) of this section does not affect the validity of any Order in Council under section [81(1)](#DLM200387) of this Act.
+(2) Failure to comply with subsection (1) does not affect the validity of any Order in Council under [section 81(1)](#DLM200387).
 
 (3) Any action taken by the Bank before the coming into force of the Reserve Bank of New Zealand Amendment Act 1995 that would, if this section had then been in force, have constituted action taken under this section, shall be treated as having been taken under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 81 was substituted, and section 81A was inserted, as from 24 March 1995, by section 7 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 81A: inserted, on 24 March 1995, by section 7 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2407,20 +2401,20 @@ the Bank shall confine its consideration to the following matters:
 
 #### 82 Disclosure statements must be signed
 
-(1) Every disclosure statement that a registered bank is required to publish under section [81](#DLM200387) must be dated and signed,—
+(1) Every disclosure statement that a registered bank is required to publish under [section 81](#DLM200387) must be dated and signed,—
 
 - (a) in the case of a body corporate, by every director of the body corporate or by each director's agent authorised in writing to do so; and
 - (b) in the case of an overseas incorporated registered bank, by its New Zealand chief executive officer or that person's agent authorised in writing to do so.
 
 (2) Every overseas incorporated registered bank must notify the Bank in writing of the name and address of its New Zealand chief executive officer and any subsequent changes to those details.
 
-(3) If an overseas incorporated registered bank fails to comply with subsection [(2)](#DLM200398), the Bank may, after giving the registered bank 14 days' notice in writing of its intention to do so, specify a particular employee of that registered bank to be its New Zealand chief executive officer for the purposes of this Act.
+(3) If an overseas incorporated registered bank fails to comply with subsection (2), the Bank may, after giving the registered bank 14 days' notice in writing of its intention to do so, specify a particular employee of that registered bank to be its New Zealand chief executive officer for the purposes of this Act.
 
-(4) If the Bank exercises the power conferred by subsection [(3)](#DLM200398), it must give notice in writing to the registered bank as soon as practicable.
+(4) If the Bank exercises the power conferred by subsection (3), it must give notice in writing to the registered bank as soon as practicable.
 
 <details><summary>Amendment history</summary>
 
-- Section 82 was substituted, as from 21 August 2003, by section [22](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202174) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 82: substituted, on 21 August 2003, by [section 22](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202174) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2430,18 +2424,26 @@ the Bank shall confine its consideration to the following matters:
 
 Where the Bank considers that a disclosure statement published by a registered bank—
 
-- (a) Contains information that is false or misleading; or
-- (b) Does not contain information which it is required to contain, whether or not the information contained in the disclosure statement is false or misleading as a result of the omission,—
+- (a) contains information that is false or misleading; or
+- (b) does not contain information which it is required to contain, whether or not the information contained in the disclosure statement is false or misleading as a result of the omission,—
 
 the Bank may, by notice in writing to the registered bank, require the registered bank to—
 
-- (c) Publish a disclosure statement that does not contain false or misleading information; or
-- (d) Publish a disclosure statement that contains the information that was previously omitted; or
-- (e) Take such other corrective action as the Bank may specify in the notice.
+- (c) publish a disclosure statement that does not contain false or misleading information; or
+- (d) publish a disclosure statement that contains the information that was previously omitted; or
+- (e) take such other corrective action as the Bank may specify in the notice.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (d) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the word “previously” after the word “was”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 83(d): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
+### Advertising by registered banks
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2451,7 +2453,7 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 <details><summary>Amendment history</summary>
 
-- Section 84, and the preceding heading “Advertising by Registered Banks”, was repealed, as from 24 March 1995, by section 8 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 84: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2463,7 +2465,7 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 <details><summary>Amendment history</summary>
 
-- Section 85 was repealed, as from 24 March 1995, by section 8 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 85: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2475,7 +2477,7 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 <details><summary>Amendment history</summary>
 
-- Section 86 was repealed, as from 24 March 1995, by section 8 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 86: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2487,7 +2489,7 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 <details><summary>Amendment history</summary>
 
-- Section 87 was repealed, as from 24 March 1995, by section 8 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 87: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2499,7 +2501,7 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 <details><summary>Amendment history</summary>
 
-- Section 88 was repealed, as from 24 March 1995, by section 8 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 88: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2509,7 +2511,7 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 <details><summary>Amendment history</summary>
 
-- The heading “Provisions Applying to Disclosure Statements” was substituted for the heading “Provisions Applying to Disclosure Statements and Advertisements”, as from 24 March 1995, by section 9 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Heading: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2517,14 +2519,13 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 #### 89 Offence to fail to publish required information in disclosure statement
 
-(1) A registered bank commits an offence if, without lawful justification or excuse, the registered bank fails to publish information that it is required to publish in a disclosure statement under section [81](#DLM200387).
+(1) A registered bank commits an offence if, without lawful justification or excuse, the registered bank fails to publish information that it is required to publish in a disclosure statement under [section 81](#DLM200387).
 
-(2) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(2) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Sections 89 to 92 were substituted, as from 24 March 1995, by section 9 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 89 was substituted, as from 21 August 2003, by section [23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 89: substituted, on 21 August 2003, by [section 23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2543,11 +2544,11 @@ the Bank may, by notice in writing to the registered bank, require the registere
 - (a) the defendant proves that the information was immaterial; or
 - (b) in the case of a defendant who is director of a registered bank or a New Zealand chief executive officer of an overseas incorporated registered bank, that defendant proves that he or she had reasonable grounds to believe, and believed, up to the publication of the disclosure statement, that the information was true.
 
-(3) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(3) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Sections 89A to 89C were inserted, as from 21 August 2003, by section [23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 89A: inserted, on 21 August 2003, by [section 23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2555,13 +2556,13 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 #### 89B Offence to fail to make most recent disclosure statement publicly available
 
-(1) A registered bank commits an offence if, without lawful justification or excuse, the registered bank fails to make its most recent disclosure statement publicly available in the manner set out in an Order in Council made under section [81](#DLM200387).
+(1) A registered bank commits an offence if, without lawful justification or excuse, the registered bank fails to make its most recent disclosure statement publicly available in the manner set out in an Order in Council made under [section 81](#DLM200387).
 
-(2) The penalty for an offence against this section is set out in section [156AB](#DLM201565).
+(2) The penalty for an offence against this section is set out in [section 156AB](#DLM201565).
 
 <details><summary>Amendment history</summary>
 
-- Sections 89A to 89C were inserted, as from 21 August 2003, by section [23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 89B: inserted, on 21 August 2003, by [section 23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2569,17 +2570,17 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 #### 89C Other offences in relation to disclosure statements
 
-(1) A registered bank commits an offence if the registered bank fails to comply with a requirement of the Bank under section [83](#DLM200700) for the registered bank to—
+(1) A registered bank commits an offence if the registered bank fails to comply with a requirement of the Bank under [section 83](#DLM200700) for the registered bank to—
 
 - (a) publish a disclosure statement that does not contain false or misleading information; or
 - (b) publish a disclosure statement that contains information that was previously omitted; or
 - (c) take the corrective action specified by the Bank in a notice given under that section.
 
-(2) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(2) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Sections 89A to 89C were inserted, as from 21 August 2003, by section [23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 89C: inserted, on 21 August 2003, by [section 23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2587,19 +2588,18 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 #### 90 Civil liability
 
-Subject to section [91](#DLM200727) of this Act, the following persons are liable to pay compensation to any person who sustains a loss by reason of subscribing for any debt security issued by a registered bank in reliance on false or misleading information contained in a disclosure statement, namely,—
+Subject to [section 91](#DLM200727), the following persons are liable to pay compensation to any person who sustains a loss by reason of subscribing for any debt security issued by a registered bank in reliance on false or misleading information contained in a disclosure statement, namely,—
 
 - (a) the registered bank; and
 - (b) every person holding office as a director of the registered bank at the time of the publication of the disclosure statement; and
 - (c) the New Zealand chief executive officer of an overseas incorporated registered bank at the time of the publication of the disclosure statement.
 
-[1978 No 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) s [56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); [1982 No 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) s [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
-
 <details><summary>Amendment history</summary>
 
-- Sections 89 to 92 were substituted, as from 24 March 1995, by section 9 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Paragraphs (a) and (b) were substituted, as from 21 August 2003, by section [24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Paragraph (c) was inserted, as from 21 August 2003, by section [24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 90: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 90(a): substituted, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 90(b): substituted, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 90(c): added, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2607,17 +2607,15 @@ Subject to section [91](#DLM200727) of this Act, the following persons are liabl
 
 #### 91 Defences
 
-A person is not liable under section [90](#DLM200723) of this Act in relation to false or misleading information that is included in a disclosure statement if that person proves that—
+A person is not liable under [section 90](#DLM200723) in relation to false or misleading information that is included in a disclosure statement if that person proves that—
 
-- (a) The disclosure statement was published without his or her knowledge or consent and, on becoming aware of the publication, he or she forthwith gave notice to the Bank that it was published without his or her knowledge or consent and, as soon as practicable, also gave reasonable public notice that it was published without his or her knowledge or consent; or
-- (b) After publication of the disclosure statement and before the securities were subscribed for, he or she, on becoming aware of the false or misleading information, withdrew his or her consent to the disclosure statement, forthwith gave notice to the Bank of the withdrawal of that consent and, as soon as practicable, also gave reasonable public notice of the withdrawal of that consent; or
-- (c) He or she had reasonable grounds to believe and did, up to the time of the subscription for the securities, believe that the statement was true.
-
-[1978 No 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) s [56(3)(a)-(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); 1982 No 147 s 27
+- (a) the disclosure statement was published without his or her knowledge or consent and, on becoming aware of the publication, he or she forthwith gave notice to the Bank that it was published without his or her knowledge or consent and, as soon as practicable, also gave reasonable public notice that it was published without his or her knowledge or consent; or
+- (b) after publication of the disclosure statement and before the securities were subscribed for, he or she, on becoming aware of the false or misleading information, withdrew his or her consent to the disclosure statement, forthwith gave notice to the Bank of the withdrawal of that consent and, as soon as practicable, also gave reasonable public notice of the withdrawal of that consent; or
+- (c) he or she had reasonable grounds to believe and did, up to the time of the subscription for the securities, believe that the statement was true.
 
 <details><summary>Amendment history</summary>
 
-- Sections 89 to 92 were substituted, as from 24 March 1995, by section 9 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 91: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2625,11 +2623,11 @@ A person is not liable under section [90](#DLM200723) of this Act in relation to
 
 #### 92 Fair Trading Act 1986 not affected
 
-Nothing in sections [89](#DLM200714) to [91](#DLM200727) of this Act limits or affects the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
+Nothing in [sections 89 to 91](#DLM200714) limits or affects the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
 
 <details><summary>Amendment history</summary>
 
-- Sections 89 to 92 were substituted, as from 24 March 1995, by section 9 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 92: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2663,26 +2661,26 @@ Nothing in sections [89](#DLM200714) to [91](#DLM200727) of this Act limits or a
 - (a) fails to comply in any respect with any requirements of the Bank under this section; or
 - (b) supplies information or data that the registered bank is required to supply under this section that is false or misleading in a material particular.
 
-(6) The penalty for an offence against this section is set out in section [156AB](#DLM201565).
+(6) The penalty for an offence against this section is set out in [section 156AB](#DLM201565).
 
 <details><summary>Amendment history</summary>
 
-- Section 93 was substituted, as from 21 August 2003, by section [25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 93: substituted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200734"></a>
 
-#### 93A Scope of notice under section [93](#DLM200732)
+#### 93A Scope of notice under section 93
 
-The Bank may, by notice under section [93](#DLM200732), require a registered bank or a specified class of registered banks to supply, without limitation, information, data, or forecasts in relation to—
+The Bank may, by notice under [section 93](#DLM200732), require a registered bank or a specified class of registered banks to supply, without limitation, information, data, or forecasts in relation to—
 
 - (a) any associated person of a registered bank; or
-- (b) a body incorporated in New Zealand, or an overseas company registered under section [337](../1993/105-companies-act-1993.md#DLM322869) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), in which a holding company of a registered bank has a substantial interest.
+- (b) a body incorporated in New Zealand, or an overseas company registered under [section 337](../1993/105-companies-act-1993.md#DLM322869) of the Companies Act 1993, in which a holding company of a registered bank has a substantial interest.
 
 <details><summary>Amendment history</summary>
 
-- Sections 93A to 93C were inserted, as from 21 August 2003, by section [25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 93A: inserted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2690,15 +2688,15 @@ The Bank may, by notice under section [93](#DLM200732), require a registered ban
 
 #### 93B Certain persons may be required to supply information to registered banks
 
-(1) A person referred to in section [93A(a)](#DLM200734) or [(b)](#DLM200734) must, on being required by a registered bank to do so, supply the registered bank with information, data, or forecasts relating to that person in order to enable the registered bank to comply with a notice under section [93](#DLM200732).
+(1) A person referred to in [section 93A(a) or (b)](#DLM200734) must, on being required by a registered bank to do so, supply the registered bank with information, data, or forecasts relating to that person in order to enable the registered bank to comply with a notice under [section 93](#DLM200732).
 
 (2) A person commits an offence if, without lawful justification or excuse, the person fails to comply with this section.
 
-(3) The penalty for an offence against this section is set out in section [156AB](#DLM201565).
+(3) The penalty for an offence against this section is set out in [section 156AB](#DLM201565).
 
 <details><summary>Amendment history</summary>
 
-- Sections 93A to 93C were inserted, as from 21 August 2003, by section [25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 93B: inserted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2706,7 +2704,7 @@ The Bank may, by notice under section [93](#DLM200732), require a registered ban
 
 #### 93C Supply of information by other persons for purposes of prudential supervision
 
-(1) If the Bank has reasonable grounds to believe that a person has information, data, or forecasts that the Bank could require a registered bank or a class of registered banks to supply under section [93](#DLM200732), it may, by notice in writing to that person, require that person to supply the information, data, or forecasts to the Bank.
+(1) If the Bank has reasonable grounds to believe that a person has information, data, or forecasts that the Bank could require a registered bank or a class of registered banks to supply under [section 93](#DLM200732), it may, by notice in writing to that person, require that person to supply the information, data, or forecasts to the Bank.
 
 (2) A notice may specify—
 
@@ -2720,11 +2718,11 @@ The Bank may, by notice under section [93](#DLM200732), require a registered ban
 - (a) fails to comply with any requirements of the Bank under this section; or
 - (b) supplies information or data that the person is required to supply under this section that is false or misleading in a material particular.
 
-(5) The penalty for an offence against this section is set out in section [156AB](#DLM201565).
+(5) The penalty for an offence against this section is set out in [section 156AB](#DLM201565).
 
 <details><summary>Amendment history</summary>
 
-- Sections 93A to 93C were inserted, as from 21 August 2003, by section [25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 93C: inserted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2732,15 +2730,15 @@ The Bank may, by notice under section [93](#DLM200732), require a registered ban
 
 #### 94 Requirement that information, data, or forecasts be audited
 
-(1) The Bank may, by notice in writing, require a registered bank or other person to obtain an audit, by an auditor approved by the Bank, of any information, data, or forecasts that the registered bank or other person, as the case may be, is required to supply under section [93](#DLM200732) or section [93C](#DLM200738).
+(1) The Bank may, by notice in writing, require a registered bank or other person to obtain an audit, by an auditor approved by the Bank, of any information, data, or forecasts that the registered bank or other person, as the case may be, is required to supply under [section 93](#DLM200732) or [section 93C](#DLM200738).
 
 (2) A person commits an offence if, without lawful justification or excuse, the person fails to comply with this section.
 
-(3) The penalty for an offence against this section is set out in section [156AA](#DLM201563).
+(3) The penalty for an offence against this section is set out in [section 156AA](#DLM201563).
 
 <details><summary>Amendment history</summary>
 
-- Sections 94 and 95 were substituted, as from 21 August 2003, by section [25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 94: substituted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2754,35 +2752,35 @@ The Bank may, by notice under section [93](#DLM200732), require a registered ban
 - (b) the financial matters of the registered bank:
 - (c) the prudential matters of the registered bank:
 - (d) any other matters relating to the business, operation, or management of the registered bank:
-- (e) any of the matters referred to in paragraphs [(a) to (d)](#DLM200742) in relation to—
+- (e) any of the matters referred to in paragraphs (a) to (d) in relation to—
   - (i) any associated person of the registered bank:
-  - (ii) a body incorporated in New Zealand, or an overseas company registered under section [337](../1993/105-companies-act-1993.md#DLM322869) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), in which a holding company of the registered bank has a substantial interest.
+  - (ii) a body incorporated in New Zealand, or an overseas company registered under [section 337](../1993/105-companies-act-1993.md#DLM322869) of the Companies Act 1993, in which a holding company of the registered bank has a substantial interest.
 
-(2) A person referred to in subsection [(1)(e)(i)](#DLM200742) or [(e)(ii)](#DLM200742) must, if required to do so by a registered bank, supply information relating to that person in order to enable the registered bank to comply with a notice under this section.
+(2) A person referred to in subsection (1)(e)(i) or (e)(ii) must, if required to do so by a registered bank, supply information relating to that person in order to enable the registered bank to comply with a notice under this section.
 
 (3) A person commits an offence if, without lawful justification or excuse, the person fails to comply with this section.
 
-(4) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(4) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Sections 94 and 95 were substituted, as from 21 August 2003, by section [25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 95: substituted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200744"></a>
 
-#### 95A Bank may require report under section [95](#DLM200742) to be published
+#### 95A Bank may require report under section 95 to be published
 
-(1) The Bank may, by notice in writing to a registered bank, require that the report or series of reports, as the case may be, that has been prepared under section [95](#DLM200742) in relation to the registered bank be published by that registered bank in the form specified in the notice.
+(1) The Bank may, by notice in writing to a registered bank, require that the report or series of reports, as the case may be, that has been prepared under [section 95](#DLM200742) in relation to the registered bank be published by that registered bank in the form specified in the notice.
 
 (2) A registered bank commits an offence if, without lawful justification or excuse, the registered bank fails to comply with this section.
 
-(3) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(3) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Section 95A was inserted, as from 21 August 2003, by section [25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 95A: inserted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2792,15 +2790,15 @@ The Bank may, by notice under section [93](#DLM200732), require a registered ban
 
 Every person who holds, or at any time has held, office as required by any enactment, as an auditor of a registered bank or an associated person of a registered bank, shall disclose to the Bank information relating to the affairs of that registered bank or associated person obtained in the course of holding that office if, in the opinion of that person,—
 
-- (a) The registered bank or associated person is insolvent or is likely to become insolvent or is in serious financial difficulties; and
-- (b) The disclosure of that information is likely to assist, or be relevant to, the exercise by the Bank of its powers under this Part of this Act.
+- (a) the registered bank or associated person is insolvent or is likely to become insolvent or is in serious financial difficulties; and
+- (b) the disclosure of that information is likely to assist, or be relevant to, the exercise by the Bank of its powers under this Part.
 
-1964 No 134 s 38M(1); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [13](11-corporations-investigation-and-management-act-1989.md#DLM144912)
+1964 No 134 s 38M(1); 1986 No 131 s 10; 1989 No 11 s [13](11-corporations-investigation-and-management-act-1989.md#DLM144912)
 
 <details><summary>Amendment history</summary>
 
-- Section 96 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or an associated person of a registered bank” after the words “registered bank” in the first place where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Section 96 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or associated person” after the words “registered bank” in the second and third places where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 96: amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 96(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2808,14 +2806,14 @@ Every person who holds, or at any time has held, office as required by any enact
 
 #### 97 Auditor to inform of intention to disclose
 
-Every auditor shall, before disclosing any information to the Bank under section [96](#DLM200746) of this Act, take reasonable steps to inform the registered bank or associated person of the intention to disclose the information and the nature of the information.
+Every auditor shall, before disclosing any information to the Bank under [section 96](#DLM200746), take reasonable steps to inform the registered bank or associated person of the intention to disclose the information and the nature of the information.
 
 1964 No 134 s 38M(5); 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 97 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by omitting the words “registered bank”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Section 97 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or associated person” after the words “registered bank”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 97 heading: amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 97: amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2823,21 +2821,21 @@ Every auditor shall, before disclosing any information to the Bank under section
 
 #### 98 Protection of auditors
 
-(1) No civil, criminal, or disciplinary proceedings shall lie against any auditor arising from the disclosure in good faith of information to the Bank pursuant to section [96](#DLM200746) of this Act.
+(1) No civil, criminal, or disciplinary proceedings shall lie against any auditor arising from the disclosure in good faith of information to the Bank pursuant to [section 96](#DLM200746).
 
 (2) No tribunal, body, or authority, having jurisdiction in respect of the professional conduct of any auditor shall make any order against, or do any act in relation to, that person in respect of such disclosure.
 
-(3) No information received by the Bank pursuant to section [96](#DLM200746) of this Act shall be admissible in evidence in any proceedings against the auditor concerned.
+(3) No information received by the Bank pursuant to [section 96](#DLM200746) shall be admissible in evidence in any proceedings against the auditor concerned.
 
-(4) Nothing in subsection [(3)](#DLM200752) of this section shall limit the admissibility of any information obtained in any other way.
+(4) Nothing in subsection (3) of this section shall limit the admissibility of any information obtained in any other way.
 
-1964 No 134 s 38M(2); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [15](11-corporations-investigation-and-management-act-1989.md#DLM144914)
+1964 No 134 s 38M(2); 1986 No 131 s 10; 1989 No 11 [s 15](11-corporations-investigation-and-management-act-1989.md#DLM144914)
 
 ### Access to information by home country supervisor
 
 <details><summary>Amendment history</summary>
 
-- The heading “Access to information by home country supervisor” was inserted, as from 21 August 2003, by section [26](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202190) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Heading: inserted, on 21 August 2003, by [section 26](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202190) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2878,15 +2876,15 @@ Every auditor shall, before disclosing any information to the Bank under section
 
 <details><summary>Amendment history</summary>
 
-- Sections 98A and 98B were inserted, as from 21 August 2003, by section [26](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202190) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 98A: inserted, on 21 August 2003, by [section 26](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202190) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200757"></a>
 
-#### 98B Duties of person on receipt of notice under section [98A](#DLM200755)
+#### 98B Duties of person on receipt of notice under section 98A
 
-(1) A person to whom section [98A](#DLM200755) applies must, on receipt of a notice from the Bank under that section, comply with that notice by, as the case may be,—
+(1) A person to whom [section 98A](#DLM200755) applies must, on receipt of a notice from the Bank under that section, comply with that notice by, as the case may be,—
 
 - (a) permitting the home country supervisor to conduct an inspection of that person; or
 - (b) supplying the home country supervisor with the required information, data, or forecasts within the time, and at the place, specified in the notice.
@@ -2896,11 +2894,11 @@ Every auditor shall, before disclosing any information to the Bank under section
 - (a) fails to comply in any respect with any requirements notified by the Bank under this section; or
 - (b) supplies any information or data that the person is required to supply under this section that is false or misleading in a material particular.
 
-(3) The penalty for an offence against this section is set out in section [156AA](#DLM201563).
+(3) The penalty for an offence against this section is set out in [section 156AA](#DLM201563).
 
 <details><summary>Amendment history</summary>
 
-- Sections 98A and 98B were inserted, as from 21 August 2003, by section [26](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202190) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 98B: inserted, on 21 August 2003, by [section 26](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202190) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2912,12 +2910,12 @@ Every auditor shall, before disclosing any information to the Bank under section
 
 (1) This section applies if the Bank has reasonable cause to believe—
 
-- (a) that any information or data published in a disclosure statement by a registered bank under section [81](#DLM200387) or section [83](#DLM200700) is false or misleading in a material particular; or
-- (b) that a registered bank has failed to publish information or data that it is required to publish in a disclosure statement under section [81](#DLM200387) or section [83](#DLM200700); or
-- (c) that any information or data supplied to the Bank by a registered bank under section [93](#DLM200732) is false or misleading in a material particular; or
-- (d) that any information or data supplied by a person to a registered bank under section [93B](#DLM200736) or to the Bank under section [93C](#DLM200738), as the case may be, is false or misleading in a material particular; or
-- (e) that a registered bank or a person, as the case may be, has failed to comply with any requirement to supply information, data, or forecasts under section [93](#DLM200732) or section [93B](#DLM200736) or section [93C](#DLM200738); or
-- (f) that a registered bank has failed to comply with section [95](#DLM200742).
+- (a) that any information or data published in a disclosure statement by a registered bank under [section 81](#DLM200387) or [section 83](#DLM200700) is false or misleading in a material particular; or
+- (b) that a registered bank has failed to publish information or data that it is required to publish in a disclosure statement under [section 81](#DLM200387) or [section 83](#DLM200700); or
+- (c) that any information or data supplied to the Bank by a registered bank under [section 93](#DLM200732) is false or misleading in a material particular; or
+- (d) that any information or data supplied by a person to a registered bank under [section 93B](#DLM200736) or to the Bank under [section 93C](#DLM200738), as the case may be, is false or misleading in a material particular; or
+- (e) that a registered bank or a person, as the case may be, has failed to comply with any requirement to supply information, data, or forecasts under [section 93](#DLM200732) or [section 93B](#DLM200736) or [section 93C](#DLM200738); or
+- (f) that a registered bank has failed to comply with [section 95](#DLM200742).
 
 (2) If this section applies, the Bank may,—
 
@@ -2928,17 +2926,17 @@ Every auditor shall, before disclosing any information to the Bank under section
 
 (4) A registered bank or person commits an offence if, without lawful justification or excuse, the registered bank or person—
 
-- (a) fails to comply with any requirement of the Bank under subsection [(2)(a)](#DLM200760); or
-- (b) supplies any information or data that is required to be supplied under subsection [(2)(a)](#DLM200760) that is false or misleading in a material particular.
+- (a) fails to comply with any requirement of the Bank under subsection (2)(a); or
+- (b) supplies any information or data that is required to be supplied under subsection (2)(a) that is false or misleading in a material particular.
 
 (5) The penalty for an offence against this section is set out,—
 
-- (a) in the case of an offence against subsection [(3)](#DLM200760), in section [156AB](#DLM201565); and
-- (b) in the case of an offence against subsection [(4)](#DLM200760), in section [156AC](#DLM201567).
+- (a) in the case of an offence against subsection (3), in [section 156AB](#DLM201565); and
+- (b) in the case of an offence against subsection (4), in [section 156AC](#DLM201567).
 
 <details><summary>Amendment history</summary>
 
-- Section 99 was substituted, as from 21 August 2003, by section [27](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202194) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 99: substituted, on 21 August 2003, by [section 27](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202194) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2946,21 +2944,21 @@ Every auditor shall, before disclosing any information to the Bank under section
 
 #### 100 Requirements on entering and searching premises
 
-(1) No person appointed pursuant to section [99(2)(b)](#DLM200760) of this Act shall enter and search any premises, or inspect, remove, or take copies of any documents, or extracts from documents, in the possession of, or under the control of, any person, or require the reproduction in usable form of any information recorded or stored in any documents, unless—
+(1) No person appointed pursuant to [section 99(2)(b)](#DLM200760) shall enter and search any premises, or inspect, remove, or take copies of any documents, or extracts from documents, in the possession of, or under the control of, any person, or require the reproduction in usable form of any information recorded or stored in any documents, unless—
 
-- (a) The occupier of the premises, or the person who has possession of the documents, agrees; or
-- (b) That person obtains a warrant under section [106](#DLM200786) of this Act.
+- (a) the occupier of the premises, or the person who has possession of the documents, agrees; or
+- (b) that person obtains a warrant under [section 106](#DLM200786).
 
-(2) Every person authorised to enter and search any premises pursuant to a warrant obtained under section [106](#DLM200786) of this Act shall, on first entering those premises, and, if requested, at any subsequent time, produce—
+(2) Every person authorised to enter and search any premises pursuant to a warrant obtained under [section 106](#DLM200786) shall, on first entering those premises, and, if requested, at any subsequent time, produce—
 
-- (a) Evidence of that person's authority to enter the premises; and
-- (b) Evidence of that person's identity.
+- (a) evidence of that person's authority to enter the premises; and
+- (b) evidence of that person's identity.
 
-1964 No 134 s 38N(2), (7); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [18](11-corporations-investigation-and-management-act-1989.md#DLM144918)
+1964 No 134 s 38N(2), (7); 1986 No 131 s 10; 1989 No 11 s [18](11-corporations-investigation-and-management-act-1989.md#DLM144918)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “section 99(2)(b)” for the expression “section 99(1)(e)”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 100(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2970,15 +2968,13 @@ Every auditor shall, before disclosing any information to the Bank under section
 
 #### 101 Investigation of affairs of registered bank
 
-Where the Bank is satisfied that it is necessary or desirable for the purpose of determining whether or not to exercise the powers conferred under section [113](#DLM201206) or section [117](#DLM201224) of this Act that an investigation of the affairs of any registered bank or associated person of a registered bank should be carried out, the Bank may appoint, in writing, any person to carry out an investigation of the affairs of that registered bank or associated person of that registered bank.
+Where the Bank is satisfied that it is necessary or desirable for the purpose of determining whether or not to exercise the powers conferred under section [113](#DLM201206) or [section 117](#DLM201224) that an investigation of the affairs of any registered bank or associated person of a registered bank should be carried out, the Bank may appoint, in writing, any person to carry out an investigation of the affairs of that registered bank or associated person of that registered bank.
 
-1964 No 134 s 380(1); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [19](11-corporations-investigation-and-management-act-1989.md#DLM144920)
+1964 No 134 s 38O(1); 1986 No 131 s 10; 1989 No 11 [s 19](11-corporations-investigation-and-management-act-1989.md#DLM144920)
 
 <details><summary>Amendment history</summary>
 
-- Section 101 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “113” for the expression “111”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Section 101 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or associated person of a registered bank” after the words “registered bank” in the first place where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Section 101 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or associated person of that registered bank”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 101: amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2986,30 +2982,36 @@ Where the Bank is satisfied that it is necessary or desirable for the purpose of
 
 #### 102 Powers of person appointed to carry out investigation
 
-(1) Any person appointed under section [101](#DLM200765) of this Act may, for the purposes of carrying out an investigation of the affairs of a registered bank or associated person of a registered bank,—
+(1) Any person appointed under [section 101](#DLM200765) may, for the purposes of carrying out an investigation of the affairs of a registered bank or associated person of a registered bank,—
 
-- (a) By notice in writing, require that registered bank or associated person, or any officer or employee of that registered bank or associated person, or any other person, to—
-  - (i) Supply any information or data relating to the business, operation, and management of the registered bank or associated person:
-  - (ii) Produce for inspection any documents of, or relating to, the business, operation, and management of that registered bank or associated person in the custody, or under the control, of that registered bank or associated person, officer, employee, or person:
-  - (iii) Where necessary, reproduce in usable form any information recorded or stored in such documents:
-- (b) Take copies of any documents produced for inspection under paragraph [(a)](#DLM200769) of this subsection:
-- (c) Require any officer or employee of that registered bank or associated person, or any other person, to answer any question relating to the business, operation, and management of that registered bank or associated person.
+- (a) by notice in writing, require that registered bank or associated person, or any officer or employee of that registered bank or associated person, or any other person, to—
+  - (i) supply any information or data relating to the business, operation, and management of the registered bank or associated person:
+  - (ii) produce for inspection any documents of, or relating to, the business, operation, and management of that registered bank or associated person in the custody, or under the control, of that registered bank or associated person, officer, employee, or person:
+  - (iii) where necessary, reproduce in usable form any information recorded or stored in such documents:
+- (b) take copies of any documents produced for inspection under paragraph (a):
+- (c) require any officer or employee of that registered bank or associated person, or any other person, to answer any question relating to the business, operation, and management of that registered bank or associated person.
 
-(1A) Any questioning under subsection [(1)(c)](#DLM200769) may be carried out by any person appointed under section [101](#DLM200765), or a barrister or solicitor acting on behalf of that person, who may require the person who is subject to the questioning to take an oath or make an affirmation.
+(1A) Any questioning under subsection (1)(c) may be carried out by any person appointed under [section 101](#DLM200765), or a barrister or solicitor acting on behalf of that person, who may require the person who is subject to the questioning to take an oath or make an affirmation.
 
-(2) Subject to section [104](#DLM200779) of this Act, any person appointed under section [101](#DLM200765) of this Act may, for the purposes of carrying out an investigation of the affairs of the registered bank or associated person, at any time,—
+(2) Subject to [section 104](#DLM200779), any person appointed under [section 101](#DLM200765) may, for the purposes of carrying out an investigation of the affairs of the registered bank or associated person, at any time,—
 
-- (a) Enter and search any premises:
-- (b) Inspect, remove, and take copies of any documents, or extracts from documents, relating to the business, operation, and management of that registered bank or associated person in the possession, or under the control, of any person:
-- (c) If necessary, require any person to reproduce in usable form any information recorded or stored in those documents.
+- (a) enter and search any premises:
+- (b) inspect, remove, and take copies of any documents, or extracts from documents, relating to the business, operation, and management of that registered bank or associated person in the possession, or under the control, of any person:
+- (c) if necessary, require any person to reproduce in usable form any information recorded or stored in those documents.
 
-1964 No 134 s 380(2), (4); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [21](11-corporations-investigation-and-management-act-1989.md#DLM144922)
+1964 No 134 s 38O(2), (4); 1986 No 131 s 10; 1989 No 11 [s 21](11-corporations-investigation-and-management-act-1989.md#DLM144922)
 
 <details><summary>Amendment history</summary>
 
-- Section 102 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or associated person of a registered bank” after the words “registered bank” in the first place where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Section 102 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or associated person” after the words “registered bank” in each subsequent place where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1A) was inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 102(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 102(1)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 102(1)(a)(i): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 102(1)(a)(ii): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 102(1)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 102(1)(c): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 102(1A): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 102(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 102(2)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3019,26 +3021,26 @@ Where the Bank is satisfied that it is necessary or desirable for the purpose of
 
 (1) Every person commits an offence against this Act who, without lawful justification or excuse,—
 
-- (a) Hinders, obstructs, or delays any person appointed to carry out an investigation under section [101](#DLM200765) of this Act in carrying out that investigation; or
-- (b) Refuses to answer any question put to him or her under section [102](#DLM200769) of this Act; or
-- (c) Supplies any information, or provides an answer to any question, required to be supplied or provided pursuant to section [102](#DLM200769) of this Act which is false or misleading in a material particular.
+- (a) hinders, obstructs, or delays any person appointed to carry out an investigation under [section 101](#DLM200765) in carrying out that investigation; or
+- (b) refuses to answer any question put to him or her under [section 102](#DLM200769); or
+- (c) supplies any information, or provides an answer to any question, required to be supplied or provided pursuant to [section 102](#DLM200769) which is false or misleading in a material particular.
 
 (2) Every registered bank or associated person of the registered bank commits an offence against this Act if, without lawful justification or excuse,—
 
-- (a) It fails to comply with any requirement of a person appointed to carry out an investigation under section [101](#DLM200765) of this Act; or
-- (b) It supplies any information or data, or provides an answer to any question, required to be supplied or provided pursuant to section [102(1)](#DLM200769) of this Act which is false or misleading in a material particular.
+- (a) it fails to comply with any requirement of a person appointed to carry out an investigation under [section 101](#DLM200765); or
+- (b) it supplies any information or data, or provides an answer to any question, required to be supplied or provided pursuant to [section 102(1)](#DLM200769) which is false or misleading in a material particular.
 
-(3) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(3) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
-1964 No 134 s 380(11), (12), (13); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [20](11-corporations-investigation-and-management-act-1989.md#DLM144921)
+1964 No 134 s 38O(11), (12), (13); 1986 No 131 s 10; 1989 No 11 [s 20](11-corporations-investigation-and-management-act-1989.md#DLM144921)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by omitting the words “by that person”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1)(c) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “, or provides an answer to any question, required to be supplied or provided” for the words “required to be supplied”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or associated person of the registered bank” after the words “registered bank”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2)(b) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “, or provides an answer to any question, required to be supplied or provided” for the words “required to be supplied”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3) was substituted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 103(1)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 103(1)(c): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 103(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 103(2)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 103(3): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3046,19 +3048,19 @@ Where the Bank is satisfied that it is necessary or desirable for the purpose of
 
 #### 104 Requirements to be complied with by person carrying out investigation
 
-(1) Any person who exercises any powers conferred by section [102(1)](#DLM200769) of this Act shall, if requested, produce the instrument of that person's appointment under section [101](#DLM200765) of this Act.
+(1) Any person who exercises any powers conferred by [section 102(1)](#DLM200769) shall, if requested, produce the instrument of that person's appointment under [section 101](#DLM200765).
 
-(2) No person who exercises any powers conferred by section [102(2)](#DLM200769) of this Act shall enter and search any premises, or inspect, remove, and take copies of any documents or extracts from documents, or require the reproduction in usable form of any information recorded or stored in documents, unless—
+(2) No person who exercises any powers conferred by [section 102(2)](#DLM200769) shall enter and search any premises, or inspect, remove, and take copies of any documents or extracts from documents, or require the reproduction in usable form of any information recorded or stored in documents, unless—
 
-- (a) The occupier of the premises, or the person who has possession of the documents, agrees; or
-- (b) That person obtains a warrant under section [106](#DLM200786) of this Act.
+- (a) the occupier of the premises, or the person who has possession of the documents, agrees; or
+- (b) that person obtains a warrant under [section 106](#DLM200786).
 
-(3) Every person authorised to enter and search any premises pursuant to a warrant obtained under section [106](#DLM200786) of this Act shall, on first entering those premises and, if requested, at any subsequent time, produce—
+(3) Every person authorised to enter and search any premises pursuant to a warrant obtained under [section 106](#DLM200786) shall, on first entering those premises and, if requested, at any subsequent time, produce—
 
-- (a) Evidence of that person's authority to enter the premises; and
-- (b) Evidence of that person's identity.
+- (a) evidence of that person's authority to enter the premises; and
+- (b) evidence of that person's identity.
 
-1964 No 134 s 380(3), (5), (9); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [22](11-corporations-investigation-and-management-act-1989.md#DLM144923)
+1964 No 134 s 38O(3), (5), (9); 1986 No 131 s 10; 1989 No 11 [s 22](11-corporations-investigation-and-management-act-1989.md#DLM144923)
 
 ### Miscellaneous provisions
 
@@ -3068,58 +3070,61 @@ Where the Bank is satisfied that it is necessary or desirable for the purpose of
 
 (1) This section applies to—
 
-- (a) Information, data, and forecasts supplied or disclosed to, or obtained by,—
-  - (i) The Bank:
-  - (ii) A person appointed under section [99(2)(b)](#DLM200760), section [101](#DLM200765), or section [119](#DLM201233) of this Act—
+- (a) information, data, and forecasts supplied or disclosed to, or obtained by,—
+  - (i) the Bank:
+  - (ii) a person appointed under [section 99(2)(b)](#DLM200760), [section 101](#DLM200765), or [section 119](#DLM201233)—
 
-  under, or for the purposes of, or in connection with the exercise of powers conferred by, this Part of this Act:
+  under, or for the purposes of, or in connection with the exercise of powers conferred by, this Part:
 
-- (b) Information and data derived from or based upon information, data, and forecasts referred to in paragraph [(a)](#DLM200781) of this subsection:
-- (c) Information relating to the exercise, or possible exercise, of the powers conferred by this Part of this Act.
+- (b) information and data derived from or based upon information, data, and forecasts referred to in paragraph (a):
+- (c) information relating to the exercise, or possible exercise, of the powers conferred by this Part.
 
-(2) Information, data, and forecasts to which this section applies shall not be published or disclosed by the Bank, any officer or employee of the Bank, or a person appointed under section [99(2)(b)](#DLM200760), section [101](#DLM200765), or section [119](#DLM201233) of this Act, except—
+(2) Information, data, and forecasts to which this section applies shall not be published or disclosed by the Bank, any officer or employee of the Bank, or a person appointed under [section 99(2)(b)](#DLM200760), [section 101](#DLM200765), or [section 119](#DLM201233), except—
 
-- (a) With the consent of the person to whom the information relates:
-- (b) To the extent that the information is available to the public under any Act, other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or is otherwise publicly available information:
-- (c) In statistical or summary form arranged in such a manner as to prevent any information published or disclosed from being identified by any person as relating to any particular person:
-- (d) For the purposes of, or in connection with, the exercise of powers conferred by this Part of this Act:
-- (e) In connection with any proceedings for an offence against this Act:
-- (f) To any central bank, authority, or body in any other country which exercises functions corresponding to or similar to those conferred on the Bank under this Part of this Act for the purposes of the exercise by that central bank, authority, or body of those functions:
-- (g) To any person whom the Bank is satisfied has a proper interest in receiving such information.
+- (a) with the consent of the person to whom the information relates:
+- (b) to the extent that the information is available to the public under any Act, other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or is otherwise publicly available information:
+- (c) in statistical or summary form arranged in such a manner as to prevent any information published or disclosed from being identified by any person as relating to any particular person:
+- (d) for the purposes of, or in connection with, the exercise of powers conferred by this Part:
+- (e) in connection with any proceedings for an offence against this Act:
+- (f) to any central bank, authority, or body in any other country which exercises functions corresponding to or similar to those conferred on the Bank under this Part for the purposes of the exercise by that central bank, authority, or body of those functions:
+- (g) to any person whom the Bank is satisfied has a proper interest in receiving such information.
 
-(3) No information, data, or forecasts shall be published or disclosed pursuant to paragraph [(f)](#DLM200781) or paragraph [(g)](#DLM200781) of subsection (2) of this section unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of the information, data, or forecasts published or disclosed.
+(3) No information, data, or forecasts shall be published or disclosed pursuant to paragraph (f) or paragraph (g) of subsection (2) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of the information, data, or forecasts published or disclosed.
 
-(4) No officer or employee of the Bank and no person appointed under section [99(2)(b)](#DLM200760), section [101](#DLM200765), or section [119](#DLM201233) of this Act shall use any information, data, or forecasts to which this section applies for a purpose not connected with the purpose for which such information, data, or forecasts was, or were, supplied, disclosed, or obtained.
+(4) No officer or employee of the Bank and no person appointed under [section 99(2)(b)](#DLM200760), [section 101](#DLM200765), or [section 119](#DLM201233) shall use any information, data, or forecasts to which this section applies for a purpose not connected with the purpose for which such information, data, or forecasts was, or were, supplied, disclosed, or obtained.
 
-(5) No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection [(2)(d)](#DLM200781) of this section shall publish, disclose, or use such information, data, or forecasts except—
+(5) No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection (2)(d) shall publish, disclose, or use such information, data, or forecasts except—
 
-- (a) For the purposes of, or in connection with the exercise of powers conferred by, this Part of this Act; and
-- (b) In accordance with such conditions as may be specified by the Bank.
+- (a) for the purposes of, or in connection with the exercise of powers conferred by, this Part; and
+- (b) in accordance with such conditions as may be specified by the Bank.
 
-(6) No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection [(2)(a)](#DLM200781) or subsection [(2)(g)](#DLM200781) of this section, shall publish, disclose, or use such information, data, or forecasts unless the publication, disclosure, or use is—
+(6) No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection (2)(a) or subsection (2)(g), shall publish, disclose, or use such information, data, or forecasts unless the publication, disclosure, or use is—
 
-- (a) Authorised by the Bank; or
-- (b) Necessary or desirable in connection with the exercise of any function or power conferred by any enactment.
+- (a) authorised by the Bank; or
+- (b) necessary or desirable in connection with the exercise of any function or power conferred by any enactment.
 
-(7) A person referred to in subsection [(7A)](#DLM200781) commits an offence if the person contravenes this section.
+(7) A person referred to in subsection (7A) commits an offence if the person contravenes this section.
 
 (7A) The persons are—
 
 - (a) any officer or employee of the Bank; or
-- (b) a person appointed under section [99(2)(b)](#DLM200760), section [101](#DLM200765), or section [119](#DLM201233).
+- (b) a person appointed under [section 99(2)(b)](#DLM200760), [section 101](#DLM200765), or [section 119](#DLM201233).
 
-(7B) The penalty for an offence against this section is set out in section [156AA](#DLM201563).
+(7B) The penalty for an offence against this section is set out in [section 156AA](#DLM201563).
 
 (8) Nothing in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or any other Act, other than this Act, applies to information, data, and forecasts to which this section applies whether or not such information, data, and forecasts has or have been published or disclosed to any person pursuant to this section.
 
-1964 No 134 s 38P; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [23](11-corporations-investigation-and-management-act-1989.md#DLM144925)
+1964 No 134 s 38P; 1986 No 131 s 10; 1989 No 11 [s 23](11-corporations-investigation-and-management-act-1989.md#DLM144925)
 
 <details><summary>Amendment history</summary>
 
-- Section 105 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “section 99(2)(b), section 101, or section 119” for the words “section 99(1)(e) or section 101” in each place where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2)(b) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “or is otherwise publicly available information” for the words “or in a public document”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (7) was substituted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsections (7A) (7B) were inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 105(1)(a)(ii): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(2)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(7): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(7A): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(7B): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3129,29 +3134,31 @@ Where the Bank is satisfied that it is necessary or desirable for the purpose of
 
 (1) A Judge of the High Court who is satisfied, on application in writing made on oath, that there are reasonable grounds for believing—
 
-- (aaa) that any information or data published in a disclosure statement by a registered bank under section [81](#DLM200387) or section [83](#DLM200700) is false or misleading in a material particular; or
-- (aa) that a registered bank has failed to publish information that it is required to publish in a disclosure statement under section [81](#DLM200387) or section [83](#DLM200700); or
-- (a) That any information or data supplied to the Bank by a registered bank pursuant to section [93](#DLM200732) of this Act is false or misleading in a material particular; or
-- (b) That a registered bank has failed to comply with any requirement to supply information, data, or forecasts pursuant to section [93](#DLM200732) of this Act; or
-- (ba) that any information or data supplied by a person to a registered bank under section [93B](#DLM200736) or to the Bank under section [93C](#DLM200738), as the case may be, is false or misleading in a material particular; or
-- (bb) that a person has failed to comply with any requirement to supply information, data, or forecasts to a registered bank under section [93B](#DLM200736), or to the Bank under section [93C](#DLM200738) as the case may be; or
-- (c) That a registered bank has failed to comply with section [95](#DLM200742) of this Act—
+- (aaa) that any information or data published in a disclosure statement by a registered bank under [section 81](#DLM200387) or [section 83](#DLM200700) is false or misleading in a material particular; or
+- (aa) that a registered bank has failed to publish information that it is required to publish in a disclosure statement under [section 81](#DLM200387) or [section 83](#DLM200700); or
+- (a) that any information or data supplied to the Bank by a registered bank pursuant to [section 93](#DLM200732) is false or misleading in a material particular; or
+- (b) that a registered bank has failed to comply with any requirement to supply information, data, or forecasts pursuant to [section 93](#DLM200732); or
+- (ba) that any information or data supplied by a person to a registered bank under [section 93B](#DLM200736) or to the Bank under [section 93C](#DLM200738), as the case may be, is false or misleading in a material particular; or
+- (bb) that a person has failed to comply with any requirement to supply information, data, or forecasts to a registered bank under [section 93B](#DLM200736), or to the Bank under [section 93C](#DLM200738) as the case may be; or
+- (c) that a registered bank has failed to comply with [section 95](#DLM200742)—
 
-may issue a warrant, in terms of section [107](#DLM200792) of this Act, to a person appointed pursuant to section [99(2)(b)](#DLM200760) of this Act.
+may issue a warrant, in terms of [section 107](#DLM200792), to a person appointed pursuant to [section 99(2)(b)](#DLM200760).
 
-(2) A Judge of the High Court who is satisfied, on application in writing made on oath, that there are reasonable grounds for believing that it is necessary for the purpose of determining whether to exercise the powers conferred under section [113](#DLM201206) or section [117](#DLM201224) of this Act that an investigation of the affairs of a registered bank should be carried out, may issue a warrant, in terms of section [107](#DLM200792) of this Act, to a person appointed under section [101](#DLM200765) of this Act.
+(2) A Judge of the High Court who is satisfied, on application in writing made on oath, that there are reasonable grounds for believing that it is necessary for the purpose of determining whether to exercise the powers conferred under [section 113](#DLM201206) or [section 117](#DLM201224) that an investigation of the affairs of a registered bank should be carried out, may issue a warrant, in terms of [section 107](#DLM200792), to a person appointed under [section 101](#DLM200765).
 
-(3) A warrant issued under subsection [(1)](#DLM200786) must identify the paragraph in that subsection under which it has been issued.
+(3) A warrant issued under subsection (1) must identify the paragraph in that subsection under which it has been issued.
 
-1964 No 134 ss 38N(3), (5), 380(6); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [24](11-corporations-investigation-and-management-act-1989.md#DLM144926)
+1964 No 134 ss 38N(3), (5), 38O(6); 1986 No 131 s 10; 1989 No 11 [s 24](11-corporations-investigation-and-management-act-1989.md#DLM144926)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 21 August 2003, by section [28(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “99(2)(b)” for the expression “99(1)(e)”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1)(aaa) and (1)(aa) was inserted, as from 21 August 2003, by section [28(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1)(ba) and (1)(bb) was inserted, as from 21 August 2003, by section [28(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2) was amended, as from 21 August 2003, by section [28(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “113” for the expression “111”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3) was substituted, as from 21 August 2003, by section [28(5)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 106(1): amended, on 21 August 2003, by [section 28(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1)(aaa): inserted, on 21 August 2003, by [section 28(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1)(aa): inserted, on 21 August 2003, by [section 28(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1)(ba): inserted, on 21 August 2003, by [section 28(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(1)(bb): inserted, on 21 August 2003, by [section 28(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(2): amended, on 21 August 2003, by [section 28(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 106(3): substituted, on 21 August 2003, by [section 28(5)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202196) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3159,72 +3166,73 @@ may issue a warrant, in terms of section [107](#DLM200792) of this Act, to a per
 
 #### 107 Effect of warrant
 
-(1) Every warrant issued under section [106](#DLM200786) of this Act authorises the person named in it, at any time and, if necessary, by force, to—
+(1) Every warrant issued under [section 106](#DLM200786) authorises the person named in it, at any time and, if necessary, by force, to—
 
-- (a) Enter and search the premises named in it:
-- (b) Inspect, remove, and take copies of documents or extracts from documents relating to the business, operation and management of the registered bank in the possession, or under the control, of any person:
-- (c) Where necessary, require any information recorded or stored in those documents to be reproduced in usable form.
+- (a) enter and search the premises named in it:
+- (b) inspect, remove, and take copies of documents or extracts from documents relating to the business, operation and management of the registered bank in the possession, or under the control, of any person:
+- (c) where necessary, require any information recorded or stored in those documents to be reproduced in usable form.
 
 (2) The warrant shall continue in force for a period of 1 month or until the purpose for which it was granted has been satisfied, whichever is the lesser.
 
 (3) Every person named in the warrant shall, as soon as practicable after removing any documents or extracts from documents from any premises, supply a copy of the documents or extracts to the person from whom the documents or extracts were removed.
 
-1964 No 134 ss 38N(4), (6), (8), 380(7), (8), (10)
+1964 No 134 ss 38N(4), (6), (8), 38O(7), (8), (10)
 
 <a id="DLM200793"></a>
 
 #### 108 Effect of proceedings
 
-(1) Where any person commences any proceedings in any court in respect of the exercise of any powers conferred by section [99](#DLM200760) or section [101](#DLM200765) or section [102](#DLM200769) of this Act, until a final decision in relation to those proceedings is given, the powers may be, or may continue to be, exercised as if no such proceedings had been commenced, and no person shall be excused from fulfilling any obligation under those sections by reason of those proceedings.
+(1) Where any person commences any proceedings in any court in respect of the exercise of any powers conferred by [section 99](#DLM200760) or [section 101](#DLM200765) or [section 102](#DLM200769), until a final decision in relation to those proceedings is given, the powers may be, or may continue to be, exercised as if no such proceedings had been commenced, and no person shall be excused from fulfilling any obligation under those sections by reason of those proceedings.
 
 (2) This section shall apply notwithstanding the provisions of any other Act or any rule of law.
 
-1964 No 134 ss 38N(11), 380(14); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [26](11-corporations-investigation-and-management-act-1989.md#DLM144928)
+1964 No 134 ss 38N(11), 38O(14); 1986 No 131 s 10; 1989 No 11 [s 26](11-corporations-investigation-and-management-act-1989.md#DLM144928)
 
 <a id="DLM200794"></a>
 
-#### 109 Effect of final decision that exercise of powers under section [99](#DLM200760) unlawful
+#### 109 Effect of final decision that exercise of powers under section 99 unlawful
 
-In any case where it is declared in a final decision given in any proceedings in respect of the exercise of powers conferred by section [99](#DLM200760) of this Act that the exercise of any powers conferred by that section is unlawful, to the extent to which the exercise of those powers is declared unlawful,—
+In any case where it is declared in a final decision given in any proceedings in respect of the exercise of powers conferred by [section 99](#DLM200760) that the exercise of any powers conferred by that section is unlawful, to the extent to which the exercise of those powers is declared unlawful,—
 
-- (a) The Bank shall ensure that forthwith after the decision of the Court is given—
-  - (i) Any information and data supplied by the registered bank pursuant to subsection [(2)(a)](#DLM200760) of that section is destroyed:
-  - (ii) Any documents or extracts from documents obtained pursuant to an inspection made under subsection [(2)(b)](#DLM200760) of that section are returned to the person previously having possession of those documents or previously having them under his or her control and any copies of such documents or extracts are destroyed:
-  - (iii) Any information derived from or based upon any such information and data or documents or extracts is destroyed:
-- (b) No information and data supplied by the registered bank pursuant to subsection [(2)(a)](#DLM200760) of that section, and no documents or extracts from documents obtained pursuant to an inspection made under subsection [(2)(b)](#DLM200760) of that section, shall be—
-  - (i) Admissible in evidence in any proceedings:
-  - (ii) Used in connection with the exercise of any power conferred by section [113](#DLM201206) or section [117](#DLM201224) of this Act.
+- (a) the Bank shall ensure that forthwith after the decision of the court is given—
+  - (i) any information and data supplied by the registered bank pursuant to subsection (2)(a) of that section is destroyed:
+  - (ii) any documents or extracts from documents obtained pursuant to an inspection made under subsection (2)(b) of that section are returned to the person previously having possession of those documents or previously having them under his or her control and any copies of such documents or extracts are destroyed:
+  - (iii) any information derived from or based upon any such information and data or documents or extracts is destroyed:
+- (b) no information and data supplied by the registered bank pursuant to subsection (2)(a) of that section, and no documents or extracts from documents obtained pursuant to an inspection made under subsection (2)(b) of that section, shall be—
+  - (i) admissible in evidence in any proceedings:
+  - (ii) used in connection with the exercise of any power conferred by [section 113](#DLM201206) or [section 117](#DLM201224).
 
-1964 No 134 s 38N(12); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [27](11-corporations-investigation-and-management-act-1989.md#DLM144929)
+1964 No 134 s 38N(12); 1986 No 131 s 10; 1989 No 11 [s 27](11-corporations-investigation-and-management-act-1989.md#DLM144929)
 
 <details><summary>Amendment history</summary>
 
-- Section 109 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “subsection (2)(a)” for the expression “subsection (1)(c)” in both place where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Section 109 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “subsection (2)(b)” for the expression “subsection (1)(d)” in both place where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Paragraph (b)(ii) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “113” for the expression “111”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 109(a)(i): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 109(a)(ii): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 109(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 109(b)(ii): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM200798"></a>
 
-#### 110 Effect of final decision that exercise of powers under section [101](#DLM200765) or section [102](#DLM200769) unlawful
+#### 110 Effect of final decision that exercise of powers under section 101 or section 102 unlawful
 
-In any case where it is declared in a final decision given in any proceedings in respect of the exercise of powers conferred by section [101](#DLM200765) or section [102](#DLM200769) of this Act that the exercise of any powers conferred by those sections is unlawful, to the extent to which the exercise of those powers is declared unlawful,—
+In any case where it is declared in a final decision given in any proceedings in respect of the exercise of powers conferred by [section 101](#DLM200765) or [section 102](#DLM200769) that the exercise of any powers conferred by those sections is unlawful, to the extent to which the exercise of those powers is declared unlawful,—
 
-- (a) The Bank shall ensure that forthwith after the decision of the Court is given—
-  - (i) Any information or data obtained pursuant to section [102(1)(a)](#DLM200769) of this Act is destroyed:
-  - (ii) Any documents produced for inspection pursuant to section [102(1)(a)](#DLM200769) of this Act are returned to the person previously having possession of the documents or previously having the documents under his or her control and any copies of such documents or extracts from documents are destroyed:
-  - (iii) Any documents or extracts from documents obtained pursuant to an inspection made under section [102(2)](#DLM200769) of this Act are returned to the person previously having possession of those documents or previously having them under his or her control and any copies of such documents or extracts from documents are destroyed:
-  - (iv) Any information derived from or based upon any such information, documents, or extracts is destroyed:
-- (b) No information or data obtained or documents produced for inspection pursuant to section [102(1)(a)](#DLM200769) of this Act and no documents or extracts from documents obtained pursuant to an inspection made under section [102(2)](#DLM200769) of this Act shall be—
-  - (i) Admissible in evidence in any proceedings:
-  - (ii) Used in connection with the exercise of any power conferred by section [113](#DLM201206) or section [117](#DLM201224) of this Act.
+- (a) the Bank shall ensure that forthwith after the decision of the court is given—
+  - (i) any information or data obtained pursuant to [section 102(1)(a)](#DLM200769) is destroyed:
+  - (ii) any documents produced for inspection pursuant to [section 102(1)(a)](#DLM200769) are returned to the person previously having possession of the documents or previously having the documents under his or her control and any copies of such documents or extracts from documents are destroyed:
+  - (iii) any documents or extracts from documents obtained pursuant to an inspection made under [section 102(2)](#DLM200769) are returned to the person previously having possession of those documents or previously having them under his or her control and any copies of such documents or extracts from documents are destroyed:
+  - (iv) any information derived from or based upon any such information, documents, or extracts is destroyed:
+- (b) no information or data obtained or documents produced for inspection pursuant to [section 102(1)(a)](#DLM200769) and no documents or extracts from documents obtained pursuant to an inspection made under section 102(2) shall be—
+  - (i) admissible in evidence in any proceedings:
+  - (ii) used in connection with the exercise of any power conferred by [section 113](#DLM201206) or [section 117](#DLM201224).
 
-1964 No 134 s 380(15); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [28](11-corporations-investigation-and-management-act-1989.md#DLM144930)
+1964 No 134 s 38O(15); 1986 No 131 s 10; 1989 No 11 [s 28](11-corporations-investigation-and-management-act-1989.md#DLM144930)
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b)(ii) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “113” for the expression “111”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 110(b)(ii): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3232,7 +3240,7 @@ In any case where it is declared in a final decision given in any proceedings in
 
 <details><summary>Amendment history</summary>
 
-- The heading “Reserve Bank may give directions” was substituted for the heading “Registered banks may be required to consult with Reserve Bank”, as from 21 August 2003, by section [29](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202197) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Heading: substituted, on 21 August 2003, by [section 29](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202197) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3242,7 +3250,7 @@ In any case where it is declared in a final decision given in any proceedings in
 
 <details><summary>Amendment history</summary>
 
-- Sections 111 and 112 were repealed, as from 21 August 2003, by section [29](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202197) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 111: repealed, on 21 August 2003, by [section 29](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202197) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3254,7 +3262,7 @@ In any case where it is declared in a final decision given in any proceedings in
 
 <details><summary>Amendment history</summary>
 
-- Sections 111 and 112 were repealed, as from 21 August 2003, by section [29](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202197) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 112: repealed, on 21 August 2003, by [section 29](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202197) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3291,11 +3299,11 @@ In any case where it is declared in a final decision given in any proceedings in
 - (b) replace a direction with another direction; or
 - (c) revoke a direction.
 
-(5) To avoid doubt, the Bank may exercise the power conferred by subsection [(1)](#DLM201206) by giving a direction to a registered bank in respect of an associated person of that registered bank, and vice versa.
+(5) To avoid doubt, the Bank may exercise the power conferred by subsection (1) by giving a direction to a registered bank in respect of an associated person of that registered bank, and vice versa.
 
 <details><summary>Amendment history</summary>
 
-- Section 113 was substituted, as from 21 August 2003, by section [30](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202198) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 113: substituted, on 21 August 2003, by [section 30](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202198) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3303,7 +3311,7 @@ In any case where it is declared in a final decision given in any proceedings in
 
 #### 113A Scope of directions
 
-A direction given under section [113](#DLM201206) may require a registered bank or an associated person of a registered bank to—
+A direction given under [section 113](#DLM201206) may require a registered bank or an associated person of a registered bank to—
 
 - (a) consult with the Bank immediately, and from time to time, about the circumstances of the registered bank or of an associated person of the registered bank and the methods of resolving any difficulties facing the registered bank or the associated person; or
 - (b) carry on business, or any part of its business, in accordance with the direction; or
@@ -3317,7 +3325,7 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 <details><summary>Amendment history</summary>
 
-- Sections 113A and 113B were inserted, as from 21 August 2003, by section [30](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202198) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 113A: inserted, on 21 August 2003, by [section 30](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202198) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3327,7 +3335,7 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 (1) This section applies if the Bank has reasonable grounds to believe that—
 
-- (a) any of the circumstances referred to in section [113(1)](#DLM201206) exists; and
+- (a) any of the circumstances referred to in [section 113(1)](#DLM201206) exists; and
 - (b) it is necessary to remove, replace, or appoint a director of a registered bank or of an associated person of a registered bank.
 
 (2) If this section applies, the Bank may—
@@ -3337,18 +3345,18 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 (3) The Bank must—
 
-- (a) obtain the consent of the Minister before exercising the power conferred by subsection [(2)](#DLM201210); and
+- (a) obtain the consent of the Minister before exercising the power conferred by subsection (2); and
 - (b) exercise that power by giving notice in writing to—
   - (i) the director or the person concerned; and
   - (ii) if applicable, the Registrar of Companies.
 
-(4) A notice given under subsection [(3)(b)(ii)](#DLM201210) is sufficient compliance with section [159](../1993/105-companies-act-1993.md#DLM320802) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) as long as the notice is accompanied by the form of consent and certificate required under section [152](../1993/105-companies-act-1993.md#DLM320694) of that Act.
+(4) A notice given under subsection (3)(b)(ii) is sufficient compliance with [section 159](../1993/105-companies-act-1993.md#DLM320802) of the Companies Act 1993 as long as the notice is accompanied by the form of consent and certificate required under [section 152](../1993/105-companies-act-1993.md#DLM320694) of that Act.
 
 (5) This section has effect despite any enactment, rule of law, or the terms of the constitution of, or the instrument or contract creating, a registered bank or an associated person of a registered bank.
 
 <details><summary>Amendment history</summary>
 
-- Sections 113A and 113B were inserted, as from 21 August 2003, by section [30](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202198) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 113B: inserted, on 21 August 2003, by [section 30](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202198) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3356,17 +3364,17 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 #### 114 Offence to contravene directions
 
-(1) Every person commits an offence against this Act who, being a registered bank or associated person, without lawful justification or excuse, contravenes, or fails to comply with, a direction under section [113](#DLM201206) of this Act.
+(1) Every person commits an offence against this Act who, being a registered bank or associated person, without lawful justification or excuse, contravenes, or fails to comply with, a direction under [section 113](#DLM201206).
 
-(2) Every person commits an offence against this Act who, being an officer or employee of a registered bank or of an associated person, without lawful justification or excuse, obstructs, hinders or prevents that registered bank or associated person giving effect to any direction given under section [113](#DLM201206) of this Act.
+(2) Every person commits an offence against this Act who, being an officer or employee of a registered bank or of an associated person, without lawful justification or excuse, obstructs, hinders or prevents that registered bank or associated person giving effect to any direction given under [section 113](#DLM201206).
 
-(3) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(3) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
-1964 No 134 s 38Q(11), (12); [1986 No 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md); [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [35](11-corporations-investigation-and-management-act-1989.md#DLM144938)
+1964 No 134 s 38Q(11), (12); 1986 No 134 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md); 1989 No 11 [s 35](11-corporations-investigation-and-management-act-1989.md#DLM144938)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 114(3): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3374,29 +3382,31 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 #### 115 Offence to disclose giving of direction
 
-(1) Subject to subsections [(2)](#DLM201214) and [(3)](#DLM201214) of this section, every person commits an offence against this Act who discloses that a direction has been given under section [113](#DLM201206) or that a notice has been given under section [113B](#DLM201210).
+(1) Subject to subsections (2) and (3), every person commits an offence against this Act who discloses that a direction has been given under [section 113](#DLM201206) or that a notice has been given under [section 113B](#DLM201210).
 
-(2) Nothing in subsection [(1)](#DLM201214) of this section applies to the disclosure or publication of the fact that a direction or notice has been given where the disclosure or publication is made—
+(2) Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction or notice has been given where the disclosure or publication is made—
 
-- (a) To any professional or financial adviser of the registered bank or associated person to which the direction or notice relates:
-- (b) With the written consent of the Bank, for the purposes of the sale or other disposition, or the possible sale or other disposition, of the whole or any part of the capital, or business undertaking, of the registered bank or associated person:
-- (c) By the Bank or with the written consent of the Bank,—
-  - (i) To the public; or
-  - (ii) To any person who has a proper interest in knowing that the direction or notice has been given.
+- (a) to any professional or financial adviser of the registered bank or associated person to which the direction or notice relates:
+- (b) with the written consent of the Bank, for the purposes of the sale or other disposition, or the possible sale or other disposition, of the whole or any part of the capital, or business undertaking, of the registered bank or associated person:
+- (c) by the Bank or with the written consent of the Bank,—
+  - (i) to the public; or
+  - (ii) to any person who has a proper interest in knowing that the direction or notice has been given.
 
-(3) Nothing in subsection [(1)](#DLM201214) of this section applies to the disclosure or publication of the fact that a direction has been given requiring the actions set out in section [113A(d)](#DLM201208) or section [113A(e)](#DLM201208) or section [113A(f)](#DLM201208) for the purpose of giving effect to that direction.
+(3) Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction has been given requiring the actions set out in [section 113A(d)](#DLM201208) or [section 113A(e)](#DLM201208) or [section 113A(f)](#DLM201208) for the purpose of giving effect to that direction.
 
-(4) The penalty for an offence against this section is set out in section [156AA](#DLM201563).
+(4) The penalty for an offence against this section is set out in [section 156AA](#DLM201563).
 
-1964 No 134 s 38Q(14), (15); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [36](11-corporations-investigation-and-management-act-1989.md#DLM144939)
+1964 No 134 s 38Q(14), (15); 1986 No 131 s 10; 1989 No 11 [s 36](11-corporations-investigation-and-management-act-1989.md#DLM144939)
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 115 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the word “direction” for the word “notice”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “that a direction has been given under section 113 or that a notice has been given under section 113B” for the words “that a notice has been given under section 111 of this Act or that a direction has been given under section 113 of this Act”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “direction or notice” for the words “notice or direction” in each place where they occur. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “requiring the actions set out in section 113A(d) or section 113A(e) or section 113A(f)” for the words “under subsection 1(c) or (d) or subsection 2(c) or (d) of section 113 of this Act”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4) was inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 115 heading: amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 115(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 115(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 115(2)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 115(2)(c)(ii): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 115(3): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 115(4): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3404,17 +3414,17 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 #### 116 Miscellaneous provisions with respect to directions and dispositions
 
-(1) A direction given under section [113](#DLM201206) is taken to have been given on delivery to the head office, registered office, principal place of business in New Zealand, or address for service of the registered bank or associated person of the registered bank.
+(1) A direction given under [section 113](#DLM201206) is taken to have been given on delivery to the head office, registered office, principal place of business in New Zealand, or address for service of the registered bank or associated person of the registered bank.
 
-(2) If the Bank has reasonable grounds to believe that 1 or more of the circumstances listed in section [113(1)](#DLM201206) exist, it may, with the consent of the Minister, by notice in writing to the parties, approve any sale or other disposition of the whole or part of the capital or business undertaking of the registered bank or associated person of the registered bank specified in the notice.
+(2) If the Bank has reasonable grounds to believe that 1 or more of the circumstances listed in [section 113(1)](#DLM201206) exist, it may, with the consent of the Minister, by notice in writing to the parties, approve any sale or other disposition of the whole or part of the capital or business undertaking of the registered bank or associated person of the registered bank specified in the notice.
 
-(3) If the Bank grants an approval under subsection [(2)](#DLM201220), the provisions of any enactment requiring any consent, licence, permission, or clearance or other authority do not apply as a condition of the legality or validity of the sale or other disposition.
+(3) If the Bank grants an approval under subsection (2), the provisions of any enactment requiring any consent, licence, permission, or clearance or other authority do not apply as a condition of the legality or validity of the sale or other disposition.
 
-(4) For the purposes of this section, **address for service**, in relation to a registered bank, means the address for service specified in a disclosure statement published in accordance with section [81](#DLM200387).
+(4) For the purposes of this section, **address for service**, in relation to a registered bank, means the address for service specified in a disclosure statement published in accordance with [section 81](#DLM200387).
 
 <details><summary>Amendment history</summary>
 
-- Section 116 was substituted, as from 21 August 2003, by section [31](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202602) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 116: substituted, on 21 August 2003, by [section 31](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202602) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3426,42 +3436,43 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 (1) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank,—
 
-- (a) Declare that—
-  - (i) Any registered bank:
-  - (ii) Any associated person of a registered bank—
+- (a) declare that—
+  - (i) any registered bank:
+  - (ii) any associated person of a registered bank—
 
   is subject to statutory management; and
 
-- (b) Appoint one or more persons as statutory manager or statutory managers of that registered bank or associated person for a specified period.
+- (b) appoint 1 or more persons as statutory manager or statutory managers of that registered bank or associated person for a specified period.
 
 (1A) If any question arises as to whether, on the date on which a statutory manager was appointed, an act was done or a transaction was entered into or effected before or after the appointment, that act or transaction must, in the absence of proof to the contrary, be treated as having been done or entered into or effected, as the case may be, after the appointment of the statutory manager.
 
-(2) If an Order in Council is made under subsection [(1)](#DLM201224), every subsidiary of a registered bank declared to be subject to statutory management, except any subsidiary declared to be a subsidiary to which the order does not apply, is subject to statutory management and the appointment of a statutory manager for the specified period in respect of that registered bank also applies to those subsidiaries.
+(2) If an Order in Council is made under subsection (1), every subsidiary of a registered bank declared to be subject to statutory management, except any subsidiary declared to be a subsidiary to which the order does not apply, is subject to statutory management and the appointment of a statutory manager for the specified period in respect of that registered bank also applies to those subsidiaries.
 
-(2A) If a registered bank acquires a subsidiary after it has been declared to be subject to statutory management under subsection [(1)](#DLM201224), that subsidiary is not subject to statutory management unless a further Order in Council is made declaring that subsidiary to be subject to statutory management.
+(2A) If a registered bank acquires a subsidiary after it has been declared to be subject to statutory management under subsection (1), that subsidiary is not subject to statutory management unless a further Order in Council is made declaring that subsidiary to be subject to statutory management.
 
-(3) Where a registered bank or an associated person of a registered bank that is declared to be subject to statutory management or a subsidiary of a registered bank that becomes subject to statutory management under subsection [(2)](#DLM201224) of this section, is incorporated outside New Zealand or is an unincorporated body having its head office or principal place of business outside New Zealand, the provisions of this Part of this Act relating to statutory management shall apply to the property, rights, assets and liabilities relating to its New Zealand business.
+(3) Where a registered bank or an associated person of a registered bank that is declared to be subject to statutory management or a subsidiary of a registered bank that becomes subject to statutory management under subsection (2), is incorporated outside New Zealand or is an unincorporated body having its head office or principal place of business outside New Zealand, the provisions of this Part relating to statutory management shall apply to the property, rights, assets and liabilities relating to its New Zealand business.
 
-(4) Every Order in Council made under subsection [(1)](#DLM201224) must specify the date on which, and the time at which, the Order in Council comes into force.
+(4) Every Order in Council made under subsection (1) must specify the date on which, and the time at which, the Order in Council comes into force.
 
 (5) The date and time as specified must not be earlier than the date on which, and the time at which, the Order in Council is made.
 
-(6) A person appointed under subsection [(1)(b)](#DLM201224) has all the rights and powers conferred, and all the duties imposed, on a person appointed under section [101](#DLM200765) and, without limitation, the following provisions apply, with any necessary modifications, as if that person were appointed under section [101](#DLM200765):
+(6) A person appointed under subsection (1)(b) has all the rights and powers conferred, and all the duties imposed, on a person appointed under [section 101](#DLM200765) and, without limitation, the following provisions apply, with any necessary modifications, as if that person were appointed under [section 101](#DLM200765):
 
-- (a) section [102](#DLM200769) (which relates to powers to carry out an investigation of the affairs of a registered bank); and
-- (b) section [103](#DLM200773) (which sets out offences in relation to investigations); and
-- (c) section [104](#DLM200779) (which sets out the requirements that must be complied with by a person carrying out an investigation).
+- (a) [section 102](#DLM200769) (which relates to powers to carry out an investigation of the affairs of a registered bank); and
+- (b) [section 103](#DLM200773) (which sets out offences in relation to investigations); and
+- (c) [section 104](#DLM200779) (which sets out the requirements that must be complied with by a person carrying out an investigation).
 
-1964 No 134 s 38R(2), (3); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [38](11-corporations-investigation-and-management-act-1989.md#DLM144942)
+1964 No 134 s 38R(2), (3); 1986 No 131 s 10; 1989 No 11 [s 38](11-corporations-investigation-and-management-act-1989.md#DLM144942)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 21 August 2003, by section [32(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “for a specified period”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1A) was inserted, as from 21 August 2003, by section [32(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2) was substituted, as from 21 August 2003, by section [32(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2A) was inserted, as from 21 August 2003, by section [32(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsections (4) and (5) were inserted, as from 26 April 1999, by section [2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Subsection (6) was inserted, as from 21 August 2003, by section [32(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 117(1)(b): amended, on 21 August 2003, by [section 32(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(1A): inserted, on 21 August 2003, by [section 32(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(2): substituted, on 21 August 2003, by [section 32(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(2A): inserted, on 21 August 2003, by [section 32(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(4): added, on 26 April 1999, by [section 2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 117(5): added, on 26 April 1999, by [section 2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 117(6): added, on 21 August 2003, by [section 32(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3469,18 +3480,18 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 #### 118 Grounds on which registered bank may be declared to be subject to statutory management
 
-(1) The Bank must not make a recommendation under section [117](#DLM201224) unless—
+(1) The Bank must not make a recommendation under [section 117](#DLM201224) unless—
 
-- (a) it is satisfied on reasonable grounds that 1 or more of the circumstances listed in section [113(1)(a) to (e)](#DLM201206) exist; or
-- (b) a registered bank or an associated person of a registered bank has failed to comply with a direction given under section [113](#DLM201206).
+- (a) it is satisfied on reasonable grounds that 1 or more of the circumstances listed in [section 113(1)(a) to (e)](#DLM201206) exist; or
+- (b) a registered bank or an associated person of a registered bank has failed to comply with a direction given under [section 113](#DLM201206).
 
 (2) The Bank shall, as soon as practicable after the making of an Order in Council declaring a registered bank or associated person to be subject to statutory management, give written notice to the registered bank or associated person stating the grounds on which the recommendation made by the Bank was made.
 
-1964 No 134 s 38R(4), (6); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [39](11-corporations-investigation-and-management-act-1989.md#DLM144944)
+1964 No 134 s 38R(4), (6); 1986 No 131 s 10; 1989 No 11 [s 39](11-corporations-investigation-and-management-act-1989.md#DLM144944)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 21 August 2003, by section [33](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202606) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 118(1): substituted, on 21 August 2003, by [section 33](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202606) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3488,12 +3499,12 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 #### 119 Advisory committee
 
-(1) Where an Order in Council is made under section [117](#DLM201224) of this Act declaring a registered bank or an associated person to be subject to statutory management, the Minister may, by notice in writing to the statutory manager of that registered bank or associated person, on the recommendation of the Bank, appoint the persons specified in the recommendation as an advisory committee.
+(1) Where an Order in Council is made under [section 117](#DLM201224) declaring a registered bank or an associated person to be subject to statutory management, the Minister may, by notice in writing to the statutory manager of that registered bank or associated person, on the recommendation of the Bank, appoint the persons specified in the recommendation as an advisory committee.
 
 (2) The functions of an advisory committee shall be—
 
-- (a) To advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part of this Act:
-- (b) To do such other things as may be specified by the Minister, from time to time, by notice in the *Gazette*.
+- (a) to advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part:
+- (b) to do such other things as may be specified by the Minister, from time to time, by notice in the *Gazette*.
 
 (3) The members of an advisory committee shall be appointed for such period as is specified in the notice of appointment.
 
@@ -3505,18 +3516,20 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 (7) A member of an advisory committee may resign office by notice in writing to the Minister.
 
-(8) A notice under subsection [(1)](#DLM201233) or subsection [(5)](#DLM201233) must specify the date on which it comes into force (which date must not be earlier than the date on which the Minister signed the notice).
+(8) A notice under subsection (1) or subsection (5) must specify the date on which it comes into force (which date must not be earlier than the date on which the Minister signed the notice).
 
 (9) Every notice given under this section must be published in the *Gazette* as soon as practicable.
 
-1964 No 134 s 38S(1)-(8); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [60](11-corporations-investigation-and-management-act-1989.md#DLM145301)
+1964 No 134 s 38S(1)–(8); 1986 No 131 s 10; 1989 No 11 [s 60](11-corporations-investigation-and-management-act-1989.md#DLM145301)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “in writing to the statutory manager of that registered bank or associated person” for the words “in the *Gazette*”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsections (4) and (5) were amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “in writing” for the words “in the *Gazette*”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (6) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
-- Subsections (8) and (9) were inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 119(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(5): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(6): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 119(8): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(9): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3524,7 +3537,7 @@ A direction given under section [113](#DLM201206) may require a registered bank 
 
 #### 120 Statutory manager to comply with directions of Bank
 
-Subject to section [142](#DLM201511) of this Act, every statutory manager of a registered bank shall comply with any directions given in writing by the Bank relating to the exercise of the powers of that statutory manager under this Part of this Act.
+Subject to [section 142](#DLM201511), every statutory manager of a registered bank shall comply with any directions given in writing by the Bank relating to the exercise of the powers of that statutory manager under this Part.
 
 1964 No 134 s 38U; 1986 No 131 s 10
 
@@ -3532,29 +3545,29 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 
 #### 121 Considerations affecting exercise of powers by statutory manager
 
-(1) In exercising the powers conferred by this Part of this Act a statutory manager of a registered bank shall have regard to—
+(1) In exercising the powers conferred by this Part a statutory manager of a registered bank shall have regard to—
 
-- (a) The need to maintain public confidence in the operation and soundness of the financial system:
-- (b) The need to avoid significant damage to the financial system:
-- (c) To the extent not inconsistent with the considerations referred to in paragraphs [(a)](#DLM201239) and [(b)](#DLM201239) of this subsection, the need to resolve as quickly as possible the difficulties of that registered bank:
-- (d) To the extent not inconsistent with the considerations referred to in paragraphs [(a)](#DLM201239), [(b)](#DLM201239) and [(c)](#DLM201239) of this subsection, preserving the position of creditors and maintaining the ranking of claims of creditors:
-- (e) The advice of the Bank.
+- (a) the need to maintain public confidence in the operation and soundness of the financial system:
+- (b) the need to avoid significant damage to the financial system:
+- (c) to the extent not inconsistent with the considerations referred to in paragraphs (a) and (b), the need to resolve as quickly as possible the difficulties of that registered bank:
+- (d) to the extent not inconsistent with the considerations referred to in paragraphs (a), (b) and (c), preserving the position of creditors and maintaining the ranking of claims of creditors:
+- (e) the advice of the Bank.
 
 (2) Every statutory manager shall—
 
-- (a) Consult with the Bank, to the extent required by the Bank, as to the exercise of those powers:
+- (a) consult with the Bank, to the extent required by the Bank, as to the exercise of those powers:
 - (b) provide the reports that the Bank may require as to the state of the affairs, business, and statutory management of the registered bank to persons specified by the Bank (including, but not limited to, the Bank) in the form and with the frequency that the Bank may require:
-- (c) provide the information that an advisory committee appointed under section [119](#DLM201233) may reasonably require as to the affairs, business, and statutory management of the registered bank.
+- (c) provide the information that an advisory committee appointed under [section 119](#DLM201233) may reasonably require as to the affairs, business, and statutory management of the registered bank.
 
-(3) A statutory manager may refuse to supply information to an advisory committee under subsection [(2)(c)](#DLM201239) if the Bank considers that the refusal is appropriate and gives its written approval to the statutory manager accordingly.
+(3) A statutory manager may refuse to supply information to an advisory committee under subsection (2)(c) if the Bank considers that the refusal is appropriate and gives its written approval to the statutory manager accordingly.
 
-1964 No 134 s 38T; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [41](11-corporations-investigation-and-management-act-1989.md#DLM144947)
+1964 No 134 s 38T; 1986 No 131 s 10; 1989 No 11 [s 41](11-corporations-investigation-and-management-act-1989.md#DLM144947)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) was substituted, as from 21 August 2003, by section [34(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2)(c) was inserted, as from 21 August 2003, by section [34(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3) was inserted, as from 21 August 2003, by section [34(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 121(2)(b): substituted, on 21 August 2003, by [section 34(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(2)(c): added, on 21 August 2003, by [section 34(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(3): added, on 21 August 2003, by [section 34(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3567,11 +3580,11 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 - (a) notify the Bank as soon as practicable; and
 - (b) obtain the Bank's written consent before taking that action.
 
-(2) The statutory manager is not required to comply with subsection [(1)](#DLM201243) if the statutory manager is satisfied that it is not reasonably practicable to do so in the circumstances, having regard to urgency or other similar constraint.
+(2) The statutory manager is not required to comply with subsection (1) if the statutory manager is satisfied that it is not reasonably practicable to do so in the circumstances, having regard to urgency or other similar constraint.
 
-(3) Where the Bank receives a notification under subsection [(1)](#DLM201243), it must provide details of the notification to every prescribed Australian financial authority it considers to be relevant in the circumstances before granting written consent to the statutory manager.
+(3) Where the Bank receives a notification under subsection (1), it must provide details of the notification to every prescribed Australian financial authority it considers to be relevant in the circumstances before granting written consent to the statutory manager.
 
-(4) The Bank is not required to comply with subsection [(3)](#DLM201243) if the Bank is satisfied that it is not reasonably practicable to do so in the circumstances, having regard to urgency or other similar constraint.
+(4) The Bank is not required to comply with subsection (3) if the Bank is satisfied that it is not reasonably practicable to do so in the circumstances, having regard to urgency or other similar constraint.
 
 (5) No performance of a function or duty or exercise of a power is invalid by reason only of a failure to comply with the provisions of this section.
 
@@ -3579,7 +3592,7 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 
 <details><summary>Amendment history</summary>
 
-- Section 121A was inserted, as from 15 December 2006, by section [8](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385207) Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51). *See* clause [2](../../../secondary-legislation/pco-drafted/2006/372-reserve-bank-of-new-zealand-amendment-act-2006-commencement-order-2006.md#DLM420915) [Reserve Bank of New Zealand Amendment Act 2006 Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/372-reserve-bank-of-new-zealand-amendment-act-2006-commencement-order-2006.md#DLM420908) (SR 2006/372).
+- Section 121A: inserted, on 15 December 2006, by [section 8](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385207) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 
 </details>
 
@@ -3587,86 +3600,86 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 
 #### 122 Moratorium
 
-(1) Where a registered bank is declared under section [117](#DLM201224) of this Act to be subject to statutory management, no person shall—
+(1) Where a registered bank is declared under [section 117](#DLM201224) to be subject to statutory management, no person shall—
 
-- (a) Commence or continue any action or other proceedings, including proceedings by way of counterclaim, against that registered bank:
-- (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of that registered bank:
-- (c) Take any steps to put that registered bank into liquidation or voluntary administration:
+- (a) commence or continue any action or other proceedings, including proceedings by way of counterclaim, against that registered bank:
+- (b) issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of that registered bank:
+- (c) take any steps to put that registered bank into liquidation or voluntary administration:
 - (d) enter into possession, sell, or appoint a receiver of the property of that registered bank or property in respect of which the registered bank has an equity of redemption:
-- (e) Exercise or continue any power or rights under, or in pursuance of, any mortgage, charge, debenture, instrument, or other security over the property of that registered bank:
-- (f) Claim or recover, pursuant to any retention of title clause, hire purchase agreement, mortgage, lease, or security, any property in the possession of the registered bank:
-- (g) Determine or forfeit any tenancy, retake or re-enter any premises, or exercise or continue any power or rights under or in pursuance of any lease, against that registered bank:
-- (h) Exercise any right of set-off against that registered bank.
+- (e) exercise or continue any power or rights under, or in pursuance of, any mortgage, charge, debenture, instrument, or other security over the property of that registered bank:
+- (f) claim or recover, pursuant to any retention of title clause, hire purchase agreement, mortgage, lease, or security, any property in the possession of the registered bank:
+- (g) determine or forfeit any tenancy, retake or re-enter any premises, or exercise or continue any power or rights under or in pursuance of any lease, against that registered bank:
+- (h) exercise any right of set-off against that registered bank.
 
-(2) Notwithstanding subsection [(1)](#DLM201245) of this section, an action or proceeding may be commenced or continued against a registered bank for the purpose of determining whether any right or liability exists if the leave of the statutory manager or the High Court is first obtained.
+(2) Notwithstanding subsection (1), an action or proceeding may be commenced or continued against a registered bank for the purpose of determining whether any right or liability exists if the leave of the statutory manager or the High Court is first obtained.
 
-(3) Notwithstanding subsection [(1)](#DLM201245) of this section, a statutory manager may waive the application in whole or in part of that subsection (except paragraph [(c)](#DLM201245) of that subsection) to any creditor or class of creditors in respect of the whole or part of any claim of, or security held by, that creditor or class of creditors.
+(3) Notwithstanding subsection (1), a statutory manager may waive the application in whole or in part of that subsection (except paragraph (c)) to any creditor or class of creditors in respect of the whole or part of any claim of, or security held by, that creditor or class of creditors.
 
-(4) Subject to this Act, nothing in subsection [(1)](#DLM201245) of this section affects the existence of any security over the property of any registered bank or its priority over other debts.
+(4) Subject to this Act, nothing in subsection (1) affects the existence of any security over the property of any registered bank or its priority over other debts.
 
-(5) Nothing in subsection [(1)(a)](#DLM201245), [(b)](#DLM201245), and [(d) to (h)](#DLM201245) limits or prevents any person from taking any of the actions specified in those paragraphs in relation to an obligation incurred or a right granted under a deed, instrument, trust, or contract entered into by a registered bank after the date on which, and the time at which, that registered bank was declared to be subject to statutory management.
+(5) Nothing in subsection (1)(a), (b), and (d) to (h) limits or prevents any person from taking any of the actions specified in those paragraphs in relation to an obligation incurred or a right granted under a deed, instrument, trust, or contract entered into by a registered bank after the date on which, and the time at which, that registered bank was declared to be subject to statutory management.
 
 (6) *\[Repealed\]*
 
-(7) In the case of a netting agreement to which sections [310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or [sections 255 to 263](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006 apply,—
+(7) In the case of a netting agreement to which [sections 310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the Companies Act 1993 or [sections 255 to 263](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006 apply,—
 
-- (a) Nothing in subsection [(1)(h)](#DLM201245) applies to any right of set-off provided for in the netting agreement; and
-- (b) Nothing in subsection [(1)](#DLM201245) limits or prevents the exercise of any of the following rights under the netting agreement:
-  - (i) The termination, in accordance with the netting agreement, of all or any transactions that are subject to the netting agreement by reason of the occurrence of an event specified in the netting agreement, being an event (including the appointment of a statutory manager) occurring not later than the commencement of statutory management; or
-  - (ii) The taking of an account, in accordance with the netting agreement, of all money due between the parties to the netting agreement in respect of transactions affected by the termination; and
-- (c) nothing in subsection [(1)](#DLM201245) limits or prevents the exercise of any right referred to in paragraphs [(d) to (f)](#DLM201245) of that subsection in respect of any property of that registered bank to the extent that the right is exercised to enforce, or to assist in enforcing, the due performance, by that registered bank, of obligations entered into by that registered bank under a recognised multilateral netting agreement (within the meaning of section [310A](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)).
+- (a) nothing in subsection (1)(h) applies to any right of set-off provided for in the netting agreement; and
+- (b) nothing in subsection (1) limits or prevents the exercise of any of the following rights under the netting agreement:
+  - (i) the termination, in accordance with the netting agreement, of all or any transactions that are subject to the netting agreement by reason of the occurrence of an event specified in the netting agreement, being an event (including the appointment of a statutory manager) occurring not later than the commencement of statutory management; or
+  - (ii) the taking of an account, in accordance with the netting agreement, of all money due between the parties to the netting agreement in respect of transactions affected by the termination; and
+- (c) nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that registered bank to the extent that the right is exercised to enforce, or to assist in enforcing, the due performance, by that registered bank, of obligations entered into by that registered bank under a recognised multilateral netting agreement (within the meaning of [section 310A](../1993/105-companies-act-1993.md#DLM322351) of the Companies Act 1993).
 
 (8) In the case of netting under the rules of a designated payment system,—
 
-- (a) nothing in subsection [(1)](#DLM201245) limits or prevents the exercise of any rights relating to the calculation of a netted balance under those rules; and
-- (b) nothing in subsection [(1)](#DLM201245) limits or prevents the exercise of any right referred to in paragraphs [(d) to (f)](#DLM201245) of that subsection in respect of any property of that registered bank if the right that is exercised—
+- (a) nothing in subsection (1) limits or prevents the exercise of any rights relating to the calculation of a netted balance under those rules; and
+- (b) nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that registered bank if the right that is exercised—
   - (i) is provided under the rules of the designated payment system; and
   - (ii) has been granted to secure, or to assist in securing, the due performance, by that registered bank, of obligations entered into by that registered bank under those rules.
 
-(9) For the purpose of subsection [(8)](#DLM201245), **netted balance** and **netting** have the meanings set out in section [156L](#DLM202004).
+(9) For the purpose of subsection (8), **netted balance** and **netting** have the meanings set out in [section 156L](#DLM202004).
 
-1964 No 134 s 38V; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [42](11-corporations-investigation-and-management-act-1989.md#DLM144948)
+1964 No 134 s 38V; 1986 No 131 s 10; 1989 No 11 [s 42](11-corporations-investigation-and-management-act-1989.md#DLM144948)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 122(1)(c): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 122(1)(c): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 122(1)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 122(1)(g): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Subsection (5) was amended, as from 26 April 1999, by section [3(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
-- Subsection (5) was substituted, as from 21 August 2003, by section [35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (6) was amended, as from 26 April 1999, by section [3(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
-- Subsection (6) was repealed, as from 21 August 2003, by section [35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (7) was inserted, as from 26 April 1999, by section [3(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 122(5): substituted, on 21 August 2003, by [section 35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(6): repealed, on 21 August 2003, by [section 35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(7): added, on 26 April 1999, by [section 3(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 122(7): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Subsection (7)(c) was substituted, as from 21 August 2003, by section [35(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsections (8) and (9) were inserted, as from 21 August 2003, by section [35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 122(7)(c): substituted, on 21 August 2003, by [section 35(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(8): added, on 21 August 2003, by [section 35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(9): added, on 21 August 2003, by [section 35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM201256"></a>
 
-#### 123 Statutory manager may incorporate company under [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to acquire business of branch of foreign institution
+#### 123 Statutory manager may incorporate company under Companies Act 1993 to acquire business of branch of foreign institution
 
 (1) Where a registered bank, which is a branch of a body corporate incorporated outside New Zealand or, as the case may be, any unincorporated body having its head office or principal place of business outside New Zealand, is declared to be subject to statutory management, the statutory manager may—
 
-- (a) Form and register a body corporate under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other Act:
-- (b) Subscribe for or acquire, as trustee for that body corporate or unincorporated body, as the case may be, all or any of the shares of the body corporate:
-- (c) Allot or issue all or any of the shares in that body corporate as fully or partly paid, as the case may be, up to the value, after deducting the value of any liabilities vested, of any property, rights, and assets vested in that body corporate pursuant to subsection [(2)](#DLM201256) of this section.
+- (a) form and register a body corporate under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other Act:
+- (b) subscribe for or acquire, as trustee for that body corporate or unincorporated body, as the case may be, all or any of the shares of the body corporate:
+- (c) allot or issue all or any of the shares in that body corporate as fully or partly paid, as the case may be, up to the value, after deducting the value of any liabilities vested, of any property, rights, and assets vested in that body corporate pursuant to subsection (2).
 
 (2) The Governor-General may, by Order in Council, on the advice of the Minister, given in accordance with a recommendation of the Bank, declare that the whole or any part of any property, rights, assets, and liabilities of any such branch relating to the business carried on by that branch shall vest in that body corporate on a date specified in the order and the property, rights, assets, and liabilities shall vest in that body corporate on the date specified.
 
-(3) Nothing in subsection [(2)](#DLM201256) of this section shall reduce, extinguish, or affect any obligation or liability of a body corporate incorporated outside New Zealand or, as the case may be, an unincorporated body having its head office or principal place of business outside New Zealand.
+(3) Nothing in subsection (2) shall reduce, extinguish, or affect any obligation or liability of a body corporate incorporated outside New Zealand or, as the case may be, an unincorporated body having its head office or principal place of business outside New Zealand.
 
-(4) Every body corporate formed and registered under subsection [(1)](#DLM201256) of this section shall, for the purposes of this Part of this Act, be deemed to be a registered bank subject to statutory management as if that body corporate had been declared to be subject to statutory management pursuant to section [117](#DLM201224) of this Act, and the statutory manager of it, in its capacity as a branch, shall be the statutory manager of that body corporate as if that statutory manager had been appointed pursuant to that section and the provisions of this Part of this Act shall apply accordingly.
+(4) Every body corporate formed and registered under subsection (1) shall, for the purposes of this Part, be deemed to be a registered bank subject to statutory management as if that body corporate had been declared to be subject to statutory management pursuant to [section 117](#DLM201224), and the statutory manager of it, in its capacity as a branch, shall be the statutory manager of that body corporate as if that statutory manager had been appointed pursuant to that section and the provisions of this Part shall apply accordingly.
 
-1964 No 134 s 38W(1), (3)-(5); 1986 No 131 s 10
+1964 No 134 s 38W(1), (3)–(5); 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 123 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the expression “1993” for the expression “1955”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1)(a) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1993” for the words “Companies Act 1955”.
-- Subsection (1)(b) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16). Subsection (1)(c) was amended by inserting the words “or issue”, by the same provision.
+- Section 123 heading: amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 123(1)(a): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 123(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 123(1)(c): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -3674,7 +3687,7 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 
 #### 124 Vesting of property subject to security
 
-(1) An order may be made under section [123](#DLM201256) of this Act vesting any property, rights, and assets of a branch in a body corporate formed and registered pursuant to that section notwithstanding the existence, or the terms and conditions, of any security over that property, or those rights or assets, in favour of any other person.
+(1) An order may be made under [section 123](#DLM201256) vesting any property, rights, and assets of a branch in a body corporate formed and registered pursuant to that section notwithstanding the existence, or the terms and conditions, of any security over that property, or those rights or assets, in favour of any other person.
 
 (2) Any property, rights or assets which are declared to vest pursuant to an order made under that section in the body corporate, being property, rights or assets subject to a security in favour of any other person, shall continue to be subject to that security.
 
@@ -3684,13 +3697,13 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 
 #### 125 Proof of vesting
 
-(1) No Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers, shall be obliged solely by reason of section [123](#DLM201256) of this Act to change the name of any body corporate or unincorporated body referred to in that section to that of any company formed and registered pursuant to that section in those books or registers or in any document.
+(1) No Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers, shall be obliged solely by reason of [section 123](#DLM201256) to change the name of any body corporate or unincorporated body referred to in that section to that of any company formed and registered pursuant to that section in those books or registers or in any document.
 
-(2) The presentation to any registrar or other person of any instrument, whether or not comprising an instrument of transfer, by the company—
+(2) The presentation to any Registrar or other person of any instrument, whether or not comprising an instrument of transfer, by the company—
 
-- (a) Executed or purporting to be executed by the company; and
-- (b) Relating to any property held before the date specified in an Order in Council made pursuant to that section by that body corporate or unincorporated body; and
-- (c) Containing a recital that the property has become vested in the company, by virtue of the provisions of that section—
+- (a) executed or purporting to be executed by the company; and
+- (b) relating to any property held before the date specified in an Order in Council made pursuant to that section by that body corporate or unincorporated body; and
+- (c) containing a recital that the property has become vested in the company, by virtue of the provisions of that section—
 
 shall, in the absence of evidence to the contrary, be sufficient proof that the property is vested in the company.
 
@@ -3702,18 +3715,18 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 (1) Except with the consent of the statutory manager, no person shall transfer or remove from New Zealand any property or assets of a registered bank which is declared to be subject to statutory management.
 
-(2) A person commits an offence if the person contravenes subsection [(1)](#DLM201262).
+(2) A person commits an offence if the person contravenes subsection (1).
 
-(2A) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(2A) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
-(3) Nothing in subsection [(2)](#DLM201262) of this section shall prevent the issue of an injunction or the making of any order to prevent any property or assets being removed from New Zealand.
+(3) Nothing in subsection (2) shall prevent the issue of an injunction or the making of any order to prevent any property or assets being removed from New Zealand.
 
-1964 No 134 s 38X; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [43](11-corporations-investigation-and-management-act-1989.md#DLM144953)
+1964 No 134 s 38X; 1986 No 131 s 10; 1989 No 11 [s 43](11-corporations-investigation-and-management-act-1989.md#DLM144953)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2A) was inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 126(2): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 126(2A): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3726,22 +3739,23 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 - (a) suspend in whole or in part the repayment of any deposit, or the payment of any debt, or the discharge of any obligation, to any person; and
 - (b) cancel the obligation to provide funding to any person.
 
-(2) A suspension or cancellation by a statutory manager under subsection [(1)](#DLM201265) does not constitute a breach or repudiation of any contract entered into by the registered bank with any person.
+(2) A suspension or cancellation by a statutory manager under subsection (1) does not constitute a breach or repudiation of any contract entered into by the registered bank with any person.
 
-(3) Nothing in subsection [(1)](#DLM201265) of this section shall authorise the suspension by the statutory manager of the repayment of any deposit, or the payment of any debt, or the discharge of any obligation, or the cancellation by the statutory manager of any obligation to provide funding, to any person where the obligation to repay the deposit, or to pay the debt, or the obligation, was incurred by the registered bank, or by the statutory manager, after the date upon which, and the time at which, the registered bank became subject to statutory management.
+(3) Nothing in subsection (1) shall authorise the suspension by the statutory manager of the repayment of any deposit, or the payment of any debt, or the discharge of any obligation, or the cancellation by the statutory manager of any obligation to provide funding, to any person where the obligation to repay the deposit, or to pay the debt, or the obligation, was incurred by the registered bank, or by the statutory manager, after the date upon which, and the time at which, the registered bank became subject to statutory management.
 
-(4) Nothing in subsection [(1)](#DLM201265) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with section [310C](../1993/105-companies-act-1993.md#DLM322371) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or section [156R](#DLM202034), as the case may be. However, subsection [(1)](#DLM201265) applies to the payment of the netted balance.
+(4) Nothing in subsection (1) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with [section 310C](../1993/105-companies-act-1993.md#DLM322371) of the Companies Act 1993 or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or [section 156R](#DLM202034), as the case may be. However, subsection (1) applies to the payment of the netted balance.
 
-1964 No 134 s 38Y; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [44](11-corporations-investigation-and-management-act-1989.md#DLM144954)
+1964 No 134 s 38Y; 1986 No 131 s 10; 1989 No 11 [s 44](11-corporations-investigation-and-management-act-1989.md#DLM144954)
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, as from 21 August 2003, by section [36(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3) was amended, as from 26 April 1999, by section [4(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
-- Subsection (3) was amended, as from 21 August 2003, by section [36(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “, or the cancellation by the statutory manager of any obligation to provide funding,” after the word “obligation” in the first place where it occurs. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4) was inserted, as from 26 April 1999, by section [4(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 127(1): substituted, on 21 August 2003, by [section 36(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(2): substituted, on 21 August 2003, by [section 36(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(3): amended, on 21 August 2003, by [section 36(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(3): amended, on 26 April 1999, by [section 4(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 127(4): added, on 26 April 1999, by [section 4(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 127(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Subsection (4) was amended, as from 21 August 2003, by section [36(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or section 156R” after the words “section 93C of the Insolvency Act 1967”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 127(4): amended, on 21 August 2003, by [section 36(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3749,15 +3763,15 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 #### 128 Management of registered bank to vest in statutory manager
 
-(1) Subject to this Part of this Act, where a registered bank is declared to be subject to statutory management, the management of that registered bank shall, on and after the date, and at and from the time, specified in the order, vest in the statutory manager.
+(1) Subject to this Part, where a registered bank is declared to be subject to statutory management, the management of that registered bank shall, on and after the date, and at and from the time, specified in the order, vest in the statutory manager.
 
 (2) Where a registered bank is declared to be subject to statutory management, it shall not be lawful or competent for any director, manager, or other person to be engaged in the management or conduct of its business, or to act as an officer or as the agent, or servant, of the registered bank, except with the permission of the statutory manager and so far as that permission extends.
 
-1964 No 134 s 38Z; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [45](11-corporations-investigation-and-management-act-1989.md#DLM144958)
+1964 No 134 s 38Z; 1986 No 131 s 10; 1989 No 11 [s 45](11-corporations-investigation-and-management-act-1989.md#DLM144958)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 April 1999, by section [5](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23518) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and at and from the time,”.
+- Section 128(1): amended, on 26 April 1999, by [section 5](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23518) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 
 </details>
 
@@ -3765,21 +3779,21 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 #### 129 Powers of statutory manager
 
-(1) Subject to this Part of this Act, a statutory manager shall have all such powers, rights, and authorities as may be necessary for the purposes of this Part of this Act.
+(1) Subject to this Part, a statutory manager shall have all such powers, rights, and authorities as may be necessary for the purposes of this Part.
 
-(2) Without limiting subsection [(1)](#DLM201273) of this section, a statutory manager has, and may exercise,—
+(2) Without limiting subsection (1), a statutory manager has, and may exercise,—
 
-- (a) All the powers, rights, and privileges that the registered bank has under any contract or otherwise:
-- (b) In the case of a body corporate, all the powers of the members in general meeting and the board of directors of that body corporate:
-- (c) In the case of a partnership, all the powers exercisable by a partner or partners.
+- (a) all the powers, rights, and privileges that the registered bank has under any contract or otherwise:
+- (b) in the case of a body corporate, all the powers of the members in general meeting and the board of directors of that body corporate:
+- (c) in the case of a partnership, all the powers exercisable by a partner or partners.
 
-(3) Without limiting subsection [(1)](#DLM201273) of this section, a statutory manager has, and may exercise, all of the powers conferred on a liquidator of a company by section [269](../1993/105-companies-act-1993.md#DLM321933) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) in the same manner as if the statutory manager was the liquidator of a company in liquidation under that Act, and all the provisions of that section shall apply in respect of the disclaimer of any property of the registered bank as if that property was property of a company to which that section applied.
+(3) Without limiting subsection (1), a statutory manager has, and may exercise, all of the powers conferred on a liquidator of a company by [section 269](../1993/105-companies-act-1993.md#DLM321933) of the Companies Act 1993 in the same manner as if the statutory manager was the liquidator of a company in liquidation under that Act, and all the provisions of that section shall apply in respect of the disclaimer of any property of the registered bank as if that property was property of a company to which that section applied.
 
-1964 No 134 s 38AB; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [46](11-corporations-investigation-and-management-act-1989.md#DLM144960)
+1964 No 134 s 38AB; 1986 No 131 s 10; 1989 No 11 [s 46](11-corporations-investigation-and-management-act-1989.md#DLM144960)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 129(3): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -3787,49 +3801,51 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 #### 130 Statutory manager empowered to carry on business of registered bank
 
-Subject to this Part of this Act, a statutory manager of a registered bank may carry on all or any part of the business of the registered bank and has, and may exercise, in relation to the registered bank, all such powers, rights, and authorities as may be necessary to carry on that business.
+Subject to this Part, a statutory manager of a registered bank may carry on all or any part of the business of the registered bank and has, and may exercise, in relation to the registered bank, all such powers, rights, and authorities as may be necessary to carry on that business.
 
-1964 No 134 s 38AC; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [47](11-corporations-investigation-and-management-act-1989.md#DLM144962)
+1964 No 134 s 38AC; 1986 No 131 s 10; 1989 No 11 [s 47](11-corporations-investigation-and-management-act-1989.md#DLM144962)
 
 <a id="DLM201276"></a>
 
 #### 131 Statutory manager may pay creditors and compromise claims
 
-Subject to this Part of this Act, a statutory manager of a registered bank shall, for the purposes of carrying on the business of the registered bank, have power to—
+Subject to this Part, a statutory manager of a registered bank shall, for the purposes of carrying on the business of the registered bank, have power to—
 
-- (a) Pay, in whole or in part, any creditor or class of creditors of the registered bank:
-- (b) Make any compromise or arrangement with any creditor, or person claiming to be a creditor, of the registered bank:
-- (c) Compromise all calls, debts and claims subsisting, or supposed to subsist, between the registered bank and any other person, and all questions relating to the assets of the registered bank, and give a complete or partial discharge.
+- (a) pay, in whole or in part, any creditor or class of creditors of the registered bank:
+- (b) make any compromise or arrangement with any creditor, or person claiming to be a creditor, of the registered bank:
+- (c) compromise all calls, debts and claims subsisting, or supposed to subsist, between the registered bank and any other person, and all questions relating to the assets of the registered bank, and give a complete or partial discharge.
 
-1964 No 134 s 38AD; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [48](11-corporations-investigation-and-management-act-1989.md#DLM144963)
+1964 No 134 s 38AD; 1986 No 131 s 10; 1989 No 11 [s 48](11-corporations-investigation-and-management-act-1989.md#DLM144963)
 
 <a id="DLM201277"></a>
 
 #### 132 Sale of registered bank
 
-(1) Subject to this Part of this Act, the statutory manager of a registered bank may sell or otherwise dispose of the whole or any part of the business undertaking of the registered bank to such person and upon such terms and conditions as the statutory manager thinks fit.
+(1) Subject to this Part, the statutory manager of a registered bank may sell or otherwise dispose of the whole or any part of the business undertaking of the registered bank to such person and upon such terms and conditions as the statutory manager thinks fit.
 
-(2) Without limiting any other powers of the statutory manager, for the purposes of subsection [(1)](#DLM201277) of this section, the statutory manager shall have power to—
+(2) Without limiting any other powers of the statutory manager, for the purposes of subsection (1), the statutory manager shall have power to—
 
-- (a) Form and register a body corporate under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other Act:
-- (b) Subscribe for or acquire all or any of the shares of that body corporate:
-- (c) Transfer to that body corporate the whole or any part of the business undertaking of the registered bank:
-- (d) Allot or issue all or any of the shares in that body corporate to any person, credited as fully or partly paid, as the case may be, up to the value of the business undertaking transferred to that body corporate:
-- (e) Sell all or any of the shares, or the whole or any part of the business undertaking, of that body corporate to such person and upon such terms and conditions as the statutory manager thinks fit.
+- (a) form and register a body corporate under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other Act:
+- (b) subscribe for or acquire all or any of the shares of that body corporate:
+- (c) transfer to that body corporate the whole or any part of the business undertaking of the registered bank:
+- (d) allot or issue all or any of the shares in that body corporate to any person, credited as fully or partly paid, as the case may be, up to the value of the business undertaking transferred to that body corporate:
+- (e) sell all or any of the shares, or the whole or any part of the business undertaking, of that body corporate to such person and upon such terms and conditions as the statutory manager thinks fit.
 
 (3) The statutory manager shall not sell or otherwise dispose of—
 
-- (a) The whole or any substantial part of the business undertaking of a registered bank pursuant to subsection [(1)](#DLM201277) of this section:
-- (b) Any of the shares of any body corporate formed and registered pursuant to subsection [(2)(a)](#DLM201277) of this section:
-- (c) The whole or any substantial part of the business undertaking of any body corporate formed and registered pursuant to subsection [(2)(a)](#DLM201277) of this section,—
+- (a) the whole or any substantial part of the business undertaking of a registered bank pursuant to subsection (1):
+- (b) any of the shares of any body corporate formed and registered pursuant to subsection (2)(a):
+- (c) the whole or any substantial part of the business undertaking of any body corporate formed and registered pursuant to subsection (2)(a),—
 
 unless the statutory manager has consulted with the Bank and the Bank, with the consent of the Minister, has given approval in writing to the sale or other disposition and the terms and conditions of it.
 
-1964 No 134 s 38AE(1)-(3); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [50(1)](11-corporations-investigation-and-management-act-1989.md#DLM144965), [(2)](11-corporations-investigation-and-management-act-1989.md#DLM144965)
+1964 No 134 s 38AE(1)–(3); 1986 No 131 s 10; 1989 No 11 [s 50(1)](11-corporations-investigation-and-management-act-1989.md#DLM144965), [(2)](11-corporations-investigation-and-management-act-1989.md#DLM144965)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1993” for the words “Companies Act 1955”. Subsection (1)(b) and (1)(d) were amended by the same provision by inserting the words “or acquire” and the words “or issue”, respectively.
+- Section 132(2)(a): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 132(2)(b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 132(2)(d): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -3839,13 +3855,13 @@ unless the statutory manager has consulted with the Bank and the Bank, with the 
 
 The provisions of any enactment or agreement requiring any consent, licence, permission, clearance or other authority shall not have any application in respect of—
 
-- (a) The sale or other disposition of the whole or any part of the business undertaking of a registered bank pursuant to section [132(1)](#DLM201277) of this Act:
-- (b) The sale or other disposition pursuant to section [132(2)(e)](#DLM201277) of this Act of any of the shares of any body corporate formed and registered pursuant to subsection [(2)(a)](#DLM201277) of that section:
-- (c) The sale or other disposition pursuant to section [132(2)(e)](#DLM201277) of this Act of the whole or any part of the business undertaking of that body corporate—
+- (a) the sale or other disposition of the whole or any part of the business undertaking of a registered bank pursuant to [section 132(1)](#DLM201277):
+- (b) the sale or other disposition pursuant to [section 132(2)(e)](#DLM201277) of any of the shares of any body corporate formed and registered pursuant to subsection (2)(a) of that section:
+- (c) the sale or other disposition pursuant to [section 132(2)(e)](#DLM201277) of the whole or any part of the business undertaking of that body corporate—
 
-being a sale or disposition to which the Bank has, with the consent of the Minister, given its approval under section [132(3)](#DLM201277) of this Act.
+being a sale or disposition to which the Bank has, with the consent of the Minister, given its approval under [section 132(3)](#DLM201277).
 
-1964 No 134 s 38AE(4); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [50(3)](11-corporations-investigation-and-management-act-1989.md#DLM144965)
+1964 No 134 s 38AE(4); 1986 No 131 s 10; 1989 No 11 [s 50(3)](11-corporations-investigation-and-management-act-1989.md#DLM144965)
 
 <a id="DLM201280"></a>
 
@@ -3853,19 +3869,19 @@ being a sale or disposition to which the Bank has, with the consent of the Minis
 
 (1) A statutory manager may—
 
-- (a) Sell or otherwise dispose of any property or assets of a registered bank pursuant to section [132(1)](#DLM201277) of this Act; or
-- (b) Sell or otherwise dispose of any property or assets of a registered bank to any body corporate formed and registered pursuant to section [132(2)(a)](#DLM201277) of this Act; or
-- (c) Sell or otherwise dispose of any shares, or property or assets, of a body corporate formed and registered pursuant to section [132(2)(a)](#DLM201277) of this Act—
+- (a) sell or otherwise dispose of any property or assets of a registered bank pursuant to [section 132(1)](#DLM201277); or
+- (b) sell or otherwise dispose of any property or assets of a registered bank to any body corporate formed and registered pursuant to [section 132(2)(a)](#DLM201277); or
+- (c) sell or otherwise dispose of any shares, or property or assets, of a body corporate formed and registered pursuant to [section 132(2)(a)](#DLM201277)—
 
 notwithstanding the existence, or the terms and conditions, of any security over the property or those assets in favour of any other person.
 
-(2) If the statutory manager of a registered bank sells or otherwise disposes of any property or assets of that bank under section [132(1)](#DLM201277), being property or assets subject to a security interest, other than a security interest of the kind described in subsection [(6)](#DLM201280), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the property or assets.
+(2) If the statutory manager of a registered bank sells or otherwise disposes of any property or assets of that bank under [section 132(1)](#DLM201277), being property or assets subject to a security interest, other than a security interest of the kind described in subsection (6), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the property or assets.
 
-(3) Where a statutory manager of a registered bank sells or otherwise disposes of any property or assets of that registered bank to any body corporate formed and registered pursuant to section [132(2)(a)](#DLM201277) of this Act, being property or assets subject to a security in favour of any other person, the property or those assets shall continue to be subject to that security.
+(3) Where a statutory manager of a registered bank sells or otherwise disposes of any property or assets of that registered bank to any body corporate formed and registered pursuant to [section 132(2)(a)](#DLM201277), being property or assets subject to a security in favour of any other person, the property or those assets shall continue to be subject to that security.
 
-(4) If a statutory manager of a registered bank sells or otherwise disposes of any shares in a body corporate formed and registered under section [132(2)(a)](#DLM201277), any property or assets of which are subject to a security interest, other than a security interest of the kind described in subsection [(6)](#DLM201280), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the shares.
+(4) If a statutory manager of a registered bank sells or otherwise disposes of any shares in a body corporate formed and registered under [section 132(2)(a)](#DLM201277), any property or assets of which are subject to a security interest, other than a security interest of the kind described in subsection (6), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the shares.
 
-(5) If a statutory manager of a registered bank sells or otherwise disposes of any property or assets of a body corporate formed and registered under section [132(2)(a)](#DLM201277), being property or assets subject to security interest, other than a security interest of the kind described in subsection [(6)](#DLM201280), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the property or assets.
+(5) If a statutory manager of a registered bank sells or otherwise disposes of any property or assets of a body corporate formed and registered under [section 132(2)(a)](#DLM201277), being property or assets subject to security interest, other than a security interest of the kind described in subsection (6), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the property or assets.
 
 (6) The kind of security interest referred to in this section is a security interest that—
 
@@ -3875,14 +3891,17 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 (7) In this section, **account receivable**, **inventory**, **new value**, **purchase money security interest**, **proceeds**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
 
-1964 No 134 s 38AE(5)-(9); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [51](11-corporations-investigation-and-management-act-1989.md#DLM144969)
+1964 No 134 s 38AE(5)–(9); 1986 No 131 s 10; 1989 No 11 [s 51](11-corporations-investigation-and-management-act-1989.md#DLM144969)
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2), (4) and (5) were substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
-- Subsections (6) and (7) were inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 134(2): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(4): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(5): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(6): added, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 134(6)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 134(6)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 134(7): added, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 
 </details>
 
@@ -3890,41 +3909,38 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 #### 135 Proof of transactions
 
-(1) The presentation to any Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers, of any instrument transferring or otherwise disposing of any property or assets of a registered bank or any shares in, or property or assets of, any company incorporated pursuant to section [132(2)(a)](#DLM201277) of this Act—
+(1) The presentation to any Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers, of any instrument transferring or otherwise disposing of any property or assets of a registered bank or any shares in, or property or assets of, any company incorporated pursuant to [section 132(2)(a)](#DLM201277)—
 
-- (a) Executed or purporting to be executed by or on behalf of the registered bank or company; and
-- (b) Containing a recital that the transfer or other disposition of the property or assets of the registered bank, or the shares in, or property or assets of, the company, is made pursuant to section [132](#DLM201277) of this Act—
+- (a) executed or purporting to be executed by or on behalf of the registered bank or company; and
+- (b) containing a recital that the transfer or other disposition of the property or assets of the registered bank, or the shares in, or property or assets of, the company, is made pursuant to [section 132](#DLM201277)—
 
 shall, in the absence of evidence to the contrary, be sufficient proof that the transfer or other disposition is made under the authority of that section.
 
-(2) The presentation to any Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers of a certificate signed by the statutory manager that the amount secured by a charge over any property or assets of a registered bank or any company formed and registered pursuant to section [132(2)(a)](#DLM201277) of this Act has been paid shall, in the absence of evidence to the contrary, be sufficient proof that the amount secured by the charge has been repaid.
+(2) The presentation to any Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers of a certificate signed by the statutory manager that the amount secured by a charge over any property or assets of a registered bank or any company formed and registered pursuant to [section 132(2)(a)](#DLM201277) has been paid shall, in the absence of evidence to the contrary, be sufficient proof that the amount secured by the charge has been repaid.
 
-1964 No 134 s 38AE(10), (11); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [72](11-corporations-investigation-and-management-act-1989.md#DLM145340)
+1964 No 134 s 38AE(10), (11); 1986 No 131 s 10; 1989 No 11 [s 72](11-corporations-investigation-and-management-act-1989.md#DLM145340)
 
 <a id="DLM201289"></a>
 
 #### 136 Liquidation of registered banks
 
-(1) Subject to this Part of this Act, a statutory manager of a registered bank may, with the prior approval of the Bank,—
+(1) Subject to this Part, a statutory manager of a registered bank may, with the prior approval of the Bank,—
 
-- (a) In the case of a registered bank which may be put into liquidation under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), apply under that Act to put the registered bank into liquidation:
-- (b) In the case of a registered bank which is an individual, petition under the Insolvency Act 2006 to have that registered bank declared bankrupt:
-- (c) In the case of a registered bank constituted under any other Act, take such steps as are provided for in that Act for the winding up, liquidation, or dissolution of that registered bank.
+- (a) in the case of a registered bank which may be put into liquidation under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), apply under that Act to put the registered bank into liquidation:
+- (b) in the case of a registered bank which is an individual, petition under the Insolvency Act 2006 to have that registered bank declared bankrupt:
+- (c) in the case of a registered bank constituted under any other Act, take such steps as are provided for in that Act for the winding up, liquidation, or dissolution of that registered bank.
 
-(2) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of a statutory manager of a registered bank, not being a registered bank referred to in subsection [(1)](#DLM201289) of this section, order that the registered bank to which the recommendation relates shall be wound up in such manner as may be specified in the order and, in any such case, the registered bank shall be wound up in the manner specified.
+(2) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of a statutory manager of a registered bank, not being a registered bank referred to in subsection (1), order that the registered bank to which the recommendation relates shall be wound up in such manner as may be specified in the order and, in any such case, the registered bank shall be wound up in the manner specified.
 
-(3) A statutory manager shall not make a recommendation under subsection [(2)](#DLM201289) of this section without the prior approval of the Bank.
+(3) A statutory manager shall not make a recommendation under subsection (2) without the prior approval of the Bank.
 
 (4) Nothing in this section limits or affects any other enactment which provides for the winding up, liquidation, or dissolution of any body corporate or any class of body corporate.
 
-1964 No 134 s 38AF; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [52](11-corporations-investigation-and-management-act-1989.md#DLM144981)
-
 <details><summary>Amendment history</summary>
 
-- Section 136 was substituted, as from 1 July 1994, by section [2](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327474) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 136: substituted, on 1 July 1994, by [section 2](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327474) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 136(1)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 136(1)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Subsection (1A) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by omitting the words “the Companies Act 1955 or”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1A) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “that Act” for the words “either of those Acts”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 
 </details>
 
@@ -3932,15 +3948,15 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 #### 137 Provisions applying where liabilities included in sale
 
-(1) Where all or any part of any liability of a registered bank is included in the sale or other disposition of the business undertaking of that registered bank, or any part of it, pursuant to section [132](#DLM201277) of this Act—
+(1) Where all or any part of any liability of a registered bank is included in the sale or other disposition of the business undertaking of that registered bank, or any part of it, pursuant to [section 132](#DLM201277)—
 
-- (a) The registered bank shall, as from the date of such sale or other disposition, be relieved from all its obligations in respect of that liability, or part of it; and
-- (b) The person entitled to performance in respect of that liability shall be entitled to enforce performance of that liability or part of it against the person to whom the business undertaking is sold or otherwise disposed of in the same manner and to the same extent as that person was entitled to enforce performance against the registered bank; and
-- (c) The inclusion of part of a liability shall not relieve the registered bank from any obligation in respect of any part of the liability not included in the sale or other disposition.
+- (a) the registered bank shall, as from the date of such sale or other disposition, be relieved from all its obligations in respect of that liability, or part of it; and
+- (b) the person entitled to performance in respect of that liability shall be entitled to enforce performance of that liability or part of it against the person to whom the business undertaking is sold or otherwise disposed of in the same manner and to the same extent as that person was entitled to enforce performance against the registered bank; and
+- (c) the inclusion of part of a liability shall not relieve the registered bank from any obligation in respect of any part of the liability not included in the sale or other disposition.
 
-(2) Where all or any part of any liability of a body corporate formed and registered under section [123(1)](#DLM201256) of this Act, or all or any part of any liability relating to the business carried on by a branch of any body corporate incorporated outside New Zealand or, as the case may be, any unincorporated body having its head office or principal place of business outside New Zealand, is included in such a sale or other disposition, nothing in subsection [(1)(a)](#DLM201293) of this section shall relieve any body corporate incorporated outside New Zealand or, as the case may be, any unincorporated body having its head office or principal place of business outside New Zealand from any obligation in respect of that liability.
+(2) Where all or any part of any liability of a body corporate formed and registered under [section 123(1)](#DLM201256), or all or any part of any liability relating to the business carried on by a branch of any body corporate incorporated outside New Zealand or, as the case may be, any unincorporated body having its head office or principal place of business outside New Zealand, is included in such a sale or other disposition, nothing in subsection (1)(a) shall relieve any body corporate incorporated outside New Zealand or, as the case may be, any unincorporated body having its head office or principal place of business outside New Zealand from any obligation in respect of that liability.
 
-1964 No 134 s 38AG; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [53](11-corporations-investigation-and-management-act-1989.md#DLM144983)
+1964 No 134 s 38AG; 1986 No 131 s 10; 1989 No 11 [s 53](11-corporations-investigation-and-management-act-1989.md#DLM144983)
 
 <a id="DLM201294"></a>
 
@@ -3948,51 +3964,49 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 (1) In any case where, whether before or after the passing of this Act,—
 
-- (a) Any property has been acquired by a person in circumstances which cause it to be just and equitable that that person should hold it upon trust for any registered bank that has been declared to be subject to statutory management; or
-- (b) Any property has been improperly disposed of, whether or not the property has become subject to a trust,—
+- (a) any property has been acquired by a person in circumstances which cause it to be just and equitable that that person should hold it upon trust for any registered bank that has been declared to be subject to statutory management; or
+- (b) any property has been improperly disposed of, whether or not the property has become subject to a trust,—
 
-the Court may, if it thinks fit, make an order—
+the court may, if it thinks fit, make an order—
 
-- (c) That the property be transferred or delivered to the statutory manager:
-- (d) That any person who acquired or received the property, or his or her administrator, shall pay to the statutory manager a sum not exceeding the value of that property.
+- (c) that the property be transferred or delivered to the statutory manager:
+- (d) that any person who acquired or received the property, or his or her administrator, shall pay to the statutory manager a sum not exceeding the value of that property.
 
-(2) For the purpose of giving effect to any such order, the Court may make such further order as it thinks fit.
+(2) For the purpose of giving effect to any such order, the court may make such further order as it thinks fit.
 
 (3) No order made pursuant to this section shall deprive any other person of any estate or interest in the property if the estate or interest was acquired in good faith and for valuable consideration.
 
 (4) Nothing in this section restricts the operation of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-[1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [54](11-corporations-investigation-and-management-act-1989.md#DLM144984)
+1989 No 11 [s 54](11-corporations-investigation-and-management-act-1989.md#DLM144984)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was substituted, as from 1 July 1994, by section [3](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327475) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Subsection (4) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by omitting the words “the Companies Act 1955 or”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 138(4): substituted, on 1 July 1994, by [section 3](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327475) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 138(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM201297"></a>
 
-#### 139 Application of certain provisions of [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+#### 139 Application of certain provisions of Companies Act 1993
 
-(1) Sections [275](../1993/105-companies-act-1993.md#DLM321943), [292](../1993/105-companies-act-1993.md#DLM321975) to [301](../1993/105-companies-act-1993.md#DLM322323), [310G](../1993/105-companies-act-1993.md#DLM322379), [310I](../1993/105-companies-act-1993.md#DLM322384), and [312](../1993/105-companies-act-1993.md#DLM322807) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a registered bank that is subject to statutory management under this Act in all respects, and with such modifications as may be necessary, as if—
+(1) [Sections 275](../1993/105-companies-act-1993.md#DLM321943), [292 to 301](../1993/105-companies-act-1993.md#DLM321975), [310G](../1993/105-companies-act-1993.md#DLM322379), [310I](../1993/105-companies-act-1993.md#DLM322384), and [312](../1993/105-companies-act-1993.md#DLM322807) of the Companies Act 1993 shall apply to a registered bank that is subject to statutory management under this Act in all respects, and with such modifications as may be necessary, as if—
 
-- (a) The registered bank was a company in liquidation under that Act; and
-- (b) The statutory manager of the registered bank was the liquidator of the company; and
-- (c) The date on which, and the time at which, the registered bank became subject to statutory management was the date on which, and the time at which, the liquidation commenced.
+- (a) the registered bank was a company in liquidation under that Act; and
+- (b) the statutory manager of the registered bank was the liquidator of the company; and
+- (c) the date on which, and the time at which, the registered bank became subject to statutory management was the date on which, and the time at which, the liquidation commenced.
 
-(2) Nothing in section [263](../1993/105-companies-act-1993.md#DLM321926) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a registered bank by virtue of the application of section [312](../1993/105-companies-act-1993.md#DLM322807) of that Act.
+(2) Nothing in [section 263](../1993/105-companies-act-1993.md#DLM321926) of the Companies Act 1993 shall apply to a registered bank by virtue of the application of [section 312](../1993/105-companies-act-1993.md#DLM322807) of that Act.
 
-(3) To avoid doubt, the reference in section [275(4)](../1993/105-companies-act-1993.md#DLM321943) of the Companies Act 1993 to [clause 1(a)](../1993/105-companies-act-1993.md#DLM323546) of Schedule 7 of the Companies Act 1993 must be read as a reference to [section 148(1)](#DLM201532) of this Act.
-
-[1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [55](11-corporations-investigation-and-management-act-1989.md#DLM144986)
+(3) To avoid doubt, the reference in [section 275(4)](../1993/105-companies-act-1993.md#DLM321943) of the Companies Act 1993 to [clause 1(a)](../1993/105-companies-act-1993.md#DLM323546) of Schedule 7 of the Companies Act 1993 must be read as a reference to [section 148(1)](#DLM201532) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 139 was substituted, as from 1 July 1994, by section [4](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327476) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118). *See* section [5](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327477) of [that Act](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327468) for the transitional provisions.
+- Section 139: substituted, on 1 July 1994, by [section 4](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327476) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 139(1): amended, on 20 September 2007, by [section 4(1)](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968501) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
-- Subsection (1) was amended, as from 26 April 1999, by section [6(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the expression “, 310G, 310I,”.
-- Subsection (1)(c) was substituted, as from 26 April 1999, by section [6(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 139(1): amended, on 26 April 1999, by [section 6(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 139(1)(c): substituted, on 26 April 1999, by [section 6(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 139(3): added, on 20 September 2007, by [section 4(2)](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968501) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
 
 </details>
@@ -4003,14 +4017,14 @@ the Court may, if it thinks fit, make an order—
 
 #### 140 Application of this Part to joint statutory managers, associated persons, and subsidiaries
 
-(1) Where an Order in Council is made under section [117](#DLM201224) of this Act appointing 2 or more persons as statutory managers of a registered bank, the order shall state whether the powers conferred by this Part of this Act shall be exercised by those persons acting together or may be exercised individually.
+(1) Where an Order in Council is made under [section 117](#DLM201224) appointing 2 or more persons as statutory managers of a registered bank, the order shall state whether the powers conferred by this Part shall be exercised by those persons acting together or may be exercised individually.
 
-(2) For the purposes of this Part of this Act, unless the context otherwise requires,—
+(2) For the purposes of this Part, unless the context otherwise requires,—
 
-- (a) References to a statutory manager shall, where 2 or more persons are appointed as statutory managers include references to those statutory managers:
-- (b) Where an associated person of a registered bank is declared to be subject to statutory management, or a subsidiary of a registered bank becomes subject to statutory management under section [117(2)](#DLM201224) of this Act, references in sections [119 to 139](#DLM201233) and in sections [141 to 156](#DLM201503) of this Act to a registered bank shall be read as references to that associated person or subsidiary, as the case may be.
+- (a) references to a statutory manager shall, where 2 or more persons are appointed as statutory managers include references to those statutory managers:
+- (b) where an associated person of a registered bank is declared to be subject to statutory management, or a subsidiary of a registered bank becomes subject to statutory management under [section 117(2)](#DLM201224), references in [sections 119 to 139](#DLM201233) and in [sections 141 to 156](#DLM201503) to a registered bank shall be read as references to that associated person or subsidiary, as the case may be.
 
-1964 No 134 s 38R(11), (12); 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [56](11-corporations-investigation-and-management-act-1989.md#DLM144991)
+1964 No 134 s 38R(11), (12); 1986 No 131 s 10; 1989 No 11 [s 56](11-corporations-investigation-and-management-act-1989.md#DLM144991)
 
 <a id="DLM201503"></a>
 
@@ -4020,35 +4034,35 @@ the Court may, if it thinks fit, make an order—
 
 (2) A statutory manager of a registered bank may resign office by notice in writing to the Minister.
 
-(3) Where the appointment of a statutory manager is terminated under subsection [(1)](#DLM201503) of this section or a statutory manager resigns office, or dies, the Minister may, by notice published in the *Gazette*, appoint a person to replace that statutory manager for a specified period.
+(3) Where the appointment of a statutory manager is terminated under subsection (1) or a statutory manager resigns office, or dies, the Minister may, by notice published in the *Gazette*, appoint a person to replace that statutory manager for a specified period.
 
-(3A) Where a notice is published in the *Gazette* under subsection [(3)](#DLM201503) of this section appointing 2 or more persons as statutory managers, the notice shall state whether the powers conferred by this Part of this Act shall be exercised by those persons acting together or may be exercised individually.
+(3A) Where a notice is published in the *Gazette* under subsection (3) appointing 2 or more persons as statutory managers, the notice shall state whether the powers conferred by this Part shall be exercised by those persons acting together or may be exercised individually.
 
 (4) A statutory manager continues in office until his or her successor is appointed despite—
 
 - (a) his or her resignation; or
 - (b) his or her period of appointment having expired.
 
-(5) A registered bank continues to be subject to statutory management under section [117](#DLM201224) even though its statutory manager—
+(5) A registered bank continues to be subject to statutory management under [section 117](#DLM201224) even though its statutory manager—
 
 - (a) has had his or her appointment terminated, or
 - (b) has resigned from office; or
 - (c) has died, or
-- (d) has ceased to hold office because of the expiry of his or her period of appointment:
+- (d) has ceased to hold office because of the expiry of his or her period of appointment.
 
 (6) The Bank must publish a notice given by the Minister under this section in the *Gazette* as soon as practicable.
 
-1964 No 134 s 38AH; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [57](11-corporations-investigation-and-management-act-1989.md#DLM144992)
+1964 No 134 s 38AH; 1986 No 131 s 10; 1989 No 11 [s 57](11-corporations-investigation-and-management-act-1989.md#DLM144992)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
-- Subsection (1) was substituted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622).
-- Subsection (3) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “the Minister may, by notice published in the *Gazette*, appoint a person to replace that statutory manager for a specified period” for the words “the Governor-General may, by Order in Council, on the advice of the Minister given on the recommendation of the Bank, appoint a person to replace that statutory manager”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (3A) was inserted, as from 8 April 1992, by section 2 Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32).
-- Subsection (3A) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “a notice is published in the *Gazette*” for the words “an Order in Council is made”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4) was substituted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsections (5) and (6) were substituted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 141(1): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(3): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(3A): inserted, on 8 April 1992, by section 2 of the Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32).
+- Section 141(3A): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(4): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(5): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(6): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4056,11 +4070,11 @@ the Court may, if it thinks fit, make an order—
 
 #### 142 Statutory manager may apply to High Court for directions
 
-(1) A statutory manager of a registered bank may apply to the High Court for directions concerning the business or property of the registered bank or the management or administration of that business or property, or the exercise of any powers under this Part of this Act.
+(1) A statutory manager of a registered bank may apply to the High Court for directions concerning the business or property of the registered bank or the management or administration of that business or property, or the exercise of any powers under this Part.
 
-(2) On any application under subsection [(1)](#DLM201511) of this section the High Court may give directions concerning the business or property of the registered bank, or the management or administration of that business or property, or the exercise of any powers under this Part of this Act and every person shall be bound by any such directions.
+(2) On any application under subsection (1) the High Court may give directions concerning the business or property of the registered bank, or the management or administration of that business or property, or the exercise of any powers under this Part and every person shall be bound by any such directions.
 
-1964 No 134 s 38AI; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [58](11-corporations-investigation-and-management-act-1989.md#DLM144994)
+1964 No 134 s 38AI; 1986 No 131 s 10; 1989 No 11 [s 58](11-corporations-investigation-and-management-act-1989.md#DLM144994)
 
 <a id="DLM201512"></a>
 
@@ -4071,16 +4085,16 @@ the Court may, if it thinks fit, make an order—
 - (a) the winding up, liquidation, receivership, or voluntary administration of that registered bank, subsidiary, or associated person must, for so long as it continues to be subject to statutory management, cease; and
 - (b) the person appointed as liquidator, receiver, or administrator must be discharged.
 
-(2) Where the statutory management of any registered bank, subsidiary, or associated person referred to in subsection [(1)](#DLM201512) of this section is terminated by, or as the result of the making of, an Order in Council under section [144(1)](#DLM201516) of this Act, the liquidation or receivership or voluntary administration of that registered bank, subsidiary, or associated person shall, unless the Order in Council terminating the statutory management otherwise provides, and subject to such terms and conditions as the order may specify, revive as if it had not ceased by reason of this section.
+(2) Where the statutory management of any registered bank, subsidiary, or associated person referred to in subsection (1) is terminated by, or as the result of the making of, an Order in Council under [section 144(1)](#DLM201516), the liquidation or receivership or voluntary administration of that registered bank, subsidiary, or associated person shall, unless the Order in Council terminating the statutory management otherwise provides, and subject to such terms and conditions as the order may specify, revive as if it had not ceased by reason of this section.
 
 (3) Where any liquidation, receivership, or voluntary administration revives under subsection (2), the person specified in the order as such must be the liquidator, receiver, or administrator of that registered bank, subsidiary, or associated person for the time being.
 
-[1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [61](11-corporations-investigation-and-management-act-1989.md#DLM145303)
+1989 No 11 [s 61](11-corporations-investigation-and-management-act-1989.md#DLM145303)
 
 <details><summary>Amendment history</summary>
 
+- Section 143 heading: amended, on 1 July 1994, pursuant to [section 6](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327478) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 143(1): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
-- Subsection (1) was substituted, as from 1 July 1994, by section [6](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327478) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 143(2): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 143(3): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 
@@ -4090,13 +4104,13 @@ the Court may, if it thinks fit, make an order—
 
 #### 143A Continuation of statutory management
 
-(1) This section applies to a registered bank, an associated person of a registered bank, or a subsidiary of a registered bank, that has been removed from the New Zealand register under section [317](../1993/105-companies-act-1993.md#DLM322826) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) while subject to statutory management under this Act.
+(1) This section applies to a registered bank, an associated person of a registered bank, or a subsidiary of a registered bank, that has been removed from the New Zealand register under [section 317](../1993/105-companies-act-1993.md#DLM322826) of the Companies Act 1993 while subject to statutory management under this Act.
 
-(2) If a person to whom this section applies is restored to the New Zealand register under section [328](../1993/105-companies-act-1993.md#DLM322855) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the person continues to be subject to statutory management from the date that person is so restored.
+(2) If a person to whom this section applies is restored to the New Zealand register under [section 328](../1993/105-companies-act-1993.md#DLM322855) of the Companies Act 1993, the person continues to be subject to statutory management from the date that person is so restored.
 
 <details><summary>Amendment history</summary>
 
-- Section 143A was inserted, as from 21 August 2003, by section [37](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202612) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 143A: inserted, on 21 August 2003, by [section 37](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202612) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4106,45 +4120,49 @@ the Court may, if it thinks fit, make an order—
 
 (1) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, declare that—
 
-- (a) Any registered bank:
-- (b) Any associated person of a registered bank:
-- (c) Any subsidiary of a registered bank,—
+- (a) any registered bank:
+- (b) any associated person of a registered bank:
+- (c) any subsidiary of a registered bank,—
 
 subject to statutory management, shall cease to be subject to statutory management.
 
 (2) Any registered bank, or associated person of a registered bank, or subsidiary of a registered bank shall cease to be subject to statutory management if that registered bank, or associated person, or subsidiary, as the case may be, is put into liquidation on the application of the statutory manager.
 
-(3) Any person who is affected by the making of an Order in Council under section [117](#DLM201224) of this Act may, at any time, request the Bank to make a recommendation under subsection [(1)](#DLM201516) of this section.
+(3) Any person who is affected by the making of an Order in Council under [section 117](#DLM201224) may, at any time, request the Bank to make a recommendation under subsection (1).
 
-(4) Where an Order in Council is made under subsection [(1)](#DLM201516) of this section or, a registered bank, associated person, or subsidiary is put into liquidation—
+(4) Where an Order in Council is made under subsection (1) or, a registered bank, associated person, or subsidiary is put into liquidation—
 
-- (a) That person shall cease to be subject to statutory management at the specified time; and
-- (b) The appointment of any statutory manager appointed in respect of that person shall terminate at the specified time; and
-- (c) The appointment of any person as a member of an advisory committee under section [119](#DLM201233) of this Act in relation to the statutory management of that person shall terminate at the specified time.
+- (a) that person shall cease to be subject to statutory management at the specified time; and
+- (b) the appointment of any statutory manager appointed in respect of that person shall terminate at the specified time; and
+- (c) the appointment of any person as a member of an advisory committee under [section 119](#DLM201233) in relation to the statutory management of that person shall terminate at the specified time.
 
-(5) For the purposes of subsection [(4)](#DLM201516) of this section **specified time** means,—
+(5) For the purposes of subsection (4) **specified time** means,—
 
-- (a) In any case where an Order in Council is made pursuant to subsection [(1)](#DLM201516) of this section, the date and time specified in the order:
-- (b) In any case where a liquidator is appointed, the date and time of the liquidator's appointment.
+- (a) in any case where an Order in Council is made pursuant to subsection (1), the date and time specified in the order:
+- (b) in any case where a liquidator is appointed, the date and time of the liquidator's appointment.
 
-(6) Where an Order in Council is made under subsection [(1)](#DLM201516) of this section declaring that a registered bank shall cease to be subject to statutory management,—
+(6) Where an Order in Council is made under subsection (1) declaring that a registered bank shall cease to be subject to statutory management,—
 
-- (a) Every subsidiary of that registered bank, except any subsidiary specified in the order, shall cease to be subject to statutory management on the same date as that specified as the date upon which, and at the same time as that specified as the time at which, the registered bank ceases to be subject to statutory management:
-- (b) The appointment of any person appointed as a statutory manager of every such subsidiary shall terminate on the date and at the time referred to in paragraph [(a)](#DLM201516) of this subsection:
-- (c) The appointment of any person appointed as a member of an advisory committee under section [119](#DLM201233) of this Act in relation to the statutory management of that subsidiary shall terminate on the date and at the time referred to in paragraph [(a)](#DLM201516) of this subsection.
+- (a) every subsidiary of that registered bank, except any subsidiary specified in the order, shall cease to be subject to statutory management on the same date as that specified as the date upon which, and at the same time as that specified as the time at which, the registered bank ceases to be subject to statutory management:
+- (b) the appointment of any person appointed as a statutory manager of every such subsidiary shall terminate on the date and at the time referred to in paragraph (a):
+- (c) the appointment of any person appointed as a member of an advisory committee under [section 119](#DLM201233) in relation to the statutory management of that subsidiary shall terminate on the date and at the time referred to in paragraph (a).
 
-1964 No 134 s 38AJ; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [62](11-corporations-investigation-and-management-act-1989.md#DLM145305)
+1964 No 134 s 38AJ; 1986 No 131 s 10; 1989 No 11 [s 62](11-corporations-investigation-and-management-act-1989.md#DLM145305)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 July 1994, by section [7(1)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Subsection (4) was amended, as from 1 July 1994, by section [7(2)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118) by substituting the words “a registered bank, associated person, or subsidiary is put into liquidation” for the words “a winding-up order is made in respect of a registered bank, associated person, or subsidiary”.
-- Subsection (4)(a) to (c) was amended, as from 26 April 1999, by section [7(a)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by substituting the words “at the specified time” for the words “on the specified date”.
-- Subsection (5) was amended, as from 26 April 1999, by section [7(b)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by substituting the word “time” for the word “date”.
-- Subsection (5)(b) was substituted, as from 1 July 1994, by section [7(3)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Subsection (5)(a) and (b) was amended, as from 26 April 1999, by section [7(c)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “and time”.
-- Subsection (6)(a) was amended, as from 26 April 1999, by section [7(d)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and at the same time as that specified as the time at which,”.
-- Subsection (6)(b) and (c) was amended, as from 26 April 1999, by section [7(e)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “and at the time”.
+- Section 144(2): substituted, on 1 July 1994, by [section 7(1)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 144(4): amended, on 1 July 1994, by [section 7(2)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 144(4)(a): amended, on 26 April 1999, by [section 7(a)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(4)(b): amended, on 26 April 1999, by [section 7(a)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(4)(c): amended, on 26 April 1999, by [section 7(a)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(5): amended, on 26 April 1999, by [section 7(b)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(5)(a): amended, on 26 April 1999, by [section 7(c)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(5)(b): substituted, on 1 July 1994, by [section 7(3)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 144(5)(b): amended, on 26 April 1999, by [section 7(c)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(6)(a): amended, on 26 April 1999, by [section 7(d)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(6)(b): amended, on 26 April 1999, by [section 7(e)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(6)(c): amended, on 26 April 1999, by [section 7(e)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 
 </details>
 
@@ -4158,8 +4176,7 @@ subject to statutory management, shall cease to be subject to statutory manageme
 
 <details><summary>Amendment history</summary>
 
-- Section 145 was substituted, as from 1 July 1994, by section [8](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327480) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Section 145 was substituted, as from 21 August 2003, by section [38](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202614) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 145: substituted, on 21 August 2003, by [section 38](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202614) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4169,7 +4186,7 @@ subject to statutory management, shall cease to be subject to statutory manageme
 
 <details><summary>Amendment history</summary>
 
-- Section 146 was repealed, as from 21 August 2003, by section [39](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202616) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 146: repealed, on 21 August 2003, by [section 39](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202616) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4179,26 +4196,27 @@ subject to statutory management, shall cease to be subject to statutory manageme
 
 #### 147 Registered bank not entitled to be informed about exercise of powers
 
-Except as otherwise provided in this Part of this Act, no registered bank, associated person, or subsidiary, and no director, officer, or employee of a registered bank, associated person, or subsidiary, has a right to be consulted or informed as to the exercise, or possible exercise, of any powers conferred by this Part of this Act or to make representations to any person as to the exercise, or possible exercise, of those powers.
+Except as otherwise provided in this Part, no registered bank, associated person, or subsidiary, and no director, officer, or employee of a registered bank, associated person, or subsidiary, has a right to be consulted or informed as to the exercise, or possible exercise, of any powers conferred by this Part or to make representations to any person as to the exercise, or possible exercise, of those powers.
 
-[1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [64](11-corporations-investigation-and-management-act-1989.md#DLM145320)
+1989 No 11 [s 64](11-corporations-investigation-and-management-act-1989.md#DLM145320)
 
 <a id="DLM201532"></a>
 
 #### 148 Expenses of statutory management
 
-(1) All costs, charges, and expenses properly incurred by a statutory manager or a member of an advisory committee in the exercise of the manager's or the member's functions and powers under this Part of this Act (including such remuneration as may be approved by the Bank) shall be payable out of the property of the registered bank or associated person of the registered bank or a subsidiary of the registered bank in respect of which the statutory manager or member is appointed in priority to all other claims.
+(1) All costs, charges, and expenses properly incurred by a statutory manager or a member of an advisory committee in the exercise of the manager's or the member's functions and powers under this Part (including such remuneration as may be approved by the Bank) shall be payable out of the property of the registered bank or associated person of the registered bank or a subsidiary of the registered bank in respect of which the statutory manager or member is appointed in priority to all other claims.
 
-(2) The statutory manager may, with the approval of the Bank, apportion the costs, charges, and expenses referred to in subsection [(1)](#DLM201532) between the registered bank and any associated person or subsidiary of the registered bank that is also subject to statutory management in the amounts that the statutory manager considers just and equitable.
+(2) The statutory manager may, with the approval of the Bank, apportion the costs, charges, and expenses referred to in subsection (1) between the registered bank and any associated person or subsidiary of the registered bank that is also subject to statutory management in the amounts that the statutory manager considers just and equitable.
 
-(3) This section prevails over section [145](#DLM201526).
+(3) This section prevails over [section 145](#DLM201526).
 
-1964 No 134 s 38AL; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [65](11-corporations-investigation-and-management-act-1989.md#DLM145321)
+1964 No 134 s 38AL; 1986 No 131 s 10; 1989 No 11 [s 65](11-corporations-investigation-and-management-act-1989.md#DLM145321)
 
 <details><summary>Amendment history</summary>
 
-- Section 148 was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or associated person of the registered bank or a subsidiary of the registered bank” after the words “registered bank”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsections (2) and (3) were inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 148(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 148(2): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 148(3): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4210,7 +4228,7 @@ Except as otherwise provided in this Part of this Act, no registered bank, assoc
 
 (2) All money so advanced to that person shall be refunded to the Crown out of money payable to that person, and the Crown shall have all the rights of the person to whom the advance was made to receive and recover that money. Money refunded to the Crown shall be credited upon receipt to the Crown Bank Account.
 
-[1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [66](11-corporations-investigation-and-management-act-1989.md#DLM145323)
+1989 No 11 [s 66](11-corporations-investigation-and-management-act-1989.md#DLM145323)
 
 <a id="DLM201536"></a>
 
@@ -4218,21 +4236,21 @@ Except as otherwise provided in this Part of this Act, no registered bank, assoc
 
 (1) Every person having possession, custody, or control of any books, or records, or documents, or other property belonging to any registered bank subject to statutory management, shall forthwith after it becomes subject to statutory management, deliver or give possession of those books, records, documents, or other property to the statutory manager.
 
-(2) If any person fails for 7 days to comply with the requirements of subsection [(1)](#DLM201536) of this section, that person commits an offence against this Act.
+(2) If any person fails for 7 days to comply with the requirements of subsection (1), that person commits an offence against this Act.
 
-(3) If any person fails to comply with subsection [(1)](#DLM201536) of this section, the statutory manager may, at any time, certify the failure to the Court (whether or not an offence has been committed under subsection [(2)](#DLM201536) of this section), and the Court may inquire into the matter and, after hearing any witnesses who may be produced against, or by, or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender as if the offender had been guilty of contempt of Court.
+(3) If any person fails to comply with subsection (1), the statutory manager may, at any time, certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may inquire into the matter and, after hearing any witnesses who may be produced against, or by, or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender as if the offender had been guilty of contempt of court.
 
 (4) It shall not be a defence to any proceedings under this section that the person in possession or control of any property is, or was, a trustee of the property for the registered bank, or entitled to a lien or other charge over the property, or was a receiver or manager of the property.
 
-(5) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(5) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
-[1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [67](11-corporations-investigation-and-management-act-1989.md#DLM145325)
+1989 No 11 [s 67](11-corporations-investigation-and-management-act-1989.md#DLM145325)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “possession, custody, or control” for the words “possession and control”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by omitting the words “and is liable on summary conviction to a fine not exceeding $5,000 and to a further fine not exceeding $100 for every day after the expiration of those 7 days during which the offence has continue”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (5) was inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 150(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 150(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 150(5): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4242,20 +4260,20 @@ Except as otherwise provided in this Part of this Act, no registered bank, assoc
 
 (1) Every person commits an offence against this Act who—
 
-- (a) With intent to defeat the purposes of this Part of this Act, destroys, alters, or conceals any book, document, or record of, or relating to, a registered bank that is subject to statutory management or sends or attempts to send out of New Zealand any such book, document, or record; or
-- (b) Fails or refuses to answer, to the best of that person's knowledge and ability, any question which that person may be asked by the statutory manager in relation to any such book, or document, or record, or any property, or wilfully gives a false or misleading answer to that question.
+- (a) with intent to defeat the purposes of this Part, destroys, alters, or conceals any book, document, or record of, or relating to, a registered bank that is subject to statutory management or sends or attempts to send out of New Zealand any such book, document, or record; or
+- (b) fails or refuses to answer, to the best of that person's knowledge and ability, any question which that person may be asked by the statutory manager in relation to any such book, or document, or record, or any property, or wilfully gives a false or misleading answer to that question.
 
-(1A) The penalty for an offence against this section is set out in section [156AC](#DLM201567).
+(1A) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
 (2) If, in any prosecution for an offence alleged to have been committed against this section, it is proved that the person charged with the offence has destroyed, altered, or concealed any book, document, or record, or has sent, or attempted to send, out of New Zealand, any such book, document, or record, the onus of proving that in so doing that person had not acted in contravention of this section shall lie on that person.
 
-[1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [68](11-corporations-investigation-and-management-act-1989.md#DLM145326)
+1989 No 11 [s 68](11-corporations-investigation-and-management-act-1989.md#DLM145326)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by omitting the words “, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000,”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1)(b) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or misleading” after the word “false”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1A) was inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 151(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 151(1)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 151(1A): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4263,18 +4281,18 @@ Except as otherwise provided in this Part of this Act, no registered bank, assoc
 
 #### 152 Regulations relating to powers of Bank and statutory manager
 
-(1) The Governor-General may, from time to time, by Order in Council, make regulations under section [173](#DLM202409) of this Act conferring on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of this Part of this Act.
+(1) The Governor-General may, from time to time, by Order in Council, make regulations under [section 173](#DLM202409) conferring on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of this Part.
 
 (2) The regulations shall be laid before the House of Representatives within 12 sitting days after the date on which they are made if the House of Representatives is then in session, and, if not, shall be laid before the House of Representatives within 12 days after the commencement of the next ensuing session.
 
-(3) Regulations laid before the House of Representatives in any session pursuant to subsection [(2)](#DLM201544) of this section shall expire on the close of the earlier of—
+(3) Regulations laid before the House of Representatives in any session pursuant to subsection (2) shall expire on the close of the earlier of—
 
-- (a) The end of the session in which the regulations are made:
-- (b) The end of the calendar year following the year in which the regulations were made—
+- (a) the end of the session in which the regulations are made:
+- (b) the end of the calendar year following the year in which the regulations were made—
 
 unless the regulations are expressly validated or confirmed by an Act of Parliament passed before they expire.
 
-(4) Unless otherwise provided, the repeal of any Act passed pursuant to subsection [(3)](#DLM201544) of this section shall not, of itself, affect the validity of any regulations validated or confirmed by the Act repealed.
+(4) Unless otherwise provided, the repeal of any Act passed pursuant to subsection (3) shall not, of itself, affect the validity of any regulations validated or confirmed by the Act repealed.
 
 1964 No 134 s 38AM; 1986 No 131 s 10
 
@@ -4282,32 +4300,33 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 #### 153 Application of other Acts
 
-(1) Subject to subsection [(2)](#DLM201545) of this section, all the provisions of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and all rules and regulations under that Act shall, so far as they are applicable, and with the necessary modifications, apply to a registered bank that is a company within the meaning of section 2 of that Act and that is subject to statutory management.
+(1) Subject to subsection (2), all the provisions of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and all rules and regulations under that Act shall, so far as they are applicable, and with the necessary modifications, apply to a registered bank that is a company within the meaning of [section 2](../1993/105-companies-act-1993.md#DLM319576) of that Act and that is subject to statutory management.
 
 (2) *\[Repealed\]*
 
 (3) *\[Repealed\]*
 
-(4) Nothing in sections [120](../1993/105-companies-act-1993.md#DLM320614), [196 to 209B](../1993/105-companies-act-1993.md#DLM320877), and [214](../1993/105-companies-act-1993.md#DLM321131) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a registered bank that is subject to statutory management.
+(4) Nothing in [sections 120](../1993/105-companies-act-1993.md#DLM320614), [196 to 209B](../1993/105-companies-act-1993.md#DLM320877), and [214](../1993/105-companies-act-1993.md#DLM321131) of the Companies Act 1993 shall apply to a registered bank that is subject to statutory management.
 
 (5) Nothing in the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) shall apply to a company that is subject to statutory management.
 
-(6) Subject to subsection [(7)](#DLM201545) of this section, all the provisions of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) and all rules and regulations under that Act shall, so far as they are applicable, and with the necessary modifications, apply to a registered bank that is a building society within the meaning of section [2](../1965/22-building-societies-act-1965.md#DLM367774) of that Act and that is subject to statutory management.
+(6) Subject to subsection (7), all the provisions of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) and all rules and regulations under that Act shall, so far as they are applicable, and with the necessary modifications, apply to a registered bank that is a building society within the meaning of [section 2](../1965/22-building-societies-act-1965.md#DLM367774) of that Act and that is subject to statutory management.
 
-(7) Nothing in sections [76](../1965/22-building-societies-act-1965.md#DLM372007) and [91 to 106](../1965/22-building-societies-act-1965.md#DLM372037) of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) shall apply to a building society that is subject to statutory management.
+(7) Nothing in [sections 76](../1965/22-building-societies-act-1965.md#DLM372007) and [91 to 106](../1965/22-building-societies-act-1965.md#DLM372037) of the Building Societies Act 1965 shall apply to a building society that is subject to statutory management.
 
-(8) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with the recommendation of the Bank, declare that the provisions of any Act under which any other registered bank that is subject to statutory management is incorporated, constituted, or registered corresponding with the provisions referred to in subsections [(4)](#DLM201545), [(7)](#DLM201545), and [(9)](#DLM201545) shall not apply to that registered bank.
+(8) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with the recommendation of the Bank, declare that the provisions of any Act under which any other registered bank that is subject to statutory management is incorporated, constituted, or registered corresponding with the provisions referred to in subsections (4), (7), and (9) shall not apply to that registered bank.
 
-(9) To avoid doubt, the Bank or any other person is not a director (within the meaning of section [126](../1993/105-companies-act-1993.md#DLM320630) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)) of any registered bank or an associated person of the registered bank by reason only of the Bank or that other person exercising the powers conferred by this Part.
+(9) To avoid doubt, the Bank or any other person is not a director (within the meaning of [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993) of any registered bank or an associated person of the registered bank by reason only of the Bank or that other person exercising the powers conferred by this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 153 was substituted, as from 1 July 1994, by section [9](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327481) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Subsection (1) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting “the Companies Act 1993” for “the Companies Act 1955”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsections (2) and (3) were repealed, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4) was amended, as from 18 June 2007, by section [17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177) Companies Amendment Act (No 2) 2006 (2006 No 62) by substituting “209B” for “210”. *See* clause [2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) [Companies Amendment Act (No 2) 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435265) (SR 2007/108).
-- Subsection (8) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting “subsections (4), (7), and (9)” for “subsections (2), (4), and (7) of this section”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (9) was inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 153: substituted, on 1 July 1994, by [section 9](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327481) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 153(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(2): repealed, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(3): repealed, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(4): amended, on 18 June 2007, by [section 17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 153(8): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(9): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4329,16 +4348,14 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 (7) Any person holding office as auditor of a registered bank at the time that it is declared to be subject to statutory management shall cease to hold that office but may be appointed under this section as auditor of the registered bank.
 
-(8) A notice given under subsection [(4)](#DLM201552) must be published in the *Gazette* as soon as practicable.
+(8) A notice given under subsection (4) must be published in the *Gazette* as soon as practicable.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (1) was substituted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
-- Subsection (4) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “Minister, by notice in writing to the auditor,” for the words “Governor-General in Council” in the first place where they occurred. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (4) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the word “Minister” for the words “Governor-General in Council” in the second place where they occurred. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (8) was inserted, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 154(1): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 154(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 154(4): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 154(8): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4348,12 +4365,20 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 (1) Within 3 months after the end of each financial year or such later date as may be approved by the Bank, the statutory manager of a registered bank shall prepare the following statements showing the financial position of the registered bank and its subsidiaries at the end of that year and the results of their trading for that year:
 
-- (a) A balance sheet and profit and loss statement of the registered bank; and
-- (b) A consolidated statement of assets and liabilities and consolidated statement of trading of the registered bank and its subsidiaries.
+- (a) a statement of financial position and statement of financial performance of the registered bank; and
+- (b) a consolidated statement of assets and liabilities and consolidated statement of trading of the registered bank and its subsidiaries.
 
-(2) The balance sheet, and the consolidated statement of assets and liabilities, shall each be signed by the statutory manager.
+(2) The statement of financial position, and the consolidated statement of assets and liabilities, shall each be signed by the statutory manager.
 
-(3) The accounts specified in subsection [(1)](#DLM201559) of this section shall be audited and reported on by the auditor.
+(3) The accounts specified in subsection (1) shall be audited and reported on by the auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 155(1)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 155(1)(a): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 155(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+
+</details>
 
 <a id="DLM201560"></a>
 
@@ -4365,15 +4390,15 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 (3) The report, accounts, and the auditor's report on them shall within 14 days after submission to the Minister be filed—
 
-- (a) In the case of a registered bank which is a company, with the Registrar of Companies:
-- (b) In the case of a registered bank which is a building society, with the Registrar of Building Societies:
-- (c) In the case of any other body corporate, with the person exercising functions corresponding with those of the Registrar of Companies or the Registrar of Building Societies.
+- (a) in the case of a registered bank which is a company, with the Registrar of Companies:
+- (b) in the case of a registered bank which is a building society, with the Registrar of Building Societies:
+- (c) in the case of any other body corporate, with the person exercising functions corresponding with those of the Registrar of Companies or the Registrar of Building Societies.
 
 ### Penalties for offences against this Part
 
 <details><summary>Amendment history</summary>
 
-- The heading “Penalties for offences against this Part” was inserted, as from 21 August 2003, by section [40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Heading: inserted, on 21 August 2003, by [section 40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4381,23 +4406,23 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 #### 156AA Penalty for miscellaneous offences
 
-(1) A person who commits an offence under any of the provisions listed in subsection [(2)](#DLM201563) is liable, on summary conviction,—
+(1) A person who commits an offence under any of the provisions listed in subsection (2) is liable, on summary conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
 
 (2) The provisions are—
 
-- (a) section [77A](#DLM200374) (which relates to failing to comply with the requirement for consent to be sought from the Bank in the event of a significant change of ownership):
-- (b) section [94](#DLM200740) (which relates to failing to comply with a requirement from the Bank that information, data, or forecasts be audited):
-- (c) section [98B(2)(a)](#DLM200757) (which relates to failing to comply with the requirements notified by the Bank in relation to a home country supervisor):
-- (d) section [98B(2)(b)](#DLM200757) (which relates to supplying any information or data to a home country supervisor that is false or misleading in a material particular):
-- (e) section [105](#DLM200781) (which relates to the misuse of confidential information):
-- (f) section [115](#DLM201214) (which relates to the unauthorised disclosure of the fact that a direction has been given).
+- (a) [section 77A](#DLM200374) (which relates to failing to comply with the requirement for consent to be sought from the Bank in the event of a significant change of ownership):
+- (b) [section 94](#DLM200740) (which relates to failing to comply with a requirement from the Bank that information, data, or forecasts be audited):
+- (c) [section 98B(2)(a)](#DLM200757) (which relates to failing to comply with the requirements notified by the Bank in relation to a home country supervisor):
+- (d) [section 98B(2)(b)](#DLM200757) (which relates to supplying any information or data to a home country supervisor that is false or misleading in a material particular):
+- (e) [section 105](#DLM200781) (which relates to the misuse of confidential information):
+- (f) [section 115](#DLM201214) (which relates to the unauthorised disclosure of the fact that a direction has been given).
 
 <details><summary>Amendment history</summary>
 
-- Sections 156AA to 156AC to were inserted, as from 21 August 2003, by section [40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156AA: inserted, on 21 August 2003, by [section 40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4405,23 +4430,23 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 #### 156AB Penalty for offences relating to supply of information, etc
 
-(1) A person who commits an offence under any of the provisions listed in subsection [(2)](#DLM201565) is liable, on summary conviction,—
+(1) A person who commits an offence under any of the provisions listed in subsection (2) is liable, on summary conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $100,000:
 - (b) in the case of a body corporate, to a fine not exceeding $1,000,000.
 
 (2) The provisions are—
 
-- (a) section [74](#DLM200360) (which relates to failing to comply with a condition of registration):
-- (b) section [89B](#DLM200719) (which relates to failing to make the most recent disclosure statement publicly available):
-- (c) section [93](#DLM200732) (which relates to a registered bank failing to comply with provisions concerning the supply of information for the purposes of prudential supervision and to supplying information that is false or misleading in a material particular):
-- (d) section [93B](#DLM200736) (which relates to a person failing, after being required by a registered bank to do so, to supply the registered bank with information, data, or forecasts relating to that person in order to enable the registered bank to comply with a notice under section [93](#DLM200732)):
-- (e) section [93C](#DLM200738) (which relates to a person failing to comply with provisions concerning the supply of information for the purposes of prudential supervision and to supplying information that is false or misleading in a material particular):
-- (f) section [99(3)](#DLM200760) (which relates to hindering, obstructing, or delaying the conduct of an inspection).
+- (a) [section 74](#DLM200360) (which relates to failing to comply with a condition of registration):
+- (b) [section 89B](#DLM200719) (which relates to failing to make the most recent disclosure statement publicly available):
+- (c) [section 93](#DLM200732) (which relates to a registered bank failing to comply with provisions concerning the supply of information for the purposes of prudential supervision and to supplying information that is false or misleading in a material particular):
+- (d) [section 93B](#DLM200736) (which relates to a person failing, after being required by a registered bank to do so, to supply the registered bank with information, data, or forecasts relating to that person in order to enable the registered bank to comply with a notice under [section 93](#DLM200732)):
+- (e) [section 93C](#DLM200738) (which relates to a person failing to comply with provisions concerning the supply of information for the purposes of prudential supervision and to supplying information that is false or misleading in a material particular):
+- (f) [section 99(3)](#DLM200760) (which relates to hindering, obstructing, or delaying the conduct of an inspection).
 
 <details><summary>Amendment history</summary>
 
-- Sections 156AA to 156AC to were inserted, as from 21 August 2003, by section [40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156AB: inserted, on 21 August 2003, by [section 40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4429,37 +4454,37 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 #### 156AC Penalty for offences relating to registration of banks, disclosure statements, prudential supervision of registered banks, etc
 
-(1) A person who commits an offence under any of the provisions listed in subsection [(2)](#DLM201567) is liable, on summary conviction,—
+(1) A person who commits an offence under any of the provisions listed in subsection (2) is liable, on summary conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 18 months or to a fine not exceeding $200,000:
 - (b) in the case of a body corporate, to a fine not exceeding $2,000,000.
 
 (2) The provisions are—
 
-- (a) section [70](#DLM200342) (which relates to providing false or misleading information for the purposes of an application for registration):
-- (b) section [72](#DLM200352) (which relates to falsely holding out to be a registered bank):
-- (c) section [80](#DLM200384) (which relates to failing to obtain or maintain a current credit rating):
-- (d) section [81AC](#DLM200394) (which relates to failing to supply information or data to a registered bank to enable the registered bank to comply with an Order in Council made under section [81](#DLM200387)):
-- (e) section [89](#DLM200714) (which relates to failing to publish information that is required to be published in a disclosure statement):
-- (f) section [89A](#DLM200717) (which relates to publishing a disclosure statement that includes information that is false or misleading):
-- (g) section [89C(1)(a)](#DLM200721) (which relates to failing to publish a disclosure statement that does not contain false or misleading information after being required to do so under section [83](#DLM200700)):
-- (h) section [89C(1)(b)](#DLM200721) (which relates to failing to publish a disclosure statement that contains information that was previously omitted after being required to do so under section [83](#DLM200700)):
-- (i) section [89C(1)(c)](#DLM200721) (which relates to failing to take the corrective action specified by the Bank in a notice given under section [83](#DLM200700) after being required to do so under that section):
-- (j) section [95](#DLM200742) (which relates to failing to supply a report required by the Bank):
-- (k) section [95A](#DLM200744) (which relates to failing to forward a report prepared under section [95](#DLM200742) as required by the Bank):
-- (l) section [99(4)](#DLM200760) (which relates to failing to comply with a requirement from the Bank to supply information for the purposes of an inspection and to supplying information that is false or misleading in a material particular):
-- (m) section [103(1)](#DLM200773) (which relates to hindering, obstructing, or delaying an investigation, etc):
-- (n) section [103(2)](#DLM200773) (which relates to failing to comply with a requirement of a person appointed to carry out an investigation, etc)
-- (o) section [114(1)](#DLM201212) (which relates to failing to comply with a direction):
-- (p) section [114(2)](#DLM201212) (which relates to obstructing or hindering, etc, a registered bank from giving effect to a direction):
-- (q) section [126](#DLM201262) (which relates to transferring or removing from New Zealand any property or assets of a registered bank that is subject to statutory management):
-- (r) section [150](#DLM201536) (which relates to failing to deliver books, records, etc, to a statutory manager):
-- (s) section [151(1)(a)](#DLM201540) (which relates to destroying, altering, etc, any book, document, or record relating to a registered bank that is subject to statutory management):
-- (t) section [151(1)(b)](#DLM201540) (which relates to failing or refusing to answer a statutory manager's question about any book, document, etc, relating to a registered bank that is subject to statutory management, and giving a false answer to that question).
+- (a) [section 70](#DLM200342) (which relates to providing false or misleading information for the purposes of an application for registration):
+- (b) [section 72](#DLM200352) (which relates to falsely holding out to be a registered bank):
+- (c) [section 80](#DLM200384) (which relates to failing to obtain or maintain a current credit rating):
+- (d) [section 81AC](#DLM200394) (which relates to failing to supply information or data to a registered bank to enable the registered bank to comply with an Order in Council made under [section 81](#DLM200387)):
+- (e) [section 89](#DLM200714) (which relates to failing to publish information that is required to be published in a disclosure statement):
+- (f) [section 89A](#DLM200717) (which relates to publishing a disclosure statement that includes information that is false or misleading):
+- (g) [section 89C(1)(a)](#DLM200721) (which relates to failing to publish a disclosure statement that does not contain false or misleading information after being required to do so under [section 83](#DLM200700)):
+- (h) [section 89C(1)(b)](#DLM200721) (which relates to failing to publish a disclosure statement that contains information that was previously omitted after being required to do so under [section 83](#DLM200700)):
+- (i) [8section 9C(1)(c)](#DLM200721) (which relates to failing to take the corrective action specified by the Bank in a notice given under [section 83](#DLM200700) after being required to do so under that section):
+- (j) [section 95](#DLM200742) (which relates to failing to supply a report required by the Bank):
+- (k) [section 95A](#DLM200744) (which relates to failing to forward a report prepared under [section 95](#DLM200742) as required by the Bank):
+- (l) [section 99(4)](#DLM200760) (which relates to failing to comply with a requirement from the Bank to supply information for the purposes of an inspection and to supplying information that is false or misleading in a material particular):
+- (m) [section 103(1)](#DLM200773) (which relates to hindering, obstructing, or delaying an investigation, etc):
+- (n) [section 103(2)](#DLM200773) (which relates to failing to comply with a requirement of a person appointed to carry out an investigation, etc)
+- (o) [section 114(1)](#DLM201212) (which relates to failing to comply with a direction):
+- (p) [section 114(2)](#DLM201212) (which relates to obstructing or hindering, etc, a registered bank from giving effect to a direction):
+- (q) [section 126](#DLM201262) (which relates to transferring or removing from New Zealand any property or assets of a registered bank that is subject to statutory management):
+- (r) [section 150](#DLM201536) (which relates to failing to deliver books, records, etc, to a statutory manager):
+- (s) [section 151(1)(a)](#DLM201540) (which relates to destroying, altering, etc, any book, document, or record relating to a registered bank that is subject to statutory management):
+- (t) [section 151(1)(b)](#DLM201540) (which relates to failing or refusing to answer a statutory manager's question about any book, document, etc, relating to a registered bank that is subject to statutory management, and giving a false answer to that question).
 
 <details><summary>Amendment history</summary>
 
-- Sections 156AA to 156AC to were inserted, as from 21 August 2003, by section [40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156AC: inserted, on 21 August 2003, by [section 40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4469,7 +4494,7 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 <details><summary>Amendment history</summary>
 
-- Part 5A was inserted, as from 30 June 1995, by section 2 Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
+- Part 5A: inserted, on 30 June 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
 
 </details>
 
@@ -4479,34 +4504,34 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 (1) For the purposes of this section, **bank** means—
 
-- (a) A registered bank:
-- (b) The Reserve Bank of New Zealand:
-- (c) Any other person carrying on in New Zealand the business of banking.
+- (a) a registered bank:
+- (b) the Reserve Bank of New Zealand:
+- (c) any other person carrying on in New Zealand the business of banking.
 
 (2) Subject to this section, every bank—
 
-- (a) Shall retain, until the expiration of the period specified in subsection [(3)(a)](#DLM201571) of this section, every cheque or bank draft that is drawn on that bank and that is presented to it for payment; and may thereafter destroy it:
-- (b) Shall retain, until the expiration of the period specified in subsection [(3)(a)](#DLM201571) of this section, every bill of exchange or promissory note that is made payable at that bank and that is presented to it for payment; and may thereafter destroy it:
-- (c) Shall retain, until the expiration of the period specified in subsection [(3)(b)](#DLM201571) of this section, every voucher used in connection with account transactions at a bank or branch of a bank (including every deposit or withdrawal slip); and may thereafter destroy it.
+- (a) shall retain, until the expiration of the period specified in subsection (3)(a), every cheque or bank draft that is drawn on that bank and that is presented to it for payment; and may thereafter destroy it:
+- (b) shall retain, until the expiration of the period specified in subsection (3)(a), every bill of exchange or promissory note that is made payable at that bank and that is presented to it for payment; and may thereafter destroy it:
+- (c) shall retain, until the expiration of the period specified in subsection (3)(b), every voucher used in connection with account transactions at a bank or branch of a bank (including every deposit or withdrawal slip); and may thereafter destroy it.
 
-(3) For the purposes of subsection [(2)](#DLM201571) of this section,—
+(3) For the purposes of subsection (2),—
 
-- (a) The period applicable in respect of a document to which paragraph [(a)](#DLM201571) or paragraph [(b)](#DLM201571) of that subsection applies shall be,—
-  - (i) In the case of a document payable on demand, the period of 7 years beginning with the date of the document; and
-  - (ii) In the case of any other document, the period of 7 years beginning with the due date of the document; and
-- (b) The period applicable in respect of a voucher to which paragraph [(c)](#DLM201571) of that subsection applies, shall be the period of 7 years beginning with the date of the transaction to which the voucher relates.
+- (a) the period applicable in respect of a document to which paragraph (a) or paragraph (b) of that subsection applies shall be,—
+  - (i) in the case of a document payable on demand, the period of 7 years beginning with the date of the document; and
+  - (ii) in the case of any other document, the period of 7 years beginning with the due date of the document; and
+- (b) the period applicable in respect of a voucher to which paragraph (c) of that subsection applies, shall be the period of 7 years beginning with the date of the transaction to which the voucher relates.
 
-(4) It is sufficient compliance with the duty to retain imposed by subsection [(2)](#DLM201571) of this section if—
+(4) It is sufficient compliance with the duty to retain imposed by subsection (2) if—
 
-- (a) A copy of the document has been made by the bank on microfilm, microfiche, tape, disc, electronic or photographic storage media, or other means; and
-- (b) The copy is able to be reproduced therefrom in a form that can be produced in evidence under the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462); and
-- (c) The copy is retained by the bank for the same period as the document is required to be retained pursuant to that subsection.
+- (a) a copy of the document has been made by the bank on microfilm, microfiche, tape, disc, electronic or photographic storage media, or other means; and
+- (b) the copy is able to be reproduced therefrom in a form that can be produced in evidence under the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462); and
+- (c) the copy is retained by the bank for the same period as the document is required to be retained pursuant to that subsection.
 
-(5) It is sufficient compliance with the duty to retain imposed by subsection [(2)](#DLM201571) of this section, in the case of a cheque that has been presented for payment in accordance with section [7D(1)(b)(iii)](../1960/17-cheques-act-1960.md#DLM324682) of the [Cheques Act 1960](../1960/17-cheques-act-1960.md#DLM324662), if—
+(5) It is sufficient compliance with the duty to retain imposed by subsection (2), in the case of a cheque that has been presented for payment in accordance with [section 7D(1)(b)(iii)](../1960/17-cheques-act-1960.md#DLM324682) of the Cheques Act 1960, if—
 
-- (a) The paying bank arranges, in accordance with the rules of an inter-bank clearing system (within the meaning of section [7A](../1960/17-cheques-act-1960.md#DLM324675) of that Act), for the retention, on behalf of the paying bank, of the cheque or a copy of it in accordance with subsection [(4)](#DLM201571) of this section; and
-- (b) The paying bank is entitled to obtain possession of the cheque or the copy; and
-- (c) The cheque or copy is retained on behalf of the paying bank for the period specified in subsection [(3)(a)](#DLM201571) of this section.
+- (a) the paying bank arranges, in accordance with the rules of an inter-bank clearing system (within the meaning of [section 7A](../1960/17-cheques-act-1960.md#DLM324675) of that Act), for the retention, on behalf of the paying bank, of the cheque or a copy of it in accordance with subsection (4); and
+- (b) the paying bank is entitled to obtain possession of the cheque or the copy; and
+- (c) the cheque or copy is retained on behalf of the paying bank for the period specified in subsection (3)(a).
 
 (6) No document shall be destroyed pursuant to this section at any time after a demand for the delivery of the document has been made to the bank by the person entitled to it.
 
@@ -4516,8 +4541,8 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 <details><summary>Amendment history</summary>
 
-- Section 156A was inserted, as from 30 June 1995, by section 2 Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
-- Subsection (4)(b) was amended, as from 1 August 2007, by section 216 Evidence Act 2006 (2006 No 69) by substituting “the Evidence Act 2006” for “section 47B of the Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+- Section 156A: inserted, on 30 June 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
+- Section 156A(4)(b): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -4527,11 +4552,17 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Part 5B: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### General
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
 
 <a id="DLM201578"></a>
 
@@ -4541,17 +4572,23 @@ The powers conferred on the Bank by this Part must be exercised for the purpose 
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156B: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Supply of information relating to payment systems
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
 <a id="DLM201581"></a>
 
 #### 156C Requirement to supply information relating to payment system
 
-(1) The Bank may, by notice in writing to any person referred to in subsection [(2)](#DLM201581), require that person to supply any information or data relating to a payment system.
+(1) The Bank may, by notice in writing to any person referred to in subsection (2), require that person to supply any information or data relating to a payment system.
 
 (2) A notice may be given to—
 
@@ -4568,7 +4605,7 @@ The powers conferred on the Bank by this Part must be exercised for the purpose 
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156C: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4578,14 +4615,14 @@ The powers conferred on the Bank by this Part must be exercised for the purpose 
 
 (1) A person commits an offence if the person, without lawful justification or excuse,—
 
-- (a) fails to supply information or data in accordance with section [156C](#DLM201581) or fails to comply with any requirement of the Bank under that section; or
-- (b) supplies information or data in accordance with section [156C](#DLM201581) that is false or misleading in a material particular.
+- (a) fails to supply information or data in accordance with [section 156C](#DLM201581) or fails to comply with any requirement of the Bank under that section; or
+- (b) supplies information or data in accordance with [section 156C](#DLM201581) that is false or misleading in a material particular.
 
-(2) The penalty for an offence against this section is set out in section [156J](#DLM201597).
+(2) The penalty for an offence against this section is set out in [section 156J](#DLM201597).
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156D: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4593,13 +4630,13 @@ The powers conferred on the Bank by this Part must be exercised for the purpose 
 
 #### 156E Requirement that information be audited
 
-(1) The Bank may, by notice in writing to any person referred to in section [156C(2)](#DLM201581), require that person to obtain an audit of any information or data supplied in accordance with section [156C](#DLM201581) if the Bank has reasonable grounds to believe that the information or data is inadequate or inaccurate.
+(1) The Bank may, by notice in writing to any person referred to in [section 156C(2)](#DLM201581), require that person to obtain an audit of any information or data supplied in accordance with [section 156C](#DLM201581) if the Bank has reasonable grounds to believe that the information or data is inadequate or inaccurate.
 
 (2) Every audit must be conducted by a suitably qualified independent person who is approved by the Bank.
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156E: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4607,23 +4644,29 @@ The powers conferred on the Bank by this Part must be exercised for the purpose 
 
 #### 156F Offence not to comply with requirement for audit
 
-(1) A person commits an offence if the person fails, without lawful justification or excuse, to comply with a requirement under section [156E(1)](#DLM201585) for that person to obtain an audit.
+(1) A person commits an offence if the person fails, without lawful justification or excuse, to comply with a requirement under [section 156E(1)](#DLM201585) for that person to obtain an audit.
 
-(2) The penalty for an offence against this section is set out in section [156J](#DLM201597).
+(2) The penalty for an offence against this section is set out in [section 156J](#DLM201597).
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156F: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Disclosure of information relating to payment systems
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
 <a id="DLM201590"></a>
 
 #### 156G Disclosure of information
 
-(1) The Bank may publish or disclose any information or data supplied in accordance with section [156C](#DLM201581) only if—
+(1) The Bank may publish or disclose any information or data supplied in accordance with [section 156C](#DLM201581) only if—
 
 - (a) the information or data is available to the public under any Act or is otherwise publicly available information; or
 - (b) the information or data is in a statistical or summary form; or
@@ -4632,17 +4675,17 @@ The powers conferred on the Bank by this Part must be exercised for the purpose 
 - (e) the publication or disclosure of the information or data is to any person who the Bank is satisfied has a proper interest in receiving the information; or
 - (f) the publication or disclosure of the information or data is with the consent of the person to whom the information relates or of the person to whom the information is confidential.
 
-(2) The Bank must not publish or disclose information or data under subsection [(1)(d)](#DLM201590) or [(e)](#DLM201590) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or data.
+(2) The Bank must not publish or disclose information or data under subsection (1)(d) or (e) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or data.
 
-(3) An officer or employee of the Bank must not publish or disclose any information or data supplied in accordance with section [156C](#DLM201581) except for the purposes of, or in connection with, the exercise of powers conferred by this Act.
+(3) An officer or employee of the Bank must not publish or disclose any information or data supplied in accordance with [section 156C](#DLM201581) except for the purposes of, or in connection with, the exercise of powers conferred by this Act.
 
 (4) An officer or employee of the Bank commits an offence if the officer or employee contravenes this section.
 
-(5) The penalty for an offence against this section is set out in section [156J](#DLM201597).
+(5) The penalty for an offence against this section is set out in [section 156J](#DLM201597).
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156G: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4652,57 +4695,63 @@ The powers conferred on the Bank by this Part must be exercised for the purpose 
 
 (1) A person to whom any information or data is published or disclosed must not publish, disclose, or use that information or data unless the publication, disclosure, or use is,—
 
-- (a) in the case of a publication or disclosure under section [156G(1)(c)](#DLM201590),—
+- (a) in the case of a publication or disclosure under [section 156G(1)(c)](#DLM201590),—
   - (i) for the purposes of, or in connection with, the exercise of powers conferred by this Act; and
   - (ii) in accordance with any conditions that may be imposed by the Bank:
-- (b) in the case of a publication or disclosure under section [156G(1)(e)](#DLM201590),—
+- (b) in the case of a publication or disclosure under [section 156G(1)(e)](#DLM201590),—
   - (i) authorised by the Bank and in accordance with any conditions that the Bank may have imposed; or
   - (ii) necessary or desirable for the exercise of any function or power conferred by any enactment:
-- (c) in the case of a publication or disclosure under section [156G(1)(f)](#DLM201590), in accordance with the terms and conditions of the consent referred to in that paragraph.
+- (c) in the case of a publication or disclosure under [section 156G(1)(f)](#DLM201590), in accordance with the terms and conditions of the consent referred to in that paragraph.
 
 (2) A person commits an offence if the person contravenes this section.
 
-(3) The penalty for an offence against this section is set out in section [156J](#DLM201597).
+(3) The penalty for an offence against this section is set out in [section 156J](#DLM201597).
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156H: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM201594"></a>
 
-#### 156I Application of other enactments to information published or disclosed under section [156G](#DLM201590)
+#### 156I Application of other enactments to information published or disclosed under section 156G
 
-Nothing in any Act, other than this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), requires the Bank or any person to whom information or data has been published or disclosed under section [156G](#DLM201590) to make that information or data available to any other person.
+Nothing in any Act, other than this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), requires the Bank or any person to whom information or data has been published or disclosed under [section 156G](#DLM201590) to make that information or data available to any other person.
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156I: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Penalties for offences against this Part
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
 <a id="DLM201597"></a>
 
 #### 156J Penalties for offences
 
-(1) A person who commits an offence under any of the provisions listed in subsection [(2)](#DLM201597) is liable, on summary conviction,—
+(1) A person who commits an offence under any of the provisions listed in subsection (2) is liable, on summary conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $50,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
 
 (2) The provisions are—
 
-- (a) section [156D](#DLM201583) (which relates to failing to supply information relating to a payment system):
-- (b) section [156F](#DLM201587) (which relates to failing to comply with a requirement for an audit):
-- (c) section [156G](#DLM201590) (which relates to disclosure of information supplied in accordance with section [156C](#DLM201581)):
-- (d) section [156H](#DLM201592) (which relates to further disclosure of information).
+- (a) [section 156D](#DLM201583) (which relates to failing to supply information relating to a payment system):
+- (b) [section 156F](#DLM201587) (which relates to failing to comply with a requirement for an audit):
+- (c) [section 156G](#DLM201590) (which relates to disclosure of information supplied in accordance with [section 156C](#DLM201581)):
+- (d) [section 156H](#DLM201592) (which relates to further disclosure of information).
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156J: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4712,11 +4761,17 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Part 5C: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### General
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
 
 <a id="DLM202002"></a>
 
@@ -4729,7 +4784,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156K: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4739,19 +4794,19 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 In this Part, unless the context otherwise requires,—
 
-**contact person**, in relation to a payment system, has the meaning set out in section [156M(2)(c)](#DLM202023)
+**contact person**, in relation to a payment system, has the meaning set out in [section 156M(2)(c)](#DLM202023)
 
-**designated payment system** means a payment system that is declared as a designated payment system under section [156M](#DLM202023)
+**designated payment system** means a payment system that is declared as a designated payment system under [section 156M](#DLM202023)
 
 **insolvency** means,—
 
 - (a) in the case of a company or other body corporate,—
-  - (i) liquidation under Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
+  - (i) liquidation under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993; or
   - (ia) voluntary administration under [Part 15A](../1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993; or
-  - (ii) statutory management under Part [3](11-corporations-investigation-and-management-act-1989.md#DLM144941) of the [Corporations (Investigation and Management) Act 1989](11-corporations-investigation-and-management-act-1989.md#DLM144263); or
-  - (iii) statutory management under Part [5](#DLM200324); or
+  - (ii) statutory management under [Part 3](11-corporations-investigation-and-management-act-1989.md#DLM144941) of the Corporations (Investigation and Management) Act 1989; or
+  - (iii) statutory management under [Part 5](#DLM200324); or
   - (iv) liquidation, winding up, voluntary administration, statutory management, or other similar process under any other enactment or rule of law (whether of New Zealand or of another country); and
-- (b) in the case of an individual, being adjudged a bankrupt under the Insolvency Act 2006 or any corresponding enactment (whether of New Zealand or of another country)
+- (b) in the case of an individual, being adjudged a bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or any corresponding enactment (whether of New Zealand or of another country)
 
 **netted balance** means any amount calculated under the netting provisions of the rules of a designated payment system as the net debit payable by, or on behalf of, a participant in the designated payment system to, or on behalf of, another participant in that system for all or any claims or obligations to which those rules apply
 
@@ -4777,26 +4832,32 @@ In this Part, unless the context otherwise requires,—
     - (A) an operator of the payment system:
     - (B) another participant in the payment system:
     - (C) any other party to those rules; and
-- (b) in the case of a designated payment system, means the rules of that payment system that are contained in documents specified in the designation under section [156M](#DLM202023); and includes any amendments to those rules that have been notified to, and agreed by, the Bank
+- (b) in the case of a designated payment system, means the rules of that payment system that are contained in documents specified in the designation under [section 156M](#DLM202023); and includes any amendments to those rules that have been notified to, and agreed by, the Bank
 
 **settlement** means—
 
 - (a) the making of a payment—
   - (i) that is done in accordance with a payment instruction; and
   - (ii) that is on a gross basis or that uses netting; and
-    - (iii) whether by way of book entry on the accounts of a central bank or the operator of a designated payment system or otherwise; or
+  - (iii) whether by way of book entry on the accounts of a central bank or the operator of a designated payment system or otherwise; or
 - (b) any other act that discharges a payment obligation in accordance with a payment instruction.
 
 <details><summary>Amendment history</summary>
 
+- Section 156L: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 156L **insolvency** paragraph (a)(ia): inserted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 156L **insolvency** paragraph (a)(iv): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 156L **insolvency** paragraph (b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 
 </details>
 
 ### Designation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
 
 <a id="DLM202023"></a>
 
@@ -4808,7 +4869,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) the payment system that is the subject of the designation; and
 - (b) the documents that evidence the rules of that payment system; and
-- (c) the name or title of a person to whom notices relating to the designation must be given (the contact person).
+- (c) the name or title of a person to whom notices relating to the designation must be given (the **contact person**).
 
 (3) The order may also specify—
 
@@ -4817,23 +4878,29 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156M: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM202025"></a>
 
-#### 156N Bank's recommendation subject to procedure in sections [156V to 156X](#DLM202044)
+#### 156N Bank's recommendation subject to procedure in sections 156V to 156X
 
-The procedure set out in sections [156V to 156X](#DLM202044) must be followed by the Bank when it makes a recommendation under section [156M(1)](#DLM202023).
+The procedure set out in [sections 156V to 156X](#DLM202044) must be followed by the Bank when it makes a recommendation under [section 156M(1)](#DLM202023).
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156N: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Effect of designation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
 
 <a id="DLM202028"></a>
 
@@ -4841,7 +4908,7 @@ The procedure set out in sections [156V to 156X](#DLM202044) must be followed by
 
 (1) The rules of a designated payment system are valid and enforceable despite any enactment or rule of law to the contrary.
 
-(2) However, subsection [(1)](#DLM202028) applies only to the extent that the rules provide for—
+(2) However, subsection (1) applies only to the extent that the rules provide for—
 
 - (a) the basis on which payment instructions are given; and
 - (b) the basis on which payments are calculated; and
@@ -4853,7 +4920,7 @@ The procedure set out in sections [156V to 156X](#DLM202044) must be followed by
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156O: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4863,36 +4930,36 @@ The procedure set out in sections [156V to 156X](#DLM202044) must be followed by
 
 (1) A settlement that is effected under the rules of a designated payment system must not, whether in whole or in part, be reversed, repaid, recovered, or set aside despite any enactment or rule of law to the contrary.
 
-(2) Subsection [(1)](#DLM202030) extends to any application made to a New Zealand court by a liquidator from another country to reverse, repay, recover, or set aside a settlement (whether in whole or in part) that relates to an insolvency in that country.
+(2) Subsection (1) extends to any application made to a New Zealand court by a liquidator from another country to reverse, repay, recover, or set aside a settlement (whether in whole or in part) that relates to an insolvency in that country.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156P: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM202032"></a>
 
-#### 156Q Limits on application of section [156P(1)](#DLM202030)
+#### 156Q Limits on application of section 156P(1)
 
-(1) Section [156P(1)](#DLM202030) does not apply to a settlement that is effected under the rules of a designated payment system if—
+(1) [Section 156P(1)](#DLM202030) does not apply to a settlement that is effected under the rules of a designated payment system if—
 
 - (a) a participant in the designated payment system in respect of whom the settlement is effected becomes insolvent; and
 - (b) the settlement is effected after the commencement of that insolvency.
 
-(2) Despite subsection [(1)](#DLM202032), section [156P(1)](#DLM202030) applies to the settlement if—
+(2) Despite subsection (1), [section 156P(1)](#DLM202030) applies to the settlement if—
 
 - (a) the settlement is effected within 24 hours of the commencement of the insolvency; and
 - (b) the contact person can demonstrate that the contact person did not have notice of the commencement of the insolvency at the time that the settlement was effected.
 
-(3) For the purposes of subsection [(2)](#DLM202032), a contact person is taken to have notice of the commencement of an insolvency if—
+(3) For the purposes of subsection (2), a contact person is taken to have notice of the commencement of an insolvency if—
 
 - (a) the contact person fails to make any inquiries into the matter that an honest and reasonable person would have made in the circumstances; or
 - (b) the contact person fails to have regard to any public notice of the commencement of the insolvency that an honest and reasonable person would have had regard to in the circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156Q: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4904,22 +4971,22 @@ If the rules of a designated payment system provide for netting, any netting und
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156R: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 <a id="DLM202036"></a>
 
-#### 156S Certain provisions of [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and of Insolvency Act 2006 not to apply to netting
+#### 156S Certain provisions of Companies Act 1993 and of Insolvency Act 2006 not to apply to netting
 
 The following provisions do not apply to any netting under the rules of a designated payment system:
 
-- (a) sections [310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (a) [sections 310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the Companies Act 1993:
 - (b) [sections 255 to 262](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156S: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 156S heading: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 156S(b): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
@@ -4927,14 +4994,14 @@ The following provisions do not apply to any netting under the rules of a design
 
 <a id="DLM202038"></a>
 
-#### 156T Limits on effect of section [156O](#DLM202028) or section [156P](#DLM202030) or section [156R](#DLM202034)
+#### 156T Limits on effect of section 156O or section 156P or section 156R
 
-(1) Nothing in section [156O](#DLM202028) or section [156P](#DLM202030) or section [156R](#DLM202034) prevents—
+(1) Nothing in [section 156O](#DLM202028) or [section 156P](#DLM202030) or [section 156R](#DLM202034) prevents—
 
-- (a) the operation of any enactment or rule of law in relation to an underlying transaction (including, without limitation, sections [56](../1993/105-companies-act-1993.md#DLM320176), [292](../1993/105-companies-act-1993.md#DLM321975), [297](../1993/105-companies-act-1993.md#DLM322306), and [298](../1993/105-companies-act-1993.md#DLM322314) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and [section 194](../2006/55-insolvency-act-2006.md#DLM386950) of the Insolvency Act 2006); or
-- (b) any party from taking action against another party that has acted fraudulently or dishonestly so long as the remedy sought or obtained in respect of that action does not affect the application of section [156O](#DLM202028) or section [156P](#DLM202030) or section [156R](#DLM202034).
+- (a) the operation of any enactment or rule of law in relation to an underlying transaction (including, without limitation, [sections 56](../1993/105-companies-act-1993.md#DLM320176), [292](../1993/105-companies-act-1993.md#DLM321975), [297](../1993/105-companies-act-1993.md#DLM322306), and [298](../1993/105-companies-act-1993.md#DLM322314) of the Companies Act 1993 and [section 194](../2006/55-insolvency-act-2006.md#DLM386950) of the Insolvency Act 2006); or
+- (b) any party from taking action against another party that has acted fraudulently or dishonestly so long as the remedy sought or obtained in respect of that action does not affect the application of [section 156O](#DLM202028) or [section 156P](#DLM202030) or [section 156R](#DLM202034).
 
-(2) If a person brings an action under any enactment or rule of law in relation to an underlying transaction (including, without limitation, sections [56](../1993/105-companies-act-1993.md#DLM320176), [292](../1993/105-companies-act-1993.md#DLM321975), [297](../1993/105-companies-act-1993.md#DLM322306), and [298](../1993/105-companies-act-1993.md#DLM322314) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and [section 194](../2006/55-insolvency-act-2006.md#DLM386950) of the Insolvency Act 2006), that person may produce evidence of a settlement before the court for the purpose of proving that—
+(2) If a person brings an action under any enactment or rule of law in relation to an underlying transaction (including, without limitation, [sections 56](../1993/105-companies-act-1993.md#DLM320176), [292](../1993/105-companies-act-1993.md#DLM321975), [297](../1993/105-companies-act-1993.md#DLM322306), and [298](../1993/105-companies-act-1993.md#DLM322314) of the Companies Act 1993 and [section 194](../2006/55-insolvency-act-2006.md#DLM386950) of the Insolvency Act 2006), that person may produce evidence of a settlement before the court for the purpose of proving that—
 
 - (a) a participant received value by means of that settlement; and
 - (b) the value received was an element of the underlying transaction.
@@ -4950,7 +5017,7 @@ The following provisions do not apply to any netting under the rules of a design
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156T: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 156T(1)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 156T(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
@@ -4958,20 +5025,26 @@ The following provisions do not apply to any netting under the rules of a design
 
 <a id="DLM202041"></a>
 
-#### 156U Certain enactments prevail over sections [156O](#DLM202028), [156P](#DLM202030), and [156R](#DLM202034)
+#### 156U Certain enactments prevail over sections 156O, 156P, and 156R
 
-The following enactments prevail over sections [156O](#DLM202028), [156P](#DLM202030), and [156R](#DLM202034):
+The following enactments prevail over [sections 156O](#DLM202028), [156P](#DLM202030), and [156R](#DLM202034):
 
-- (a) sections [122(8)](#DLM201245) and [127(4)](#DLM201265):
-- (b) sections [42(8)](11-corporations-investigation-and-management-act-1989.md#DLM144948) and [44(4)](11-corporations-investigation-and-management-act-1989.md#DLM144954) of the [Corporations (Investigation and Management) Act 1989](11-corporations-investigation-and-management-act-1989.md#DLM144263).
+- (a) [sections 122(8)](#DLM201245) and [127(4)](#DLM201265):
+- (b) [sections 42(8)](11-corporations-investigation-and-management-act-1989.md#DLM144948) and [44(4)](11-corporations-investigation-and-management-act-1989.md#DLM144954) of the Corporations (Investigation and Management) Act 1989.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156U: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Procedure for making designation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
 
 <a id="DLM202044"></a>
 
@@ -4986,7 +5059,7 @@ The following enactments prevail over sections [156O](#DLM202028), [156P](#DLM20
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156V: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4994,7 +5067,7 @@ The following enactments prevail over sections [156O](#DLM202028), [156P](#DLM20
 
 #### 156W Consideration of application
 
-(1) The Bank must consider any application made in accordance with section [156V](#DLM202044).
+(1) The Bank must consider any application made in accordance with [section 156V](#DLM202044).
 
 (2) In considering an application, the Bank may have regard to any or all of the following matters:
 
@@ -5006,7 +5079,7 @@ The following enactments prevail over sections [156O](#DLM202028), [156P](#DLM20
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156W: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5016,35 +5089,41 @@ The following enactments prevail over sections [156O](#DLM202028), [156P](#DLM20
 
 (1) After considering an application, the Bank may—
 
-- (a) make a recommendation to the Minister that the payment system to which the application relates be declared to be a designated payment system under section [156M](#DLM202023); or
+- (a) make a recommendation to the Minister that the payment system to which the application relates be declared to be a designated payment system under [section 156M](#DLM202023); or
 - (b) refuse to make that recommendation.
 
-(2) If subsection [(1)(b)](#DLM202048) applies, the Bank must give notice in writing to the applicant stating—
+(2) If subsection (1)(b) applies, the Bank must give notice in writing to the applicant stating—
 
-- (a) that the Bank refuses to make a recommendation that the payment system to which the application relates be declared to be a designated payment system under section [156M](#DLM202023); and
+- (a) that the Bank refuses to make a recommendation that the payment system to which the application relates be declared to be a designated payment system under [section 156M](#DLM202023); and
 - (b) the reasons for the refusal.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156X: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Further provisions relating to designation
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
 <a id="DLM202051"></a>
 
 #### 156Y Variation of designation
 
-The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, vary any designation made under section [156M](#DLM202023)—
+The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, vary any designation made under [section 156M](#DLM202023)—
 
-- (a) by amending any of the matters referred to in section [156M(2)(b)](#DLM202023) and [(c)](#DLM202023) and [(3)(b)](#DLM202023); or
+- (a) by amending any of the matters referred to in [section 156M(2)(b) and (c) and (3)(b)](#DLM202023); or
 - (b) by revoking or amending any condition to which the designation is subject; or
 - (c) by making the designation subject to a new condition.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156Y: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5052,11 +5131,11 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 
 #### 156Z Revocation of designation
 
-The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, revoke any designation made under section [156M](#DLM202023).
+The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, revoke any designation made under [section 156M](#DLM202023).
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156Z: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5064,11 +5143,11 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 
 #### 156ZA Settlement and netting not affected by variation or revocation of designation
 
-The variation or revocation of a designation made under section [156M](#DLM202023) does not affect the application of sections [156O](#DLM202028), [156P](#DLM202030), and [156R](#DLM202034) to settlements that were effected, and netting that took place, before the variation or revocation.
+The variation or revocation of a designation made under [section 156M](#DLM202023) does not affect the application of [sections 156O](#DLM202028), [156P](#DLM202030), and [156R](#DLM202034) to settlements that were effected, and netting that took place, before the variation or revocation.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156ZA: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5076,7 +5155,7 @@ The variation or revocation of a designation made under section [156M](#DLM20202
 
 #### 156ZB Matters Bank may have regard to in recommending variation or revocation of designation
 
-In determining whether to make a recommendation that any designation made under section [156M](#DLM202023) be varied or revoked, the Bank may have regard to any or all of the following matters:
+In determining whether to make a recommendation that any designation made under [section 156M](#DLM202023) be varied or revoked, the Bank may have regard to any or all of the following matters:
 
 - (a) the purpose and scope of the designated payment system:
 - (b) the rules of the designated payment system:
@@ -5087,7 +5166,7 @@ In determining whether to make a recommendation that any designation made under 
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156ZB: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5095,7 +5174,7 @@ In determining whether to make a recommendation that any designation made under 
 
 #### 156ZC Procedure for variation or revocation of designation
 
-(1) Before making a recommendation that any designation made under section [156M](#DLM202023) be varied or revoked, the Bank must—
+(1) Before making a recommendation that any designation made under [section 156M](#DLM202023) be varied or revoked, the Bank must—
 
 - (a) give the contact person notice of—
   - (i) the reasons for proposing to vary or revoke the designation; and
@@ -5103,15 +5182,21 @@ In determining whether to make a recommendation that any designation made under 
 - (b) give the contact person an opportunity to make those submissions within a time period that the Bank considers reasonable in the circumstances; and
 - (c) consider any submissions made by the contact person during that time period.
 
-(2) The notice referred to in subsection [(1)(a)](#DLM202059) may be given either in writing or orally depending on the circumstances of the particular case.
+(2) The notice referred to in subsection (1)(a) may be given either in writing or orally depending on the circumstances of the particular case.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156ZC: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
 ### Supply of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
 
 <a id="DLM202062"></a>
 
@@ -5123,9 +5208,9 @@ In determining whether to make a recommendation that any designation made under 
 - (b) a participant in the designated payment system:
 - (c) the contact person of the designated payment system.
 
-(2) The Bank may exercise the power conferred by subsection [(1)](#DLM202062) only if the Bank considers that the information is reasonably required to enable it to perform its functions and duties under this Part.
+(2) The Bank may exercise the power conferred by subsection (1) only if the Bank considers that the information is reasonably required to enable it to perform its functions and duties under this Part.
 
-(3) A notice under subsection [(1)](#DLM202062) may specify—
+(3) A notice under subsection (1) may specify—
 
 - (a) the periods for which, and the form in which, the information must be supplied; and
 - (b) the manner in which the information must be verified.
@@ -5137,7 +5222,7 @@ In determining whether to make a recommendation that any designation made under 
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156ZD: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5152,20 +5237,1110 @@ In determining whether to make a recommendation that any designation made under 
 
 (2) If this section applies, participant A must, as soon as practicable after becoming aware of the insolvency, notify that fact to the contact person of that designated payment system.
 
-(3) It is sufficient compliance with the requirement to notify the contact person under subsection [(2)](#DLM202064) if—
+(3) It is sufficient compliance with the requirement to notify the contact person under subsection (2) if—
 
 - (a) participant A takes all reasonable steps to comply with that requirement; or
 - (b) the contact person was already aware of the commencement of the insolvency by the time participant A had to notify the contact person under that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156ZE: inserted, on 21 August 2003, by [section 42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+</details>
+
+<a id="DLM1607314"></a>
+
+## Part 5D Deposit takers
+
+<details><summary>Amendment history</summary>
+
+- Part 5D: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607316"></a>
+
+#### 157A Exercise of powers under this Part
+
+The powers conferred on the Governor-General, the Minister, and the Bank by this Part must be exercised for the purposes of—
+
+- (a) promoting the maintenance of a sound and efficient financial system; or
+- (b) avoiding significant damage to the financial system that could result from the failure of a deposit taker.
+
+<details><summary>Amendment history</summary>
+
+- Section 157A: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607317"></a>
+
+#### 157B Interpretation
+
+(1) In this Part, unless the context otherwise requires,—
+
+**approved rating agency** means a rating agency approved by the Bank under [section 157J](#DLM1607355)
+
+**borrowing group**, in relation to a deposit taker, means the deposit taker and all its guaranteeing subsidiaries
+
+**capital ratio**, in relation to a deposit taker or borrowing group, means the level of capital in relation to the credit exposures and other risks of a deposit taker or borrowing group
+
+**collective investment scheme** means—
+
+- (a) an arrangement or scheme to which a participatory security (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) relates; and
+- (b) a superannuation scheme (within the meaning of [section 2A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989); and
+- (c) a unit trust (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960)
+
+**debt security** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+
+**governing body** means,—
+
+- (a) in relation to a body corporate, the board of directors (or other persons or body exercising powers of management, however described) of the body corporate:
+- (b) in relation to a trust, the trustees:
+- (c) in relation to a unit trust, the manager and trustee:
+- (d) in relation to a partnership, unincorporated joint venture, or other unincorporated body of persons, either—
+  - (i) the board of directors (or other persons or body exercising powers of management, however described) of the partnership, unincorporated joint venture, or other unincorporated body of persons; or
+  - (ii) if there is no board or other persons or body as described in subparagraph (i), the partners of the partnership or members of the unincorporated joint venture or other unincorporated body of persons
+
+**governing document** means the rules and instruments constituting, or defining the constitution of, an entity
+
+**guaranteeing subsidiary**, in relation to a deposit taker, means a subsidiary of the deposit taker that—
+
+- (a) is unconditionally liable (whether or not jointly or severally with the deposit taker or any other person) to repay some or all debt securities issued by the deposit taker; or
+- (b) is liable to repay some or all debt securities issued by the deposit taker subject only to the condition that the deposit taker or any other person has failed to do so
+
+**related party**, in relation to a deposit taker, means—
+
+- (a) the directors of the deposit taker; and
+- (b) the senior office holders of the deposit taker; and
+- (c) the relatives of persons referred to in paragraphs (a) and (b); and
+- (d) subsidiaries; and
+- (e) in the case of a deposit taker that is a company, any person who—
+  - (i) owns, or in any way has the power to control (whether directly or indirectly), or has the right to acquire, 10% or more of the ordinary shares of the company; or
+  - (ii) owns, or in any way has the power to control (whether directly or indirectly), or has the right to acquire, 10% or more of the voting rights of the company; or
+  - (iii) has, by any other means, 10% or more of the control of the company; and
+- (f) in the case of a deposit taker that is an entity other than a company, any person who—
+  - (i) is in a position to control (whether directly or indirectly) 10% or more of the voting rights in relation to that entity; or
+  - (ii) has, by any other means, 10% or more of the control of that entity; and
+- (g) any person who has control (whether directly or indirectly) or significant influence over 25% or more of the composition of the governing body of the deposit taker; and
+- (h) any person or class of persons declared by regulations to be a related party for the purposes of this Part
+
+**relative**, in relation to any person, means—
+
+- (a) that person’s spouse, civil union partner, or de facto partner; and
+- (b) any parent (including step-parent), brother, sister, or child (including stepchild) of that person; and
+- (c) any parent (including step-parent), brother, sister, or child (including stepchild) of that person’s spouse, civil union partner, or de facto partner
+
+**senior office holder**,—
+
+- (a) in relation to a deposit taker, means a person occupying a position that allows the person to exercise significant influence over the management or administration of the deposit holder (for example, a chief executive or a chief financial officer); and
+- (b) includes any class or classes of persons declared by regulations to be senior office holders for the purposes of this Part; but
+- (c) does not include any class or classes of persons declared by regulations not to be senior office holders for the purposes of this Part
+
+**subsidiary** means a subsidiary within the meaning of [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
+
+**trust deed**, in relation to a deposit taker, means a trust deed required by [section 33(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 in respect of any debt security offered to the public by the deposit taker
+
+**trustee**, in relation to a deposit taker, means a person appointed as trustee in accordance with the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in respect of any debt security offered to the public by the deposit taker.
+
+(2) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for either or both of the following purposes:
+
+- (a) declaring a person or class of persons to be a related party for the purposes of this Part:
+- (b) declaring a class of persons to be, or not to be, senior office holders for the purposes of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 157B: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607346"></a>
+
+#### 157C Deposit taker defined
+
+(1) For the purposes of this Part, **deposit taker**—
+
+- (a) means a person who—
+  - (i) offers debt securities to the public in New Zealand; and
+  - (ii) carries on the business of borrowing and lending money, or providing financial services, or both; and
+- (b) includes—
+  - (i) a building society as defined in [section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774) of the Building Societies Act 1965, unless the building society is a registered bank; and
+  - (ii) a credit union as defined in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982; and
+  - (iii) a person or class of persons that is declared by regulations to be a deposit taker for the purposes of this Part; but
+- (c) does not include—
+  - (i) an issuer of a collective investment scheme:
+  - (ii) a registered bank:
+  - (iii) a local authority:
+  - (iv) the Crown (as defined in [section 2(1)](44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989):
+  - (v) a person or class of persons that is declared by regulations not to be a deposit taker for the purposes of this Part.
+
+(2) For the purposes of this Part, a reference to an **offer of debt securities to the public** has the same meaning as an offer of securities to the public as set out in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+
+(3) If a person has, before this section comes into force, offered debt securities to the public in New Zealand and any of those securities remain unpaid, the person must be treated as satisfying the requirement in subsection (1)(a)(i).
+
+(4) A person remains a deposit taker until all debt securities offered to the public in New Zealand by the person are repaid.
+
+(5) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for the purpose of declaring a person or class of persons to be, or not to be, a deposit taker for the purposes of this Part.
+
+(6) In considering whether to advise and recommend the making of regulations under subsection (5), the Minister and the Bank must have regard to—
+
+- (a) the purposes of this Part; and
+- (b) the nature of the business activities carried on by the person or class of persons and the extent to which those activities—
+  - (i) are similar in substance to the activities of a deposit taker (as defined in subsection (1)); or
+  - (ii) involve activities as a deposit taker; and
+- (c) the public interest; and
+- (d) any other matters the Minister or the Bank considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 157C: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607348"></a>
+
+#### 157D Application of Part
+
+This Part, in so far as it applies to trust deeds, applies to every trust deed whether or not the trust deed was registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) before the date of commencement of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 157D: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607349"></a>
+
+#### 157E Bank to consult before recommending making of regulations under this Part
+
+(1) The Bank must consult with the following before making a recommendation for the making of any regulations under this Part:
+
+- (a) the Securities Commission; and
+- (b) if reasonably practicable, other persons, or the representatives of those persons, who the Bank considers will be substantially affected by any regulations made in accordance with the recommendation.
+
+(2) Failure to comply with subsection (1) does not affect the validity of regulations made under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 157E: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607350"></a>
+
+#### 157F Principles to be taken into account under this Part
+
+(1) The Bank must take into account the principles in subsection (2) when carrying out its functions and exercising its powers under this Part, including—
+
+- (a) granting exemptions:
+- (b) imposing terms and conditions in relation to exemptions:
+- (c) making recommendations to the Minister for the making of regulations under this Part.
+
+(2) The principles are the following:
+
+- (a) the desirability of consistency in the treatment of similar institutions, regardless of matters such as their corporate form:
+- (b) the importance of recognising—
+  - (i) that it is not the purpose of this Part to eliminate all risk in relation to the performance of deposit takers or to limit diversity among deposit takers; and
+  - (ii) that depositors are responsible for assessing risk in relation to potential investments and for their own investment choices:
+- (c) the desirability of providing to depositors adequate information to enable them to assess risk in relation to potential investments and to distinguish between high-risk and low-risk deposit takers:
+- (d) the desirability of sound governance of deposit takers:
+- (e) the desirability of effective risk management by deposit takers:
+- (f) the need to avoid unnecessary compliance costs:
+- (g) the need to maintain competition within the deposit taking sector.
+
+<details><summary>Amendment history</summary>
+
+- Section 157F: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607351"></a>
+
+#### 157G Exemptions from Part
+
+(1) The Bank may, by notice in the *Gazette*, exempt any deposit taker, class of deposit takers, or trustee from compliance with any provision or provisions of—
+
+- (a) this Part; or
+- (b) any regulations made under this Part.
+
+(2) The Bank must not grant an exemption under this section unless it is satisfied that—
+
+- (a) the exemption will be consistent with the maintenance of a sound and efficient financial system; and
+- (b) compliance with the relevant provision or provisions would, in the circumstances, require the deposit taker, class of deposit takers, or trustee to comply with requirements that are unduly onerous or burdensome; and
+- (c) the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption.
+
+(3) An exemption may be granted on any terms and conditions that the Bank thinks fit, including, in relation to a deposit taker,—
+
+- (a) a requirement that the deposit taker have a minimum capital ratio:
+- (b) a requirement that the deposit taker have a specified minimum level of capital:
+- (c) a requirement that the deposit taker comply with specified liquidity requirements:
+- (d) a requirement that the deposit taker disclose that it does not have a rating of its creditworthiness under section 157I, and the form and content of that disclosure:
+- (e) a prohibition or restriction on disclosure by the deposit taker of any rating of creditworthiness or financial condition that is not from an approved rating agency:
+- (f) a maximum limit on exposures to related parties:
+- (g) a requirement that the deposit taker comply with specified requirements in relation to the governance of the deposit taker:
+- (h) a requirement that the deposit taker comply with specified requirements in relation to systems, policies, and standards to be adopted and complied with by the deposit taker for the purpose of managing credit risk, liquidity risk, market risk, and operational risk:
+- (i) any other prudential requirements the Bank considers necessary or desirable to achieve the purposes of this Part.
+
+(4) The Bank may amend or revoke an exemption in the same way as an exemption may be granted under this section.
+
+(5) The Bank’s reasons for granting an exemption (including why an exemption is appropriate) must be notified in the *Gazette*, together with the exemption.
+
+(6) However, the Bank may defer notifying or not notify the reasons for granting an exemption if the Bank is satisfied on reasonable grounds that it is proper to do so on the ground of commercial confidentiality.
+
+(7) An exemption under this section is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 157G: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607352"></a>
+
+#### 157H Effect of exemption
+
+A person does not breach a requirement of this Part if—
+
+- (a) an exemption from the requirement applies to that person; and
+- (b) the person complies with the terms and conditions of the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Section 157H: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Credit ratings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607355"></a>
+
+#### 157J Bank may approve rating agencies
+
+(1) The Bank may approve a person as a rating agency for the purposes of this Part.
+
+(2) In deciding whether to approve a person as a rating agency, the Bank must have regard to the following:
+
+- (a) the independence of the rating agency:
+- (b) the adequacy of resources available to the rating agency:
+- (c) the credibility and objectivity of the rating agency's methodology:
+- (d) the consistency and comparability of the rating agency's ratings when assessed against ratings industry practice:
+- (e) the adequacy of the rating agency's disclosure of information, including information about its processes, experience, and ownership:
+- (f) relevant international standards, codes, and recommended practices relating to the ratings industry.
+
+(3) The Bank may, at any time, review the approval of a person as a rating agency, and in conducting the review the Bank must have regard to the matters in subsection (2).
+
+(4) If, after conducting the review, the Bank considers that the person should no longer be an approved rating agency, it may revoke the approval.
+
+(5) The Bank must publish and keep up to date a list of approved rating agencies on an Internet site maintained by, or on behalf of, the Bank that is publicly accessible at all reasonable times.
+
+<details><summary>Amendment history</summary>
+
+- Section 157J: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607356"></a>
+
+#### 157K Regulations relating to credit ratings
+
+The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for either or both of the following purposes:
+
+- (a) providing for the following matters in relation to ratings of creditworthiness required to be held by deposit takers:
+  - (i) the type of rating (for example, whether it is a short-term or long-term rating):
+  - (ii) what the rating relates to (for example, whether it indicates the creditworthiness of a deposit taker with respect to a specific financial obligation or applies to the deposit taker’s overall creditworthiness):
+- (b) requiring a deposit taker to have a rating of creditworthiness of the borrowing group of which the deposit taker is part.
+
+<details><summary>Amendment history</summary>
+
+- Section 157K: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Minimum capital requirement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607365"></a>
+
+#### 157P Regulations may impose requirement that trust deed sets out minimum capital that deposit taker is required to maintain
+
+(1) The Governor General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for the purpose of imposing a requirement that deposit takers and trustees ensure that the trust deed sets out the minimum capital that the deposit taker is required to maintain.
+
+(2) Regulations made under this section may—
+
+- (a) require the trust deed to set out—
+  - (i) the amount of the minimum capital that the deposit taker is required to maintain; and
+  - (ii) the form of that capital (for example, the financial instruments that may be taken into account in calculating capital); and
+- (b) provide that the amount of the minimum capital set out in the trust deed must be not less than an amount prescribed in the regulations; and
+- (c) provide that the form of the capital set out in the trust deed must be a form prescribed by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 157P: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607366"></a>
+
+#### 157Q Deposit takers and trustees must ensure trust deed sets out minimum capital deposit taker is required to maintain
+
+A deposit taker and the trustee must comply with any requirement imposed by regulations made under [section 157P](#DLM1607365).
+
+<details><summary>Amendment history</summary>
+
+- Section 157Q: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607367"></a>
+
+#### 157R Deposit taker must maintain not less than minimum capital prescribed
+
+A deposit taker must maintain minimum capital of not less than the amount prescribed by regulations for the purposes of [section 157P](#DLM1607365) in a form prescribed by regulations for the purposes of that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 157R: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Capital ratio requirement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607369"></a>
+
+#### 157S Regulations may impose requirement that trust deed includes capital ratio
+
+(1) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for the purpose of imposing a requirement that deposit takers and trustees ensure that trust deeds include a capital ratio, calculated in accordance with a prescribed framework, that the deposit taker must maintain.
+
+(2) Regulations made under this section may do 1 or more of the following:
+
+- (a) provide for the capital ratio to be calculated in respect of—
+  - (i) the deposit taker; or
+  - (ii) a borrowing group of which the deposit taker is part:
+- (b) provide for the capital ratio to be set at a specified minimum level for a particular deposit taker or a class of deposit takers:
+- (c) prescribe the framework in accordance with which the capital ratio must be calculated:
+- (d) provide for variation (whether as to content or otherwise) of the framework to apply to particular deposit takers or classes of deposit takers:
+- (e) incorporate by reference a framework published by, or on behalf of, any body or person in any country—
+  - (i) in whole or in part; and
+  - (ii) with modifications, additions, or variations specified in the regulations.
+
+(3) The provisions of [Schedule 3](#DLM1608204) apply to a framework incorporated by reference in regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 157S: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607370"></a>
+
+#### 157T Deposit takers and trustees must ensure capital ratio included in trust deed
+
+A deposit taker and the trustee must comply with any requirement imposed by regulations made under [section 157S](#DLM1607369).
+
+<details><summary>Amendment history</summary>
+
+- Section 157T: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607371"></a>
+
+#### 157U Deposit taker must maintain capital ratio required to be included in trust deed
+
+A deposit taker must maintain any capital ratio that is required to be included in the trust deed by regulations made under [section 157S](#DLM1607369).
+
+<details><summary>Amendment history</summary>
+
+- Section 157U: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Restrictions on related party exposures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607373"></a>
+
+#### 157V Regulations may impose requirement that trust deed includes maximum limit on exposures to related parties
+
+(1) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for the purpose of imposing a requirement that deposit takers and trustees ensure that trust deeds include a maximum limit on exposures to related parties.
+
+(2) Regulations made under this section may—
+
+- (a) provide that the maximum limit on exposures to related parties is relative to—
+  - (i) the capital of the deposit taker; or
+  - (ii) the capital of the borrowing group of which the deposit taker is part:
+- (b) provide that the maximum limit on exposures to related parties applies in respect of exposures of the deposit taker or exposures calculated across the borrowing group of which the deposit taker is part:
+- (c) require every deposit taker and trustee to ensure that the trust deed includes a specified maximum limit on exposures to related parties:
+- (d) require every deposit taker and trustee to ensure that the trust deed includes a maximum limit on exposures to related parties that is fixed by agreement between the deposit taker and the trustee (*see* [section 157ZD](#DLM1607383) for provisions that apply if there is no agreement).
+
+(3) If subsection (2)(d) applies, the regulations must specify the framework (for example, covering matters as to the identification and measurement of credit exposures) in accordance with which the deposit taker and the trustee must fix the maximum agreed limit.
+
+<details><summary>Amendment history</summary>
+
+- Section 157V: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607374"></a>
+
+#### 157W Regulations may incorporate by reference framework for calculation of maximum limit on exposures to related parties
+
+(1) Regulations made under [section 157V](#DLM1607373) may incorporate by reference a framework published by, or on behalf of, any person or body in any country.
+
+(2) A framework incorporated by reference in the regulations—
+
+- (a) may be incorporated in whole or in part; and
+- (b) with modifications, additions, or variations specified in the regulations.
+
+(3) The provisions of [Schedule 3](#DLM1608204) apply to a framework incorporated by reference in regulations made under [section 157V](#DLM1607373).
+
+<details><summary>Amendment history</summary>
+
+- Section 157W: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607375"></a>
+
+#### 157X Deposit takers and trustees must ensure maximum limit on exposures to related parties is included in trust deed
+
+A deposit taker and the trustee must comply with any requirement imposed by regulations made under [section 157V](#DLM1607373).
+
+<details><summary>Amendment history</summary>
+
+- Section 157X: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607376"></a>
+
+#### 157Y Deposit taker must not exceed maximum limit on related party exposures
+
+A deposit taker must not exceed any maximum limit on exposures to related parties required by regulations made under [section 157V](#DLM1607373) to be included in the trust deed.
+
+<details><summary>Amendment history</summary>
+
+- Section 157Y: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Liquidity requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607378"></a>
+
+#### 157Z Regulations may impose requirement that liquidity requirements be included in trust deed
+
+(1) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations for the purpose of imposing a requirement that deposit takers and trustees ensure that trust deeds include liquidity requirements.
+
+(2) Regulations made under this section may, in relation to the liquidity requirements to be included in the trust deed, prescribe 1 or more of the following:
+
+- (a) assets that qualify as liquid assets for the purposes of the regulations:
+- (b) minimum amounts of liquid assets relative to liabilities that must be maintained by deposit takers:
+- (c) requirements concerning matching maturity of assets and liabilities:
+- (d) requirements in respect of a deposit taker that require the liquidity of the borrowing group of which the deposit taker is part to be taken into account:
+- (e) other measures to better ensure that a deposit taker maintains prudent cash flows and a level of liquid assets sufficient to enable it to withstand a plausible range of liquidity shocks (for example, events that result in it experiencing a significantly reduced inflow of liquid assets).
+
+<details><summary>Amendment history</summary>
+
+- Section 157Z: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607379"></a>
+
+#### 157ZA Deposit takers and trustees must ensure liquidity requirements are included in trust deeds
+
+A deposit taker and the trustee must comply with any requirement prescribed by regulations made under [section 157Z](#DLM1607378).
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZA: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607380"></a>
+
+#### 157ZB Deposit takers must comply with liquidity requirements in trust deeds
+
+A deposit taker must comply with the liquidity requirements required to be included in the trust deed by regulations made under [section 157Z](#DLM1607378).
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZB: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Other matters relating to trust deeds
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607382"></a>
+
+#### 157ZC Amendment to trust deed must be treated as if authorised to be made
+
+(1) If this Part requires, or any regulations made under this Part require, a deposit taker and the trustee to ensure that a matter is included in or excluded from a trust deed, an amendment to the trust deed in compliance with that requirement—
+
+- (a) must be treated for all purposes as if it were authorised to be made and were made in accordance with the provisions of the trust deed before the amendment was made; and
+- (b) applies despite any defect in the form or mode of execution of the amendment.
+
+(2) Subsection (1) applies despite there being no power of variation in the trust deed or anything to the contrary in the trust deed or other enactment, rule of law, or agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZC: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607383"></a>
+
+#### 157ZD Trustee may execute amendment to trust deed
+
+(1) This section applies if—
+
+- (a) this Part requires, or regulations made under this Part require, a deposit taker and the trustee to ensure that a matter is included in or excluded from a trust deed; and
+- (b) it is necessary to amend the trust deed within a certain time in order to comply with that requirement; and
+- (c) the trustee has made reasonable efforts, in good faith, to negotiate with the deposit taker for the purpose of agreeing to an amendment to the trust deed to ensure compliance with the requirement; and
+- (d) the trustee has not, within a reasonable period before the expiry of the time allowed for amending the trust deed, been able to reach an agreement with the deposit taker about the amendment to be made to the trust deed.
+
+(2) If this section applies, the trustee may execute a deed amending the trust deed without the consent or agreement of the deposit taker or any other person in order to ensure that the trust deed complies with the requirement of this Part or the regulations.
+
+(3) The deed amending the trust deed—
+
+- (a) has effect despite there being no consent or agreement of the deposit taker or any other person; and
+- (b) must be treated for all purposes as if it were authorised to be made and were made in accordance with the provisions of the trust deed before the amendment was made; and
+- (c) applies despite any defect in its form or mode of execution.
+
+(4) Subsection (3) applies despite there being no power of variation in the trust deed or anything to the contrary in the trust deed or other enactment, rule of law, or agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZD: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Obligations of trustees to Bank
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607385"></a>
+
+#### 157ZE Bank may require trustee to attest as to deposit taker’s compliance with requirements
+
+(1) The Bank may require a trustee to attest to the Bank, at a time and in a manner specified by the Bank, as to whether the trustee is satisfied that the deposit taker is complying with the requirements of this Part or of regulations made under this Part.
+
+(2) If the Bank requires a trustee to attest to the Bank under this section, the trustee must either—
+
+- (a) provide that attestation; or
+- (b) if the trustee is not able to attest to the Bank as required, the trustee must report the reason, including the details of any non-compliance or suspected non-compliance by the deposit taker.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZE: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607386"></a>
+
+#### 157ZF Trustee must report to Bank non-compliance or likely non-compliance by deposit taker
+
+If a trustee has reasonable grounds to believe that a failure on the part of the deposit taker to comply in a material respect with this Part or any regulations made under this Part has or may have occurred, or is likely to occur, the trustee must report the non-compliance or likely non-compliance to the Bank as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZF: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607387"></a>
+
+#### 157ZG Obligation on trustees to disclose information to Bank in certain circumstances
+
+(1) This section applies if a trustee, in the course of or in connection with the performance of functions as trustee, becomes aware of information on the basis of which he or she could reasonably form an opinion that—
+
+- (a) the deposit taker is unable to pay the deposit taker’s debts as they become due in the normal course of business; or
+- (b) the value of the deposit taker’s assets is less than the value of the deposit taker’s liabilities, including contingent liabilities; or
+- (c) it is likely that—
+  - (i) the deposit taker will be unlikely to be able to pay the deposit taker’s debts as they become due in the normal course of business; or
+  - (ii) the value of the deposit taker’s assets will be less than the value of the deposit taker’s liabilities, including contingent liabilities; or
+- (d) the deposit taker has breached, or is likely to breach, in a material respect,—
+  - (i) the terms of the trust deed; or
+  - (ii) the terms of any offer of debt securities to which the trust deed relates.
+
+(2) This section also applies if the Bank, by notice in writing to the trustee, requires the trustee to provide the Bank with information relating to the business, operation, or management of a deposit taker.
+
+(3) If this section applies, the trustee must, as soon as practicable, disclose to the Bank all information held by the trustee that is relevant to the matter referred to in subsection (1) or, as the case may be, the matters referred to in the notice under subsection (2), obtained in the course of, or in connection with, the performance of functions as trustee.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZG: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607388"></a>
+
+#### 157ZH Protection of trustees
+
+(1) No civil, criminal, or disciplinary proceedings lie against a trustee arising from the disclosure in good faith of information to the Bank under [section 157ZE to 157ZG](#DLM1607385).
+
+(2) No person may terminate the appointment of a trustee by reason of the trustee disclosing information to the Bank in good faith under [section 157ZE to 157ZG](#DLM1607385).
+
+(3) No tribunal, body, or authority, having jurisdiction in respect of the professional conduct of a trustee, may make an order against, or do any act in relation to, that person in respect of the fact of that disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZH: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Investigation and enforcement powers of Bank
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607390"></a>
+
+#### 157ZI Bank may require report relating to deposit taker
+
+(1) For the purpose of investigating whether a deposit taker is complying with the requirements of this Part, or regulations made under this Part, the Bank may, by notice to the deposit taker, require the deposit taker to supply the Bank with a report or series of reports prepared by a person approved or appointed by the Bank on matters relating to the business, operation, or management of the deposit taker.
+
+(2) The deposit taker must provide the approved or appointed person with access to the accounting and other records of the deposit taker and must provide information relating to those records if the person preparing the report requests the deposit taker to do so for the purposes of the report.
+
+(3) Subsection (2) is subject to [section 157ZK](#DLM1607392).
+
+(4) To avoid doubt, the deposit taker is liable for the cost of every report that it is required to supply to the Bank under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZI: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607391"></a>
+
+#### 157ZJ Power to obtain information and documents
+
+(1) This section applies if the Bank has reasonable cause to believe that a deposit taker has committed an offence against this Part.
+
+(2) If this section applies, the Bank may,—
+
+- (a) by notice in writing to the deposit taker, require the deposit taker to supply to the Bank, within the time specified in the notice, the information, papers, documents, records, or things specified in the notice; or
+- (b) appoint in writing a suitably qualified person to enter and search any place and inspect, remove, and take copies of any information, papers, documents, records, or things in the possession, custody, or control of any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZJ: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607392"></a>
+
+#### 157ZK Limitation on information to be provided
+
+Nothing in [section 157ZI(2)](#DLM1607390) or [157ZJ(2)](#DLM1607391) requires a person to produce any information, papers, documents, records, or things if compliance with that requirement would be a breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZK: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607393"></a>
+
+#### 157ZL Limitations on entering and searching place
+
+A person appointed under [section 157ZJ(2)(b)](#DLM1607391) must not enter and search any place, or inspect, remove, or take copies of any information, papers, documents, records, or things in the possession, or under the control, of any person unless that person is authorised by search warrant issued under [section 157ZM](#DLM1607394).
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZL: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607394"></a>
+
+#### 157ZM Search warrant may be issued
+
+(1) A Judge of the High Court or a District Court Judge may issue a search warrant in terms of [clause 5](#DLM1608218) of Schedule 4 to a person appointed under [section 157ZJ(2)(b)](#DLM1607391) if the Judge is satisfied that there is reasonable cause to believe that a deposit taker has committed an offence under this Part.
+
+(2) The provisions of [Schedule 4](#DLM1608212) apply to a search warrant issued under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZM: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607395"></a>
+
+#### 157ZN Privileges
+
+(1) If a person could, in a criminal proceeding, assert a privilege under [sections 54 to 57](../2006/69-evidence-act-2006.md#DLM393659) of the Evidence Act 2006 in respect of any communication or information, the person is taken to have the same privilege for the purposes of—
+
+- (a) a request to supply access to accounting and other records of the deposit taker or provide information relating to those records under [section 157ZI(2)](#DLM1607390); and
+- (b) a notice under [section 157ZJ(2)(a)](#DLM1607391); and
+- (c) a search warrant issued under [section 157ZM](#DLM1607394).
+
+(2) Subsection (3) applies to documents that are books of account or accounting records referred to in [section 55(1)](../2006/69-evidence-act-2006.md#DLM393662) of the Evidence Act 2006.
+
+(3) The application by subsection (1) of [section 54](../2006/69-evidence-act-2006.md#DLM393659) of the Evidence Act 2006 (which relates to the privilege for communications with legal advisers) does not prevent, limit, or affect—
+
+- (a) the issue of, or the obligation to comply with, a notice under [section 157ZJ(2)(a)](#DLM1607391) in respect of a document to which this subsection applies; or
+- (b) the issue or execution of a search warrant under [section 157ZM](#DLM1607394) in respect of a document to which this subsection applies; or
+- (c) the admissibility, in a criminal proceeding under this Part, of any evidence that relates to the contents of a document obtained as a result of a notice under [section 157ZJ(2)(a)](#DLM1607391) or a search warrant issued under [section 157ZM](#DLM1607394).
+
+(4) A person who has a privilege under this section has the right—
+
+- (a) to refuse to disclose a communication or information to which the privilege would apply if it were sought to be disclosed in a criminal proceeding; and
+- (b) to prevent the search of any such communication or information; and
+- (c) to require the return of such communication or information if it is seized by a person exercising a power of search pending determination of the claim to privilege.
+
+(5) If a person refuses to disclose a communication or information on the ground that it is privileged under this section, the Governor may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
+
+(6) A District Court Judge may, on the application of the Governor, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under [section 67(1)](../2006/69-evidence-act-2006.md#DLM393679) of the Evidence Act 2006, be disallowed in a proceeding.
+
+(7) [Section 65](../2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 (which relates to waiver of privilege) applies in respect of any privilege under this section.
+
+(8) Nothing in this section affects the application of [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZN: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Confidentiality of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607397"></a>
+
+#### 157ZO Confidentiality of information
+
+(1) This section applies to—
+
+- (a) information supplied or disclosed to, or obtained by,—
+  - (i) the Bank, under or for the purposes of, or in connection with, the exercise of powers conferred by this Part:
+  - (ii) a person appointed by the Bank under [section 157ZJ(2)(b)](#DLM1607391):
+- (b) information derived from, or based on, information referred to in paragraph (a):
+- (c) information relating to the exercise, or possible exercise, of the powers conferred by this Part.
+
+(2) The Bank, and any person appointed by the Bank under [section 157ZJ(2)(b)](#DLM1607391), must not publish or disclose information to which this section applies except—
+
+- (a) with the consent of the person to whom the information relates; or
+- (b) to the extent that the information is available to the public under any Act, other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or in a public document; or
+- (c) for the purposes of this Part or in connection with the exercise of powers conferred by this Part; or
+- (d) in connection with any proceedings for an offence against this Part; or
+- (e) to the Registrar of the Companies Office or the Securities Commission; or
+- (f) to the trustee of the deposit taker to whom the information relates; or
+- (g) to any person who the Bank is satisfied has a proper interest in receiving the information.
+
+(3) Information to which this section applies must not be published or disclosed under subsection (2)(f) or (g) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of the information published or disclosed.
+
+(4) A person to whom information to which this section applies is published or disclosed under subsection (2)(c) must not publish, disclose, or use the information except—
+
+- (a) for the purposes of this Part or in connection with the exercise of powers conferred by this Part; or
+- (b) in accordance with any conditions that may be specified by the Bank.
+
+(5) A person to whom information to which this section applies is disclosed under subsection (2)(e), (f), or (g) must not publish, disclose, or use the information unless the publication, disclosure, or use is—
+
+- (a) authorised by the Bank; or
+- (b) necessary or desirable in connection with the exercise of any function or power conferred by any enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZO: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607398"></a>
+
+#### 157ZP Person who does not comply with section 157ZO commits offence
+
+Every person who does not comply with [section 157ZO](#DLM1607397) commits an offence and is liable, on summary conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $50,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZP: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607399"></a>
+
+#### 157ZQ Application of Official Information Act 1982, etc
+
+Nothing in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or any other Act, other than this Act, applies to information to which [section 157ZO](#DLM1607397) applies, whether or not that information has been published or disclosed to any person under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZQ: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Offences and penalties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607401"></a>
+
+#### 157ZR Offences by deposit takers against this Part
+
+Every deposit taker who breaches any of the following sections commits an offence:
+
+- (a) section 157I (which relates to the requirement to have a current credit rating):
+- (b) section 157L (which relates to requirements concerning the governance of deposit takers):
+- (c) section 157M (which relates to the requirement to have and comply with a risk management programme):
+- (d) section 157N (which relates to the requirement to provide a copy of the risk management programme to the trustee and amend the programme as required):
+- (e) section 157O (which relates to the obligation to comply with a requirement of the trustee that the deposit taker have its risk management programme audited):
+- (f) [section 157Q](#DLM1607366) (which relates to the obligation to ensure that the trust deed complies with any requirement imposed by regulations to set out the minimum capital that the deposit taker is required to maintain):
+- (g) [section 157R](#DLM1607367) (which relates to the obligation to maintain minimum capital of not less than the amount prescribed by regulations):
+- (h) [section 157T](#DLM1607370) (which relates to the obligation to ensure that the trust deed complies with any requirement imposed by regulations to include a capital ratio in the trust deed):
+- (i) [section 157U](#DLM1607371) (which relates to the obligation to maintain any capital ratio required to be included in the trust deed by regulations):
+- (j) [section 157X](#DLM1607375) (which relates to the obligation to ensure that the trust deed complies with any requirement imposed by regulations to include a maximum limit on exposures to related parties):
+- (k) [section 157Y](#DLM1607376) (which relates to the obligation not to exceed any maximum limit on exposures to related parties required by regulations to be included in the trust deed):
+- (l) [section 157ZA](#DLM1607379) (which relates to the obligation to ensure the trust deed complies with any requirement imposed by regulations to include liquidity requirements in the trust deed):
+- (m) [section 157ZB](#DLM1607380) (which relates to the obligation to comply with any liquidity requirements required by regulations to be included in the trust deed).
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZR: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607402"></a>
+
+#### 157ZS Other offences by deposit takers against this Part
+
+Every deposit taker commits an offence who—
+
+- (a) fails to provide a report to the Bank if required to do so under section 157ZI; or
+- (b) fails to provide access to accounting and other records of the deposit taker or fails to provide information relating to those records if requested to do so for the purposes of a report under section 157ZI; or
+- (c) fails to provide any information, papers, documents, records, or things as and when required to do so by notice under [section 157ZJ](#DLM1607355); or
+- (d) fails, as and when required by this Part or any regulations made under this Part, to deliver any paper, document, record, report, copy, or thing; or
+- (e) fails, as and when required by this Part or any regulations made under this Part, to allow a person to look at a paper, document, record, report, copy, or thing; or
+- (f) fails, as and when required to do so by this Part or regulations made under this Part, to supply any information; or
+- (g) makes any statement or supplies any paper, document, record, copy, or thing to the Bank knowing that it is false or misleading in a material particular; or
+- (h) without reasonable excuse, obstructs or hinders an authorised person in the execution of any powers conferred on that person by or under this Part or any regulations made under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZS: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607403"></a>
+
+#### 157ZT Defence for deposit takers charged with offences against this Part
+
+(1) In any prosecution of a deposit taker for an offence against [section 157ZR](#DLM1607401) or [157ZS](#DLM1607402), it is a defence if the deposit taker proves that—
+
+- (a) the contravention was due to the act or omission of another person, or some other cause beyond the deposit taker's control; and
+- (b) the deposit taker took reasonable precautions and exercised due diligence to avoid the contravention.
+
+(2) For the purposes of subsection (1)(a), the term **another person** does not include a director, employee, or agent of the deposit taker.
+
+(3) A deposit taker is not, without the leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the deposit taker has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the prosecution a notice in writing identifying the act, omission, or cause relied on by the deposit taker.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZT: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607405"></a>
+
+#### 157ZU Power of court to discharge deposit taker
+
+(1) If a deposit taker is charged with an offence against [section 157ZR](#DLM1607401) or [157ZS](#DLM1607402), the court may direct that the defendant be discharged if the court considers that the alleged contravention was in respect of matters that were immaterial.
+
+(2) A direction under subsection (1) may be made at any stage of the proceeding—
+
+- (a) on the motion of the court or on the application of the defendant; and
+- (b) after giving both the prosecutor and the defendant a reasonable opportunity to be heard on the matter.
+
+(3) A discharge under this section is deemed to be an acquittal.
+
+(4) Nothing in this section limits [sections 106 to 109](../2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZU: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607406"></a>
+
+#### 157ZV Liability of directors
+
+If a body corporate is convicted of an offence under [section 157ZR](#DLM1607401) or [157ZS](#DLM1607402), every director of the body corporate is guilty of an offence if it is proved—
+
+- (a) that the act that constituted the offence took place with his or her authority, permission, or consent; and
+- (b) that he or she—
+  - (i) knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
+  - (ii) failed to take reasonable steps to prevent or stop it.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZV: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607407"></a>
+
+#### 157ZW Offences by trustees against this Part
+
+(1) Every trustee who breaches any of the following sections commits an offence:
+
+- (a) [section 157Q](#DLM1607366) (which relates to the obligation to ensure that the trust deed complies with a requirement imposed by regulations to set out the minimum capital that the deposit taker is required to maintain):
+- (b) [section 157T](#DLM1607370) (which relates to the obligation to ensure that the trust deed complies with a requirement imposed by regulations to include a capital ratio in the trust deed):
+- (c) [section 157X](#DLM1607375) (which relates to the obligation to ensure that the trust deed complies with a requirement imposed by regulations to include a maximum limit on exposures to related parties):
+- (d) [section 157ZA](#DLM1607379) (which relates to the obligation to ensure the trust deed complies with a requirement imposed by regulations to include liquidity requirements in the trust deed):
+- (e) [section 157ZE](#DLM1607385) (which relates to the obligation to provide an attestation to the Bank or reasons why an attestation cannot be provided):
+- (f) [section 157ZF](#DLM1607386) (which relates to the obligation to report to the Bank any non-compliance or likely non-compliance by the deposit taker):
+- (g) [section 157ZG](#DLM1607387) (which relates to the obligation to provide information to the Bank in certain circumstances).
+
+(2) Every trustee commits an offence who makes a statement to the Bank in relation to its obligations to the Bank, including providing an attestation, knowing it to be false or misleading in a material particular.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZW: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607408"></a>
+
+#### 157ZX Penalties for offences
+
+(1) Every deposit taker who commits an offence under [section 157ZR(a)](#DLM1607401) is liable, on summary conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 18 months or to a fine not exceeding $200,000, or both; or
+- (b) in the case of a body corporate, to a fine not exceeding $2,000,000.
+
+(2) Every deposit taker who commits an offence under any other provision in [section 157ZR](#DLM1607401) or [157ZS](#DLM1607402) is liable, on summary conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $100,000, or both; or
+- (b) in the case of a body corporate, to a fine not exceeding $1,000,000.
+
+(3) Every director who commits an offence under section [157ZV](#DLM1607406) is liable, on summary conviction, to imprisonment for a term not exceeding 12 months or a fine not exceeding $100,000, or both.
+
+(4) Every trustee who commits an offence under any provision in [section 157ZW](#DLM1607407) is liable, on summary conviction, to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZX: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607410"></a>
+
+#### 157ZY Matters relating to regulation-making powers under this Part
+
+Regulations made under [section 157K](#DLM1607356), [157P](#DLM1607365), [157S](#DLM1607369), [157V](#DLM1607373), or [157Z](#DLM1607378) may—
+
+- (a) prescribe clauses relating to all or any of the matters referred to in those sections that are deemed to be contained in, or adopted by, trust deeds; and
+- (b) prescribe requirements or clauses that apply to all deposit takers; and
+- (c) prescribe different requirements or clauses for different classes of deposit takers; and
+- (d) prescribe different requirements or clauses for particular deposit takers.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZY: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607411"></a>
+
+#### 157ZZ Bank must review and report on operation of this Part
+
+(1) The Bank must, not later than 5 years after the commencement of this section,—
+
+- (a) review the operation of this Part since the commencement of this section; and
+- (b) prepare a report on the review for the Minister.
+
+(2) The report on the review must include recommendations to the Minister on whether any amendments to the Act concerning the matters dealt with in this Part are necessary or desirable.
+
+(3) As soon as practicable after receiving the report, the Minister must present a copy of that report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 157ZZ: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
 <a id="DLM202067"></a>
 
-## Part 6 Financial and other matters
+## Part 6 Financial and accountability matters
+
+<details><summary>Amendment history</summary>
+
+- Part 6 heading: substituted, on 10 September 2008, by [section 21](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106341) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM202068"></a>
 
@@ -5175,7 +6350,7 @@ The Bank's financial year ends on the day on which the Government's financial ye
 
 <details><summary>Amendment history</summary>
 
-- Section 157 was substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 157: substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -5185,22 +6360,13 @@ The Bank's financial year ends on the day on which the Government's financial ye
 
 #### 158 Meaning of notional surplus income
 
-For the purposes of section [162](#DLM202080), notional surplus income, in relation to a financial year of the Bank, means the realised net income of the Bank in that year, after—
-
-- (a) deducting the amount of income estimated to be paid or applied in meeting the operating expenses of the Bank in carrying out the functions and exercising the powers referred to in section [159(1)](#DLM202073)—
-  - (i) as determined under the relevant funding agreement; or
-  - (ii) if a funding agreement has not been ratified in accordance with section [161](#DLM202079), as determined under the funding agreement that applied to the previous financial year; and
-- (b) adding actual operating expenses incurred by the Bank in carrying out those functions and exercising those powers; and
-- (c) deducting the cumulative amount of unrealised losses and provisions (net of the cumulative amount of unrealised gains) incurred by the Bank in carrying out those functions and exercising those powers and reported by the Bank in its financial statements at the end of the relevant financial year (so long as those unrealised gains do not exceed those unrealised losses and provisions); and
-- (d) adding any amounts deducted under paragraph [(c)](#DLM202071) in respect of the calculation of notional surplus income for the previous financial year or, in respect of the first financial year after the commencement of this section, adding back the amount that would have been deducted under paragraph [(c)](#DLM202071) in the previous financial year had that paragraph been in force; and
-- (e) deducting any realised net income derived by the Bank from its other functions as shown in the financial statements of the Bank for that financial year; and
-- (f) adding any realised net loss incurred by the Bank from its other functions as shown in the financial statements of the Bank for that financial year.
-
 <details><summary>Amendment history</summary>
 
-- Section 158 was substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 158: repealed, on 10 September 2008, by [section 18](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411020) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM202073"></a>
 
@@ -5208,11 +6374,12 @@ For the purposes of section [162](#DLM202080), notional surplus income, in relat
 
 (1) The Minister and the Governor may enter into a funding agreement that specifies the amount of the Bank's income that may be paid or applied in meeting the operating expenses incurred by the Bank in each financial year in carrying out its functions and exercising its powers under—
 
-- (a) Part [2](#DLM199888) (except sections [16](#DLM200003), [32](#DLM200021), [34](#DLM200023), and [35](#DLM200024)):
-- (b) Parts [3 to 5](#DLM200029):
-- (c) Part [5B](#DLM201575):
-- (d) Part [5C](#DLM201599):
-- (e) sections [163](#DLM202091), [166](#DLM202097), [167](#DLM202400), and [190](#DLM202451):
+- (a) [Part 2](#DLM199888) (except [sections 16](#DLM200003), [32](#DLM200021), [34](#DLM200023), and [35](#DLM200024)):
+- (b) [Parts 3 to 5](#DLM200029):
+- (c) [Part 5B](#DLM201575):
+- (d) [Part 5C](#DLM201599):
+- (da) [Part 5D](#DLM1607314):
+- (e) [sections 163](#DLM202091), [166](#DLM202097), [167](#DLM202400), and [190](#DLM202451):
 - (f) if the Minister and the Governor agree, any other provision of this Act:
 - (g) any other Act.
 
@@ -5220,13 +6387,13 @@ For the purposes of section [162](#DLM202080), notional surplus income, in relat
 
 (3) The Minister and the Governor may, from time to time, by agreement—
 
-- (a) Vary the provisions of a funding agreement; or
-- (b) Terminate a funding agreement and enter into a new funding agreement.
+- (a) vary the provisions of a funding agreement; or
+- (b) terminate a funding agreement and enter into a new funding agreement.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(da) and (1)(db) was inserted, as from 21 August 2003, by section [43](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202687) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1) was substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 159(1): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 159(1)(da): inserted, on 10 September 2008, by [section 19](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411021) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -5236,15 +6403,16 @@ For the purposes of section [162](#DLM202080), notional surplus income, in relat
 
 Every funding agreement shall be in writing and—
 
-- (a) Shall make provision for the operating expenses to be incurred by the Bank in carrying out the functions and exercising the powers set out in paragraphs [(a) to (f)](#DLM202073) of subsection (1) of section 159 of this Act:
-- (b) Shall make provision for such items as may, in accordance with generally accepted accounting practice, properly be taken into account in determining the operating expenses applicable to those functions and powers:
-- (c) May provide for the extent, if any, to which any material change in the nature or extent of the work undertaken by the Bank in respect of any of those functions or powers shall require the total level of operating expenses to be redetermined between the Governor and the Minister:
-- (d) May make provision for such other matters, not being matters that are inconsistent with this section, as the Governor and the Minister may think fit.
+- (a) shall make provision for the operating expenses to be incurred by the Bank in carrying out the functions and exercising the powers set out in paragraphs (a) to (f) of subsection (1) of [section 159](#DLM202073):
+- (b) shall make provision for such items as may, in accordance with generally accepted accounting practice, properly be taken into account in determining the operating expenses applicable to those functions and powers:
+- (c) may provide for the extent, if any, to which any material change in the nature or extent of the work undertaken by the Bank in respect of any of those functions or powers shall require the total level of operating expenses to be redetermined between the Governor and the Minister:
+- (d) may make provision for such other matters, not being matters that are inconsistent with this section, as the Governor and the Minister may think fit.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words “operating expenses” for the words “total expenditure”.
-- Paragraphs (b) and (c) were amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words “operating expenses” for the word “expenditure”.
+- Section 160(a): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 160(b): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 160(c): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -5258,22 +6426,99 @@ Every funding agreement shall be in writing and—
 
 <a id="DLM202080"></a>
 
-#### 162 Application of surplus income
+#### 162 Determination of annual dividend
 
-(1) The amount by which, in any financial year, the actual net income of the Bank as shown in the financial statements of the Bank for that year exceeds the notional surplus income for that year, calculated in accordance with section [158](#DLM202071) of this Act, shall be paid or credited to the reserves of the Bank.
+(1) The Bank must, as soon as practicable after the end of each financial year, recommend to the Minister the amount appropriately payable by the Bank to the Crown as an annual dividend in respect of the financial year.
 
-(2) The amount by which in any financial year the notional surplus income for that year, calculated in accordance with section [158](#DLM202071) of this Act, exceeds the actual net income of the Bank for that year, as shown in the financial statements of the Bank for that year, shall be deducted from the reserves of the Bank.
+(2) The Bank must determine the amount it recommends to the Minister under subsection (1) in accordance with the principles set out in its statement of intent.
 
-(3) An amount equal to the amount of the notional surplus income calculated in accordance with section [158](#DLM202071) of this Act for each financial year shall be paid or credited, at the direction of the Minister, after consultation with the Bank,—
+(3) The Minister must determine the amount that the Bank must pay to the Crown as an annual dividend in respect of the financial year having regard to—
 
-- (a) To the reserves of the Bank or to the Crown; or
-- (b) To both the reserves of the Bank and to the Crown in proportions determined by the Minister after consultation with the Bank.
+- (a) the recommendation of the Bank; and
+- (b) the views of the Board of the Bank; and
+- (c) any other relevant matters.
 
-(4) In determining the amount of the notional surplus income to be credited to the reserves of the Bank, the Minister shall have regard to—
+(4) The Bank must publish in its annual report—
 
-- (a) The capital requirements of the Bank; and
-- (b) The views of the Board of the Bank; and
-- (c) Any other relevant matters.
+- (a) the amount it recommends to the Minister under subsection (1); and
+- (b) the determination made by the Minister under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 162: substituted, on 10 September 2008, by [section 20](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411022) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Accountability documents
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 22](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106343) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607577"></a>
+
+#### 162AA Purpose of accountability documents
+
+The purpose of the 3 accountability documents required under this Part is as follows:
+
+- (a) statement of intent: to promote the public accountability of the Bank by—
+  - (i) enabling the Crown to participate in the process of setting the Bank’s medium-term intentions and undertakings; and
+  - (ii) setting out for the House of Representatives those intentions and undertakings; and
+  - (iii) providing a base against which the Bank’s actual performance can be later assessed:
+- (b) annual report: to—
+  - (i) report on the activities of the Bank during the previous year; and
+  - (ii) assess those activities against the intentions and undertakings set out in the latest statement of intent; and
+  - (iii) ensure the accountability of the Bank for the funds available to it:
+- (c) financial stability report: to—
+  - (i) report on matters relating to the soundness and efficiency of the financial system and other matters associated with the Bank’s statutory prudential purposes; and
+  - (ii) allow assessments to be made of the effectiveness of the Bank’s use of its powers to achieve its statutory prudential purposes.
+
+2004 No 115 [s 138](../2004/115-crown-entities-act-2004.md#DLM330539)
+
+<details><summary>Amendment history</summary>
+
+- Section 162AA: inserted, on 10 September 2008, by [section 22](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106343) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1607578"></a>
+
+#### 162AB Assessment of regulatory impacts of policies
+
+(1) The Bank must—
+
+- (a) assess the expected regulatory impacts of any policy that it intends to adopt under [Part 5](#DLM200324) and [Parts 5B to 5D](#DLM201575); and
+- (b) assess the regulatory impacts of the policies adopted and applied under [Part 5](#DLM200324) and [Parts 5B to 5D](#DLM201575) at intervals appropriate to the nature of the policy being assessed; and
+- (c) give reports on the assessments to the Minister.
+
+(2) Subsection (1) does not apply in respect of any policy that is of a minor or technical nature.
+
+(3) The Bank may provide reports on the assessments of regulatory impacts to the Minister—
+
+- (a) as part of an accountability document or other report; or
+- (b) as a stand-alone report prepared following a request by the Minister or on the Bank's own initiative.
+
+(4) The Bank must publish every report on the assessment of regulatory impacts on an Internet site maintained by, or on behalf of, the Bank.
+
+(5) However, the Bank may omit information from any report published if it is satisfied on reasonable grounds that it is proper to omit the information on the ground of commercial confidentiality relating to a financial institution.
+
+(6) To avoid doubt, the publication of an accountability document that includes a report on the assessments of regulatory impacts satisfies the obligation in subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 162AB: inserted, on 10 September 2008, by [section 22](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106343) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Statement of intent
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 23](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106347) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM202081"></a>
 
@@ -5283,7 +6528,7 @@ The Bank must, in each financial year, provide to the Minister a statement of in
 
 <details><summary>Amendment history</summary>
 
-- Sections 162A to 162E were inserted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 162A: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -5295,16 +6540,28 @@ The Bank must, in each financial year, provide to the Minister a statement of in
 
 - (a) key background information about the Bank and its operating environment:
 - (b) the nature and scope of the Bank's functions and its principal areas of operation:
-- (c) the nature of the Bank's specific objectives:
-- (d) the proposed strategies for achieving objectives and carrying out operations:
+- (c) the specific impacts, outcomes, or objectives that the Bank seeks to achieve or contribute to:
+- (d) how the Bank intends to perform its functions and conduct its operations to achieve those impacts, outcomes, or objectives:
+- (da) if a direction has been given under [section 68B](#DLM1607304), how the Bank has had regard to the direction:
 - (e) the proposed strategies for managing the organisational health and capability of the Bank:
-- (f) a statement of the projected income and expenditure for the first financial year in the period to which the statement of intent relates.
+- (f) a statement of the projected income and expenditure for the first financial year in the period to which the statement of intent relates:
+- (g) a statement of the principles in accordance with which the Bank must determine the amount it recommends to the Minister as appropriately payable by the Bank to the Crown as an annual dividend:
+- (h) the main financial and non-financial measures and standards by which the future performance of the Bank may be judged:
+- (i) the matters on which the Bank will consult or notify the Minister before making a decision, the matters on which it will report to its Minister, and the frequency of reporting:
+- (j) any other matters that are reasonably necessary to achieve an understanding of the Bank’s intentions and direction.
 
 (2) Each statement of intent must be dated and signed by the Governor and the Deputy Chief Executive.
 
 <details><summary>Amendment history</summary>
 
-- Sections 162A to 162E were inserted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 162B: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 162B(1)(c): substituted, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(d): substituted, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(da): inserted, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(g): added, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(h): added, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(i): added, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(j): added, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -5312,14 +6569,17 @@ The Bank must, in each financial year, provide to the Minister a statement of in
 
 #### 162C Process for providing statement of intent to Minister
 
-To provide a statement of intent under section [162A](#DLM202081), the Bank must—
+(1) To provide a statement of intent under [section 162A](#DLM202081), the Bank must—
 
 - (a) prepare a draft statement of intent and provide it to the Minister not later than 30 days before the start of each financial year; and
 - (b) consider the Minister's comments (if any) on the draft and provide the final statement of intent to the Minister on or before the start of the financial year.
 
+(2) If the Minister’s comments include comment on the financial sector regulatory outcomes set out in the Bank’s draft statement of intent, the Bank must, when providing its final statement of intent to the Minister, also provide a response to the Minister’s comments that demonstrates how the Bank has taken those comments into account in formulating its objectives.
+
 <details><summary>Amendment history</summary>
 
-- Sections 162A to 162E were inserted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 162C: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 162C(2): added, on 10 September 2008, by [section 25](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106349) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -5327,7 +6587,7 @@ To provide a statement of intent under section [162A](#DLM202081), the Bank must
 
 #### 162D Amendments by Bank to statement of intent
 
-(1) The Bank must amend its statement of intent if any matters arise that significantly affect or alter the information contained in the statement that relates to section [162B(1)(b)](#DLM202083), [(d)](#DLM202083), or [(e)](#DLM202083).
+(1) The Bank must amend its statement of intent if any matters arise that significantly affect or alter the information contained in the statement that relates to [section 162B(1)(b), (d), or (e)](#DLM202083).
 
 (2) To amend its statement of intent, the Bank must—
 
@@ -5336,7 +6596,7 @@ To provide a statement of intent under section [162A](#DLM202081), the Bank must
 
 <details><summary>Amendment history</summary>
 
-- Sections 162A to 162E were inserted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 162D: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -5348,7 +6608,15 @@ A final statement of intent and any amendments to it that have been provided to 
 
 <details><summary>Amendment history</summary>
 
-- Sections 162A to 162E were inserted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 162E: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+### Annual reports
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 26](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106350) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -5364,18 +6632,20 @@ A final statement of intent and any amendments to it that have been provided to 
 
 (2) The report must contain—
 
+- (aaa) an assessment against the intentions, measures, and standards set out in the statement of intent prepared at the beginning of the financial year; and
 - (a) information on the remuneration, compensation, and other benefits (including indemnities and insurance cover) provided or granted, during the financial year, to—
   - (i) each member of the Board or a committee of the Board (whose identity must be disclosed in the report for the purposes of this section); and
   - (ii) employees of the Bank (any of whose identity must not be disclosed in the report); and
 - (b) any other matters that the Bank is required, has undertaken, or wishes to report on in its annual report; and
-- (c) if the Board agrees, the Board's report prepared in accordance with section [53A](#DLM200052); and
-- (d) any other information that is necessary, in conjunction with any policy statements published under section [15](#DLM199899), to enable an informed assessment to be made of the Bank's performance in carrying out its functions during the financial year.
+- (c) if the Board agrees, the Board's report prepared in accordance with [section 53A](#DLM200052); and
+- (d) any other information that is necessary, in conjunction with any policy statements published under [section 15](#DLM199899), to enable an informed assessment to be made of the Bank's performance in carrying out its functions during the financial year.
 
-(3) The documents delivered to the Minister under subsection [(1)](#DLM202091) stand referred, by virtue of this section, to the House of Representatives.
+(3) The documents delivered to the Minister under subsection (1) stand referred, by virtue of this section, to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Section 163 was substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 163: substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 163(2)(aaa): inserted, on 10 September 2008, by [section 27](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106351) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -5387,7 +6657,7 @@ The Bank is not a Crown entity for the purposes of the [Crown Entities Act 2004]
 
 <details><summary>Amendment history</summary>
 
-- Section 163A was inserted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 163A: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -5397,19 +6667,19 @@ The Bank is not a Crown entity for the purposes of the [Crown Entities Act 2004]
 
 (1) The financial statements shall be prepared in accordance with generally accepted accounting practice and shall include—
 
-- (a) A statement of the Bank's financial position at its balance date:
-- (b) An operating statement reflecting the revenue and expenses of the Bank for that year by reference to the functions carried out by the Bank:
-- (c) A statement of cash flows reflecting the Bank's cash flow for that year:
-- (d) A statement of the Bank's commitments as at the balance date:
-- (e) A statement of the Bank's contingent liabilities as at the balance date:
-- (f) A statement of accounting policies:
-- (g) Such other statements as are necessary to fairly reflect the financial operations of the Bank for that year and its financial position at the end of that year:
-- (h) Comparative actual figures for the previous financial year for paragraphs [(a) to (e)](#DLM202095) and, where appropriate, paragraph [(g)](#DLM202095) of this section.
+- (a) a statement of the Bank's financial position at its balance date:
+- (b) an operating statement reflecting the revenue and expenses of the Bank for that year by reference to the functions carried out by the Bank:
+- (c) a statement of cash flows reflecting the Bank's cash flow for that year:
+- (d) a statement of the Bank's commitments as at the balance date:
+- (e) a statement of the Bank's contingent liabilities as at the balance date:
+- (f) a statement of accounting policies:
+- (g) such other statements as are necessary to fairly reflect the financial operations of the Bank for that year and its financial position at the end of that year:
+- (h) comparative actual figures for the previous financial year for paragraphs (a) to (e) and, where appropriate, paragraph (g).
 
 (2) The financial statements shall show separately—
 
-- (a) Any payments made by the Bank under section [21(1)](#DLM200008) of this Act; and
-- (b) Any payments made by the Minister to the Bank under section [21(2)](#DLM200008) of this Act.
+- (a) any payments made by the Bank under [section 21(1)](#DLM200008); and
+- (b) any payments made by the Minister to the Bank under [section 21(2)](#DLM200008).
 
 <a id="DLM202096"></a>
 
@@ -5419,22 +6689,57 @@ The Bank is not a Crown entity for the purposes of the [Crown Entities Act 2004]
 
 (2) The management statement shall comprise:
 
-- (a) A statement of the management's responsibility for the preparation of the annual financial statements and the judgments used in them:
-- (b) A statement of the management's responsibility for establishing and maintaining a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting:
-- (c) A statement that, in the opinion of the management, the annual financial statements for the financial year fairly reflect the financial position and operations of the Bank.
+- (a) a statement of the management's responsibility for the preparation of the annual financial statements and the judgments used in them:
+- (b) a statement of the management's responsibility for establishing and maintaining a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting:
+- (c) a statement that, in the opinion of the management, the annual financial statements for the financial year fairly reflect the financial position and operations of the Bank.
+
+### Financial stability reports
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 28](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106352) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1608200"></a>
+
+#### 165A Financial stability reports
+
+(1) The Bank must, not less than twice in every calendar year,—
+
+- (a) deliver a financial stability report to the Minister; and
+- (b) publish the report on an Internet site maintained by, or on behalf of, the Bank.
+
+(2) A financial stability report must—
+
+- (a) report on the soundness and efficiency of the financial system and other matters associated with the Bank’s statutory prudential purposes; and
+- (b) contain the information necessary to allow an assessment to be made of the activities undertaken by the Bank to achieve its statutory prudential purposes under this Act and any other enactment.
+
+(3) The Minister must, as soon as practicable after receiving the report, present it to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 165A: inserted, on 10 September 2008, by [section 28](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106352) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Audits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 September 2008, by [section 29](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106355) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
 
 <a id="DLM202097"></a>
 
 #### 166 Auditor-General to be auditor of Bank
 
-The Bank is a public entity as defined in section [4](../2001/10-public-audit-act-2001.md#DLM88548) of the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) and, in accordance with that Act, the Auditor-General is its auditor.
-
-1964 No 134 s 43; 1971 No 125 s 2
+The Bank is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1993” for the words “Companies Act 1955”.
-- Section 166 was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+- Section 166: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -5442,7 +6747,7 @@ The Bank is a public entity as defined in section [4](../2001/10-public-audit-ac
 
 #### 167 Performance audit
 
-(1) The Minister may, from time to time, appoint one or more persons (whether as individuals or as members from time to time of any firm or firms) to carry out an assessment of the performance by the Bank of its functions and of the exercise by the Bank of its powers under this Act.
+(1) The Minister may, from time to time, appoint 1 or more persons (whether as individuals or as members from time to time of any firm or firms) to carry out an assessment of the performance by the Bank of its functions and of the exercise by the Bank of its powers under this Act.
 
 (2) As soon as practicable after completing an assessment the person appointed shall submit a report to the Minister setting out the results of that assessment.
 
@@ -5450,17 +6755,17 @@ The Bank is a public entity as defined in section [4](../2001/10-public-audit-ac
 
 (4) A person appointed to conduct an assessment under this section, for the purpose of conducting that assessment,—
 
-- (a) Shall have full access to all books and documents that are the property of or that are under the control of any person relating to the Bank or its affairs:
-- (b) May require any director, officer or employee of the Bank or any other person to answer any question relating to the Bank or its affairs:
-- (c) May, by notice in writing to any person, require that person to deliver any books or documents relating to the Bank or its affairs in the possession or under the control of that person and may take copies of them or extracts from them.
+- (a) shall have full access to all books and documents that are the property of or that are under the control of any person relating to the Bank or its affairs:
+- (b) may require any director, officer or employee of the Bank or any other person to answer any question relating to the Bank or its affairs:
+- (c) may, by notice in writing to any person, require that person to deliver any books or documents relating to the Bank or its affairs in the possession or under the control of that person and may take copies of them or extracts from them.
 
-(5) Nothing in subsection [(4)](#DLM202400) of this section limits or affects section [105](#DLM200781) of this Act.
+(5) Nothing in subsection (4) limits or affects [section 105](#DLM200781).
 
 (6) The fees of the person appointed to carry out an assessment under this section shall be paid out of the funds of the Bank.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 167(3): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -5474,12 +6779,12 @@ The Bank is a public entity as defined in section [4](../2001/10-public-audit-ac
 
 The Bank shall operate a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
-- (a) Good and safe working conditions; and
-- (b) An equal opportunities employment programme; and
-- (c) The impartial selection of suitably qualified persons for appointment; and
-- (d) Opportunities for the enhancement of the abilities of individual employees.
+- (a) good and safe working conditions; and
+- (b) an equal opportunities employment programme; and
+- (c) the impartial selection of suitably qualified persons for appointment; and
+- (d) opportunities for the enhancement of the abilities of individual employees.
 
-[1986 No 124](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) s [4(1)(b)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017), [(2)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017)
+1986 No 124 [s 4(1)(b)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017), [(2)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017)
 
 <a id="DLM202404"></a>
 
@@ -5487,7 +6792,7 @@ The Bank shall operate a personnel policy containing provisions generally accept
 
 It shall be an objective of the Bank to exhibit a sense of social responsibility in exercising its powers under this Act.
 
-[1986 No 124](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) s [4(1)(c)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017)
+1986 No 124 [s 4(1)(c)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017)
 
 <a id="DLM202405"></a>
 
@@ -5495,7 +6800,7 @@ It shall be an objective of the Bank to exhibit a sense of social responsibility
 
 <details><summary>Amendment history</summary>
 
-- Section 170 was repealed, as from 30 June 1995, by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) Banking Act Repeal Act 1995 (1995 No 32).
+- Section 170: repealed, on 30 June 1995, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) of the Banking Act Repeal Act 1995 (1995 No 32).
 
 </details>
 
@@ -5523,17 +6828,17 @@ An obligation or limitation imposed on a person by any other Act or instrument o
 
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Providing for such matters as are necessary to enable the Minister or the Bank to exercise any powers and functions conferred on the Minister or the Bank by this Act or by any regulations made for any of the purposes of this Act:
-- (b) Providing for the granting, refusal, and revocation of consents, permissions, and exemptions in respect of any matters to which any regulations made under this Act relate; and authorising the imposition, variation, and revocation of conditions subject to which such consents, permissions, and exemptions may be granted:
-- (c) Providing for the furnishing of information and the production of books or documents to the Minister or the Bank or any other person for any of the purposes of any such regulations (whether or not the effect of doing so may be to require the furnishing of information, or the production of books or documents, that will reveal the identity or affairs of any particular person); and providing for the verification of any such information; and providing that any such books or documents may be copied, and may be retained or impounded, by any person or persons to whom they are produced:
-- (d) Authorising the Minister or the Bank or any other person to exercise any discretionary power or authority for the purposes of any such regulations:
-- (e) Providing for the delegation of any of the powers or functions of the Minister (including the power of delegation) or the Bank under any such regulations:
-- (f) Providing for and regulating the issue, registration, transfer, control, and redemption of any securities issued by the Bank:
-- (g) Prescribing forms for the purposes of this Act or of any such regulations, in any case where a form is not prescribed by this Act:
-- (h) Providing for and regulating the giving or service of notices for the purposes of this Act or of any such regulations, and the effect of such notices:
-- (i) Prescribing fees to be charged by the Bank in respect of any matter under this Act:
-- (j) Prescribing offences against any such regulations, and prescribing fines not exceeding in respect of any such offence $5,000 and, in the case of a continuing offence, $200 for every day on which the offence has continued:
-- (k) Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+- (a) providing for such matters as are necessary to enable the Minister or the Bank to exercise any powers and functions conferred on the Minister or the Bank by this Act or by any regulations made for any of the purposes of this Act:
+- (b) providing for the granting, refusal, and revocation of consents, permissions, and exemptions in respect of any matters to which any regulations made under this Act relate; and authorising the imposition, variation, and revocation of conditions subject to which such consents, permissions, and exemptions may be granted:
+- (c) providing for the furnishing of information and the production of books or documents to the Minister or the Bank or any other person for any of the purposes of any such regulations (whether or not the effect of doing so may be to require the furnishing of information, or the production of books or documents, that will reveal the identity or affairs of any particular person); and providing for the verification of any such information; and providing that any such books or documents may be copied, and may be retained or impounded, by any person or persons to whom they are produced:
+- (d) authorising the Minister or the Bank or any other person to exercise any discretionary power or authority for the purposes of any such regulations:
+- (e) providing for the delegation of any of the powers or functions of the Minister (including the power of delegation) or the Bank under any such regulations:
+- (f) providing for and regulating the issue, registration, transfer, control, and redemption of any securities issued by the Bank:
+- (g) pescribing forms for the purposes of this Act or of any such regulations, in any case where a form is not prescribed by this Act:
+- (h) providing for and regulating the giving or service of notices for the purposes of this Act or of any such regulations, and the effect of such notices:
+- (i) prescribing fees to be charged by the Bank in respect of any matter under this Act:
+- (j) prescribing offences against any such regulations, and prescribing fines not exceeding in respect of any such offence $5,000 and, in the case of a continuing offence, $200 for every day on which the offence has continued:
+- (k) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 1964 No 134 s 50; 1977 No 68 s 6
 
@@ -5547,8 +6852,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (3) Consent may be given—
 
-- (a) In respect of such transactions, instruments, or persons or classes of transactions, instruments, or persons as the Minister or the Bank may determine, or in respect of any specified transaction, instrument, or person:
-- (b) Wholly or partly and either unconditionally or subject to such conditions as the Minister or the Bank thinks fit.
+- (a) in respect of such transactions, instruments, or persons or classes of transactions, instruments, or persons as the Minister or the Bank may determine, or in respect of any specified transaction, instrument, or person:
+- (b) wholly or partly and either unconditionally or subject to such conditions as the Minister or the Bank thinks fit.
 
 (4) A consent to the entry into any transaction or the execution of any instrument shall be deemed to be a consent given under the regulations requiring consent.
 
@@ -5560,13 +6865,13 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (1) Every person commits an offence against this Act who—
 
-- (a) With intent to deceive, makes any false or misleading statement or any material omission in—
-  - (i) Any offer or declaration made for the purposes of any regulations under this Act; or
-  - (ii) Any communication with, or application to, the Minister or the Bank or any other person (whether in writing or otherwise) for the purposes of those regulations:
-- (b) Resists, obstructs, or deceives any person who is exercising or attempting to exercise any power or function under any such regulations:
-- (c) Without lawful excuse, acts in contravention of, or fails to comply in any respect with, any provision of any such regulations or any direction, notice, requirement, or condition given or imposed under any such regulations.
+- (a) with intent to deceive, makes any false or misleading statement or any material omission in—
+  - (i) any offer or declaration made for the purposes of any regulations under this Act; or
+  - (ii) any communication with, or application to, the Minister or the Bank or any other person (whether in writing or otherwise) for the purposes of those regulations:
+- (b) resists, obstructs, or deceives any person who is exercising or attempting to exercise any power or function under any such regulations:
+- (c) without lawful excuse, acts in contravention of, or fails to comply in any respect with, any provision of any such regulations or any direction, notice, requirement, or condition given or imposed under any such regulations.
 
-(2) Nothing in subsection [(1)](#DLM202411) of this section limits section [173(j)](#DLM202409) of this Act.
+(2) Nothing in subsection (1) limits [section 173(j)](#DLM202409).
 
 1964 No 134 s 51
 
@@ -5578,7 +6883,7 @@ A person is not excused from answering any question, supplying any information, 
 
 <details><summary>Amendment history</summary>
 
-- Sections 175A and 175B were inserted, as from 21 August 2003, by section [44](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202689) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 175A: inserted, on 21 August 2003, by [section 44](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202689) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5588,14 +6893,14 @@ A person is not excused from answering any question, supplying any information, 
 
 (1) A self-incriminating statement made orally by a person (whether or not the statement is recorded in writing) in the course of answering any question, or supplying any information, or producing any document, or providing any explanation, may be used in evidence against that person only in a prosecution for any offence where the person gives evidence inconsistent with the statement.
 
-(2) Despite subsection [(1)](#DLM202414), any statement made in relation to—
+(2) Despite subsection (1), any statement made in relation to—
 
 - (a) a refusal or failure to answer any question, supply any information, produce any document, provide any explanation, or comply with any other requirement may be used in evidence against that person in a prosecution for any offence under this Act arising from that refusal or failure:
 - (b) the answering of any question in a way that is false or misleading in a material particular, or the supply of any information, or the production of any document, or the provision of any explanation that is false or misleading in a material particular, may be used in evidence against that person in a prosecution for any offence under this Act arising from that act.
 
 <details><summary>Amendment history</summary>
 
-- Sections 175A and 175B were inserted, as from 21 August 2003, by section [44](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202689) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 175B: inserted, on 21 August 2003, by [section 44](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202689) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5605,14 +6910,14 @@ A person is not excused from answering any question, supplying any information, 
 
 Every person who commits an offence against this Act for which no penalty is provided except in this section is liable on summary conviction—
 
-- (a) In the case of an individual, to imprisonment for a term not exceeding 12 months, or to a fine not exceeding $10,000:
-- (b) In the case of a body corporate, to a fine not exceeding $25,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months, or to a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
 1964 No 134 s 52(1); 1977 No 68 s 7(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 176 was amended, as from 24 March 1995, by section 10 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5) by substituting the words “summary conviction” for the words “conviction on indictment”.
+- Section 176: amended, on 24 March 1995, by section 10 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -5620,14 +6925,14 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 #### 177 Time limit for prosecutions
 
-Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information for an offence against this Act may be laid,—
+Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against this Act may be laid,—
 
-- (a) in the case of an offence against section [28](#DLM200016) or section [30](#DLM200018), within 3 years from the time when the matter of the information arose; or
+- (a) in the case of an offence against [section 28](#DLM200016) or [section 30](#DLM200018), within 3 years from the time when the matter of the information arose; or
 - (b) in any other case, within 6 years from the time when the matter of the information arose.
 
 <details><summary>Amendment history</summary>
 
-- Section 177 was substituted, as from 21 August 2003, by section [45](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202692) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 177: substituted, on 21 August 2003, by [section 45](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202692) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -5639,8 +6944,8 @@ Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 
 (2) A certificate signed by the Governor to the effect that—
 
-- (a) Any approval or consent required under any Act has or has not been given by the Bank, or is or is not for the time being in force; or
-- (b) Any document has been duly signed by, or on behalf of, the Bank or the Governor—
+- (a) any approval or consent required under any Act has or has not been given by the Bank, or is or is not for the time being in force; or
+- (b) any document has been duly signed by, or on behalf of, the Bank or the Governor—
 
 shall, in the absence of proof to the contrary, be sufficient evidence of the matters stated in it in any proceedings.
 
@@ -5656,16 +6961,16 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 
 - (a) every statutory manager of a registered bank or of an associated person of a registered bank; and
 - (b) every officer or employee of the Bank; and
-- (c) every person appointed under section [66E](#DLM200305) or section [99](#DLM200760) or section [101](#DLM200765); and
+- (c) every person appointed under [section 66E](#DLM200305) or [section 99](#DLM200760) or [section 101](#DLM200765); and
 - (d) every director of the Bank.
 
 (2) No person to whom this section applies is personally liable for an act done or omitted to be done in the exercise or performance in good faith of that person's functions, duties, or powers under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 179 was substituted, as from 21 August 2003, by section [46](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202694) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (1)(c) was amended, as from 1 November 2006, by section [9](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385209) Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51) by adding the expression “; and”
-- Subsection (1)(d) was inserted, as from 1 November 2006, by section [9](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385209) Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179: substituted, on 21 August 2003, by [section 46](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202694) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 179(1)(c): amended, on 1 November 2006, by [section 9](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385209) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179(1)(d): added, on 1 November 2006, by [section 9](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385209) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 
 </details>
 
@@ -5673,27 +6978,27 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 
 #### 179A Indemnity
 
-(1) The Crown indemnifies the persons listed in subsection [(2)](#DLM202425) for any liability that arises from the exercise or purported exercise of, or omission to exercise, any power conferred by this Act unless it is shown that the exercise or purported exercise of, or omission to exercise, the power was in bad faith.
+(1) The Crown indemnifies the persons listed in subsection (2) for any liability that arises from the exercise or purported exercise of, or omission to exercise, any power conferred by this Act unless it is shown that the exercise or purported exercise of, or omission to exercise, the power was in bad faith.
 
 (2) The persons are—
 
 - (a) every statutory manager of a registered bank or of an associated person of a registered bank:
 - (b) every officer or employee of the Bank:
-- (c) every person appointed under section [66E](#DLM200305) or section [99](#DLM200760) or section [101](#DLM200765):
+- (c) every person appointed under [section 66E](#DLM200305) or [section 99](#DLM200760) or [section 101](#DLM200765):
 - (d) every member of an advisory committee:
 - (e) the Bank:
 - (f) every director of the Bank.
 
 (3) Any money required for the purposes of this section must be paid out of the Crown Bank Account without further appropriation than this section.
 
-(4) The indemnity conferred by subsection [(1)](#DLM202425) extends to legal costs incurred in defending a proceeding.
+(4) The indemnity conferred by subsection (1) extends to legal costs incurred in defending a proceeding.
 
 (5) Within 12 sitting days of the making of any payment under this section, the Minister must present to the House of Representatives a report which contains details of the circumstances giving rise to the liability of the Crown, the amount of the payment, the person to whom the payment was made and any other relevant matters.
 
 <details><summary>Amendment history</summary>
 
-- Section 179A was inserted, as from 21 August 2003, by section [47](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202696) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-- Subsection (2)(f) was inserted, as from 1 November 2006, by section [10](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385210) Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179A: inserted, on 21 August 2003, by [section 47](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202696) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 179A(2)(f): added, on 1 November 2006, by [section 10](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385210) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 
 </details>
 
@@ -5703,7 +7008,7 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 
 <details><summary>Amendment history</summary>
 
-- Section 180 was repealed, as from 1 April 1995, by section YB 3(1) of the Income Tax Amendment Act 1994 (1994 No 164). *See* section YB 5 of that Act for the transitional provisions.
+- Section 180: repealed, on 1 April 1995, by section YB 3(1) of the Income Tax Amendment Act 1994 (1994 No 164).
 
 </details>
 
@@ -5711,7 +7016,7 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 
 <a id="DLM202430"></a>
 
-#### 181 Amendments to [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+#### 181 Amendments to Securities Act 1978
 
 (1) *\[Repealed\]*
 
@@ -5733,30 +7038,28 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 
 (10) *\[Repealed\]*
 
-(11) Section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) is hereby consequentially repealed.
+(11) [Section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Amendment Act 1988 is hereby consequentially repealed.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 1 October 1997, by section [6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
-- Subsection (2) expired , as from 31 March 1990 pursuant to subsection [(3)](#DLM202430) of this section.
-- Subsections (3), (4) and (5) were repealed, as from 1 October 1997, by section [6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
-- Subsection (6) expired as from the close of 30 June 1996. *See* clause [2](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207314) [Reserve Bank of New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207309) (SR 1995/249).
-- Subsection (7) was repealed, as from 1 October 1997, by section [6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
-- Subsection (8) was substituted by section 11 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5). *See* clause [3](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207315) [Reserve Bank of New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207309) (SR 1995/249) as to the new subsection [(8)](#DLM202430) coming into force as from 1 July 1996.
-- Subsection (8) was repealed, as from 1 October 1997, by section [6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act as to transitional provisions relating to its application.
-- Subsection (9) was repealed, as from 1 October 1997, by section [6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act as to transitional provisions relating to its application.
-- Subsection (10) was repealed, as from 1 October 1997, by section [16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act as to transitional provisions relating to its application.
+- Section 181(1): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(2): expired, on 31 March 1990, by [section 181(3)](#DLM202430).
+- Section 181(3): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(4): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(5): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(6): expired, on 30 June 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207314) of the Reserve Bank of New Zealand Act Commencement Order 1995 (SR 1995/249).
+- Section 181(7): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(8): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(9): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(10): repealed, on 1 October 1997, by [section 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
 <a id="DLM202440"></a>
 
-#### 182 Amendments to [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+#### 182 Amendments to Superannuation Schemes Act 1989
 
-The [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) is hereby amended—
-
-- (a) By omitting from Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) the item relating to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
-- (b) By omitting from Schedule [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) the item relating to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).*
 
 <a id="DLM202441"></a>
 
@@ -5764,7 +7067,7 @@ The [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legisla
 
 <details><summary>Amendment history</summary>
 
-- Section 183 was repealed, as from 21 May 1999, by section [5](../1999/53-trustee-banks-restructuring-act-repeal-act-1999.md#DLM25245) Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53).
+- Section 183: repealed, on 21 May 1999, by [section 5](../1999/53-trustee-banks-restructuring-act-repeal-act-1999.md#DLM25245) of the Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53).
 
 </details>
 
@@ -5772,35 +7075,31 @@ The [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legisla
 
 <a id="DLM202443"></a>
 
-#### 184 Amendment to [Securities Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+#### 184 Amendment to Securities Amendment Act 1988
 
-The [Securities Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) is hereby amended by inserting after section 6, the following section:
-
-> #### 6A Application of Part I to Reserve Bank of New Zealand
->
-> Nothing in section 7 or section 11 of this Act applies to the purchase or sale by the Reserve Bank of New Zealand of securities issued by the Reserve Bank of New Zealand or by the Crown.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM202445"></a>
 
 #### 185 Consequential amendments
 
-The enactments listed in Schedule [1](#DLM202454) to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments listed in [Schedule 1](#DLM202454) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM202446"></a>
 
 #### 186 Repeals and savings
 
-(1) The enactments listed in Schedule [2](#DLM202463) to this Act are hereby repealed.
+(1) The enactments listed in [Schedule 2](#DLM202463) are hereby repealed.
 
-(2) The regulations and the proclamation specified in Schedule [2](#DLM202463) to this Act are hereby revoked.
+(2) The regulations and the proclamation specified in [Schedule 2](#DLM202463) are hereby revoked.
 
-(3) Without limiting the Acts Interpretation Act 1924, the repeal of those enactments does not affect any document made or any thing done under any of the provisions of those enactments, and every document or thing subsisting or in force at the commencement of this Act shall continue to have effect as if it had been made or done under this Act.
+(3) Without limiting the Interpretation Act 1999, the repeal of those enactments does not affect any document made or any thing done under any of the provisions of those enactments, and every document or thing subsisting or in force at the commencement of this Act shall continue to have effect as if it had been made or done under this Act.
 
 (4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was repealed, as from 1 July 1994, by section 63 Companies Amendment Act 1993 (1993 No 108).
+- Section 186(4): repealed, on 1 July 1994, by section 63 of the Companies Amendment Act 1993 (1993 No 108).
 
 </details>
 
@@ -5808,7 +7107,7 @@ The enactments listed in Schedule [1](#DLM202454) to this Act are hereby amended
 
 #### 187 References to trading banks to be read as references to registered banks
 
-Every reference in any other Act to the expression **trading bank** shall be read as a reference to a registered bank.
+Every reference in any other Act to the expression “trading bank” shall be read as a reference to a registered bank.
 
 1986 No 131 s 15
 
@@ -5816,12 +7115,12 @@ Every reference in any other Act to the expression **trading bank** shall be rea
 
 #### 188 Savings
 
-(1) Notwithstanding the repeal, by section [186](#DLM202446) of this Act, of the Reserve Bank of New Zealand Act 1964,—
+(1) Notwithstanding the repeal, by [section 186](#DLM202446), of the Reserve Bank of New Zealand Act 1964,—
 
-- (a) The provisions of that Act, and in particular Part 5C of that Act, shall continue in force and apply to any person that was, immediately before the commencement of this Act, subject to statutory management under that Act, in all respects as if they had not been repealed; and
-- (b) Any person empowered under that Act to exercise any power or function in respect of any such person shall continue to have, in respect of that person, the same powers and functions that he or she had before the repeal of that Act.
+- (a) the provisions of that Act, and in particular Part 5C of that Act, shall continue in force and apply to any person that was, immediately before the commencement of this Act, subject to statutory management under that Act, in all respects as if they had not been repealed; and
+- (b) any person empowered under that Act to exercise any power or function in respect of any such person shall continue to have, in respect of that person, the same powers and functions that he or she had before the repeal of that Act.
 
-(2) This section shall apply unless an Order in Council has been made in respect of that person pursuant to section [189](#DLM202450) of this Act.
+(2) This section shall apply unless an Order in Council has been made in respect of that person pursuant to [section 189](#DLM202450).
 
 <a id="DLM202450"></a>
 
@@ -5829,66 +7128,88 @@ Every reference in any other Act to the expression **trading bank** shall be rea
 
 (1) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank,—
 
-- (a) Declare that any person that is subject to statutory management under the Reserve Bank of New Zealand Act 1964 shall become subject to statutory management under this Act:
-- (b) Provide in that order or in any subsequent Order in Council, such transitional provisions as are necessary for giving effect to any such declaration.
+- (a) declare that any person that is subject to statutory management under the Reserve Bank of New Zealand Act 1964 shall become subject to statutory management under this Act:
+- (b) provide in that order or in any subsequent Order in Council, such transitional provisions as are necessary for giving effect to any such declaration.
 
 (2) Where any such order is made, the following provisions shall apply on and after the commencement of the order:
 
-- (a) The Reserve Bank of New Zealand Act 1964 shall cease to apply to that person; and
-- (b) Any person who holds office as a statutory manager of that person under the Reserve Bank of New Zealand Act 1964 shall be deemed to have been appointed as statutory manager of that person under this Act; and
-- (c) Any such statutory manager shall have in respect of that person all the powers, rights, authorities, and privileges conferred by this Act on a statutory manager; and
-- (d) Any advisory committee appointed under section 38S of the Reserve Bank of New Zealand Act 1964 shall be deemed to have been appointed under this Act.
+- (a) the Reserve Bank of New Zealand Act 1964 shall cease to apply to that person; and
+- (b) any person who holds office as a statutory manager of that person under the Reserve Bank of New Zealand Act 1964 shall be deemed to have been appointed as statutory manager of that person under this Act; and
+- (c) any such statutory manager shall have in respect of that person all the powers, rights, authorities, and privileges conferred by this Act on a statutory manager; and
+- (d) any advisory committee appointed under section 38S of the Reserve Bank of New Zealand Act 1964 shall be deemed to have been appointed under this Act.
 
 <a id="DLM202451"></a>
 
 #### 190 Transitional provisions in relation to Part 5A and Part 5C of Reserve Bank of New Zealand Act 1964
 
-(1) Subject to subsection [(2)](#DLM202451) of this section, Part 5C of the Reserve Bank of New Zealand Act 1964 (as substituted by section 10 of the Reserve Bank of New Zealand Amendment Act 1986) shall, notwithstanding the repeal of that Act, continue in force and apply for a period of 12 months from and after the commencement of this Act to every person that was, immediately before the commencement of this Act, a specified institution within the meaning of section 38K of that Act.
+(1) Subject to subsection (2), Part 5C of the Reserve Bank of New Zealand Act 1964 (as substituted by section 10 of the Reserve Bank of New Zealand Amendment Act 1986) shall, notwithstanding the repeal of that Act, continue in force and apply for a period of 12 months from and after the commencement of this Act to every person that was, immediately before the commencement of this Act, a specified institution within the meaning of section 38K of that Act.
 
 (2) Any application for registration as a registered bank, made under section 38C of the Reserve Bank of New Zealand Act 1964 (as inserted by section 10 of the Reserve Bank of New Zealand Amendment Act 1986) and not determined before the commencement of this Act shall be determined under this Act.
 
-(3) Nothing in subsection [(1)](#DLM202451) of this section applies to:
+(3) Nothing in subsection (1) applies to:
 
-- (a) A registered bank:
-- (b) A person that is exempted from the application of that subsection by the Bank by notice in the *Gazette*.
+- (a) a registered bank:
+- (b) a person that is exempted from the application of that subsection by the Bank by notice in the *Gazette*.
 
 <a id="DLM202452"></a>
 
 #### 191 Transitional provisions in relation to office holders
 
-(1) The person holding office at the commencement of this Act as Governor of the Bank shall be deemed to have been appointed under section [40](#DLM200031) of this Act for the balance of the term for which that person was appointed.
+(1) The person holding office at the commencement of this Act as Governor of the Bank shall be deemed to have been appointed under [section 40](#DLM200031) for the balance of the term for which that person was appointed.
 
-(2) The person holding office at the commencement of this Act as Deputy Governor of the Bank shall be deemed to have been appointed under section [43](#DLM200034) of this Act for the balance of the term for which that person was appointed.
+(2) The person holding office at the commencement of this Act as Deputy Governor of the Bank shall be deemed to have been appointed under [section 43](#DLM200034) for the balance of the term for which that person was appointed.
 
 (3) Any other person holding office as a director of the Bank immediately before the commencement of this Act shall vacate office on the commencement of this Act.
 
-(4) No director of the Bank who vacates office under subsection [(3)](#DLM202452) of this section is entitled to compensation for loss of office as a director.
+(4) No director of the Bank who vacates office under subsection (3) is entitled to compensation for loss of office as a director.
 
-(5) Nothing in subsection [(3)](#DLM202452) of this section prevents a person who vacates office under that subsection from being appointed under section [54](#DLM200055) of this Act as a director of the Bank.
+(5) Nothing in subsection (3) prevents a person who vacates office under that subsection from being appointed under [section 54](#DLM200055) as a director of the Bank.
 
 <a id="DLM202453"></a>
 
 #### 192 Transitional provision in relation to accounts of Bank
 
-The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Zealand Act 1964 shall, notwithstanding the repeal of that Act by section [186(1)](#DLM202446) of this Act, continue in force in relation to the financial year of the Bank ending on the 31st day of March 1990.
+The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Zealand Act 1964 shall, notwithstanding the repeal of that Act by [section 186(1)](#DLM202446), continue in force in relation to the financial year of the Bank ending on 31 March 1990.
 
 <a id="DLM202454"></a>
 
 ## Schedule 1 Enactments amended
 
-Section [185](#DLM202445)
+[s 185](#DLM202445)
 
-| Title of Enactment | Amendment |
-| --- | --- |
-| 1961, No 3-The [International Finance Agreements Act 1961](../1961/3-international-finance-agreements-act-1961.md#DLM325998). (RS Vol 16, p 207) | By repealing section [4(2)](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438789) (as added by section [4](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438789) of the [International Finance Agreements Amendment Act 1976](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438781)), and substituting the following subsection:<br>(2) The Reserve Bank of New Zealand shall have power from time to time to acquire, hold, and deal with special drawing rights in accordance with the Fund Agreement; and, without limiting the generality of the expression **foreign exchange** in the Reserve Bank of New Zealand Act 1989, special drawing rights shall be deemed to be foreign exchange for the purposes of that Act. |
-| 1971, No 51-The [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728) | By repealing paragraph [(q)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400067) of section 11(2) (as added by section 14 of the Reserves Bank of New Zealand Amendment Act 1986), and substituting the following paragraph:<br>(q) Paragraph (c) of subsection (2) of section 38AE of the Reserve Bank of New Zealand Act 1964 or paragraph (c) of subsection (2) of section 132 of the Reserve Bank of New Zealand Act 1989:<br>. |
-| 1973, No 14-The Overseas Investment Act 1973 | By repealing section 13, and substituting the following section:<br>#### 13 Services for Commission<br>The Commission may enter into an agreement with the Reserve Bank or any other person for the provision of secretarial and clerical services. |
-|  |  |
-| 1989, No 11-The [Corporations (Investigation and Management) Act 1989](11-corporations-investigation-and-management-act-1989.md#DLM144263) | By repealing section [8](11-corporations-investigation-and-management-act-1989.md#DLM144299) and substituting the following section:<br>#### 8 Consultation with Reserve Bank<br>(1) For the purposes of this section—<br>**Registered bank** means a registered bank within the meaning of section 2 of the Reserves Bank of New Zealand Act 1989<br>**Specified institution** means a person that continues to be subject to Part 5C of the Reserve Bank of New Zealand Act 1964 by virtue of section 190 of the Reserve Bank of New Zealand Act 1989.<br>(2) The Registrar shall consult with the Reserve Bank before-<br>- (a) Giving a written notice requiring any registered bank or specified institution to supply any information under section 9 of this Act:<br>- (b) Appointing any person to carry out an investigation of the affairs of any registered bank or specified institution under section 19 of this Act:<br>- (c) Giving a written notice to any registered bank or specified institution that it is considered to be a corporation at risk.<br>(3) The Securities Commission shall consult with the Reserve Bank before making a recommendation to the Minister under section 38 of this Act in respect of any registered bank or specified institution. |
+<a id="DLM1857184"></a>
+
+#### Corporations Investigation and Management Act 1989 (1989 No 11)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM1857185"></a>
+
+#### Housing Corporation Act 1974 (1974 No 19)
+
+*\[Repealed\]*
+
+<a id="DLM1857186"></a>
+
+#### International Finance Agreements Act 1961 (1961 No 3)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM1857187"></a>
+
+#### Overseas Investment Act 1973 (1973 No 14)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM1857188"></a>
+
+#### Stamp and Cheque Duties Act 1971 (1971 No 51)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <details><summary>Amendment history</summary>
 
-- An item relating to the Housing Corporation Act 1974 was repealed, as from 1 July 2001, by section [25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
+- Schedule 1 Housing Corporation Act 1974: repealed, on 1 July 2001, by [section 25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
 
@@ -5896,63 +7217,703 @@ Section [185](#DLM202445)
 
 ## Schedule 2 Enactments repealed
 
-Section [186(1)](#DLM202446)
+[s 186(1)](#DLM202446)
 
-- 1964, No 27—The [Decimal Currency Act 1964](../1964/27-decimal-currency-act-1964.md#DLM351232): The definitions of the terms **approved machine**, **board**, and **prescribed** in section [2(1)](../1964/27-decimal-currency-act-1964.md#DLM351239); Parts [3](../1964/27-decimal-currency-act-1964.md#DLM351268), [4](../1964/27-decimal-currency-act-1964.md#DLM351291), and [5](../1964/27-decimal-currency-act-1964.md#DLM351632) and the [Schedule](../1964/27-decimal-currency-act-1964.md#DLM351636). (RS Vol 2, p 277.)
-- 1964, No 134—The Reserve Bank of New Zealand Act 1964. (RS Vol 16, p 455.)
-- 1965, No 124—The Decimal Currency Amendment Act 1965: The definition of the term **transitional period** in section 3; sections 4, 5, 8, and 14(2) and Schedule 1. (RS Vol 2, p 294.)
-- 1967, No 3—The Decimal Currency Amendment Act 1967: Sections 2, 3, 4, and 7. (RS Vol 2, p 301.)
-- 1968, No 135—The Reserve Bank of New Zealand Amendment Act 1968. (RS Vol 16, p 509.)
-- 1970, No 2—The Reserve Bank of New Zealand Amendment Act 1970. (RS Vol 16, p 510.)
-- 1971, No 125—The Reserve Bank of New Zealand Amendment Act 1971. (RS Vol 15, p 510.)
-- 1973, No 56—The Decimal Currency Amendment Act 1973. (RS Vol 2, p 302.)
-- 1973, No 16—The Reserve Bank of New Zealand Amendment Act 1973. (RS Vol 16, p 511.)
-- 1974, No 118—The Reserve Bank of New Zealand Amendment Act 1974. (RS Vol 16, p 513.)
-- 1975, No 19—The Reserve Bank of New Zealand Amendment Act 1975. (RS Vol 16, p 514.)
-- 1976, No 25—The [International Finance Agreements Amendment Act 1976](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438781): Section [4](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438789). (RS Vol 16, p 374.)
-- 1977, No 68—The Reserve Bank of New Zealand Amendment Act 1977. (RS Vol 16, p 514.)
-- 1980, No 138—The Reserve Bank of New Zealand Amendment Act 1980. (RS Vol 16, p 517.)
-- 1982, No 168—The Reserve Bank of New Zealand Amendment Act 1982. (RS Vol 16, p 517.)
-- 1986, No 131—The Reserve Bank of New Zealand Amendment Act 1986.
+<a id="DLM1982104"></a>
 
-<a id="DLM202464"></a>
+#### Decimal Currency Act 1964 (1964 No 27) (RS Vol 2, p 77)
 
-###### Regulations revoked
+*Amendment(s) incorporated in the [Act(s)](../1964/27-decimal-currency-act-1964.md#DLM351232).*
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Exchange Control Regulations 1985 | 1985/4 |
-| The Exchange Control Regulations 1985, Amendment No 7 | 1986/294 |
-| The Exchange Control Regulations 1985, Amendment No 9 | 1987/60 |
-| The Reserve Bank of New Zealand Act (Fees) Regulations 1987 | 1987/108 |
-| The Reserve Bank of New Zealand Amendment Act Commencement Order 1988 | 1988/77 |
-| The Exchange Control Regulations 1985, Amendment No 15 | 1988/84 |
-| The Reserve Bank of New Zealand Order 1988 | 1988/192 |
+<a id="DLM1857190"></a>
 
-<a id="DLM202466"></a>
+#### Decimal Currency Amendment Act 1965 (1965 No 124) (RS Vol 2, p 294)
 
-###### Proclamation revoked
+*Amendment(s) incorporated in the Act(s).*
 
-| Proclamation | Statutory Regulations Serial Number |
-| --- | --- |
-| The [Decimal Currency (End of Transitional Period) Proclamation 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/86-decimal-currency-end-of-transitional-period-proclamation-1968.md) | 1968/86 |
+<a id="DLM1857191"></a>
+
+#### Decimal Currency Amendment Act 1967 (1967 No 3) (RS Vol 2, p 301)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM1857192"></a>
+
+#### Decimal Currency Amendment Act 1973 (1973 No 56) (RS Vol 2, p 302)
+
+<a id="DLM1857194"></a>
+
+#### International Finance Agreements Amendment Act 1976 (1976 No 25) ((RS Vol 16, p 374)
+
+*Amendment(s) incorporated in the [Act(s)](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438781).*
+
+<a id="DLM1857195"></a>
+
+#### Reserve Bank of New Zealand Act 1964 (1964 No 134) (RS Vol 16, p 455)
+
+<a id="DLM1857196"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1968 (1968 No 135) (RS Vol 16, p 509)
+
+<a id="DLM1857197"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1970 (1970 No 2) (RS Vol 16, p 510)
+
+<a id="DLM1857198"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1971 (1971 No 125) (RS Vol 16, p 510)
+
+<a id="DLM1857199"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1973 (1973 No 16) (RS Vol 16, p 511)
+
+<a id="DLM1858800"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1974 (1974 No 118) (RS Vol 16, p 513)
+
+<a id="DLM1858801"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1975 (1975 No 19) (RS Vol 16, p 514)
+
+<a id="DLM1858802"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1977 (1977 No 68) (RS Vol 16, p 514)
+
+<a id="DLM1858803"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1980 (1980 No 138) (RS Vol 16, p 517)
+
+<a id="DLM1858804"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1982 (1982 No 168) (RS Vol 16, p 517)
+
+<a id="DLM1858805"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1986 (1986 No 131)
+
+<a id="DLM1858806"></a>
+
+### Regulations revoked
+
+<a id="DLM1858807"></a>
+
+#### Exchange Control Regulations 1985 (SR 1985/4)
+
+<a id="DLM1858808"></a>
+
+#### Exchange Control Regulations 1985, Amendment No 7 (SR 1986/294)
+
+<a id="DLM1858809"></a>
+
+#### Exchange Control Regulations 1985, Amendment No 9 (SR 1987/60)
+
+<a id="DLM1858810"></a>
+
+#### Exchange Control Regulations 1985, Amendment No 15 (SR 1988/84)
+
+<a id="DLM1858811"></a>
+
+#### Reserve Bank of New Zealand Act (Fees) Regulations 1987 (SR 1987/108)
+
+<a id="DLM1858812"></a>
+
+#### Reserve Bank of New Zealand Amendment Act Commencement Order 1988 (1988/77)
+
+<a id="DLM1858813"></a>
+
+#### Reserve Bank of New Zealand Order 1988 (SR 1988/192)
+
+<a id="DLM1858814"></a>
+
+### Proclamation revoked
+
+<a id="DLM1858815"></a>
+
+#### [Decimal Currency (End of Transitional Period) Proclamation 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/86-decimal-currency-end-of-transitional-period-proclamation-1968.md) (SR 1968/86)
+
+<a id="DLM1608204"></a>
+
+## Schedule 3 General provisions relating to material incorporated by reference
+
+[ss 81AA(3)](#DLM200390), [157S(3)](#DLM1607369), [157W(3)](#DLM1607374)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: added, on 10 September 2008, by [section 30](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106356) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1608205"></a>
+
+#### 1 Effect of material incorporated by reference
+
+(1) This clause and [clauses 2 to 7](#DLM1608206) apply to material incorporated by reference in—
+
+- (a) an Order in Council made under [section 81](#DLM200387); and
+- (b) regulations made under [Part 5D](#DLM1607314).
+
+(2) Material incorporated by reference in an Order in Council made under [section 81](#DLM200387) or regulations has effect as part of the Order in Council or regulations.
+
+<a id="DLM1608206"></a>
+
+#### 2 Effect of amendments to, or replacement of, material incorporated by reference
+
+An amendment to, or replacement of, material incorporated by reference in an Order in Council or regulations has legal effect as part of that instrument only if an Order in Council made under [section 81](#DLM200387) or regulations made under [Part 5D](#DLM1607314) after the making of that instrument state that the particular amendment or replacement has that effect.
+
+<a id="DLM1608207"></a>
+
+#### 3 Proof of material incorporated by reference
+
+(1) A copy of the material incorporated by reference in an Order in Council or regulations, including any amendment to, or replacement of, the material, must be—
+
+- (a) certified as a correct copy of the material by the Governor; and
+- (b) retained by the Governor.
+
+(2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation in the Order in Council or regulations of the material.
+
+<a id="DLM1608208"></a>
+
+#### 4 Effect of expiry or revocation of material incorporated by reference
+
+Material incorporated by reference in an Order in Council or regulations that expires or is revoked, or that ceases to have effect, ceases to have legal effect as part of the Order in Council or regulations only if an Order in Council made under [section 81](#DLM200387) or regulations made under [Part 5D](#DLM1607314) state that the material is revoked or ceases to have legal effect.
+
+<a id="DLM1608209"></a>
+
+#### 5 Access to material incorporated by reference
+
+(1) The Governor—
+
+- (a) must make the material referred to in subclause (2) available for inspection during working hours free of charge at the head office of the Bank and at any other places that the Governor determines are appropriate; and
+- (b) must make copies available for purchase at a reasonable price; and
+- (c) may make copies of the material available in any other way that the Governor considers appropriate in the circumstances (for example, on an Internet website); and
+- (d) must give notice in the *Gazette* stating that—
+  - (i) the material is incorporated in the regulations and the date on which the regulations were made; and
+  - (ii) the material is available for inspection during working hours, free of charge, and the location of the place or places at which it can be inspected; and
+  - (iii) copies of the material can be purchased and the location of the place or places at which they can be purchased; and
+  - (iv) if copies of the material are available under paragraph (c), the material is available in other ways, and giving the details of how and where it can be accessed and obtained.
+
+(2) The material is—
+
+- (a) a framework, standard, specification, or requirement incorporated by reference in an Order in Council made under [section 81](#DLM200387):
+- (b) any amendment to, or replacement of,—
+  - (i) the framework, standard, specification, or requirement incorporated by reference in the Order in Council; or
+  - (ii) the framework, standard, specification, or requirement referred to in paragraph (a) with the amendments or replacement framework, standard, specification, or requirement incorporated within it:
+- (c) a framework incorporated by reference in regulations made under [section 157S](#DLM1607369) or [157V](#DLM1607373):
+- (d) any amendment to, or replacement of,—
+  - (i) the framework that is incorporated in the regulations; or
+  - (ii) the framework referred to in paragraph (c) with the amendments or replacement framework incorporated within it.
+
+(3) A failure to comply with this clause does not invalidate—
+
+- (a) an Order in Council that incorporates a framework, standard, specification, or requirement by reference; or
+- (b) regulations that incorporate a framework by reference.
+
+<a id="DLM1608210"></a>
+
+#### 6 Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference
+
+The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated by reference in an Order in Council or regulations or to an amendment to, or replacement of, that material.
+
+<a id="DLM1608211"></a>
+
+#### 7 Application of Regulations (Disallowance) Act 1989 to material incorporated by reference
+
+(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in an Order in Council or regulations to be laid before the House of Representatives.
+
+(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subclause (1) of this clause, applies to an Order in Council or regulations that incorporate material by reference.
+
+<a id="DLM1608212"></a>
+
+## Schedule 4 General provisions relating to search warrants issued under Part 5D
+
+[s 157ZM(2)](#DLM1607394)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: added, on 10 September 2008, by [section 30](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106356) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM1608213"></a>
+
+#### 1 Interpretation
+
+In this schedule, **Judge** means a Judge of the High Court or a District Court Judge.
+
+<a id="DLM1608215"></a>
+
+#### 2 Application of clauses 3 to 13
+
+[Clauses 3 to 13](#DLM1608216) apply to every search warrant applied for and issued under [Part 5D](#DLM1607314) that would enable the entry and inspection, or entry and search, of any place.
+
+<a id="DLM1608216"></a>
+
+#### 3 Application for search warrant
+
+(1) An application for a search warrant must contain, in reasonable detail, the following particulars:
+
+- (a) the name of the applicant:
+- (b) the grounds on which the application is made:
+- (c) the address or other description of the place to be searched:
+- (d) a description of the item or items, believed to be at the place, that are sought by the applicant.
+
+(2) The Judge may require the applicant to supply further information concerning the grounds on which the search warrant is sought.
+
+(3) The applicant must disclose in the application—
+
+- (a) details of any other applications for a search warrant that the applicant knows to have been made within the previous 3 months in respect of the place proposed to be searched; and
+- (b) the result of that application or applications.
+
+(4) The applicant must, before making an application for a search warrant, make reasonable inquiries for the purpose of complying with subclause (3).
+
+(5) The Judge may authorise the search warrant to be executed on more than 1 occasion if he or she is satisfied that this is required for the purposes for which the warrant is being issued.
+
+<a id="DLM1608217"></a>
+
+#### 4 Mode of application for search warrant
+
+(1) An application for a search warrant—
+
+- (a) must be in writing, unless subclause (3) applies; and
+- (b) may be transmitted to the Judge electronically.
+
+(2) The applicant must appear in person before the Judge unless subclause (3) applies.
+
+(3) A Judge may allow an application for a search warrant to be made orally (for example, by telephone call) and excuse the applicant from making a personal appearance if the Judge is satisfied that—
+
+- (a) the delay that would be caused by requiring an applicant to appear in person would compromise the effectiveness of the search; and
+- (b) the question of whether the warrant should be issued can properly be determined on the basis of an oral communication (together with the information described in paragraph (c)); and
+- (c) the information required by [clause 3(1) to (3)](#DLM1608216) has been supplied to the Judge.
+
+<a id="DLM1608218"></a>
+
+#### 5 Form and content of search warrant
+
+(1) Every search warrant issued must be directed to an authorised person by name, to every authorised person holding a specified office or authorisation, or to every authorised person.
+
+(2) A search warrant issued—
+
+- (a) may be executed by all or any of the persons to whom it is directed:
+- (b) may be subject to any conditions specified in the warrant that the Judge considers reasonable:
+- (c) may be executed only once, unless execution on more than 1 occasion has been authorised.
+
+(3) Every search warrant must contain, in reasonable detail, the following particulars:
+
+- (a) the place or thing that may be searched:
+- (b) the provision authorising the issue of the warrant:
+- (c) a description of what may be seized:
+- (d) the period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
+- (e) any conditions specified by the Judge under subclause (2)(b):
+- (f) if the warrant may be executed on more than 1 occasion, the number of times, or the period of time over which, the warrant may be executed.
+
+<a id="DLM1608219"></a>
+
+#### 6 Transmission of search warrant
+
+If it is not possible for the person charged with executing the warrant to have it in his or her possession at the time of execution, 1 of the following documents (which is deemed for all legal purposes to constitute the warrant) may be executed:
+
+- (a) a faxed copy or electronic copy of a warrant issued by the Judge:
+- (b) a copy made by the person to whom the warrant is directed, at the direction of the Judge and endorsed to that effect.
+
+<a id="DLM1608220"></a>
+
+#### 7 Retention of documents
+
+(1) A copy of every written application for a search warrant or (in the case of an oral application) the written record of the application made by the Judge must be retained permanently by, or on behalf of, the Judge.
+
+(2) An applicant to whom a search warrant is issued must retain the warrant, a copy of the application (if made in written form), and all documents tendered by the applicant in support of the application until,—
+
+- (a) in the case of a warrant that is executed, the completion of all proceedings in respect of which the validity of the warrant may be in issue; and
+- (b) in any other case, the destruction or transfer of the warrant and other documents is required by the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) or any other enactment or rule of law.
+
+<a id="DLM1608221"></a>
+
+#### 8 When search warrant is executed
+
+A search warrant is executed when the person executing the warrant—
+
+- (a) has seized all the items specified in the warrant; or
+- (b) leaves the place or thing being searched and does not return within 4 hours.
+
+<a id="DLM1608222"></a>
+
+#### 9 Powers conferred by search warrant
+
+(1) Every search warrant issued under [Part 5D](#DLM1607314) authorises the person executing it to—
+
+- (a) enter and search the place or thing specified in the warrant, and any item or items found in that place or thing, at any time that is reasonable in the circumstances:
+- (b) request any person to assist in the execution of the warrant (including, without limitation, a member of a hapū or iwi if the place to be entered is of cultural or spiritual significance to that hapū or iwi):
+- (c) use any force that is reasonable for the purposes of executing the warrant:
+- (d) seize any thing authorised by the warrant:
+- (e) bring, and use in or on the place or thing searched, any equipment, to use any equipment found on the place or thing, and to extract any electricity from the place or thing to operate the equipment that is reasonable to use in the circumstances, for the purposes of executing the warrant:
+- (f) copy any document, or part of a document, that may be seized under the warrant:
+- (g) require any person to reproduce, or to assist the person executing the warrant to reproduce, in usable form, any information recorded or stored in any document that may be seized under the warrant:
+- (h) take photographs or video recordings of the place or thing searched, and of any thing found in that place, if the person executing the warrant has reasonable grounds to believe that the photographs or video recordings may be relevant in any proceedings arising from the execution of the warrant.
+
+(2) The person executing the search warrant may seize any item or items that he or she, or any person assisting him or her, finds in the course of executing the warrant if the person executing the warrant has reasonable grounds to believe that he or she or any other person who can apply for a search warrant under [Part 5D](#DLM1607314) could obtain a warrant to seize it under Part 5D.
+
+(3) The person executing a search warrant may, in a manner and for the duration that is reasonable for the purposes of executing the warrant,—
+
+- (a) secure the place searched, any area within that place, or any thing found within that place:
+- (b) exclude any person from the place searched, or from any area within the place or thing, if the person executing the warrant has reasonable grounds to believe that the person to be excluded will obstruct or hinder the execution of the warrant.
+
+(4) The powers conferred by this clause are subject to any conditions imposed under [clause 5(2)(b)](#DLM1608218).
+
+(5) [Section 198B](../1957/87-summary-proceedings-act-1957.md#DLM314016) of the Summary Proceedings Act 1957 applies in respect of every search warrant as if for each reference to a constable there were substituted a reference to a person authorised to execute the search warrant.
+
+<a id="DLM1608223"></a>
+
+#### 10 Powers of persons called to assist
+
+(1) Every person called on to assist a person executing a search warrant may—
+
+- (a) enter the place to be searched:
+- (b) while in the company and under the direction of the person executing the warrant, use reasonable force in respect of any property for the purposes of executing the warrant:
+- (c) search areas within the place that the person executing the warrant has determined may lawfully be searched:
+- (d) seize any thing that the person executing the warrant has determined may lawfully be seized:
+- (e) take photographs and video recordings of the place and things found in the place or thing if the person executing the warrant has determined that those things may be lawfully taken:
+- (f) bring onto the place or thing and use any equipment, make use of any equipment found on the place or thing, or extract electricity from the place or thing for the purposes of operating the equipment that the person executing the warrant has determined may be lawfully used:
+- (g) copy any document, or part of a document, that the person executing the warrant has determined may be lawfully copied.
+
+(2) If a member of the police is assisting another person executing a search warrant, that member of the police may exercise any power ordinarily exercisable by him or her in executing a search warrant.
+
+(3) The person executing a search warrant must—
+
+- (a) accompany any assistant on the first occasion when the assistant enters the place or thing to be searched; and
+- (b) provide such other supervision of any assistant as is reasonable in the circumstances.
+
+(4) The powers conferred by this clause are subject to any conditions imposed under [clause 5(2)(b)](#DLM1608218).
+
+<a id="DLM1608224"></a>
+
+#### 11 Person executing warrant to produce evidence of authority
+
+(1) The person exercising the search warrant must—
+
+- (a) before initial entry into or onto the place or thing to be searched—
+  - (i) announce his or her intention to enter and search the place pursuant to a search warrant; and
+  - (ii) identify himself or herself; and
+- (b) before initial entry into or onto the place or thing to be searched—
+  - (i) give the occupier (if present) of the place or thing a copy of the search warrant; and
+  - (ii) produce to the occupier (if present) of the place or thing evidence of his of her identity; and
+- (c) if requested to do so at any time after initial entry into or onto the place or thing to be searched, produce—
+  - (i) a copy of the search warrant; and
+  - (ii) evidence of his or her identity.
+
+(2) The person executing the search warrant is not required to comply with subclause (1)(a) and (b) if he or she believes on reasonable grounds that no person is lawfully present in or on the place to be searched.
+
+(3) The person executing the search warrant may use reasonable force in order to effect entry into or onto the place if—
+
+- (a) subclause (2) applies; or
+- (b) following a request, the person present refuses entry or does not allow entry within a reasonable time.
+
+(4) On completion of the execution of the search warrant, the person executing it must provide written notice containing the following particulars:
+
+- (a) the date and time of the commencement and completion of execution of the warrant:
+- (b) the name of the person executing the warrant who had overall responsibility for that execution:
+- (c) the address of the police station or other office to which inquiries should be made:
+- (d) if nothing is seized, the fact that nothing was seized:
+- (e) if anything was seized, the fact that seizure occurred and that an inventory of the things seized will be provided to the occupier not later than 7 days after the seizure.
+
+(5) If the occupier is not present at any time during the execution of the warrant, or if it is not reasonably practicable to comply with subclause (1)(c), the person executing the warrant must on completion of execution leave a copy of the warrant and the notice required by subclause (4) in a prominent position on the place, except where this is not reasonably practicable.
+
+(6) This clause is subject to [clause 13](#DLM1608226).
+
+<a id="DLM1608225"></a>
+
+#### 12 Inventory of items seized
+
+(1) The person who executed the search warrant must, not later than 7 days after the seizure of any property or evidence, provide to the occupier, and to every other person who the person who executed the search warrant has reason to believe may have an interest in what was seized,—
+
+- (a) written notice specifying what was seized; and
+- (b) a copy of the warrant and the written notice required by [clause 11(4)](#DLM1608224).
+
+(2) A person who executes a search warrant must make reasonable inquiries for the purposes of complying with subclause (1).
+
+(3) This clause is subject to [clause 13](#DLM1608226).
+
+<a id="DLM1608226"></a>
+
+#### 13 Compliance with certain provisions may be deferred in certain circumstances
+
+(1) A person executing a search warrant may apply to a Judge for a postponement of the obligation to comply with [clause 11(1)](#DLM1608224), (4), and (5) or [12](#DLM1608225) on the grounds that—
+
+- (a) compliance would endanger the safety of any person; or
+- (b) compliance would prejudice ongoing investigations of breaches or potential breaches of [Part 5D](#DLM1607314) or executions of the warrant on subsequent occasions.
+
+(2) An application may be made under subclause (1) at the time of the initial application for the warrant or until the expiry of 7 days after the warrant is finally executed.
+
+(3) On an application under subclause (1), the Judge may postpone for a specified period not exceeding 12 months the obligation to comply with [clause 11(1), (4), and (5)](#DLM1608224) or [12](#DLM1608225), if the Judge is satisfied there were reasonable grounds for believing that compliance would—
+
+- (a) endanger the safety of any person; or
+- (b) prejudice ongoing investigations under [Part 5D](#DLM1607314) or the exercise of entry and search powers on subsequent occasions.
+
+**Reserve Bank of New Zealand Amendment Act 1993**
+
+1993-09-28
+
+see section 1(2)
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Reserve Bank of New Zealand Amendment Act 1993, and shall be read together with and deemed part of the Reserve Bank of New Zealand Act 1989 (hereinafter referred to as “the principal Act”).
+
+(2) This Act shall come into force on 1 July 1994.
+
+#### 5 Transitional provisions
+
+Nothing in section 4 applies to or affects—
+
+- (a) a registered bank that was subject to statutory management under the principal Act immediately before the commencement of this Act:
+- (b) any transaction entered into by a registered bank or anything done by any person before the commencement of this Act—
+
+and, in any such case, sections 308 (except subsection (1)(d)), 309 to 311C, and 319 to 321 of the Companies Act 1955, as in force before the commencement of this Act, shall continue to apply to the registered bank in all respects and with such modifications as may be necessary, as if—
+
+- (c) the registered bank were a company that was being wound up under the Companies Act 1955; and
+- (d) the statutory manager of the registered bank was the liquidator of the company; and
+- (e) the date on which the registered bank became subject to statutory management was the date of the commencement of the winding up.
+
+**Reserve Bank of New Zealand Amendment Act 2003**
+
+2003-08-20
+
+see section 2
+
+#### 1 Title
+
+(1) This Act is the Reserve Bank of New Zealand Amendment Act 2003.
+
+(2) In this Act, the Reserve Bank of New Zealand Act 1989 is called "the principal Act".
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 3 Miscellaneous
+
+### Transitional provisions
+
+#### 50 Savings relating to authorisations or consents under Part 4 of principal Act
+
+Any authorisations or consents relating to the use of a restricted word that were granted under section 65 of the principal Act before the commencement of this Act remain in force.
+
+#### 51 Temporary exemption from Part 4 of principal Act
+
+(1) This section applies to any person who,—
+
+- (a) immediately before the commencement of this Act, was lawfully entitled to use, or was lawfully using, a name or title that included a restricted word; and
+- (b) after the commencement of this Act, can no longer lawfully use that name or title.
+
+(2) A person to whom this section applies may, despite anything in Part 4 of the principal Act, continue to use that name or title for a period of 6 months commencing on the date of commencement of this Act.
+
+#### 52 Existing applications
+
+An application for registration as a registered bank under the principal Act that has been made, but not determined or withdrawn, before the date of commencement of this Act must continue to be dealt with in accordance with the principal Act and any regulations made under that Act as if this Act had not been enacted.
+
+**Reserve Bank of New Zealand Amendment Act 2008**
+
+2008-09-09
+
+see section 2
+
+#### 1 Title
+
+This Act is the Reserve Bank of New Zealand Amendment Act 2008.
+
+#### 2 Commencement
+
+(1) Sections 157M to 157O of the principal Act (as inserted by section 17 of this Act) come into force on 1 September 2009.
+
+(2) Section 157I of the principal Act (as inserted by section 17 of this Act) comes into force on 1 March 2010.
+
+(3) Section 157L of the principal Act (as inserted by section 17 of this Act) comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+(4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Reserve Bank of New Zealand Act 1989.
+
+## Part 1 Amendments outside Part 6 of principal Act
+
+#### 17 New Part 5D inserted
+
+The following Part is inserted after [section 156ZE](#DLM202064):
+
+> ## Part 5D Deposit takers
+>
+> ### Credit ratings
+>
+> #### “157I Deposit taker must have current credit rating
+>
+> A deposit taker must have a current rating of its creditworthiness, or, if required by regulations made under section 157K, the creditworthiness of the borrowing group of which the deposit taker is part, that—
+>
+> - (a) complies with the requirements prescribed by regulations made under section 157K; and
+> - (b) is given by an approved rating agency.
+>
+> ### Governance requirements
+>
+> #### “157L Governance requirements
+>
+> (1) If a deposit taker is a company or a building society,—
+>
+> - (a) the governing body of the deposit taker must include at least 2 independent directors; and
+> - (b) the chairperson of the governing body of the deposit taker may not be an employee of either the deposit taker or a related party.
+>
+> (2) If a deposit taker is a subsidiary, the constitution of the deposit taker must not include any provision under which directors of the deposit taker may act otherwise than in the best interests of the deposit taker.
+>
+> (3) For the purposes of this section, **independent director** means a director that—
+>
+> - (a) is not an employee of either the deposit taker or a related party; and
+> - (b) is not a director of a related party; and
+> - (c) does not, directly or indirectly, have a qualifying interest in more than 10% of the voting securities of the deposit taker or a related party.
+>
+> ### Risk management
+>
+> #### “157M Deposit taker must have and comply with risk management programme
+>
+> (1) Every deposit taker must have a risk management programme and take all practicable steps to comply with that programme.
+>
+> (2) The risk management programme must—
+>
+> - (a) be in writing; and
+> - (b) set out the procedures that the deposit taker will use for the effective identification and management of the following risks:
+>   - (i) credit risk:
+>   - (ii) liquidity risk:
+>   - (iii) market risk:
+>   - (iv) operational risk; and
+> - (c) set out appropriate and auditable documentation and record keeping requirements; and
+> - (d) describe the steps that the deposit taker will take to ensure that the programme remains current, which must include procedures for—
+>   - (i) regular review of the programme to systematically identify deficiencies in the effectiveness of the programme; and
+>   - (ii) obtaining the approval of the trustee to amendments to the programme that are necessary to address such deficiencies; and
+> - (e) be appropriate to the operations of the deposit taker, having regard to the factors relevant to the risks referred to in paragraph (b) (for example, the size of the deposit taker, its funding structure, the market sector in which it operates, its business strategy, and its relationship with its borrowing group).
+>
+> (3) The Bank may issue, in the manner that the Governor thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme.
+>
+> #### “157N Risk management programme must be provided to trustee and must be amended if required by trustee
+>
+> (1) The deposit taker must give a copy of its risk management programme to the trustee.
+>
+> (2) The trustee must, as soon as practicable after receiving the copy of the risk management programme, inform the deposit taker whether the trustee is satisfied that the risk management programme meets the requirements in section 157M(2).
+>
+> (3) If the trustee is not satisfied that the risk management programme meets the requirements in section 157M(2),—
+>
+> - (a) the trustee may require the deposit taker to amend the programme and to resubmit the programme to the trustee for approval within any reasonable time that the trustee may specify; and
+> - (b) the deposit taker must comply with those requirements.
+>
+> #### “157O Trustee may require deposit taker to have risk management programme audited
+>
+> (1) The trustee may require the deposit taker to have the risk management programme audited in a specified manner, at the cost of the deposit taker, within any reasonable time that the trustee may specify.
+>
+> (2) The deposit taker must comply with a requirement of the trustee under subsection (1) within the time specified by the trustee.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Reserve Bank of New Zealand Act 1989. It incorporates all the amendments to the Reserve Bank of New Zealand Act 1989 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 10 September 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 15](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056)
+
+[Reserve Bank of New Zealand Amendment Act 2008](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106222) (2008 No 59)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Reserve Bank of New Zealand Amendment Act 2007](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968494) (2007 No 76)
 
+Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
+
+Companies Amendment Act (No 2) 2006 (2006 No 62): [section 17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177)
+
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+[Reserve Bank of New Zealand Amendment Act 2006](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384885) (2006 No 51)
+
+Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
+
+Overseas Investment Act 2005 (2005 No 82): [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540)
+
+State Sector Amendment Act (No 2) 2004 (2004 No 114): [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md)
+
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
+
+[Reserve Bank of New Zealand Amendment Act 2003](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201751) (2003 No 46)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+Housing Corporation Amendment Act 2001 (2001 No 37): [section 25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
+
+Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
+
+Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53): [section 5](../1999/53-trustee-banks-restructuring-act-repeal-act-1999.md#DLM25245)
+
+[Reserve Bank of New Zealand Amendment Act 1999](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23509) (1999 No 22)
+
+Treasurer (Statutory References) Act 1997 (1997 No 20): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
+
+Securities Amendment Act 1996 (1996 No 100): [sections 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md), [16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md)
+
+[Reserve Bank of New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207309) (SR 1995/249)
+
+Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34)
+
+Banking Act Repeal Act 1995 (1995 No 32): [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md)
+
+Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5)
+
+Income Tax Act 1994 (1994 No 164): [section YB 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
+
+[Reserve Bank of New Zealand Amendment Act 1993](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327468) (1993 No 118)
+
+Companies Amendment Act 1993 (1993 No 108): section 63
+
+Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32)
+
+Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96)
