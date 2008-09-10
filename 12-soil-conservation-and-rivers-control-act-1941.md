@@ -9,13 +9,21 @@ assent: "1941-09-29"
 
 # Soil Conservation and Rivers Control Act 1941
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 September 2008
 
 **Assent:** 29 September 1941
 
-An Act to make provision for the conservation of soil resources and for the prevention of damage by erosion, and to make better provision with respect to the protection of property from damage by floods
+**Commencement:** 29 September 1941
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for the Environment.
+
+An Act to make provision for the conservation of soil resources and for the prevention of damage by erosion, and to make better provision with respect to the protection of property from damage by floods
 
 <a id="DLM230369"></a>
 
@@ -29,123 +37,48 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Authority**
-
-<details><summary>Amendment history</summary>
-
-- Authority: this definition was inserted, as from 1 April 1984, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Authority: this definition was repealed, as from 1 April 1988, by section [2(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131625) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-
-</details>
-
 **Catchment Board** or **Board** means a Catchment Board constituted under this Act; and includes, in relation to any area which is not within a catchment district, the territorial authority with jurisdiction over that area or, if there is no such territorial authority, the Minister of Local Government
 
-<details><summary>Amendment history</summary>
+**catchment district** or **district** means a catchment district constituted under this Act
 
-- Catchment Board: this definition was amended, as from 1 April 1988, by section [2(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131625) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+**constituent district**, in relation to any catchment district, means—
 
-</details>
-
-**Catchment district** or **district** means a catchment district constituted under this Act
-
-**Clerk**
-
-<details><summary>Amendment history</summary>
-
-- Clerk: this definition was repealed, as from 19 November 1940, by section [2(1)(a)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
-
-</details>
-
-**Constituent district**, in relation to any catchment district, means—
-
-- (a) Any district of a territorial authority, within the meaning of the Local Government Act 2002, situated wholly or partly within the catchment district:
+- (a) any district of a territorial authority, within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), situated wholly or partly within the catchment district:
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
-- (d) Any constituent district for the time being constituted by Order in Council under section [42A](#DLM231605) of this Act (as inserted by section 3 of the Soil Conservation and Rivers Control Amendment Act 1967):
+- (d) any constituent district for the time being constituted by Order in Council under [section 42A](#DLM231605) (as inserted by section 3 of the Soil Conservation and Rivers Control Amendment Act 1967)
 
-<details><summary>Amendment history</summary>
+**defence against water** includes any dam, weir, bank, carriageway, groyne, or reservoir, and any structure or appliance of whatsoever kind which has or may have the effect of stopping, diverting, controlling, restricting, or otherwise regulating the flow or spread or subsidence, in or out of a watercourse, of water including flood waters
 
-- Constituent district: paragraph (a) of this definition was substituted, as from 1 April 1980 by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Constituent district: paragraph (a) of this definition was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “Local Government Act 2002” for the words “Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Constituent district: paragraph (b) of this definition was amended by section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/25-statutes-amendment-act-1944.md) Statutes Amendment Act 1944 by inserting the words “and not forming part of a county”.
-- Constituent district: paragraphs (b) and (c) of this definition were repealed, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Constituent district: paragraph (d) of this definition was inserted, as from 26 October 1967, by section 3(2) Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
+**drainage district** and **Drainage Board** mean respectively a drainage district and a Board of Trustees for a drainage district constituted under the [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976)
 
-</details>
+**internal Drainage Board** means the Drainage Board of an internal drainage district or of the drainage district of which an internal drainage district forms part
 
-**Council**
+**internal drainage district**, in relation to a catchment district, means any drainage district or part of a drainage district situated within the catchment district
 
-<details><summary>Amendment history</summary>
+**internal River Board** means the River Board of an internal river district or of the river district of which an internal river district forms part
 
-- Council: this definition was repealed, as from 1 April 1984, by section 3(2) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-
-</details>
-
-**Defence against water** includes any dam, weir, bank, carriageway, groyne, or reservoir, and any structure or appliance of whatsoever kind which has or may have the effect of stopping, diverting, controlling, restricting, or otherwise regulating the flow or spread or subsidence, in or out of a watercourse, of water including flood waters
-
-<details><summary>Amendment history</summary>
-
-- Defence against water: this definition was substituted, as from 21 October 1959, by section [2(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-
-</details>
-
-**Drainage district** and **Drainage Board** mean respectively a drainage district and a Board of Trustees for a drainage district constituted under the [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976)
-
-**Internal drainage district**, in relation to a catchment district, means any drainage district or part of a drainage district situated within the catchment district
-
-**Internal Drainage Board** means the Drainage Board of an internal drainage district or of the drainage district of which an internal drainage district forms part
-
-**Internal river district**, in relation to a catchment district, means any river district or part of a river district situated within the catchment district
-
-**Internal River Board** means the River Board of an internal river district or of the river district of which an internal river district forms part
+**internal river district**, in relation to a catchment district, means any river district or part of a river district situated within the catchment district
 
 **local governing authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-<details><summary>Amendment history</summary>
-
-- Local governing authority: this definition was inserted, as from 21 October 1959, by section [2(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Local governing authority: this definition was substituted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672), Local Government Amendment Act 1979 (1979 No 59).
-- Local governing authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
-
-**Member** means a member of a Catchment Board
+**member** means a member of a Catchment Board
 
 **Minister** means the Minister for the Environment
 
-<details><summary>Amendment history</summary>
-
-- Minister: in the original definition the words “Minister of Works and Development” were substituted, as from 21 November 1973, for the words “Minister of Works” pursuant to section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44).
-- Minister: this definition was substituted, as from 1 April 1988, by section [2(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131625) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-
-</details>
-
-**River district** and **River Board** mean respectively a river district and a River Board constituted under the [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771)
+**river district** and **River Board** mean respectively a river district and a River Board constituted under the [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771)
 
 **Secretary** means the Secretary to a Catchment Board
 
-<details><summary>Amendment history</summary>
-
-- Secretary: this definition was inserted, as from 19 November 1940, by section [2(1)(b)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
-
-</details>
-
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-<details><summary>Amendment history</summary>
+**tidal lands** means such parts of the bed, shore, or banks of a tidal water as are covered and uncovered by the flow and ebb of the tide at ordinary spring tides
 
-- Territorial authority: this definition was inserted, as from 1 April 1980, by section [8(2)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Territorial authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+**tidal water** means any part of the sea or of a river within the ebb and flow of the tide at ordinary spring tides
 
-</details>
+**watercourse** includes every river, stream, passage, and channel on or under the ground, whether natural or not, through which water flows, whether continuously or intermittently.
 
-**Tidal lands** means such parts of the bed, shore, or banks of a tidal water as are covered and uncovered by the flow and ebb of the tide at ordinary spring tides
-
-**Tidal water** means any part of the sea or of a river within the ebb and flow of the tide at ordinary spring tides
-
-**Watercourse** includes every river, stream, passage, and channel on or under the ground, whether natural or not, through which water flows, whether continuously or intermittently.
-
-(1A) For the purposes of the definition of the term **Catchment Board** in subsection [(1)](#DLM230370) of this section, a territorial authority shall be deemed to have jurisdiction over any part of the territorial sea adjacent to its territorial authority district which is not within a catchment district.
+(1A) For the purposes of the definition of the term Catchment Board in subsection (1), a territorial authority shall be deemed to have jurisdiction over any part of the territorial sea adjacent to its territorial authority district which is not within a catchment district.
 
 (2) When anything is required to be **published**, or **publicly notified**, or **public notice** of anything is to be given, it is meant that a notice thereof shall be published in some newspaper circulating in the district, or, where there is no such newspaper in general circulation, that printed placards containing the notice shall be affixed to public places in the district. A notice setting forth the object, purport, or general effect of a document shall in any case be sufficient notice of that document.
 
@@ -153,18 +86,32 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 1 April 1988, by section [2(4)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131625) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (3) was inserted, as from 21 October 1959, by section [2(3)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 2(1) **Authority**: repealed, on 1 April 1988, by [section 2(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131625) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 2(1) **Catchment Board** or **Board**: amended, on 1 April 1988, by [section 2(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131625) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 2(1) **clerk**: repealed, on 19 November 1948, by [section 2(1)(a)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 2(1) **constituent district** paragraph (a): replaced, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) **constituent district** paragraph (a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **constituent district** paragraph (b): repealed, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) **constituent district** paragraph (c): repealed, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) **constituent district** paragraph (d): inserted, on 26 October 1967, by section 3(2) of the Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
+- Section 2(1) **Council**: repealed, on 1 April 1984, by section 3(2) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 2(1) **defence against water**: replaced, on 21 October 1959, by [section 2(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 2(1) **local governing authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **Minister**: replaced, on 1 April 1988, by [section 2(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131625) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 2(1) **Secretary**: inserted, on 19 November 1948, by [section 2(1)(b)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1A): inserted, on 1 April 1988, by [section 2(4)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131625) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 2(3): inserted, on 21 October 1959, by [section 2(3)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
 <a id="DLM230641"></a>
 
-## Part 1 National Water and Soil Conservation Authority
+## Part 1 Minister for the Environment
 
 <details><summary>Amendment history</summary>
 
-- The words “National Water and Soil Conservation Authority” were substituted, as from 1 April 1984, for the words “Soil Conservation and Rivers Control Council” pursuant to section 7(2) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Part 1 heading: amended, on 1 April 1988, pursuant to [section 52(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131677) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -174,12 +121,7 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted by section 2(1) of the Soil Conservation and Rivers Control Amendment Act 1952 for the subsection previously substituted for the original subsection (2) by section [3(1)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240827) Soil Conservation and Rivers Control Amendment Act 1946 (1946 No 29).
-- In subsection (2)(f) the reference to Town Councils was substituted for a reference to Town Boards by section 413(6) of the Municipal Corporations Act 1954.
-- Subsection (2)(e) was substituted and (2)(dd) inserted, as from 21 October 1959, by section [3](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsections (2)(e) and (2)(f) were substituted, as from 1 April 1968, by section 6(1) Water and Soil Conservation Act 1967 (1967 No 135)
-- Subsections (2)(f)(i) and (ii) were amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by inserting the words “and those District Councils that are members of that Association”.
-- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 3: repealed, on 1 April 1984, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -191,8 +133,7 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were inserted, as from 19 November 1948, by section [3](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248877) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
-- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 4: repealed, on 1 April 1984, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -204,8 +145,7 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Section 4A was inserted, as from 17 November 1964, by section 2 Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
-- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 4A: repealed, on 1 April 1984, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -217,7 +157,7 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 5: repealed, on 1 April 1984, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -229,8 +169,7 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 12 October 1946, by section [3(4)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240827) Soil Conservation and Rivers Control Amendment Act 1946 (1946 No 29) by substituting the word “six” for the word “four”.
-- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 6: repealed, on 1 April 1984, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -242,7 +181,7 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 7: repealed, on 1 April 1984, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -254,9 +193,7 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Section 8 was substituted, as from 1 April 1952, by section [10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982) Fees and Travelling Allowances Act 1951 (1951 No 79).
-- Section 8 was further substituted, as from 2 October 1958, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1958 (1958 No 93).
-- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 8: repealed, on 1 April 1984, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -268,7 +205,7 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3 to 9 were repealed, as from 1 April 1984, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 9: repealed, on 1 April 1984, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -280,45 +217,36 @@ This Act may be cited as the Soil Conservation and Rivers Control Act 1941.
 
 The objects of this Act are—
 
-- (a) The promotion of soil conservation:
-- (b) The prevention and mitigation of soil erosion:
-- (c) The prevention of damage by floods:
-- (d) The utilisation of lands in such a manner as will tend towards the attainment of the said objects.
+- (a) the promotion of soil conservation:
+- (b) the prevention and mitigation of soil erosion:
+- (c) the prevention of damage by floods:
+- (d) the utilisation of lands in such a manner as will tend towards the attainment of the said objects.
 
 <details><summary>Amendment history</summary>
 
-- The original section 10 was amended, as from 1 April 1984, by section 5 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), by substituting the words “of the Authority under this Act” for the words “for which the Council is established”.
-- Section 10 was substituted, as from 1 April 1988, by section [3](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131626) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 10: replaced, on 1 April 1988, by [section 3(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131626) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
 <a id="DLM230672"></a>
 
-#### 10A Relationship to [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+#### 10A Relationship to Resource Management Act 1991
 
-Notwithstanding section [10](#DLM230669) of this Act, nothing in this Act shall derogate from the provisions of sections 176 to 182 of the Harbours Act 1950 or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+Notwithstanding [section 10](#DLM230669), nothing in this Act shall derogate from the provisions of sections 176 to 182 of the Harbours Act 1950 or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Section 10A was inserted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 10A: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
 <a id="DLM230674"></a>
 
-#### 11 Functions of the authority
+#### 11 Functions of the Authority
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1984, by section 6(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), by substituting the words “The general functions of the Authority under this Act” for the former words.
-- Subsections (1)(d), (h), and (k) were amended, as from 21 October 1959, by section [4](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsection (1)(ee) was inserted by section [4](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248878) Soil Conservation and Rivers Control Amendment Act 1948.
-- Subsection (1)(i) was amended, as from 1 April 1984, by section 6(2) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the words “of the Authority under this Act” for the original words.
-- Subsection (1)(k) was amended, as from 18 October 1963, by section 2 Soil Conservation and Rivers Control Amendment Act 1963 (1963 No 44).
-- Subsection (1)(m) was inserted, as from 21 October 1959, by section [4(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsection (4) was inserted by section [5(1)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248879) Soil Conservation and Rivers Control Amendment Act 1948.
-- Subsection (5) was inserted, as from 21 October 1959, by section [4(3)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Section 11 was repealed, as from 1 April 1988, by section [4](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131627) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 11: repealed, on 1 April 1988, by [section 4(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131627) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -326,12 +254,11 @@ Notwithstanding section [10](#DLM230669) of this Act, nothing in this Act shall 
 
 <a id="DLM230684"></a>
 
-#### 12 Authority to have powers of commission of inquiry
+#### 12 Authority to have powers of Commission of Inquiry
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was substituted, as from 1 April 1984, by section 8 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 12 was repealed, as from 1 April 1988, by section [5](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131628) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 12: repealed, on 1 April 1988, by [section 5(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131628) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -339,21 +266,11 @@ Notwithstanding section [10](#DLM230669) of this Act, nothing in this Act shall 
 
 <a id="DLM230687"></a>
 
-#### 13 Catchment territory, catchment areas, and catchment commissions
+#### 13 Catchment territory, catchment areas, and Catchment Commissions
 
 <details><summary>Amendment history</summary>
 
-- Section 13 was substituted for the original section 13 by section [5](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsections (3A) and (3B) were inserted, by section 2(1) Soil Conservation and Rivers Control Amendment Act 1962.
-- Subsection (4) was amended, by section 2(2) Soil Conservation and Rivers Control Amendment Act 1962, by inserting the words “on the grounds … of any such work”.
-- Subsection (9A) was inserted, by section 2(3) Soil Conservation and Rivers Control Amendment Act 1962.
-- Subsection (9B) was inserted, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1965.
-- Subsection (9B) was amended by section 2 Soil Conservation and Rivers Control Amendment Act 1968.
-- Subsection (9B) was substituted by section 2(1) Soil Conservation and Rivers Control Amendment 1972.
-- Subsection (9B) was repealed, as from 29 March 1985, by section [39](../1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60).
-- A reference to the Public Finance Act 1977, in subsection (16), was substituted, as from 1 April 1978, for a reference to the Public Revenues Act 1953 pursuant to section 163(1) Public Finance Act 1977 (1977 No 65).
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 13 to 15 were repealed, as from 1 April 1988, by section [43](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 13: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -365,13 +282,7 @@ Notwithstanding section [10](#DLM230669) of this Act, nothing in this Act shall 
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1)(a) and (b) were amended, as from 21 December 1959, by section [6(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959, by omitting the words “in any soil conservation district”.
-- Subsections (1)(c) and (d) were repealed, as from 21 December 1959, by section [39(a)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323808) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (1)(e) was amended, as from 21 December 1959, by section [6(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959, by omitting the words “in a soil conservation district”.
-- Subsections (1)(f) and (g) were inserted by section [4(1)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240829) Soil Conservation and Rivers Control Amendment Act 1946.
-- Subsection (2) was substituted, as from 21 December 1959, by section [6(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 13 to 15 were repealed, as from 1 April 1988, by section [43](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 14: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -383,9 +294,7 @@ Notwithstanding section [10](#DLM230669) of this Act, nothing in this Act shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 15 (as amended, by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964) was amended, as from 1 April 1984, by section 9(a) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), by substituting the words “not exceeding $1,000” for the words “of $200”.
-- Section 15 was further amended, as from 1 April 1984, by section 9(b) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the expression “not exceeding $100” for the expression “of $10”.
-- Sections 13 to 15 were repealed, as from 1 April 1988, by section [43](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 15: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -407,21 +316,16 @@ Notwithstanding section [10](#DLM230669) of this Act, nothing in this Act shall 
 
 **Crown land** has the same meaning as in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
 
-**Private land** means any land other than Crown land, and includes Maori land and any former Crown land reserved for any public purpose whatsoever, whether or not the land so reserved has been vested in any trustees or body corporate.
+**private land** means any land other than Crown land, and includes Maori land and any former Crown land reserved for any public purpose whatsoever, whether or not the land so reserved has been vested in any trustees or body corporate.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) Private land: the word “Maori” was substituted for the word “Native” by section [2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947.
-
-</details>
-
-<details><summary>Amendment history</summary>
-
-- The word “Authority” in subsection (1) was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1) was substituted, as from 1 April 1988, by section [6(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131629) Soil Conservation and River Control Amendment Act 1988 (1988 No 48).
-- Subsections (1) to (3) were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Subsection (4) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (4) was further amended, as from 1 April 1988, by section [6(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131629) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 16(1): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 16(2): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 16(3): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 16(4): amended, on 1 April 1988, by [section 6(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131629) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 16(5) **Crown land**: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 16(5) **private land**: amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
 
 </details>
 
@@ -429,22 +333,20 @@ Notwithstanding section [10](#DLM230669) of this Act, nothing in this Act shall 
 
 #### 17 Offences in relation to soil conservation reserves
 
-(1) Every person is liable to a fine not exceeding $1,000 who, at any time while any land is a soil conservation reserve under this Act or at any time after the gazetting of any notice under section [23](../1981/35-public-works-act-1981.md#DLM45793) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) describing any private land intended to be taken or acquired as a soil conservation reserve,—
+(1) Every person is liable to a fine not exceeding $1,000 who, at any time while any land is a soil conservation reserve under this Act or at any time after the gazetting of any notice under [section 23](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981 describing any private land intended to be taken or acquired as a soil conservation reserve,—
 
-- (a) Lights a fire on any such land; or
-- (b) Without the written consent of the Board, or without other lawful authority, cuts, injures, destroys, or removes the whole or any part of any tree, shrub, plant, or grass, or any stone, mineral, or thing of any kind; or
-- (c) Is the owner of any cattle, horses, or other animals which trespass upon any such land; or
-- (d) In any way injuriously interferes with any such land.
+- (a) lights a fire on any such land; or
+- (b) without the written consent of the Board, or without other lawful authority, cuts, injures, destroys, or removes the whole or any part of any tree, shrub, plant, or grass, or any stone, mineral, or thing of any kind; or
+- (c) is the owner of any cattle, horses, or other animals which trespass upon any such land; or
+- (d) in any way injuriously interferes with any such land.
 
 (2) In addition to any penalty imposed under the last preceding subsection, there may be imposed a penalty equal to the value of all damage done together with twice the full market value of any timber unlawfully cut and removed, and every such penalty shall be recoverable as a fine.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 10 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1)(b) was amended by section [5(3)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240831) Soil Conservation and Rivers Control Amendment Act 1946, by inserting the words “or, in the case of a soil conservation reserve under the management and control of a Board, without the written consent of the Board,”.
-- Subsection (1)(b) was amended, as from 1 April 1973, by section 245 Mining Act 1971 (1971 No 25), by inserting the words “or without other lawful authority,”.
-- The word “Authority” in subsection (1)(b) was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1)(b) was substituted, as from 1 April 1988, by section [7(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131631) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 17(1): amended, on 16 December 1983, by section 10 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 17(1): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 17(1)(b): replaced, on 1 April 1988, by [section 7(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131631) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -452,11 +354,12 @@ Notwithstanding section [10](#DLM230669) of this Act, nothing in this Act shall 
 
 #### 18 Unbranded animals trespassing in soil conservation reserves
 
-All unbranded cattle, horses, or other animals above the age of 6 months, or apparently above that age, which are at any time depasturing in a soil conservation reserve on land not subject to a licence granted under section [20](#DLM230735) of this Act, and which have no reputed owner, shall be deemed to be the property of the Board, and may be destroyed, sold, or otherwise disposed of as the Board thinks fit.
+All unbranded cattle, horses, or other animals above the age of 6 months, or apparently above that age, which are at any time depasturing in a soil conservation reserve on land not subject to a licence granted under [section 20](#DLM230735), and which have no reputed owner, shall be deemed to be the property of the Board, and may be destroyed, sold, or otherwise disposed of as the Board thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 18 was amended, as from 1 April 1988, by section [8](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131632) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 18: amended, on 1 April 1988, by [section 8(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131632) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 18: amended, on 1 April 1988, by [section 8(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131632) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -472,14 +375,16 @@ All unbranded cattle, horses, or other animals above the age of 6 months, or app
 
 (4) Any land taken or otherwise acquired under this section shall be taken or otherwise acquired as for a public work under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and the provisions of that Act shall apply accordingly:
 
-Provided that in determining the amount of compensation to be awarded in respect of any land taken under this section the Land Valuation Tribunal shall not take into account any effect on the value of the land caused by the operation of any bylaw made under section [150](#DLM232802) hereof, or of any direction, requirement, prohibition, condition, limitation, or restriction given or imposed under any such bylaw.
+provided that in determining the amount of compensation to be awarded in respect of any land taken under this section the Land Valuation Tribunal shall not take into account any effect on the value of the land caused by the operation of any bylaw made under [section 150](#DLM232802), or of any direction requirement, prohibition, condition, limitation, or restriction given or imposed under any such bylaw.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 April 1988, by section [9(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131633) Soil Conservation and River Control Amendment Act 1988 (1988 No 48).
-- Subsection (3) was amended, as from 1 April 1984, by section 9(2) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- The proviso to subsection (4) was amended, as from 1 April 1988, by section [9(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131633) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “regulation or” and the words “regulation made under section 14 hereof or any”.
-- Subsections (1) to (3) were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 19(1): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 19(2): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 19(3): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 19(4): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 19(4) proviso: amended, on 1 April 1988, by [section 9(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131633) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 19(4) proviso: amended, on 23 December 1977, pursuant to [section 6(7A)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 
 </details>
 
@@ -489,7 +394,7 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 (1) Except as hereinafter provided in this section, every soil conservation reserve under this Act shall be inalienable.
 
-(2) The Board may consent in writing to access onto or over land comprised in a soil conservation reserve for the purpose of exercising a mining permit issued under Part [1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
+(2) The Board may consent in writing to access onto or over land comprised in a soil conservation reserve for the purpose of exercising a mining permit issued under [Part 1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the Crown Minerals Act 1991.
 
 (3) The Board may from time to time upon or subject to such terms and conditions as it thinks fit grant licences to occupy any soil conservation reserve or any part thereof for pastoral purposes or for the purpose of cutting, felling, and removing timber or flax.
 
@@ -497,18 +402,18 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 (5) Any land taken or otherwise acquired under the last preceding section may be dealt with or disposed of under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
-(6) Such amounts as may be mutually agreed upon by the Board and the Minister of Lands in respect of any land which, pursuant to either of the last two preceding subsections may be dealt with or disposed of as Crown land shall be transferred from the Crown Bank Account to such other account as the Minister of Finance shall determine.
+(6) Such amounts as may be mutually agreed upon by the Board and the Minister of Lands in respect of any land which, pursuant to either of the last 2 preceding subsections, may be dealt with or disposed of as Crown land shall be transferred from a Crown Bank Account to such other account as the Minister of Finance shall determine.
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the Coal Mines Act 1979, being the corresponding enactment in force, was substituted for the repealed Coal Mines Act 1925; and the words “or mining privilege under the Mining Act 1926” were omitted by section 245 Mining Act 1971.
-- Subsection (2) was amended, as from 1 April 1988, by section [10(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131634) Soil Conservation and River Control Amendment Act 1988 (1988 No 48) by substituting the word “Board” for the word “Authority”.
-- Subsection (2) was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Subsection (3) was amended by section 245 Mining Act 1971 (1971 No 25), and section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (6) was amended, by section 155(a) Public Finance Act 1977, by substituting the words “the Consolidated Account” for the reference to Land Settlement Account.
-- Subsection (6) was amended by section 155(a) Public Finance Act 1977 (1977 No 65). The term “Consolidated Account” was abolished by section [83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 and should now be read as a reference to “the Crown Bank Account”.
-- Subsection (6) amended by section 6(6) Public Revenues Amendment Act 1963.
-- Subsections (2), (3), (4), and (6) were amended by section [10](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131634) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 20(2): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 20(3): amended, on 1 April 1988, by [section 10(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131634) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 20(3): amended, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
+- Section 20(4): amended, on 1 April 1988, by [section 10(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131634) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 20(4): amended, on 1 April 1949, pursuant to [section 185(1)](../1948/64-land-act-1948.md#DLM253252) of the Land Act 1948 (1948 No 64).
+- Section 20(5): amended, on 1 April 1949, pursuant to [section 185(1)](../1948/64-land-act-1948.md#DLM253252) of the Land Act 1948 (1948 No 64).
+- Section 20(6): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 20(6): amended, on 1 April 1988, by [section 10(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131634) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -516,27 +421,27 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 #### 21 Surveys and inspections
 
-(1) The provisions of sections [110](../1981/35-public-works-act-1981.md#DLM46996), [111](../1981/35-public-works-act-1981.md#DLM46998), and [112](../1981/35-public-works-act-1981.md#DLM47307) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) shall apply in respect of works which the Minister is authorised to undertake and to the carrying out of any of the Minister's functions as if references in those sections to a Minister of the Crown were references to the Minister.
+(1) The provisions of [sections 110](../1981/35-public-works-act-1981.md#DLM46996), [111](../1981/35-public-works-act-1981.md#DLM46998), and [112](../1981/35-public-works-act-1981.md#DLM47307) of the Public Works Act 1981 shall apply in respect of works which the Minister is authorised to undertake and to the carrying out of any of the Minister's functions as if references in those sections to a Minister of the Crown were references to the Minister.
 
-(2) For the purposes of taking levels or making surveys or inspections, any person authorised under section [110](../1981/35-public-works-act-1981.md#DLM46996) or section [111](../1981/35-public-works-act-1981.md#DLM46998) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (as applied by subsection [(1)](#DLM230744) of this section) may examine any dam, weir, sluice, flood gate, or stopbank, or any other work erected in or upon any watercourse, and open or raise any flood gate or sluice, and make any soundings, or bore the bed or channel of any part of any watercourse.
+(2) For the purposes of taking levels or making surveys or inspections, any person authorised under [section 110](../1981/35-public-works-act-1981.md#DLM46996) or [section 111](../1981/35-public-works-act-1981.md#DLM46998) of the Public Works Act 1981 (as applied by subsection (1)) may examine any dam, weir, sluice, flood gate, or stopbank, or any other work erected in or upon any watercourse, and open or raise any flood gate or sluice, and make any soundings, or bore the bed or channel of any part of any watercourse.
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was substituted, as from 1 April 1984, by section 11 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1) was amended by section [11](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131635) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 21: replaced, on 16 December 1983, by section 11 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 21 heading: amended, on 1 April 1988, by [section 11](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131635) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 21(1): amended, on 1 April 1988, by [section 11(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131635) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 21(1): amended, on 1 April 1988, by [section 11(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131635) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 21(1): amended, on 1 April 1988, by [section 11(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131635) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
 <a id="DLM230747"></a>
 
-#### 22 Powers of authority as to watercourses and defences against water
+#### 22 Powers of Authority as to watercourses and defences against water
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(f) was substituted by section [6](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248881) Soil Conservation and Rivers Control Amendment Act 1948.
-- In subsection (4) paragraph (e) of subsection (1) of section 62 of the Public Works Act 1981, being the corresponding enactment in force, was substituted for the repealed paragraph (d) of subsection (1) of section 28 of the Finance Act 1936.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 22, 23, 23A, 23AA, 23B, 24, 24A, and 25 were repealed, as from 1 April 1988, by sections [12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) and [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 22: repealed, on 1 April 1988, by [section 12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -544,12 +449,11 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <a id="DLM230752"></a>
 
-#### 23 Incidental powers of authority
+#### 23 Incidental powers of Authority
 
 <details><summary>Amendment history</summary>
 
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 22, 23, 23A, 23AA, 23B, 24, 24A, and 25 were repealed, as from 1 April 1988, by sections [12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) and section [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 23: repealed, on 1 April 1988, by [section 12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -561,10 +465,7 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <details><summary>Amendment history</summary>
 
-- Sections 23A and 23B were inserted, as from 21 October 1959, by section [7](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (2)(a) was substituted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 22, 23, 23A, 23AA, 23B, 24, 24A, and 25 were repealed, as from 1 April 1988, by sections [12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) and [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 23A: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -572,14 +473,11 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <a id="DLM230760"></a>
 
-#### 23AA Delegation of powers and functions to catchment commission
+#### 23AA Delegation of powers and functions to Catchment Commission
 
 <details><summary>Amendment history</summary>
 
-- Section 23AA was inserted by section 2 of the Soil Conservation and Rivers Control Amendment Act 1969.
-- Section 23AA was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979, by substituting the words “territorial authority” for the words “County Council, City Council, Borough Council, and Town Council”.
-- The words “National Water and Soil Conservation Authority” were substituted, as from 1 April 1984, for the words “Soil Conservation and Rivers Control Council” pursuant to the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 22, 23, 23A, 23AA, 23B, 24, 24A, and 25 were repealed, as from 1 April 1988, by sections [12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) and [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 23AA: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -591,11 +489,7 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <details><summary>Amendment history</summary>
 
-- Sections 23A and 23B were inserted by section [7](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- The second proviso was inserted, by section 2(1) Soil Conservation and Rivers Control Amendment Act 1961.
-- In section 23B the Rating Act 1967, being the corresponding enactment in force, was substituted for the repealed Rating Act 1925.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 22, 23, 23A, 23AA, 23B, 24, 24A, and 25 were repealed, as from 1 April 1988, by sections [12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) and [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 23B: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -603,20 +497,11 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <a id="DLM230771"></a>
 
-#### 24 Local authorities may contribute towards cost of works
+#### 24 Local authorities may contribute towards cost of constructing or maintaining works executed by Authority
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 413(6) Municipal Corporations Act 1954, by omitting a reference to a “Town Board” and substituting a reference to a “Town Council”
-- Subsection (1) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Act 1979, by substituting the words “territorial authority” for the words “Borough Council, a County Council, a \[Town Council\], a Road Board”.
-- Subsection (2) was amended, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1952, by inserting the words “the whole or”.
-- Subsection (4) was amended by section 8(1) Local Government Loans Board Amendment Act 1954, by substituting the words “be paid upon … Finance thinks fit” for the words “for the purposes of the Local Government Loans Board Act 1926 be deemed to be moneys borrowed by the local authority for the purpose of meeting a liability to which section 12 of that applies”..
-- In subsection (5), the Local Authorities Loans Act 1956 and sections 35 to 38 of that Act, being the corresponding enactments in force, were substituted for the repealed Local Bodies Loans Act 1926 and sections 9 to 13 of that Act.
-- Subsections (7) and (8) were inserted, as from 22 October 1952, by section 3(2) Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
-- Subsection (8) was amended, by section [8(3)](../1974/66-local-government-act-1974.md#DLM416162) Local Government Act 1974, by substituting the words “Part 29 and section 694 of the Local Government Act 1974” for the former words.
-- Subsection (8) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979, by substituting the words “territorial authority” for the words “County Council”.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 22, 23, 23A, 23AA, 23B, 24, 24A, and 25 were repealed, as from 1 April 1988, by sections [12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) and [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 24: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -624,15 +509,11 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <a id="DLM230782"></a>
 
-#### 24A Financing local authority's share of cost of works it undertakes by agreement with authority
+#### 24A Financing local authority's share of cost of works it undertakes by agreement with Authority
 
 <details><summary>Amendment history</summary>
 
-- Section 24A was inserted, as from 21 October 1959, by section [8](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsection (2) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979, by substituting the words “territorial authority” for the words “County Council”.
-- Subsection (2) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979, by substituting the words “Part 29 of the Local Government Act 1974” for the words “Part 16 of the Counties Act 1956 (excepting subsection (5) of section 227 of that Act)”.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 22, 23, 23A, 23AA, 23B, 24, 24A, and 25 were repealed, as from 1 April 1988, by sections [12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) and [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 24A: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -644,9 +525,7 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <details><summary>Amendment history</summary>
 
-- In subsection (6), reference to the Chairman was substituted (as being appropriate to the Land Valuation Tribunal) for the original reference to the President (of the Compensation Court).
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 22, 23, 23A, 23AA, 23B, 24, 24A, and 25 were repealed, as from 1 April 1988, by sections [12(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131636) and [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 25: repealed, on 1 April 1988, by [section 43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -654,13 +533,11 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <a id="DLM230792"></a>
 
-#### 26 Exercise by Minister of powers of catchment Board or other Authority in default
+#### 26 Exercise by Minister of powers of Catchment Board or other authority in default
 
 <details><summary>Amendment history</summary>
 
-- Section 26 was amended, as from 1 April 1988, by section [13(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131637) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48), by substituting the word “Minister” for the word “Authority” wherever it occurs.
-- The proviso to subsection (1) was amended, as from 1 April 1988, by section [13(2)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131637) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48), by substituting the words “the Minister's” for the word “its”. It was further amended by section [13(2)(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131637) of that Act by omitting the words “, and if before the expiration of the period of the notice the Catchment Board, Drainage Board, River Board, or local authority, as the case may be, intimates in writing to the Authority its objection to the exercise or performance by the Authority of the powers, functions, or duties, the Authority shall not exercise or perform those powers, functions, or duties except with the consent of the Minister”.
-- Section 26 and 27 were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 26: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -668,13 +545,11 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <a id="DLM230796"></a>
 
-#### 27 Recovery by Authority of cost
+#### 27 Recovery by Minister of cost
 
 <details><summary>Amendment history</summary>
 
-- Section 27 was amended, as from 1 April 1988, by section [13(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131637) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48), by substituting the word “Minister” for the word “Authority”.
-- In section 27(2), the Local Authorities Loans Act 1956 and sections 35 to 38 of that Act, being the corresponding enactments in force, were substituted for the repealed Local Bodies' Loans Act 1926 and sections 9 to 13 of that Act.
-- Section 26 and 27 were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 27: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -686,14 +561,7 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 <details><summary>Amendment history</summary>
 
-- Section 28 was amended by section [83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 by substituting the expression “Crown Bank Account” for the words “Public Account” and “Consolidated Account”.
-- Section 28 was amended, as from 1 April 1988, by section [13(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131637) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Section 28 was repealed, as from 1 July 2003, by section [138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) Local Government (Rating) Act 2002 (2002 No 6). *See* section [138(2)](../2002/6-local-government-rating-act-2002.md#DLM133501) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
-- Subsection (1) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1) was further amended, as from 1 July 1998, by section [54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) Ratings Valuations Act 1998 (1998 No 69) by substituting the words “chief executive of the ministry or department for the time being responsible for the administration of this Act” for the expression “Valuer-General”. *See* sections [55 to 63](../1998/69-rating-valuations-act-1998.md#DLM427719) for the savings and transitional provisions.
-- Subsection (2) was amended and subsection (3) substituted, as from 29 June 1988, by section 208 Rating Powers Act 1988 (1988 No 97).
-- Subsections (1) (2) and (3) were amended, as from 1 July 1998, by section [54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) Ratings Valuations Act 1998 (1998 No 69) by substituting the words “chief executive” for the expression “Valuer-General”. *See* sections [55 to 63](../1998/69-rating-valuations-act-1998.md#DLM427719) for the savings and transitional provisions.
-- Subsection (5) was amended, as from 29 June 1988, by section 129(4) Public Finance Act 1977.
+- Section 28: repealed, on 1 July 2003, by [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -703,7 +571,7 @@ Provided that in determining the amount of compensation to be awarded in respect
 
 #### 29 Repeal
 
-The last 3 preceding sections are in substitution for the River Boards Amendment Act 1917, and that Act is hereby repealed.
+The last 3 preceding sections are in substitution for the River Boards Amendment Act 1917 and that Act is hereby repealed.
 
 <a id="DLM231010"></a>
 
@@ -711,19 +579,19 @@ The last 3 preceding sections are in substitution for the River Boards Amendment
 
 (1) The Minister may make grants or loans to any person or body for all or any of the following purposes:
 
-- (a) Fencing any land so as to protect vegetation thereon for the purpose of conserving the soil:
-- (b) Constructing defences against water and any other works for preventing the erosion of soil:
-- (c) Purchasing, planting, and maintaining trees, shrubs, plants, or grasses for the purpose of conserving the soil:
-- (d) Executing any other works or doing any other act or thing which in the opinion of the Minister it is necessary or expedient to execute or do for the attainment of any of the objects of this Act:
-- (e) Meeting the preliminary expenses in connection with the establishment of any catchment district and the expenses of the first election of any Catchment Board:
-- (f) Meeting the administration expenses of any Board for a period expiring not more than 2 years after the first meeting of the Board.
-- (g) Enabling any local authority, Catchment Board, Drainage Board, or River Board to purchase plant and machinery for use for soil conservation or river control purposes:
-- (h) Providing for the academic and practical training of the employees of any Catchment Board including any travelling incidental to such training:
-- (i) Enabling any Catchment Board to purchase or acquire land or buildings for public offices or to construct, add to, or improve any buildings for that purpose.
+- (a) fencing any land so as to protect vegetation thereon for the purpose of conserving the soil:
+- (b) constructing defences against water and any other works for preventing the erosion of soil:
+- (c) purchasing, planting, and maintaining trees, shrubs, plants, or grasses for the purpose of conserving the soil:
+- (d) executing any other works or doing any other act or thing which in the opinion of the Minister it is necessary or expedient to execute or do for the attainment of any of the objects of this Act:
+- (e) meeting the preliminary expenses in connection with the establishment of any catchment district and the expenses of the first election of any Catchment Board:
+- (f) meeting the administration expenses of any Board for a period expiring not more than 2 years after the first meeting of the Board:
+- (g) enabling any local authority, Catchment Board, Drainage Board, or River Board to purchase plant and machinery for use for soil conservation or river control purposes:
+- (h) providing for the academic and practical training of the employees of any Catchment Board including any travelling incidental to such training:
+- (i) enabling any Catchment Board to purchase or acquire land or buildings for public offices or to construct, add to, or improve any buildings for that purpose.
 
 (2) Any grant or loan made under this section shall be made upon or subject to such terms and conditions as the Minister thinks fit:
 
-Provided that any loan to a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) shall be made only upon and subject to such terms and conditions as the Minister of Finance thinks fit.
+provided that any loan to a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) shall be made only upon and subject to such terms and conditions as the Minister of Finance thinks fit.
 
 (2A) No grant or loan shall so be made by the Minister to the owner or occupier of any land except on terms or conditions which require him, within or during a specified period, to maintain or to construct and maintain works or do work on his land of value at least equal to the amount of the grant or loan or to apply specified farming practices to or on his land; and to repay the grant or loan or such proportion thereof as the Minister shall stipulate if he fails to comply with the terms or conditions.
 
@@ -731,24 +599,37 @@ Provided that any loan to a local authority within the meaning of the [Local Gov
 
 (4) Notwithstanding anything to the contrary in any Act or rule of law, every local authority, Catchment Board, Drainage Board, and River Board shall have power to accept any loan made by the Minister and to agree with the Minister for the repayment of the amount thereof.
 
-(5) Any Catchment Board may repay any loan made under this section out of the proceeds of any separate rate levied under s 40 of the Rating Powers Act 1988, and the Board may make provision for repayment as aforesaid in any agreement made under the last preceding subsection.
+(5) Any Catchment Board may repay any loan made under this section out of the proceeds of any separate rate levied under section 40 of the Rating Powers Act 1988, and the Board may make provision for repayment as aforesaid in any agreement made under the last preceding subsection.
 
 <details><summary>Amendment history</summary>
 
-- Section 30 was amended, as from 1 April 1988, by sections [14](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) and [43(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (1) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1)(e) was amended by section 3(d) Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
-- Subsection (1)(f) and (g) were inserted by section [6(1)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240833) Soil Conservation and Rivers Control Amendment Act 1946 (1946 No 29).
-- Subsection (1)(f) was amended by section 3(c) Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
-- Subsection (1)(g) as amended by section 3(a) Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
-- Subsection (1)(h) and (i) were inserted by section 3 Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
-- Subsections (2), (2A), (3), and (4) were amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (2) proviso was inserted by section 8(1) Local Government Loans Board Amendment Act 1954.
-- Subsection (2) proviso was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “the Local Government Act 2002” for the words “the Local Government Loans Board Act 1926”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (2A) was inserted by section [9](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48), and amended by section 3 Soil Conservation and Rivers Control Amendment Act 1963 (1963 No 44).
-- Subsection (3) was substituted by section [9](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48), and amended by section 3(b) and (c) Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
-- Subsection (4) was amended by section 3(a) Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
-- Subsection (5) was inserted by section [6(2)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240833) Soil Conservation and Rivers Control Amendment Act 1946 (1946 No 29), and amended by section 3(b) and (c) Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125) and section 208 Rating Powers Act 1988.
+- Section 30 heading: amended, on 1 April 1988, by [section 14](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(1): amended, on 1 April 1988, by [section 14(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(1)(d): amended, on 1 April 1988, by [section 14(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(1)(d): amended, on 1 April 1988, by [section 14(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(1)(e): amended, on 1 April 1988, by [section 43(2)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(1)(f): inserted, on 12 October 1946, by [section 6(1)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240833) of the Soil Conservation and Rivers Control Amendment Act 1946 (1946 No 29).
+- Section 30(1)(f): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(1)(g): inserted, on 12 October 1946, by [section 6(1)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240833) of the Soil Conservation and Rivers Control Amendment Act 1946 (1946 No 29).
+- Section 30(1)(g): amended, on 1 April 1988, by [section 43(2)(d)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(1)(h): inserted, on 17 November 1964, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
+- Section 30(1)(h): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(1)(i): inserted, on 17 November 1964, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
+- Section 30(1)(i): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(2) : amended, on 1 April 1988, by [section 14(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(2) proviso: inserted, on 1 November 1954, by section 8(1) of the Local Government Loans Board Amendment Act 1954 (1954 No 75).
+- Section 30(2) proviso: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 30(2A): inserted, on 21 October 1959, by [section 9](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 30(2A): amended, on 1 April 1988, by [section 14(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(2A): amended, on 1 December 1961, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1961 (1961 No 101).
+- Section 30(3): replaced, on 21 October 1959, by [section 9](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 30(3): amended, on 1 April 1988, by [section 14(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(3): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(4): amended, on 1 April 1988, by [section 14(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131638) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(4): amended, on 1 April 1988, by [section 43(2)(d)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30(5): inserted, on 12 October 1946, by [section 6(2)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240833) of the Soil Conservation and Rivers Control Amendment Act 1946 (1946 No 29).
+- Section 30(5): amended, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 30(5): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -756,11 +637,11 @@ Provided that any loan to a local authority within the meaning of the [Local Gov
 
 #### 30A Land improvement agreements
 
-(1) Every land improvement agreement under subsection [(3)](#DLM231010) of section 30 of this Act shall be in a form approved by the Minister, either for a specific transaction or generally for a particular class of transactions, specifying the obligations of the parties in respect of work and payment, and including a covenant by the owner or occupier binding himself and his successors in title to perform and observe the terms and conditions upon which the grant or loan was made.
+(1) Every land improvement agreement under subsection (3) of [section 30](#DLM231010) shall be in a form approved by the Minister, either for a specific transaction or generally for a particular class of transactions, specifying the obligations of the parties in respect of work and payment, and including a covenant by the owner or occupier binding himself and his successors in title to perform and observe the terms and conditions upon which the grant or loan was made.
 
 (2) Where in the opinion of the Minister such a course is appropriate, any land improvement agreement may relate portions of a grant to specified works, or to specified periods of maintenance, or to the application of particular farming practices during specified periods; and may provide for any sum repayable upon default to be diminished in proportion to the extent to which the agreement has been performed or observed.
 
-(3) Where the owner or occupier of any land has entered into a land improvement agreement, that agreement may be registered against the title of that owner or occupier to the whole or any part of the land to which the agreement relates. Registration of a land improvement agreement may be effected by depositing with the Registrar a duplicate of the agreement, certified under the hand of the authorised officer specified in subsection [(14)](#DLM231025) of this section, together with an application for the registration of the agreement, which application shall be signed by the authorised officer and shall specify the land against which it is desired to register the agreement, and shall certify that the agreement is one that may be registered against the land under this section. On receipt of the duplicate agreement and application as aforesaid, and on payment of a fee of 50c, the Registrar shall enter a memorial of the agreement upon the register against the title to the land of the owner or occupier who is a party to the agreement specified in the application. In any such case it shall not be necessary for the Registrar to record the like memorial on the duplicate certificate of title or lease. The memorial may sufficiently describe the agreement as a land improvement agreement under the Soil Conservation and Rivers Control Act 1941.
+(3) Where the owner or occupier of any land has entered into a land improvement agreement, that agreement may be registered against the title of that owner or occupier to the whole or any part of the land to which the agreement relates. Registration of a land improvement agreement may be effected by depositing with the Registrar a duplicate of the agreement, certified under the hand of the authorised officer specified in subsection (14), together with an application for the registration of the agreement, which application shall be signed by the authorised officer and shall specify the land against which it is desired to register the agreement, and shall certify that the agreement is one that may be registered against the land under this section. On receipt of the duplicate agreement and application as aforesaid, and on payment of a fee of 50c, the Registrar shall enter a memorial of the agreement upon the register against the title to the land of the owner or occupier who is a party to the agreement specified in the application. In any such case it shall not be necessary for the Registrar to record the like memorial on the duplicate certificate of title or lease. The memorial may sufficiently describe the agreement as a land improvement agreement under the Soil Conservation and Rivers Control Act 1941.
 
 (4) Any land improvement agreement which varies or is in substitution for an earlier land improvement agreement (whether that agreement is registered or not) may be registered under this section.
 
@@ -776,45 +657,50 @@ Provided that any loan to a local authority within the meaning of the [Local Gov
 
 (10) If at any time there is default in the observance or performance of any of the obligations in respect of the land which are specified in the land improvement agreement, the authorised officer may, on payment of a fee of 50c, deposit with the Registrar a certificate under his hand specifying the amount payable and unpaid under the agreement in respect of the default by any owner or occupier of the land and the registered estate or interest of that owner or occupier in any land against the title to which the agreement is registered, and the Registrar shall thereupon register the certificate in respect of the said estate or interest of that owner or occupier.
 
-(11) Upon registration of the certificate, the amount mentioned therein, and all money which after the signing of the certificate and before the release thereof accrues due by that owner or occupier under the land improvement agreement, shall, until payment thereof, be a charge on the said estate or interest in the land of that owner or occupier. Every charge in respect of which a certificate is registered under subsection [(10)](#DLM231025) of this section shall have priority in relation to all other transactions affecting the land as if it had been registered at the time when the land improvement agreement was registered under subsection [(3)](#DLM231025) of this section.
+(11) Upon registration of the certificate, the amount mentioned therein, and all money which after the signing of the certificate and before the release thereof accrues due by that owner or occupier under the land improvement agreement, shall, until payment thereof, be a charge on the said estate or interest in the land of that owner or occupier. Every charge in respect of which a certificate is registered under subsection (10) shall have priority in relation to all other transactions affecting the land as if it had been registered at the time when the land improvement agreement was registered under subsection (3).
 
 (12) Where any occupier has an interest in the land as lessee under a lease, the charge shall extend to the interest (if any) of the lessee in any improvements to the land and in any money that may be payable by the lessor and by an incoming tenant and otherwise for any such improvements, whether during the term of the lease or thereafter.
 
-(13) For the purpose of enforcing any charge under this section, the High Court or a Judge thereof may make such order as he or it thinks fit, either for the sale of the estate or interest which is subject to a charge, or for the appointment of a receiver or otherwise; and any order for sale shall be carried into effect by the Sheriff in the same manner as in the case of a writ for sale, with any modifications that may be necessary or may be provided by rules of Court in that behalf:
+(13) For the purpose of enforcing any charge under this section, the High Court or a Judge thereof may make such order as he or it thinks fit, either for the sale of the estate or interest which is subject to a charge, or for the appointment of a receiver or otherwise; and any order for sale shall be carried into effect by the Sheriff in the same manner as in the case of a writ for sale, with any modifications that may be necessary or may be provided by rules of court in that behalf:
 
-Provided that, in the case of Maori freehold land within the meaning of the Maori Affairs Act 1953, the charge shall be enforceable only by the appointment of a receiver in accordance with section 33 of that Act and subsections (3) to (5) of that section shall apply to the receiver so appointed.
+provided that, in the case of Maori freehold land within the meaning of the Maori Affairs Act 1953, the charge shall be enforceable only by the appointment of a receiver in accordance with section 33 of that Act and subsections (3) to (5) of that section shall apply to the receiver so appointed.
 
 (14) For the purposes of this section, unless the context otherwise requires,—
 
-- (a) All land which is not otherwise occupied shall be deemed to be in the occupation of the owner in fee simple thereof:
+- (a) all land which is not otherwise occupied shall be deemed to be in the occupation of the owner in fee simple thereof:
 - (b) **authorised officer** means—
   - (i) the Minister; or
   - (ii) the chief executive of the Catchment Board, or local authority, which is a party to the agreement:
-- (c) **Lease** means a registered lease and any lease or licence, registered or unregistered, from the Crown, including a registered or unregistered licence from the Crown to occupy any land pending the completion of the purchase of that land under a system of deferred payment:
-- (d) **Registrar**, in relation to any land (including the land comprised in a mining privilege that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)), means the District Land Registrar or the Registrar of Deeds, as the case may require, for the land registration district within which the land is situated; and, in relation to any land comprised in a mining privilege that is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or in relation to a coal-mining lease or coal-mining right under the Coal Mines Act 1979 that is recorded in the office of a Mining Registrar, means the Mining Registrar in whose office the mining privilege or lease or right is registered or recorded.
+- (c) **lease** means a registered lease and any lease or licence, registered or unregistered, from the Crown, including a registered or unregistered licence from the Crown to occupy any land pending the completion of the purchase of that land under a system of deferred payment:
+- (d) **Registrar**, in relation to any land (including the land comprised in a mining privilege that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)), means the District Land Registrar or the Registrar of Deeds, as the case may require, for the land registration district within which the land is situated; and, in relation to any land comprised in a mining privilege that is not registered under the Land Transfer Act 1952, or in relation to a coal mining lease or coal mining right under the Coal Mines Act 1925 that is recorded in the office of a Mining Registrar, means the Mining Registrar in whose office the mining privilege or lease or right is registered or recorded.
 
 <details><summary>Amendment history</summary>
 
-- Section 30A was inserted, as from 21 October 1959, by section [10](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsections (1), (2), (6), and (14) were amended by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), and further amended by section [15](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131639) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (5) was substituted, as from 23 November 1982, by section 2 Soil Conservation and Rivers Control Amendment Act 1982 (1982 No 100).
-- Subsection (13) was amended, as from 1 April 1980, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (14)(b) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 30A: inserted, on 21 October 1959, by [section 10](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 30A(1): amended, on 1 April 1988, by [section 15](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131639) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30A(2): amended, on 1 April 1988, by [section 15](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131639) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30A(5): replaced, on 23 November 1982, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1982 (1982 No 100).
+- Section 30A(6): amended, on 1 April 1988, by [section 15](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131639) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30A(13): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 30A(14)(b): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
 <a id="DLM231034"></a>
 
-#### 31 Expenditure to be appropriated by Parliament and receipts to be paid to Public Account
+#### 31 Expenditure to be appropriated by Parliament and receipts to be paid to Crown Bank Account
 
 (1) All money expended or advanced by the Minister under this Act shall be paid out of money appropriated by Parliament for the purpose.
 
-(2) All money received by the Minister under this Act shall be paid into the Crown Bank Account or such other account as may be approved by the Minister of Finance or the Secretary to the Treasury.
+(2) All money received by the Minister under this Act shall be paid into a Crown Bank Account or such other account as may be approved by the Minister of Finance or the Secretary to the Treasury.
 
 <details><summary>Amendment history</summary>
 
-- Section 31 was substituted by section 155(b) Public Finance Act 1977 (1977 No 65) and amended by section [16](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131640) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Section 31 was amended by section [83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 by substituting the expression “Crown Bank Account” for the words “Public Account” and “Consolidated Account”.
+- Section 31: replaced, on 1 April 1978, by section 155(b) of the Public Finance Act 1977 (1977 No 65)
+- Section 31 heading: amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 31(1): amended, on 1 April 1988, by [section 16](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131640) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 31(2): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 31(2): amended, on 1 April 1988, by [section 16](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131640) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -824,8 +710,7 @@ Provided that, in the case of Maori freehold land within the meaning of the Maor
 
 <details><summary>Amendment history</summary>
 
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 32 and 33 were repealed, as from 1 April 1988, by section [17](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131641) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 32: repealed, on 1 April 1988, by [section 17(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131641) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -837,10 +722,7 @@ Provided that, in the case of Maori freehold land within the meaning of the Maor
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 13 November 1970, by section 2(1) Soil Conservation and Rivers Control Amendment Act 1970, by substituting the words “National Water and … as to the \[Authority's\]” for the words “Minister a report as to its”.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (2) was repealed, as from 13 November 1970, by section 2(2) Soil Conservation and Rivers Control Amendment Act 1970.
-- Sections 32 and 33 were repealed, as from 1 April 1988, by section [17](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131641) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33: repealed, on 1 April 1988, by [section 17(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131641) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -852,19 +734,16 @@ Provided that, in the case of Maori freehold land within the meaning of the Maor
 
 (1) Where under this Act any matter is referred to the Minister for consideration, hearing, or decision, the Minister may consider or hear, and decide the matter according to such procedure as the Minister determines, or may appoint 1 or more persons to be a Tribunal to consider or hear and decide the matter. The decision of any such matter by a Tribunal so appointed shall have the same effect as a decision of the matter by the Minister.
 
-(2) For the purposes of inquiring into any matter, the Tribunal shall have the same powers as are conferred on Commissions of Inquiry by section [4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) and sections [4B to 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
+(2) For the purposes of inquiring into any matter, the Tribunal shall have the same powers as are conferred on Commissions of Inquiry by [section 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) and [sections 4B to 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) of the Commissions of Inquiry Act 1908.
 
-(3) Section [4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) and sections [4B to 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) shall apply to all persons involved in any capacity in any such inquiry as if it were an inquiry conducted by a Commission under that Act.
+(3) [Section 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) and [sections 4B to 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) of the Commissions of Inquiry Act 1908 shall apply to all persons involved in any capacity in any such inquiry as if it were an inquiry conducted by a Commission under that Act.
 
 (4) The Tribunal shall have, in relation to any such inquiry, and any decision on any such matter, the same immunities and privileges as are possessed by a District Court Judge in the exercise of that Judge's civil jurisdiction.
 
 <details><summary>Amendment history</summary>
 
-- Section 33A was inserted, as from 2 October 1958, by section 2 Soil Conservation and Rivers Control Amendment Act 1958 (1958 No 93).
-- Subsection (2) of the original section 33A was substituted, and subsections (3) and (4) were inserted, as from 16 December 1983, by section 12 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- The word “Authority” in the original section 33A was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 33A was substituted, as from 1 April 1988, by section [18](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131642) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (1) was amended by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69) by omitting the words “or the Water and Soil Conservation Act 1967”. *See* section [43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) and [(4)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) [Soil Conservation and Rivers Control Amendment Act 1988](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131619) (1988 No 48).
+- Section 33A: replaced, on 1 April 1988, by [section 18(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131642) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33A(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -874,20 +753,20 @@ Provided that, in the case of Maori freehold land within the meaning of the Maor
 
 (1) Where any party to any proceedings before—
 
-- (a) The Minister under this Act; or
-- (b) Any Tribunal under section [33A](#DLM231045) of this Act; or
-- (c) Any assessor under section [137](#DLM232450) of this Act or under section [11](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248887) of the [Soil Conservation and Rivers Control Amendment Act 1948](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248870)—
+- (a) the Minister under this Act; or
+- (b) any Tribunal under [section 33A](#DLM231045); or
+- (c) any assessor under [section 137](#DLM232450) of this Act or under [section 11](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248887) of the Soil Conservation and Rivers Control Amendment Act 1948—
 
 is dissatisfied with any decision of the Minister or Tribunal or assessor as being erroneous in point of law, that party may appeal to the High Court on that question of law.
 
-(2) Subject to sections [33C to 33I](#DLM231056) of this Act, every appeal under this section shall be dealt with in accordance with the rules of Court.
+(2) Subject to [sections 33C to 33I](#DLM231056), every appeal under this section shall be dealt with in accordance with the rules of court.
 
 <details><summary>Amendment history</summary>
 
-- Section 33B was inserted, as from 16 December 1983, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1) was substituted, as from 1 April 1988, by section [19](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131643) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (1)(a) and (c) were amended by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69) by omitting the words “or the Water and Soil Conservation Act 1967” and the words “or under section 34 or section 36 of the Soil Conservation and Rivers Control Amendment Act 1959”.
+- Section 33B: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33B(1): replaced, on 1 April 1988, by [section 19](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131643) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33B(1)(a): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 33B(1)(c): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -895,29 +774,30 @@ is dissatisfied with any decision of the Minister or Tribunal or assessor as bei
 
 #### 33C Notice of appeal
 
-(1) Every appeal under section [33B](#DLM231051) of this Act shall be instituted by the appellant lodging a notice of appeal within one month after the date of the decision with—
+(1) Every appeal under [section 33B](#DLM231051) shall be instituted by the appellant lodging a notice of appeal within 1 month after the date of the decision with—
 
-- (a) The Registrar of the High Court in Wellington; and
-- (b) The Minister, where the Minister or a Tribunal is the respondent; and
-- (c) The Secretary of the Board which appointed the assessor, where an assessor is the respondent.
+- (a) the Registrar of the High Court in Wellington; and
+- (b) the Minister, where the Minister or a Tribunal is the respondent; and
+- (c) the Secretary of the Board which appointed the assessor, where an assessor is the respondent.
 
 (2) Either before or immediately after the lodging of the notice of appeal, the appellant shall serve a copy of the notice of appeal, either personally or by post, on every other party to the inquiry held by the Minister, Tribunal, or assessor.
 
 (3) Every notice of appeal shall specify—
 
-- (a) The decision or the part of the decision appealed from;
-- (b) The error of law alleged by the appellant;
-- (c) The question of law to be resolved; and
-- (d) The grounds of the appeal, which grounds shall be specified with such reasonable particularity as to give full advice to both the Court and the other parties of the issues involved.
+- (a) the decision or the part of the decision appealed from;
+- (b) the error of law alleged by the appellant;
+- (c) the question of law to be resolved; and
+- (d) the grounds of the appeal, which grounds shall be specified with such reasonable particularity as to give full advice to both the court and the other parties of the issues involved.
 
 (4) The Minister or Secretary of the Board shall, as soon as is practicable after receiving a copy of the notice of appeal, send a copy of the whole of the decision appealed from to the Registrar of the High Court in Wellington.
 
 <details><summary>Amendment history</summary>
 
-- Section 33C was inserted, as from 16 December 1983, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1)(b) and (c) were substituted for the repealed subsection (1)(b), as from 1 April 1988, by section [20(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131644) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsections (2) and (4) were amended, as from 1 April 1988, by section [20(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131644), [(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131644) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33C: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33C(1)(b): replaced, on 1 April 1988, by [section 20(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131644) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33C(1)(c): inserted, on 1 April 1988, by [section 20(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131644) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33C(2): amended, on 1 April 1988, by [section 20(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131644) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33C(4): amended, on 1 April 1988, by [section 20(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131644) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -929,13 +809,13 @@ is dissatisfied with any decision of the Minister or Tribunal or assessor as bei
 
 (2) Any party who gives notice of intention to appear and be heard, and the appellant, shall be parties to the appeal and shall be entitled—
 
-- (a) To be served with every document which is thereafter filed or lodged with the Registrar of the High Court in Wellington and which relates to the appeal; and
-- (b) To receive a notice of the date set down for the hearing of the appeal.
+- (a) to be served with every document which is thereafter filed or lodged with the Registrar of the High Court in Wellington and which relates to the appeal; and
+- (b) to receive a notice of the date set down for the hearing of the appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 33D was inserted, as from 1 April 1984, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1) was amended, as from 1 April 1988, by section [21](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131645) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33D: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33D(1): amended, on 1 April 1988, by [section 21](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131645) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -943,23 +823,25 @@ is dissatisfied with any decision of the Minister or Tribunal or assessor as bei
 
 #### 33E Orders relating to determination of appeals
 
-(1) Subject to subsections [(2)](#DLM231064) and [(3)](#DLM231064) of this section, the High Court may, of its own motion or on the application of any party to the appeal, make all or any of the following orders:
+(1) Subject to subsections (2) and (3), the High Court may, of its own motion or on the application of any party to the appeal, make all or any of the following orders:
 
-- (a) An order directing the Minister, Tribunal, or assessor to lodge with the Registrar of the High Court in Wellington any document or other written material or any exhibit in the possession or custody of the Minister, Tribunal, or assessor:
-- (b) An order directing the Minister, Tribunal, or assessor to lodge with the Registrar a report recording, in respect of any matter or issue which the Court may specify, any of the findings of fact of the Minister, Tribunal, or assessor which are not set out or fully set out in its decision:
-- (c) An order directing the Minister, Tribunal, or assessor to lodge with the Registrar a report setting out, in respect of any matter or issue which the Court may specify, any reasons or consideration of the Minister, Tribunal, or assessor to which the Minister, Tribunal, or assessor had regard but which are not set out in its decision.
+- (a) an order directing the Minister, Tribunal, or assessor to lodge with the Registrar of the High Court in Wellington any document or other written material or any exhibit in the possession or custody of the Minister, Tribunal, or assessor:
+- (b) an order directing the Minister, Tribunal, or assessor to lodge with the Registrar a report recording, in respect of any matter or issue which the court may specify, any of the findings of fact of the Minister, Tribunal, or assessor which are not set out or fully set out in its decision:
+- (c) an order directing the Minister, Tribunal, or assessor to lodge with the Registrar a report setting out, in respect of any matter or issue which the court may specify, any reasons or consideration of the Minister, Tribunal, or assessor to which the Minister, Tribunal, or assessor had regard but which are not set out in its decision.
 
-(2) An application under subsection [(1)](#DLM231064) of this section shall be made—
+(2) An application under subsection (1) shall be made—
 
-- (a) In the case of the appellant, within one month after the date of the lodging of the notice of appeal; or
-- (b) In the case of any other party to the appeal, within one month after the date of the service on him of a copy of the notice of appeal.
+- (a) in the case of the appellant, within 1 month after the date of the lodging of the notice of appeal; or
+- (b) in the case of any other party to the appeal, within 1 month after the date of the service on him of a copy of the notice of appeal.
 
-(3) The High Court may make an order under subsection [(1)](#DLM231064) of this section only if it is satisfied that a proper determination of the point of law in issue so requires; and the order may be made subject to such conditions as the High Court thinks fit.
+(3) The High Court may make an order under subsection (1) only if it is satisfied that a proper determination of the point of law in issue so requires; and the order may be made subject to such conditions as the High Court thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 33E was inserted, as from 1 April 1984, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsections (1)(a), (b) and (c) were amended, as from 1 April 1988, by section [22](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131646) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by substituting the words “Minister, Tribunal, or assessor” for the words “Authority or Tribunal”.
+- Section 33E: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33E(1)(a): amended, on 1 April 1988, by [section 22](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131646) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33E(1)(b): amended, on 1 April 1988, by [section 22](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131646) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33E(1)(c): amended, on 1 April 1988, by [section 22](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131646) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -967,14 +849,14 @@ is dissatisfied with any decision of the Minister or Tribunal or assessor as bei
 
 #### 33F Dismissal of appeal
 
-The High Court may dismiss any appeal under section [33B](#DLM231051) of this Act—
+The High Court may dismiss any appeal under [section 33B](#DLM231051)—
 
-- (a) If the appellant does not appear at the time appointed for the hearing of the appeal; or
-- (b) If the appellant does not prosecute his appeal with all due diligence and any party applies to the Court for the dismissal of the appeal.
+- (a) if the appellant does not appear at the time appointed for the hearing of the appeal; or
+- (b) if the appellant does not prosecute his appeal with all due diligence and any party applies to the court for the dismissal of the appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 33F was inserted, as from 1 April 1984, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33F: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -982,11 +864,11 @@ The High Court may dismiss any appeal under section [33B](#DLM231051) of this Ac
 
 #### 33G Appeal in respect of additional point of law
 
-Where any party to an appeal under section [33B](#DLM231051) of this Act, other than the appellant, wishes to contend at the hearing of the appeal that the decision appealed from is erroneous on a point of law other than those set out in the notice of appeal he shall, within one month after the date of the service on him of a copy of the notice of appeal, lodge a notice to that effect with the Registrar of the High Court in Wellington. The provisions of sections [33B](#DLM231051) and [33C(2)](#DLM231056) and [(3)](#DLM231056), [33E](#DLM231064), [33F](#DLM231067), [33H](#DLM231071), and [33I](#DLM231073) of this Act shall, as far as they are applicable and with the necessary modifications, apply to any notice lodged under this section as if it were a notice of appeal.
+Where any party to an appeal under section 33B, other than the appellant, wishes to contend at the hearing of the appeal that the decision appealed from is erroneous on a point of law other than those set out in the notice of appeal he shall, within 1 month after the date of the service on him of a copy of the notice of appeal, lodge a notice to that effect with the Registrar of the High Court in Wellington. The provisions of [sections 33B](#DLM231051) and [33C(2)](#DLM231056) and (3), [33E](#DLM231064), [33F](#DLM231067), [33H](#DLM231071), and [33I](#DLM231073) shall, as far as they are applicable and with the necessary modifications, apply to any notice lodged under this section as if it were a notice of appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 33G was inserted, as from 1 April 1984, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33G: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -994,11 +876,11 @@ Where any party to an appeal under section [33B](#DLM231051) of this Act, other 
 
 #### 33H Extension of time
 
-The High Court or a Judge thereof may, in its or his discretion, on the application of the appellant or intending appellant or any other party, extend any time prescribed or allowed under any of the provisions of sections [33C to 33G](#DLM231056) of this Act for the lodging of any notice, application, or other document.
+The High Court or a Judge thereof may, in its or his discretion, on the application of the appellant or intending appellant or any other party, extend any time prescribed or allowed under any of the provisions of [sections 33C to 33G](#DLM231056) for the lodging of any notice, application, or other document.
 
 <details><summary>Amendment history</summary>
 
-- Section 33H was inserted, as from 1 April 1984, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33H: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -1008,16 +890,16 @@ The High Court or a Judge thereof may, in its or his discretion, on the applicat
 
 When any party to the appeal notifies the Registrar of the High Court in Wellington—
 
-- (a) That the notice of appeal has been served on all parties to the proceedings; and
-- (b) Either—
-  - (i) That no application has been lodged under section [33E](#DLM231064) of this Act and that no order has been made under that section; or
-  - (ii) That any application lodged under section [33E](#DLM231064) of this Act has been heard and that any order under that section has been complied with,—
+- (a) that the notice of appeal has been served on all parties to the proceedings; and
+- (b) either—
+  - (i) that no application has been lodged under [section 33E](#DLM231064)  and that no order has been made under that section; or
+  - (ii) that any application lodged under [section 33E](#DLM231064) has been heard and that any order under that section has been complied with,—
 
 the appeal shall be, in all respects, ready for hearing and the Registrar shall arrange a date for the hearing as soon as is practicable.
 
 <details><summary>Amendment history</summary>
 
-- Section 33I was inserted, as from 1 April 1984, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33I: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -1025,11 +907,11 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 
 #### 33J Appeals to Court of Appeal
 
-The provisions of section [144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply in respect of any determination of the High Court under section [33B](#DLM231051) of this Act as if the determination were made under section [107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 shall apply in respect of any determination of the High Court under [section 33B](#DLM231051) as if the determination were made under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- Section 33J was inserted, as from 1 April 1984, by section 13 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 33J: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -1045,7 +927,7 @@ The Governor-General may, if on the recommendation of the Minister he thinks fit
 
 <details><summary>Amendment history</summary>
 
-- Section 34 was amended, as from 1 April 1988, by section [23](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131647) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 34: amended, on 1 April 1988, by [section 23](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131647) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -1055,14 +937,14 @@ The Governor-General may, if on the recommendation of the Minister he thinks fit
 
 Notwithstanding anything to the contrary in—
 
-- (a) Any Order in Council constituting any catchment district under section [34](#DLM231078) of this Act (as amended pursuant to or to give effect to section 19 of the Water and Soil Conservation Act 1967); or
-- (b) Any notice defining any catchment area under section [13](#DLM230687) of this Act (as amended pursuant to or to give effect to section 19 of the Water and Soil Conservation Act 1967)—
+- (a) any Order in Council constituting any catchment district under [section 34](#DLM231078) (as amended pursuant to or to give effect to section 19 of the Water and Soil Conservation Act 1967); or
+- (b) any notice defining any catchment area under [section 13](#DLM230687) (as amended pursuant to or to give effect to section 19 of the Water and Soil Conservation Act 1967)—
 
 any restrictions on the application of the provisions of this Act contained in any such Order in Council or notice shall cease to have any force or effect on and after the commencement of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 34A was inserted by section 2 Soil Conservation and Rivers Control Amendment Act 1987 (1987 No 202).
+- Section 34A: inserted, on 1 April 1988, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1987 (1987 No 202).
 
 </details>
 
@@ -1070,7 +952,7 @@ any restrictions on the application of the provisions of this Act contained in a
 
 #### 35 Union of districts
 
-(1) The Governor-General may, if on the recommendation of the Minister he thinks fit so to do, by Order in Council declare any 2 or more districts to be united, and to form one district, with such name as he thinks fit.
+(1) The Governor-General may, if on the recommendation of the Minister he thinks fit so to do, by Order in Council declare any 2 or more districts to be united, and to form 1 district, with such name as he thinks fit.
 
 (2) Every such united district shall be deemed to be a district constituted under this Act, and the provisions of this Act shall apply thereto accordingly.
 
@@ -1080,7 +962,7 @@ any restrictions on the application of the provisions of this Act contained in a
 
 <details><summary>Amendment history</summary>
 
-- Section 35 was amended, as from 1 April 1988, by section [23](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131647) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 35(1): amended, on 1 April 1988, by [section 23](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131647) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -1090,19 +972,18 @@ any restrictions on the application of the provisions of this Act contained in a
 
 On the union of 2 or more districts as provided in the last preceding section, the following provisions shall have effect:
 
-- (a) All property, real or personal, belonging to the Board of any of the original districts shall become vested in the Board of the united district:
-- (b) All rates and other money payable to the Board of any of the original districts shall become payable to the Board of the united district:
-- (c) All liabilities and engagements of the Board of any of the original districts shall become liabilities and engagements of the Board of the united district:
-- (d) All proceedings pending by or against the Board of any of the original districts may be carried on or prosecuted by or against the Board of the united district.
+- (a) all property, real or personal, belonging to the Board of any of the original districts shall become vested in the Board of the united district:
+- (b) all rates and other moneys payable to the Board of any of the original districts shall become payable to the Board of the united district:
+- (c) all liabilities and engagements of the Board of any of the original districts shall become liabilities and engagements of the Board of the united district:
+- (d) all proceedings pending by or against the Board of any of the original districts may be carried on or prosecuted by or against the Board of the united district.
 
 <a id="DLM231085"></a>
 
-#### 37 Alteration or abolition of Districts
+#### 37 Alteration or abolition of districts
 
 <details><summary>Amendment history</summary>
 
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 37 was repealed, as from 1 April 1988, by section [24](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131648) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 37: repealed, on 1 April 1988, by [section 24](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131648) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -1116,7 +997,7 @@ In the constitution, alteration, or abolition of a catchment district, proper re
 
 <details><summary>Amendment history</summary>
 
-- Section 37A inserted, as from 14 December 1962, by section 4 Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
+- Section 37A: inserted, on 14 December 1962, by section 4 of the Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
 
 </details>
 
@@ -1124,22 +1005,25 @@ In the constitution, alteration, or abolition of a catchment district, proper re
 
 #### 38 Financial arrangements on alteration or abolition of districts
 
-(1) Where the boundaries of any district are altered, whether by the inclusion of any area therein or the exclusion of any area therefrom, the Audit Office, or such other person as the Governor-General may appoint for the purpose, shall hold an inquiry and make an award for the adjustment of property, debts, liabilities, and engagements between the district and any boroughs, counties, road districts, town districts, river districts, drainage districts, or other catchment districts affected, as the case may require.
+(1) Where the boundaries of any district are altered, whether by the inclusion of any area therein or the exclusion of any area therefrom, the Auditor-General, or such other person as the Governor-General may appoint for the purpose, shall hold an inquiry and make an award for the adjustment of property, debts, liabilities, and engagements between the district and any boroughs, counties, road districts, town districts, river districts, drainage districts, or other catchment districts affected, as the case may require.
 
-(2) Where a catchment district is abolished, the Audit Office, or such other person as the Governor-General may appoint for the purpose, shall hold an inquiry and make an award apportioning the property of the Board, and the debts, liabilities, and engagements thereof, amongst the boroughs, counties, road districts, town districts, river districts, and drainage districts situated within, or partly within and partly outside, the catchment district so abolished.
+(2) Where a catchment district is abolished, the Auditor-General, or such other person as the Governor-General may appoint for the purpose, shall hold an inquiry and make an award apportioning the property of the Board, and the debts, liabilities, and engagements thereof, amongst the boroughs, counties, road districts, town districts, river districts, and drainage districts situated within, or partly within and partly outside, the catchment district so abolished.
 
-(3) Any such award may provide for all or any of the matters included in the subject for inquiry, and may declare in whom any property shall be vested and by whom any money shall be paid or other acts and things done, including the payment by any party of the whole or any part of the expenses of the inquiry; and the person making the award may make and give such directions generally as may be necessary for giving full effect to the objects of the inquiry.
+(3) Any such award may provide for all or any of the matters included in the subject for inquiry, and may declare in whom any property shall be vested and by whom any moneys shall be paid or other acts and things done, including the payment by any party of the whole or any part of the expenses of the inquiry; and the person making the award may make and give such directions generally as may be necessary for giving full effect to the objects of the inquiry.
 
 (4) Every such award shall be final, and shall from the date thereof have the operation of and be enforceable as and be held to be a judgment of the High Court.
 
 (5) Where, pursuant to any award under this section, any sum is payable by any Catchment Board, River Board, or Drainage Board, or by any local authority, the Board or local authority, as the case may be, may raise that sum or any part of that sum by way of loan, and may secure the repayment of the loan by a rate over the area included in or excluded from the catchment district, or formerly within the catchment district abolished, as the case may be.
 
-(6) Neither the Audit Office nor any other person appointed under the foregoing provisions of this section to hold an inquiry and make an award shall be deemed to be an arbitrator within the meaning of the Arbitration Act 1908, and nothing in that Act shall apply to any such inquiry or award.
+(6) Neither the Auditor-General nor any other person appointed under the foregoing provisions of this section to hold an inquiry and make an award shall be deemed to be an arbitrator within the meaning of the Arbitration Act 1908, and nothing in that Act shall apply to any such inquiry or award.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (5) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 38(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 38(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 38(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 38(5): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 38(6): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -1151,15 +1035,15 @@ No action taken under the last preceding section shall in any way affect the rig
 
 <a id="DLM231094"></a>
 
-## Part 3 Catchment boards
+## Part 3 Catchment Boards
 
 <a id="DLM231095"></a>
 
 #### 40 Catchment Boards
 
-(1) In every catchment district there shall be a Board, which shall be a body corporate, having perpetual succession and a common seal, with power to make, alter, and renew the same, to purchase, take, hold, and transfer property, real and personal, to sue and be sued in any Court, and to do and suffer all other acts and things which a body corporate may lawfully do and suffer.
+(1) In every catchment district there shall be a Board, which shall be a body corporate, having perpetual succession and a common seal, with power to make, alter, and renew the same, to purchase, take, hold, and transfer property, real and personal, to sue and be sued in any court, and to do and suffer all other acts and things which a body corporate may lawfully do and suffer.
 
-(2) Every such Board shall be known as “The \[*Stating the name*\] Catchment Board”.
+(2) Every such Board shall be known as The \[*name*\] Catchment Board.
 
 <a id="DLM231096"></a>
 
@@ -1167,17 +1051,17 @@ No action taken under the last preceding section shall in any way affect the rig
 
 (1) Every Board shall consist of elective members or of both elective and non-elective members, as may be prescribed by the Governor-General by Order in Council:
 
-Provided that the number of elective members shall exceed the number of non-elective members.
+provided that the number of elective members shall exceed the number of non-elective members.
 
-(2) The elective members shall consist of one or more representatives of each of the constituent districts within the catchment district.
+(2) The elective members shall consist of 1 or more representatives of each of the constituent districts within the catchment district.
 
 (3) The number of representatives of each constituent district shall be such as is determined from time to time in each case by the Governor-General by Order in Council on the recommendation of the Minister, having regard, in such manner as he thinks fit, to the relative populations of those districts, to the relative values of the rateable property therein, to the amount of rates levied or proposed or likely to be levied therein, and to all other relevant considerations.
 
-(3A) The local authority of any constituent district may at any time, by written notice, require the Board to investigate whether, having regard to the matters set out in subsection [(3)](#DLM231096) of this section, the number of representatives of any constituent district should be changed.
+(3A) The local authority of any constituent district may at any time, by written notice, require the Board to investigate whether, having regard to the matters set out in subsection (3), the number of representatives of any constituent district should be changed.
 
-(3B) On receiving a notice under subsection [(3A)](#DLM231096) of this section the Board shall conduct the required investigation and forward a report of its findings and its recommendation to the Minister within 6 months after the date of receipt of the notice or within such longer period as the Minister may allow. A copy of the report and recommendation shall be forwarded to the local authority of every constituent district at the same time as they are forwarded to the Minister.
+(3B) On receiving a notice under subsection (3A) the Board shall conduct the required investigation and forward a report of its findings and its recommendation to the Minister within 6 months after the date of receipt of the notice or within such longer period as the Minister may allow. A copy of the report and recommendation shall be forwarded to the local authority of every constituent district at the same time as they are forwarded to the Minister.
 
-(3C) After considering the report and recommendation, and after giving the local authority of every constituent district an opportunity to comment on them, and after having regard to the matters set out in subsection [(3)](#DLM231096) of this section, the Minister may in the Minister's discretion decide whether or not to accept the Board's recommendation with or without modification. If the Minister considers that a change in the number of representatives of any constituent district is appropriate, the Minister may recommend to the Governor-General that an Order in Council be issued under subsection [(3)](#DLM231096) of this section to give effect to the change.
+(3C) After considering the report and recommendation, and after giving the local authority of every constituent district an opportunity to comment on them, and after having regard to the matters set out in subsection (3), the Minister may in the Minister's discretion decide whether or not to accept the Board's recommendation with or without modification. If the Minister considers that a change in the number of representatives of any constituent district is appropriate, the Minister may recommend to the Governor-General that an Order in Council be issued under subsection (3) to give effect to the change.
 
 (3D) *\[Repealed\]*
 
@@ -1185,12 +1069,13 @@ Provided that the number of elective members shall exceed the number of non-elec
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended by section 2(1) Soil Conservation and Rivers Control Amendment Act 1971 by inserting the words “on the recommendation of the Minister”.
-- Subsections (3A) to (3D) were inserted, as from 8 December 1971, by section 3 Soil Conservation and Rivers Control Amendment Act 1971 (1971 No 129).
-- The word “Authority”, in subsections (3A) to (3D), was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (3B) was amended, as from 16 December 1983, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), and further amended, as from 1 April 1988, by section [25(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131649) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (3C) was substituted, and subsection (3D) was repealed, as from 1 April 1988, by section [25(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131649) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (4) was amended, as from 26 October 1967, by section 2 Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
+- Section 41(3): amended, on 8 December 1971, by section 2(1) of the Soil Conservation and Rivers Control Amendment Act 1971 (1971 No 129).
+- Section 41(3A): inserted, on 8 December 1971, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1971 (1971 No 129).
+- Section 41(3B): inserted, on 8 December 1971, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1971 (1971 No 129).
+- Section 41(3B): amended, on 1 April 1988, by [section 25(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131649) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 41(3C): replaced, on 1 April 1988, by [section 25(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131649) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 41(3D): repealed, on 1 April 1988, by [section 25(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131649) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 41(4): amended, on 26 October 1967, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
 
 </details>
 
@@ -1198,9 +1083,9 @@ Provided that the number of elective members shall exceed the number of non-elec
 
 #### 42 Combined districts
 
-(1) In any case in which by reason of the number of constituent districts in any catchment district, or by reason of the smallness of the population of any such constituent district, or of the value of the rateable property in that district, it is, in the opinion of the Governor-General in Council, impracticable or inexpedient to give full effect to the intent of the last preceding section, the Governor-General may by Order in Council combine into one or more combined districts any number of the constituent districts (whether of the same or of different kinds) in the catchment district for the purpose of the election of representatives on the Board of the catchment district:
+(1) In any case in which by reason of the number of constituent districts in any catchment district, or by reason of the smallness of the population of any such constituent district, or of the value of the rateable property in that district, it is, in the opinion of the Governor-General in Council, impracticable or inexpedient to give full effect to the intent of the last preceding section, the Governor-General may by Order in Council combine into 1 or more combined districts any number of the constituent districts (whether of the same or of different kinds) in the catchment district for the purpose of the election of representatives on the Board of the catchment district:
 
-Provided that no borough or town district shall be combined with a county or road district unless the Council of each of them, by resolution, consents to the proposed combination and agrees with the others of them upon a formula which has regard to the matters prescribed in subsection [(2)](#DLM231603) of this section, and provides an equitable basis for the election of the representative or representatives of the combined district. Every such agreement shall have effect according to the tenor thereof, except that no change in the formula shall become effective between the closing of nominations in respect of any election and the closing of the polling booths for that election.
+provided that no borough or town district shall be combined with a county or road district unless the Council of each of them, by resolution, consents to the proposed combination and agrees with the others of them upon a formula which has regard to the matters prescribed in subsection (2), and provides an equitable basis for the election of the representative or representatives of the combined district. Every such agreement shall have effect according to the tenor thereof, except that no change in the formula shall become effective between the closing of nominations in respect of any election and the closing of the polling booths for that election.
 
 (2) In any such case the Governor-General shall, by the same or by any other Order in Council, from time to time prescribe the number of members to be elected in common as the representative or representatives of any such combined district, having regard, in such manner as he thinks fit, to the relative populations, to the relative values of the rateable property, and to the amount of rates levied or proposed or likely to be levied in the combined district and in every other combined district or separate constituent district within the catchment district, and to all other relevant considerations.
 
@@ -1210,7 +1095,7 @@ Provided that no borough or town district shall be combined with a county or roa
 
 <details><summary>Amendment history</summary>
 
-- The proviso to subsection (1) was substituted, as from 21 October 1959, by section [11](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 42(1) proviso: replaced, on 21 October 1959, by [section 11](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
@@ -1222,14 +1107,15 @@ Provided that no borough or town district shall be combined with a county or roa
 
 (2) Where part only of a ward is situated within a particular catchment district, the provisions of this section shall apply to that part in all respects as if that part were a complete ward.
 
-(3) For the purposes of this section, ward means a ward within the meaning of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
+(3) For the purposes of this section, **ward** means a ward within the meaning of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
 
 <details><summary>Amendment history</summary>
 
-- Section 42A was inserted, as from 26 October 1967, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
-- Subsections (1) and (2) were amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (3) was inserted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (3) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 42A: inserted, on 26 October 1967, by section 3(1) of the Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
+- Section 42A heading: amended, on 1 April 1980, pursuant to [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 42A(1): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 42A(2): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 42A(3): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -1247,7 +1133,7 @@ Provided that no borough or town district shall be combined with a county or roa
 
 (5) If by any Order in Council under this section a reduction is made in the number of representatives to which any constituent district or combined district is entitled, a sufficient number of those representatives shall retire from office on the day appointed in that behalf by the Order in Council so that the representation of that district may conform to the Order in Council. The representatives so to retire from office shall, in default of agreement among all the representatives of the constituent district or combined district, be determined by lot in manner determined by the Board.
 
-### Appointments and elections of members of boards
+### Appointments and elections of members of Boards
 
 <a id="DLM231612"></a>
 
@@ -1263,7 +1149,7 @@ Provided that no borough or town district shall be combined with a county or roa
 
 (1) The representatives on a Catchment Board of any constituent district shall be elected by the electors of that district.
 
-(2) Every such election shall be held in the same manner, with all necessary modifications, as the elections of members of the local authority of the constituent district; and all the provisions of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), and of all other Acts affecting the mode of election of members of that local authority (including the penal provisions thereof and the provisions relating to disputed elections), shall, so far as applicable and so far as consistent with this Act, apply accordingly.
+(2) Every such election shall be held in the same manner, with all necessary modifications, as the elections of members of the local authority of the constituent district; and all the provisions of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) and of all other Acts affecting the mode of election of members of that local authority (including the penal provisions thereof and the provisions relating to disputed elections), shall, so far as applicable and so far as consistent with this Act, apply accordingly.
 
 (3) *\[Repealed\]*
 
@@ -1273,10 +1159,10 @@ Provided that no borough or town district shall be combined with a county or roa
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed by section 103(1) Local Elections and Polls Act 1953 (1953 No 16).
-- Subsection (2) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “the Local Electoral Act 2001” for the words “the Local Elections and Polls Act 1925”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (4) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “the Local Electoral Act 2001” for the words “the Local Elections and Polls Act 1925”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (5) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 45(2): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 45(3): repealed, on 27 August 1953, by section 103(1) of the Local Elections and Polls Act 1953 (1953 No 16).
+- Section 45(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 45(5): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -1286,7 +1172,7 @@ Provided that no borough or town district shall be combined with a county or roa
 
 (1) The representatives on a Catchment Board of a combined district shall be elected by the electors of each of the constituent districts included in the combined district.
 
-(2) Every elector in a combined district shall have one vote only, notwithstanding that he may be an elector of more than one of the constituent districts included in the combined district.
+(2) Every elector in a combined district shall have 1 vote only, notwithstanding that he may be an elector of more than 1 of the constituent districts included in the combined district.
 
 (3) *\[Repealed\]*
 
@@ -1298,20 +1184,20 @@ Provided that no borough or town district shall be combined with a county or roa
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8).
-- Subsection (3) was repealed, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8).
-- Subsection (3A) was inserted by section 5(2) 1962 No 125 and repealed as from 1 April 1974 by section 9(2) Counties Amendment Act (1974 No 8).
-- Subsection (5) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “the Local Electoral Act 2001” for the words “the Local Elections and Polls Act 1925”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 46(2): replaced, on 1 April 1974, by section 9(2) of the Counties Amendment Act 1974 (1974 No 8).
+- Section 46(3): repealed, on 1 April 1974, by section 9(2) of the Counties Amendment Act 1974 (1974 No 8).
+- Section 46(3A): repealed, on 1 April 1974, by section 9(2) of the Counties Amendment Act 1974 (1974 No 8).
+- Section 46(5): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
 <a id="DLM231623"></a>
 
-#### 47
+#### 47 Expenses of elections
 
 <details><summary>Amendment history</summary>
 
-- Section 47 was repealed by section 124(1) Local Elections and Polls Act 1976 (1976 No 144).
+- Section 47: repealed, on 1 April 1977, by section 124(1) of the Local Elections and Polls Act 1976 (1976 No 144).
 
 </details>
 
@@ -1319,11 +1205,11 @@ Provided that no borough or town district shall be combined with a county or roa
 
 <a id="DLM231625"></a>
 
-#### 48
+#### 48 Deposits by candidates
 
 <details><summary>Amendment history</summary>
 
-- Section 48 was repealed by section 103(1), Local Elections and Polls Act 1953 (1953 No 16).
+- Section 48: repealed, on 27 August 1953, by section 103(1) of the Local Elections and Polls Act 1953 (1953 No 16).
 
 </details>
 
@@ -1337,11 +1223,11 @@ The first election of the representatives of any constituent district or combine
 
 <a id="DLM231628"></a>
 
-#### 50
+#### 50 Dates of general elections of Boards
 
 <details><summary>Amendment history</summary>
 
-- Section 50 was repealed by section 103(1), Local Elections and Polls Act 1953 (1953 No 16).
+- Section 50: repealed, on 27 August 1953, by section 103(1) of the Local Elections and Polls Act 1953 (1953 No 16).
 
 </details>
 
@@ -1355,11 +1241,11 @@ If any constituent district or combined district fails, at the first or any subs
 
 <a id="DLM231631"></a>
 
-#### 52
+#### 52 Members to come into office on date of election or appointment
 
 <details><summary>Amendment history</summary>
 
-- Section 52 was repealed by section 103(1) Local Elections and Polls Act 1953 (1953 No 16).
+- Section 52: repealed, on 27 August 1953, by section 103(1) of the Local Elections and Polls Act 1953 (1953 No 16).
 
 </details>
 
@@ -1369,16 +1255,14 @@ If any constituent district or combined district fails, at the first or any subs
 
 #### 53 Qualification of members
 
-Subject to section [57A](../2001/35-local-electoral-act-2001.md#DLM94338) of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) and section [54](#DLM231637) of this Act, every person who is a parliamentary elector shall be capable of being elected or appointed as a member of any Board.
+Subject to [section 57A](../2001/35-local-electoral-act-2001.md#DLM94338) of the Local Electoral Act 2001 and [section 54](#DLM231637) of this Act, every person who is a parliamentary elector shall be capable of being elected or appointed as a member of any Board.
 
 <details><summary>Amendment history</summary>
 
-- Sections 53 to 55 were substituted, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
-- Section 53 was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “section 57A of the Local Electoral Act 2001” for the words “section 12(3) of the Local Elections and Polls Act 1976”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 53: replaced, on 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 53: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
-
-### Disqualification and vacancies
 
 <a id="DLM231637"></a>
 
@@ -1386,18 +1270,15 @@ Subject to section [57A](../2001/35-local-electoral-act-2001.md#DLM94338) of the
 
 The following persons shall not be capable of being elected or appointed as a member of any Catchment Board:
 
-- (a) any person who is not qualified under section [25](../2001/35-local-electoral-act-2001.md#DLM93965) of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) to be a candidate:
-- (b) Any person who is convicted of any offence punishable by death or imprisonment for a term of 2 years or more, unless (in the case of a person seeking election or appointment) the person has obtained a pardon, or has served the sentence or otherwise suffered the penalty imposed:
-- (c) Any person who is detained in a hospital under the Mental Health Act 1969.
+- (a) any person who is not qualified under [section 25](../2001/35-local-electoral-act-2001.md#DLM93965) of the Local Electoral Act 2001 to be a candidate:
+- (b) any person who is convicted of any offence punishable by death or imprisonment for a term of 2 years or more, unless (in the case of a person seeking election or appointment) the person has obtained a pardon, or has served the sentence or otherwise suffered the penalty imposed:
+- (c) any person who is subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was substituted, by section 2(1) Local Elections and Polls Amendment Act 1974. That Act was repealed, by section 124(1) Local Elections and Polls Act 1976, this amendment being saved by section 124(2)(b) of that Act.
-- Subsection (1)(b) was repealed and substituted, as from 21 October 1982, by section 33 Local Elections and Polls Amendment Act 1982.
-- Subsection (1)(f) was repealed by section 103(1) Local Elections and Polls Act 1953.
-- Subsection (2) was repealed, by section 7(1) Local Authorities (Members' Contracts) Act 1954.
-- Sections 53 to 55 were substituted, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
-- Paragraph (a) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 54: replaced, on 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 54(a): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 54(c): replaced, on 10 September 2008, by [section 19(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404064) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -1407,29 +1288,29 @@ The following persons shall not be capable of being elected or appointed as a me
 
 (1) The office of a member shall become vacant, and the vacancy shall be an extraordinary vacancy, if the member—
 
-- (a) Dies; or
-- (b) Resigns the office by writing under the member's hand delivered to the Secretary or Chairman of the Board, or is ousted from office; or
-- (c) Is detained in a hospital under the Mental Health Act 1969; or
-- (d) Is convicted of any offence punishable by death or imprisonment for a term of 2 years or more; or
-- (e) Is absent without leave from 4 consecutive meetings of the Board.
+- (a) dies; or
+- (b) resigns the office by writing under the member's hand delivered to the Secretary or Chairman of the Board, or is ousted from office; or
+- (c) is or becomes, due to disability, unable to carry out his or her duties as a member; or
+- (d) is convicted of any offence punishable by death or imprisonment for a term of 2 years or more; or
+- (e) is absent without leave from 4 consecutive meetings of the Board.
 
-(2) In any case to which subsection [(1)(d)](#DLM231644) of this section applies—
+(2) In any case to which subsection (1)(d) applies—
 
-- (a) The disqualification shall not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
-- (b) The member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
+- (a) the disqualification shall not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
+- (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
-(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection [(1)(c)](#DLM231644) of this section) or while on leave of absence under subsection [(2)](#DLM231644) of this section, the person commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the person commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+
+(4) For the purposes of subsection (1)—
+
+- (a) **disability** has the meaning given by [section 21(1)(h)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993; and
+- (b) a person who becomes subject to a property order made under [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988 is to be treated as falling within subsection (1)(c) (whether or not the person has a disability).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948, by substituting the reference to the Secretary for a reference to the Clerk.
-- Subsection (1)(c) was amended, as from 10 July 1967, by section 14(1) Decimal Currency Amendment Act 1965, by substituting the expression “100c in the $1” for the words “twenty shillings in the pound”.
-- Subsections (1)(e) and (1)(ee) were substituted by section 54(4) Criminal Justice Act 1954 (as amended by section 23 of the Criminal Justice Amendment Act 1975). The Criminal Justice Act 1954 was repealed and replaced by the Criminal Justice Act 1985.
-- Subsection (1)(g) was repealed by section 103(1) Local Elections and Polls Act 1953.
-- Subsection (1)(h) was repealed by section 2(3) Local Authorities (Member's Contracts) Amendment Act 1957.
-- Subsections (1A) and (1B) were inserted by section 54(4) Criminal Justice Act 1954 (as amended by section 23 of the Criminal Justice Amendment Act 1975). The Criminal Justice Act 1954 was repealed and replaced by the Criminal Justice Act 1985.
-- Subsection (2) was amended by section 54(4) Criminal Justice Act 1954 (as amended by section 23 Criminal Justice Amendment Act 1975), by inserting the words “or while on leave …. of this section”. The Criminal Justice Act 1954 was repealed and replaced by the Criminal Justice Act 1985.
-- Sections 53 to 55 were substituted, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
+- Section 55: replaced, on 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 55(1)(c): replaced, on 10 September 2008, by [section 19(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404064) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 55(4): inserted, on 10 September 2008, by [section 19(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404064) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -1445,16 +1326,16 @@ The following persons shall not be capable of being elected or appointed as a me
 
 (4) Any member appointed under this section shall hold office only for the unexpired portion of the term of office of his predecessor.
 
-(5) Notwithstanding anything in subsections [(1) to (4)](#DLM231653) of this section, if any such extraordinary vacancy occurs within 6 months before the date fixed for the next triennial election of members of Catchment Boards, the Board, with the written consent of—
+(5) Notwithstanding anything in subsections (1) to (4), if any such extraordinary vacancy occurs within 6 months before the date fixed for the next triennial election of members of Catchment Boards, the Board, with the written consent of—
 
-- (a) The local authority of the constituent district whose representative has vacated office; or
-- (b) The local authorities of the constituent districts included in the combined district whose representative has vacated office—
+- (a) the local authority of the constituent district whose representative has vacated office; or
+- (b) the local authorities of the constituent districts included in the combined district whose representative has vacated office—
 
 as the case may require, may by resolution determine that the vacancy shall not be filled; and in any such case, the provisions of the said subsections shall not apply in respect of the vacancy.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was inserted, as from 13 November 1970, by section 3 Soil Conservation and Rivers Control Amendment Act 1970 (1970 No 43).
+- Section 56(5): inserted, on 13 November 1970, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1970 (1970 No 43).
 
 </details>
 
@@ -1464,20 +1345,23 @@ as the case may require, may by resolution determine that the vacancy shall not 
 
 #### 57 Ouster of office
 
-(1) Upon proof in the first instance by affidavit or otherwise that any member of the Board is or has become incapable under this Act or any other Act of holding his office, any District Court in the district, or, if there is no such Court, then the District Court nearest to the public office of the Board, may grant a summons calling upon the person holding such office to show cause why he should not be adjudged to be ousted of the same.
+(1) Upon proof in the first instance by affidavit or otherwise that any member of the Board is or has become incapable under this Act or any other Act of holding his office, any District Court in the district, or, if there is no such court, then the District Court nearest to the public office of the Board, may grant a summons calling upon the person holding such office to show cause why he should not be adjudged to be ousted of the same.
 
-(2) If on the return of the summons it appears to the Court, on affidavit or oral evidence on oath, that the person is incapable under this Act or under any other Act of holding the said office, the Court may adjudge him to be ousted of the same, and he shall be ousted of such office accordingly.
+(2) If on the return of the summons it appears to the court, on affidavit or oral evidence on oath, that the person is incapable under this Act or under any other Act of holding the said office, the court may adjudge him to be ousted of the same, and he shall be ousted of such office accordingly.
 
-(3) In any proceedings under this section the District Court may exercise all the powers and authorities which it may exercise in its ordinary jurisdiction in civil cases; and the procedure of the Court shall, so far as applicable, apply generally to proceedings under this section.
+(3) In any proceedings under this section the District Court may exercise all the powers and authorities which it may exercise in its ordinary jurisdiction in civil cases; and the procedure of the court shall, so far as applicable, apply generally to proceedings under this section.
 
 (4) No matter in relation to a disputed election shall be heard by the District Court under this section.
 
-(5) No question which may be tried under this section shall be tried in the High Court and no proceedings in the District Court hereunder shall be removable into the High Court by certiorari or otherwise.
+(5) No question which may be tried under this section shall be tried in the High Court; and no proceedings in the District Court hereunder shall be removable into the High Court by certiorari or otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1), (3) and (4) were amended, as from 1 April 1980, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Subsection (5) was amended, as from 1 April 1980, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124), and, as from 1 April 1980, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 57(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 57(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 57(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 57(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 57(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -1499,9 +1383,10 @@ as the case may require, may by resolution determine that the vacancy shall not 
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (4) were amended, as from 19 November 1940, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1940 (1948 No 40).
-- Subsection (3) was amended, as from 22 August 1969, by section 3 Soil Conservation and Rivers Control Amendment Act 1969 (1969 No 14).
-- Subsection (5) was inserted, as from 22 October 1952, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+- Section 58(2): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 58(3): amended, on 22 August 1969, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1969 (1969 No 14).
+- Section 58(4): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 58(5): inserted, on 22 October 1952, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
 
 </details>
 
@@ -1511,8 +1396,7 @@ as the case may require, may by resolution determine that the vacancy shall not 
 
 <details><summary>Amendment history</summary>
 
-- Section 59 was substituted, as from 8 December 1971, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1971 (1971 No 129).
-- Section 59 was repealed, as from 30 March 1985, by section [39(3)](../1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60).
+- Section 59: repealed, on 30 March 1985, by [section 39(3)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
 
 </details>
 
@@ -1520,7 +1404,7 @@ as the case may require, may by resolution determine that the vacancy shall not 
 
 <a id="DLM231667"></a>
 
-## Part 4 Proceedings of boards
+## Part 4 Proceedings of Boards
 
 <a id="DLM231668"></a>
 
@@ -1550,17 +1434,17 @@ Every question coming before the Board shall be decided by open voting.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) as substituted, as from 22 October 1952, by section 4(2) Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+- Section 62(2): replaced, on 22 October 1952, by section 4(2) of the Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
 
 </details>
 
 <a id="DLM231672"></a>
 
-#### 63
+#### 63 Member not to vote on matter in which he has pecuniary interest
 
 <details><summary>Amendment history</summary>
 
-- Section 63 was repealed by section 2(3), Local Authorities (Members' Contracts) Amendment Act 1957.
+- Section 63: repealed, on 24 October 1957, by section 2(3) of the Local Authorities (Members' Contracts) Amendment Act 1957 (1957 No 60).
 
 </details>
 
@@ -1586,9 +1470,10 @@ The first meeting of any Board after the constitution of the catchment district 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted by section 102, 1953 No 16, and amended, as from 22 October 1952, by section [13(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation Amendment Act 1959 (1959 No 48).
-- Subsection (3) was amended, as from 19 November 1940, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
-- Subsection (4) was inserted, as from 21 October 1959, by section [13(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 65(1): replaced, on 27 August 1953, by section 102 of the Local Elections and Polls Act 1953 (1953 No 16).
+- Section 65(1): amended, on 21 October 1959, by [section 13(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 65(3): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 65(4): inserted, on 21 October 1959, by [section 13(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
@@ -1602,8 +1487,8 @@ The first meeting of any Board after the constitution of the catchment district 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 19 November 1948, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
-- Subsection (2) was amended, as from 14 December 1962, by section 6 Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
+- Section 66(1): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 66(2): amended, on 14 December 1962, by section 6 of the Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
 
 </details>
 
@@ -1613,13 +1498,13 @@ The first meeting of any Board after the constitution of the catchment district 
 
 (1) Any meeting of a Board may be adjourned to another day not later than 7 days thereafter, and notice of the adjourned meeting shall be given to each member.
 
-(2) If a quorum is not present within half an hour of the time appointed for any meeting, the Chairman or members, or member if there is only one present, or the Secretary if no member is present, shall postpone the meeting either to a later hour on the same day or to the next day at the usual hour of meeting. No notice of any such postponement need be given.
+(2) If a quorum is not present within half an hour of the time appointed for any meeting, the Chairman or members, or member if there is only 1 present, or the Secretary if no member is present, shall postpone the meeting either to a later hour on the same day or to the next day at the usual hour of meeting. No notice of any such postponement need be given.
 
 (3) A postponed meeting may be adjourned, but not further postponed.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 19 November 1948, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 67(2): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
 
 </details>
 
@@ -1629,7 +1514,7 @@ The first meeting of any Board after the constitution of the catchment district 
 
 <details><summary>Amendment history</summary>
 
-- Section 68 was repealed, as from 1 March 1988, by section [57](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 68: repealed, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 
 </details>
 
@@ -1651,7 +1536,7 @@ The ordinary meetings of a Board shall be held for transacting the ordinary busi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 19 November 1948, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation Amendment Act 1948 (1948 No 40).
+- Section 70(1): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
 
 </details>
 
@@ -1661,7 +1546,7 @@ The ordinary meetings of a Board shall be held for transacting the ordinary busi
 
 Any resolution of a meeting of a Board may (save as to anything theretofore lawfully done thereunder) be revoked or altered at the same meeting by the unanimous vote of the members present when it was passed, or at a subsequent meeting by the vote of a majority of the members present thereat:
 
-Provided that at least 7 days' notice of the subsequent meeting and of the proposal to revoke or alter the resolution shall be given to each member.
+provided that at least 7 days' notice of the subsequent meeting and of the proposal to revoke or alter the resolution shall be given to each member.
 
 <a id="DLM231690"></a>
 
@@ -1681,8 +1566,8 @@ Provided that at least 7 days' notice of the subsequent meeting and of the propo
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 14 December 1979, by section 2 Soil Conservation and Rivers Control Amendment Act 1979 (1979 No 110).
-- Subsection (6) was inserted, as from 13 October 1972, by section 3 Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 72(1): amended, on 14 December 1979, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1979 (1979 No 110).
+- Section 72(6): inserted, on 13 October 1972, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
 
 </details>
 
@@ -1714,10 +1599,11 @@ Subject to the provisions of this Act, any Board may from time to time by resolu
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876), 1948 No 40, and by section [14(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48), as from 21 October 1959.
-- Subsection (2) was amended, as from 21 October 1959, by section [14(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsection (3) was amended, as from 19 November 1948, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation Amendment Act 1948 (1948 No 40).
-- Subsection (4) was substituted, as from 1 March 1988, by section [57](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 75(1): amended, on 21 October 1959, by [section 14(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 75(1): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 75(2): amended, on 21 October 1959, by [section 14(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 75(3): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 75(4): replaced, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 
 </details>
 
@@ -1727,18 +1613,18 @@ Subject to the provisions of this Act, any Board may from time to time by resolu
 
 #### 76 Making of special orders
 
-The power given by this or any other Act to a Board to do anything by **special order** shall be exercised only as follows:
+The power given by this or any other Act to a Board to do anything by “special order” shall be exercised only as follows:
 
-- (a) The resolution to do such thing shall be passed at a special meeting:
-- (b) The resolution shall be confirmed at a subsequent meeting (either ordinary or special) held not sooner than the 28th day and not later than the 70th day after the special meeting:
-- (c) Public notice of the place and date fixed for that subsequent meeting, and of the purport of the resolution shall be given twice during the period of 28 days immediately preceding the date of the subsequent meeting, with an interval of not less than 14 days between the 2 notifications:
-- (d) Written notice of the time and place of the subsequent meeting under the hand of the Secretary shall be given to each member of the Board 3 clear days before the subsequent meeting, which notice shall refer to the said resolution:
-- (e) The notice directed to be given by the last preceding paragraph shall suffice, even though the subsequent meeting is a special meeting.
+- (a) the resolution to do such thing shall be passed at a special meeting:
+- (b) the resolution shall be confirmed at a subsequent meeting (either ordinary or special) held not sooner than the 28th day and not later than the 70th day after the special meeting:
+- (c) public notice of the place and date fixed for that subsequent meeting, and of the purport of the resolution shall be given twice during the period of 28 days immediately preceding the date of the subsequent meeting, with an interval of not less than 14 days between the 2 notifications:
+- (d) written notice of the time and place of the subsequent meeting under the hand of the Secretary shall be given to each member of the Board 3 clear days before the subsequent meeting, which notice shall refer to the said resolution:
+- (e) the notice directed to be given by the last preceding paragraph shall suffice, even though the subsequent meeting is a special meeting.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended, as from 26 October 1967, by section 4 Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
-- Paragraph (d) was amended, as from 19 November 1940, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 76(b): amended, on 26 October 1967, by section 4 of the Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
+- Section 76(d): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
 
 </details>
 
@@ -1752,7 +1638,7 @@ A document purporting to be a copy of any special order, sealed with the common 
 
 #### 78 Proceedings to quash special orders
 
-No special order shall be quashed by proceedings in any Court or otherwise unless such proceedings are commenced within 6 months from the making of the special order.
+No special order shall be quashed by proceedings in any court or otherwise unless such proceedings are commenced within 6 months from the making of the special order.
 
 ### Public offices
 
@@ -1766,7 +1652,7 @@ No special order shall be quashed by proceedings in any Court or otherwise unles
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 19 November 1948, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 79(2): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
 
 </details>
 
@@ -1784,25 +1670,24 @@ No special order shall be quashed by proceedings in any Court or otherwise unles
 
 (4) *\[Repealed\]*
 
-(5) Subsection [(1)](#DLM232011) of this section shall be deemed to authorise and from its commencement to have authorised the payment to any officer of the Board of such salaries and allowances as the Board thinks reasonable in respect of his attendance at any conference, meeting, or course of study or training that in the opinion of the Board will render him better fitted to carry out his duties for the Board.
+(5) Subsection (1) shall be deemed to authorise and from its commencement to have authorised the payment to any officer of the Board of such salaries and allowances as the Board thinks reasonable in respect of his attendance at any conference, meeting, or course of study or training that in the opinion of the Board will render him better fitted to carry out his duties for the Board.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 19 November 1948, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
-- Subsection (3) was repealed by section 103(1), 1953 No 16.
-- Subsection (4) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (4) was repealed, as from 1 January 2004, by section [76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-- Subsection (5) was inserted as from 22 October 1952, by section 6 Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+- Section 80(1): amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 80(3): repealed, on 27 August 1953, by section 103(1) of the Local Elections and Polls Act 1953 (1953 No 16).
+- Section 80(4): repealed, on 1 January 2004, by [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Section 80(5): inserted, on 22 October 1952, by section 6 of the Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
 
 </details>
 
 <a id="DLM232017"></a>
 
-#### 81
+#### 81 Board may contract with officers and servants as to tenure of office
 
 <details><summary>Amendment history</summary>
 
-- Section 81 was repealed by section 9(4), Local Authorities (Employment Protection) Act 1963.
+- Section 81: repealed, on 23 October 1963, by section 9(4) of the Local Authorities (Employment Protection) Act 1963 (1963 No 65).
 
 </details>
 
@@ -1818,11 +1703,25 @@ During the absence from duty of any officer of the Board by reason of illness, l
 
 #### 83 Certain officers to give security
 
-Before any officer entrusted by the Board with the custody or control of money by virtue of his office enters on the duties of his office, the Board shall take sufficient security from him for the faithful execution thereof.
+Before any officer entrusted by the Board with the custody or control of moneys by virtue of his office enters on the duties of his office, the Board shall take sufficient security from him for the faithful execution thereof.
 
 <a id="DLM232021"></a>
 
 ## Part 5 Rating and classification of lands for rating
+
+<details><summary>Amendment history</summary>
+
+- Part 5: repealed, on 29 June 1988, pursuant to section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+
+</details>
+
+### Administrative rates
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 1988, pursuant to section 3(1) of the Soil Conservation and Rivers Control Amendment Act 1987 (1987 No 202).
+
+</details>
 
 <a id="DLM232022"></a>
 
@@ -1830,11 +1729,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Section 84 was substituted by section [15](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (1) was amended by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964, and was further amended by section 2 Soil Conservation and Rivers Control Act 1977, by substituting the expression “0.05c in the $1” for the expression “5/72c in the $2”.
-- The proviso to subsection (1) was inserted by section 3 Soil Conservation and Rivers Control Amendment Act 1963.
-- In subsection (1) the Rating Act 1967, being the corresponding enactment in force, was substituted for the repealed Rating Act 1925.
-- Section 84 was repealed, as from 1 April 1988, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1987 (1987 No 202).
+- Section 84: repealed, on 1 April 1988, by section 3(1) of the Soil Conservation and Rivers Control Amendment Act 1987 (1987 No 202).
 
 </details>
 
@@ -1844,37 +1739,49 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Sections 85 to 96 and the above heading were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Heading: repealed, on 29 June 1988, pursuant to section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
 <a id="DLM232030"></a>
 
-#### 85 General Rates
+#### 85 General rates
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the Rating Act 1967, being the corresponding enactment in force, was substituted for the repealed Rating Act 1925.
-- Subsection (3) was inserted by section 7 Soil Conservation and Rivers Control Amendment Act 1952.
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 85: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
 *\[Repealed\]*
+
+### Separate rates
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 June 1988, pursuant to section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+
+</details>
 
 <a id="DLM232034"></a>
 
-#### 86 Separate Rates
+#### 86 Separate rates
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted, as from 22 October 1952, by section 8 Soil Conservation and Rivers Control Amendment Act 1952.
-- Subsection (4) was amended, as from 22 October 1952, by section 9 Soil Conservation and Rivers Control Amendment Act 1952, by substituting the words “wholly for the benefit of” for the words “wholly within”.
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 86: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
 *\[Repealed\]*
+
+### Special works rates
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 June 1988, pursuant to section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+
+</details>
 
 <a id="DLM232038"></a>
 
@@ -1882,8 +1789,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
-- In subsection (2) the Rating Act 1967, being the corresponding enactment in force, was substituted for the repealed Rating Act 1925.
+- Section 87: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -1891,12 +1797,11 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <a id="DLM232041"></a>
 
-#### 88 Special works rate over portion of District
+#### 88 Special works rate over portion of district
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 19 November 1998, by section [8](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248883) Soil Conservation and Rivers Control Amendment 1948 (1948 No 40).
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 88: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -1908,12 +1813,19 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- The proviso to subsection (2) was inserted, as from 22 October 1952, by section 10 Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 89: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
 *\[Repealed\]*
+
+### Special rates and maintenance rates
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 June 1988, pursuant to section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+
+</details>
 
 <a id="DLM232047"></a>
 
@@ -1921,9 +1833,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the Local Authorities Loans Act 1956, being the corresponding enactment, was substituted for the repealed Local Bodies Loans Act 1926.
-- The proviso to subsection (2) was inserted by section 11 Soil Conservation and Rivers Control Amendment Act 1952.
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 90: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -1935,12 +1845,19 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- The proviso to subsection (2) was inserted, as from 22 October 1952, by section 12 Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 91: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
 *\[Repealed\]*
+
+### General as to rates
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 June 1988, pursuant to section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+
+</details>
 
 <a id="DLM232054"></a>
 
@@ -1948,10 +1865,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Subsections (3) to (6) were substituted for the original subsection (3), as from 22 October 1952, by section 13 Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
-- Subsection (3) was amended by section [16](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959, by substituting the words “for the purposes … under this Act” for the words “pursuant to section 102 hereof”.
-- Subsection (3) was amended, as from 21 November 1973, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91), by substituting the word “area” for the word “acreage”.
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 92: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -1963,7 +1877,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 93: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -1975,7 +1889,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 94: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -1987,7 +1901,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 95: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -1999,8 +1913,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 December 1961, by section 2(2) Soil Conservation and Rivers Control Amendment Act 1961 (1961 No 101).
-- Sections 85 to 96 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 96: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2008,11 +1921,11 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <a id="DLM232068"></a>
 
-#### 97
+#### 97 Annual value and capital value
 
 <details><summary>Amendment history</summary>
 
-- Section 97 was repealed by section 177(1) Rating Act 1967.
+- Section 97: repealed, on 1 April 1968, by section 177(1) of the Rating Act 1967 (1967 No 123).
 
 </details>
 
@@ -2020,11 +1933,11 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <a id="DLM232070"></a>
 
-#### 98 Rates to be handed to Board less cost of Collection
+#### 98 Rates to be handed to Board less cost of collection
 
 <details><summary>Amendment history</summary>
 
-- Sections 98 to 100 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 98: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2036,7 +1949,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Sections 98 to 100 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 99: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2044,12 +1957,11 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <a id="DLM232074"></a>
 
-#### 100 Local Authority may pay amount of rate out of its general fund
+#### 100 Local authority may pay amount of rate out of its general fund
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1954, by section 43(6) National Roads Act 1953, by substituting the words “any enactment other than the National Roads Act 1953” for the words “section 9 of the Appropriation Act 1916, or section 71 of the Municipal Corporations Act 1933, or any other enactment”.
-- Sections 98 to 100 were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 100: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2057,11 +1969,11 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <a id="DLM232077"></a>
 
-#### 100A
+#### 100A Liability of Catchment Boards for rates
 
 <details><summary>Amendment history</summary>
 
-- Section 100A was inserted by section 14 Soil Conservation and Rivers Control Amendment Act 1952 and repealed by section 18(3)(b) Rating Amendment Act 1970.
+- Section 100A: repealed, on 27 November 1970, by section 18(3)(b) of the Rating Amendment Act 1970 (1970 No 119).
 
 </details>
 
@@ -2073,13 +1985,19 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Section 100B was inserted by section 4 Soil Conservation and Rivers Control Amendment Act 1964.
-- Subsection (4) was amended, as from 21 November 1973, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1973, by substituting the word “area” for the word “acreage”.
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 100B: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
 *\[Repealed\]*
+
+### Classification of lands for rating
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 June 1988, pursuant to section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+
+</details>
 
 <a id="DLM232083"></a>
 
@@ -2087,11 +2005,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1988, by section 5(1) Soil Conservation and Rivers Control Act 1987 (1987 No 202), by omitting the words “, other than an administrative rate under section 84 hereof,”.
-- Subsection (1A) was inserted, as from 1 April 1988, by section 5(2) Soil Conservation and Rivers Control Act 1987 (1987 No 202).
-- Subsection (3) was further amended, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21) by substituting the word “electors” for the word “ratepayers”.
-- In subsection (3), section 43 of the Local Authorities Loans Act 1956, being the corresponding enactment in force, was substituted for paragraph (e) of section 17 of the repealed Local Bodies Loans Act 1926; and the word “section” has accordingly been substituted for the word “paragraph”.
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 101: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2099,21 +2013,11 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <a id="DLM232089"></a>
 
-#### 102 General classification of land
+#### 102 General classification of lands
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1), (2), (2A), (2B) and (3) were substituted for the original subsections (1)-(3), by section 2(1) Soil Conservation and Rivers Control Amendment Act 1954.
-- The proviso to subsection (2) was substituted by section [17(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- In subsection (2B) the word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsections (4) and (5) were substituted for the original subsection (4) by section 15(1) Soil Conservation and Rivers Control Amendment Act 1952.
-- Subsection (4)(d) was repealed, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974.
-- In subsection (5) the Local Authorities Loans Act 1956, being the corresponding enactment in force, was substituted for the repealed Local Bodies Loans Act 1926.
-- The second proviso to subsection (5) was amended, by section 9(2) Counties Amendment Act 1974, by omitting the words “and the number of votes to which each is entitled”.
-- Subsection (5) was repealed, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
-- Subsection (6) was substituted by section 15(1) Soil Conservation and Rivers Control Amendment Act 1952.
-- Subsection (6) was further substituted by section [17(3)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 102: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2125,18 +2029,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Section 103 was substituted by section 16 Soil Conservation and Rivers Control Amendment Act 1952.
-- Section 103 was amended by section 3 Soil Conservation and Rivers Control Amendment Act 1954.
-- Section 103 was further substituted by section [18(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (1)(g) was repealed, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8).
-- Subsection (6) was substituted by section [18(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (6) was further substituted by section 8(1) Soil Conservation and Rivers Control Amendment Act 1962.
-- Subsection (8) was substituted by section [18(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (8) was further substituted by section 5 Soil Conservation and Rivers Control Amendment Act 1967.
-- Subsection (9) was amended by section 8(a) Soil Conservation and Rivers Control Amendment Act 1962, by omitting the words “or the Supreme Court” and “or the Supreme Court, as the case may be”.
-- Subsections (10) and (12) were amended by section 8(2)(b) Soil Conservation and Rivers Control Amendment Act 1962.
-- Subsection (12) was amended by section 8(2)(c) Soil Conservation and Rivers Control Amendment Act 1962.
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 103: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2148,8 +2041,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Section 104 was amended, as from 1 April 1980, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125) by substituting the words “District Court Judge” for the words “Magistrate”.
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 104: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2161,10 +2053,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- The proviso to subsection (1) was amended by section [19(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959, by substituting the words “in this section” for the words “in the next succeeding subsection”.
-- Subsections (2) to (6) were substituted by section [19(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (4) was amended, as from 26 October 1967, by section 6 Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32), by inserting the words “or where the classification … of a particular land”.
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 105: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2176,10 +2065,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended by section 2(1) Soil Conservation and Rivers Control Amendment Act 1960, by substituting the words “subsection (2), subsection (3), or subsection (4) of section 105 of this Act” for the words “subsection (2) of the last preceding section”.
-- The proviso to subsection (3) was inserted, as from 26 October 1967, by section 7 Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
-- The proviso to subsection (3) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the word “Authority” for the word “Council”.
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 106: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2191,8 +2077,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Section 106A and 106B were inserted, as from 21 October 1959, by section [20](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 106A: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2204,22 +2089,7 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Sections 106A and 106B were inserted by section [20](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Section 106B was amended by section 3(1) Soil Conservation and Rivers Control Amendment Act 1973, by substituting the word “area” for the word “acreage”.
-- Subsection (1) was amended by section 2(2) Soil Conservation and Rivers Control Amendment Act 1960, by inserting the words “and notwithstanding anything … Act 1967”.
-- In subsection (1) sections 13 and 20 of the Rating Act 1967, being the corresponding enactments in force, were substituted for section 4 of the repealed Rating Act 1925.
-- Subsection (1) was amended by section 3(1) Soil Conservation and Rivers Control Amendment Act 1973, by substituting the word “hectare” for the word “acre”.
-- Subsection (3) was amended by section 4 Soil Conservation and Rivers Control Amendment Act 1969, by inserting the words “Not later than the … of the Board.”
-- Subsection (6)(cc) was amended by section 3(1) Soil Conservation and Rivers Control Amendment Act 1973, by substituting the words “area in hectares” for the words “acreages”.
-- Subsection (8) was amended, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8), by substituting the words “paragraph (e) were … is not correct:” for the former words. *See* section [9(4)(c)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the [Local Government Amendment Act 1979](../1979/59-local-government-amendment-act-1979.md#DLM34653).
-- Subsection (9) was repealed, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974.
-- Subsection (10) was substituted by section 176(1) Rating Act 1967.
-- Subsections (10) and (11) were amended by section 3(1) Soil Conservation and Rivers Control Amendment Act 1973, by substituting the word “hectare” for the word “acre”.
-- Subsection (11) was amended by section 176(2) Rating Act 1967 by substituting the references to the rate records for references to the rate book.
-- In subsection (12) sections 54 and 55 of the Rating Act 1967, being the corresponding enactments in force, were substituted for section 52 and the form numbered 7 in Schedule 1 to the repealed Rating Act 1925.
-- Subsection (13) was substituted by section 176(1) Rating Act 1967.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Sections 100B to 106B were repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 106B: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2245,19 +2115,19 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Subsection (3) was repealed by section 135(1) Local Authorities Loans Act 1956.
-- Subsection (4) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 107(2): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 107(3): repealed, on 1 April 1957, by section 135(1) of the Local Authorities Loans Act 1956 (1956 No 63).
+- Section 107(4): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
 <a id="DLM232153"></a>
 
-#### 108
+#### 108 Advances out of general account for benefit of defined part of district
 
 <details><summary>Amendment history</summary>
 
-- Section 108 was repealed by section 135(1) Local Authorities Loans Act 1956.
+- Section 108: repealed, on 1 April 1957, by section 135(1) of the Local Authorities Loans Act 1956 (1956 No 63).
 
 </details>
 
@@ -2265,13 +2135,13 @@ Before any officer entrusted by the Board with the custody or control of money b
 
 <a id="DLM232155"></a>
 
-#### 108A Loans to meet emergency expenditure
+#### 108A Loans to meet emergency expenditure may be charged on defined part of district
 
-Notwithstanding anything to the contrary in any other enactment, where (before or after the commencement of this Act) a Board has raised or raises a loan under section 21 of the Local Authorities Loans Act 1956, the Board shall have and be deemed always to have had power to constitute a defined part of its district a special rating area to secure the repayment of the loan and of the interest thereon.
+Notwithstanding anything to the contrary in any other enactment, where (before or after the commencement of this Act) a Board has raised or raises a loan under section 7 of the Local Bodies' Finance Act 1921–22, the Board shall have and be deemed always to have had power to constitute a defined part of its district a special rating area to secure the repayment of the loan and of the interest thereon.
 
 <details><summary>Amendment history</summary>
 
-- Section 108A was inserted, as from 22 October 1952, by section 17 Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+- Section 108A: inserted, on 22 October 1952, by section 17 of the Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
 
 </details>
 
@@ -2281,8 +2151,7 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 <details><summary>Amendment history</summary>
 
-- Section 109 was amended, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21), by substituting the word “electors” for the word “ratepayers”.
-- Section 109 was repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 109: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
 
@@ -2294,11 +2163,7 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted and subsection (2) was repealed, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8).
-- Subsection (3) was substituted by section 19(1) Spoil Conservation and Rivers Control Amendment Act 1952.
-- Subsection (4) was repealed, as from 1 April 1974, by section 9(2) Counties Amendment Act 1974 (1974 No 8).
-- Subsections (5) and (6) were inserted by section 19(2) Soil Conservation and Rivers Control Amendment Act 1952.
-- Section 110 was repealed, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
+- Section 110: repealed, on 17 June 1986, by [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851) of the Local Government Amendment Act 1986 (1986 No 21).
 
 </details>
 
@@ -2308,21 +2173,23 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 <a id="DLM232167"></a>
 
-#### 111 Money to be paid into bank
+#### 111 Moneys to be paid into bank
 
-(1) All money belonging to any Board amounting to $10 and upwards shall within 7 days after it has come to the hand of the proper officer of the Board be paid into the account of the Board at such bank as the Board from time to time appoints.
+(1) All moneys belonging to any Board amounting to $10 and upwards shall within 7 days after they have come to the hand of the proper officer of the Board be paid into the account of the Board at such bank as the Board from time to time appoints.
 
 (2) No money shall be withdrawn from the bank except by authority of the Board and by cheque or other instrument (not being a promissory note or bill) signed by the Treasurer and countersigned—
 
-- (a) By a member of the Board; or
-- (b) With the prior consent of the Audit Office, by any officer of the Board whom the Board, by resolution, from time to time appoints for the purpose.
+- (a) by a member of the Board; or
+- (b) with the prior consent of the Auditor-General, by any officer of the Board whom the Board, by resolution, from time to time appoints for the purpose.
 
 (3) Every payment of money by the Board shall be authorised by a prior resolution of the Board or shall be submitted to the Board for confirmation at its first ordinary meeting after the date of payment.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 17 October 1965, by section 2 Soil Conservation and Rivers Control Amendment Act 1965 (1965 No 111), and amended, as from 21 November 1973, by section 2(1) Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91).
-- Subsection (3) was inserted, as from 21 November 1973, by section 2(2) Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91). *See* section 112(5).
+- Section 111(2): replaced, on 27 October 1965, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1965 (1965 No 111).
+- Section 111(2): amended, on 21 November 1973, by section 2(1) of the Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91).
+- Section 111(2)(b): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 111(3): inserted, on 21 November 1973, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91).
 
 </details>
 
@@ -2332,21 +2199,28 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 (1) Any Board may, pursuant to a resolution in that behalf, establish an Imprest Account, which shall be kept at such bank as the Board from time to time appoints.
 
-(2) The Imprest Account may be held jointly in the names of and be operated on by the Treasurer and one other person to be appointed in that behalf by the Board, or may with the express approval in writing of the Audit Office, but not otherwise, be in the sole name of and be operated on by the Treasurer or other approved officer of the Board. Where the Imprest Account is held jointly in the names of the Treasurer and of one other person as aforesaid, such last-mentioned person shall be either a responsible officer of the Board or a member of the Board.
+(2) The Imprest Account may be held jointly in the names of and be operated on by the Treasurer and 1 other person to be appointed in that behalf by the Board, or may with the express approval in writing of the Auditor-General, but not otherwise, be in the sole name of and be operated on by the Treasurer or other approved officer of the Board. Where the Imprest Account is held jointly in the names of the Treasurer and of 1 other person as aforesaid, such last-mentioned person shall be either a responsible officer of the Board or a member of the Board.
 
-(3) The Board shall from time to time by resolution fix the maximum amount that may be held at any time in the Imprest Account, not exceeding $150 in any case where the Imprest Account may be operated on by one person acting alone, and not exceeding such amount as the Audit Office may approve in any other case.
+(3) The Board shall from time to time by resolution fix the maximum amount that may be held at any time in the Imprest Account, not exceeding $150 in any case where the Imprest Account may be operated on by 1 person acting alone, and not exceeding such amount as the Auditor-General may approve in any other case.
 
-(4) Money in the Imprest Account shall be available only for the payment of wages and of emergency expenditure. A statement of all payments made from the Imprest Account shall be submitted to the Board for approval at its first ordinary meeting thereafter. The payment of money out of the Imprest Account for any purpose not hereby authorised shall be deemed to be the misappropriation of the funds of the Board.
+(4) Moneys in the Imprest Account shall be available only for the payment of wages and of emergency expenditure. A statement of all payments made from the Imprest Account shall be submitted to the Board for approval at its first ordinary meeting thereafter. The payment of moneys out of the Imprest Account for any purpose not hereby authorised shall be deemed to be the misappropriation of the funds of the Board.
 
 (5) The provisions of the last preceding section shall be read subject to the provisions of this section.
 
+<details><summary>Amendment history</summary>
+
+- Section 112(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 112(3): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
+
 <a id="DLM232171"></a>
 
-#### 113 Collectors to pay over money
+#### 113 Collectors to pay over moneys
 
-(1) Every collector appointed or employed by any Board under this Act to collect any rate shall, within 7 days after he has received any money on account of any such rate, pay over the same to the Board, or in such manner as the Board directs.
+(1) Every collector appointed or employed by any Board under this Act to collect any rate shall, within 7 days after he has received any moneys on account of any such rate, pay over the same to the Board, or in such manner as the Board directs.
 
-(2) He shall also render to the Board, within such time and in such manner as it directs, true and faithful accounts in writing under his hand of all money received by him, and of all money paid over by him, under this Act, and also a list of the names of all persons who have failed to pay any rate or money owing to the Board, with a statement of the money due from such persons respectively, and of the several periods and rates for or on account of which the same is due respectively.
+(2) He shall also render to the Board, within such time and in such manner as it directs, true and faithful accounts in writing under his hand of all moneys received by him, and of all moneys paid over by him, under this Act, and also a list of the names of all persons who have failed to pay any rate or money owing to the Board, with a statement of the moneys due from such persons respectively, and of the several periods and rates for or on account of which the same are due respectively.
 
 (3) If any such collector fails to render such accounts as aforesaid, or to produce and deliver up the vouchers and receipts relating to the same in his possession or power, or to pay the balance owing by him when thereunto required, or fails, for 5 days after being thereunto required by any officer of the Board, to deliver up to the Board, or to any person appointed by it to receive the same, all papers and writings, property, matters, and things in his possession or power relating to the execution of this Act or belonging to the Board, any 2 Justices may hear and determine the matter in a summary way, and may order such collector to render such accounts, or to deliver up such vouchers and receipts as aforesaid, or to pay over the balance owing by him, or to deliver up all such papers, writings, property, matters, and things; and if such collector fails to obey such order he may by those Justices or any 2 other Justices be committed to prison for any period not exceeding 6 months.
 
@@ -2358,9 +2232,9 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 (1) This section applies in respect of every assessor appointed under—
 
-- (a) Section [137](#DLM232450) of this Act; or
-- (b) Section [11](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248887) of the [Soil Conservation and Rivers Control Amendment Act 1948](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248870); or
-- (c) Section [34](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323800) or section [36](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323802) of the [Soil Conservation and Rivers Control Amendment Act 1959](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323058).
+- (a) [section 137](#DLM232450); or
+- (b) [section 11](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248887) of the Soil Conservation and Rivers Control Amendment Act 1948; or
+- (c) [section 34](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323800) or [section 36](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323802) of the Soil Conservation and Rivers Control Amendment Act 1959.
 
 (2) There shall be paid to every assessor, out of the Board's funds, remuneration by way of fees or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); and the provisions of that Act shall apply accordingly as if the assessor were a member of a statutory Board within the meaning of that Act.
 
@@ -2368,7 +2242,7 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 <details><summary>Amendment history</summary>
 
-- Section 113A was inserted by section [26](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131650) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 113A: inserted, on 1 April 1988, by [section 26](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131650) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -2378,11 +2252,11 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 (1) Any Board may pay to its members travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
 
-(2) A member voting upon any such question shall not thereby become liable to any penalty under section [63](#DLM231672) of this Act.
+(2) A member voting upon any such question shall not thereby become liable to any penalty under [section 63](#DLM231672).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted by section [10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982) Fees and Travelling Allowances Act 1951.
+- Section 114(1): replaced, on 1 April 1952, by [section 10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982) of the Fees and Travelling Allowances Act 1951 (1951 No 79).
 
 </details>
 
@@ -2392,11 +2266,7 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 <details><summary>Amendment history</summary>
 
-- Section 114A was inserted by section 3(2) Soil Conservation and Rivers Control Amendment Act 1965. *See* section 3(3) of that Act.
-- Section 114A was substituted, as from 14 December 1979, by section 3(1) Soil Conservation and Rivers Control Amendment Act 1979 (1979 No 110).
-- Section 114A was further substituted, as from 30 March 1985, by section [39(2)](../1985/60-local-government-amendment-act-1985.md#DLM75660) Local Government Amendment Act 1985 (1985 No 60).
-- Subsections (1) and (2) were amended, as from 14 August 1986, by section [15(1)](../1986/50-local-government-amendment-act-no-3-1986.md#DLM93869) Local Government Amendment Act (No 3) 1986 (1986 No 50) by inserting the words “or Commission”.
-- Section 114A was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 114A: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -2404,7 +2274,7 @@ Notwithstanding anything to the contrary in any other enactment, where (before o
 
 <a id="DLM232182"></a>
 
-#### 115 Insurance of members against personal accident
+#### 115 Insurance of members against personal accident while engaged in duties
 
 It shall be lawful for any Board from time to time to enter into contracts of insurance insuring members of the Board against loss from personal accident arising out of and in the course of the exercise of their powers or duties as members, and to pay the premiums payable in respect of such contracts.
 
@@ -2414,12 +2284,14 @@ It shall be lawful for any Board from time to time to enter into contracts of in
 
 (1) Any Catchment Board affiliated to the New Zealand Catchment Authorities' Association may from time to time, out of its administrative funds, pay the annual subscription of the Board to the Association and the actual and reasonable travelling expenses of its representatives incurred in attending meetings of the conferences of the Association.
 
-(2) This section shall be deemed to have come into force on the 1st day of April 1964.
+(2) This section shall be deemed to have come into force on 1 April 1964.
 
 <details><summary>Amendment history</summary>
 
-- Section 115A was inserted by section 5 Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
-- Subsection (1) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), section [43(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48), and section 2(a) Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).
+- Section 115A: inserted, on 17 November 1964, by section 5(1) of the Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
+- Section 115A(1): amended, on 16 December 1988, by section 2(a) of the Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).
+- Section 115A(1): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 115A(1): amended, on 1 April 1988, by [section 43(2)(e)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -2429,8 +2301,7 @@ It shall be lawful for any Board from time to time to enter into contracts of in
 
 <details><summary>Amendment history</summary>
 
-- Section 116 was substituted by section [21](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48), and the following Amendment Acts have made various amendments: section 4, 1970 No 43; section 3(1), 1977 No 64; and section 208, Rating Powers Act 1988 (1988 No 98).
-- Section 116 was repealed, as from 1 July 2003, by section [138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) Local Government (Rating) Act 2002 (2002 No 6). *See* section [138(2)](../2002/6-local-government-rating-act-2002.md#DLM133501) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Section 116: repealed, on 1 July 2003, by [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -2450,14 +2321,22 @@ It shall be lawful for any Board from time to time to enter into contracts of in
 
 <a id="DLM232191"></a>
 
-#### 118 Accounts to be kept in accordance with requirements of Audit Office
+#### 118 Accounts to be kept in accordance with requirements of Auditor-General
 
-(1) Every Board shall keep such accounts and keep them in such manner as may be prescribed by the Audit Office, but so always that—
+(1) Every Board shall keep such accounts and keep them in such manner as may be prescribed by the Auditor-General, but so always that—
 
-- (a) A General Account shall be kept, and credited with all money not required by this Act to be carried to any other account, and debited with expenditure which is not required by or under this or any other Act to be charged, or which is not otherwise properly chargeable, against any other account; and
-- (b) Separate accounts shall be kept and credited with all money raised or levied for, or appropriated or allocated to, or held in trust or received for, any special purpose, and debited with expenditure properly chargeable against such accounts.
+- (a) a General Account shall be kept, and credited with all moneys not required by this Act to be carried to any other account, and debited with expenditure which is not required by or under this or any other Act to be charged, or which is not otherwise properly chargeable, against any other account; and
+- (b) separate accounts shall be kept and credited with all moneys raised or levied for, or appropriated or allocated to, or held in trust or received for, any special purpose, and debited with expenditure properly chargeable against such accounts.
 
-(2) The decision of the Audit Office as to whether or not any expenditure is properly chargeable against any such account shall be final.
+(2) The decision of the Auditor-General as to whether or not any expenditure is properly chargeable against any such account shall be final.
+
+<details><summary>Amendment history</summary>
+
+- Section 118 heading: amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 118(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 118(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM232192"></a>
 
@@ -2465,7 +2344,7 @@ It shall be lawful for any Board from time to time to enter into contracts of in
 
 (1) If the balance in any of the separate accounts is at any time insufficient to meet the lawful charges thereon, the Board may transfer such sums as are necessary from the General Account to meet the same, and may at any time repay any sum so transferred out of any excess in the receipts over the liabilities of such account:
 
-Provided that nothing in this section shall authorise the Board to pay out of its General Account in a manner not otherwise lawful the interest, or interest and sinking fund, on any loan.
+provided that nothing in this section shall authorise the Board to pay out of its General Account in a manner not otherwise lawful the interest, or interest and sinking fund, on any loan.
 
 (2) It shall not be lawful to make any transfer from any one to any other of the separate accounts, except as in this Act provided.
 
@@ -2473,9 +2352,9 @@ Provided that nothing in this section shall authorise the Board to pay out of it
 
 #### 120 Establishment of renewal or replacement funds
 
-(1) Any Board may from time to time set aside any money to form a fund or funds for the repair, renewal, replacement, or improvement of any property, plant, fixtures, or appliances of the Board, or for the purpose of purchasing or paying for additional property, plant, fixtures, or appliances of the class for which the fund or funds is or are established.
+(1) Any Board may from time to time set aside any moneys to form a fund or funds for the repair, renewal, replacement, or improvement of any property, plant, fixtures, or appliances of the Board, or for the purpose of purchasing or paying for additional property, plant, fixtures, or appliances of the class for which the fund or funds is or are established.
 
-(2) The money so set aside and any other money payable into the fund or funds shall be paid into a separate bank account in the name of the Board.
+(2) The moneys so set aside and any other moneys payable into the fund or funds shall be paid into a separate bank account in the name of the Board.
 
 (3) The Board may from time to time apply the money forming the fund or funds only to the purposes aforesaid, or any of them, and the Board, until the money is required for any of those purposes, may invest any of the money in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
 
@@ -2483,10 +2362,9 @@ Provided that nothing in this section shall authorise the Board to pay out of it
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 21 October 1959, by section [22(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsection (3)(cc) was inserted by section 2 Soil Conservation and Rivers Control Amendment Act 1957.
-- Subsection (3) was substituted, as from 1 October 1988, by section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustee Amendment Act 1988 (1988 No 119).
-- Subsection (4) was inserted, as from 21 October 1959, by section [22(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 120(1): amended, on 21 October 1959, by [section 22(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 120(3): replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 120(4): inserted, on 21 October 1959, by [section 22(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
@@ -2494,35 +2372,40 @@ Provided that nothing in this section shall authorise the Board to pay out of it
 
 #### 121 Yearly statement of financial position and statements
 
-(1) On or before the 15th day of April in each year the Treasurer shall prepare and send to the Audit Office a yearly statement of financial position, being an abstract of all the transactions in each of the accounts above-mentioned during the preceding financial year ended the 31st day of March then last past, together with the statements following:
+(1) On or before 15 April in each year the Treasurer shall prepare and send to the Auditor-General a yearly statement of financial position, being an abstract of all the transactions in each of the accounts above mentioned during the preceding financial year ended the 31 March then last past, together with the statements following:
 
-- (a) A statement of the whole assets and liabilities of the Board at the end of that year:
-- (b) A statement of the public debt of the Board showing the total debt outstanding under the head of each loan raised, and the sinking fund in the bank or invested to provide for the repayment of each such loan:
-- (c) A statement of the reserves and other real estate belonging to the Board, showing the terms, conditions, and rents for which any parts thereof are let on lease or otherwise, and the amounts of the rents in arrear in each case:
-- (d) A statement of all the rates made and levied during the financial year and of the amounts collected during that year in respect of those rates and in respect of rates made and levied in previous years.
+- (a) a statement of the whole assets and liabilities of the Board at the end of that year:
+- (b) a statement of the public debt of the Board showing the total debt outstanding under the head of each loan raised, and the sinking fund in the bank or invested to provide for the repayment of each such loan:
+- (c) a statement of the reserves and other real estate belonging to the Board, showing the terms, conditions, and rents for which any parts thereof are let on lease or otherwise, and the amounts of the rents in arrear in each case:
+- (d) a statement of all the rates made and levied during the financial year and of the amounts collected during that year in respect of those rates and in respect of rates made and levied in previous years.
 
-(2) Such yearly statement of financial position and statements shall be audited by the Audit Office, which for that purpose shall have and may exercise all such powers as it has under the Public Finance Act 1977 in respect of public money.
+(2) Such yearly statement of financial position and statements shall be audited by the Auditor-General, which for that purpose shall have and may exercise all such powers as it has under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) in respect of public moneys.
 
 (3) A copy of the yearly statement of financial position and statements shall when duly audited be submitted to the Minister accompanied by a report as to the operations of the Board for the year, and a copy of the statement of financial position, statements, and report shall be submitted to each constituent local authority, Drainage Board, and River Board which so requests.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 21 October 1959, by section [23](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48) by inserting the words “and to each constituent local authority, Drainage Board, and River Board which so requests”.
-- Subsection (3) was further amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the word “Authority” for the word “Council”.
-- Subsection (3) was further amended by section [27](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131651) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “the \[Authority\] and to”.
-- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to section [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 121 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 121(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 121(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 121(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 121(2): amended, on 1 July 2001, pursuant to [section 54(1)(a)](../2001/10-public-audit-act-2001.md#DLM88959) of the Public Audit Act 2001 (2001 No 10).
+- Section 121(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 121(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 121(3): amended, on 1 April 1988, by [section 27](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131651) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 121(3): amended, on 21 October 1959, by [section 23](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
 <a id="DLM232403"></a>
 
-## Part 7 Powers and duties of boards
+## Part 7 Powers and duties of Boards
 
 ### Contracts
 
 <a id="DLM232405"></a>
 
-#### 122 Boards may enter into contracts for purposes of Act. Tenders
+#### 122 Boards may enter into contracts for purposes of Act
 
 (1) A Board may enter into any contract for any of the purposes of this Act.
 
@@ -2532,17 +2415,17 @@ Provided that nothing in this section shall authorise the Board to pay out of it
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended by section 5(1) Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 122(3): amended, on 13 October 1972, by section 5(1) of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
 
 </details>
 
 <a id="DLM232407"></a>
 
-#### 123
+#### 123 Mode of contracting
 
 <details><summary>Amendment history</summary>
 
-- Section 123 was repealed by section [5(2)](../1959/98-public-bodies-contracts-act-1959.md#DLM324234) Public Bodies Contracts Act 1959.
+- Section 123: repealed, on 23 October 1959, by [section 5(2)](../1959/98-public-bodies-contracts-act-1959.md#DLM324234) of the Public Bodies Contracts Act 1959 (1959 No 98).
 
 </details>
 
@@ -2560,7 +2443,7 @@ Any Board may compound with any person for such sum of money or other recompense
 
 (1) Any Board may from time to time contract, upon such terms and conditions as it thinks fit, with any other Board or any local authority or body corporate empowered in that behalf, or with the Crown, for or with respect to the doing, control, conduct, management, or supervision by either or any of the contracting parties of any of the things provided for in this Act, or of any other matter or thing which the Board and the other Board, local authority, or body corporate are by law empowered to do, control, and manage.
 
-(2) By any such contract the parties may agree as to the mode and times of repaying the cost of constructing any works referred to therein and as to the manner in which the same shall be carried out, and any Board, local authority, or body corporate may give such security for the repayment of the cost together with interest, as may be agreed upon.
+(2) By any such contract the parties may agree as to the mode and times of repaying the cost of constructing any works referred to therein and as to the manner in which the same shall be carried out, and any Board, local authority, or body corporate may give such security for the repayment of the cost, together with interest, as may be agreed upon.
 
 (3) *\[Repealed\]*
 
@@ -2568,9 +2451,9 @@ Any Board may compound with any person for such sum of money or other recompense
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 7(2) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1) was amended, as from 1 April 1988, by section [28](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131652) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by substituting the word “Crown” for the words “Minister or the Authority”.
-- Subsection (3) was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 125 heading: amended, on 1 April 1988, by [section 28](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131652) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 125(1): amended, on 1 April 1988, by [section 28](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131652) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 125(3): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -2584,12 +2467,12 @@ Any Board may compound with any person for such sum of money or other recompense
 
 (2) Each Board shall have all such powers, rights, and privileges as may reasonably be necessary or expedient to enable it to carry out its functions, and in particular each Board shall have power to construct, reconstruct, alter, repair, and maintain all such works and do and execute all such other acts and deeds including the breaching of any stopbank as may in the opinion of the Board be necessary or expedient for—
 
-- (a) Controlling or regulating the flow of water towards and into watercourses:
-- (b) Controlling or regulating the flow of water in and from watercourses:
-- (c) Preventing or lessening any likelihood of the overflow or breaking of the banks of any watercourse:
-- (d) Preventing or lessening any damage which may be occasioned by any such overflow or breaking of the banks:
-- (e) Preventing or lessening erosion or the likelihood of erosion:
-- (f) Promoting soil conservation.
+- (a) controlling or regulating the flow of water towards and into watercourses:
+- (b) controlling or regulating the flow of water in and from watercourses:
+- (c) preventing or lessening any likelihood of the overflow or breaking of the banks of any watercourse:
+- (d) preventing or lessening any damage which may be occasioned by any such overflow or breaking of the banks:
+- (e) preventing or lessening erosion or the likelihood of erosion:
+- (f) promoting soil conservation.
 
 (2A) *\[Repealed\]*
 
@@ -2597,12 +2480,10 @@ Any Board may compound with any person for such sum of money or other recompense
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section [79(1)](../1945/40-statutes-amendment-act-1945.md#DLM239196) Statutes Amendment Act 1945, by inserting the words “and to promote soil conservation”.
-- Subsection (1) was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Subsection (2) was amended by section 9 Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
-- Subsection (2)(f) was inserted by section [79(2)](../1945/40-statutes-amendment-act-1945.md#DLM239196) Statutes Amendment Act 1945 (1945 No 40).
-- Subsection (2A) was inserted, as from 1 April 1988, by section [29](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131653) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (2A) was repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 126(1): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 126(2): amended, on 26 October 1967, by section 9 of the Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
+- Section 126(2)(f): inserted, on 7 December 1945, by [section 79(2)](../1945/40-statutes-amendment-act-1945.md#DLM239196) of the Statutes Amendment Act 1945 (1945 No 40).
+- Section 126(2A): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -2612,7 +2493,7 @@ Any Board may compound with any person for such sum of money or other recompense
 
 <details><summary>Amendment history</summary>
 
-- Section 127 was repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 127: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -2624,11 +2505,7 @@ Any Board may compound with any person for such sum of money or other recompense
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1A) was inserted by section [10(1)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248886) Soil Conservation and Rivers Control Amendment Act 1948.
-- Subsection (2) was amended by section [10(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248886) Soil Conservation and Rivers Control Amendment Act 1948, by substituting the words “any general scheme submitted under this section” for the words “the scheme”.
-- Subsection (4) was substituted, as from 1 October 1954, by section 4 Soil Conservation and Rivers Control Amendment Act 1954.
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 128 was repealed, as from 1 April 1988, by section [30](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131654) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 128: repealed, on 1 April 1988, by [section 30(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131654) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -2644,7 +2521,10 @@ Any Board may compound with any person for such sum of money or other recompense
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were amended by section [31](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131655) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 129 heading: amended, on 1 April 1988, pursuant to [section 31](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131655) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 129(1): amended, on 1 April 1988, by [section 31(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131655) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 129(1): amended, on 1 April 1988, by [section 31(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131655) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 129(2): amended, on 1 April 1988, by [section 31(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131655) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -2656,7 +2536,7 @@ The Board shall give to each constituent local authority a copy of the administr
 
 <details><summary>Amendment history</summary>
 
-- Section 129A was inserted by section [24](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 129A: inserted, on 21 October 1959, by [section 24](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
@@ -2666,9 +2546,7 @@ The Board shall give to each constituent local authority a copy of the administr
 
 <details><summary>Amendment history</summary>
 
-- Subsection (6) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59), by substituting the words “Parts 26 and 29 of the Local Government Act 1974 and sections 202, 206, 207, and 208 of the Public Works Act 1928” for the former words.
-- Subsection (7) was inserted, as from 19 November 1948, by section [2(3)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
-- Section 130 was repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 130: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -2678,21 +2556,28 @@ The Board shall give to each constituent local authority a copy of the administr
 
 <a id="DLM232439"></a>
 
-#### 131 [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) to apply to construction of works
+#### 131 Public Works Act 1981 to apply to construction of works
 
 Every Board in carrying out or executing any works it is empowered to undertake pursuant to this or any other Act shall have and may exercise all the powers and authorities given to local authorities by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
+
+<details><summary>Amendment history</summary>
+
+- Section 131 heading: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 131: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+
+</details>
 
 <a id="DLM232440"></a>
 
 #### 132 Powers of Boards to enter for survey and investigation
 
-(1) The provisions of sections [110](../1981/35-public-works-act-1981.md#DLM46996), [111](../1981/35-public-works-act-1981.md#DLM46998), and [112](../1981/35-public-works-act-1981.md#DLM47307) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) shall apply in respect of works which a Board is authorised to undertake and to the carrying out of any of a Board's functions as if references in those sections to the Minister of Works and Development were references to the Board.
+(1) The provisions of [sections 110](../1981/35-public-works-act-1981.md#DLM46996), [111](../1981/35-public-works-act-1981.md#DLM46998), and [112](../1981/35-public-works-act-1981.md#DLM47307) of the Public Works Act 1981 shall apply in respect of works which a Board is authorised to undertake and to the carrying out of any of a Board's functions as if references in those sections to the Minister of Works and Development were references to the Board.
 
-(2) For the purposes of taking levels or making surveys or inspections, any person authorised under section [110](../1981/35-public-works-act-1981.md#DLM46996) or section [111](../1981/35-public-works-act-1981.md#DLM46998) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (as applied by subsection [(1)](#DLM232440) of this section) may examine any dam, weir, sluice, flood gate, or stopbank, or any other work erected in or upon any watercourse, and open or raise any flood gate or sluice, and make any soundings, or bore the bed or channel of any part of any watercourse.
+(2) For the purposes of taking levels or making surveys or inspections, any person authorised under [section 110](../1981/35-public-works-act-1981.md#DLM46996) or [section 111](../1981/35-public-works-act-1981.md#DLM46998) of the Public Works Act 1981 (as applied by subsection (1) of this section) may examine any dam, weir, sluice, flood gate, or stopbank, or any other work erected in or upon any watercourse, and open or raise any flood gate or sluice, and make any soundings, or bore the bed or channel of any part of any watercourse.
 
 <details><summary>Amendment history</summary>
 
-- Section 132 substituted, as from 16 December 1983, by section 14 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 132: replaced, on 16 December 1983, by section 14 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -2702,24 +2587,23 @@ Every Board in carrying out or executing any works it is empowered to undertake 
 
 (1) Subject to the provisions of this section, every Board may for the purposes of this Act, by itself, its engineers, officers, agents, and workmen,—
 
-- (a) Cleanse, repair, or otherwise maintain in a due state of efficiency any watercourse or outfall for water, either within or outside its district, or any bank, dam, groyne, or other defence against water:
-- (b) Deepen, widen, straighten, divert, or otherwise improve any watercourse or outfall for water, either within or outside its district, or remove any groynes, stopbanks, dams, weirs, trees, plants, or debris, or any other obstructions whatsoever to watercourses or outfalls for water or to the free flow of flood waters in existing flood channels, or raise, widen, or otherwise improve any defence against water:
-- (c) In such manner and of such materials as it thinks necessary or proper, make any new watercourse or new outfall for water and cause the same to communicate with the sea or any arm thereof, or with any other watercourse or a lake, either within or outside its district, or erect any new defence against water, or carry out any other work it thinks necessary or desirable for the purpose of controlling or preventing damage by flood waters:
-- (d) Divert, impound, or take away any water from any watercourse.
+- (a) cleanse, repair, or otherwise maintain in a due state of efficiency any watercourse or outfall for water, either within or outside its district, or any bank, dam, groyne, or other defence against water:
+- (b) deepen, widen, straighten, divert, or otherwise improve any watercourse or outfall for water, either within or outside its district, or remove any groynes, stopbanks, dams, weirs, trees, plants, or debris, or any other obstructions whatsoever to watercourses or outfalls for water or to the free flow of flood waters in existing flood channels, or raise, widen, or otherwise improve any defence against water:
+- (c) in such manner and of such materials as it thinks necessary or proper, make any new watercourse or new outfall for water and cause the same to communicate with the sea or any arm thereof, or with any other watercourse or a lake, either within or outside its district, or erect any new defence against water, or carry out any other work it thinks necessary or desirable for the purpose of controlling or preventing damage by flood waters:
+- (d) divert, impound, or take away any water from any watercourse.
 
 (2) Except in the case of urgent work to meet an emergency, where a Catchment Board proposes to exercise any of the powers referred to in the last preceding subsection in any drainage district or river district, or in respect of any watercourse or defence against water which is under the control of any local authority or other public body, the following provisions shall apply:
 
-- (a) The Catchment Board shall give to the Drainage Board, River Board, local authority, or other public body as the case may be, not less than one month's notice in writing of its intention, and with such notice shall supply full particulars of its proposals:
-- (b) If the Catchment Board does not within the period of the notice receive any objection in writing from the Drainage Board, River Board, local authority, or other public body to which the notice was given, it may forthwith carry out its proposals:
-- (c) If any such objection is received and agreement cannot be reached between the Catchment Board and the Drainage Board, River Board, local authority, or other public body aforesaid, the Catchment Board shall refer the matter to the Minister, whose decision shall be final.
+- (a) the Catchment Board shall give to the Drainage Board, River Board, local authority, or other public body, as the case may be, not less than 1 month's notice in writing of its intention, and with such notice shall supply full particulars of its proposals:
+- (b) if the Catchment Board does not within the period of the notice receive any objection in writing from the Drainage Board, River Board, local authority, or other public body to which the notice was given, it may forthwith carry out its proposals:
+- (c) if any such objection is received and agreement cannot be reached between the Catchment Board and the Drainage Board, River Board, local authority, or other public body aforesaid, the Catchment Board shall refer the matter to the Minister, whose decision shall be final.
 
-(3) No Catchment Board shall be entitled to exercise any of its powers in any reserve or catchment area vested in any local authority or public body for water supply purposes or in respect of any watercourse adjacent to any such reserve or area as aforesaid without the consent of the local authority or public body:
+(3) No Catchment Board shall be entitled to exercise any of its powers in any reserve or catchment area vested in any local authority or public body for water supply purposes or in respect of any watercourse adjacent to any such reserve or area as aforesaid without the consent of the local authority or public body.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the word “Authority” for the word “Council”.
-- The word “Minister” was in turn substituted, as from 1 April 1988, for the word “Authority” pursuant to section [52(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131677) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- The proviso to subsection (3) was repealed, as from 16 December 1988, by section 2(b) Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).
+- Section 133(2)(c): amended, on 1 April 1988, pursuant to [section 52(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131677) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 133(3) proviso: repealed, on 16 December 1988, by section 2(b) of the Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).
 
 </details>
 
@@ -2731,30 +2615,42 @@ Every Board in carrying out or executing any works it is empowered to undertake 
 
 (2) Subject to the provisions of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), every Board may destroy, or make grants for the destruction of, any deer or other animals which in its opinion are likely to destroy or damage any trees, shrubs, plants, or grasses the existence of which may tend to mitigate soil erosion or to promote soil conservation or the control of floods.
 
+<details><summary>Amendment history</summary>
+
+- Section 134(2): amended, on 1 April 1954, pursuant to [section 73(1)](../1953/31-wildlife-act-1953.md#DLM278542) of the Wildlife Act 1953 (1953 No 31).
+
+</details>
+
 <a id="DLM232447"></a>
 
 #### 135 Incidental powers of Boards
 
 Every Board shall, in addition to any other powers given to it by this Act, have and possess the following powers, that is to say, it may—
 
-- (a) Take, in manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or purchase, or otherwise acquire and hold any land, or any estate or interest therein, within or outside its district, which in its opinion may be necessary or convenient for the carrying out of any of those powers or functions:
-- (b) Without any previous payment, tender, or deposit, enter upon and use any land within its district for the purpose of taking therefrom any earth, clay, stone, boulders, gravel, sand, and other material:
-- (c) At all reasonable times, by itself, its engineers, officers, agents, and workmen, and with or without vehicles, loaded or unloaded, enter into and pass through and over any lands within its district for the purpose of constructing, reconstructing, altering, repairing, and maintaining any works under this or any other Act, and for that purpose may make on those lands temporary roads or approaches to the works, doing thereby no unnecessary or avoidable damage to the lands:
-- (d) Lay or deposit on any lands within its district any materials whatsoever to be used in connection with any works under this or any other Act, and erect on any such lands any temporary shelter for any workmen or other persons, causing thereby as little damage or inconvenience as may be:
-- (e) Deposit on any land within its district any spoil from any works constructed under this or any other Act, or removed from any watercourse in the cleansing, repairing, maintaining, or improving of the watercourse:
-- (f) Break up the soil of any roads, streets, ways, or footpaths and excavate and sink trenches, and do all such other matters and things as it deems expedient, necessary, or proper for making, cleansing, repairing, maintaining, or improving any watercourse or other works to be made, done, or provided by the Board.
+- (a) take, in manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or purchase, or otherwise acquire and hold any land, or any estate or interest therein, within or outside its district, which in its opinion may be necessary or convenient for the carrying out of any of those powers or functions:
+- (b) without any previous payment, tender, or deposit, enter upon and use any land within its district for the purpose of taking therefrom any earth, clay, stone, boulders, gravel, sand, and other material:
+- (c) at all reasonable times, by itself, its engineers, officers, agents, and workmen, and with or without vehicles, loaded or unloaded, enter into and pass through and over any lands within its district for the purpose of constructing, reconstructing, altering, repairing, and maintaining any works under this or any other Act, and for that purpose may make on those lands temporary roads or approaches to the works, doing thereby no unnecessary or avoidable damage to the lands:
+- (d) lay or deposit on any lands within its district any materials whatsoever to be used in connection with any works under this or any other Act, and erect on any such lands any temporary shelter for any workmen or other persons, causing thereby as little damage or inconvenience as may be:
+- (e) deposit on any land within its district any spoil from any works constructed under this or any other Act, or removed from any watercourse in the cleansing, repairing, maintaining, or improving of the watercourse:
+- (f) break up the soil of any roads, streets, ways, or footpaths and excavate and sink trenches, and do all such other matters and things as it deems expedient, necessary, or proper for making, cleansing, repairing, maintaining, or improving any watercourse or other works to be made, done, or provided by the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 135(a): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+
+</details>
 
 <a id="DLM232448"></a>
 
 #### 136 Notice to authority concerned before interfering with roads, etc
 
-Before interfering with any road, street, or footpath, or any other public work of whatsoever kind under the control of any local authority or other public body, every Board shall give not less than one month's notice in writing to the local authority or other public body having control thereof:
+Before interfering with any road, street, or footpath, or any other public work of whatsoever kind under the control of any local authority or other public body, every Board shall give not less than 1 month's notice in writing to the local authority or other public body having control thereof:
 
-Provided that this section shall not apply in respect of the carrying out by any Board of urgent work to meet an emergency.
+provided that this section shall not apply in respect of the carrying out by any Board of urgent work to meet an emergency.
 
 <details><summary>Amendment history</summary>
 
-- Section 136 was amended, as from 1 April 1988, by section [32](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131656) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 136: amended, on 1 April 1988, by [section 32](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131656) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -2764,16 +2660,16 @@ Provided that this section shall not apply in respect of the carrying out by any
 
 (1) Before constructing any work through or upon private land, every Board shall—
 
-- (a) Deposit for public inspection at the office of the Board, and, where that office is outside the district, also at some place within the district, a plan and description of the work, showing how it affects the land; and
-- (b) Give notice in writing to the occupier of the land, and also to the owner when known, of the Board's intention to construct the work, referring in the notice to the plan and description aforesaid and stating where they are on view, and calling upon him to lodge with the Board within one month after the date of the notice his objections (if any) in writing to the proposed work not being objections to the amount or payment of compensation.
+- (a) deposit for public inspection at the office of the Board, and, where that office is outside the district, also at some place within the district, a plan and description of the work, showing how it affects the land; and
+- (b) give notice in writing to the occupier of the land, and also to the owner when known, of the Board's intention to construct the work, referring in the notice to the plan and description aforesaid and stating where they are on view, and calling upon him to lodge with the Board within 1 month after the date of the notice his objections (if any) in writing to the proposed work not being objections to the amount or payment of compensation.
 
-(2) If within that period of one month no such objection is lodged the Board may forthwith proceed with the work.
+(2) If within that period of 1 month no such objection is lodged the Board may forthwith proceed with the work.
 
 (3) If any such objection is lodged and agreement cannot be reached between the Board and the objector, the Board, after consultation with the objector, shall appoint an independent assessor and refer the matter to that assessor.
 
 (3A) After giving the Board and the objector an opportunity to be heard, the assessor shall consider the matter fairly and without bias, make a decision on it, and supply the Board and the objector with a written copy of the decision and the reasons for it.
 
-(3B) Subject to section [33B](#DLM231051) of this Act, every decision under subsection [(3A)](#DLM232450) of this section shall be final.
+(3B) Subject to [section 33B](#DLM231051), every decision under subsection (3A) shall be final.
 
 (4) Nothing in this section shall apply in respect of the carrying out by any Board of urgent work to meet an emergency.
 
@@ -2781,10 +2677,11 @@ Provided that this section shall not apply in respect of the carrying out by any
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 17 November 1964, by section 7 Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59), by inserting the words “not being objections to the amount or payment of compensation”.
-- Subsection (3) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the word “Authority” for the word “Council”.
-- Subsection (3) was substituted, and subsections (3A) and (3B) were inserted, as from 1 April 1988, by section [33](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131657) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (5) was inserted by section [25](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 137(1)(b): amended, on 17 November 1964, by section 7 of the Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
+- Section 137(3): replaced, on 1 April 1988, by [section 33](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131657) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 137(3A): inserted, on 1 April 1988, by [section 33](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131657) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 137(3B): inserted, on 1 April 1988, by [section 33](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131657) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 137(5): inserted, on 21 October 1959, by [section 25](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
@@ -2804,9 +2701,15 @@ Any land purchased by a Board may, with the approval of the Minister, be paid fo
 
 #### 140 Leasing powers of Boards
 
-In addition to any leasing powers conferred on a Board by any special Act, every Board is hereby declared to be a leasing authority within the meaning of the [Public Bodies Leases Act 1969](../1969/141-public-bodies-leases-act-1969.md#DLM394841), and shall have and may exercise the powers conferred on leasing authorities by that Act.
+In addition to any leasing powers conferred on a Board by any special Act, every Board is hereby declared to be a leasing authority within the meaning of the [Public Bodies Leases Act 1969](../1969/141-public-bodies-leases-act-1969.md#DLM394841) and shall have and may exercise the powers conferred on leasing authorities by that Act.
 
-### Supervision of drainage boards, river boards, and local authorities
+<details><summary>Amendment history</summary>
+
+- Section 140: amended, on 1 January 1970, pursuant to [section 28(1)(a)](../1969/141-public-bodies-leases-act-1969.md#DLM395424) of the Public Bodies Leases Act 1969 (1969 No 141).
+
+</details>
+
+### Supervision of Drainage Boards, River Boards, and local authorities
 
 <a id="DLM232459"></a>
 
@@ -2814,9 +2717,9 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 (1) Every Catchment Board shall, as soon as may be after it has been constituted and not later than such date as may be appointed by the Minister of Local Government, prepare and submit to that Minister a report as to the advisability of—
 
-- (a) Altering the boundaries of, or abolishing, any internal drainage district or river district; or
-- (b) Uniting any 2 or more internal drainage districts or river districts; or
-- (c) Constituting any new internal drainage district or river district.
+- (a) altering the boundaries of, or abolishing, any internal drainage district or river district; or
+- (b) uniting any 2 or more internal drainage districts or river districts; or
+- (c) constituting any new internal drainage district or river district.
 
 (2) Any Catchment Board may at any subsequent time prepare and submit a further report to the Minister of Local Government as to any of the matters referred to in the last preceding subsection.
 
@@ -2826,7 +2729,12 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) to (4) were amended, as from 1 April 1988, by section [34](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131658) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(1): amended, on 1 April 1988, by [section 34(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131658) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(1): amended, on 1 April 1988, by [section 34(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131658) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(2): amended, on 1 April 1988, by [section 34(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131658) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(3): amended, on 1 April 1988, by [section 34(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131658) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(4): amended, on 1 April 1988, by [section 34(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131658) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(4): amended, on 1 April 1988, by [section 34(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131658) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -2834,13 +2742,13 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 #### 142 Reorganisation and abolition of internal drainage and river districts
 
-(1) Notwithstanding anything to the contrary in the [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976), or the [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771), any internal drainage districts or river districts may be constituted, united, abolished, or altered upon the petition of a Catchment Board presented pursuant to the last preceding section.
+(1) Notwithstanding anything to the contrary in the [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) or the [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771), any internal drainage districts or river districts may be constituted, united, abolished, or altered upon the petition of a Catchment Board presented pursuant to the last preceding section.
 
 (2) The [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) and the [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771) shall, so far as applicable and with the necessary modifications, apply to any such petition, and proceedings may be taken thereon as if the petition were a petition to the like effect presented by a Drainage Board or River Board, or by persons entitled pursuant to either of those Acts to present such a petition.
 
-(3) Where any drainage district is abolished or where the boundaries of any drainage district are altered, any award made under the provisions of section [87](../1908/96-land-drainage-act-1908.md#DLM167368) of the [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) may, notwithstanding anything to the contrary in that section, apportion any of the property, debts, liabilities, and engagements of the Drainage Board to any Catchment Board, and thereupon the property, debts, liabilities, and engagements so apportioned shall be the property, debts, liabilities, and engagements of that Catchment Board.
+(3) Where any drainage district is abolished or where the boundaries of any drainage district are altered, any award made under the provisions of [section 87](../1908/96-land-drainage-act-1908.md#DLM167368) of the Land Drainage Act 1908 may, notwithstanding anything to the contrary in that section, apportion any of the property, debts, liabilities, and engagements of the Drainage Board to any Catchment Board, and thereupon the property, debts, liabilities, and engagements so apportioned shall be the property, debts, liabilities, and engagements of that Catchment Board.
 
-(4) Where any river district is abolished, any award made under the provisions of section [6](../1910/23-river-boards-amendment-act-1910.md#DLM176950) of the [River Boards Amendment Act 1910](../1910/23-river-boards-amendment-act-1910.md#DLM176937) may, notwithstanding anything to the contrary in that section, apportion any of the property, debts, liabilities, and engagements of the River Board to any Catchment Board, and thereupon the property, debts, liabilities, and engagements so apportioned shall be the property, debts, liabilities, and engagements of that Catchment Board.
+(4) Where any river district is abolished, any award made under the provisions of [section 6](../1910/23-river-boards-amendment-act-1910.md#DLM176950) of the River Boards Amendment Act 1910 may, notwithstanding anything to the contrary in that section, apportion any of the property, debts, liabilities, and engagements of the River Board to any Catchment Board, and thereupon the property, debts, liabilities, and engagements so apportioned shall be the property, debts, liabilities, and engagements of that Catchment Board.
 
 (5) Where under the provisions of this section any debts, liabilities, or engagements of a Drainage Board or River Board are apportioned to a Catchment Board, the Catchment Board may continue to levy any special rate previously made by the Drainage Board or River Board as security for any loan the liability for which is assumed by the Catchment Board, but such rate shall not become a charge upon any additional area.
 
@@ -2858,13 +2766,12 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 (5) *\[Repealed\]*
 
-(6) Nothing in subsection [(3)](#DLM232462) of this section shall apply with respect to the carrying out of urgent work to meet an emergency.
+(6) Nothing in subsection (3) shall apply with respect to the carrying out of urgent work to meet an emergency.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59), by inserting the words “, the Local Government Act 1979”.
-- Subsection (5) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the word “Authority” for the word “Council”.
-- Subsection (5) was repealed, as from 16 December 1988, by section 2(c) Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).
+- Section 143(2): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 143(5): repealed, on 16 December 1988, by section 2(c) of the Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).
 
 </details>
 
@@ -2874,8 +2781,7 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 <details><summary>Amendment history</summary>
 
-- Section 144 was amended, as from 1 April 1988, by section [34(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131658) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by substituting the words “Minister of Local Government” for the word “Authority”.
-- Section 144 was repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 144: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -2887,14 +2793,14 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 #### 145 Compensation for injury or damage
 
-(1) Every person having any estate or interest in any land taken by any Board for any of the purposes of this Act or injuriously affected thereby, or damaged or injuriously affected by the construction of any works by any Board, or suffering any damage or injurious affection from the exercise by any Board of any other power conferred on it (not being a power conferred by or under section [149](#DLM232486) or paragraphs [(b)](#DLM232802), [(e)](#DLM232802), [(f)](#DLM232802), and [(g)](#DLM232802) of subsection (1) of section 150 of this Act), shall be entitled to full compensation for the same from the Board.
+(1) Every person having any estate or interest in any land taken by any Board for any of the purposes of this Act or injuriously affected thereby, or damaged or injuriously affected by the construction of any works by any Board, or suffering any damage or injurious affection from the exercise by any Board of any other power conferred on it (not being a power conferred by or under [section 149](#DLM232486) or paragraphs (b), (e), (f), and (g) of subsection (1) of [section 150](#DLM232802)), shall be entitled to full compensation for the same from the Board.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section [26(a)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsection (2) was repealed by section [26(b)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 145(1): amended, on 21 October 1959, by [section 26(a)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 145(2): repealed, on 21 October 1959, by [section 26(b)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
@@ -2904,10 +2810,7 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 <details><summary>Amendment history</summary>
 
-- Section 145A was inserted by section [27(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Section 145A was substituted, as from 14 December 1962, by section 11 Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
-- The word “Authority” was substituted, as from 1 April 1984, for the word “Council” pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 145 was repealed, as from 1 April 1988, by section [35](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131659) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 145A: repealed, on 1 April 1988, by [section 35(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131659) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -2917,18 +2820,21 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 #### 145B Procedure in respect of compensation claims
 
-All claims under this Act for compensation shall be made and determined within the time and in the manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in respect of lands taken under that Act or in respect of damage suffered from the exercise of any powers conferred by that Act, and the provisions of that Act shall apply accordingly:
+All claims under this Act for compensation shall be made and determined within the time and in the manner provided by the [Public Works Act 1981](../1969/141-public-bodies-leases-act-1969.md#DLM394841) in respect of lands taken under that Act or in respect of damage suffered from the exercise of any powers conferred by that Act, and the provisions of that Act shall apply accordingly:
 
-Provided that:
+provided that:
 
-- (a) In determining the amount of compensation to be awarded on a claim in respect of any work or operation under this Act (whether for land taken or injuriously affected or otherwise), being a work or operation in respect of which the land is or is proposed to be rated according to a system of differential rating based on benefit to that land from the work or operation, the Land Valuation Tribunal shall not take into account the matters referred to in paragraph [(e)](../1981/35-public-works-act-1981.md#DLM46358) of subsection (1) of section 62 of the Public Works Act 1981:
-- (b) No compensation shall be payable in respect of the controlling of the lighting of fires, unless the owner or occupier of the land has applied in proper form for a permit to light a fire on the land and the application has been refused, and he has followed and exhausted every right of appeal given to him by any Act, regulation, or bylaw relating to applications which have been refused:
-- (c) No compensation shall be payable in respect of any measure designed to control soil erosion in any case where failure to apply that measure of control would leave insufficient vegetative coverage of the soil to control movement by natural agency of land surface materials.
+- (a) in determining the amount of compensation to be awarded on a claim in respect of any work or operation under this Act (whether for land taken or injuriously affected or otherwise), being a work or operation in respect of which the land is or is proposed to be rated according to a system of differential rating based on benefit to that land from the work or operation, the Land Valuation Tribunal shall not take into account the matters referred to in paragraph (e) of subsection (1) of [section 62](../1981/35-public-works-act-1981.md#DLM46358) of the Public Works Act 1981:
+- (b) no compensation shall be payable in respect of the controlling of the lighting of fires, unless the owner or occupier of the land has applied in proper form for a permit to light a fire on the land and the application has been refused, and he has followed and exhausted every right of appeal given to him by any Act, regulation, or bylaw relating to applications which have been refused:
+- (c) no compensation shall be payable in respect of any measure designed to control soil erosion in any case where failure to apply that measure of control would leave insufficient vegetative coverage of the soil to control movement by natural agency of land surface materials.
 
 <details><summary>Amendment history</summary>
 
-- Section 145B was inserted by section [27(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Paragraph (a) of the proviso was amended by section [2(4)](../1968/42-land-valuation-proceedings-amendment-act-1968.md#DLM388230) Land Valuation Proceedings Amendment Act 1968 (1968 No 42) and section 208 Rating Powers Act 1988 (1988 No 97).
+- Section 145B: inserted, on 21 October 1959, by [section 27(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 145B: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 145B proviso paragraph (a): amended, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 145B proviso paragraph (a): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 145B proviso paragraph (a): amended, on 23 December 1977, pursuant to [section 6(7A)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 
 </details>
 
@@ -2936,11 +2842,13 @@ Provided that:
 
 #### 146 Board may pay for private works used by it
 
-In any case where a Board is of opinion that any defence against water constructed by any person is likely to be required for or of substantial benefit to the efficient carrying out of the Board's scheme and the owner thereof is not entitled to claim compensation in respect thereof under sections [145](#DLM232470) and [145B](#DLM232478) of this Act, the Board may pay to the owner of that defence against water a proportion of the cost thereof.
+In any case where a Board is of opinion that any defence against water constructed by any person is likely to be required for or of substantial benefit to the efficient carrying out of the Board's scheme and the owner thereof is not entitled to claim compensation in respect thereof under [sections 145](#DLM232470) and [145B](#DLM232478), the Board may pay to the owner of that defence against water a proportion of the cost thereof.
 
 <details><summary>Amendment history</summary>
 
-- Section 146 was amended by section [36](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131660) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 146: amended, on 1 April 1988, by [section 36(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131660) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 146: amended, on 1 April 1988, by [section 36(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131660) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 146: amended, on 21 October 1959, by [section 27(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
@@ -2962,27 +2870,19 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 ## Part 8 Bylaws
 
+<details><summary>Amendment history</summary>
+
+- Part 8: repealed, on 1 October 1991, pursuant to [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+
+</details>
+
 <a id="DLM232486"></a>
 
 #### 149 Power to make bylaws for the protection of watercourses and defences against water
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 7(1) Soil Conservation and Rivers Control Amendment Act 1972, by inserting the words “or Catchment Commission”.
-- Subsection (1) was further amended by section 7(2) Soil Conservation and Rivers Control Amendment Act 1972 by inserting the words “or catchment area”.
-- Subsection (1) was further amended, as from 1 April 1988, by section [43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “or Catchment Commission”.
-- Subsections (1)(a), (c) to (h), (j) and (l) to (n) were amended by section [13(1)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249209) Soil Conservation and Rivers Control Amendment Act 1948, by omitting the words “under the control of the Board”.
-- Subsection (1)(b) was substituted by section [13(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249209) Soil Conservation and Rivers Control Amendment Act 1948.
-- Subsection (1)(b) was amended, as from 16 December 1998, by section 2(d) Soil Conservation and Rivers Control Amendment (No 2) 1988 (1988 No 212), by omitting the words “or catchment area”.
-- Subsection (1)(i), as amended by section [13(1)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249209) Soil Conservation and Rivers Control Amendment Act 1948, was substituted by section [28(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (1)(j) was amended by section [28(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959, by inserting the words “and prohibiting or regulating …”.
-- Subsection (1)(m) was amended by section [27(3)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959, by substituting the words “Prohibiting or regulating” for the word “regulating”.
-- Subsection (1)(o) was inserted by section [27(4)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsection (1)(o) was substituted by section 2(1) Soil Conservation and Rivers Control Amendment Act 1980.
-- Subsections (2) and (3) were inserted by section [13(3)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249209) Soil Conservation and Rivers Control Amendment Act 1948.
-- Subsection (2) was amended by section 7(1) and (2) Soil Conservation and Rivers Control Amendment 1972, by inserting the words “or Catchment Commission” and “or catchment area”.
-- Subsection (2) was further amended, as from 1 April 1988, by section [43(2)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48), by omitting the words “or catchment area”.
-- Section 149 was repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 149: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -2994,15 +2894,7 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 7(1) Soil Conservation and Rivers Control Amendment Act 1972, by inserting the words “or Catchment Commission”.
-- Subsection (1) was further amended, as from 1 April 1988, by section [43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “or Catchment Commission”.
-- The proviso to subsection (1)(a) was inserted, as from 1 April 1979, by section [69(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) Forest and Rural Fires Act 1977.
-- Subsections (1)(c) and (d) were repealed by section [39(b)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Subsections (1)(f) and (g) were inserted by section [4(2)](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240829) Soil Conservation and Rivers Control Amendment Act 1946.
-- Subsections (1) and (2) were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Subsection (3) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the word “Authority” for the word “Council”.
-- Subsection (3) was repealed, as from 1 April 1988, by section [37](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131661) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsections (4) to (6) were repealed, as from 21 October 1959, by section [29(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 150: repealed, on 1 October 1991, pursuant to [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -3014,8 +2906,7 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 <details><summary>Amendment history</summary>
 
-- Section 150A was inserted, as from 21 October 1959, by section [29(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- Sections 150A to 152A were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 150A: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -3027,10 +2918,7 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 <details><summary>Amendment history</summary>
 
-- Section 151 was amended, as from 1 April 1988, by section [43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48), by omitting the words “or Catchment Commission”.
-- Section 151 was amended by section 7(1) Soil Conservation and Rivers Control Amendment Act 1972.
-- Section 151 was amended by section 15(a) and (b) Soil Conservation and Rivers Control Amendment Act 1983, by substituting the expressions “$1,000” and “$100” for the expressions “$100 and $10” and “$10”.
-- Sections 150A to 152A were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 151: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -3042,11 +2930,7 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended by section 7(2) Soil Conservation and Rivers Control Amendment Act 1972 by inserting the words “or catchment area”.
-- Subsection (1)(a) was further amended, as from 1 April 1988, by section [43(2)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “or catchment area”.
-- Subsections (1)(a) and (c) were amended by section 7(1) Soil Conservation and Rivers Control Amendment Act 1972 by inserting the words “or Catchment Commission”.
-- Subsections (1)(a) and (c) were further amended, as from 1 April 1988, by section [43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “or Catchment Commission”.
-- Sections 150A to 152A were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 152: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -3058,9 +2942,7 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 <details><summary>Amendment history</summary>
 
-- Section 152A was inserted by section [30](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959.
-- In section 152A the Mining Act 1971 and the Coal Mines Act 1979, being the corresponding enactments in force, were substituted for the repealed Mining Act 1926 and the repealed Coal Mines Act 1925, respectively.
-- Sections 150A to 152A were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 152A: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -3074,16 +2956,19 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 <a id="DLM232832"></a>
 
-#### 153 Obstruction of *Minister* or Boards
+#### 153 Obstruction of Minister or Boards
 
-(1) Every person commits an offence and is liable to a fine not exceeding $100 who prevents the Minister or any Board or any member or officer of the Minister or of any Board or any other person duly authorised or employed by the Minister or by any Board, from carrying out any provision of this Act or doing any work or thing authorised thereby, or who obstructs or impedes the Minister or any Board, member, officer, or other person as aforesaid in carrying out any such provision or in doing any such work or thing.
+(1) Every person commits an offence and is liable to a fine not exceeding $100 who prevents the Minister or any Board, or any member or officer of the Minister or of any Board or any other person duly authorised or employed by the Minister or by any Board, from carrying out any provision of this Act or doing any work or thing authorised thereby, or who obstructs or impedes the Minister or any Board, member, officer, or other person as aforesaid in carrying out any such provision or in doing any such work or thing.
 
 (2) Every person commits an offence and is liable to a fine not exceeding $100 who wilfully destroys, removes, pulls down, injures, or defaces any board, placard, or notice set up, made, or published under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 12 Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125), sections 7(1) and 16(a) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), sections [38](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131662) and section [43(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (2) was amended by section 16(b) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 153 heading: amended, on 1 April 1988, by [section 38](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131662) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 153(1): amended, on 1 April 1988, by [section 38](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131662) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 153(1): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 153(1): amended, on 16 December 1983, by section 16(a) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 153(2): amended, on 16 December 1983, by section 16(b) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
 </details>
 
@@ -3093,14 +2978,17 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 (1) Every person who, without the written approval of the Minister or Board concerned, wilfully destroys or damages any watercourse or defence against water which is in any district or is under the control of the Minister or of any Board, or is constructed, established, or maintained under this Act by the Minister or by any Board, or who, without the written approval of the Minister or Board concerned, wilfully destroys or damages any plantation or work under the control of the Minister or of any Board, commits an offence and is liable to a fine not exceeding $10,000.
 
-(2) Every person who, without the written approval of the Minister or Board concerned, destroys or damages any watercourse or defence against water which is in any district or is under the control of the Minister or of any Board or is constructed, established, or maintained under this Act by the Minister or by any Board, or who, without the written approval of the Minister or Board concerned, destroys or damages any plantation or work under the control of the Minister or of any Board, or who allows any animal which he owns or has under his control to damage or destroy any tree, shrub, or plant forming part of a defence against water, being a defence that is under the control of the Minister, or Board, whether or not he has been guilty of an offence against this section, shall be liable to pay to the Minister or to the Board, as the case may be, the whole cost of restoring or repairing the damage or injury; and the amount thereof shall be recoverable as a debt due to the Minister or to the Board, as the case may be.
+(2) Every person who, without the written approval of the Minister or Board concerned, destroys or damages any watercourse or defence against water which is in any district or is under the control of the Minister or of any Board or is constructed, established, or maintained under this Act by the Minister or by any Board, or who, without the written approval of the Minister or Board concerned, destroys or damages any plantation or work under the control of the Minister or of any Board or who allows any animal which he owns or has under his control to damage or destroy any tree, shrub, or plant forming part of a defence against water, being a defence that is under the control of the Minister, Board, whether or not he has been guilty of an offence against this section, shall be liable to pay to the Minister or to the Board, as the case may be, the whole cost of restoring or repairing the damage or injury; and the amount thereof shall be recoverable as a debt due to the Minister or to the Board as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Section 154 was substituted by section 20 Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
-- Subsection (1) was amended by section 13 Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125), sections 7(1) and 17 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152), and section [38](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131662) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (2) was amended by section 13 Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125), section 5 Soil Conservation and Rivers Control Amendment Act 1969 (1969 No 14), and section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsections (1) and (2) were amended by section [43(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 154: replaced, on 22 October 1952, by section 20 of the Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+- Section 154(1): amended, on 1 April 1988, by [section 38](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131662) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 154(1): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 154(1): amended, on 16 December 1983, by section 17 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 154(2): amended, on 1 April 1988, by [section 38](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131662) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 154(2): amended, on 1 April 1988, by [section 43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 154(2): amended, on 22 August 1969, by section 5 of the Soil Conservation and Rivers Control Amendment Act 1969 (1969 No 14).
 
 </details>
 
@@ -3110,15 +2998,7 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 <details><summary>Amendment history</summary>
 
-- Section 155 was amended by section 14(a) Soil Conservation and Rivers Control Amendment Act 1962, by inserting words “or Catchment Commission”.
-- Section 155 was further amended, as from 1 April 1988, by section [43(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “or Catchment Commission”.
-- Subsection (1) was amended by section 14(b) Soil Conservation and Rivers Control Amendment Act 1962 by inserting the words “or area”.
-- Subsection (1) was further amended by section [14](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249210) Soil Conservation and Rivers Control Amendment Act 1948 by substituting the words “within its district” for the words “under the control of any Board”.
-- Subsection (1) was further amended by section 21(1) Soil Conservation and Rivers Control Amendment Act 1952 by inserting the words “or on land in … encroach or flow”.
-- Subsection (1) was further amended, as from 1 April 1988, by section [43(2)(b)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “or area”.
-- Subsection (2) was amended by section 21(2) Soil Conservation and Rivers Control Amendment Act 1952 by substituting the words “who fails to comply …. on summary conviction” for the words “who commits an offence against this section is liable”.
-- Subsection (2) was further amended by section 18 Soil Conservation and Rivers Control Amendment Act 1983 by substituting the words “not exceeding $2,000” for the words “of $200”.
-- Subsection 155 was repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 155: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -3130,15 +3010,21 @@ Any Board may purchase or otherwise acquire (but not by compulsory taking) any l
 
 All proceedings in respect of offences against this Act or against any regulations or bylaws made under this Act shall, unless the contrary is expressed, be taken in a summary way under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
+<details><summary>Amendment history</summary>
+
+- Section 156: amended, on 1 April 1958, pursuant to [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) of the Summary Proceedings Act 1957 (1957 No 87).
+
+</details>
+
 <a id="DLM232851"></a>
 
 #### 157 Time for prosecutions
 
-Section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall not apply with respect to any prosecution for an offence against this Act or against any regulation made under Part [1](#DLM230641) of this Act.
+[Section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957 shall not apply with respect to any prosecution for an offence against this Act or against any regulation made under [Part 1](#DLM230641) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 157 was substituted by section [31](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 157: replaced, on 21 October 1959, by [section 31](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
 
@@ -3152,8 +3038,8 @@ No Judge, District Court Judge, Justice, or Community Magistrate shall be deemed
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court Judge” were substituted for the word “Magistrate”, as from 1 April 1980, pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Section 158 was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76) by substituting the words “, Justice, or Community Magistrate” for the words “or Justice”.
+- Section 158: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 158: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -3165,8 +3051,10 @@ In all proceedings in which any Board is concerned under any Act relating to ban
 
 <details><summary>Amendment history</summary>
 
-- Section 159 was amended by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40), and section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Section 159 was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting the words “or Community Magistrate”.
+- Section 159 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 159: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 159: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 159: amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
 
 </details>
 
@@ -3184,17 +3072,17 @@ Any summons, writ, or other legal proceeding requiring to be served on any Board
 
 <details><summary>Amendment history</summary>
 
-- Section 161 was amended, as from 19 November 1948, by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 161: amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
 
 </details>
 
 <a id="DLM232863"></a>
 
-#### 162
+#### 162 Notice to be given to Boards of proposed actions
 
 <details><summary>Amendment history</summary>
 
-- Section 162 was repealed by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) Limitation Act 1950.
+- Section 162: repealed, on 1 January 1952, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 (1950 No 65).
 
 </details>
 
@@ -3212,7 +3100,7 @@ Every order, notice, or other document, requiring authentication by any Board sh
 
 <details><summary>Amendment history</summary>
 
-- Section 163 was amended by section [2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 163: amended, on 19 November 1948, by [section 2(2)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248876) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
 
 </details>
 
@@ -3236,7 +3124,8 @@ Every order, notice, or other document, requiring authentication by any Board sh
 
 <details><summary>Amendment history</summary>
 
-- Subsections (3) and (4) were amended by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 164(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 164(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -3250,11 +3139,14 @@ Where anything is omitted to be done or cannot be done at the time required by o
 
 #### 165A Loss or destruction of records, etc
 
-Where any rate book, valuation roll or list, ratepayers roll, or any book or document of any sort belonging to a Board or the Minister is required for immediate use but is destroyed or lost, a copy thereof sworn to be accurate on the oath of a responsible person may be used in its place; and, if there is no such copy available, the Governor-General may do such acts and things as he thinks best for repairing the loss and for providing for making a new book, roll, list, or document in place of that which was destroyed or lost as aforesaid; and, by Order in Council gazetted, may validate any book, roll, list, or other document so made and may define the time during which the book, roll, list, or document shall remain in force.
+Where any rate records, valuation roll or list, ratepayers roll, or any book or document of any sort belonging to a Board or the Minister is required for immediate use but is destroyed or lost, a copy thereof sworn to be accurate on the oath of a responsible person may be used in its place; and, if there is no such copy available, the Governor-General may do such acts and things as he thinks best for repairing the loss and for providing for making a new book, roll, list, or document in place of that which was destroyed or lost as aforesaid; and, by Order in Council gazetted, may validate any book, roll, list, or other document so made and may define the time during which the book, roll, list, or document shall remain in force.
 
 <details><summary>Amendment history</summary>
 
-- Section 165A was inserted by section [32](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48), and amended by section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) Auckland Harbour Bridge Authority Dissolution Amendment Act 1983 (1983 No 152) and sections [38](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131662) and section [43(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 165A: inserted, on 21 October 1959, by [section 32](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 165A: amended, on 1 April 1988, by [section 38](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131662) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 165A: amended, on 1 April 1988, by [section 43(2)(e)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 165A: amended, on 1 April 1968, pursuant to section 176(2) of the Rating Act 1967 (1967 No 123).
 
 </details>
 
@@ -3266,7 +3158,7 @@ Where any rate book, valuation roll or list, ratepayers roll, or any book or doc
 
 (2) The Governor-General may, by any such regulations, prescribe fines for the breach of any regulation, not exceeding $10 for any one offence.
 
-(3) Nothing in this section shall prejudice or affect the powers contained in sections [14](#DLM230699) and [15](#DLM230707) of this Act.
+(3) Nothing in this section shall prejudice or affect the powers contained in [sections 14](#DLM230699) and [15](#DLM230707).
 
 <a id="DLM232874"></a>
 
@@ -3274,8 +3166,7 @@ Where any rate book, valuation roll or list, ratepayers roll, or any book or doc
 
 <details><summary>Amendment history</summary>
 
-- Section 167 was amended, as from 1 January 1951, by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950 (1950 No 3) by substituting the reference to the House of Representatives for a reference to both Houses of Parliament.
-- Section 167 was repealed, as from 19 December 1989, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
+- Section 167: repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
 
@@ -3283,13 +3174,11 @@ Where any rate book, valuation roll or list, ratepayers roll, or any book or doc
 
 <a id="DLM232877"></a>
 
-#### 168 Board not to construct works on tidal waters without sanction of Minister of Transport
+#### 168 Board not to construct works on tidal waters without Governor-General's sanction
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were amended, as from 1 September 1972, by section 6(2)(a) Ministry of Transport Amendment Act 1972 (1972 No 4) by substituting the reference to the Minister of Transport for a reference to the Minister of Marine (as substituted for the words “Governor-General in Council” by section 6 Soil Conservation and Rivers Control Amendment Act 1969).
-- In section 168 sections 176 to 182 of the Harbours Act 1950, being the corresponding enactments in force, were substituted for sections 169-176 of the repealed Harbours Act 1923.
-- Section 168 was repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 168: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -3301,16 +3190,15 @@ Where any rate book, valuation roll or list, ratepayers roll, or any book or doc
 
 (1) Nothing in this Act shall—
 
-- (a) Authorise any Board to interfere with any public work executed or carried on by, or under the control of, the Government without the previous written consent and approval of the Minister under whose control the work is being executed or carried on; or
-- (b) Prejudice or affect any power or authority vested in Her Majesty, or in the Governor-General, or in any Minister or other person on behalf of Her Majesty or the Governor-General, under any Act authorising the erection, construction, carrying on, or maintenance of any work.
+- (a) authorise any Board to interfere with any public work executed or carried on by, or under the control of, the Government without the previous written consent and approval of the Minister under whose control the work is being executed or carried on; or
+- (b) prejudice or affect any power or authority vested in Her Majesty, or in the Governor-General, or in any Minister or other person on behalf of Her Majesty or the Governor-General, under any Act authorising the erection, construction, carrying on, or maintenance of any work.
 
-(2) In giving any consent and approval under the last preceding subsection the Minister, may impose such conditions as he thinks fit for the protection and safety of the public work.
+(2) In giving any consent and approval under the last preceding subsection the Minister may impose such conditions as he thinks fit for the protection and safety of the public work.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1)(a) and (2) were amended, as from 21 November 1973, by section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44), by substituting the words “Minister of Works and Development” for the words “Minister of Works”.
-- Subsection (1)(a) was substituted, as from 1 April 1988, by section [39(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131663) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (2) was amended, as from 1 April 1988, by section [39(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131663) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by omitting the words “of Works and Development, or such other Minister as aforesaid”.
+- Section 169(1)(a): replaced, on 1 April 1988, by [section 39(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131663) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 169(2): amended, on 1 April 1988, by [section 39(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131663) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -3320,17 +3208,17 @@ Where any rate book, valuation roll or list, ratepayers roll, or any book or doc
 
 Except as expressly provided in this Act, nothing in this Act or in any regulations or bylaws under this Act shall in any way affect the interest of Her Majesty in any property of any kind belonging to or vested in Her Majesty:
 
-Provided that this Act and the regulations and bylaws thereunder shall apply to the interest of any lessee, licensee, or other person claiming an interest in any property of the Crown in the same manner as they apply to private property.
+provided that this Act and the regulations and bylaws thereunder shall apply to the interest of any lessee, licensee, or other person claiming an interest in any property of the Crown in the same manner as they apply to private property.
 
 <a id="DLM232886"></a>
 
 ## Schedule 1
 
-Section [25](#DLM230788)
+[s 25](#DLM230788)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 was repealed, as from 1 April 1988, by section [40](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131664) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Schedule 1: repealed, on 1 April 1988, by [section 40](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131664) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
 
@@ -3338,11 +3226,175 @@ Section [25](#DLM230788)
 
 ## Schedule 2
 
-Section [102(6)](#DLM232089)
+[s 102(6)](#DLM232089)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was inserted, as from 21 October 1959, by section [17(4)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Schedule 2 was repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Schedule 2: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Soil Conservation and Rivers Control Act 1941. The reprint incorporates all the amendments to the Act as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 19](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404064)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126)
+
+Local Government (Rating) Act 2002 (2002 No 6): [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501)
+
+Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [54(1)(a)](../2001/10-public-audit-act-2001.md#DLM88959)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
+
+Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212)
+
+Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
+
+Rating Powers Act 1988 (1988 No 97): sections 208(1), 209(1)
+
+[Soil Conservation and Rivers Control Amendment Act 1988](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131619) (1988 No 48)
+
+Soil Conservation and Rivers Control Amendment Act 1987 (1987 No 202)
+
+Local Government Official Information and Meetings Act 1987 (1987 No 174): [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614)
+
+Local Government Amendment Act 1986 (1986 No 21): [section 12](../1986/21-local-government-amendment-act-1986.md#DLM92851)
+
+Local Government Amendment Act 1985 (1985 No 60): [section 39(3)](../1985/60-local-government-amendment-act-1985.md#DLM75660)
+
+Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152)
+
+Soil Conservation and Rivers Control Amendment Act 1982 (1982 No 100)
+
+Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
+
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Soil Conservation and Rivers Control Amendment Act 1979 (1979 No 110)
+
+Local Government Amendment Act 1979 (1979 No 59): [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
+
+Public Finance Act 1977 (1977 No 65): section 155(b)
+
+Land Valuation Proceedings Amendment Act 1977 (1977 No 15): [section 6(7A)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575)
+
+Local Elections and Polls Act 1976 (1976 No 144): section 124(1)
+
+Counties Amendment Act 1974 (1974 No 8): section 9(2)
+
+Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91)
+
+Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26)
+
+Soil Conservation and Rivers Control Amendment Act 1971 (1971 No 129)
+
+Mining Act 1971 (1971 No 25): section 245
+
+Rating Amendment Act 1970 (1970 No 119): section 18(3)(b)
+
+Soil Conservation and Rivers Control Amendment Act 1970 (1970 No 43)
+
+Public Bodies Leases Act 1969 (1969 No 141): [section 28(1)(a)](../1969/141-public-bodies-leases-act-1969.md#DLM395424)
+
+Soil Conservation and Rivers Control Amendment Act 1969 (1969 No 14)
+
+Rating Act 1967 (1967 No 123): sections 176(2), 177(1)
+
+Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32)
+
+Soil Conservation and Rivers Control Amendment Act 1965 (1965 No 111)
+
+Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59)
+
+Local Authorities (Employment Protection) Act 1963 (1963 No 65): section 9(4)
+
+Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125)
+
+Soil Conservation and Rivers Control Amendment Act 1961 (1961 No 101)
+
+Public Bodies Contracts Act 1959 (1959 No 98): [section 5(2)](../1959/98-public-bodies-contracts-act-1959.md#DLM324234)
+
+[Soil Conservation and Rivers Control Amendment Act 1959](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323058) (1959 No 48)
+
+Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306)
+
+Local Authorities (Members' Contracts) Amendment Act 1957 (1957 No 60): section 2(3)
+
+Local Authorities Loans Act 1956 (1956 No 63): section 135(1)
+
+Local Government Loans Board Amendment Act 1954 (1954 No 75): section 8(1)
+
+Wildlife Act 1953 (1953 No 31): [section 73(1)](../1953/31-wildlife-act-1953.md#DLM278542)
+
+Local Elections and Polls Act 1953 (1953 No 16): sections 102, 103(1)
+
+Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38)
+
+Fees and Travelling Allowances Act 1951 (1951 No 79): [section 10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982)
+
+Limitation Act 1950 (1950 No 65): [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
+
+Land Act 1948 (1948 No 64): [section 185(1)](../1948/64-land-act-1948.md#DLM253252)
+
+[Soil Conservation and Rivers Control Amendment Act 1948](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248870) (1948 No 40)
+
+Maori Purposes Act 1947 (1947 No 59): [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843)
+
+[Soil Conservation and Rivers Control Amendment Act 1946](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240809) (1946 No 29)
+
+Statutes Amendment Act 1945 (1945 No 40): [section 79(2)](../1945/40-statutes-amendment-act-1945.md#DLM239196)
