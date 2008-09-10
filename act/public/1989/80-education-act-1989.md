@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 29 September 1989
 
@@ -5436,7 +5436,7 @@ are held in an election year before the 1st day of May, no trustee shall go out 
 (1) A person who—
 
 - (a) *\[Repealed\]*
-- (b) Is mentally disordered (within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)); or
+- (b) *\[Repealed\]*
 - (c) is an undischarged bankrupt; or
 - (d) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
 - (da) *\[Repealed\]*
@@ -5469,6 +5469,7 @@ may not become an elected, appointed, or co-opted trustee.
 
 - The reference to the “Mental Health (Compulsory Assessment and Treatment) Act 1992” in subsection (1)(b) was substituted, as from 1 November 1992, for a reference to the “Mental Health Act 1969” pursuant to section [137](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Subsection (1)(a) was repealed, as from 8 July 2000, by section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) Education Amendment Act 2000 (2000 No 21).
+- Section 103(1)(b): repealed, on 10 September 2008, by [section 4(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (1)(c) and (1)(d) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 - Subsection (1)(d) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
 - Subsection (1)(da) was inserted, as from 1 January 1992, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136).
@@ -5552,6 +5553,11 @@ Before a person is elected, co-opted, or appointed as a trustee, the person must
 
 the trustee's office becomes vacant.
 
+(1A) If a property order is made in respect of a trustee under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
+
+- (a) subsection (1)(d) does not apply to the trustee by virtue only of the making of that order; but
+- (b) while the order remains in force, the trustee is deemed to have been granted leave of absence by the Board and is not capable of acting as a trustee during that period.
+
 (2) When a trustee elected by the Board staff ceases to be a member of the Board staff, the trustee's office becomes vacant.
 
 (3) On any day when—
@@ -5576,6 +5582,7 @@ every unfilled vacancy is a casual vacancy, and shall be deemed to have arisen o
 
 <details><summary>Amendment history</summary>
 
+- Section 104(1A): inserted, on 10 September 2008, by [section 4(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (6) was amended, as from 19 December 1998, by section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118) by substituting the words “on the day on which the elected trustees take office” for the words “on the day of the election”. *See* section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of that Act as to the transitional provisions relating to enrolment schemes.
 
 </details>
@@ -10975,7 +10982,10 @@ If, after the constitution of a Council has been determined, the Council recomme
 (6) A person is not eligible for appointment, election, or co-option as a member of a Council, if,—
 
 - (a) *\[Repealed\]*
-- (b) the person is subject to a compulsory treatment order that is an inpatient order, or becomes a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (b) the person is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+- (ba) the person is a person in respect of whom a personal order has been made under that Act that reflects adversely on his or her—
+  - (i) competence to manage his or her own affairs in relation to his or her property; or
+  - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; or
 - (c) The person is a bankrupt who has not obtained his or her order of discharge or whose order of discharge has been suspended for a term not yet expired or is subject to conditions not yet fulfilled.
 
 (7) The constitution of a Council shall contain a provision limiting the number of occasions on which a person may be appointed, elected or co-opted as a member of the Council but, subject to any such provision, a person is not ineligible for appointment, election or co-option as a member of a Council merely because the person has previously been a member of that Council.
@@ -11007,8 +11017,10 @@ If, after the constitution of a Council has been determined, the Council recomme
 - Subsection (2)(e) was substituted, and subsection (2)(ea) was inserted, as from 11 August 1998, by section 3(1) Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
 - Subsection (2)(e) was substituted, and subsection (2)(ea) was repealed, as from 8 July 2000, by section [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) Education Amendment Act 2000 (2000 No 21).
 - Subsection (6)(a) was repealed, as from 25 October 2001, by section [44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions.
+- Section 171(6)(b): substituted, on 10 September 2008, by [section 4(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (6)(b) was substituted, as from 25 October 2001, by section [44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions.
 - The reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 in subsection (6)(b) was substituted, as from 1 November 1992, for a reference to the Mental Health Act 1969 pursuant to section [137](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 171(6)(ba): inserted, on 10 September 2008, by [section 4(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (8) was substituted, and subsection (8A) was inserted, as from 11 August 1998, by section 3(2) Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
 - Subsections (8) and (8A) were repealed, as from 8 July 2000, by section [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) Education Amendment Act 2000 (2000 No 21).
 
@@ -11090,16 +11102,32 @@ the Minister may, by written notice to the chief executive of the institution, d
 (3) The Council may, by resolution, dismiss a member of a Council (other than the chief executive) as a member if the member—
 
 - (a) Is declared bankrupt; or
-- (b) Becomes mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (b) becomes subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (other than an order under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of that Act); or
+- (ba) becomes subject to a personal order under that Act that reflects adversely on his or her—
+  - (i) competence to manage his or her own affairs in relation to his or her property; or
+  - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; or
 - (c) Fails to attend 3 consecutive meetings of the Council without having given to the chief executive prior notice of his or her inability to attend the meeting concerned; or
 - (d) Without reasonable excuse, fails to comply with section [175](#DLM184118) of this Act.
 
-(4) The chief executive shall send to the member concerned a letter setting out the terms of the resolution dismissing the member.
+(3A) The Council may, by resolution, suspend a member of the Council (other than the chief executive) as a member if the member becomes subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders).
+
+(3B) If a member is suspended under subsection (3A),—
+
+- (a) the suspension has effect as if the member had been granted leave of absence; and
+- (b) the member is not capable of acting as a member during the period of suspension; and
+- (c) the suspension continues until the property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 ceases to be in force (but this does not affect any powers of the Council under subsection (3) in respect of the member).
+
+(4) The chief executive shall send to the member concerned a letter setting out the terms of the resolution dismissing or suspending the member.
 
 <details><summary>Amendment history</summary>
 
 - Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 174(3)(b): substituted, on 10 September 2008, by [section 4(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - The reference to the “Mental Health (Compulsory Assessment and Treatment) Act 1992” in subsection (3)(b) was substituted, as from 1 November 1992, for a reference to the “Mental Health Act 1969” pursuant to section [137](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 174(3)(ba): inserted, on 10 September 2008, by [section 4(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 174(3A): inserted, on 10 September 2008, by [section 4(6)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 174(3B): inserted, on 10 September 2008, by [section 4(6)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 174(4): amended, on 10 September 2008, by [section 4(7)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -19219,16 +19247,18 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is an eprint of the Education Act 1989. It incorporates all the amendments to the Education Act 1989 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Education Act 1989. It incorporates all the amendments to the Education Act 1989 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 4](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030)
+
 [Education (Tertiary Reforms) Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) (2007 No 106)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Education Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) (2007 No 52)
