@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 24 December 2002
 
@@ -7967,7 +7967,7 @@ ss [5(1)](#DLM170881), [41(1)](#DLM171858), [42(1)](#DLM171859), [48](#DLM171866
 
 <a id="DLM175644"></a>
 
-### 1 Provisions relating to local authorities and their members
+### Part 1 Provisions relating to local authorities and their members
 
 <a id="DLM175645"></a>
 
@@ -8036,6 +8036,23 @@ ss [5(1)](#DLM170881), [41(1)](#DLM171858), [42(1)](#DLM171859), [48](#DLM171866
 
 [1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101ZA](../1974/66-local-government-act-1974.md#DLM417854)
 
+<a id="DLM1603518"></a>
+
+#### 4A Suspension of members
+
+(1) A person's office as member of a local authority is suspended while the person is subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders).
+
+(2) If subclause (1) applies,—
+
+- (a) the person is deemed to have been granted leave of absence and is not capable of acting as a member during the period of suspension; and
+- (b) the person may not do an act as a member while on leave of absence under paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 4A: inserted, on 10 September 2008, by [section 7(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
+
 <a id="DLM175650"></a>
 
 #### 5 Extraordinary vacancies
@@ -8043,7 +8060,7 @@ ss [5(1)](#DLM170881), [41(1)](#DLM171858), [42(1)](#DLM171859), [48](#DLM171866
 (1) The office of a member of a local authority becomes vacant, and the vacancy that is created is an extraordinary vacancy, if the member—
 
 - (a) dies; or
-- (b) becomes a mentally disordered person within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (b) becomes subject to a property order made under [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or
 - (c) is disqualified from, or is ousted from, office; or
 - (d) is absent without leave of the local authority from 4 consecutive meetings (other than extraordinary meetings) of the local authority; or
 - (e) resigns under clause [4](#DLM175649).
@@ -8054,6 +8071,7 @@ ss [5(1)](#DLM170881), [41(1)](#DLM171858), [42(1)](#DLM171859), [48](#DLM171866
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 clause 5(1)(b): substituted, on 10 September 2008, by [section 7(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subclause (1)(d) was amended, as from 7 July 2004, by section [26(1)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) Local Government Act 2002 Amendment Act 2004 (2004 No 63) by substituting the words “meetings (other than extraordinary meetings)” for the words “ordinary meetings”.
 
 </details>
@@ -8861,7 +8879,7 @@ The local authority must, in making an appointment under section [42](#DLM171859
 
 <a id="DLM176021"></a>
 
-### 2 Provisions relating to community boards and their members
+### Part 2 Provisions relating to community boards and their members
 
 <a id="DLM176022"></a>
 
@@ -16752,7 +16770,7 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -16760,9 +16778,11 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 7](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): [sections 16](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970053) and [17](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970054)
 
