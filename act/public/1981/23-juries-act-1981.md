@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 3 September 1981
 
@@ -56,6 +56,8 @@ In this Act, unless the context otherwise requires,—
 - chief registrar of electors: this definition was substituted, as from 15 December 1994, by section 2(1) Juries Amendment Act 1994 (1994 No 152).
 
 </details>
+
+**disability** includes visual or aural impairment
 
 **General electoral district** and **Maori electoral district**
 
@@ -111,14 +113,6 @@ In this Act, unless the context otherwise requires,—
 
 </details>
 
-**physical disability** includes visual or aural impairment
-
-<details><summary>Amendment history</summary>
-
-- physical disability: this definition was inserted, as from 30 July 2000, by section [3(1)](../2000/2-juries-amendment-act-2000.md#DLM53417) Juries Amendment Act 2000 (2000 No 2).
-
-</details>
-
 **pre-release hostel**
 
 <details><summary>Amendment history</summary>
@@ -158,6 +152,13 @@ In this Act, unless the context otherwise requires,—
 **view** means a visual inspection by jurors of any place or premises, a view of which is considered by the Court to be proper or necessary for the better understanding of the evidence that may be given at the trial before the jurors, or material to the proper determination of the question in dispute.
 
 1908 No 90 s 2; 1951 No 39 s 2(2); [1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [411(1)](../1961/43-crimes-act-1961.md#DLM332400); 1962 No 35 s 2(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **disability**: inserted, on 10 September 2008, by [section 5(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 2 **physical disability**: repealed, on 10 September 2008, by [section 5(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
 
 <a id="DLM44658"></a>
 
@@ -263,7 +264,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
   - (iv) as an officer of the High Court or of a District Court; or
 - (ha) a party to a management contract entered into under section 4A of the Penal Institutions Act 1954 or to a security contract entered into under section [166](../2004/50-corrections-act-2004.md#DLM296556) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); or
 - (hb) a security officer within the meaning of section [3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848).
-- (i) persons with a mental disorder:
+- (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
 - (k) persons with an intellectual disability.
 
@@ -283,7 +284,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
 - Paragraph (h)(iii) was amended, as from 1 October 1985, by section 23(2) Penal Institutions Amendment Act 1985 (1985 No 123) by omitting “or pre-release hostel”.
 - Paragraph (h)(iii) was repealed, as from 1 October 2003, by section [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) State Sector Amendment Act 2003 (2003 No 41).
 - Paragraphs (ha) and (hb) were inserted, as from 30 July 2000, by section [6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) Juries Amendment Act 2000 (2000 No 2).
-- Paragraph (i) was substituted, as from 1 September 2004, by section [51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
+- Section 8(i): repealed, on 10 September 2008, by [section 5(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Paragraph (j) was repealed, as from 30 July 2000, by section [6(3)](../2000/2-juries-amendment-act-2000.md#DLM53425) Juries Amendment Act 2000 (2000 No 2).
 - Paragraph (k) was inserted, as from 1 September 2004, by section [51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
 
@@ -430,7 +431,7 @@ A jury list remains current until it is replaced by a new list provided by the C
 (1) If the Registrar is satisfied, on written application made to him by or on behalf of any person summoned to attend as a juror on any occasion, that, because of—
 
 - (a) The nature of that person's occupation or business, or of any special and pressing commitment arising in the course of that person's occupation or business; or
-- (aa) That person's physical disability; or
+- (aa) That person's disability; or
 - (b) That person's state of health, or family commitments, or other personal circumstances,—
 
 attendance on that occasion would cause or result in undue hardship or serious inconvenience to that person, or to any other person, or to the general public, the Registrar may excuse that person from attending on that occasion.
@@ -451,6 +452,7 @@ attendance on that occasion would cause or result in undue hardship or serious i
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(aa) was inserted, as from 30 July 2000, pursuant to section [9(1)](../2000/2-juries-amendment-act-2000.md#DLM53433) Juries Amendment Act 2000 (2000 No 2). *See* section [17](../2000/2-juries-amendment-act-2000.md#DLM53443) of that Act for transitional provisions relating to jury lists and panels in existence before the commencement of that Act.
+- Section 15(1)(aa): amended, on 10 September 2008, by [section 5(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (2)(aa) was inserted, as from 30 July 2000, pursuant to section [9(2)](../2000/2-juries-amendment-act-2000.md#DLM53433) Juries Amendment Act 2000 (2000 No 2).
 
 </details>
@@ -473,9 +475,9 @@ A Judge, on application made to him by or on behalf of any person summoned to at
 
 <a id="DLM44810"></a>
 
-#### 16AA Judge may discharge summons of person with physical disability
+#### 16AA Judge may discharge summons of person with disability
 
-(1) On application in accordance with subsection [(3)](#DLM44810), or on his or her own motion, a Judge may discharge the summons of a person if the Judge is satisfied that, because of physical disability, the person is not capable of acting effectively as a juror.
+(1) On application in accordance with subsection [(3)](#DLM44810), or on his or her own motion, a Judge may discharge the summons of a person if the Judge is satisfied that, because of disability, the person is not capable of acting effectively as a juror.
 
 (2) A discharge may apply to the whole period for which the person is summoned, or to a particular proceeding.
 
@@ -489,6 +491,8 @@ A Judge, on application made to him by or on behalf of any person summoned to at
 <details><summary>Amendment history</summary>
 
 - Section 16AA was inserted, as from 30 July 2000, by section [10](../2000/2-juries-amendment-act-2000.md#DLM53434) Juries Amendment Act 2000 (2000 No 2).
+- Section 16AA heading: amended, on 10 September 2008, by [section 5(6)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 16AA(1): amended, on 10 September 2008, by [section 5(7)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -569,7 +573,7 @@ After the jurors have been sworn but before the case is opened or the accused is
 (1) The Judge may discharge a juror if, at any time after the jury is constituted but before the case is opened or the accused is given in charge, it is brought to the attention of the Judge that—
 
 - (a) the juror is personally concerned with the facts of the case, or is closely connected with one of the parties or with one of the prospective witnesses; or
-- (b) the juror is not capable of acting effectively as a juror in the proceedings because of physical disability.
+- (b) the juror is not capable of acting effectively as a juror in the proceedings because of disability.
 
 (1A) When considering whether to discharge a juror, the Judge may conduct the hearing, and may consider such evidence, as he or she thinks fit.
 
@@ -584,6 +588,7 @@ After the jurors have been sworn but before the case is opened or the accused is
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was substituted, and subsections (1A) and (1B) were inserted, as from 30 July 2000, by section [12](../2000/2-juries-amendment-act-2000.md#DLM53438) Juries Amendment Act 2000 (2000 No 2).
+- Section 22(1)(b): amended, on 10 September 2008, by [section 5(8)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -624,7 +629,7 @@ he may be challenged, and shall be discharged upon such challenge if the Court i
 (1) In addition to the right to challenge under sections [23](#DLM44825) and [24](#DLM44826), each party to the proceedings is entitled to any number of challenges for cause on the ground that—
 
 - (a) a juror is not indifferent between the parties; or
-- (b) a juror is not capable of acting effectively as a juror in the proceedings because of physical disability.
+- (b) a juror is not capable of acting effectively as a juror in the proceedings because of disability.
 
 (2) Except as provided in section [23](#DLM44825) of this Act, no other ground of challenge for cause shall be allowed.
 
@@ -635,6 +640,7 @@ he may be challenged, and shall be discharged upon such challenge if the Court i
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was substituted, as from 30 July 2000, by section [13](../2000/2-juries-amendment-act-2000.md#DLM53439) Juries Amendment Act 2000 (2000 No 2).
+- Section 25(1)(b): amended, on 10 September 2008, by [section 5(9)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (3) was amended, as from 17 December 1985, by section 3 Juries Amendment Act 1985 (1985 No 181) by substituting “private” for “chambers”.
 
 </details>
@@ -847,12 +853,14 @@ Section [37(1)](#DLM44849)
 
 ### 1 General
 
-This is an eprint of the Juries Act 1981. It incorporates all the amendments to the Juries Act 1981 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Juries Act 1981. It incorporates all the amendments to the Juries Act 1981 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 5](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
