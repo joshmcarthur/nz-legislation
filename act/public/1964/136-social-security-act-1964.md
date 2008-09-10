@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 4 December 1964
 
@@ -7782,8 +7782,8 @@ shall not be entitled to receive a benefit, but the chief executive may grant an
 
 (4) Notwithstanding the provisions of subsection [(3)](#DLM363920) of this section, the chief executive may in the chief executive's discretion—
 
-- (a) Pay to any patient to whom that subsection applies a higher rate than the rate specified in the [Twenty-second](#DLM367163) Schedule to this Act after having regard to the patient's personal financial circumstances; or
-- (b) Pay to any such patient a lower rate than the rate so specified after having regard to the patient's capacity to appreciate the payments.
+- (a) Pay to any patient to whom that subsection applies a higher rate than the rate specified in the [Twenty-second](#DLM367163) Schedule to this Act after having regard to the patient's personal financial circumstances.
+- (b) *\[Repealed\]*
 
 (5) If, after 13 weeks' hospitalisation, the benefit of a person who is married or in a civil union or in a de facto relationship is reduced under subsection [(3)](#DLM363920) or subsection [(4)](#DLM363920), and that person's spouse or partner either is not in hospital or has been in hospital for less than 13 weeks, any benefit payable to or in respect of the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
 
@@ -7816,8 +7816,9 @@ shall not be entitled to receive a benefit, but the chief executive may grant an
 - Subsection (3) was amended, as from 30 June 1993, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) Social Security Amendment Act (No 3) 1993 (1993 No 57) by inserting “or a person who is a patient in a hospital receiving residential care disability services which have been purchased by or with the assistance of a purchaser, and whose financial means to pay for those services have been assessed under section 69F of this Act”.
 - Subsection (3) was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting “that are wholly or partly funded under the New Zealand Public Health and Disability Act 2000” for “which have been purchased by or with the assistance of a purchaser”. The words “purchased” and “purchaser” had already been replaced by the words “funded” and “funder”, respectively, by section 3 Social Security Amendment Act 2000 (2000 No 81).
 - Subsection (3) was amended, as from 1 July 2005, by section [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101) by substituting “a person who is a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142” for “a person who is a patient in a hospital receiving residential care disability services that are wholly or partly funded under the New Zealand Public Health and Disability Act 2000, and whose financial means to pay for those services have been assessed under section 69F of this Act”. *See* sections [7 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of that Act for the transitional provisions.
+- Section 75(4)(a): amended, on 10 September 2008, by [section 18(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404062) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (4)(a) was amended, as from 6 November 1985, by section 17(2)(a) Social Security Amendment Act (No 2) 1985 (1985 No 159) by substituting “the rate specified in Schedule 22 to this Act” for “$10 a week”
-- Subsection (4)(b) was amended, as from 6 November 1985, by section 17(2)(b) Social Security Amendment (No 2) Act 1985 (1985 No 159) by substituting “the rate so specified” for “$10 a week”.
+- Section 75(4)(b): repealed, on 10 September 2008, by [section 18(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404062) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (5) was substituted, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21).
 - Subsection (5) was amended, as from 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or in a de facto relationship” after “union” in both places it appears.
 - Subsection (7) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by substituting “a single person or a couple who are married or in a civil union” for “an unmarried person or a married couple”.
@@ -13509,7 +13510,7 @@ Date of notification in *Gazette*: 6 March 2008.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Social Security Act 1964 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Social Security Act 1964 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -13517,13 +13518,15 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 18](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404062)
+
 Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2008 (SR 2008/121): [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/121-social-security-long-term-residential-care-amendment-regulations-no-3-2008.md)
 
 Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
