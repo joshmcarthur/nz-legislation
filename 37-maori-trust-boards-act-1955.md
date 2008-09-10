@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Maori Trust Boards Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 May 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 20 October 1955
 
@@ -138,7 +138,7 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 
 (1) *\[Repealed\]*
 
-(2) There shall, without further appropriation than this section, be paid out of public money to Te Runanga o Ngai Tahu on the 1st day of April in each year the sum of $20,000.
+(2) *\[Repealed\]*
 
 (3) *\[Repealed\]*
 
@@ -338,7 +338,7 @@ Each Board shall be a body corporate with perpetual succession and a common seal
 
 (3) No person shall be appointed as a member of a Board who is—
 
-- (a) A person who is mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (a) a person who is subject to a personal order or a property order made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) or for whom a trustee corporation is acting as manager under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act; or
 - (b) A bankrupt who has not obtained his order of discharge, or whose order of discharge is suspended for a term not yet expired, or is subject to conditions not yet fulfilled; or
 - (c) A person convicted of any offence punishable by imprisonment for a term of 6 months or longer, unless he has received a free pardon or has served his sentence or otherwise suffered the penalty imposed upon him.
 
@@ -350,6 +350,7 @@ Each Board shall be a body corporate with perpetual succession and a common seal
 
 <details><summary>Amendment history</summary>
 
+- Section 14(3)(a): substituted, on 10 September 2008, by [section 8(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404040) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - In subsection (3)(a) the Mental Health (Compulsory Assessment and Treatment) Act 1992 was substituted for the repealed Mental Health Act 1911.
 - In subsection (3)(a) the expression “who is mentally disordered” has been substituted for the expression “of unsound mind” pursuant to section 129(4) Mental Health Act 1969.
 - Subsections (4) to (6) were inserted by section 2(1) of 1983 No 19.
@@ -1217,14 +1218,16 @@ Section [57(1)](#DLM289714)
 
 ### 1 General
 
-This is an eprint of the Maori Trust Boards Act 1955. It incorporates all the amendments to the Maori Trust Boards Act 1955 as at 23 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Maori Trust Boards Act 1955. It incorporates all the amendments to the Maori Trust Boards Act 1955 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 8(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404040)
+
 [Maori Trust Boards Amendment Act 2008](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297500) (2008 No 33)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
