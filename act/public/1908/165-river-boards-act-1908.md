@@ -9,9 +9,15 @@ assent: "1908-08-04"
 
 # River Boards Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/165-river-boards-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/165-river-boards-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/165-river-boards-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/165/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/165-river-boards-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/165-river-boards-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/165-river-boards-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/165/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 September 2008
 
 **Assent:** 4 August 1908
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to consolidate certain enactments of the General Assembly relating to the constitution of River Boards and the construction of river works
 
@@ -459,11 +465,11 @@ Every ratepayer, except as provided in section 112 of the Local Elections and Po
 (1) No person who—
 
 - (a) Is convicted of any offence punishable by death or a term of imprisonment of 2 years or more, unless (in the case of a person seeking election) he has obtained a pardon or has served his sentence or otherwise suffered the penalty imposed on him:
-- (b) Is detained in a hospital under the Mental Health Act 1969—
+- (b) *\[Repealed\]*
 
 shall be capable of being elected to be a member of a Board or of remaining as a member of a Board.
 
-(2) In any case to which subsection [(1)(a)](#DLM173277) of this section applies—
+(2) In any case to which subsection (1) of this section applies—
 
 - (a) The disqualification shall not take effect until the expiration of the time for appealing against the conviction and, in the event of an appeal against the conviction, until the appeal is determined; and
 - (b) The member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
@@ -475,6 +481,8 @@ shall be capable of being elected to be a member of a Board or of remaining as a
 - Subsection (1)(e) was repealed by section 9(1) Local Authorities (Members' Contracts) Act 1934.
 - Subsections (2) and (3) were inserted, as from 1 January 1955, by section 54(4) Criminal Justice Act 1954 (1954 No 50).
 - Section 29 was substituted, as from 17 June 1986, by section [12](../1986/21-local-government-amendment-act-1986.md#DLM92851) Local Government Amendment Act 1986 (1986 No 21).
+- Section 29(1)(b): repealed, on 10 September 2008, by [section 16(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404058) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 29(2): amended, on 10 September 2008, by [section 16(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404058) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -1991,3 +1999,17 @@ Section [128](#DLM173951)
 - Schedule 2 was repealed, as from 20 December 1938, by section 33 Lower Clutha River Improvement Act 1938 (1938 No 17 (L)).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the River Boards Act 1908. It incorporates all the amendments to the River Boards Act 1908 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 16](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404058)
