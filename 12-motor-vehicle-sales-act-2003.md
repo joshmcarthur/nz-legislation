@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 10 September 2008
 
 **Assent:** 9 April 2003
 
@@ -611,12 +611,13 @@ An individual is disqualified from registration if he or she is—
 - (i) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
 - (j) a person who has been convicted of a crime involving dishonesty within the preceding 5 years; or
 - (k) a person who has been convicted of an offence against sections [17 to 22](../1986/121-fair-trading-act-1986.md#DLM96942) or [24 to 26](../1986/121-fair-trading-act-1986.md#DLM96950) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) within the preceding 5 years; or
-- (l) subject to a compulsory treatment order under Part [2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (l) *\[Repealed\]*
 - (m) subject to a property order made under section [30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or section [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (i) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 24(l): repealed, on 10 September 2008, by [section 10(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404046) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -859,7 +860,15 @@ The Registrar must remove a motor vehicle trader's name from the register if the
 - (c) is disqualified from registration under this Act; or
 - (d) has ceased to carry on the business of motor vehicle trading.
 
+(1A) Subsection (1)(c) does not apply in respect of a motor vehicle trader who is disqualified from registration by virtue only of the making of a property order under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders).
+
 (2) A motor vehicle trader has the right to appeal, under section [64](#DLM188829), the Registrar's decision to cancel the trader's registration.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1A): inserted, on 10 September 2008, by [section 10(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404046) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
 
 <a id="DLM188801"></a>
 
@@ -2900,7 +2909,7 @@ Omit from regulation [3B(h)](https://github.com/joshmcarthur/nz-legislation/blob
 
 ### 1 General
 
-This is an eprint of the Motor Vehicle Sales Act 2003. It incorporates all the amendments to the Motor Vehicle Sales Act 2003 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Motor Vehicle Sales Act 2003. It incorporates all the amendments to the Motor Vehicle Sales Act 2003 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2908,8 +2917,10 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 10](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404046)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
