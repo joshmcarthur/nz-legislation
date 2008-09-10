@@ -9,9 +9,15 @@ assent: "1989-08-17"
 
 # Sale of Liquor Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 September 2008
 
 **Assent:** 17 August 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -4351,7 +4357,7 @@ If on the day appointed for the first or any subsequent election of members of a
 - (b) *\[Repealed\]*
 - (c) A person who carries on the business of a brewer, wine or spirit merchant, maltster, or distiller, or of an importer for sale of or a dealer in fermented or spirituous liquors, or who is in partnership with any person carrying on any such business, or who is a member or employee or the husband or wife, civil union partner, or de facto partner of a member or employee of an incorporated company that carries on any such business as a substantial part of its undertaking:
 - (d) A person who is the owner of an estate in fee simple or any less estate in any licensed premises, or who is a member or employee or the husband or wife or de facto partner (whether of the same or different sex) of a member or employee of an incorporated company that owns any such estate:
-- (e) A person who is mentally disordered within the meaning of the Mental Health Act 1969:
+- (e) a person who is subject to a property order made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
 - (f) A bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired or is subject to conditions not yet fulfilled:
 - (g) A person who is convicted of an offence punishable by imprisonment for a term of 2 years or more, unless (in the case of a person seeking election) that person has obtained a pardon or has served the sentence or otherwise suffered the sentence imposed on that person:
 - (h) A person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence, unless (in the case of a person seeking election) that person has obtained a pardon or has served the sentence.
@@ -4379,6 +4385,7 @@ If on the day appointed for the first or any subsequent election of members of a
 - Subsection (1)(b) was repealed, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35). *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
 - Subsections (1)(c) and (d) were amended, as from 1 January 2002, by section [68](../2001/96-human-rights-amendment-act-2001.md#DLM122575) Human Rights Amendment Act 2001 (2001 No 96), by inserting the words “or de facto partner (whether of the same or different sex)” after the words “husband or wife”.
 - Subsection (1)(c) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “, civil union partner, or de facto partner” for the words “or de facto partner (whether of the same or different sex)”.
+- Section 200(1)(e): substituted, on 10 September 2008, by [section 17(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (1A) was inserted, as from 1 July 1994, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/61-sale-of-liquor-amendment-act-1994.md) Sale of Liquor Amendment Act 1994 (1994 No 61). *See* also section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/61-sale-of-liquor-amendment-act-1994.md) of that Act as to the savings provision.
 - Subsection (1A) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by omitting the words “in New Zealand”.
 
@@ -4388,12 +4395,23 @@ If on the day appointed for the first or any subsequent election of members of a
 
 #### 201 Vacation of office by members
 
-The office of a member of a licensing trust shall become vacant, and the vacancy shall be deemed to be an extraordinary vacancy, if the member—
+(1) The office of a member of a licensing trust shall become vacant, and the vacancy shall be deemed to be an extraordinary vacancy, if the member—
 
 - (a) Dies; or
 - (b) Resigns from office by written notice delivered to the secretary or president of the trust, or is ousted of office; or
 - (c) Is absent without the leave of the trust from 4 consecutive meetings of the trust; or
 - (d) Becomes incapable of continuing to hold office under section [200](#DLM166682) of this Act.
+
+(2) If a property order is made in respect of a member under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
+
+- (a) subsection (1)(d) does not apply to the member by virtue only of the making of that order; but
+- (b) while the order remains in force, the member is deemed to have been granted leave of absence and is not capable of acting as a member of the licensing trust during that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 201(2): added, on 10 September 2008, by [section 17(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
 
 <a id="DLM166690"></a>
 
@@ -5102,6 +5120,11 @@ If, on the day appointed for the election of trustees of a community trust, no p
 
 (4) A trustee is to be treated as having resigned office as a trustee if at any time the trustee is, under section [219W](#DLM167281), not capable of holding office as trustee of a community trust.
 
+(4A) If a property order is made in respect of a trustee under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
+
+- (a) subsection (4) does not apply to the trustee by virtue only of the making of that order; but
+- (b) while the order remains in force, the trustee is deemed to have been granted leave of absence and is not capable of acting as a trustee of the community trust during that period.
+
 (5) A trustee may be removed from office at any time by the Minister, by notice in writing,—
 
 - (a) because the trustee is unable to perform his or her duties adequately; or
@@ -5113,6 +5136,7 @@ If, on the day appointed for the election of trustees of a community trust, no p
 <details><summary>Amendment history</summary>
 
 - Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219V(4A): inserted, on 10 September 2008, by [section 17(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -5128,12 +5152,13 @@ The following persons are not capable of being elected or of holding office as a
 - (b) a person who has been convicted within the last 3 years of a criminal offence punishable by imprisonment:
 - (c) a person who would be subject to an order under section 189 of the Companies Act 1955 (as in force immediately before the commencement of the Companies Amendment Act 1993) but for the repeal of that section:
 - (d) a person to whom an order made under section 199L of the Companies Act 1955 applies (or would apply but for the repeal of that Act) or to whom an order made under section [383](../1993/105-companies-act-1993.md#DLM323252) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) applies:
-- (e) a patient within the meaning of paragraph (b) or paragraph (c) of the definition of patient in the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+- (e) *\[Repealed\]*
 - (f) any person who is the subject of an order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
 <details><summary>Amendment history</summary>
 
 - Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219W(e): repealed, on 10 September 2008, by [section 17(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -6226,3 +6251,17 @@ The Te Kauwhata Licensing Trust, constituted by clause 2 of the Te Kauwhata Lice
 The Wainuiomata Licensing Trust, constituted by clause 2 of the Wainuiomata Licensing Trust Constitution Notice 1968 (*Gazette*, 1968, p 2074).
 
 The Wiri Licensing Trust, constituted by clause 2 of the Wiri Licensing Trust Constitution Notice 1969 (*Gazette*, 1969, p 1278).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Sale of Liquor Act 1989. It incorporates all the amendments to the Sale of Liquor Act 1989 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 17](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060)
