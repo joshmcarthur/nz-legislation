@@ -9,9 +9,15 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 September 2008
 
 **Assent:** 17 November 1994
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport.
 
@@ -9842,10 +9848,29 @@ The person appointed as the Maritime Appeal Authority shall be appointed for a t
 The person appointed as the Maritime Appeal Authority shall cease to hold office if that person—
 
 - (a) Is adjudged bankrupt; or
-- (b) Is convicted of any offence punishable by imprisonment; or
-- (c) Becomes a mentally disordered person within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175),—
+- (b) Is convicted of any offence punishable by imprisonment,—
+- (c) *\[Repealed\]*
 
 and, if by reason of disability that person becomes incapable of performing the functions of the office, that person may be removed from office by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4(b): amended, on 10 September 2008, by [section 9(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404042) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Schedule 2 clause 4(c): repealed, on 10 September 2008, by [section 9(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404042) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
+
+<a id="DLM1603535"></a>
+
+#### 4A
+
+For the purposes of [clause 4](#DLM339534), **disability** has the meaning given by [section 21(1)(h)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4A: inserted, on 10 September 2008, by [section 9(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404042) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+</details>
 
 <a id="DLM339535"></a>
 
@@ -10742,3 +10767,17 @@ Section [481(1)](#DLM339223)
 1992, No 96—The [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): So much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) as relates to the Marine Pollution Act 1974.
 
 1993, No 48—The [Foreign Affairs Amendment Act 1993](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302515): So much of Schedule [1](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302529) as relates to the Marine Pollution Act 1974.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maritime Transport Act 1994. It incorporates all the amendments to the Maritime Transport Act 1994 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 9](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404042)
