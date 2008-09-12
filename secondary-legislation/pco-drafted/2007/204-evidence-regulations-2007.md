@@ -10,9 +10,9 @@ gazetted: "2007-07-26"
 
 # Evidence Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2008-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2008-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2008
+**Version as at:** 12 September 2008
 
 Anand Satyanand, Governor-General
 
@@ -59,7 +59,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Commissioner** means the Commissioner of Police
 
-**interview** means an interview with a complainant whose evidence is being video recorded
+**interview** means an interview with a witness whose evidence is being video recorded
 
 **lawyer's copy**, in relation to a video record, has the meaning given to it by [regulation 30](#DLM443438)
 
@@ -74,6 +74,12 @@ In these regulations, unless the context otherwise requires,—
 
 **working copy**, in relation to a video record, has the meaning given to it by [regulation 16](#DLM443418).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **interview**: amended, on 12 September 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
+
 <a id="DLM443099"></a>
 
 ## Part 1 Video record evidence in criminal proceeding
@@ -86,7 +92,16 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Application of subpart
 
-This subpart applies to the video recording of a complainant's evidence if it is intended that the video record may be offered later as evidence in a criminal proceeding.
+This subpart applies to the video recording of the evidence of a witness if—
+
+- (a) it is intended that the video record may be offered later by the prosecution in a criminal proceeding as evidence in the proceeding; and
+- (b) the informant in the proceeding is a member of the police.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: substituted, on 12 September 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 ### Who may be present at video recording of interview
 
@@ -97,25 +112,38 @@ This subpart applies to the video recording of a complainant's evidence if it is
 The following persons are the only persons who may be present at the video recording of an interview:
 
 - (a) the person facilitating the interview (the **interviewer**):
-- (b) the complainant:
+- (b) the witness:
 - (c) any person needed to operate the recording equipment:
-- (d) if [regulation 6](#DLM443405) applies, a person who is present to support the complainant:
+- (d) if [regulation 6](#DLM443405) applies, a person who is present to support the witness:
 - (e) if [regulation 7](#DLM443406) applies, an interpreter.
 
 SR 1990/164 r 4(1)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 5(b): amended, on 12 September 2008, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 5(d): amended, on 12 September 2008, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
+
 <a id="DLM443405"></a>
 
-#### 6 Person to support complainant may be present
+#### 6 Person to support witness may be present
 
-(1) A person may be present at an interview to support a complainant if the interviewer considers that—
+(1) A person may be present at an interview to support a witness if the interviewer considers that—
 
-- (a) it is in the interests of the complainant; and
-- (b) the person is an appropriate person to support the complainant.
+- (a) it is in the interests of the witness; and
+- (b) the person is an appropriate person to support the witness.
 
 (2) A person present at an interview under subclause (1) must not take part in the interview.
 
 SR 1990/164 r 4(2)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: substituted, on 12 September 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 <a id="DLM443406"></a>
 
@@ -123,10 +151,17 @@ SR 1990/164 r 4(2)
 
 An interpreter may be present at an interview if—
 
-- (a) the complainant does not have sufficient proficiency in the English language to understand the interview if conducted in English; or
-- (b) the complainant has a communication disability.
+- (a) the witness does not have sufficient proficiency in the English language to understand the interview if conducted in English; or
+- (b) the witness has a communication disability.
 
 SR 1990/164 r 4(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(a): amended, on 12 September 2008, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 7(b): amended, on 12 September 2008, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 ### What must be on video record
 
@@ -138,17 +173,27 @@ A video record of an interview must show the following:
 
 - (a) the interviewer stating the date and time at which the interview starts; and
 - (b) each person present identifying himself or herself; and
-- (c) subject to any contrary direction of a Judge, in the case of a complainant who is of or over the age of 12 years, that person taking an oath or making an affirmation; and
-- (d) in the case of a complainant who is under the age of 12 years,—
-  - (i) the interviewer informing the complainant of the importance of telling the truth and not telling lies; and
-  - (ii) subject to any contrary direction by a Judge, the complainant making a promise to tell the truth (in any form, provided the overall effect is a promise to tell the truth); and
-- (e) any interpreter present taking an oath or making an affirmation; and
+- (c) subject to any contrary direction by a Judge, in the case of a witness who is of or over the age of 12 years, that person making a promise to tell the truth (in any form, provided the overall effect is a promise to tell the truth); and
+- (d) in the case of a witness who is under the age of 12 years,—
+  - (i) the interviewer informing the witness of the importance of telling the truth and not telling lies; and
+  - (ii) subject to any contrary direction by a Judge, the witness making a promise to tell the truth (in any form, provided the overall effect is a promise to tell the truth); and
+- (e) any interpreter present promising to accurately and completely translate the words of the witness; and
 - (f) the entire interview; and
 - (g) a clearly visible analogue clock, with a second hand, correctly recording the time; and
 - (h) the interviewer stating the time at which the interview finishes; and
 - (i) if any of [regulations 9 to 12](#DLM443409) apply, the matters required by those regulations.
 
 SR 1990/164 r 5(1)(a)–(d), (g), (3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(c): substituted, on 12 September 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 8(d): amended, on 12 September 2008, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 8(d)(i): amended, on 12 September 2008, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 8(d)(ii): amended, on 12 September 2008, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 8(e): substituted, on 12 September 2008, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 <a id="DLM443409"></a>
 
@@ -175,11 +220,17 @@ SR 1990/164 r 5(1)(f)
 
 <a id="DLM443411"></a>
 
-#### 11 Additional requirement if person present to support complainant
+#### 11 Additional requirement if person present to support witness
 
-A person present at an interview to support a complainant must be clearly visible throughout the video recording of the interview.
+A person present at an interview to support a witness must be clearly visible throughout the video recording of the interview.
 
 SR 1990/164 r 5(4)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: substituted, on 12 September 2008, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 <a id="DLM443412"></a>
 
@@ -298,7 +349,13 @@ SR 1990/164 rr 9, 11(1)
 
 #### 19 Application of subpart
 
-This subpart applies to a video record that has been made of a complainant's evidence under [subpart 1](#DLM443400).
+This subpart applies to a video record that has been made of a witness's evidence under [subpart 1](#DLM443400).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: amended, on 12 September 2008, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 <a id="DLM443423"></a>
 
@@ -314,9 +371,9 @@ The police may only show a working copy for the following purposes:
   - (ii) a defendant to any charge laid in relation to which the video record may be used in evidence:
   - (iii) an accused against whom an indictment has been filed in relation to which the video record may be used in evidence:
 - (c) to allow any lawyer representing any person referred to in paragraph (b) to view it:
-- (d) to allow the complainant to view it:
+- (d) to allow the witness to view it:
 - (e) for the purpose of making a transcript:
-- (f) to allow any lawyer representing the complainant or the Crown to view it:
+- (f) to allow any lawyer representing the witness or the Crown to view it:
 - (g) to enable any Judge to view it in order to—
   - (i) determine whether it is admissible in a proceeding; or
   - (ii) comply with any requirement in an enactment or imposed by a rule of law:
@@ -324,6 +381,13 @@ The police may only show a working copy for the following purposes:
 - (i) to assist the police in any further investigations of suspected offences that may have been committed by any person referred to in paragraph (b).
 
 SR 1990/164 r 10
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(d): amended, on 12 September 2008, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 20(f): amended, on 12 September 2008, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 ### Request for video record made by responsible department or Family Court Judge
 
@@ -428,11 +492,17 @@ SR 1990/164 r 11C(3)–(7)
 
 #### 25 Authorised advisor may request copy of video record
 
-(1) An authorised advisor who requires a copy or copies of a video record of a complainant for the purpose of giving advice about a review application may ask the Registrar of the court responsible for the custody of a master copy under [regulation 38](#DLM443449) to supply a specified number of copies of it.
+(1) An authorised advisor who requires a copy or copies of a video record of a witness for the purpose of giving advice about a review application may ask the Registrar of the court responsible for the custody of a master copy under [regulation 38](#DLM443449) to supply a specified number of copies of it.
 
 (2) On receiving a request under subclause (1), the Registrar must supply the specified number of copies of the master copy requested.
 
 SR 1990/164 r 13A
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): amended, on 12 September 2008, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 <a id="DLM443432"></a>
 
@@ -512,7 +582,13 @@ SR 1990/164 r 13
 
 #### 29 Application of subpart
 
-This subpart applies if a copy of a video record of a complainant's evidence to which [subpart 2](#DLM443421) applies is to be given to a lawyer for a party to a criminal proceeding under [section 106(4)(a)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act.
+This subpart applies if a copy of a video record of a witness's evidence to which [subpart 2](#DLM443421) applies is to be given to a lawyer for a party to a criminal proceeding under [section 106(4)(a)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29: amended, on 12 September 2008, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 <a id="DLM443438"></a>
 
@@ -569,7 +645,13 @@ No person may make any copies of a lawyer's copy without the permission of a Jud
 
 #### 35 Application of subpart
 
-This subpart applies to a video record of a complainant's evidence to which [subpart 2](#DLM443421) or [3](#DLM443436) applies.
+This subpart applies to a video record of a witness's evidence to which [subpart 2](#DLM443421) or [3](#DLM443436) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35: amended, on 12 September 2008, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+
+</details>
 
 <a id="DLM443445"></a>
 
@@ -841,28 +923,6 @@ Signed:
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1345200"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are the Evidence Regulations 2007 (the **regulations**).
-
-The regulations, which comes into force on 1 August 2007, are made under the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) and the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742). The regulations revoke the Evidence (Videotaping of Child Complainants) Regulations 1990.
-
-Subpart [1](#DLM443400) of Part 1 provides for certain requirements that must be complied with when video recording the evidence of a complainant if it is intended that the video record may be offered later as evidence in a criminal proceeding.
-
-Subpart [2](#DLM443421) of Part 1 specifies restrictions on the showing, viewing, copying, and supplying of working copies and master copies of video evidence that has been recorded in accordance with subpart\].
-
-Subpart [3](#DLM443436) of Part 1 sets out restrictions on the use, copying, and supply of any video record evidence by a lawyer for a party to a proceeding who is in possession of a copy of the video record as a consequence of it being offered in evidence at a criminal proceeding (see section [106(4)(a)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462)).
-
-Subpart [4](#DLM443443) of Part 1 sets out the obligations relating to the period of retaining and the time for destroying master copies, copies of master copies, working copies, copies of working copies, and lawyers' copies.
-
-Part [2](#DLM443465) sets out the form in which a Judge may warn or inform a jury if evidence is given in a criminal proceeding by a child who is under the age of 6 years.
-
-Part [3](#DLM443467) revokes the Evidence (Videotaping of Child Complainants) Regulations 1990 and contains a transitional provision allowing existing videotapes to continue to be used in proceedings under the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 July 2007.
@@ -871,7 +931,7 @@ Date of notification in *Gazette*: 26 July 2007.
 
 ### 1 General
 
-This is a reprint of the Evidence Regulations 2007. The reprint incorporates all the amendments to the Evidence Regulations 2007 as at 21 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Evidence Regulations 2007. The reprint incorporates all the amendments to the Evidence Regulations 2007 as at 12 September 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -911,3 +971,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Evidence Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) (SR 2008/297)
