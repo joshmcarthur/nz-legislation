@@ -10,7 +10,7 @@ gazetted: "2008-09-18"
 
 # Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/315/en/2008-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/315/en/2008-09-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -141,7 +141,7 @@ These regulations amend the [Electricity (Low Fixed Charge Tariff Option for Dom
 > (3) However, an electricity retailer need not give a consumer a notice of a kind described in subclause (2) if—
 >
 > - (a) every tariff option offered by the retailer that is available to the consumer is a low fixed charge tariff option; or
-> - (b) obtaining the information referred to in subclause (2)(a) is, in repect of that particular consumer, technically difficult or otherwise impractical; but in that case, the retailer must give the consumer a different notice that explains why it is not providing a notice of a kind described in subclause (2).
+> - (b) obtaining the information referred to in subclause (2)(a) is, in respect of that particular consumer, technically difficult or otherwise impractical; but in that case, the retailer must give the consumer a different notice that explains why it is not providing a notice of a kind described in subclause (2).
 
 <a id="DLM1608327"></a>
 
