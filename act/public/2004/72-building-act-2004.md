@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2008
+**Version as at:** 17 September 2008
 
 **Assent:** 24 August 2004
 
@@ -1388,9 +1388,17 @@ If a project information memorandum contains information previously supplied to 
 (2) However, a building consent authority is not required to grant a building consent until it receives—
 
 - (a) any charge fixed by it in relation to the consent; and
-- (b) any levy payable under section [53](#DLM306390).
+- (b) any levy payable under section [53](#DLM306390); and
+- (c) if [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 applies, notification under section 25(6) of that Act.
 
 1991 No 150 s 34(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2)(b): amended, on 17 September 2008, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Section 49(2)(c): added, on 17 September 2008, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+
+</details>
 
 <a id="DLM306386"></a>
 
@@ -9087,7 +9095,7 @@ A meeting of the Board may be held—
 
 (1) A resolution signed or assented to in writing (whether sent by post, delivery, or electronic communication) by all members is as valid and effectual as if it had been passed at a meeting of the Board duly called and constituted.
 
-(2) Thyoue resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
+(2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
 
 <a id="DLM309388"></a>
 
@@ -9702,13 +9710,15 @@ A territorial authority that issues a project information memorandum need not co
 
 ### 1 General
 
-This is an eprint of the Building Act 2004. It incorporates all the amendments to the Building Act 2004 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Building Act 2004. It incorporates all the amendments to the Building Act 2004 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
 [Building (Building Consent Authority Transition) Order 2008](../../../secondary-legislation/pco-drafted/2008/147-building-building-consent-authority-transition-order-2008.md#DLM1319300) (SR 2008/147)
 
