@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2008
+**Version as at:** 17 September 2008
 
 **Assent:** 4 June 1996
 
@@ -4528,7 +4528,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 #### 148B Detention of persons committing or about to commit certain offences
 
-(1) A Customs officer and, in the case of paragraph [(b)](#DLM378983), a member of the police may detain a person who, the Customs officer or, if applicable, the member of the police believes on reasonable grounds is committing, or is about to commit, an offence under section [180](#DLM379512) by,—
+(1) A Customs officer and, in the case of paragraph [(b)](#DLM378983), a member of the police may detain a person who, the Customs officer or, if applicable, the member of the police believes on reasonable grounds is committing, or is about to commit, an offence under section [180](#DLM379512) or [191(1)(e)](#DLM379534) by,—
 
 - (a) if a craft has arrived at a nominated Customs place or a Customs controlled area within that place under section [24](#DLM378208), leaving or boarding the craft without the authority of a Customs officer before an inward report is made under section [26](#DLM378210) (in contravention of section [24(2)](#DLM378208)); or
 - (b) if the person has arrived in New Zealand, not reporting forthwith to a Customs officer or a police station (in contravention of section [27(1)](#DLM378213)); or
@@ -4557,6 +4557,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 <details><summary>Amendment history</summary>
 
 - Sections 148A and 148B were inserted, as from 2 July 2004, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 148B(1): amended, on 17 September 2008, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Subsection (1)(e) was amended, as from 6 March 2007, by section [29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) Customs and Excise Amendment Act 2007 (2007 No 9) by adding “; or”.
 - Subsection (1)(f) was inserted, as from 6 March 2007, by section [29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (3) was repealed, as from 6 March 2007, by section [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) Customs and Excise Amendment Act 2007 (2007 No 9).
@@ -6293,7 +6294,10 @@ For the purposes of this Act,—
 - (f) Commits a breach of, or fails to comply with, a term or condition on or subject to which a licence, permit, or consent has been granted, under an Order in Council made under section [54(2)](#DLM378460) or section [56(2)](#DLM378465) of this Act; or
 - (g) Is knowingly concerned in a breach or failure to comply to which paragraph [(f)](#DLM379566) of this subsection applies.
 
-(1A) Every person commits an offence who does any act referred to in paragraph [(c)](#DLM379566) or paragraph [(e)](#DLM379566) of subsection (1) in respect of an objectionable publication.
+(1A) Every person commits an offence who—
+
+- (a) is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of an objectionable publication; or
+- (b) is knowingly concerned in the removal from a Customs controlled area of an objectionable publication or conspires to remove an objectionable publication from a Customs controlled area.
 
 (1B) In this section, **objectionable publication** means, as the case requires, a publication as defined in section [2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894)—
 
@@ -6332,6 +6336,7 @@ For the purposes of this Act,—
 - Subsection (1)(ca) was inserted, as from 6 March 2007, by section [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (1)(d) and (e) was amended, as from 22 February 2005, by section [42(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting “by or under section 54” for “under section 54 of this Act”.
 - Subsection (1)(e) was amended, as from 22 February 2005, by section [42(4)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting “(other than objectionable publications)” after “goods”.
+- Section 209(1A): substituted, on 17 September 2008, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Subsections (1A) and (1B) were inserted, as from 22 February 2005, by section [42(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Subsection (3) was amended, as from 6 March 2007, by section [20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) Customs and Excise Amendment Act 2007 (2007 No 9) by inserting “(ca)” after “(b)”.
 - Subsection (4A) was inserted, as from 6 March 2007, by section [20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) Customs and Excise Amendment Act 2007 (2007 No 9).
@@ -9228,13 +9233,15 @@ Section [308](#DLM380210)
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 8 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Customs and Excise Amendment Act (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) (2008 No 68)
 
 [Customs and Excise Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) (2008 No 50)
 
