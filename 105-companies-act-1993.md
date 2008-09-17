@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 17 September 2008
 
 **Assent:** 28 September 1993
 
@@ -1119,9 +1119,9 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 #### 58 Company may acquire its own shares
 
-(1) A company may, in accordance with sections [59 to 66](#DLM320181), section [107](#DLM320484), and sections [110 to 112](#DLM320496) of this Act, but not otherwise, acquire its own shares.
+(1) A company may, in accordance with sections [59 to 66](#DLM320181), section [107](#DLM320484), and sections [110](#DLM320496) to [112C](#DLM1624957), but not otherwise, acquire its own shares.
 
-(2) Shares acquired by a company otherwise than in accordance with sections [59](#DLM320181) to [66](#DLM320196) and [110 to 112](#DLM320496) of this Act are deemed to be cancelled immediately on acquisition.
+(2) Shares acquired by a company otherwise than in accordance with sections [59](#DLM320181) to [66](#DLM320196) and [110](#DLM320496) to [112C](#DLM1624957) are deemed to be cancelled immediately on acquisition.
 
 (3) Within 10 working days of the purchase or acquisition of the shares, the board of the company must ensure that notice in the prescribed form of the purchase or acquisition is delivered to the Registrar for registration.
 
@@ -1129,6 +1129,8 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 <details><summary>Amendment history</summary>
 
+- Section 58(1): amended, on 17 September 2008, by [section 4](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036524) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Section 58(2): amended, on 17 September 2008, by [section 4](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036524) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 - Subsection (2) was amended, as from 1 July 1994, by section 7 Companies Act 1993 Amendment Act 1994 (1994 No 6) by inserting the word “immediately”.
 
 </details>
@@ -1352,7 +1354,7 @@ For the purposes of section [61](#DLM320184) of this Act, a disclosure document 
 
 #### 66 Cancellation of shares repurchased
 
-(1) Subject to sections [67A to 67C](#DLM320401) of this Act, shares that are acquired by a company pursuant to section [59](#DLM320181) or section [112](#DLM320498) of this Act are deemed to be cancelled immediately on acquisition.
+(1) Subject to sections [67A to 67C](#DLM320401) of this Act, shares that are acquired by a company pursuant to [section 59](#DLM320181) or [sections 112 to 112C](#DLM320498) are deemed to be cancelled immediately on acquisition.
 
 (2) Shares are acquired for the purposes of subsection [(1)](#DLM320196) of this section on the date on which the company would, apart from this section, become entitled to exercise the rights attached to the shares.
 
@@ -1364,6 +1366,7 @@ For the purposes of section [61](#DLM320184) of this Act, a disclosure document 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was substituted, as from 1 July 1994, by section 2 Companies Act 1993 Amendment Act (No 2) (1994 No 82).
+- Section 66(1): amended, on 17 September 2008, by [section 5](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036525) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
 
@@ -1389,19 +1392,21 @@ For the purposes of section [61](#DLM320184) of this Act, a disclosure document 
 
 #### 67A Company may hold its own shares
 
-(1) Shares acquired by a company pursuant to section [59](#DLM320181) or section [112](#DLM320498) of this Act shall not be deemed to be cancelled under section [66(1)](#DLM320196) of this Act if—
+(1) Shares acquired by a company pursuant to section [59](#DLM320181) or [sections 112 to 112C](#DLM320498) shall not be deemed to be cancelled under section [66(1)](#DLM320196) of this Act if—
 
 - (a) The constitution of the company expressly permits the company to hold its own shares; and
 - (b) The board of the company resolves that the shares concerned shall not be cancelled on acquisition; and
 - (c) The number of shares acquired, when aggregated with shares of the same class held by the company pursuant to this section at the time of the acquisition, does not exceed 5 percent of the shares of that class previously issued by the company, excluding shares previously deemed to be cancelled under section [66(1)](#DLM320196) of this Act.
 
-(2) Shares acquired by a company pursuant to section [59](#DLM320181) or section [112](#DLM320498) of this Act that, pursuant to this section, are not deemed to be cancelled shall be held by the company in itself.
+(2) Shares acquired by a company pursuant to section [59](#DLM320181) or [sections 112 to 112C](#DLM320498) that, pursuant to this section, are not deemed to be cancelled shall be held by the company in itself.
 
 (3) A share that a company holds in itself under subsection [(2)](#DLM320401) of this section may be cancelled by the board of the company resolving that the share is cancelled; and the share shall be deemed to be cancelled on the making of such a resolution.
 
 <details><summary>Amendment history</summary>
 
 - Sections 67A to 67C and the preceding heading were inserted, as from 1 July 1994, by section 3 Companies Act 1993 Amendment Act (No 2) (1994 No 82).
+- Section 67A(1): amended, on 17 September 2008, by [section 6](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036526) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Section 67A(2): amended, on 17 September 2008, by [section 6](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036526) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
 
@@ -2411,43 +2416,121 @@ give a written notice to the company requiring the company to purchase those sha
 
 <a id="DLM320498"></a>
 
-#### 112 Purchase by company
+#### 112 Price for shares to be purchased by company determined
 
-(1) Where the board agrees under section [111(2)(a)](#DLM320497) of this Act to the purchase of the shares by the company, it must, on giving notice under that subsection or within 5 working days thereafter,—
+(1) Within 5 working days of giving notice under [section 111(2)(e)](#DLM320497) that the board agrees to the purchase of shares by the company, the board must give to the holder of the shares written notice of—
 
-- (a) Nominate a fair and reasonable price for the shares to be acquired; and
-- (b) Give notice of the price to the holder of those shares.
+- (a) the price it offers to pay for those shares; and
+- (b) how—
+  - (i) the matters in subsection (2) were calculated; or
+  - (ii) the price was calculated under subsection (3) and why calculating the price using the methodology set out in paragraphs (a) to (c) of subsection (2) would be clearly unfair.
 
-(2) A shareholder who considers that the price nominated by the board is not fair or reasonable, must forthwith give notice of objection to the company.
+(2) That price must be a fair and reasonable price (as at the close of business on the day before the date on which the resolution was passed) for the shares held by the shareholder, calculated as follows:
 
-(3) If, within 10 working days of giving notice to a shareholder under subsection [(1)](#DLM320498) of this section, no objection to the price has been received by the company, the company must, on such date as the company and the shareholder agree or, in the absence of agreement, as soon as practicable, purchase all the shares at the nominated price.
+- (a) first, the fair and reasonable value of the total shares in each class to which the shares belong must be calculated (the **class value**):
+- (b) secondly, each class value must be adjusted to exclude any fluctuation (whether positive or negative) in the class value that has occurred (whether before or after the resolution was passed) that was due to, or in expectation of, the event proposed or authorised by the resolution:
+- (c) thirdly, a portion of each adjusted class value must be allocated to the shareholder in proportion to the number of shares he, she, or it holds in the relevant class.
 
-(4) If, within 10 working days of giving notice to a shareholder under subsection [(1)](#DLM320498) of this section, an objection to the price has been received by the company, the company must—
+(3) However, a different methodology from that set out in paragraphs (a) to (c) of subsection (2) may be used to calculate the fair and reasonable price for the shares if using the methodology set out in those paragraphs would be clearly unfair to the shareholder or the company.
 
-- (a) Refer the question of what is a fair and reasonable price to arbitration; and
-- (b) Within 5 working days, pay a provisional price in respect of each share equal to the price nominated by the board.
+(4) The shareholder may object to the price offered by the board for the shares by giving written notice to the company no later than 10 working days after the date on which the board gave written notice to the shareholder under subsection (1).
 
-(5) A reference to arbitration under this section is deemed to be a **submission** for the purpose of the Arbitration Act 1908.
+(5) If the company does not receive an objection to the price in accordance with subsection (4), the company must purchase all the shares at the nominated price no later than 10 working days after—
 
-(6) The arbitrator must expeditiously determine a fair and reasonable price for the shares to be purchased.
+- (a) the date on which the board’s offer under subsection (1) is accepted; or
+- (b) if the board has not received an acceptance, the date that is 10 working days after the date on which the board gave written notice to the shareholder under subsection (1).
 
-(7) If the price determined—
+(6) The time periods in subsection (5) do not apply if there is a written agreement between the board and the shareholder that specifically sets a different date for purchase of the shares.
 
-- (a) Exceeds the provisional price, the company must forthwith pay the balance owing to the shareholder:
-- (b) Is less than the provisional price paid, the company may recover the excess paid from the shareholder.
+(7) In this section, **resolution** means the resolution referred to in [section 110](#DLM320496) or [118](#DLM320611) that, due to it having been passed, entitles the shareholder to require the company to purchase the shareholder’s shares in accordance with [section 111](#DLM320497).
 
-(8) The arbitrator may—
+<details><summary>Amendment history</summary>
 
-- (a) Award interest on any balance payable or excess to be repaid under subsection [(7)](#DLM320498) of this section at such rate as he or she thinks fit having regard to whether the provisional price paid or the reference to arbitration, as the case may be, was reasonable; and
-- (b) Provide for interest to be paid to or by the shareholder whose shares are to be purchased.
+- Section 112: substituted, on 17 September 2008, by [section 7](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036527) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+
+</details>
+
+<a id="DLM1624955"></a>
+
+#### 112A Price for shares referred to arbitration if shareholder objects to price
+
+(1) If a company receives an objection to the price offered for shares in accordance with [section 112(4)](#DLM320498),—
+
+- (a) the following issues must be submitted to arbitration:
+  - (i) the fair and reasonable price for the shares, on the basis set out in [section 112(2)](#DLM320498) and (3); and
+  - (ii) the remedies available to the holder of the shares or the company in respect of any price for the shares that differs from that determined by the board under [section 112](#DLM320498); and
+- (b) the company must, within 5 working days of receiving the objection, pay to the shareholder a provisional price in respect of each share equal to the price offered by the board under [section 112(1)](#DLM320498).
+
+(2) If the price determined for the shares—
+
+- (a) exceeds the provisional price paid, the arbitral tribunal must order the company to pay the balance owing to the shareholder:
+- (b) is less than the provisional price paid, the arbitral tribunal must order the shareholder to pay the excess to the company.
+
+(3) Except in exceptional circumstances, an arbitral tribunal must award interest on any balance owing or excess to be paid under subsection (2).
+
+(4) If a balance is owing to the shareholder, an arbitral tribunal may award to the shareholder, in addition to or instead of an award of interest, damages for loss attributable to the shortfall in the initial payment.
+
+(5) Any sum that must be paid in accordance with this section must be paid no later than 10 days after the date of the arbitral tribunal’s determination, unless the arbitral tribunal specifically orders otherwise.
+
+(6) A submission to arbitration under this section is an arbitration agreement for the purposes of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276), and the provisions of that Act apply accordingly.
+
+(7) [Clause 6](../1996/99-arbitration-act-1996.md#DLM405768) of Schedule 2 of the Arbitration Act 1996 may not be excluded from the arbitration agreement, and the term ‘costs and expenses of an arbitration’ in that clause includes, where a balance is owing to the shareholder,—
+
+- (a) the reasonable legal costs of the shareholder on a solicitor-and-client basis; and
+- (b) the reasonable costs of expert witnesses.
+
+<details><summary>Amendment history</summary>
+
+- Section 112A: inserted, on 17 September 2008, by [section 7](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036527) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+
+</details>
+
+<a id="DLM1624956"></a>
+
+#### 112B Interest payable on outstanding payments
+
+(1) Interest is payable on any sum that must be paid under [section 112](#DLM320498) or [112A](#DLM1624955) that is outstanding after the date on which it falls due on the basis and at the rate that the arbitral tribunal thinks fit having regard to all of the circumstances.
+
+(2) The sum on which interest is payable under subsection (1) includes any interest or damages for loss awarded under [section 112A](#DLM1624955).
+
+<details><summary>Amendment history</summary>
+
+- Section 112B: inserted, on 17 September 2008, by [section 7](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036527) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+
+</details>
+
+<a id="DLM1624957"></a>
+
+#### 112C Timing of transfer of shares
+
+(1) On the day on which a board gives notice under [section 111(2)(e)](#DLM320497) that the board agrees to the purchase of shares by the company,—
+
+- (a) the legal title to those shares passes to the company; and
+- (b) the rights of the shareholder in relation to those shares end.
+
+(2) However, for the purposes of [sections 112](#DLM320498) and [112A](#DLM1624955), **shareholder** and **holder of the shares** means the person who held the legal title to the shares immediately before the board gave notice under [section 111(2)(e)](#DLM320497) that the board agrees to the purchase of those shares by the company.
+
+(3) Subsection (2) applies despite subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 112C: inserted, on 17 September 2008, by [section 7](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036527) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+
+</details>
 
 <a id="DLM320499"></a>
 
 #### 113 Purchase of shares by third party
 
-(1) Section [112](#DLM320498) of this Act applies to the purchase of shares by a person with whom the company has entered into an arrangement for purchase in accordance with section [111(2)(b)](#DLM320497) of this Act subject to such modifications as may be necessary, and, in particular, as if references in that section to the board and the company were references to that person.
+(1) [Sections 112 to 112C](#DLM320498) apply to the purchase of shares by a person with whom the company has entered into an arrangement for purchase in accordance with section [111(2)(b)](#DLM320497) of this Act subject to such modifications as may be necessary, and, in particular, as if references in that section to the board and the company were references to that person.
 
 (2) Every holder of shares that are to be purchased in accordance with the arrangement is indemnified by the company in respect of loss suffered by reason of the failure by the person who has agreed to purchase the shares to purchase them at the price nominated or fixed by arbitration, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 113(1): amended, on 17 September 2008, by [section 8](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036534) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+
+</details>
 
 <a id="DLM320600"></a>
 
@@ -2625,7 +2708,10 @@ is made in accordance with this Act or the constitution of the company.
 
 (4) It shall not be necessary for a company to hold an annual meeting of shareholders under section [120](#DLM320614) of this Act if everything required to be done at that meeting (by resolution or otherwise) is done by resolution in accordance with subsections [(2)](#DLM320619) and [(3)](#DLM320619) of this section.
 
-(5) Within 5 working days of a resolution being passed under this section, the company must send a copy of the resolution to every shareholder who did not sign the resolution or on whose behalf the resolution was not signed.
+(5) Within 5 working days of a resolution being passed under this section, the company must send to every shareholder who did not sign the resolution or on whose behalf the resolution was not signed,—
+
+- (a) a copy of the resolution; and
+- (b) if the resolution was a special resolution required by [section 106(1)(a)](#DLM320483) or (b), a statement setting out the rights of shareholders under [section 110](#DLM320496).
 
 (6) A resolution may be signed under subsection [(1)](#DLM320619) or subsection [(2)](#DLM320619) of this section without any prior notice being given to shareholders.
 
@@ -2639,6 +2725,7 @@ is made in accordance with this Act or the constitution of the company.
 - Subsection (1) was substituted, as from 30 June 1997, by section [8(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Subsection (3A) was inserted, as from 30 June 1997, by section [8(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Subsection (3A) was amended, as from 3 May 2001, by section [8](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90183) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the words “Any resolution in writing under this section” for the words “For the purposes of subsection (2), any such resolution”.
+- Section 122(5): substituted, on 17 September 2008, by [section 9](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1582200) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
 
@@ -12717,7 +12804,8 @@ Section [124](#DLM320624)
 (2) The notice must state—
 
 - (a) The nature of the business to be transacted at the meeting in sufficient detail to enable a shareholder to form a reasoned judgment in relation to it; and
-- (b) The text of any special resolution to be submitted to the meeting.
+- (b) The text of any special resolution to be submitted to the meeting; and
+- (c) in the case of special resolutions required by [section 106(1)(a)](#DLM320483) or (b), the right of a shareholder under [section 110](#DLM320496).
 
 (3) An irregularity in a notice of a meeting is waived if all the shareholders entitled to attend and vote at the meeting attend the meeting without protest as to the irregularity, or if all such shareholders agree to the waiver.
 
@@ -12727,6 +12815,8 @@ Section [124](#DLM320624)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 2(2)(b): amended, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Schedule 1 clause 2(2)(c): added, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 - Clause 2(3A) was inserted, as from 1 July 1994, by section 49 Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
@@ -13595,13 +13685,15 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Companies (Minority Buy-out Rights) Amendment Act 2008](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036513) (2008 No 69)
 
 Limited Partnerships Act 2008 (2008 No 1): [section 119](../2008/1-limited-partnerships-act-2008.md#DLM1139294)
 
