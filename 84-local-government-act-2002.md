@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 17 September 2008
 
 **Assent:** 24 December 2002
 
@@ -9219,6 +9219,18 @@ A long-term council community plan must include the funding and financial polici
 
 A long-term council community plan must contain a summary of the local authority's policy on determining significance under the Act.
 
+<a id="DLM1627001"></a>
+
+#### 7A Affordable housing policy
+
+A long-term council community plan must contain a summary of the local authority's affordable housing policy, if it has adopted one under the [Affordable Housing: Enabling Territorial Authorities Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 7A: inserted, on 17 September 2008, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+
+</details>
+
 <a id="DLM176056"></a>
 
 #### 8 Forecast financial statements
@@ -16770,13 +16782,15 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 7](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037)
 
