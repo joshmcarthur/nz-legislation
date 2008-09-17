@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 17 September 2008
 
 **Assent:** 3 December 1985
 
@@ -994,6 +994,10 @@ that payment shall be deemed to be consideration for a supply of goods and servi
 - (a) a financial contribution that is a condition of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
+(7D) For the purposes of this Act, a territorial authority is treated as supplying goods and services to a person if the territorial authority requires the person to give it land or money under the provisions of its affordable housing policy that reflect [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008.
+
+(7E) For the purposes of this Act, a person who gives a territorial authority land under the provisions of the authority's affordable housing policy that reflect [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 is treated as supplying goods and services to the territorial authority.
+
 (8) Despite any other provision of this Act, for the purposes of this Act, if any racing betting or sports betting (within the meaning of section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)) is conducted by the Board (as defined in section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)), the betting must be regarded as a supply of services by the Board.
 
 (9) *\[Repealed\]*
@@ -1132,6 +1136,8 @@ will, for the avoidance of doubt but subject to subsections [(17)](#DLM81877), [
 - Subsection (7)(a) proviso was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Subsection (7)(b) was substituted by section [86(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 November 1995.
 - Subsections (7B) and (7C) were inserted, as from 25 November 2003, by section [144(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* section [144(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) and [(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) of that Act as to their application under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+- Section 5(7D): inserted, on 17 September 2008, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Section 5(7E): inserted, on 17 September 2008, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
 - Subsection (8)(a) was substituted, as from 19 December 1989, by section 4(3) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Subsection (8)(a)(iii) was amended by section 3(3)(a) Goods and Services Tax Amendment Act 1995 (1995 No 22) with application in respect of supplies made on or after 1 August 1992 by substituting the expression “(f) and (g)” for the expression “(e) and (f)”.
 - Subsection (8)(b)(i) was substituted, as from 19 December 1989, by section 4(4) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
@@ -1959,6 +1965,10 @@ A supply of services that is chargeable with tax under section [8](#DLM82299) mu
 
 (1C) If a supply under section [5(7C)](#DLM81877) of goods and services by a person to a local authority is chargeable with tax under section [8](#DLM82299), the supply must be charged at the rate of 0% if the local authority is a registered person.
 
+(1D) If a supply under [section 5(7D)](#DLM81877) of goods and services by a territorial authority to a registered person is chargeable with tax under [section 8](#DLM82299), the supply must be charged at the rate of 0% to the extent that the contribution made by the registered person to the territorial authority consists of land.
+
+(1E) If a supply under [section 5(7E)](#DLM81877) of goods and services by a person to a territorial authority is chargeable with tax under [section 8](#DLM82299), the supply must be charged at the rate of 0% if the territorial authority is a registered person.
+
 (2) For the purpose of subsection [(1)](#DLM83039)—
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
@@ -1976,6 +1986,8 @@ A supply of services that is chargeable with tax under section [8](#DLM82299) mu
 - Section 11B was inserted by section [90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - The heading to section 11B was amended, as from 25 November 2003, by section [151(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “some supplies by territorial authorities, some supplies involving contributions to local authorities” for the words “supply by territorial authority”.
 - Subsections (1B) and (1C) were inserted by section [151(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application to contributions that are made as from 25 November 2003.
+- Section 11B(1D): inserted, on 17 September 2008, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Section 11B(1E): inserted, on 17 September 2008, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
 
 </details>
 
@@ -5938,7 +5950,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 ### 1 General
 
-This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -5946,13 +5958,15 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): [section 30](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185187)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 271 to 279](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654)
 
