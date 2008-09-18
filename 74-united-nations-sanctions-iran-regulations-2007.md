@@ -10,9 +10,9 @@ gazetted: "2007-03-22"
 
 # United Nations Sanctions (Iran) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/74/en/2007-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/74/en/2008-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2007
+**Version as at:** 18 September 2008
 
 Anand Satyanand, Governor-General
 
@@ -64,7 +64,12 @@ These regulations come into force on 23 March 2007.
 
 **Committee** means the Committee established by paragraph 18 of resolution 1737 of the Security Council of the United Nations
 
-**designated persons** means persons or entities designated in the Annex to resolution 1737 (2006) of the Security Council of the United Nations or in Annex 1 to resolution 1747 (2007) of the Security Council of the United Nations or designated by the Security Council of the United Nations or the Committee for the purposes of those resolutions
+**designated persons** means persons or entities designated—
+
+- (a) in the Annex to resolution 1737 (2006) of the Security Council of the United Nations; or
+- (b) in Annex I to resolution 1747 (2007) of the Security Council of the United Nations; or
+- (c) in Annex I, II, or III to resolution 1803 (2008) of the Security Council of the United Nations; or
+- (d) by the Security Council of the United Nations or the Committee for the purposes of those resolutions
 
 **Minister** means the Minister of Foreign Affairs
 
@@ -90,11 +95,11 @@ These regulations come into force on 23 March 2007.
 
 **specified nuclear weapon, missile, or enrichment-related goods** means goods that are items, materials, equipment, goods, or technology—
 
-- (a) set out in INFCIRC/254/Rev.7/Part 2 in document S/2006/814; or
+- (a) set out in INFCIRC/254/Rev.7/Part 2 of document S/2006/814, except as permitted by paragraph 8(a) of resolution 1803 (2008) of the Security Council of the United Nations; or
 - (b) set out in sections A.1, B.1, B.2, B.3, B.4, B.5, B.6, and B.7 of INFCIRC/254/Rev.8/Part 1 in document S/2006/814, except—
   - (i) equipment covered by B.1 when the equipment is for light water reactors:
   - (ii) low-enriched uranium covered by A.1.2 when it is incorporated in assembled nuclear fuel elements for light water reactors; or
-- (c) set out in document S/2006/815, except items covered by 19.A.3 of Category II; or
+- (c) set out in document S/2006/815; or
 - (d) that could contribute to Iran's enrichment-related, or reprocessing, or heavy water-related activities, or to the development of nuclear weapon delivery systems, and that, in either case, are the subject of a determination—
   - (i) made by the Security Council of the United Nations or the Committee; and
   - (ii) made under paragraph 3(d) of resolution 1737 of the Security Council of the United Nations; and
@@ -120,8 +125,10 @@ These regulations come into force on 23 March 2007.
 
 - Regulation 3(1) **arms**: inserted, on 14 December 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
 - Regulation 3(1) **Committee**: amended, on 14 December 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
-- Regulation 3(1) **designated persons**: substituted, on 14 December 2007, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
+- Regulation 3(1) **designated persons**: substituted, on 18 September 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) of the United Nations Sanctions (Iran) Amendment Regulations 2008 (SR 2008/261).
 - Regulation 3(1) **resolution**: revoked, on 14 December 2007, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
+- Regulation 3(1) **specified nuclear weapon, missile, or enrichment-related goods** paragraph (a): substituted, on 18 September 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) of the United Nations Sanctions (Iran) Amendment Regulations 2008 (SR 2008/261).
+- Regulation 3(1) **specified nuclear weapon, missile, or enrichment-related goods** paragraph (c): amended, on 18 September 2008, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) of the United Nations Sanctions (Iran) Amendment Regulations 2008 (SR 2008/261).
 - Regulation 3(1) **specified nuclear weapon, missile, or enrichment-related goods** paragraph (d)(ii): amended, on 14 December 2007, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
 - Regulation 3(3)(ba): inserted, on 14 December 2007, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
 - Regulation 3(3)(c): substituted, on 14 December 2007, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
@@ -350,21 +357,86 @@ SR 2006/382 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2006/382 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md)
 
+<a id="DLM1616306"></a>
+
+#### 16A Exceptions to regulations 15 and 16
+
+(1) The Minister may consent to any dealing with an asset, money, or security if the Minister is satisfied that the dealing is necessary—
+
+- (a) for basic expenses, and prior notice of the Minister's intention to consent has been given to the Committee; or
+- (b) for extraordinary expenses, and prior notice of the Minister's intention to consent has been given to the Committee and the Committee has approved the dealing; or
+- (c) to satisfy a judicial, administrative, or arbitral lien or judgment that took effect before 23 December 2006, other than a lien or judgment for the benefit of a designated person, and prior notice of the Minister's intention to consent has been given to the Committee; or
+- (d) for activities directly related to the items specified in paragraph 3(b)(i) or (ii) of resolution 1737 (2006) (which relate to nuclear material and equipment exclusively for use in light water reactors), and prior notice of the Minister's intention to consent has been given to the Committee.
+
+(2) The Minister may consent to the following being added to an account:
+
+- (a) interest or other earnings due on the account:
+- (b) payments due under any contract, agreement, or obligation of a designated individual or entity that arose before the date of designation.
+
+(3) Interest and other earnings and payments added to an account under subclause (2) are subject to [regulations 15(1)](#DLM431090) and [16(1)](#DLM431091).
+
+(4) The Minister may consent to a payment being made by a designated person under a contract entered into before the person became a designated person if—
+
+- (a) the Minister is satisfied that—
+  - (i) the contract is not directly or indirectly related to any of the prohibited items, materials, goods, technologies, assistance, training, financial assistance, investment, brokering, or services referred to in paragraphs 3, 4, and 6 of resolution 1737 (2006); and
+  - (ii) the payment will not directly or indirectly be received by any designated person; and
+- (b) at least 10 working days' notice of the Minister's intention to consent has been given to the Committee.
+
+(5) [Regulations 15(1)](#DLM431090) and [16(1)](#DLM431091) do not apply to an act authorised by a consent under subclauses (1), (2), or (4).
+
+(6) [Regulation 17](#DLM431093) does not apply to the giving of a consent under subclauses (1), (2), or (4).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 18 September 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) of the United Nations Sanctions (Iran) Amendment Regulations 2008 (SR 2008/261).
+
+</details>
+
+### Entry and transit of designated persons
+
+Not sure why this history note has gone so disconcertingly red (CB)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 September 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) of the United Nations Sanctions (Iran) Amendment Regulations 2008 (SR 2008/261).
+
+</details>
+
+<a id="DLM1616308"></a>
+
+#### 16B Designated persons to enter New Zealand only if consistent with determinations of Security Council
+
+(1) No person designated in Annex II of resolution 1803 (2008) of the Security Council of the United Nations, and no other person designated by the Security Council or the Committee for the purposes of that resolution, may enter New Zealand, or transit through New Zealand, if the travel would be contrary to a determination of the Security Council made under Article 41 of the Charter of the United Nations.
+
+(2) Subclause (1) does not apply so as to prevent a designated person from entering or transiting through New Zealand if—
+
+- (a) the travel is for activities directly related to the items in paragraph 3(b)(i) or (ii) of resolution 1737 (2006) (which relate to nuclear material and equipment exclusively for use in light water reactors); or
+- (b) the Committee has determined that the travel is justified on the grounds of humanitarian need, including religious obligations; or
+- (c) the Committee has concluded that the travel would otherwise further the objectives of resolution 1803 (2008) of the Security Council of the United Nations.
+
+(3) Subclause (1) does not apply to a designated person who is a New Zealand citizen.
+
+(4) A permit or visa may be granted or issued, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to a designated person only on the advice of the Secretary of Foreign Affairs and Trade that the permit or visa is consistent with subclause (1).
+
+(5) This regulation operates in addition to the requirements of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and of any regulations made under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16B: inserted, on 18 September 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) of the United Nations Sanctions (Iran) Amendment Regulations 2008 (SR 2008/261).
+
+</details>
+
 ### Minister's consent
 
 <a id="DLM431093"></a>
 
 #### 17 Preconditions to consent
 
-Before consenting to an activity under [regulation 4(2)](#DLM431075), [5(2)](#DLM431076), [10(2)](#DLM431082), [11(2)](#DLM431083), [14(3)](#DLM431088), [15(2)](#DLM431090), or [16(2)](#DLM431091), the Minister must be satisfied that the activity—
-
-- (a) is not inconsistent with the measures set out in paragraphs 3, 4, 6, 7, and 12 of resolution 1737 (2006) of the Security Council of the United Nations or paragraphs 4 and 5 of resolution 1747 (2007) of the Security Council of the United Nations; or
-- (b) is, under paragraph 13, 14, and 15 of resolution 1737 (2006) of the Security Council of the United Nations, an activity to which those measures do not apply.
+Before consenting to an activity under [regulation 4(2)](#DLM431075), [5(2)](#DLM431076), [10(2)](#DLM431082), [11(2)](#DLM431083), [14(3)](#DLM431088), or [16(2)](#DLM431091), the Minister must be satisfied that the activity is not inconsistent with the measures set out in paragraphs 3, 4, 6, 7, and 12 of resolution 1737 (2006), paragraphs 4 and 5 of resolution 1747 (2007), or paragraphs 5, 7, and 8 of resolution 1803 (2008) of the Security Council of the United Nations.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(a): amended, on 14 December 2007, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
-- Regulation 17(b): amended, on 14 December 2007, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) of the United Nations Sanctions (Iran) Amendment Regulations 2007 (SR 2007/348).
+- Regulation 17: substituted, on 18 September 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) of the United Nations Sanctions (Iran) Amendment Regulations 2008 (SR 2008/261).
 
 </details>
 
@@ -407,7 +479,7 @@ Date of notification in *Gazette*: 22 March 2007.
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Iran) Regulations 2007. The reprint incorporates all the amendments to the United Nations Sanctions (Iran) Regulations 2007 as at 14 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Sanctions (Iran) Regulations 2007. The reprint incorporates all the amendments to the United Nations Sanctions (Iran) Regulations 2007 as at 18 September 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -447,5 +519,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[United Nations Sanctions (Iran) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/261-united-nations-sanctions-iran-amendment-regulations-2008.md) (SR 2008/261)
 
 [United Nations Sanctions (Iran) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/348-united-nations-sanctions-iran-amendment-regulations-2007.md) (SR 2007/348)
