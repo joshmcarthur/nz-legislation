@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2008-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 25 September 2008
 
 **Assent:** 4 October 2007
 
@@ -573,7 +573,18 @@ A disclaimer of land is not valid unless it is made by deed or by order of a cou
 
 (4) A person who knowingly gives a false certificate under subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
+(5) If the power of attorney is an enduring power of attorney within the meaning of [Part 9](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988,—
+
+- (a) [section 103C](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634907) of that Act applies to it instead of subsections (1) to (4); but
+- (b) if a certificate of non-revocation of the power of attorney was given in respect of the enduring power of attorney before the commencement of [section 18](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126595) of the Protection of Personal and Property Rights Amendment Act 2007, subsections (1) to (4) of this section apply to the certificate instead of [section 103C](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634907) of the Protection of Personal and Property Rights Act 1988.
+
 1952 No 51 [ss 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(5): added, on 25 September 2008, by [section 26](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968958) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+
+</details>
 
 <a id="DLM969128"></a>
 
@@ -3134,11 +3145,11 @@ If a person became a mortgagee in possession of mortgaged property before 1 Janu
 
 - (a) may relate to the whole or any part of the property:
 - (b) may be subject to, or free of, any mortgage or other encumbrance having priority over the mortgagee’s mortgage:
-- (c) may be in one lot or in separate lots:
+- (c) may be in 1 lot or in separate lots:
 - (d) in the case of mortgaged land, may be by way of subdivision or otherwise:
 - (e) may, except in the case of a sale of land through the Registrar under [section 187](#DLM969371), be by public auction or by private contract:
 - (f) may, except in the case of a sale of land through the Registrar under [section 187](#DLM969371), be with or without reserve:
-- (g) may be for a purchase price payable in one sum or by instalments:
+- (g) may be for a purchase price payable in 1 sum or by instalments:
 - (h) may be subject to any other conditions that the mortgagee or receiver thinks fit.
 
 (2) The mortgagee or receiver may cancel a contract for the sale of the mortgaged property and resell the property without being liable for any loss on resale.
@@ -4819,7 +4830,7 @@ A term has no effect if it—
 
 <a id="DLM969489"></a>
 
-### Subpart 1 Covenants: Nature and effect
+### Subpart 1 Covenants: nature and effect
 
 <a id="DLM969490"></a>
 
@@ -5184,7 +5195,7 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 
 <a id="DLM969529"></a>
 
-### Subpart 4 Covenants: Operation
+### Subpart 4 Covenants: operation
 
 <a id="DLM969530"></a>
 
@@ -5309,7 +5320,7 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 
 <a id="DLM969539"></a>
 
-### Subpart 5 Easements, covenants, and access lots: Enforcement, modification, and extinguishment
+### Subpart 5 Easements, covenants, and access lots: enforcement, modification, and extinguishment
 
 ### Enforcement of covenants by giving notice of work required
 
@@ -6107,7 +6118,7 @@ The purpose of this subpart is to enable a court to order that property acquired
 - (a) on an application for the purpose (made and served in accordance with [section 347](#DLM969614)); and
 - (b) if satisfied that the applicant for the order has been prejudiced by a disposition of property to which this subpart applies.
 
-(2) The order must do one, but not both, of the following:
+(2) The order must do 1, but not both, of the following:
 
 - (a) vest the property that is the subject of the disposition in the person (for any applicable purpose) specified in [section 350](#DLM969618):
 - (b) require a person who acquired or received property through the disposition to pay, in respect of that property, reasonable compensation to the person (for any applicable purpose) specified in [section 350](#DLM969618).
@@ -6413,7 +6424,7 @@ All items relating to Insolvency Act 1967 repealed by Insolvency Act 2006 coming
 
 (1) The enactments to which this section applies cease to have effect as part of the law of New Zealand.
 
-(2) This section applies to the enactments specified under the heading “Enactments Relating to Property” in [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988, namely—
+(2) This section applies to the enactments specified under the heading “Enactments relating to property” in [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988, namely—
 
 - (a) (1267) 52 Hen 3 ([The Statute of Marlborough](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1267/23-statute-of-marlborough-1267.md)), c 23:
 - (b) (1289–90) 18 Edw 1, St 1—([Quia Emptores](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1289/1-quia-emptores-1289.md)), c 1, c 3:
@@ -6428,7 +6439,7 @@ All items relating to Insolvency Act 1967 repealed by Insolvency Act 2006 coming
 - (k) (1832) 2 and 3 Will 4, c 71—The Prescription Act 1832: [sections 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1832/71-prescription-act-1832.md), [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1832/71-prescription-act-1832.md), and [4 to 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1832/71-prescription-act-1832.md):
 - (l) (1851) 14 and 15 Vict, c 25—The Landlord and Tenant Act 1851: [sections 1 to 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1851/25-landlord-and-tenant-act-1851.md).
 
-(3) This section also applies to the following enactments specified under the heading “Other Enactments” in [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988:
+(3) This section also applies to the following enactments specified under the heading “Other enactments” in [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988:
 
 - (a) (1774) 14 Geo 3, c 78—The Fires Prevention (Metropolis) Act 1774: [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md), and [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) \[as amended by the [Statute Law Revision Act 1861](../../imperial/1861/101-statute-law-revision-act-1861.md#DLM11876) (24 and 25 Vict c 101)\]:
 - (b) (1828) 9 Geo 4, c 14—The Statute of Frauds Amendment Act 1828: [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1828/14-statute-of-frauds-amendment-act-1828.md).
@@ -6443,6 +6454,10 @@ All items relating to Insolvency Act 1967 repealed by Insolvency Act 2006 coming
 2008-01-01
 
 [Imperial Laws Application Act 1988](../1988/112-imperial-laws-application-act-1988.md#DLM135073) [Innkeepers Act 1962](../1962/140-innkeepers-act-1962.md#DLM345307) [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
+
+2008-01-01
+
+[The Statute of Marlborough](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1267/23-statute-of-marlborough-1267.md) [Quia Emptores](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1289/1-quia-emptores-1289.md) [Partition Act 1539](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1539/1-partition-act-1539.md) [Partition Act 1540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1540/32-partition-act-1540.md) [Grantees of Reversions Act 1540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1540/34-grantees-of-reversions-act-1540.md) [Distress Act 1689](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1689/5-distress-act-1689.md) [Administration of Justice Act 1705](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1705/3-administration-of-justice-act-1705.md) [Landlord and Tenant Act 1709](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1709/18-landlord-and-tenant-act-1709.md) [Landlord and Tenant Act 1730](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1730/28-landlord-and-tenant-act-1730.md) [Distress for Rent Act 1737](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1737/19-distress-for-rent-act-1737.md) [Prescription Act 1832](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1832/71-prescription-act-1832.md) [Landlord and Tenant Act 1851](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1851/25-landlord-and-tenant-act-1851.md) [Fires Prevention (Metropolis) Act 1774](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) [Statute of Frauds Amendment Act 1828](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1828/14-statute-of-frauds-amendment-act-1828.md)
 
 1952 No 51 [s 155(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1999 No 55 [s 112(2), (3)](../1999/55-extradition-act-1999.md#DLM27331); 2001 No 31 [s 22(2), (3)](../2001/31-habeas-corpus-act-2001.md#DLM92209)
 
@@ -6557,11 +6572,11 @@ I, \[*full name*\] of \[*place and country of residence*\], \[*occupation*\], ce
 - (\* 1) That by deed dated \[*date of instrument creating the power of attorney*\], \[*full name of donor of power of attorney*\] of \[*place and country of residence of donor*\*\*\] appointed as attorney \[*full name of body corporate holding power of attorney*\], a body corporate having its registered office \[*or principal place of business*\] at \[*address of registered office or principal place of business*\], and I am authorised to give this certificate on its behalf. The capacity in which I give this certificate for the attorney is as \[*director, officer, or other capacity*\].
 - (2) That I have not received notice of any event revoking the power of attorney \[\*\*\*and to the best of my knowledge and belief no such notice has been received by \[*full name of body corporate holding power of attorney*\] or by any employee or agent of that body corporate\].
 
-Signed at \_\_\_\_ this \_\_\_\_ day of \_\_\_\_ \[*year*\].
+Signed at \[*place*\], \[*date*\].
 
 |  |
 | --- |
-| - \* Delete if inapplicable<br>- \*\* If donor is a body corporate, state place of registered office or principal place of business of donor and, if that is not in New Zealand, state the country in which the principal place of business is situated.<br>- \*\*\* Include if donor is a body corporate. |
+| - \* Delete if inapplicable.<br>- \*\* If donor is a body corporate, state place of registered office or principal place of business of donor and, if that is not in New Zealand, state the country in which the principal place of business is situated.<br>- \*\*\* Include if donor is a body corporate. |
 
 <a id="DLM969655"></a>
 
@@ -7313,13 +7328,13 @@ The lessee will, at all times during the currency of the lease, use the leased p
 
 [ss 284–290](#DLM969500)
 
-<a id="DLM969716"></a>
+<a id="DLM3027702"></a>
 
 ### Part 1 Covenants for right to convey, quiet enjoyment, and further assurance
 
-<a id="DLM1373803"></a>
+<a id="DLM3027703"></a>
 
-##### *Section 284*
+#### Section 284
 
 This Part applies to a person (**person A**) who, by an instrument to which [section 284](#DLM969500) applies, creates, transfers, or assigns an estate or interest in land.
 
@@ -7337,9 +7352,9 @@ Person A covenants with the grantee, transferee, or assignee that—
 
 ### Part 2 Covenant implied in instruments transferring or assigning leases of land
 
-<a id="DLM1373805"></a>
+<a id="DLM3027704"></a>
 
-##### *Section 285*
+#### Section 285
 
 This Part applies to a person (**person A**) who, by an instrument to which [section 285](#DLM969501) applies, transfers or assigns a leasehold estate or interest in land.
 
@@ -7353,9 +7368,9 @@ Person A covenants with the transferee or assignee that, as at the coming into o
 
 ### Part 3 Covenants implied in instruments by fiduciary or mortgagee
 
-<a id="DLM1373807"></a>
+<a id="DLM3027705"></a>
 
-##### *Sections 286 and 287*
+#### Sections 286 and 287
 
 This Part applies to a person (**person A**) who, by an instrument to which [section 286](#DLM969502) applies,—
 
@@ -7376,9 +7391,9 @@ Person A covenants with the grantee, transferee, assignee, or mortgagor that per
 
 ### Part 4 Covenants implied in encumbrances of property
 
-<a id="DLM1373809"></a>
+<a id="DLM3027706"></a>
 
-##### *Section 288*
+#### Section 288
 
 This Part applies to a person (**person A**) who, by an instrument to which [section 288](#DLM969504) applies, encumbers any property.
 
@@ -7395,9 +7410,9 @@ Person A covenants with the holder of the encumbrance that person A—
 
 ### Part 5 Covenant for performance of obligations under encumbrance
 
-<a id="DLM1373811"></a>
+<a id="DLM3027707"></a>
 
-##### *Sections 289 and 290*
+#### Sections 289 and 290
 
 This Part applies to a person (**person A**) to whom land is transferred or assigned subject to an encumbrance.
 
@@ -7588,7 +7603,7 @@ A conveyance of land without words of limitation passes the fee simple or other 
 | --- | --- | --- |
 | **Mortgage of Land** |  |  |
 | (a) | Mortgagor: \[*full name, place of residence, and occupation of mortgagor or mortgagors*\] |  |
-| (b) | Estate: \[*“freehold in fee simple”or “leasehold”, as the case may be*\] |  |
+| (b) | Estate: \[*“freehold in fee simple” or “leasehold”, as the case may be*\] |  |
 | (c) | Land: \[*full description, with plan, of the land to be mortgaged*\] |  |
 | (d) | Mortgagee: \[*full name, place of residence, and occupation of mortgagee or mortgagees*\] |  |
 | (e) | Principal sum: \[*amount*\] |  |
@@ -7675,7 +7690,7 @@ A conveyance of land without words of limitation passes the fee simple or other 
 
 #### Building Societies Act 1965 (1965 No 22)
 
-Definition of **land** in [section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774): repeal and substitute:
+Definition of land in [section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774): repeal and substitute:
 
 > **land** includes—
 >
@@ -7969,7 +7984,7 @@ Item relating to the Property Law Act 1952 in Part 1 of [Schedule 2](../2006/55-
 
 [Section 115(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md): repeal.
 
-[Section 121L(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md): omit “section 104 of the Property Law Act 1952” and substitute “subpart 8 of Part 3 of the Property Law Act 2007”.
+[Section 121L(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md): omit “Section 104 of the Property Law Act 1952” and substitute “subpart 8 of Part 3 of the Property Law Act 2007”.
 
 [Section 141(3)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md): omit “section 101 of the Property Law Act 1952” and substitute “section 196 of the Property Law Act 2007”.
 
@@ -8007,7 +8022,7 @@ Heading to [clause 18](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM368133)
 
 #### Life Insurance Act 1908 (1908 No 105)
 
-[Section 40B(2)(d)](../1908/105-life-insurance-act-1908.md#DLM170042): omit “foreclose,”.
+[Section 40B(2)(d)](../1908/105-life-insurance-act-1908.md#DLM170042): omit “Foreclose,”.
 
 [Section 40B(2)(e)](../1908/105-life-insurance-act-1908.md#DLM170042): omit “distrain for rent,”.
 
@@ -8227,7 +8242,7 @@ Heading to [section 26](90-protection-of-personal-and-property-rights-amendment-
 
 #### Public Service Investment Society Management Act (No 2) 1979 (1979 No 9)
 
-[Section 6(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md): omit “foreclose,”.
+[Section 6(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md): omit “Foreclose,”.
 
 [Section 6(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md): omit “distrain for rent,”.
 
@@ -8274,7 +8289,7 @@ Paragraph (c) of the definition of **receiver** in [section 2(1)](../1993/122-re
 
 #### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
-[Section 122(1)(d)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245): omit “foreclose,”.
+[Section 122(1)(d)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245): omit “Foreclose,”.
 
 [Section 122(1)(g)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245): omit “distrain for rent,”.
 
@@ -8397,13 +8412,13 @@ Insert after [section 14(6AA)](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### Trustee Companies Management Act 1975 (1975 No 25)
 
-[Section 4(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md): omit “foreclose,” and “distrain for rent,”.
+[Section 4(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md): omit “Foreclose,” and “distrain for rent,”.
 
 <a id="DLM1435158"></a>
 
 #### Trustee Companies Management Amendment Act 1978 (1978 No 39)
 
-Section 7(d): omit “foreclose,” and “distrain for rent,”.
+Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 <a id="DLM1435159"></a>
 
@@ -8423,7 +8438,7 @@ Section 7(d): omit “foreclose,” and “distrain for rent,”.
 
 ### 1 General
 
-This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Property Law Act 2007 as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Property Law Act 2007 as at 25 September 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -8463,3 +8478,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): [section 26](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968958)
