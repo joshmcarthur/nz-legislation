@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2008-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2008
+**Version as at:** 25 September 2008
 
 **Assent:** 23 October 1981
 
@@ -111,6 +111,13 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 </details>
 
+**shop** means a building, place, or part of a building or place, where goods are sold by retail, or kept or offered for sale by retail; and—
+
+- (a) includes—
+  - (i) an auction mart; and
+  - (ii) a barrow, stall, or other subdivision of a market; but
+- (b) does not include a building, place, or part of a building or place, where the only business carried on is that of selling goods to people who are dealers, and buy the goods to sell them again
+
 **spraycan** means a container (made of any material or materials) that—
 
 - (a) contains paint, dye, ink, or some other pigment; and
@@ -134,6 +141,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **shop**: inserted, on 25 September 2008, by [section 6(2)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151826) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 - Section 2(1) **spraycan**: inserted, on 26 June 2008, by [section 5(2)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151817) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 
 </details>
@@ -583,6 +591,28 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 26 June 2008, by [section 5(1)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151817) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+
+</details>
+
+<a id="DLM1635387"></a>
+
+#### 14B Access to spraycans in shops to be restricted
+
+(1) This subsection applies to a spraycan if—
+
+- (a) it is kept for sale in a part of a shop to which members of the public have access; and
+- (b) it is not—
+  - (i) under the physical control of the occupier of the shop, or an agent or employee of the occupier; or
+  - (ii) under the physical control of a potential buyer who is being directly supervised by the occupier of the shop, or an agent or employee of the occupier; and
+- (c) the shop is open to the public.
+
+(2) The occupier of a shop must ensure that every spraycan in the shop to which subsection (1) applies is stored in such a way that members of the public cannot obtain possession of it without the help of the occupier, or an agent or employee of the occupier.
+
+(3) The occupier of a shop who fails or refuses to comply with subsection (2) is liable to a fine not exceeding $1,500.
+
+<details><summary>Amendment history</summary>
+
+- Section 14B: inserted, on 25 September 2008, by [section 6(1)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151826) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 
 </details>
 
@@ -1528,7 +1558,7 @@ Section [2(1)](#DLM53353)
 
 ### 1 General
 
-This is an eprint of the Summary Offences Act 1981. It incorporates all the amendments to the Summary Offences Act 1981 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Offences Act 1981. It incorporates all the amendments to the Summary Offences Act 1981 as at 25 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
