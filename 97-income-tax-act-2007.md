@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 26 September 2008
 
 **Assent:** 1 November 2007
 
@@ -1628,6 +1628,62 @@ amount, income, partner, partnership
 <details><summary>Amendment history</summary>
 
 - Section CB 35: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+
+</details>
+
+### Emissions trading scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 26 September 2008, by section 68 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
+<a id="DLM1793101"></a>
+
+#### CB 36 Disposal of ETS units
+
+**When this section applies**
+
+(1) This section applies when a person disposes of an ETS unit.
+
+**Income**
+
+(2) The amount that a person derives on disposal by the person of an ETS unit is income.
+
+**Surrender of unit: generally zero income**
+
+(3) If the person disposes of the unit by surrender under the Climate Change Response Act 2002, the person is treated as deriving no income, unless subsection (4) applies.
+
+**Surrender of unit: pre-1990 forest land deforestation**
+
+(4) Despite subsection (3), subsection (5) applies if—
+
+- (a) the person surrenders the ETS unit in relation to the deforestation of pre-1990 forest land; and
+- (b) at the time of the surrender, the person would not derive income, other than exempt income or excluded income, from a disposal of the pre-1990 forest land without timber; and
+- (c) the ETS unit is not a post-1989 forest land unit.
+
+**Surrendered unit treated as sold for cost**
+
+(5) If subsection (4) applies, the surrendered unit is treated as having been sold by the person, at the time of its surrender, to an unrelated person for an amount equal to its cost.
+
+**Converted unit treated as sold**
+
+(6) If a person converts a New Zealand unit into a Kyoto unit under the Climate Change Response Act 2002, the person is treated as having sold the converted unit for an amount equal to its cost, if any.
+
+**Exempt income: pre-1990 forest land unit**
+
+(7) Section CW 3B (Pre-1990 forest land units: emissions trading scheme) applies to the disposal to another person of a pre-1990 forest land unit.
+
+**Disposal at below market value**
+
+(8) Section GC 4B (Disposals of ETS units at below market value) may apply to treat a disposal (other than a surrender) as being for market value.
+
+amount, convert, ETS unit, excluded income, exempt income, forest land unit, income, Kyoto unit, New Zealand unit, pre-1990 forest land unit, post-1989 forest land unit, pre-1990 forest land, surrender
+
+<details><summary>Amendment history</summary>
+
+- Section CB 36: added, on 26 September 2008, by section 68 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 </details>
 
@@ -6940,6 +6996,33 @@ exempt income , forestry company , interest , Maori investment company , pay , q
 
 2004 No 35 s CW 3
 
+<a id="DLM1793111"></a>
+
+#### CW 3B Pre-1990 forest land units: emissions trading scheme
+
+**When this section applies**
+
+(1) This section applies when a person:
+
+- (a) is issued a pre-1990 forest land unit:
+- (b) disposes of a pre-1990 forest land unit other than by surrender under the Climate Change Response Act 2002.
+
+**Exempt income: issue**
+
+(2) An amount of income derived by the person from the issue is exempt income, if the person is treated as deriving an amount of income from the issue.
+
+**Exempt income: disposal**
+
+(3) An amount of income that the person derives from the disposal is exempt income if, at the time of the disposal, the person would not derive income, other than exempt income or excluded income, from a disposal, without timber, of the pre-1990 forest land to which the ETS unit relates.
+
+amount, ETS unit, exempt income, income, pre-1990 forest land, pre-1990 forest land unit, surrender
+
+<details><summary>Amendment history</summary>
+
+- Section CW 3B: inserted, on 26 September 2008, by section 69 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
 ### Income from holding property (excluding equity)
 
 <a id="DLM1513134"></a>
@@ -9630,6 +9713,26 @@ remitted amount − current loss − loss balance − other loss.
 business , capital limitation , deduction , diminished value , general limitation , general permission , income , income year , new start grant , notice , pay , qualifying event
 
 2004 No 35 s CX 41B
+
+<a id="DLM1793118"></a>
+
+#### CX 48B Issue of post-1989 forest land units
+
+**When this section applies**
+
+(1) This section applies when a person is issued a post-1989 forest land unit.
+
+**Excluded income**
+
+(2) An amount of income derived by the person from the issue is excluded income, if the person is treated as deriving an amount of income from the issue.
+
+amount, excluded income, income, post-1989 forest land unit
+
+<details><summary>Amendment history</summary>
+
+- Section CX 48B: inserted, on 26 September 2008, by section 70 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
 
 ### Superannuation and savings
 
@@ -12402,6 +12505,73 @@ amount , arrangement , close company , Commissioner , deduction , depreciation l
 deduction , general limitations , general permission , lease , trading stock
 
 2004 No 35 ss GD 7, GD 10
+
+### Emissions trading scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 26 September 2008, by section 71 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
+<a id="DLM1793125"></a>
+
+#### DB 60 Acquisition of ETS units
+
+**When this section applies**
+
+(1) This section applies when a person acquires an ETS unit.
+
+**No expenditure or loss on issue of forest land units**
+
+(2) The person is treated as incurring no expenditure or loss on the acquisition if the acquisition is on issue of a forest land unit.
+
+**Deduction: acquisition from another person**
+
+(3) The person is allowed a deduction for expenditure or loss incurred on acquiring the ETS unit from another person if it is not the issue of a forest land unit.
+
+**Deduction: acquisition of Kyoto unit on conversion of New Zealand unit**
+
+(4) Despite subsection (3), if a person converts a New Zealand unit to a Kyoto unit under the Climate Change Response Act 2002, the person is allowed a deduction for an amount of expenditure on the acquisition of the Kyoto unit that is—
+
+- (a) not more than the cost, if any, to the person of the New Zealand unit; and
+- (b) not less than the cost, if any, to the person of the New Zealand unit.
+
+**Link with subpart DA**
+
+(5) The link between this section and [subpart DA](#DLM1513554) (General rules) is as follows:
+
+- (a) subsections (2) and (4)(a) override the general permission:
+- (b) subsection (3) overrides the capital limitation. The other general limitations still apply:
+- (c) subsection (4)(b) supplements the general permission and overrides the capital limitation. The other general limitations still apply.
+
+capital limitation, convert, ETS unit, forest land unit, general limitation, general permission, Kyoto unit, loss, New Zealand unit
+
+<details><summary>Amendment history</summary>
+
+- Section DB 60: added, on 26 September 2008, by section 71 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
+<a id="DLM1793127"></a>
+
+#### DB 61 Surrender of pre-1990 forest land units for post-1989 forest land emissions
+
+**When this section applies**
+
+(1) This section applies when a person surrenders a pre-1990 forest land unit under the Climate Change Response Act 2002 to meet a liability to surrender units in relation to post-1989 forest land.
+
+**Treated as disposal and reacquisition**
+
+(2) The person is treated as having disposed of the pre-1990 forest land unit to an unrelated person and as having then reacquired it, in each case, immediately before the surrender and for an amount equal to the unit’s market value at the time.
+
+amount, post-1989 forest land, pre-1990 forest land unit, surrender
+
+<details><summary>Amendment history</summary>
+
+- Section DB 61: added, on 26 September 2008, by section 71 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
 
 <a id="DLM1513757"></a>
 
@@ -17645,11 +17815,20 @@ business , trading stock
 - (e) an excepted financial arrangement held by a person if [section CX 55](#DLM1513475) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) applies to the income of the person from a disposal of the excepted financial arrangement:
 - (f) livestock not used in a dealing business:
 - (g) consumable aids to be used in the process of producing trading stock:
-- (h) a spare part not held for sale or exchange.
+- (h) a spare part not held for sale or exchange:
+- (i) an ETS unit.
 
-business , depreciable property , excepted financial arrangement , financial arrangement , hire purchase agreement , income , land , lessor , life insurer , trading stock
+business , depreciable property , ETS unit , excepted financial arrangement , financial arrangement , hire purchase agreement , income , land , lessor , life insurer , trading stock
 
 2004 No 35 s EB 2
+
+<details><summary>Amendment history</summary>
+
+- Section EB 2(3)(h): amended, on 26 September 2008, by section 72(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EB 2(3)(i): added, on 26 September 2008, by section 72(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EB 2 list of defined terms **ETS unit**: inserted, on 26 September 2008, by section 72(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
 
 <a id="DLM1514289"></a>
 
@@ -19483,6 +19662,10 @@ amount , bloodstock , business , Commissioner , income , income year , pay
 
 (8) If an excepted financial arrangement has no present or likely future market value and has been written off as worthless, its closing value is zero.
 
+**Closing value for replacement ETS unit**
+
+(8B) A replacement ETS unit has a closing value of zero for each income year.
+
 **Use of value**
 
 (9) The value determined under this section is—
@@ -19490,14 +19673,17 @@ amount , bloodstock , business , Commissioner , income , income year , pay
 - (a) the closing value of the excepted financial arrangement for the purposes of [section CH 1](#DLM1512846) (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
 - (b) the opening value of the excepted financial arrangement for the next income year for the purposes of [section DB 49](#DLM1513726) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-excepted financial arrangement , generally accepted accounting practice , identical share , income tax liability , income year , NZIAS 8 , original share , revenue account property , share-lending arrangement , share-lending right , share supplier , share user
+excepted financial arrangement , generally accepted accounting practice , identical share , income tax liability , income year , NZIAS 8 , original share , replacement ETS unit , revenue account property , share-lending arrangement , share-lending right , share supplier , share user
 
 2004 No 35 s ED 1
 
 <details><summary>Amendment history</summary>
 
 - Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1(8B) heading: inserted, on 26 September 2008, by section 73(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section ED 1(8B): inserted, on 26 September 2008, by section 73(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section ED 1 list of defined terms **NZIAS 8**: amended, on 1 April 2008, by section 355(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1 list of defined terms **replacement ETS unit**: inserted, on 26 September 2008, by section 73(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 </details>
 
@@ -25741,6 +25927,10 @@ excepted financial arrangement , financial arrangement , legal defeasance
 - (b) a sporting event under a sports betting system administered under Part 6 of the Racing Act 2003:
 - (c) gambling, including a New Zealand lottery, as those terms are defined in section 4(1) of the Gambling Act 2003.
 
+**Emissions unit**
+
+(3B) An ETS unit is an excepted financial arrangement.
+
 **Employment contract**
 
 (4) An employment contract is an excepted financial arrangement.
@@ -25854,9 +26044,17 @@ excepted financial arrangement , financial arrangement , legal defeasance
 
 (25) A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under [section EW 8](#DLM1515249), if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
-agreement for the sale and purchase of property or services , arrangement , bloodstock , cash basis person , excepted financial arrangement , farm-out arrangement , finance lease , group investment fund , hire purchase agreement , income year , insurance contract , lease , New Zealand , New Zealand resident , non-resident , pay , property , share , share-lending arrangement , short-term agreement for sale and purchase , short-term option , superannuation scheme , transitional resident , variable principal debt instrument , withdrawable share
+agreement for the sale and purchase of property or services , arrangement , bloodstock , cash basis person , ETS unit , excepted financial arrangement , farm-out arrangement , finance lease , group investment fund , hire purchase agreement , income year , insurance contract , lease , New Zealand , New Zealand resident , non-resident , pay , property , share , share-lending arrangement , short-term agreement for sale and purchase , short-term option , superannuation scheme , transitional resident , variable principal debt instrument , withdrawable share
 
 2004 No 35 s EW 5
+
+<details><summary>Amendment history</summary>
+
+- Section EW 5(3B) heading: inserted, on 26 September 2008, by section 74(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EW 5(3B): inserted, on 26 September 2008, by section 74(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EW 5 list of defined terms **ETS unit**: inserted, on 26 September 2008, by section 74(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
 
 <a id="DLM1515245"></a>
 
@@ -41747,6 +41945,32 @@ financial arrangement , life insurance , life insurer , property , trading stock
 attributing interest , comparative value method , cost method , deemed rate of return method , fair dividend rate method , FIF , FIF income , FIF loss
 
 2004 No 35 s GD 14
+
+<a id="DLM1793800"></a>
+
+#### GC 4B Disposals of ETS units at below market value
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person (the **transferor**) disposes of an ETS unit to another person (the **transferee**):
+- (b) the disposal is not a surrender or conversion under the Climate Change Response Act 2002:
+- (c) the disposal is for—
+  - (i) no consideration; or
+  - (ii) an amount of consideration that is less than the market value of the ETS unit at the time of disposal.
+
+**Disposal treated as being for market value**
+
+(2) For the purposes of this Act, the consideration received by the transferor and provided by the transferee is treated as being equal to the market value at the time.
+
+amount , convert , ETS unit , surrender
+
+<details><summary>Amendment history</summary>
+
+- Section GC 4B: inserted, on 26 September 2008, by section 75 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
 
 ### Leases
 
@@ -75889,6 +76113,8 @@ In this Act, unless the context requires otherwise,—
 
 **controlling shareholder** is defined in [section HD 15(9)](#DLM1517413) (Asset stripping of companies) for the purposes of that section
 
+**convert**, for a New Zealand unit, is defined in section 4(1) of the Climate Change Response Act 2002
+
 **convertible credit** means a credit that a person is allowed under [Part L](#DLM1517891) (Tax credits and other credits)—
 
 - (a) for an imputation credit; or
@@ -76322,6 +76548,12 @@ In this Act, unless the context requires otherwise,—
 - (c) for a listed horticultural plant, means the period of time over which the listed horticultural plant might reasonably be expected to be useful to a person in deriving income or in carrying on a business in New Zealand, with the expectation based on an assumption of normal and reasonable maintenance:
 - (d) for a type of pasture, means the period of time over which the pasture might reasonably be expected to be useful to a person in deriving income or carrying on a farming or agricultural business on land in New Zealand
 
+**ETS unit** means:
+
+- (a) a New Zealand unit:
+- (b) an approved overseas unit, as defined in section 4(1) of the Climate Change Response Act 2002:
+- (c) a Kyoto unit
+
 **excepted financial arrangement**—
 
 - (a) is defined in [section EW 5](#DLM1515242) (What is an excepted financial arrangement?) for the purposes of this Act except the old financial arrangements rules; and
@@ -76700,6 +76932,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) is withheld from an amount of income; and
 - (b) is of substantially the same nature as NRWT
+
+**forest land unit** means a pre-1990 forest land unit or a post-1989 forest land unit
 
 **forester** is defined in [section EH 3(1)(c)](#DLM1514819) (Persons to whom main income equalisation scheme applies)
 
@@ -77151,6 +77385,8 @@ In this Act, unless the context requires otherwise,—
 **KiwiSaver contributions** means a contribution required to be deducted under Part 3, subpart 1 of the KiwiSaver Act 2006
 
 **KiwiSaver scheme** means a KiwiSaver scheme, as defined in section 4 of the KiwiSaver Act 2006
+
+**Kyoto unit** is defined in section 4(1) of the Climate Change Response Act 2002
 
 **land**—
 
@@ -77699,6 +77935,8 @@ In this Act, unless the context requires otherwise,—
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
 
+**New Zealand unit** is defined in section 4(1) of the Climate Change Response Act 2002
+
 **Niue International Trust Fund** means the trust governed by the Deed concerning the Niue International Trust Fund dated 25 October 2006 and signed by Her Majesty the Queen in right of New Zealand and the Governments of Niue and Australia
 
 **nominated company**,—
@@ -78233,7 +78471,21 @@ In this Act, unless the context requires otherwise,—
 
 **possession** includes a use that is in fact or effect substantially exclusive
 
+**post-1989 forest land** is defined in section 4(1) of the Climate Change Response Act 2002
+
+**post-1989 forest land unit**, for a person, means a unit—
+
+- (a) issued to the person under section 64 of the Climate Change Response Act 2002 for removals for post-1989 forest land; and
+- (b) held continuously by the person since the issue
+
 **pre-1983 investments** is defined in [section HR 3(8)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
+
+**pre-1990 forest land** is defined in section 4(1) of the Climate Change Response Act 2002
+
+**pre-1990 forest land unit**, for a person, means a New Zealand unit—
+
+- (a) issued to the person under an allocation plan under section 73 of the Climate Change Response Act 2002; and
+- (b) held continuously by the person since the issue
 
 **pre-1991 budget security** means a fixed-rate share, or a debenture to which [section FA 2](#DLM1516258) (Recharacterisation of certain debentures) applies, that—
 
@@ -78545,6 +78797,13 @@ In this Act, unless the context requires otherwise,—
 
 **replaced area fraction** is defined in [section DO 9](#DLM1513956) (Meaning of replaced area fraction and diminished value) for the purposes of sections [DO 5](#DLM1513926) and DO 6 (which relate to horticultural plants)
 
+**replacement ETS unit** means an ETS unit acquired by a person if—
+
+- (a) the person has previously disposed of an ETS unit; and
+- (b) the ETS unit disposed of was a post-1989 forest land unit; and
+- (c) the person has not, since the disposal, acquired another ETS unit that replaces the unit disposed of; and
+- (d) when paragraph (c) is applied, an acquisition following the disposal is treated as resulting in a replacement for the unit except to the extent treated as resulting in a replacement for another forest land ETS unit disposed of at the same time
+
 **replacement payment**, for a returning share transfer, means a payment to a person of an amount that is—
 
 - (a) economically equivalent to a dividend or part of a dividend for an original share:
@@ -78656,7 +78915,8 @@ In this Act, unless the context requires otherwise,—
 **revenue account property**, for a person, means—
 
 - (a) property that is trading stock of the person; or
-- (b) property that would produce income for the person if they disposed of it, not including income under [section EE 48](#DLM1514660) (Effect of disposal or event), FA 5 (Assets acquired and disposed of after deduction of payments under lease) or FA 9 (Treatment when lease ends: lessee acquiring asset)
+- (b) property that would produce income for the person if they disposed of it, not including income under [section EE 48](#DLM1514660) (Effect of disposal or event), FA 5 (Assets acquired and disposed of after deduction of payments under lease) or FA 9 (Treatment when lease ends: lessee acquiring asset); or
+- (c) an ETS unit of the person
 
 **right**, in [sections EW 32](#DLM1515313) (Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease) and EW 34 (Consideration in foreign currency), and in the definitions of **short-term agreement for sale and purchase** and **short-term option**,—
 
@@ -79110,6 +79370,8 @@ In this Act, unless the context requires otherwise,—
 
 **supply** is defined in [section GC 14](#DLM1517114) (Definitions for sections [GC 6](#DLM1517090) to GC 13) for the purposes of sections [GC 6](#DLM1517090), GC 9 and GC 10 (which relate to transfer pricing arrangements)
 
+**surrender**, for an ETS unit, is defined in section 4(1) of the Climate Change Response Act 2002
+
 **systematic, investigative, and experimental activities** is defined in [section LH 7(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172685) (Research and development activities and related terms) for the purposes of [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
 
 **tax** means income tax, but in the provisions in which the term “income tax” has an extended or limited meaning, “tax” has a corresponding meaning
@@ -79513,6 +79775,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **company** paragraph (ac): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (ad): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **compulsory employer contribution**: inserted, on 1 April 2008, by section 135(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 **convert**: inserted, on 26 September 2008, by section 76(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **creditable membership**: inserted, on 1 April 2008, by section 135(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **derivative instrument**: inserted, on 1 April 2008, by section 550(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **development**: amended, on 1 April 2008, by section 550(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79525,6 +79788,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employment** paragraph (b): amended, on 1 April 2008, by section 550(13) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **entering partner**: inserted, on 1 April 2008, by section 23(5) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **equity instrument**: inserted, on 1 April 2008, by section 550(14) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **ETS unit**: inserted, on 26 September 2008, by section 76(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **fair value method**: inserted, on 1 April 2008, by section 550(15) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family assistance credit**: repealed, on 1 April 2008, by section 550(16) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family plus**: repealed, on 1 April 2008, by section 550(17) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79533,6 +79797,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **finance lease** paragraph (c): added, on 1 April 2008, by section 550(19) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **financial statements**: amended, on 1 April 2008, by section 550(20) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **foreign corporate limited partnership**: inserted, on 1 April 2008, by section 23(6) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **forest land unit**: inserted, on 26 September 2008, by section 76(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **general partner**: inserted, on 1 April 2008, by section 23(7) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by section 550(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **group of companies**: amended, on 1 April 2008, by section 550(22) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79546,6 +79811,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **investor** paragraph (c): repealed, on 1 April 2008, by section 550(26) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work payment**: repealed, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work tax credit**: inserted, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **Kyoto unit**: inserted, on 26 September 2008, by section 76(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **limited partner**: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership**: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership net deduction**: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -79557,6 +79823,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **new personal tax rate person**: inserted (with effect from 1 April 2008), on 29 May 2008, by section 48(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **new tax rate person**: inserted, on 1 April 2008, by section 550(31) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **New Zealand partnership**: inserted, on 1 April 2008, by section 23(10) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **New Zealand unit**: inserted, on 26 September 2008, by section 76(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **Niue International Trust Fund**: inserted, on 1 April 2008, by section 550(32) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **non-integral fee**: inserted, on 1 April 2008, by section 550(33) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **novelty**: inserted, on 1 April 2008, by section 550(34) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79591,6 +79858,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **portfolio listed company** paragraph (e): added, on 1 April 2008, by section 550(47) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **portfolio tax rate entity** paragraph (d): amended, on 1 April 2008, by section 550(48) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **portfolio tax rate entity** paragraph (e): added, on 1 April 2008, by section 550(48) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **post-1989 forest land**: inserted, on 26 September 2008, by section 76(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **post-1989 forest land unit**: inserted, on 26 September 2008, by section 76(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **pre-1990 forest land**: inserted, on 26 September 2008, by section 76(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **pre-1990 forest land unit**: inserted, on 26 September 2008, by section 76(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by section 550(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **protected family support**: repealed, on 1 April 2008, by section 550(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **protected family tax credit**: inserted, on 1 April 2008, by section 550(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79599,6 +79870,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **refundable tax credit** paragraph (bb): inserted, on 1 April 2008, by section 550(52) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by section 48(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **relative** paragraph (a): amended, on 1 April 2008, by section 23(12) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **replacement ETS unit**: inserted, on 26 September 2008, by section 76(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **reporting standard**: amended, on 1 April 2008, by section 550(53) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **research**: amended, on 1 April 2008, by section 550(54) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **research and development activities**: inserted, on 1 April 2008, by section 550(55) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79609,6 +79881,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **retirement scheme contribution**: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme contributor**: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme prescribed rate**: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **revenue account property** paragraph (b): amended, on 26 September 2008, by section 76(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **revenue account property** paragraph (c): added, on 26 September 2008, by section 76(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **RSCT**: inserted, on 1 April 2008, by section 550(58) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **RSCT rules**: inserted, on 1 April 2008, by section 550(58) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **scientific or technological uncertainty**: inserted, on 1 April 2008, by section 550(59) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79616,6 +79890,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by section 23(13) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by section 550(61) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **superannuation scheme** paragraph (ii): repealed, on 1 April 2008, by section 135(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 **surrender**: inserted, on 26 September 2008, by section 76(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **systematic, investigative, and experimental activities**: inserted, on 1 April 2008, by section 550(62) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **tax charity**: inserted, on 1 July 2008, by section 48(5) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **technology**: inserted, on 1 April 2008, by section 550(63) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -95980,7 +96255,7 @@ In this Part, other than sections 4 and 9,—
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -95988,10 +96263,12 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5 to 8, 20 to 52
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
 
-Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 4 to 26
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5–8, 20–52
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 123 to 137
+Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 4–26
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 307 to 562
+Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 123–137
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 307–562
