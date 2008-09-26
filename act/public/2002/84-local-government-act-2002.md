@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2008
+**Version as at:** 26 September 2008
 
 **Assent:** 24 December 2002
 
@@ -9121,7 +9121,7 @@ ss [5(2)](#DLM170881), [75(f)](#DLM172316), [93(7)(b)](#DLM172344), [95(6)(c)](#
 
 <a id="DLM176047"></a>
 
-### 1 Information to be included in long-term council community plans
+### Part 1 Information to be included in long-term council community plans
 
 <a id="DLM176048"></a>
 
@@ -9177,11 +9177,19 @@ A long-term council community plan must, to the extent determined appropriate by
 (1) The long-term council community plan of a territorial authority must contain—
 
 - (a) a summary of the last assessment which was made under section [125](#DLM172925) by the local authority and which assessed the provision within its district of water services and sanitary services; and
-- (b) a summary of the waste management plan in force under section [539](../1974/66-local-government-act-1974.md#DLM421923) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
+- (b) a summary of the waste management and minimisation plan in force under [section 43](../2008/89-waste-minimisation-act-2008.md#DLM1235822) of the Waste Minimisation Act 2008.
 
-(2) Subclause [(1)](#DLM176050) does not apply in respect of an assessment of water services and sanitary services or a waste management plan if the assessment or waste management plan is included in the long-term council community plan.
+(2) Subclause [(1)](#DLM176050) does not apply in respect of an assessment of water services and sanitary services or a waste management and minimisation plan if the assessment or waste management and minimisation plan is included in the long-term council community plan.
 
-(3) The long-term council community plan of a territorial authority must identify and explain any significant variation between the content of any assessment or waste management plan referred to in subclause [(1)](#DLM176050), and any relevant information included under clause [2](#DLM176049).
+(3) The long-term council community plan of a territorial authority must identify and explain any significant variation between the content of any assessment or waste management and minimisation plan referred to in subclause [(1)](#DLM176050), and any relevant information included under clause [2](#DLM176049).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 part 1 clause 3(1)(b): amended, on 26 September 2008, by [section 63(1)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
+- Schedule 10 part 1 clause 3(2): amended, on 26 September 2008, by [section 63(2)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
+- Schedule 10 part 1 clause 3(3): amended, on 26 September 2008, by [section 63(3)](../2008/89-waste-minimisation-act-2008.md#DLM1235834) of the Waste Minimisation Act 2008 (2008 No 89).
+
+</details>
 
 <a id="DLM176051"></a>
 
@@ -9305,7 +9313,7 @@ A long-term council community plan must clearly identify—
 
 <a id="DLM176064"></a>
 
-### 2 Information to be included in annual plan
+### Part 2 Information to be included in annual plan
 
 <a id="DLM176065"></a>
 
@@ -9359,7 +9367,7 @@ For the avoidance of doubt, it is declared that the preparation and adoption by 
 
 <a id="DLM176073"></a>
 
-### 3 Information to be included in annual reports
+### Part 3 Information to be included in annual reports
 
 <a id="DLM176074"></a>
 
@@ -16782,13 +16790,15 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Waste Minimisation Act 2008 (2008 No 89): [section 63](../2008/89-waste-minimisation-act-2008.md#DLM1235834)
 
 Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
