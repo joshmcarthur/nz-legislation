@@ -9,9 +9,9 @@ assent: "1949-10-11"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 26 September 2008
 
 **Assent:** 11 October 1949
 
@@ -2254,10 +2254,16 @@ In this Part, unless the context otherwise requires,—
 - (h) establish penalties for breaches of a forest sink covenant:
 - (i) prescribe any forms required to facilitate the framework specified in paragraph [(a)](#DLM257116):
 - (j) prescribe procedures and requirements relating to the selection, appointment, and performance of persons who carry out functions in relation to a forest sink covenant:
+- (ja) prescribe the persons or organisations, or classes of persons or organisations, who have been recognised under [section 92](../2002/40-climate-change-response-act-2002.md#DLM1662657) of the Climate Change Response Act 2002 as being able to carry out verification functions under that Act, and who may carry out verification functions in relation to a forest sink or forest sink covenant:
 - (k) prescribe records, returns, or information in relation to a forest sink covenant that a person or class of persons must keep or provide to the Minister:
 - (l) prescribe requirements, including (but not limited to) ongoing obligations, or criteria for a landowner to provide a guarantor or insurer, or any other risk management arrangement that the Minister considers appropriate, to meet any obligations of the landowner under the Act or the forest sink covenant in the event of the landowner's default.
 
 (2) Without limiting subsection [(1)(a)](#DLM257116), the framework may permit the Minister, on behalf of the Crown, to negotiate, and enter into, a forest sink covenant.
+
+(2A) Regulations made under subsection (1)(b) may incorporate by reference any relevant—
+
+- (a) methodologies prescribed in regulations made under [section 163(1)(b)](../2002/40-climate-change-response-act-2002.md#DLM1662740) of the Climate Change Response Act 2002; or
+- (b) guidelines or standards issued under regulations made under [section 163(1)(d)](../2002/40-climate-change-response-act-2002.md#DLM1662740) of the Climate Change Response Act 2002.
 
 (3) Despite subsection [(1)(h)](#DLM257116), a penalty—
 
@@ -2266,11 +2272,16 @@ In this Part, unless the context otherwise requires,—
   - (i) all units received in respect of that proportion of the forest (or their monetary equivalent); and
   - (ii) any additional units calculated on the basis of an annual compounding rate of 10% applied to each year's carbon sequestration from that proportion of the forest for the period beginning on the date that the covenant came into force and ending on the date that the breach occurred (or their monetary equivalent).
 
+(3A) Regulations made under subsection (1)(k) may incorporate by reference any form or format for a record, return, or information prescribed under section 80, or in regulations made under [section 168(1)(k)](../2002/40-climate-change-response-act-2002.md#DLM1662745) of the Climate Change Response Act 2002 or in any guidelines or standards issued under regulations made under [section 163(1)(d)](../2002/40-climate-change-response-act-2002.md#DLM1662740) of that Act.
+
 (4) However, nothing in this Part requires the Minister to negotiate, enter into, or enforce any provisions of, any forest sink covenant.
 
 <details><summary>Amendment history</summary>
 
 - Part 3B (comprising sections 67W to 67ZU) was inserted, as from 14 November 2006, by section [31(4)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390495) Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67Y(1)(ja): inserted, on 26 September 2008, by [section 54(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131293) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 67Y(2A): inserted, on 26 September 2008, by [section 54(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131293) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 67Y(3A): inserted, on 26 September 2008, by [section 54(4)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131293) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 </details>
 
@@ -3158,12 +3169,14 @@ The plan shall specify—
 
 ### 1 General
 
-This is an eprint of the Forests Act 1949. It incorporates all the amendments to the Forests Act 1949 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Forests Act 1949. It incorporates all the amendments to the Act as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [section 54](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131293)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
