@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2008-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2008
+**Version as at:** 26 September 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -10176,6 +10176,510 @@ r [406](#DLM150111)
 
 ![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_561_v1.jpg)
 
+<a id="DLM1638274"></a>
+
+### PPPR 23 Application by attorney for directions
+
+r [406](#DLM150111)
+
+[Section 101](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127564), Protection of Personal and Property Rights Act 1988
+
+###### (Front page—Form PPPR 1)
+
+I, \[*full name, address, occupation of attorney*\], apply for directions relating to the exercise of my powers under an enduring power of attorney.
+
+I say—
+
+- (1) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  On \[*date*\] \[*name of donor*\] granted to me an enduring power of attorney to act in relation to his/her\* personal care and welfare.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement B*
+
+  On \[*date*\] \[*name of donor*\] granted to me an enduring power of attorney to act in relation to his/her\* property.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement C*
+
+  On \[*date*\] \[*name of donor*\] granted to me an enduring power of attorney to act in relation to his/her\* personal care and welfare and his/her\* property.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) *For this paragraph select the statements that apply.*
+
+  *Statement A*
+
+  The enduring power of attorney authorises me to act in relation to the personal care and welfare of \[*name of donor*\] generally.
+
+  *Statement B*
+
+  The enduring power of attorney authorises me to act in relation to the personal care and welfare of \[*name of donor*\] regarding the following specific matters: \[*state matters*\].
+
+  *Statement C*
+
+  The enduring power of attorney authorises me to act generally in relation to all of the property of \[*name of donor*\].
+
+  *Statement D*
+
+  The enduring power of attorney authorises me to act generally in relation to the following property of \[*name of donor*\]: \[*describe property*\].
+
+  *Statement E*
+
+  The enduring power of attorney authorises me to do the following specific things in relation to the property of \[*name of donor*\]: \[*specify things*\].
+
+- (3) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  The enduring power of attorney is not subject to any conditions or restrictions.
+
+  *Statement B*
+
+  The enduring power of attorney is subject to the following conditions and restrictions: \[*specify*\].
+
+- (4) *Include this paragraph if the attorney is—*
+  - (•) *acting in respect of a significant matter relating to the donor's personal care and welfare; or*
+  - (•) *authorised to act in relation to the donor's property only if the donor becomes mentally incapable.*
+
+  *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  A relevant health practitioner has certified that \[*name of donor*\] is mentally incapable and a copy of that certificate is attached.
+
+  *Statement B*
+
+  The Court has determined that \[*name of donor*\] is mentally incapable and a copy of the Court order is attached.
+
+- (5) *Include this paragraph if the enduring power of attorney is in relation to the donor's personal care and welfare and the attorney is acting in respect of a matter other than a significant matter.*
+
+  I have reasonable grounds to believe that \[*name of donor*\] is mentally incapable. Those grounds are: \[*specify*\].
+
+- (6) I seek directions relating to the exercise of my powers in respect of \[*state the directions sought and sufficient information to inform the Court of the need for those directions*\].
+
+Date:
+
+Signature of applicant:
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in [form PPPR 14](#DLM153064)) must accompany this application.
+
+###### Meaning of the term relevant health practitioner
+
+The term **relevant health practitioner** means a person who is, or is deemed to be, registered with a registration authority appointed by or under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of a particular health profession, or a medical practitioner registered by a competent overseas authority,—
+
+- (a) whose scope of practice includes the assessment of a person's mental capacity; or
+- (b) whose scope of practice—
+  - (i) includes the assessment of a person's mental capacity; and
+  - (ii) is specified in the enduring power of attorney.
+
+###### Copy of enduring power of attorney
+
+When filing this application you must lodge in the office of the Court, unless the Registrar otherwise directs, a copy of the enduring power of attorney.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 form PPPR 23: added, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
+
+</details>
+
+<a id="DLM1638275"></a>
+
+### PPPR 24 Application for exercise of Court's jurisdiction in respect of enduring power of attorney
+
+r [406](#DLM150111)
+
+[Sections 102](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127565) and [102A](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634699), Protection of Personal and Property Rights Act 1988
+
+###### (Front page—Form PPPR 1)
+
+I, \[*full name, address, occupation*\], apply for the exercise of the Court's jurisdiction in respect of \[*state matter in respect of which the Court's jurisdiction is sought*\].
+
+I say—
+
+- (1) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  On \[*date*\] I/\[*name of donor*\]\* granted to \[*name of attorney*\] an enduring power of attorney to act in relation to my/his/her\* personal care and welfare.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- *Statement B*
+
+  On \[*date*\] I/\[*name of donor*\]\* granted to \[*name of attorney*\] an enduring power of attorney to act in relation to my/his/her\* property.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- *Statement C*
+
+  On \[*date*\] I/\[*name of donor*\]\* granted to \[*name of attorney*\] an enduring power of attorney to act in relation to my/his/her\* personal care and welfare and my/his/her\* property.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) *For this paragraph select the statements that apply.*
+
+  *Statement A*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to act in relation to my/the donor's\* personal care and welfare generally.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement B*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to act in relation to my/the donor's\* personal care and welfare regarding the following specific matters: \[*state matters*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement C*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to act generally in relation to all of my/the donor's\* property.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement D*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to act generally in relation to the following of my/the donor's\* property: \[*describe property*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement E*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to do the following specific things in relation to my/the donor's\* property: \[*specify things*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  The enduring power of attorney is not subject to any conditions or restrictions.
+
+  *Statement B*
+
+  The enduring power of attorney is subject to the following conditions and restrictions: \[*specify*\].
+
+- (4) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  I apply to the Court to determine whether the instrument executed by me/\[*name of donor*\]\* is an enduring power of attorney.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement B*
+
+  I apply to the Court to determine whether or not \[*name of donor*\] is mentally incapable.
+
+  *Statement C*
+
+  I apply to the Court for the following order/direction\* in respect of the enduring power of attorney: \[*state order sought from Court and reasons*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (5) *Include this paragraph if an application is being made to the Court for an order or direction in respect of an enduring power of attorney, and select the statement that applies.*
+
+  *Statement A*
+
+  \[*Name of attorney*\] believes on the following reasonable grounds that \[*name of donor*\] is mentally incapable: \[*state grounds*\].
+
+  *Statement B*
+
+  A relevant health practitioner has certified that \[*name of donor*\] is mentally incapable and a copy of that certificate is attached.
+
+  *Statement C*
+
+  The Court has determined that \[*name of donor*\] is mentally incapable and a copy of the Court order is attached.
+
+- (6) I am:
+
+  \*the donor of the enduring power of attorney
+
+  \*a relative of the donor
+
+  \*an attorney of the donor (not being the attorney acting under the enduring power of attorney)
+
+  \*a social worker
+
+  \*a medical practitioner
+
+  \*a trustee corporation
+
+  \*the principal manager of \[*name of place*\] providing hospital care/rest home care/residential disability care\* to the donor
+
+  \*a welfare guardian appointed for the donor
+
+  \*a person authorised by a body or organisation contracted by the Government to provide elder abuse and neglect prevention services
+
+  \*a person granted leave by the Court to make this application.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Signature of applicant:
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in [form PPPR 14](#DLM153064)) must accompany this application.
+
+###### Meaning of the term relative
+
+The term **relative**, in relation to any person, means—
+
+- (a) the spouse, civil union partner, or de facto partner of that person; and
+- (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and
+- (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and
+- (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and
+- (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
+- (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
+
+###### Meaning of the term relevant health practitioner
+
+The term **relevant health practitioner** means a person who is, or is deemed to be, registered with a registration authority appointed by or under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of a particular health profession, or a medical practitioner registered by a competent overseas authority,—
+
+- (a) whose scope of practice includes the assessment of a person's mental capacity; or
+- (b) whose scope of practice—
+  - (i) includes the assessment of a person's mental capacity; and
+  - (ii) is specified in the enduring power of attorney.
+
+###### Copy of enduring power of attorney
+
+When filing this application you must, if possible, lodge in the office of the Court a copy of the enduring power of attorney.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 form PPPR 24: added, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
+
+</details>
+
+<a id="DLM1638276"></a>
+
+### PPPR 25 Application for review of attorney's decision
+
+r [406](#DLM150111)
+
+[Section 103](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127566), Protection of Personal and Property Rights Act 1988
+
+###### (Front page—Form PPPR 1)
+
+I, \[*full name, address, occupation*\], apply for a review of the following decision made by \[*full name of attorney*\] acting under an enduring power of attorney granted by me/\[*name of donor*\]\*: \[*state decision sought to be reviewed*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+I say—
+
+- (1) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  On \[*date*\] I/\[*name of donor*\]\* granted to \[*name of attorney*\] an enduring power of attorney to act in relation to my/his/her\* personal care and welfare.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- *Statement B*
+
+  On \[*date*\] I/\[*name of donor*\]\* granted to \[*name of attorney*\] an enduring power of attorney to act in relation to my/his/her\* property.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- *Statement C*
+
+  On \[*date*\] I/\[*name of donor*\]\* granted to \[*name of attorney*\] an enduring power of attorney to act in relation to my/his/her\* personal care and welfare and my/his/her\* property.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) *For this paragraph select the statements that apply.*
+
+  *Statement A*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to act in relation to my/the donor's\* personal care and welfare generally.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement B*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to act in relation to my/the donor's\* personal care and welfare regarding the following specific matters: \[*state matters*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement C*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to act generally in relation to all of my/the donor's\* property.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement D*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to act generally in relation to the following of my/the donor's\* property: \[*describe property*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+  *Statement E*
+
+  The enduring power of attorney authorises \[*name of attorney*\] to do the following specific things in relation to my/the donor's\* property: \[*specify things*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) *For this paragraph select the statement that applies.*
+
+  *Statement A*
+
+  The enduring power of attorney is not subject to any conditions or restrictions.
+
+  *Statement B*
+
+  The enduring power of attorney is subject to the following conditions and restrictions: \[*specify*\].
+
+- (4) At a time when I/the donor\* was mentally incapable \[*full name of attorney*\] made the following decision/decisions\*: \[*state decision(s)*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (5) This decision needs/These decisions\* need review because: \[*state reasons*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (6) I am—
+
+  \*the donor of the enduring power of attorney
+
+  \*a relative of the donor
+
+  \*an attorney of the donor (not being the attorney acting under the enduring power of attorney)
+
+  \*a social worker
+
+  \*a medical practitioner
+
+  \*a trustee corporation
+
+  \*the principal manager of \[*name of place*\] providing hospital care/rest-home care/residential disability care\* to the donor
+
+  \*a welfare guardian appointed for the donor
+
+  \*a person authorised by a body or organisation contracted by the Government to provide elder abuse and neglect prevention services
+
+  \*a person granted leave by the Court to make this application.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Signature of applicant:
+
+###### Notes
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+###### Information sheet
+
+A duly completed information sheet (in [form PPPR 14](#DLM153064)) must accompany this application.
+
+###### Meaning of the term relative
+
+The term **relative**, in relation to any person, means—
+
+- (a) the spouse, civil union partner, or de facto partner of that person; and
+- (b) a parent or grandparent of that person, or of the spouse or other person referred to in paragraph (a); and
+- (c) a child or grandchild of that person, or of the spouse or other person referred to in paragraph (a); and
+- (d) a brother or sister of that person, or of the spouse or other person referred to in paragraph (a), whether of full-blood or of half-blood; and
+- (e) an aunt or uncle of that person, or of the spouse or other person referred to in paragraph (a); and
+- (f) a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a).
+
+###### Copy of enduring power of attorney
+
+When filing this application you must, if possible, lodge in the office of the Court a copy of the enduring power of attorney.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 form PPPR 25: added, on 26 September 2008, by [rule 4](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608124) of the Family Courts Amendment Rules (No 2) 2008 (SR 2008/316).
+
+</details>
+
 Marie Shroff,
 
 Clerk of the Executive Council.
@@ -10196,12 +10700,14 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the Family Courts Rules 2002 as at 7 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the Family Courts Rules 2002 as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Family Courts Amendment Rules (No 2) 2008](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608117) (SR 2008/316)
 
 [Family Courts Amendment Rules 2008](../2008/207-family-courts-amendment-rules-2008.md#DLM1425800) (SR 2008/207)
