@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 26 September 2008
 
 **Assent:** 7 May 2004
 
@@ -21,7 +21,7 @@ A general outline of these changes is set out in the notes at the end of this ep
 
 <details><summary>Amendment history</summary>
 
-- Income Tax Act 2004: repealed, on 1 April 2008, by section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
+- Income Tax Act 2004: repealed, on 1 April 2008, by [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1571,6 +1571,62 @@ amountgenerally accepted accounting practiceincomeincome year
 amountclaim of rightincomeincome yearpossessionpropertytrustee
 
 1994 No 164 ss CD 6(1), (2), EN 5(1), (2)
+
+### Emissions trading scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 26 September 2008, by [section 58](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131299) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
+<a id="DLM1695501"></a>
+
+#### CB 29 Disposal of ETS units
+
+**When this section applies**
+
+(1) This section applies when a person disposes of an ETS unit.
+
+**Income**
+
+(2) The amount that a person derives on disposal by the person of an ETS unit is income.
+
+**Surrender of unit: generally zero income**
+
+(3) If the person disposes of the unit by surrender under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583), the person is treated as deriving no income, unless subsection (4) applies.
+
+**Surrender of unit: pre-1990 forest land deforestation**
+
+(4) Despite subsection (3), subsection (5) applies if—
+
+- (a) the person surrenders the ETS unit in relation to the deforestation of pre-1990 forest land; and
+- (b) at the time of the surrender, the person would not derive income, other than exempt income or excluded income, from a disposal of the pre-1990 forest land without timber; and
+- (c) the ETS unit is not a post-1989 forest land unit.
+
+**Surrendered unit treated as sold for cost**
+
+(5) If subsection (4) applies, the surrendered unit is treated as having been sold by the person, at the time of its surrender, to an unrelated person for an amount equal to its cost.
+
+**Converted unit treated as sold**
+
+(6) If a person converts a New Zealand unit into a Kyoto unit under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583), the person is treated as having sold the converted unit for an amount equal to its cost, if any.
+
+**Exempt income: pre-1990 forest land unit**
+
+(7) [Section CW 3B](#DLM1695511) (Pre-1990 forest land units: emissions trading scheme) applies to the disposal to another person of a pre-1990 forest land unit.
+
+**Disposal at below market value**
+
+(8) Section GD 16 (Disposals of ETS units at below market value) may apply to treat a disposal (other than a surrender) as being for market value.
+
+amount, convert, ETS unitexcluded income, exempt income, forest land unitincome, Kyoto unit, New Zealand unit, pre-1990 forest land unit, post-1989 forest land unit, pre-1990 forest land, surrender
+
+<details><summary>Amendment history</summary>
+
+- Section CB 29: added, on 26 September 2008, by [section 58](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131299) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
 
 <a id="DLM246133"></a>
 
@@ -6715,6 +6771,33 @@ exempt incomeforestry companyinterestMaori investment companypayqualifying deben
 
 1994 No 164 s DL 5(1)(a)
 
+<a id="DLM1695511"></a>
+
+#### CW 3B Pre-1990 forest land units: emissions trading scheme
+
+**When this section applies**
+
+(1) This section applies when a person:
+
+- (a) is issued a pre-1990 forest land unit:
+- (b) disposes of a pre-1990 forest land unit other than by surrender under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583).
+
+**Exempt income: issue**
+
+(2) An amount of income derived by the person from the issue is exempt income, if the person is treated as deriving an amount of income from the issue.
+
+**Exempt income: disposal**
+
+(3) An amount of income that the person derives from the disposal is exempt income if, at the time of the disposal, the person would not derive income, other than exempt income or excluded income, from a disposal, without timber, of the pre-1990 forest land to which the ETS unit relates.
+
+amount, ETS unitexcluded incomeexempt incomeincome, pre-1990 forest land, pre-1990 forest land unit, surrender
+
+<details><summary>Amendment history</summary>
+
+- Section CW 3B: inserted, on 26 September 2008, by [section 59](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131303) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
 ### Income from holding property (excluding equity)
 
 <a id="DLM248530"></a>
@@ -9788,6 +9871,26 @@ excluded income, investor, portfolio calculation period, portfolio entity tax li
 
 </details>
 
+<a id="DLM1695519"></a>
+
+#### CX 44F Issue of post-1989 forest land units
+
+**When this section applies**
+
+(1) This section applies when a person is issued a post-1989 forest land unit.
+
+**Excluded income**
+
+(2) An amount of income derived by the person from the issue is excluded income, if the person is treated as deriving an amount of income from the issue.
+
+amount, excluded income, income, post-1989 forest land unit
+
+<details><summary>Amendment history</summary>
+
+- Section CX 44F: inserted, on 26 September 2008, by [section 60](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131306) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
 ### Income excluded under Parts F to I
 
 <a id="DLM250034"></a>
@@ -12211,6 +12314,73 @@ arrangementdeductiondepreciation lossexempt income limitationFBT rulesgeneral li
 
 - Section DB 45 was inserted, as from 1 April 2006, by section [45(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369115) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for expenditure incurred as from 1 April 2006.
 - Section DB 45 was substituted, as from 1 April 2006, by section [22(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399421) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application for expenditure or depreciation loss incurred on or after 1 April 2006.
+
+</details>
+
+### Emissions trading scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 26 September 2008, by [section 61](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131309) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
+<a id="DLM1695527"></a>
+
+#### DB 46 Acquisition of ETS units
+
+**When this section applies**
+
+(1) This section applies when a person acquires an ETS unit.
+
+**No expenditure or loss on issue of forest land units**
+
+(2) The person is treated as incurring no expenditure or loss on the acquisition, if the acquisition is on issue of a forest land unit.
+
+**Deduction: acquisition from another person**
+
+(3) The person is allowed a deduction for expenditure or loss incurred on acquiring the ETS unit from another person, if it is not the issue of a forest land unit.
+
+**Deduction: acquisition of Kyoto unit on conversion of New Zealand unit**
+
+(4) Despite subsection (3), if a person converts a New Zealand unit to a Kyoto unit under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583), the person is allowed a deduction for an amount of expenditure on the acquisition of the Kyoto unit that is—
+
+- (a) not more than the cost, if any, to the person of the New Zealand unit; and
+- (b) not less than the cost, if any, to the person of the New Zealand unit.
+
+**Link with subpart DA**
+
+(5) The link between this section and [subpart DA](#DLM250402) (General rules) is as follows:
+
+- (a) subsections (2) and (4)(a) override the general permission:
+- (b) subsection (3) overrides the capital limitation. The other general limitations still apply:
+- (c) subsection (4)(b) supplements the general permission and overrides the capital limitation. The other general limitations still apply.
+
+capital limitation, convert, ETS unit, forest land unitgeneral limitation, general permission, Kyoto unitloss, New Zealand unit
+
+<details><summary>Amendment history</summary>
+
+- Section DB 46: added, on 26 September 2008, by [section 61](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131309) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
+
+<a id="DLM1695529"></a>
+
+#### DB 47 Surrender of pre-1990 forest land units for post-1989 forest land deforestation
+
+**When this section applies**
+
+(1) This section applies when a person surrenders a pre-1990 forest land unit under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) to meet a liability to surrender units in relation to post-1989 forest land.
+
+**Treated as disposal and reacquisition**
+
+(2) The person is treated as having disposed of the pre-1990 forest land unit to an unrelated person and as having then reacquired it, in each case, immediately before the surrender and for an amount equal to the unit’s market value at the time.
+
+amount, post-1989 forest land, pre-1990 forest land unit, surrender
+
+<details><summary>Amendment history</summary>
+
+- Section DB 47: added, on 26 September 2008, by [section 61](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131309) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 </details>
 
@@ -17540,7 +17710,8 @@ businesstrading stock
 - (db) an excepted financial arrangement held by a person if [section CX 44C](#DLM250030) (Proceeds from disposal of certain shares by portfolio investment entities or New Zealand Superannuation Fund) applies to the income of the person from a disposal of the excepted financial arrangement:
 - (e) livestock not used in a dealing business:
 - (f) consumable aids to be used in the process of producing trading stock:
-- (g) a spare part not held for sale or exchange.
+- (g) a spare part not held for sale or exchange:
+- (h) an ETS unit.
 
 businessdepreciable propertyexcepted financial arrangementfinancial arrangementhire purchase agreementlandlessorlife insurertrading stock
 
@@ -17553,6 +17724,8 @@ businessdepreciable propertyexcepted financial arrangementfinancial arrangementh
 - Subsection (3)(a) to (f) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
 - Section EB 2(3)(db): amended, on 1 October 2007, by [section 13](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408105) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section EB 2(3)(db): inserted, on 1 October 2007, by [section 28](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399449) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section EB 2(3)(g): amended, on 26 September 2008, by [section 62](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131318) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EB 2(3)(h): added, on 26 September 2008, by [section 62](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131318) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 </details>
 
@@ -19458,6 +19631,10 @@ amountbloodstockbusinessCommissionerincomeincome year
 
 (5) If an excepted financial arrangement has no present or likely future market value and has been written off as worthless, its closing value is zero.
 
+**Closing value for replacement ETS unit**
+
+(5B) A replacement ETS unit has a closing value of zero for each income year.
+
 **Use of value**
 
 (6) The value determined under this section is—
@@ -19465,7 +19642,7 @@ amountbloodstockbusinessCommissionerincomeincome year
 - (a) the closing value of the excepted financial arrangement for the purposes of section [CH 1](#DLM247636) (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
 - (b) the opening value of the excepted financial arrangement for the next income year for the purposes of section [DB 40](#DLM250887) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, revenue account property, share-lending arrangement, share-lending right, share supplier, share user
+excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, replacement ETS unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user
 
 1994 No 164 ss EE 3(3), EE 13, EE 16
 
@@ -19474,8 +19651,11 @@ excepted financial arrangement, generally accepted accounting practice, identica
 - The heading to subsection (1) was substituted, as from 1 July 2006, by section [66(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsections (1B) to (1D) were inserted, as from 1 July 2006, by section [66(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section ED 1(3): amended (with effect from 1 April 2007), on 19 December 2007, by [section 49(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171794) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- The list of defined terms was amended, as from 1 July 2006, by section [66(3)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “identical share”..
+- Section ED 1(5B) heading: inserted, on 26 September 2008, by [section 63(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370228) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section ED 1(5B): inserted, on 26 September 2008, by [section 63(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370228) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section ED 1 list of defined terms **NZIAS 8**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 49(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171794) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1 list of defined terms **replacement ETS unit**: inserted, on 26 September 2008, by [section 63(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370228) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- The list of defined terms was amended, as from 1 July 2006, by section [66(3)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “identical share”..
 - The list of defined terms was amended, as from 1 July 2006, by section [66(3)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “original share”..
 - The list of defined terms was amended, as from 1 July 2006, by section [66(3)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “share-lending arrangement”..
 - The list of defined terms was amended, as from 1 July 2006, by section [66(3)(d)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “share-lending right”..
@@ -26237,6 +26417,10 @@ excepted financial arrangementfinancial arrangementlegal defeasance
 - (b) a sporting event under a sports betting system administered under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md):
 - (c) gambling, including a New Zealand lottery, as those terms are defined in section [4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496).
 
+**Emissions unit**
+
+(3B) An ETS unit is an excepted financial arrangement.
+
 **Employment contract**
 
 (4) An employment contract is an excepted financial arrangement.
@@ -26350,7 +26534,7 @@ excepted financial arrangementfinancial arrangementlegal defeasance
 
 (23) A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under section [EW 8](#DLM257952), if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
-agreement for the sale and purchase of property or servicesarrangementbloodstockcash basis personexcepted financial arrangement, farmout arrangementfinance leasegroup investment fundhire purchase agreementincome yearinsurance contractleaseNew ZealandNew Zealand resident, non-residentpropertyshare, share-lending arrangement, short-term agreement for the sale and purchase of property or services, short-term optionspecified preference sharessuperannuation schemetransitional residentvariable principal debt instrumentwithdrawable share
+agreement for the sale and purchase of property or servicesarrangementbloodstockcash basis person, ETS unit, excepted financial arrangement, farmout arrangementfinance leasegroup investment fundhire purchase agreementincome yearinsurance contractleaseNew ZealandNew Zealand resident, non-residentpropertyshare, share-lending arrangement, short-term agreement for the sale and purchase of property or services, short-term optionspecified preference sharessuperannuation schemetransitional residentvariable principal debt instrumentwithdrawable share
 
 1994 No 164 s EH 24
 
@@ -26359,8 +26543,11 @@ agreement for the sale and purchase of property or servicesarrangementbloodstock
 - Subsection (1)(a) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
 - Subsection (2)(a) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
 - Subsection (3)(a) and (b) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
+- Section EW 5(3B) heading: inserted, on 26 September 2008, by [section 64(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370229) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EW 5(3B): inserted, on 26 September 2008, by [section 64(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370229) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Subsection (11B) was inserted, as from 1 July 2006, by section [83(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (15B) was inserted, as from 1 October 2005, by section [83(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section [83(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192) and [(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192) of that Act as to the application of this amendment.
+- Section EW 5 list of defined terms **ETS unit**: inserted, on 26 September 2008, by [section 64(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370229) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - The list of defined terms was amended, as from 3 April 2006, by section [83(3)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “New Zealand resident”.
 - The list of defined terms was amended, as from 3 April 2006, by section [83(3)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “non-resident”.
 - The list of defined terms was amended, as from 3 April 2006, by section [83(3)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “share-lending arrangement”.
@@ -40523,6 +40710,32 @@ then the substitution so applies for all purposes of the application of this Act
 - (b) the amount (if any) that person A is denied a deduction for by subsection [(2)](#DLM263900).
 
 1994 No 164 s DL 1(1)
+
+<a id="DLM1695550"></a>
+
+#### GD 16 Disposals of ETS units at below market value
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person (the **transferor**) disposes of an ETS unit to another person (the **transferee**):
+- (b) the disposal is not a surrender or conversion under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583):
+- (c) the disposal is for—
+  - (i) no consideration; or
+  - (ii) an amount of consideration that is less than the market value of the ETS unit at the time of disposal.
+
+**Disposal treated as being for market value**
+
+(2) For the purposes of this Act, the consideration received by the transferor and provided by the transferee is treated as being equal to the market value at the time.
+
+amount, convert, ETS unit, surrender
+
+<details><summary>Amendment history</summary>
+
+- Section GD 16: added, on 26 September 2008, by [section 65](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131319) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+</details>
 
 <a id="DLM263902"></a>
 
@@ -60385,6 +60598,8 @@ commercial bill—
 
 **controlling shareholder** is defined in section [HK 11(10)](#DLM264366) (Liability for tax payable by company left with insufficient assets) for the purposes of that section
 
+**convert**, for a New Zealand unit, is defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+
 **convertible credit** means a credit that a person is allowed under Part [L](#DLM266087) (Credits)—
 
 - (a) as an imputation credit; or
@@ -61068,6 +61283,12 @@ where—
 
 </details>
 
+**ETS unit** means:
+
+- (a) a New Zealand unit:
+- (b) an approved overseas unit, as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002:
+- (c) a Kyoto unit
+
 **excepted financial arrangement**—
 
 - (a) is defined in section [EW 5](#DLM257937) (What is an excepted financial arrangement?) for the purposes of this Act except the old financial arrangements rules; and
@@ -61508,6 +61729,8 @@ where—
 - (b) in the RWT rules, means a tax, other than a New Zealand tax, that—
   - (i) is deducted from an amount of resident withholding income; and
   - (ii) is of substantially the same nature as non-resident withholding tax
+
+**forest land unit** means a pre-1990 forest land unit or a post-1989 forest land unit
 
 **forester** is defined in section [EH 3(1)(c)](#DLM255961) (Persons to whom main income equalisation scheme applies)
 
@@ -62164,6 +62387,8 @@ where—
 - KiwiSaver scheme: this definition was substituted, as from 1 July 2007, by section [155(27)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
+
+**Kyoto unit** is defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
 **land**,—
 
@@ -62970,6 +63195,8 @@ where—
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
 
+**New Zealand unit** is defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+
 **nil period** —
 
 - (a) is defined in section [MZ 5(4)](#DLM269715) (Application of excess tax to nil period) for the purposes of that section:
@@ -63667,7 +63894,21 @@ where—
 
 **possession** includes a use that is in fact or effect substantially exclusive, whether by virtue of a right of exclusive occupation or not
 
+**post-1989 forest land** is defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+
+**post-1989 forest land unit**, for a person, means a unit—
+
+- (a) issued to the person under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002 for removals for post-1989 forest land; and
+- (b) held continuously by the person since the issue
+
 **pre-1983 mortgage repayment insurance policy** means a single premium non-profit life insurance policy issued on or before 31 March 1983, under which the amount assured is related to the amount outstanding on a mortgage of land
+
+**pre-1990 forest land** is defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+
+**pre-1990 forest land unit**, for a person, means a unit—
+
+- (a) issued to the person under an allocation plan under [section 73](../2002/40-climate-change-response-act-2002.md#DLM1662626) of the Climate Change Response Act 2002; and
+- (b) held continuously by the person since the issue
 
 **pre-1991 budget security** means a fixed rate share, or a debenture to which section [FC 1](#DLM261392) (Floating rate of interest on debentures) or [FC 2](#DLM261393) (Interest on debentures issued in substitution for shares) applies, that—
 
@@ -64143,6 +64384,13 @@ where—
 
 </details>
 
+**replacement ETS unit** means an ETS unit acquired by a person if—
+
+- (a) the person has previously disposed of an ETS unit; and
+- (b) the ETS unit disposed of was a post-1989 forest land unit; and
+- (c) the person has not, since the disposal, acquired another ETS unit that replaces the unit disposed of; and
+- (d) when paragraph (c) is applied, an acquisition following the disposal is treated as resulting in a replacement for the unit except to the extent treated as resulting in a replacement for another forest land ETS unit disposed of at the same time
+
 **replacement payment** means, for a returning share transfer, a payment to a person of an amount that is—
 
 - (a) economically equivalent to a dividend or part of a dividend for an original share:
@@ -64341,7 +64589,8 @@ where—
 **revenue account property**, for a person, means—
 
 - (a) property that is trading stock of the person; or
-- (b) property that would produce income for the person if they disposed of it (not including income under section [EE 41](#DLM255500) (Effect of disposal or event))
+- (b) property that would produce income for the person if they disposed of it (not including income under section [EE 41](#DLM255500) (Effect of disposal or event));
+- (c) an ETS unit of the person
 
 **right**, in sections [EW 32](#DLM258116) (Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease) and [EW 34](#DLM258122) (Consideration in foreign currency), and in the definitions of **short-term agreement for the sale and purchase of property** or **services and short-term option**,—
 
@@ -65056,6 +65305,8 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **surplus refundable credits**, for a person and for a tax year, means any excess credits that are refundable credits and that have not been dealt with otherwise under section [BC 10(2)](#DLM245390) (Surplus credits)
 
+**surrender**, for an ETS unit, is defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+
 **tax**—
 
 - (a) means income tax, except in sections [BB 3(2)(b)](#DLM245365) and [(c)](#DLM245365) (Overriding effect of certain matters) and [BH 1(4)(b)](#DLM245913) and [(c)](#DLM245913) (Double tax agreements):
@@ -65614,6 +65865,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **complying fund rules** paragraph (l): amended, on 1 April 2008, by [section 12(2)(f)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 **compulsory employer contribution**: inserted, on 1 April 2008, by [section 12(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 **consolidation rules** paragraph (a)(vii): amended, on 1 October 2007, by [section 191(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 **convert**: inserted, on 26 September 2008, by [section 66(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **creditable membership**: inserted (with effect from 1 July 2007), on 19 December 2007, by [section 12(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 **elected period**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(8)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - eligible period: paragraph (b) of this definition was substituted, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11).
@@ -65633,6 +65885,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **employment** paragraph (e): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(11)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - employment: paragraph (e) of this definition was amended, as from 18 December 2006, by section [155(14)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “that section and section KD 3A (Rules for family tax credit)” for “that section”.
 - Section OB 1 **equity instrument**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(12)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **ETS unit**: inserted, on 26 September 2008, by [section 66(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **fair value method**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(13)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **family plus**: repealed (with effect from 1 April 2007), on 19 December 2007, by [section 182(14)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - family plus: paragraph (a) of this definition was substituted, as from 1 April 2006, by section [19(2)](52-taxation-working-for-families-act-2004.md#DLM299592) Taxation (Working for Families) Act 2004 (2004 No 52).
@@ -65649,6 +65902,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - financial statements: this definition was amended, as from 1 April 2007, by section [155(18)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting “, section EG 3 (Allocation of income and deductions by portfolio tax rate entity),” before “and section ME 5” with application for income years beginning as from 1 October 2007.
 - Section OB 1 **first instalment date**: repealed, on 1 October 2007, by [section 191(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **foreign investment vehicle**: inserted, on 1 October 2007, by [section 155(20)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 **forest land unit**: inserted, on 26 September 2008, by [section 66(4)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **gifting settlor**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(20)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **group of companies**: amended, on 19 December 2007, by [section 182(21)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **GST ratio**: inserted, on 1 October 2007, by [section 191(26)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -65664,6 +65918,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **in-work payment**: repealed (with effect from 1 April 2007), on 19 December 2007, by [section 182(24)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - in-work payment: this definition was inserted, as from 1 April 2006, by section [19(3)](52-taxation-working-for-families-act-2004.md#DLM299592) Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section OB 1 **in-work tax credit**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(24)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **Kyoto unit**: inserted, on 26 September 2008, by [section 66(5)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **land** paragraph (a)(i): repealed (with effect from 1 April 2005), on 19 December 2007, by [section 182(25)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - lease: paragraph (ab) of this definition was inserted, as from 1 April 2006, by section [191(31)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 - lease: paragraph (ab) of this definition was repealed, as from 18 December 2006, by section [155(28)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -65675,6 +65930,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - member credit contributions: this definition was inserted, as from 1 July 2007, by section 49(9) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 **minimum family tax credit**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(27)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **new tax rate person**: inserted, on 1 October 2007, by section 49(10) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 **New Zealand unit**: inserted, on 26 September 2008, by [section 66(6)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **Niue International Trust Fund**: inserted (with effect from 1 April 2005), on 19 December 2007, by [section 182(28)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **non-integral fee**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(29)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **non-refundable credit** paragraph (ab): inserted, on 1 October 2007, by [section 155(30)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -65741,6 +65997,10 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **portfolio tax rate entity** paragraph (d): substituted, on 1 October 2007, by section 49(16) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 **portfolio tax rate entity** paragraph (d): amended (with effect from 1 October 2007), on 19 December 2007, by [section 182(42)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **portfolio tax rate entity** paragraph (e): added (with effect from 1 October 2007), on 19 December 2007, by [section 182(42)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **post-1989 forest land**: inserted, on 26 September 2008, by [section 66(7)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 **post-1989 forest land unit**: inserted, on 26 September 2008, by [section 66(7)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 **pre-1990 forest land**: inserted, on 26 September 2008, by [section 66(8)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 **pre-1990 forest land unit**: inserted, on 26 September 2008, by [section 66(8)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **prescribed investor rate**: inserted, on 1 October 2007, by section 155(37) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 **prescribed investor rate** paragraph (a): amended, on 1 October 2007, by section 49(17)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 **prescribed investor rate** paragraph (b)(ii): amended, on 1 October 2007, by section 49(17)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -65764,6 +66024,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **refundable credit** paragraph (e): added (with effect from 1 April 2007), on 19 December 2007, by [section 182(45)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **refundable rebate**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(46)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **registered as a charitable entity**: inserted, on 1 July 2008, by [section 68](../2005/39-charities-act-2005.md#DLM345505) of the Charities Act 2005 (2005 No 39).
+- Section OB 1 **replacement ETS unit**: inserted, on 26 September 2008, by [section 66(9)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **resident**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(47)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **residual income tax**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(48)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **residual income tax** paragraph (jb): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(48)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -65773,6 +66034,8 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **retirement scheme contributor**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **retirement scheme prescribed rate**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **retirement scheme withholding rate**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **revenue account property** paragraph (b): amended, on 26 September 2008, by [section 66(10)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 **revenue account property** paragraph (c): added, on 26 September 2008, by [section 66(10)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **RSCWT rules**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(50)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - salary or wages: paragraph (b)(v) of this definition was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “wife, husband, civil union partner” for “wife or husband”.
 - salary or wages: paragraph (b)(v) of this definition was amended, as from 1 April 2007, by section [3(2)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “wife, husband, civil union partner, de facto partner” for “wife, husband, civil union partner”.
@@ -65790,6 +66053,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **spouse**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(54)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **superannuation scheme** paragraph (a)(ib): repealed, on 19 December 2007, by [section 12(10)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - superannuation scheme: paragraph (a)(ib) of this definition was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section OB 1 **surrender**: inserted, on 26 September 2008, by [section 66(11)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **taxable period**: substituted, on 1 October 2007, by [section 191(65)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **third instalment date**: repealed, on 1 October 2007, by [section 191(66)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **Tokelau International Trust Fund**: inserted (with effect from 1 April 2005), on 19 December 2007, by [section 182(55)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -77984,9 +78248,13 @@ Notes
 
 see section 2
 
+<a id="DLM1696102"></a>
+
 #### 1 Title
 
 This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006.
+
+<a id="DLM1696103"></a>
 
 #### 2 Commencement
 
@@ -79750,7 +80018,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Act as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -79758,13 +80026,15 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [sections 58–66](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131299)
+
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 3–12](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107128)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [Part 1](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171706)
 
 Income Tax (Family Tax Credit) Order 2007 (SR 2007/349): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/349-income-tax-family-tax-credit-order-2007.md)
 
-Income Tax Act 2007 (2007 No 97): section ZA 1
+Income Tax Act 2007 (2007 No 97): [section ZA 1](../2007/97-income-tax-act-2007.md#DLM1523174)
 
 State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292)
 
