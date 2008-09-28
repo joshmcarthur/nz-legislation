@@ -9,11 +9,19 @@ assent: "2004-12-21"
 
 # Maori Commercial Aquaculture Claims Settlement Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/107/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/107/en/2008-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2008
 
 **Assent:** 21 December 2004
 
-The Parliament of New Zealand enacts as follows:
+**Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Fisheries.
 
 <a id="DLM324352"></a>
 
@@ -25,11 +33,9 @@ This Act is the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
 #### 2 Commencement
 
-Except as provided in section [60(5)](#DLM324573), this Act comes into force on 1 January 2005.
+Except as provided in [section 60(5)](#DLM324573), this Act comes into force on 1 January 2005.
 
-<a id="DLM324354"></a>
-
-## Part Preliminary provisions
+### Preliminary provisions
 
 <a id="DLM324355"></a>
 
@@ -51,59 +57,82 @@ In this Act, unless the context otherwise requires,—
 - (a) means to determine the settlement assets to be transferred to an iwi aquaculture organisation; but
 - (b) does not include the transfer of those assets to the iwi aquaculture organisation
 
-**aquaculture activities** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**aquaculture activities** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**aquaculture agreement** has the same meaning as in section [186ZD](../1996/88-fisheries-act-1996.md#DLM398349) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
+**aquaculture agreement** has the same meaning as in [section 186ZD](../1996/88-fisheries-act-1996.md#DLM398349) of the Fisheries Act 1996
 
-**aquaculture management area** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**aquaculture management area** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**authorisation** has the same meaning as in section [165A](../1991/69-resource-management-act-1991.md#DLM236006) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**authorisation** has the same meaning as in [section 165A](../1991/69-resource-management-act-1991.md#DLM236006) of the Resource Management Act 1991
 
-**coastal marine area** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**coastal marine area** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**coastal permit** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**coastal permit** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **commercial aquaculture** means an aquaculture activity undertaken for the purpose of sale
 
-**commercial fishing** has the same meaning as in section [2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
+**commercial fishing** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
-**iwi aquaculture organisation** means an iwi aquaculture organisation recognised under section [33](#DLM324535)
+**iwi aquaculture organisation** means an iwi aquaculture organisation recognised under [section 33](#DLM324535)
 
 **new space**, in relation to an aquaculture management area,—
 
 - (a) means—
-  - (i) available space as defined in section [165A](../1991/69-resource-management-act-1991.md#DLM236006) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (ii) space in the aquaculture management area that, at the date on which the relevant regional coastal plan becomes operative, is subject to an application to which section [150B(2)](../1991/69-resource-management-act-1991.md#DLM235436) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies; but
-- (b) does not include space referred to in paragraph (a)(ii) if the moratorium under Part [6A](../1991/69-resource-management-act-1991.md#DLM235427) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) came to an end before 31 December 2004; and
-- (c) does not include space that, at any time since the establishment of the aquaculture management area, has been the subject of—
-  - (i) a coastal permit authorising occupation for aquaculture activities; or
-  - (ii) a deemed coastal permit under the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737); and
-- (d) does not include space that, at any time since the establishment of the aquaculture management area, has been available for applications for coastal permits or allocation of authorisations whether or not a coastal permit was granted or an authorisation was allocated for that space; and
+  - (i) available space as defined in [section 165A](../1991/69-resource-management-act-1991.md#DLM236006) of the Resource Management Act 1991; and
+  - (ii) space in the aquaculture management area that, at the date on which the relevant regional council identifies the new space under [section 9(1)](#DLM324399), is subject to—
+    - (A) an application for occupation of the coastal marine area for the purpose of an aquaculture activity that was made after 31 December 2004 and before the close of 9 May 2006; or
+    - (B) an application to which [section 150B(2)](../1991/69-resource-management-act-1991.md#DLM235436) of the Resource Management Act 1991 applies; but
+- (b) does not include space that is pre-commencement space as defined in [section 20](#DLM324515); and
+- (c) *\[Repealed\]*
+- (d) does not include space in an aquaculture management area if, before the space is made available for applications for coastal permits or allocations of authorisations, the regional council complied with [section 9(1)](#DLM324399); and
+- (da) does not include space in an aquaculture management area if the space is in a proposed regional coastal plan or in a proposed change to a regional coastal plan, and the space is in an aquaculture management area in the operative regional coastal plan; and
 - (e) does not include space in an aquaculture management area if—
   - (i) the regional coastal plan provides for the space to be used only in emergencies; and
   - (ii) the space may be used only by registered fish farmers who hold coastal permits to undertake aquaculture activities in the coastal marine area; and
-  - (iii) the space may be used by the fish farmers referred to in subparagraph (ii) only while the space to which their coastal permits relate cannot be used for aquaculture activities
+  - (iii) the space may be used by the fish farmers referred to in subparagraph (ii) only while the space to which their coastal permits relate cannot be used for aquaculture activities; but
+- (f) does include space if—
+  - (i) the space was in an aquaculture management area in a regional coastal plan; and
+  - (ii) the space was new space for the purposes of [section 9(1)](#DLM324399); and
+  - (iii) authorisations and coastal permits have been allocated or granted in respect of the space, including the trustee; and
+  - (iv) the space subsequently ceases to be in an aquaculture management area; and
+  - (v) all coastal permits granted in respect of the space have expired and no further coastal permits have been granted in respect of the space; and
+  - (vi) the space is included in an aquaculture management area in a subsequent regional coastal plan
 
-**occupy** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**occupy** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**public notice** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**public notice** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**recognised iwi organisation** has the same meaning as in section [5](78-maori-fisheries-act-2004.md#DLM311475) of the [Maori Fisheries Act 2004](78-maori-fisheries-act-2004.md#DLM311463)
+**recognised iwi organisation** has the same meaning as in [section 5](78-maori-fisheries-act-2004.md#DLM311475) of the Maori Fisheries Act 2004
 
-**reservation** has the same meaning as in section [186C](../1996/88-fisheries-act-1996.md#DLM397982) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
+**regional council** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+**reservation** has the same meaning as in [section 186C](../1996/88-fisheries-act-1996.md#DLM397982) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
 **sale** includes—
 
 - (a) every method of disposition for valuable consideration, including barter; and
 - (b) the disposition to an agent for sale on consignment; and
 - (c) offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and
-- (d) disposal by way of gambling (as that term is defined in section [4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496)); and
+- (d) disposal by way of gambling (as that term is defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003); and
 - (e) the use by a person of fish, aquatic life, or seaweed as bait in that person's commercial fishing operations; and
 - (f) any other use by a person of fish, aquatic life, or seaweed as part of that person's commercial activities
 
-**space** has the same meaning as in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**space** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**trustee** means Te Ohu Kai Moana Trustee Limited, a company established in accordance with section [33](78-maori-fisheries-act-2004.md#DLM312084) of the [Maori Fisheries Act 2004](78-maori-fisheries-act-2004.md#DLM311463).
+**trustee** means Te Ohu Kai Moana Trustee Limited, a company established in accordance with [section 33](78-maori-fisheries-act-2004.md#DLM312084) of the Maori Fisheries Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **new space** paragraph (a)(ii): substituted, on 28 September 2008, by [section 4(1)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **new space** paragraph (b): substituted, on 28 September 2008, by [section 4(2)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **new space** paragraph (c): repealed, on 28 September 2008, by [section 4(2)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **new space** paragraph (d): substituted, on 28 September 2008, by [section 4(3)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **new space** paragraph (da): inserted, on 28 September 2008, by [section 4(4)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **new space** paragraph (e)(iii): amended, on 28 September 2008, by [section 4(5)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **new space** paragraph (f): added, on 28 September 2008, by [section 4(5)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **regional council**: inserted, on 28 September 2008, by [section 4(6)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+
+</details>
 
 <a id="DLM324393"></a>
 
@@ -113,13 +142,13 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means authorisations relating to aquaculture activities, coastal permits to occupy space for aquaculture activities, or the financial equivalent of the authorisations or the permits, transferred or paid or to be transferred or paid to the trustee under this Act; and
 - (b) includes any authorisation held by the trustee, an iwi aquaculture organisation, or a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations in the same region if—
-  - (i) the authorisation was transferred in exchange for an authorisation referred to in paragraph [(a)](#DLM324393) or received under a previous transfer to which this paragraph applied; and
+  - (i) the authorisation was transferred in exchange for an authorisation referred to in paragraph (a) or received under a previous transfer to which this paragraph applied; and
   - (ii) notice of both transfers was received by the regional council on the same day; and
   - (iii) the authorisations exchanged related to the same amount of space in the same region; and
   - (iv) the authorisation transferred to the trustee or an iwi aquaculture organisation related to the occupation of space for aquaculture activities; and
-- (c) includes any coastal permits held by the trustee, an iwi aquaculture organisation, or a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations, being coastal permits obtained from authorisations referred to in paragraph [(a)](#DLM324393) or paragraph [(b)](#DLM324393); and
+- (c) includes any coastal permits held by the trustee, an iwi aquaculture organisation, or a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations, being coastal permits obtained from authorisations referred to in paragraph (a) or paragraph (b); and
 - (d) includes any coastal permit held by the trustee, an iwi aquaculture organisation, or a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations in the same region if—
-  - (i) the coastal permit was transferred in exchange for a coastal permit specified in paragraph [(a)](#DLM324393) or paragraph [(c)](#DLM324393) or received under a previous transfer to which this paragraph applied; and
+  - (i) the coastal permit was transferred in exchange for a coastal permit specified in paragraph (a) or paragraph (c) or received under a previous transfer to which this paragraph applied; and
   - (ii) notice of both transfers was received by the regional council on the same day; and
   - (iii) the coastal permits exchanged related to the same amount of space in the same region; and
   - (iv) the coastal permits transferred related to the occupation of space for aquaculture activities.
@@ -133,9 +162,9 @@ In this Act, unless the context otherwise requires,—
 
 #### 6 Settlement of claims
 
-(1) The claims specified in subsection [(2)](#DLM324395) are fully and finally settled, satisfied, and discharged.
+(1) The claims specified in subsection (2) are fully and finally settled, satisfied, and discharged.
 
-(2) Subsection [(1)](#DLM324395) applies to all claims (current and future)—
+(2) Subsection (1) applies to all claims (current and future)—
 
 - (a) by Maori in respect of commercial aquaculture activities arising on or after 21 September 1992 in the coastal marine area—
   - (i) whether the claims are founded on rights arising by or in common law (including customary law and aboriginal title), the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), statute, or otherwise; and
@@ -151,21 +180,19 @@ In this Act, unless the context otherwise requires,—
 - (b) the existence of rights and interests of Maori in commercial aquaculture activities on or after 21 September 1992:
 - (c) the quantification or the adequacy of the benefits to Maori provided by or under this Act.
 
-<a id="DLM324396"></a>
-
-## Part Allocation of authorisations to trustee for new space for aquaculture activities
+### Allocation of authorisations to trustee for new space for aquaculture activities
 
 <a id="DLM324397"></a>
 
-#### 7 Purpose of sections [9 to 18](#DLM324399)
+#### 7 Purpose of sections 9 to 18
 
-The purpose of sections [9 to 18](#DLM324399) is to provide for the allocation of authorisations in respect of 20% of new space in aquaculture management areas.
+The purpose of [sections 9 to 18](#DLM324399) is to provide for the allocation of authorisations in respect of 20% of new space in aquaculture management areas.
 
 <a id="DLM324398"></a>
 
-#### 8 Sections [9 to 18](#DLM324399) not to apply in certain cases
+#### 8 Sections 9 to 18 not to apply in certain cases
 
-Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in a regional coastal plan if—
+[Sections 9 to 18](#DLM324399) do not apply to an aquaculture management area in a regional coastal plan if—
 
 - (a) the plan was notified before the commencement of this Act; and
 - (b) to the extent that the rules in the plan provide for space in the aquaculture management area to be available for the transfer of coastal permits for aquaculture activities.
@@ -176,13 +203,13 @@ Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in
 
 (1) Before a regional coastal plan or a change to a regional coastal plan that provides for aquaculture activities in new space becomes operative, the regional council must, by public notice, identify 20% of the new space for allocation to the trustee.
 
-(2) However, a regional council may, for the purposes of subsection [(1)](#DLM324399), identify new space that comprises or includes new space in the region concerned in an aquaculture management area established under section [165C(1)(b)](../1991/69-resource-management-act-1991.md#DLM236025) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(2) However, a regional council may, for the purposes of subsection (1), identify new space that comprises or includes new space in the region concerned in an aquaculture management area established under [section 165C(1)(b)](../1991/69-resource-management-act-1991.md#DLM236025) of the Resource Management Act 1991.
 
-(3) The new space identified under subsection [(1)](#DLM324399) must be representative of all the new space being established in the region by the regional coastal plan or the change to the regional coastal plan.
+(3) The new space identified under subsection (1) must be representative of all the new space being established in the region by the regional coastal plan or the change to the regional coastal plan.
 
-(4) The regional council must allocate to the trustee authorisations for the new space identified under subsection [(1)](#DLM324399) as soon as practicable after the date on which the new space becomes available for applications. for coastal permits or allocation of authorisations.
+(4) The regional council must allocate to the trustee authorisations for the new space identified under subsection (1) as soon as practicable after the date on which the new space becomes available for applications for coastal permits or allocation of authorisations.
 
-(5) For the purposes of this section, new space that is subject to an application to which section [150B(2)](../1991/69-resource-management-act-1991.md#DLM235436) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies must be treated as available for allocation of authorisations on the operative date of the regional coastal plan concerned.
+(5) For the purposes of this section, new space that is subject to an application to which [section 150B(2)](../1991/69-resource-management-act-1991.md#DLM235436) of the Resource Management Act 1991 applies must be treated as available for allocation of authorisations on the operative date of the regional coastal plan concerned.
 
 (6) If new space in an aquaculture management area includes space that is subject to a reservation relating to commercial fishing, the representative space allocated to the trustee must include 20% of the new space that is subject to the reservation and that is representative of all the new space subject to a reservation.
 
@@ -191,39 +218,39 @@ Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in
 - (a) the overall productive capacity of the new space available for applications for coastal permits or the allocation of authorisations; and
 - (b) the provisions of the plan that relate to the new space available for applications for coastal permits or the allocation of authorisations.
 
-(8) An application to which section [150B(2)](../1991/69-resource-management-act-1991.md#DLM235436) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies is cancelled on and from the operative date of the plan to the extent that the space to which it applies as been identified as the subject of an authorisation to be allocated to the trustee under subsection [(1)](#DLM324399) or has been identified as part of an aquaculture management area established under section [165C(1)(b)](../1991/69-resource-management-act-1991.md#DLM236025) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(8) An application to which [section 150B(2)](../1991/69-resource-management-act-1991.md#DLM235436) of the Resource Management Act 1991 applies is cancelled on and from the operative date of the plan to the extent that the space to which it applies as been identified as the subject of an authorisation to be allocated to the trustee under subsection (1) or has been identified as part of an aquaculture management area established under [section 165C(1)(b)](../1991/69-resource-management-act-1991.md#DLM236025) of the Resource Management Act 1991.
 
-(9) This section applies subject to sections [10](#DLM324500) and [11](#DLM324501).
+(9) This section applies subject to [sections 10](#DLM324500) and [11](#DLM324501).
 
 <a id="DLM324500"></a>
 
 #### 10 Space to be allocated must be of economic size
 
-(1) The new space identified under section [9](#DLM324399) must be of an economic size.
+(1) The new space identified under [section 9](#DLM324399) must be of an economic size.
 
-(2) However, if it is not possible for a regional council to comply with subsection [(1)](#DLM324500), the regional council must identify new space that is of an economic size even though the new space is not representative.
+(2) However, if it is not possible for a regional council to comply with subsection (1), the regional council must identify new space that is of an economic size even though the new space is not representative.
 
-(3) However, if it is not possible for a regional council to comply with subsection [(2)](#DLM324500), the regional council must identify new space that comprises a single area.
+(3) However, if it is not possible for a regional council to comply with subsection (2), the regional council must identify new space that comprises a single area.
 
-(4) New space identified under subsection [(2)](#DLM324500) or subsection [(3)](#DLM324500) must not have less than average productive capacity compared with the new space it was originally intended to be representative of.
+(4) New space identified under subsection (2) or subsection (3) must not have less than average productive capacity compared with the new space it was originally intended to be representative of.
 
 <a id="DLM324501"></a>
 
 #### 11 Allocation of authorisations to trustee in relation to staged developments and harbours
 
-(1) For the purposes of section [9](#DLM324399), if the new space available for applications for coastal permits or allocation of authorisations in an aquaculture management area includes space in a staged development or a harbour, then—
+(1) For the purposes of [section 9](#DLM324399), if the new space available for applications for coastal permits or allocation of authorisations in an aquaculture management area includes space in a staged development or a harbour, then—
 
-- (a) to comply with section [9(1)](#DLM324399), the public notice given by the regional council must identify 20% of the new space separately for each stage of the staged development or harbour; and
-- (b) to comply with section [9(3)](#DLM324399), that space must be representative of the new space available at each stage of the staged development or harbour; and
-- (c) to comply with section [9(4)](#DLM324399), the regional council must allocate to the trustee authorisations for that space.
+- (a) to comply with [section 9(1)](#DLM324399), the public notice given by the regional council must identify 20% of the new space separately for each stage of the staged development or harbour; and
+- (b) to comply with [section 9(3)](#DLM324399), that space must be representative of the new space available at each stage of the staged development or harbour; and
+- (c) to comply with [section 9(4)](#DLM324399), the regional council must allocate to the trustee authorisations for that space.
 
-(2) The identification of space in a staged development under section [9(1)](#DLM324399) is to be treated as an interim identification and any necessary adjustments may be made at the time that authorisations for the space for that stage are made available for applications for coastal permits or allocation of authorisations.
+(2) The identification of space in a staged development under [section 9(1)](#DLM324399) is to be treated as an interim identification and any necessary adjustments may be made at the time that authorisations for the space for that stage are made available for applications for coastal permits or allocation of authorisations.
 
 (3) If the space to which a staged development applies is not made available for the allocation of authorisations or applications for coastal permits, the regional council must not allocate authorisations for that space to the trustee.
 
 (4) In this section,—
 
-**harbour** means a harbour listed in Schedule [2](#DLM324702)
+**harbour** means a harbour listed in [Schedule 2](#DLM324702)
 
 **staged development** means provision in a regional coastal plan or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for space in an aquaculture management area to become available for application for coastal permits or allocation of authorisations on a date later than the operative date of the regional coastal plan.
 
@@ -231,23 +258,23 @@ Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in
 
 #### 12 Appeal to Environment Court against regional council's decision
 
-(1) The following persons may appeal to the Environment Court against a decision of a regional council under any of sections [9](#DLM324399), [10](#DLM324500), or [11](#DLM324501):
+(1) The following persons may appeal to the Environment Court against a decision of a regional council under any of [sections 9](#DLM324399), [10](#DLM324500), or [11](#DLM324501):
 
 - (a) an iwi aquaculture organisation:
 - (b) a recognised iwi organisation:
 - (c) any other person who has an interest in aquaculture activities in the region concerned greater than the public generally.
 
-(2) An appeal under this section must be filed within 15 working days after the public notice is given under section [9(1)](#DLM324399).
+(2) An appeal under this section must be filed within 15 working days after the public notice is given under [section 9(1)](#DLM324399).
 
 (3) The Environment Court may confirm, amend, or cancel the decision of the regional council appealed against.
 
 <a id="DLM324507"></a>
 
-#### 13 Certain provisions of [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) do not apply
+#### 13 Certain provisions of Resource Management Act 1991 do not apply
 
-(1) Section [165J(2)](../1991/69-resource-management-act-1991.md#DLM236041), [(4)](../1991/69-resource-management-act-1991.md#DLM236041), and [(7)](../1991/69-resource-management-act-1991.md#DLM236041) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) does not apply to the allocation of authorisations under section [9](#DLM324399).
+(1) [Section 165J(2), (4), and (7)](../1991/69-resource-management-act-1991.md#DLM236041) of the Resource Management Act 1991 does not apply to the allocation of authorisations under [section 9](#DLM324399).
 
-(2) No Order in Council may be made under section [165O](../1991/69-resource-management-act-1991.md#DLM236051) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for the purposes of this Act.
+(2) No Order in Council may be made under [section 165O](../1991/69-resource-management-act-1991.md#DLM236051) of the Resource Management Act 1991 for the purposes of this Act.
 
 <a id="DLM324508"></a>
 
@@ -255,13 +282,13 @@ Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in
 
 (1) This section applies to new space if—
 
-- (a) authorisations for the new space have been allocated to the trustee under section [9](#DLM324399); and
+- (a) authorisations for the new space have been allocated to the trustee under [section 9](#DLM324399); and
 - (b) the new space is subject to a reservation relating to commercial fishing.
 
 (2) The only person who may apply for a coastal permit to occupy the new space for aquaculture activities is the holder of—
 
 - (a) an authorisation for new space; and
-- (b) an aquaculture agreement registered under section [186ZH](../1996/88-fisheries-act-1996.md#DLM398360) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
+- (b) an aquaculture agreement registered under [section 186ZH](../1996/88-fisheries-act-1996.md#DLM398360) of the Fisheries Act 1996.
 
 <a id="DLM324509"></a>
 
@@ -269,7 +296,7 @@ Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in
 
 (1) This section applies if—
 
-- (a) authorisations for new space have been allocated to the trustee under section [9](#DLM324399); and
+- (a) authorisations for new space have been allocated to the trustee under [section 9](#DLM324399); and
 - (b) the new space is subject to a reservation relating to commercial fishing.
 
 (2) The trustee must notify in writing the chief executive of the Ministry of Fisheries as soon as practicable after—
@@ -279,17 +306,17 @@ Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in
 
 (3) The chief executive must, as soon as practicable after receiving the notice, notify in writing the trustee and every iwi aquaculture organisation and the regional council concerned of the receipt of the notice.
 
-(4) A notice given by the chief executive under subsection [(3)](#DLM324509) has the same effect as if the notice were given under section [165G(2)(a)](../1991/69-resource-management-act-1991.md#DLM236034) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(4) A notice given by the chief executive under subsection (3) has the same effect as if the notice were given under [section 165G(2)(a)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991.
 
 <a id="DLM324510"></a>
 
 #### 16 When authorisations allocated to trustee lapse
 
-(1) Section [165N](../1991/69-resource-management-act-1991.md#DLM236049) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) does not apply to settlement assets.
+(1) [Section 165N](../1991/69-resource-management-act-1991.md#DLM236049) of the Resource Management Act 1991 does not apply to settlement assets.
 
 (2) However, a settlement asset that is an authorisation does lapse if the space that is subject to the authorisation ceases to be part of an aquaculture management area.
 
-(3) If an authorisation that is a settlement asset is transferred and (as a result of the transfer) it ceases to be a settlement asset, the authorisation lapses 2 years after the date on which the holder gives a notice of transfer of the authorisation to the regional council under section [165M](../1991/69-resource-management-act-1991.md#DLM236047) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(3) If an authorisation that is a settlement asset is transferred and (as a result of the transfer) it ceases to be a settlement asset, the authorisation lapses 2 years after the date on which the holder gives a notice of transfer of the authorisation to the regional council under [section 165M](../1991/69-resource-management-act-1991.md#DLM236047) of the Resource Management Act 1991.
 
 <a id="DLM324511"></a>
 
@@ -300,7 +327,7 @@ Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in
 - (a) the trustee, iwi aquaculture organisation, or a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) wholly owned by 1 or more iwi aquaculture organisations in the region holds a coastal permit for space that is a settlement asset; and
 - (b) the coastal permit expires, lapses, or is cancelled.
 
-(2) The holder of the coastal permit is to be treated as if the holder holds an authorisation allocated under section [9](#DLM324399) in relation to the space that was subject to the coastal permit.
+(2) The holder of the coastal permit is to be treated as if the holder holds an authorisation allocated under [section 9](#DLM324399) in relation to the space that was subject to the coastal permit.
 
 <a id="DLM324512"></a>
 
@@ -308,44 +335,43 @@ Sections [9 to 18](#DLM324399) do not apply to an aquaculture management area in
 
 (1) The trustee must not transfer settlement assets except to—
 
-- (a) an iwi aquaculture organisation in accordance with sections [48](#DLM324553) and [49](#DLM324554); or
-- (b) another person in accordance with a direction by an iwi aquaculture organisation entitled to have the settlement assets transferred to it in accordance with sections [48](#DLM324553) and [49](#DLM324554).
+- (a) an iwi aquaculture organisation in accordance with [sections 48](#DLM324553) and [49](#DLM324554); or
+- (b) another person in accordance with a direction by an iwi aquaculture organisation entitled to have the settlement assets transferred to it in accordance with [sections 48](#DLM324553) and [49](#DLM324554).
 
-(2) However, the trustee must not transfer settlement assets to another person unless satisfied that the iwi aquaculture organisation has complied with section [50](#DLM324555).
+(2) However, the trustee must not transfer settlement assets to another person unless satisfied that the iwi aquaculture organisation has complied with [section 50](#DLM324555).
 
-<a id="DLM324513"></a>
-
-## Part Allocation of aquaculture space, or financial equivalent, to trustee equivalent to 20% of pre-commencement space in coastal marine area
+### Allocation of aquaculture space, or financial equivalent, to trustee equivalent to 20% of pre-commencement space in coastal marine area
 
 <a id="DLM324514"></a>
 
-#### 19 Purpose of sections [20 to 31](#DLM324515)
+#### 19 Purpose of sections 20 to 31
 
-The purpose of sections [20 to 31](#DLM324515) is to provide for the Crown to allocate to the trustee space, or the financial equivalent, that is equivalent to 20% of certain space in the coastal marine area.
+The purpose of [sections 20 to 31](#DLM324515) is to provide for the Crown to allocate to the trustee space, or the financial equivalent, that is equivalent to 20% of certain space in the coastal marine area.
 
 <a id="DLM324515"></a>
 
 #### 20 Interpretation
 
-In sections [22 to 31](#DLM324521), **pre-commencement space** means—
+In [sections 22 to 31](#DLM324521), **pre-commencement space** means—
 
 - (a) space that—
   - (i) first became the subject of a lease or licence under the Marine Farming Act 1971 to occupy for aquaculture activities during the period beginning on 21 September 1992 and ending on the close of 31 December 2004; and
   - (ii) at the close of 31 December 2004 is still the subject of a lease or licence under the Marine Farming Act 1971; and
 - (b) space—
-  - (i) that is the subject of an application under section [46](109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325314) of the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737) that is granted; and
-  - (ii) in relation to which a permit under section [67J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or section [67P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) is subsequently granted; and
-- (c) space that, at the close of 31 December 2004, is subject to an application for a permit under section [67J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or section [67Q(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) which is subsequently granted; and
+  - (i) that is the subject of an application under [section 46](109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325314) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 that is granted; and
+  - (ii) in relation to which a permit under [section 67J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or [section 67P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 is subsequently granted; and
+- (c) space that, at the close of 31 December 2004, is subject to an application for a permit under [section 67J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or section [67Q(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 which is subsequently granted; and
 - (d) space that—
-  - (i) became the subject of a permit granted under section [67J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or section [67Q(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) during the period beginning on 21 September 1992 and ending on the close of 31 December 2004, and the permit that was granted is for aquaculture activities; and
-  - (ii) at the close of 31 December 2004 is still subject to a permit granted under sections [67J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or [67Q(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); and
-- (e) space in relation to which section [8(b)](#DLM324398) applies.
+  - (i) became the subject of a permit granted under [section 67J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or [section 67Q(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 during the period beginning on 21 September 1992 and ending on the close of 31 December 2004, and the permit that was granted is for aquaculture activities; and
+  - (ii) at the close of 31 December 2004 is still subject to a permit granted under [sections 67J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or [67Q(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983; and
+- (e) space in relation to which [section 8(b)](#DLM324398) applies.
 
 <details><summary>Amendment history</summary>
 
-- Paragraphs (c) and (d)(i) were amended, as from 13 December 2006, by section [4(1)](../2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md#DLM398945) Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79) by substituting the expression “67Q(2)(a)” for the expression “67Q”.
-- Paragraph (d)(i) was amended, as from 13 December 2006, by section [4(2)](../2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md#DLM398945) Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79) by adding the words “, and the permit that was granted is for aquaculture activities”.
-- Paragraph (d)(ii) was amended, as from 13 December 2006, by section [4(1)](../2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md#DLM398945) Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79) by substituting the expression “67Q(2)(a)” for the expression “67Q”.
+- Section 20(c): amended, on 13 December 2006, by [section 4(1)](../2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md#DLM398945) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
+- Section 20(d)(i): amended, on 13 December 2006, by [section 4(1)](../2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md#DLM398945) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
+- Section 20(d)(i): amended, on 13 December 2006, by [section 4(2)](../2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md#DLM398945) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
+- Section 20(d)(ii): amended, on 13 December 2006, by [section 4(1)](../2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md#DLM398945) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
 
 </details>
 
@@ -353,7 +379,7 @@ In sections [22 to 31](#DLM324521), **pre-commencement space** means—
 
 #### 21 Crown's obligations apply on regional basis
 
-The Crown's obligations under sections [22 to 31](#DLM324521) apply and must be satisfied on the basis that they apply separately to each regional coastline as defined in Schedule [1](#DLM324574) and each harbour listed in Schedule [2](#DLM324702).
+The Crown's obligations under [sections 22 to 31](#DLM324521) apply and must be satisfied on the basis that they apply separately to each regional coastline as defined in [Schedule 1](#DLM324574) and each harbour listed in [Schedule 2](#DLM324702).
 
 <a id="DLM324521"></a>
 
@@ -361,15 +387,15 @@ The Crown's obligations under sections [22 to 31](#DLM324521) apply and must be 
 
 (1) The Crown must ensure that the trustee is provided with space in the coastal marine area for the purpose of aquaculture activities equivalent to 20% of pre-commencement space.
 
-(2) The Crown must use its best endeavours to comply with subsection [(1)](#DLM324521) by the close of 31 December 2014.
+(2) The Crown must use its best endeavours to comply with subsection (1) by the close of 31 December 2014.
 
-(3) Subsection [(1)](#DLM324521) must be complied with in 1 or more of the following ways:
+(3) Subsection (1) must be complied with in 1 or more of the following ways:
 
-- (a) by the making of Orders in Council under section [25](#DLM324524):
+- (a) by the making of Orders in Council under [section 25](#DLM324524):
 - (b) by purchasing and transferring to the trustee on or after 1 January 2008 established marine farms:
 - (c) by paying to the trustee on or after 1 January 2013 amounts equivalent, in part or in full, to the value of the pre-commencement space.
 
-(4) To avoid doubt, subsection [(3)](#DLM324521) does not require the Crown at any particular time to comply with subsection [(1)](#DLM324521) in any particular way or combination of ways specified in subsection [(3)](#DLM324521).
+(4) To avoid doubt, subsection (3) does not require the Crown at any particular time to comply with subsection (1) in any particular way or combination of ways specified in subsection (3).
 
 <a id="DLM324522"></a>
 
@@ -377,8 +403,8 @@ The Crown's obligations under sections [22 to 31](#DLM324521) apply and must be 
 
 (1) The Minister of Fisheries must, by 31 December 2007, have started preparing a plan that—
 
-- (a) provides an assessment of the progress made by the Crown in complying with section [22](#DLM324521); and
-- (b) to the extent that the Crown has not complied with section [22](#DLM324521), provides how the Crown is going to comply with that provision.
+- (a) provides an assessment of the progress made by the Crown in complying with [section 22](#DLM324521); and
+- (b) to the extent that the Crown has not complied with [section 22](#DLM324521), provides how the Crown is going to comply with that provision.
 
 (2) In preparing the plan, the Crown must consult all iwi aquaculture organisations and recognised iwi organisations—
 
@@ -391,7 +417,7 @@ The Crown's obligations under sections [22 to 31](#DLM324521) apply and must be 
 
 #### 24 Review of plan
 
-The Minister of Fisheries must, by 31 December 2012, have started a review of the plan prepared under section [23](#DLM324522).
+The Minister of Fisheries must, by 31 December 2012, have started a review of the plan prepared under [section 23](#DLM324522).
 
 <a id="DLM324524"></a>
 
@@ -399,44 +425,49 @@ The Minister of Fisheries must, by 31 December 2012, have started a review of th
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Fisheries, direct a regional council to—
 
-- (a) identify, at the same time that the council identifies space under section [9](#DLM324399) and in addition to the space identified under section [9](#DLM324399), a specified percentage (being not more than 20%) of the new space available for application for coastal permits or allocation of authorisations; and
+- (a) identify, at the same time that the council identifies space under [section 9](#DLM324399) and in addition to the space identified under section 9, a specified percentage (being not more than 20%) of the new space available for application for coastal permits or allocation of authorisations; and
 - (b) allocate authorisations for the identified new space to the trustee.
 
-(2) The Minister may make a recommendation at any time after the commencement of this Act, but if the Order in Council is made within 3 months before the regional coastal plan concerned becomes operative, the Order in Council does not apply to the identification of space for the trustee under section [9](#DLM324399).
+(2) The Minister may make a recommendation at any time after the commencement of this Act, but if the Order in Council is made within 3 months before the regional coastal plan concerned becomes operative, the Order in Council does not apply to the identification of space for the trustee under [section 9](#DLM324399).
 
-(3) An Order in Council made under subsection [(1)](#DLM324524) does not affect any allocation advertised, or application for a coastal permit made, before the Order in Council comes into force.
+(3) An Order in Council made under subsection (1) does not affect any allocation advertised, or application for a coastal permit made, before the Order in Council comes into force.
 
 (4) New space identified under this section must not include any new space that is subject to a reservation relating to commercial fishing.
 
-(5) New space identified under this section must be representative of all new space being established by the regional coastal plan concerned. For the purposes of this section, sections [9(7)](#DLM324399), [10](#DLM324500), [11](#DLM324501), and [12](#DLM324506) apply with all necessary modifications.
+(5) New space identified under this section must be representative of all new space being established by the regional coastal plan concerned. For the purposes of this section, [sections 9(7)](#DLM324399), [10](#DLM324500), [11](#DLM324501), and [12](#DLM324506) apply with all necessary modifications.
 
-(6) This section does not apply to space in an aquaculture management area established in response to a request under section [165Z](../1991/69-resource-management-act-1991.md#DLM236079) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(6) This section does not apply to space in an aquaculture management area established in response to a request under [section 165Z](../1991/69-resource-management-act-1991.md#DLM236079) of the Resource Management Act 1991.
 
 <a id="DLM324525"></a>
 
 #### 26 Regional Council may retain proportion of tender remuneration
 
-If new space to be allocated by tender is allocated to the trustee under section [9](#DLM324399) or section [25](#DLM324524), a regional council may retain a proportion of the tender remuneration calculated in accordance with the following formula:
+If new space to be allocated by tender is allocated to the trustee under [section 9](#DLM324399) or [section 25](#DLM324524), a regional council may retain a proportion of the tender remuneration calculated in accordance with the following formula:
 
-![Image](107-maori-commercial-aquaculture-claims-settlement-act-2004/act_nzl_pub.2004_107_bdy_sg.23_s.26_eqn.24_gph.25_v3.jpg)
+|  |  |  |
+| --- | --- | --- |
+| a = | b |  |
+| 100% − c |  | × 0.5 |
 
 where—
 
-- (a) is the money that the regional council may retain
-- (b) is the total tender money received in the tender concerned; and
-- (c) is the percentage of space allocated to the trustee.
+*a* is the money that the regional council may retain
+
+*b* is the total tender money received in the tender concerned
+
+*c* is the percentage of space allocated to the trustee.
 
 <a id="DLM324528"></a>
 
 #### 27 Purchase of coastal permits by the Crown
 
-(1) The Crown may purchase coastal permits for the purpose of complying with section [22](#DLM324521).
+(1) The Crown may purchase coastal permits for the purpose of complying with [section 22](#DLM324521).
 
-(2) The Crown must use its best endeavours to ensure that on 31 December 2014 the average value of all coastal permits for a region or harbour listed in Schedule [2](#DLM324702) purchased by it and transferred to the trustee during the period beginning on 1 January 2008 and ending on the close of 31 December 2014 is not less than the average value of all coastal permits authorising the occupation of coastal space for aquaculture in the region or harbour.
+(2) The Crown must use its best endeavours to ensure that on 31 December 2014 the average value of all coastal permits for a region or harbour listed in [Schedule 2](#DLM324702) purchased by it and transferred to the trustee during the period beginning on 1 January 2008 and ending on the close of 31 December 2014 is not less than the average value of all coastal permits authorising the occupation of coastal space for aquaculture in the region or harbour.
 
-(3) Before purchasing a coastal permit under subsection [(1)](#DLM324528), the Minister of Fisheries must establish processes and methods for determining the appropriate value of the coastal permit.
+(3) Before purchasing a coastal permit under subsection (1), the Minister of Fisheries must establish processes and methods for determining the appropriate value of the coastal permit.
 
-(4) Without limiting subsection [(3)](#DLM324528), the processes and methods must—
+(4) Without limiting subsection (3), the processes and methods must—
 
 - (a) avoid increasing demand for coastal permits which would increase the value of the space; and
 - (b) reduce the risk of collusion among sellers of coastal permits; and
@@ -447,7 +478,7 @@ where—
 
 #### 28 Payment of financial equivalent
 
-Before making a payment under section [22(3)(c)](#DLM324521), the Minister of Fisheries must have regard to section [27(2)](#DLM324528) and must go through the process and apply the methods referred to in section [27(3)](#DLM324528) and [(4)](#DLM324356) to establish what the appropriate payment should be.
+Before making a payment under [section 22(3)(c)](#DLM324521), the Minister of Fisheries must have regard to [section 27(2)](#DLM324528) and must go through the process and apply the methods referred to in section 27(3) and (4) to establish what the appropriate payment should be.
 
 <a id="DLM324530"></a>
 
@@ -460,7 +491,7 @@ Before making a payment under section [22(3)(c)](#DLM324521), the Minister of Fi
 
 (2) If the Crown does provide to the trustee a right of first refusal to purchase the improvements, the trustee may do so only if it has the agreement of the iwi aquaculture organisations concerned.
 
-(3) The trustee must not transfer the improvements to an iwi aquaculture organisation except in accordance with sections [48](#DLM324553) and [49](#DLM324554).
+(3) The trustee must not transfer the improvements to an iwi aquaculture organisation except in accordance with [sections 48](#DLM324553) and [49](#DLM324554).
 
 (4) A right of first refusal to purchase the improvements expires—
 
@@ -473,7 +504,7 @@ Before making a payment under section [22(3)(c)](#DLM324521), the Minister of Fi
 
 (1) When the trustee receives settlement assets under this Act, it must record the settlement assets in the iwi aquaculture register.
 
-(2) Any settlement assets in an aquaculture management area in a harbour listed in Schedule [2](#DLM324702) must be recorded as harbour settlement assets.
+(2) Any settlement assets in an aquaculture management area in a harbour listed in [Schedule 2](#DLM324702) must be recorded as harbour settlement assets.
 
 (3) All other settlement assets must be recorded as coastal settlement assets.
 
@@ -483,11 +514,11 @@ Before making a payment under section [22(3)(c)](#DLM324521), the Minister of Fi
 
 #### 31 Registered entitlements to settlement assets
 
-(1) An iwi aquaculture organisation, in order to obtain settlement assets under this Act, must be a party to an agreement referred to in section [45(4)](#DLM324550) or must make claims for settlement assets allocation entitlements for its iwi in accordance with Schedule [1](#DLM324574).
+(1) An iwi aquaculture organisation, in order to obtain settlement assets under this Act, must be a party to an agreement referred to in [section 45(4)](#DLM324550) or must make claims for settlement assets allocation entitlements for its iwi in accordance with [Schedule 1](#DLM324574).
 
 (2) Settlement assets allocation entitlements must be—
 
-- (a) determined by the trustee in accordance with section [45(4)](#DLM324550) or Schedule [1](#DLM324574); and
+- (a) determined by the trustee in accordance with [section 45(4)](#DLM324550) or [Schedule 1](#DLM324574); and
 - (b) recorded by the trustee on the iwi aquaculture register.
 
 (3) Registered settlement assets allocation entitlements are created under this Act for the sole purpose of calculating the amount of settlement assets to be allocated to iwi under this Act.
@@ -500,9 +531,7 @@ Before making a payment under section [22(3)(c)](#DLM324521), the Minister of Fi
 - (b) bind, compromise, advantage or disadvantage, or operate as a precedent for any other matter; or
 - (c) affect any customary rights, aboriginal title rights, or any rights arising under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in relation to any other matter.
 
-<a id="DLM324533"></a>
-
-## Part Iwi aquaculture organisations
+### Iwi aquaculture organisations
 
 <a id="DLM324534"></a>
 
@@ -530,11 +559,9 @@ The trustee must recognise an iwi aquaculture organisation and record its recogn
 
 - (a) the iwi aquaculture organisation is a mandated iwi organisation under the [Maori Fisheries Act 2004](78-maori-fisheries-act-2004.md#DLM311463); and
 - (b) the trustee is satisfied that the constitution of the organisation authorises the organisation to act on behalf of its iwi in relation to aquaculture claims and settlement assets under this Act; and
-- (c) in the case of a joint mandated iwi organisation (as defined in section [5](78-maori-fisheries-act-2004.md#DLM311475) of the [Maori Fisheries Act 2004](78-maori-fisheries-act-2004.md#DLM311463)), the trustee is satisfied that the constitution of the organisation includes a process for determining the division of settlement assets between the organisation and a withdrawing group (as defined in section [19](78-maori-fisheries-act-2004.md#DLM312060) of that Act).
+- (c) in the case of a joint mandated iwi organisation (as defined in [section 5](78-maori-fisheries-act-2004.md#DLM311475) of the Maori Fisheries Act 2004), the trustee is satisfied that the constitution of the organisation includes a process for determining the division of settlement assets between the organisation and a withdrawing group (as defined in [section 19](78-maori-fisheries-act-2004.md#DLM312060) of that Act).
 
-<a id="DLM324536"></a>
-
-## Part Maori Commercial Aquaculture Settlement Trust
+### Maori Commercial Aquaculture Settlement Trust
 
 <a id="DLM324537"></a>
 
@@ -577,14 +604,14 @@ The trustee is the trustee of the trust.
 - (d) maintaining an iwi aquaculture register and providing access to the register:
 - (e) facilitating steps by iwi organisations to be recognised as iwi aquaculture organisations:
 - (f) facilitating steps by iwi aquaculture organisations to reach agreement—
-  - (i) under section [45(4)](#DLM324550); and
+  - (i) under [section 45(4)](#DLM324550); and
   - (ii) about coastline and harbour claims for settlement assets allocation entitlements; and
   - (iii) about the allocation and transfer of settlement assets:
 - (g) notifying coastal endpoints in the *Gazette*.
 
 (2) The trustee may undertake additional activities for related or ancillary purposes (such as facilitating and co-ordinating the development and use of settlement assets, and representing the interests of iwi) if the iwi concerned agree to the trustee doing so.
 
-(3) The reasonable costs and expenses of the trustee in performing its duties under subsection [(1)](#DLM324542) are to be paid out of money appropriated by Parliament for that purpose.
+(3) The reasonable costs and expenses of the trustee in performing its duties under subsection (1) are to be paid out of money appropriated by Parliament for that purpose.
 
 <a id="DLM324543"></a>
 
@@ -603,8 +630,8 @@ The trustee is the trustee of the trust.
 - (a) hold a general meeting, not later than 8 months after the end of each financial year, to discuss and address issues arising from the annual report; and
 - (b) provide, in a timely manner, to iwi aquaculture organisations, recognised iwi organisations, and the chief executive of the Ministry of Fisheries—
   - (i) the minutes of every general meeting; and
-  - (ii) the annual report required by section [39](#DLM324543), together with information on where the report is publicly available; and
-  - (iii) the annual plan required by section [36](#DLM324540).
+  - (ii) the annual report required by [section 39](#DLM324543), together with information on where the report is publicly available; and
+  - (iii) the annual plan required by [section 36](#DLM324540).
 
 (2) This section does not limit any reporting obligations arising under any other enactment or rule of law.
 
@@ -614,7 +641,7 @@ The trustee is the trustee of the trust.
 
 (1) The trustee must establish and maintain an iwi aquaculture register.
 
-(2) The purpose of the iwi aquaculture register is to provide a record, in respect of each iwi, of the matters set out in subsection [(3)](#DLM324545).
+(2) The purpose of the iwi aquaculture register is to provide a record, in respect of each iwi, of the matters set out in subsection (3).
 
 (3) Without limiting the scope of the iwi aquaculture register, the trustee must record in the iwi aquaculture register its decisions regarding—
 
@@ -622,12 +649,12 @@ The trustee is the trustee of the trust.
 - (b) its determinations of settlement assets allocation entitlements; and
 - (c) the receipt of settlement assets from the Crown, including—
   - (i) their description and location; and
-  - (ii) how they are recorded under section [30(2)](#DLM324531) and [(3)](#DLM324355); and
+  - (ii) how they are recorded under [section 30(2) and (3)](#DLM324531); and
   - (iii) any decisions of the trustee that affect the potential value and risk profile of the settlement assets; and
   - (iv) allocation of settlement assets to iwi aquaculture organisations or their nominees and the transfer of settlement assets to iwi aquaculture organisations or their nominees; and
   - (v) transfer of settlement assets by or to iwi organisations; and
   - (vi) any changes in the status of settlement assets; and
-  - (vii) the details required by section [51](#DLM324562).
+  - (vii) the details required by [section 51](#DLM324562).
 
 <a id="DLM324546"></a>
 
@@ -635,9 +662,9 @@ The trustee is the trustee of the trust.
 
 The trustee must preserve, for not less than 12 years after the date when the document comes into existence, every document relevant to the iwi aquaculture register, in respect of—
 
-- (a) documents submitted in making a claim under section [31](#DLM324532); and
+- (a) documents submitted in making a claim under [section 31](#DLM324532); and
 - (b) records of the process by which settlement assets allocation entitlements are determined by the trustee; and
-- (c) other documents that the trustee considers relevant to the matters set out in section [41](#DLM324545).
+- (c) other documents that the trustee considers relevant to the matters set out in [section 41](#DLM324545).
 
 <a id="DLM324547"></a>
 
@@ -651,38 +678,36 @@ The iwi aquaculture register must be available for access upon request by—
 - (d) the chief executive of the Ministry of Fisheries:
 - (e) the chief executive of a regional council.
 
-<a id="DLM324548"></a>
-
-## Part Allocation of settlement assets
+### Allocation of settlement assets
 
 <a id="DLM324549"></a>
 
 #### 44 Entitlements to be determined and allocations to be made on regional basis
 
-The trustee must make its determinations as to settlement assets allocation entitlements and its allocation of settlement assets separately on the basis of the region of each regional council and each harbour listed in Schedule [2](#DLM324702).
+The trustee must make its determinations as to settlement assets allocation entitlements and its allocation of settlement assets separately on the basis of the region of each regional council and each harbour listed in [Schedule 2](#DLM324702).
 
 <a id="DLM324550"></a>
 
 #### 45 Allocation of assets to iwi of region
 
-(1) For the purposes of this section and sections [46 to 51](#DLM324551), in the case of the Waikato and Manawatu-Wanganui regions, the east coast and west coast of each region are to be treated as separate regions.
+(1) For the purposes of this section and [sections 46 to 51](#DLM324551), in the case of the Waikato and Manawatu-Wanganui regions, the east coast and west coast of each region are to be treated as separate regions.
 
 (2) Settlement assets must be allocated—
 
 - (a) only to iwi whose territory abuts the coastline of the region in which the assets are situated; and
-- (b) in accordance with settlement assets allocation entitlements determined and registered under section [31](#DLM324532).
+- (b) in accordance with settlement assets allocation entitlements determined and registered under [section 31](#DLM324532).
 
 (3) The trustee must not determine settlement assets allocation entitlements in relation to a region until all iwi entitled to make a claim for assets in the region have had iwi aquaculture organisations recognised by the trustee.
 
 (4) During the 12 months after the trustee has recognised iwi aquaculture organisations for all the iwi of a region, the trustee may determine settlement assets allocation entitlements only on the basis of a written agreement of all the iwi aquaculture organisations for the region.
 
-(5) Before determining the settlement assets allocation entitlements on the basis of a written agreement referred to in subsection [(4)](#DLM324550), the trustee must be satisfied that all iwi aquaculture organisations for the region are parties to the agreement.
+(5) Before determining the settlement assets allocation entitlements on the basis of a written agreement referred to in subsection (4), the trustee must be satisfied that all iwi aquaculture organisations for the region are parties to the agreement.
 
 <a id="DLM324551"></a>
 
 #### 46 Criteria for agreement
 
-In reaching an agreement for the purposes of sections [48](#DLM324553) and [49](#DLM324554), the iwi aquaculture organisations must have regard to—
+In reaching an agreement for the purposes of [sections 48](#DLM324553) and [49](#DLM324554), the iwi aquaculture organisations must have regard to—
 
 - (a) whether all iwi will be treated equitably based on the value and quality of the settlement assets to be transferred to them; and
 - (b) the desirability of allocating settlement assets that are of an economic size.
@@ -691,18 +716,18 @@ In reaching an agreement for the purposes of sections [48](#DLM324553) and [49](
 
 #### 47 Basis of allocation of settlement assets
 
-(1) If by the end of the 12-month period specified in section [45(4)](#DLM324550) the iwi aquaculture organisations have not made a written agreement, the trustee must determine settlement assets allocation entitlements in accordance with this section and Schedule [1](#DLM324574).
+(1) If by the end of the 12-month period specified in [section 45(4)](#DLM324550) the iwi aquaculture organisations have not made a written agreement, the trustee must determine settlement assets allocation entitlements in accordance with this section and [Schedule 1](#DLM324574).
 
-(2) When allocating coastal settlement assets, the trustee must allocate to each iwi the same proportion of settlement assets for the regional coastline that the iwi coastline bears to the total regional coastline as described in a settlement assets allocation entitlement determined in accordance with section [31](#DLM324532) and Schedule [1](#DLM324574).
+(2) When allocating coastal settlement assets, the trustee must allocate to each iwi the same proportion of settlement assets for the regional coastline that the iwi coastline bears to the total regional coastline as described in a settlement assets allocation entitlement determined in accordance with [section 31](#DLM324532) and [Schedule 1](#DLM324574).
 
-(3) The trustee must allocate to an iwi whose territory abuts a harbour specified in Schedule [2](#DLM324702) settlement assets in the harbour.
+(3) The trustee must allocate to an iwi whose territory abuts a harbour specified in [Schedule 2](#DLM324702) settlement assets in the harbour.
 
-(4) If more than 1 iwi has its territory abutting a harbour specified in Schedule [2](#DLM324702), the iwi aquaculture organisations of those iwi must take all reasonable steps—
+(4) If more than 1 iwi has its territory abutting a harbour specified in [Schedule 2](#DLM324702), the iwi aquaculture organisations of those iwi must take all reasonable steps—
 
 - (a) to consult each other:
 - (b) to agree on the proportion of the harbour settlement assets for the harbour that must be attributed to each iwi and used subsequently by the iwi aquaculture organisation of each iwi in submitting claims for settlement assets allocation entitlements for that harbour.
 
-(5) If, after negotiating in good faith, the iwi aquaculture organisations cannot reach agreement under subsection [(4)](#DLM324552), they may enter into the dispute resolution process provided for in sections [52 to 55](#DLM324564).
+(5) If, after negotiating in good faith, the iwi aquaculture organisations cannot reach agreement under subsection (4), they may enter into the dispute resolution process provided for in [sections 52 to 55](#DLM324564).
 
 <a id="DLM324553"></a>
 
@@ -713,29 +738,29 @@ In reaching an agreement for the purposes of sections [48](#DLM324553) and [49](
 (2) A settlement asset may be allocated only in accordance with—
 
 - (a) an agreement of the iwi aquaculture organisations of all the relevant iwi; or
-- (b) failing that agreement, a determination made under sections [52 to 55](#DLM324564).
+- (b) failing that agreement, a determination made under [sections 52 to 55](#DLM324564).
 
-(3) After the allocation of a settlement asset under subsection [(2)](#DLM324553), the trustee must transfer the settlement assets to the iwi aquaculture organisations concerned in accordance with the agreement or determination, as the case may be.
+(3) After the allocation of a settlement asset under subsection (2), the trustee must transfer the settlement assets to the iwi aquaculture organisations concerned in accordance with the agreement or determination, as the case may be.
 
-(4) However, subsection [(3)](#DLM324553) does not prevent the trustee from transferring a settlement asset in accordance with section [50](#DLM324555).
+(4) However, subsection (3) does not prevent the trustee from transferring a settlement asset in accordance with [section 50](#DLM324555).
 
 <a id="DLM324554"></a>
 
 #### 49 Partial allocation of settlement assets
 
-(1) An iwi aquaculture organisation may request the trustee to make a partial allocation of settlement assets if the iwi' s allocation entitlement for the settlement assets has been determined, but the entitlement of 1 or more other iwi to the settlement assets is yet to be determined.
+(1) An iwi aquaculture organisation may request the trustee to make a partial allocation of settlement assets if the iwi's allocation entitlement for the settlement assets has been determined, but the entitlement of 1 or more other iwi to the settlement assets is yet to be determined.
 
 (2) The trustee may make a partial allocation of settlement assets only in accordance with—
 
 - (a) an agreement of the iwi aquaculture organisations of all the relevant iwi; or
-- (b) failing that agreement, a determination under sections [52 to 55](#DLM324564).
+- (b) failing that agreement, a determination under [sections 52 to 55](#DLM324564).
 
 (3) If the trustee makes a partial allocation of settlement assets under this section, the trustee—
 
 - (a) must transfer settlement assets to the iwi aquaculture organisations whose entitlement to the assets has been determined; but
 - (b) must not transfer settlement assets to the iwi aquaculture organisations whose entitlement to the assets has not been determined.
 
-(4) However, subsection [(3)](#DLM324554) does not prevent the trustee from transferring a settlement asset in accordance with section [50](#DLM324555).
+(4) However, subsection (3) does not prevent the trustee from transferring a settlement asset in accordance with [section 50](#DLM324555).
 
 <a id="DLM324555"></a>
 
@@ -748,25 +773,25 @@ In reaching an agreement for the purposes of sections [48](#DLM324553) and [49](
   - (i) at a general meeting of the iwi aquaculture organisation called for the purpose; or
   - (ii) by postal ballot.
 
-(2) However, subsection [(1)](#DLM324555) does not apply to a transfer of settlement assets by the iwi aquaculture organisation or trustee if the settlement assets are transferred to a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that is wholly owned by the iwi aquaculture organisation.
+(2) However, subsection (1) does not apply to a transfer of settlement assets by the iwi aquaculture organisation or trustee if the settlement assets are transferred to a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that is wholly owned by the iwi aquaculture organisation.
 
-(3) A notice given under subsection [(1)(a)](#DLM324555) must specify—
+(3) A notice given under subsection (1)(a) must specify—
 
 - (a) the approximate proportion of the total value of settlement assets held by the iwi aquaculture organisation that is affected by the proposed transfer; and
 - (b) the settlement assets affected by the proposed transfer; and
 - (c) a reasonable estimate of the likely market value of the settlement assets affected.
 
-(4) An approval obtained under subsection [(1)(b)](#DLM324555) may authorise the iwi aquaculture organisation or company to transfer or ask the trustee to transfer—
+(4) An approval obtained under subsection (1)(b) may authorise the iwi aquaculture organisation or company to transfer or ask the trustee to transfer—
 
 - (a) specified settlement assets; or
 - (b) not more than a specified proportion of settlement assets.
 
-(5) An approval obtained under subsection [(1)(b)](#DLM324555)—
+(5) An approval obtained under subsection (1)(b)—
 
 - (a) has effect on and from the date on which it is given; and
 - (b) expires 12 months after that date.
 
-(6) This section applies subject to sections [135](../1991/69-resource-management-act-1991.md#DLM235263) and [165M](../1991/69-resource-management-act-1991.md#DLM236047) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(6) This section applies subject to [sections 135](../1991/69-resource-management-act-1991.md#DLM235263) and [165M](../1991/69-resource-management-act-1991.md#DLM236047) of the Resource Management Act 1991.
 
 (7) In this section,—
 
@@ -777,72 +802,68 @@ In reaching an agreement for the purposes of sections [48](#DLM324553) and [49](
 - (a) all adult members of the iwi are entitled to attend; and
 - (b) complies with the constitutional documents of the iwi aquaculture organisation
 
-**member of an iwi** has the same meaning as in section [5](78-maori-fisheries-act-2004.md#DLM311475) of the [Maori Fisheries Act 2004](78-maori-fisheries-act-2004.md#DLM311463).
+**member of an iwi** has the same meaning as in [section 5](78-maori-fisheries-act-2004.md#DLM311475) of the Maori Fisheries Act 2004.
 
 <a id="DLM324562"></a>
 
 #### 51 Transfer of settlement assets to be entered on iwi aquaculture register
 
-(1) The trustee must enter on the iwi aquaculture register details of every transfer of settlement assets made by the trustee or an iwi aquaculture organisation that is subject to section [50(1)](#DLM324555).
+(1) The trustee must enter on the iwi aquaculture register details of every transfer of settlement assets made by the trustee or an iwi aquaculture organisation that is subject to [section 50(1)](#DLM324555).
 
-(2) For the purpose of subsection [(1)](#DLM324562), an iwi aquaculture organisation must notify the trustee of the details of a transfer of settlement assets that is subject to section [50(1)](#DLM324555) as soon as practicable after the transfer is made.
+(2) For the purpose of subsection (1), an iwi aquaculture organisation must notify the trustee of the details of a transfer of settlement assets that is subject to [section 50(1)](#DLM324555) as soon as practicable after the transfer is made.
 
-<a id="DLM324563"></a>
-
-## Part Dispute resolution
+### Dispute resolution
 
 <a id="DLM324564"></a>
 
 #### 52 Application
 
-Sections [53 to 55](#DLM324565) apply to disputes between the following parties over the following matters:
+[Sections 53 to 55](#DLM324565) apply to disputes between the following parties over the following matters:
 
 - (a) between the trustee and an iwi over whether an organisation should be recognised or continue to be recognised by the trustee as an iwi aquaculture organisation:
-- (b) between iwi aquaculture organisations over information to be used to support a claim under Schedule [1](#DLM324574):
-- (c) between the trustee and 1 or more iwi aquaculture organisations over a determination of settlement assets allocation entitlements under section [45(4)](#DLM324550) or of a coastline or harbour settlement assets allocation entitlement under Schedule [1](#DLM324574):
-- (d) between iwi aquaculture organisations over the proportional allocation of entitlements to be attributed to iwi in relation to a harbour listed in Schedule [2](#DLM324702):
-- (e) between iwi aquaculture organisations over the allocation of settlement assets under section [48](#DLM324553) or section [49](#DLM324554):
+- (b) between iwi aquaculture organisations over information to be used to support a claim under [Schedule 1](#DLM324574):
+- (c) between the trustee and 1 or more iwi aquaculture organisations over a determination of settlement assets allocation entitlements under [section 45(4)](#DLM324550) or of a coastline or harbour settlement assets allocation entitlement under [Schedule 1](#DLM324574):
+- (d) between iwi aquaculture organisations over the proportional allocation of entitlements to be attributed to iwi in relation to a harbour listed in [Schedule 2](#DLM324702):
+- (e) between iwi aquaculture organisations over the allocation of settlement assets under [section 48](#DLM324553) or [section 49](#DLM324554):
 - (f) between an adult member of an iwi and the iwi over whether, in relation to a matter within the scope of this Act, a decision, act, or omission of the iwi's aquaculture organisation complies or is consistent with this Act or the constitutional documents or policies of the iwi aquaculture organisation.
 
 <a id="DLM324565"></a>
 
 #### 53 Resolution of disputes
 
-If a dispute arises in relation to a matter referred to in section [52](#DLM324564) and the parties are unable, within a reasonable time, to resolve the dispute, they must, acting in good faith,—
+If a dispute arises in relation to a matter referred to in [section 52](#DLM324564) and the parties are unable, within a reasonable time, to resolve the dispute, they must, acting in good faith,—
 
 - (a) endeavour to agree on a process for resolving the dispute, including (but not limited to) all or any of the following:
   - (i) further negotiations:
   - (ii) mediation:
   - (iii) determination of the dispute by an independent expert; and
-- (b) before proceeding to take any other action under this subpart, engage in the process agreed under paragraph [(a)](#DLM324565).
+- (b) before proceeding to take any other action under this subpart, engage in the process agreed under paragraph (a).
 
 <a id="DLM324566"></a>
 
 #### 54 Reference to Maori Land Court
 
-(1) This section applies if resolution is unable to be reached under section [53](#DLM324565).
+(1) This section applies if resolution is unable to be reached under [section 53](#DLM324565).
 
-(2) A party to a dispute may refer the dispute to the Maori Land Court under section [26P](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290724) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) to obtain—
+(2) A party to a dispute may refer the dispute to the Maori Land Court under [section 26P](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290724) of Te Ture Whenua Maori Act 1993 to obtain—
 
-- (a) advice on an appropriate dispute resolution process for the purposes of section [53](#DLM324565):
+- (a) advice on an appropriate dispute resolution process for the purposes of [section 53](#DLM324565):
 - (b) a non-binding ruling on a question of fact or law to assist in the conduct of the dispute resolution process.
 
-(3) The Maori Land Court may make a determination under section [26Q](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290726) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) if, on a reference to it under subsection [(2)](#DLM324566), it is of the view that the parties have taken reasonable steps to resolve a dispute resolution process provided for under section [53](#DLM324565).
+(3) The Maori Land Court may make a determination under [section 26Q](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290726) of Te Ture Whenua Maori Act 1993 if, on a reference to it under subsection (2), it is of the view that the parties have taken reasonable steps to resolve a dispute resolution process provided for under [section 53](#DLM324565).
 
 <a id="DLM324567"></a>
 
 #### 55 Effect of right to make reference to Maori Land Court
 
-(1) This section applies to a dispute that may be referred to the Maori Land Court under section [54](#DLM324566).
+(1) This section applies to a dispute that may be referred to the Maori Land Court under [section 54](#DLM324566).
 
-(2) Until the dispute has been determined under section [26Q](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290726) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) and all rights of appeal for that matter have been exercised in full, a person who is a party to the matter or order must not—
+(2) Until the dispute has been determined under [section 26Q](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290726) of Te Ture Whenua Maori Act 1993 and all rights of appeal for that matter have been exercised in full, a person who is a party to the matter or order must not—
 
-- (a) apply for review under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md); or
+- (a) apply for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or
 - (b) commence proceedings for a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision.
 
-<a id="DLM324568"></a>
-
-## Part Miscellaneous provisions
+### Miscellaneous provisions
 
 <a id="DLM324569"></a>
 
@@ -856,7 +877,7 @@ If a dispute arises in relation to a matter referred to in section [52](#DLM3245
 
 (2) If this section applies, the iwi aquaculture organisation may apply to the Minister of Fisheries to provide for redress.
 
-(3) If the Minister of Fisheries is satisfied that there has been a disproportionate effect as referred to in subsection [(1)(c)](#DLM324569), the Minister must provide redress by way of financial equivalent.
+(3) If the Minister of Fisheries is satisfied that there has been a disproportionate effect as referred to in subsection (1)(c), the Minister must provide redress by way of financial equivalent.
 
 <a id="DLM324570"></a>
 
@@ -873,7 +894,7 @@ If a dispute arises in relation to a matter referred to in section [52](#DLM3245
 (1) The Governor-General may by Order in Council make regulations—
 
 - (a) requiring regional councils, the trustee, and iwi aquaculture organisations to provide information to the chief executive of the Ministry of Fisheries in order to assist the Crown to meet its obligations under this Act; and
-- (b) providing for the chief executive of the Ministry of Fisheries to keep the information provided under paragraph [(a)](#DLM324571) in a register; and
+- (b) providing for the chief executive of the Ministry of Fisheries to keep the information provided under paragraph (a) in a register; and
 - (c) providing for—
   - (i) annual reports and annual plans to be prepared by the trustee; and
   - (ii) the auditing of the operations of the trust; and
@@ -882,43 +903,29 @@ If a dispute arises in relation to a matter referred to in section [52](#DLM3245
   - (v) any other additional requirements in relation to the role of the trustee under this Act; and
 - (d) providing for notation referring to settlement space on authorisations and coastal permits transferred to the trustee for allocation to iwi aquaculture organisations.
 
-(2) Regulations made under subsection [(1)(c)](#DLM324571) may be made only on the recommendation of the Minister of Fisheries after consulting the trustee.
+(2) Regulations made under subsection (1)(c) may be made only on the recommendation of the Minister of Fisheries after consulting the trustee.
 
 <a id="DLM324572"></a>
 
-#### 59 Certain harbours to be added to Schedule [2](#DLM324702)
+#### 59 Certain harbours to be added to Schedule 2
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Fisheries, amend Schedule [2](#DLM324702) to add references to Admiralty Bay, Port Gore, and Port Underwood.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Fisheries, amend [Schedule 2](#DLM324702) to add references to Admiralty Bay, Port Gore, and Port Underwood.
 
-(2) The Minister of Fisheries must make a recommendation under subsection [(1)](#DLM324572) as soon as practicable after the relevant details about Admiralty Bay, Port Gore, and Port Underwood have been determined.
+(2) The Minister of Fisheries must make a recommendation under subsection (1) as soon as practicable after the relevant details about Admiralty Bay, Port Gore, and Port Underwood have been determined.
 
 <a id="DLM324573"></a>
 
-#### 60 Amendments to [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)
+#### 60 Amendments to Foreshore and Seabed Act 2004
 
-(1) Section [18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) is amended by adding the words “or an estate in fee simple held by a local authority”.
+(1)–(4) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md).*
 
-(2) Section [34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) is amended by adding the words “and section 6 of the Maori Commercial Aquaculture Claims Settlement Act 2004”.
-
-(3) Section [49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) is amended by inserting, after paragraph [(a)](#DLM324569), the following paragraph:
-
-> - (ab) that involves the exercise of any right or interest of Maori in commercial aquaculture activities on or after 21 September 1992, being a right or interest declared to be settled in section 6 of the Maori Commercial Aquaculture Claims Settlement Act 2004; or
-
-.
-
-(4) Section [73(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) is amended by inserting, after paragraph [(c)](#DLM324569), the following paragraph:
-
-> - (ca) that involves the exercise of any right or interest of Maori in commercial aquaculture activities on or after 21 September 1992, being a right or interest declared to be settled in section 6 of the Maori Commercial Aquaculture Claims Settlement Act 2004; or
-
-.
-
-(5) Subsection [(1)](#DLM324573) is deemed to have come into force on the commencement of section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md).
+(5) Subsection (1) is deemed to have come into force on the commencement of [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004.
 
 <a id="DLM324574"></a>
 
 ## Schedule 1 Methodology for determination of settlement assets allocation entitlements
 
-s [21](#DLM324520), [31](#DLM324532), [47](#DLM324552), [52](#DLM324564)
+[ss 21](#DLM324520), [31](#DLM324532), [47](#DLM324552), [52](#DLM324564)
 
 <a id="DLM324575"></a>
 
@@ -926,8 +933,8 @@ s [21](#DLM324520), [31](#DLM324532), [47](#DLM324552), [52](#DLM324564)
 
 The methodology by which the allocation entitlement of iwi must be determined in respect of settlement assets comprises—
 
-- (a) the process set out in clauses [2 to 10](#DLM324576) which must be followed in making determinations under section [45](#DLM324550); and
-- (b) a geographic information system computation model, described in clauses [11 to 13](#DLM324599), that is based on—
+- (a) the process set out in [clauses 2 to 10](#DLM324576) which must be followed in making determinations under [section 45](#DLM324550); and
+- (b) a geographic information system computation model, described in [clauses 11 to 13](#DLM324599), that is based on—
   - (i) a specified map database of the coastline of New Zealand; and
   - (ii) specified decision rules; and
   - (iii) matters relevant to creating and maintaining the computation model.
@@ -944,29 +951,27 @@ In this schedule,—
 
 **coastal endpoint** means a point on the mean high-water mark that is determined by the description of a regional planning area in the relevant deposited plan notified in the *Gazette* under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**harbour entrance point** means a point on the mean high-water mark on either the northern or southern entrance point of a harbour listed in Schedule [2](#DLM324702)
+**harbour entrance point** means a point on the mean high-water mark on either the northern or southern entrance point of a harbour listed in [Schedule 2](#DLM324702)
 
 **regional coastline** means—
 
 - (a) the coastline of the planning area of a regional council; and
 - (b) in the case of the Manawatu-Wanganui or Waikato regional councils, the coastlines of the east coast and west coast of the planning area separately.
 
-<a id="DLM324587"></a>
+<a id="DLM1909709"></a>
 
-### 1 Determination of allocation entitlements
+## Part 1 Determination of allocation entitlements
 
-<a id="DLM324588"></a>
-
-###### Process for making allocation entitlement claim
+### Process for making allocation entitlement claim
 
 <a id="DLM324589"></a>
 
 #### 3 Method of making claim for allocation entitlement
 
-(1) To enable the trustee to make a determination of the settlement assets allocation entitlements of an iwi as required by section [45](#DLM324550), the iwi aquaculture organisation of the iwi must submit to the trustee—
+(1) To enable the trustee to make a determination of the settlement assets allocation entitlements of an iwi as required by [section 45](#DLM324550), the iwi aquaculture organisation of the iwi must submit to the trustee—
 
-- (a) a coastal claim for each regional coastline the rohe of the iwi abuts, that is not within any of the harbours listed in Schedule [2](#DLM324702); and
-- (b) a harbour claim for each harbour listed in Schedule [2](#DLM324702) within which the rohe of the iwi abuts high water mark.
+- (a) a coastal claim for each regional coastline the rohe of the iwi abuts, that is not within any of the harbours listed in [Schedule 2](#DLM324702); and
+- (b) a harbour claim for each harbour listed in [Schedule 2](#DLM324702) within which the rohe of the iwi abuts high-water mark.
 
 (2) Each claim must identify—
 
@@ -976,10 +981,10 @@ In this schedule,—
   - (ii) a coastal endpoint; or
   - (iii) a harbour entrance point; or
   - (iv) a point on the mean high-water mark with co-ordinates certified by a registered cadastral surveyor; and
-- (c) a percentage representing the proportion of the coast-line between the 2 specified points that the iwi aquaculture organisation is claiming for that regional coastline or harbour; and
+- (c) a percentage representing the proportion of the coastline between the 2 specified points that the iwi aquaculture organisation is claiming for that regional coastline or harbour; and
 - (d) all affected iwi for that claim.
 
-(3) In the case of a harbour claim, for the purposes of subclause [(2)(b)](#DLM324589), the points must be the entrance points of the harbour.
+(3) In the case of a harbour claim, for the purposes of subclause (2)(b), the points must be the entrance points of the harbour.
 
 (4) A group of claims submitted by an iwi aquaculture organisation under this clause may cover all, or only some, of the claims that the iwi is entitled to make.
 
@@ -987,14 +992,14 @@ In this schedule,—
 
 #### 4 Endorsements required in support of claim
 
-(1) Any claim submitted under clause [3](#DLM324589) must be accompanied by endorsements from the iwi aquaculture organisation of each iwi that is an affected iwi in respect of the claim.
+(1) Any claim submitted under [clause 3](#DLM324589) must be accompanied by endorsements from the iwi aquaculture organisation of each iwi that is an affected iwi in respect of the claim.
 
 (2) Endorsements may be presented in the form of either or both of the following:
 
 - (a) copies of signed multi-party iwi aquaculture organisation agreements that include the affected iwi:
 - (b) signed written statements from the iwi aquaculture organisations of the affected iwi.
 
-(3) Agreements or statements presented under subclause [(2)](#DLM324590) must set out—
+(3) Agreements or statements presented under subclause (2) must set out—
 
 - (a) the regional coastlines and harbours for which the iwi is an affected iwi for the purpose of the claims being made; and
 - (b) for each regional coastline and harbour the agreement of the iwi aquaculture organisation of the affected iwi to the specified point or points in respect of which it is an affected iwi; and
@@ -1002,13 +1007,13 @@ In this schedule,—
 
 (4) The co-ordinates of all specified points, except harbour entrance points, coastal endpoints, or coastal boundary points, must be supported in a report from a registered cadastral surveyor.
 
-(5) If any part of a claim has been the subject of dispute resolution under clause [7](#DLM324593), the documentation of that process may be used to support a claim instead of the endorsements referred to in subclause [(1)](#DLM324590), but the documentation must clearly set out the information required under subclause [(3)](#DLM324590).
+(5) If any part of a claim has been the subject of dispute resolution under [clause 7](#DLM324593), the documentation of that process may be used to support a claim instead of the endorsements referred to in subclause (1), but the documentation must clearly set out the information required under subclause (3).
 
 <a id="DLM324591"></a>
 
 #### 5 Agreements
 
-Before an iwi aquaculture organisation submits a claim under clause [3](#DLM324589) to the trustee, it must take reasonable steps to reach agreements, in relation to the data required by clause [3(2)](#DLM324589), with every affected iwi as to the matters set out under clause [4(3)](#DLM324590).
+Before an iwi aquaculture organisation submits a claim under [clause 3](#DLM324589) to the trustee, it must take reasonable steps to reach agreements, in relation to the data required by clause 3(2), with every affected iwi as to the matters set out under [clause 4(3)](#DLM324590).
 
 <a id="DLM324592"></a>
 
@@ -1016,9 +1021,9 @@ Before an iwi aquaculture organisation submits a claim under clause [3](#DLM3245
 
 (1) An iwi aquaculture organisation may, at any time, request the trustee to verify and subsequently place on the iwi aquaculture register any agreement made by iwi aquaculture organisations relating to aquaculture claims to which it is a party.
 
-(2) If a request is made under subclause [(1)](#DLM324592), the trustee must attempt to verify the agreement by the application of the procedures set out in clause [8](#DLM324595).
+(2) If a request is made under subclause (1), the trustee must attempt to verify the agreement by the application of the procedures set out in [clause 8](#DLM324595).
 
-(3) If the trustee is able to verify an agreement under subclause [(2)](#DLM324592), it must record the details of the agreement on the iwi aquaculture register.
+(3) If the trustee is able to verify an agreement under subclause (2), it must record the details of the agreement on the iwi aquaculture register.
 
 (4) The registration of an agreement under this clause binds the parties to the terms of the agreement for any coastline claims to which it is relevant, unless the agreement is withdrawn by written consent of all the parties.
 
@@ -1026,76 +1031,74 @@ Before an iwi aquaculture organisation submits a claim under clause [3](#DLM3245
 
 #### 7 Dispute resolution
 
-(1) If an iwi aquaculture organisation is unable to reach an agreement required by clause [5](#DLM324591), the dispute must be resolved in accordance with sections [52 to 55](#DLM324564).
+(1) If an iwi aquaculture organisation is unable to reach an agreement required by [clause 5](#DLM324591), the dispute must be resolved in accordance with [sections 52 to 55](#DLM324564).
 
 (2) Once resolutions are reached under the dispute resolution process,—
 
-- (a) the points and percentages settled in that process must be included in any relevant claim submitted under clause [3(1)](#DLM324589); and
-- (b) the signed documentation of the resolution of the dispute must be included with the endorsements of the claim required by clause [4(1)](#DLM324590).
+- (a) the points and percentages settled in that process must be included in any relevant claim submitted under [clause 3(1)](#DLM324589); and
+- (b) the signed documentation of the resolution of the dispute must be included with the endorsements of the claim required by [clause 4(1)](#DLM324590).
 
-<a id="DLM324594"></a>
-
-###### Process for verifying claims and determining entitlements
+### Process for verifying claims and determining entitlements
 
 <a id="DLM324595"></a>
 
 #### 8 Verification of claim for entitlement
 
-(1) After receiving a claim under clause [3](#DLM324589), the trustee must
+(1) After receiving a claim under [clause 3](#DLM324589), the trustee must—
 
-- (a) attempt to verify that all the data required by clause [3](#DLM324589) has been supplied for each regional coastline or harbour for which a claim is made; and
+- (a) attempt to verify that all the data required by [clause 3](#DLM324589) has been supplied for each regional coastline or harbour for which a claim is made; and
 - (b) attempt to verify that each specified point is—
   - (i) a coastal boundary point; or
   - (ii) a coastal endpoint; or
   - (iii) a harbour entrance point; or
   - (iv) shown as a co-ordinate that has been provided by, and is supported in a report from, a registered cadastral surveyor; and
 - (c) satisfy itself that,—
-  - (i) for each claim, there are endorsements as required by clause [4(1)](#DLM324590); and
+  - (i) for each claim, there are endorsements as required by [clause 4(1)](#DLM324590); and
   - (ii) if a claim is for less than 100% of the coastline between specified points, the total of the percentages assigned to the iwi in the agreement supporting that claim is 100%; and
-  - (iii) if any part of a claim has been the subject of a dispute resolution process in accordance with clause [7](#DLM324593), there is appropriately authorised documentation of the outcome of the process to support the claim.
+  - (iii) if any part of a claim has been the subject of a dispute resolution process in accordance with [clause 7](#DLM324593), there is appropriately authorised documentation of the outcome of the process to support the claim.
 
 (2) If the trustee is not able to verify an aspect of a claim, it must refer that matter back to the claimant.
 
-(3) A claimant may clarify the matter referred to it under subclause [(2)](#DLM324595) and resubmit its coastline claim.
+(3) A claimant may clarify the matter referred to it under subclause (2) and resubmit its coastline claim.
 
 <a id="DLM324596"></a>
 
 #### 9 Determination of coastal entitlements
 
-(1) Before the determination of a coastal settlement assets allocation entitlement under this clause, the trustee must determine the length of the relevant regional coastline by applying the relevant 2 coastal endpoints, as notified in the *Gazette*, as input to the computation model described in Part [2](#DLM324598) of this schedule.
+(1) Before the determination of a coastal settlement assets allocation entitlement under this clause, the trustee must determine the length of the relevant regional coastline by applying the relevant 2 coastal endpoints, as notified in the *Gazette*, as input to the computation model described in [Part 2](#DLM324598) of this schedule.
 
-(2) When the trustee has verified the matters set out in clause [8(1)(a)](#DLM324595) and [(b)](#DLM324595) and is satisfied of the matters set out in clause [8(1)(c)](#DLM324595), it must determine coastal settlement assets allocation entitlements as follows:
+(2) When the trustee has verified the matters set out in [clause 8(1)(a) and (b)](#DLM324595) and is satisfied of the matters set out in clause 8(1)(c), it must determine coastal settlement assets allocation entitlements as follows:
 
 - (a) for each claim, the data representing the 2 specified points must be applied as input to the computation model to produce output that represents the coastline length between the 2 points; and
-- (b) using the length of the relevant regional coastline determined under subclause [(1)](#DLM324596), the percentage of the regional coastline represented by the result obtained from the calculation under paragraph [(a)](#DLM324596) must be determined; and
-- (c) the result obtained from the determination under paragraph [(b)](#DLM324596) must be multiplied by the percentage set out in the claim, as required by clause [3(2)(c)](#DLM324589).
+- (b) using the length of the relevant regional coastline determined under subclause (1), the percentage of the regional coastline represented by the result obtained from the calculation under paragraph (a) must be determined; and
+- (c) the result obtained from the determination under paragraph (b) must be multiplied by the percentage set out in the claim, as required by [clause 3(2)(c)](#DLM324589).
 
-(3) For each claim, the results obtained from calculations made under subclause [(2)(c)](#DLM324596) describe the settlement asset allocation entitlement for the claimant iwi for the regional coastline that is the subject of the claim.
+(3) For each claim, the results obtained from calculations made under subclause (2)(c) describe the settlement asset allocation entitlement for the claimant iwi for the regional coastline that is the subject of the claim.
 
 <a id="DLM324597"></a>
 
 #### 10 Determination of harbour entitlements
 
-If, in relation to a harbour claim, the trustee has verified the matters set out in clause [8(1)(a)](#DLM324595) and [(b)](#DLM324595) and is satisfied about the matters set out in clause [8(1)(c)](#DLM324595), the trustee must determine the harbour settlement assets allocation entitlement of the claimant to be the percentage set out in the claim as required by clause [3(2)(c)](#DLM324589).
+If, in relation to a harbour claim, the trustee has verified the matters set out in [clause 8(1)(a) and (b)](#DLM324595) and is satisfied about the matters set out in clause 8(1)(c), the trustee must determine the harbour settlement assets allocation entitlement of the claimant to be the percentage set out in the claim as required by [clause 3(2)(c)](#DLM324589).
 
-<a id="DLM324598"></a>
+<a id="DLM1909712"></a>
 
-### 2 Computation model
+## Part 2 Computation model
 
 <a id="DLM324599"></a>
 
 #### 11 Requirement for computation model
 
-(1) Before making the first calculation of coastline lengths to be used to determine allocation entitlements for the purposes of section [45](#DLM324550), the trustee must ensure that an appropriate computation model is created for the purpose of calculating coastline lengths between 2 specified co-ordinates on the mean high-water mark.
+(1) Before making the first calculation of coastline lengths to be used to determine allocation entitlements for the purposes of [section 45](#DLM324550), the trustee must ensure that an appropriate computation model is created for the purpose of calculating coastline lengths between 2 specified co-ordinates on the mean high-water mark.
 
-(2) The trustee must ensure that, after the first application under clause [9](#DLM324596) of the computation model to produce results to be used to determine a coastline entitlement, there are no alterations to—
+(2) The trustee must ensure that, after the first application under [clause 9](#DLM324596) of the computation model to produce results to be used to determine a coastline entitlement, there are no alterations to—
 
 - (a) the software, algorithms, or computer code of the model; or
 - (b) the specified baselines; or
 - (c) the specified decision rules; or
 - (d) the hardware platform for the model.
 
-(3) Subclause [(2)](#DLM324599) does not exclude alterations to the model unless the alteration would mean that a recalculation of a coastline length, using the input data used for a completed determination under clause [9](#DLM324596), would produce an output differing from the original result by more than 1%.
+(3) Subclause (2) does not exclude alterations to the model unless the alteration would mean that a recalculation of a coastline length, using the input data used for a completed determination under [clause 9](#DLM324596), would produce an output differing from the original result by more than 1%.
 
 (4) The trustee must ensure that the records of all input data applied to, and output data derived from, the computation model for determining coastline entitlements are preserved for not less than 10 years.
 
@@ -1107,17 +1110,17 @@ If, in relation to a harbour claim, the trustee has verified the matters set out
 
 - (a) the map database created for the purpose by Land Information New Zealand from the 1:50 000 topographical map series; and
 - (b) the coastal endpoints as notified in the *Gazette* for each regional coastline; and
-- (c) the harbour entrance points listed in Schedule [2](#DLM324702).
+- (c) the harbour entrance points listed in [Schedule 2](#DLM324702).
 
 (2) Coastlines must be defined along the line of the mean high-water mark.
 
-(3) If the regional planning area of a regional council is altered and, as a result, the coastal endpoints referred to in subclause [(1)(b)](#DLM324700) no longer represent the points where the boundary of the regional planning area intersects the coastline, then the trustee must—
+(3) If the regional planning area of a regional council is altered and, as a result, the coastal endpoints referred to in subclause (1)(b) no longer represent the points where the boundary of the regional planning area intersects the coastline, then the trustee must—
 
 - (a) redefine the coastal endpoints accordingly; and
-- (b) notify the new coastal endpoints in the *Gazette* ; and
-- (c) recalculate the allocation entitlements of the iwi concerned in accordance with subclause [(4)](#DLM324700).
+- (b) notify the new coastal endpoints in the *Gazette*; and
+- (c) recalculate the allocation entitlements of the iwi concerned in accordance with subclause (4).
 
-(4) For the purposes of subclause [(3)(c)](#DLM324700), the trustee must—
+(4) For the purposes of subclause (3)(c), the trustee must—
 
 - (a) recalculate the allocation entitlements of the iwi concerned by using the data from the original verified claims of each iwi together with the new coastal endpoints; and
 - (b) record these new entitlements on the iwi aquaculture register together with the date of registration; and
@@ -1130,15 +1133,15 @@ If, in relation to a harbour claim, the trustee has verified the matters set out
 
 The calculation of coastline lengths must be based on the following decision rules in relation to the specified geographical features:
 
-**River mouth—**
+**River mouth**
 
-- (a) rivers are cut off where the mean high-water mark meets the natural entrance points of the river, and the distance across the river mouth is included in the coast-line length:
+- (a) rivers are cut off where the mean high-water mark meets the natural entrance points of the river, and the distance across the river mouth is included in the coastline length:
 
 **Bays**
 
 - (b) a bay is an indentation of the coast—
   - (i) the area of which is not less than the area of a semicircle with a diameter drawn across the mouth of the indentation; and
-  - (ii) the length of the diameter referred to in subparagraph [(i)](#DLM324701) is 10 km or less:
+  - (ii) the length of the diameter referred to in subparagraph (i) is 10 km or less:
 - (c) the straight line drawn across the mouth of a bay is substituted for the actual coastline of the bay in the calculation of coastline length:
 - (d) the presence of islands at the mouth of, or within, an indentation does not affect the calculations necessary to determine whether an indentation is a bay:
 
@@ -1166,77 +1169,126 @@ The calculation of coastline lengths must be based on the following decision rul
 
 ## Schedule 2 Harbours and harbour entrance points
 
-s [11(4)](#DLM324501)
+[s 11(4)](#DLM324501)
 
-| Harbours | Entrance | Longitude | Latitude |
+| **Harbours** | **Entrance** | **Longitude** | **Latitude** |
 | --- | --- | --- | --- |
-| North Island |  |  |  |
-| Parengarenga | North | 172°59.355' | 34°31.343' |
-|  | South | 172°59.417' | 34°31.846' |
-| Houhora | North | 173°09.348' | 34°49.544' |
-|  | South | 173°09.264' | 34°49.641' |
-| Rangaunu | North | 173°15.772' | 34°53.061' |
-|  | South | 173°17.153' | 34°51.843' |
-| Mangonui | North | 173°31.480' | 34°58.927' |
-|  | South | 173°31.680' | 34°58.798' |
-| Whangaroa | North | 173°45.418' | 35°0.127' |
-|  | South | 173°46.011' | 35°0.413' |
-| Upper Bay of Islands—Te Puna Inlet | North | 174°04.088' | 35°11.740' |
-|  | South | 174°04.244' | 35°12.779' |
-| Upper Bay of Islands—Waikare Inlet | North | 174°04.665' | 35°14.709' |
-|  | South | 174°06.704' | 35°15.135' |
-| Whangaruru | North | 174°22.531' | 35°22.755' |
-|  | South | 174°22.167' | 35°24.886' |
-| Whangarei | North | 174°31.791' | 35°51.841' |
-|  | South | 174°30.057' | 35°50.585' |
-| Mangawhai | North | 174°27.790' | 35°53.984' |
-|  | South | 174°27.674' | 35°54.479' |
-| Whitianga | North | 175°44.852' | 36°47.563' |
-|  | South | 175°46.086' | 36°49.305' |
-| Tairua | North | 175°52.061' | 37°0.413' |
-|  | South | 175°51.798' | 37°0.527' |
-| Tauranga—Katikati entrance | North | 175°59.492' | 37°28.002' |
-|  | South | 175°59.745' | 37°28.455' |
-| Tauranga—Mt Maunganui entrance | North | 176°09.646' | 37°38.252' |
-|  | South | 176°10.086' | 37°38.246' |
-| Ohiwa | North | 177°08.751' | 37°59.276' |
-|  | South | 177°09.629' | 37°59.377' |
-| Aotea and Kawhia—Kawhia | North | 174°46.862' | 38°05.191' |
-|  | South | 174°46.460' | 38°05.391' |
-| Aotea and Kawhia—Aotea | North | 174°47.829' | 38°01.084' |
-|  | South | 174°47.981' | 38°01.189' |
-| Raglan | North | 174°50.465' | 37°48.089' |
-|  | South | 174°50.497' | 37°48.318' |
-| Port Waikato | North | 174°42.540' | 37°22.049' |
-|  | South | 174°42.312' | 37°22.460' |
-| Manukau | North | 174°31.848' | 37°02.052' |
-|  | South | 174°32.507' | 37°02.950' |
-| Kaipara | North | 174°09.438' | 36°23.270' |
-|  | South | 174°11.705' | 36°25.989' |
-| Hokianga | North | 173°21.416' | 35°31.511' |
-|  | South | 173°21.822' | 36°32.553' |
-| Marlborough Sounds |  |  |  |
+| *North Island* |  |  |  |
+| Parengarenga | North | 172°59.355′ | 34°31.343′ |
+|  | South | 172°59.417′ | 34°31.846′ |
+| Houhora | North | 173°09.348′ | 34°49.544′ |
+|  | South | 173°09.264′ | 34°49.641′ |
+| Rangaunu | North | 173°15.772′ | 34°53.061′ |
+|  | South | 173°17.153′ | 34°51.843′ |
+| Mangonui | North | 173°31.480′ | 34°58.927′ |
+|  | South | 173°31.680′ | 34°58.798′ |
+| Whangaroa | North | 173°45.418′ | 35°0.127′ |
+|  | South | 173°46.011′ | 35°0.413′ |
+| Upper Bay of Islands—Te Puna Inlet | North | 174°04.088′ | 35°11.740′ |
+|  | South | 174°04.244′ | 35°12.779′ |
+| Upper Bay of Islands—Waikare Inlet | North | 174°04.665′ | 35°14.709′ |
+|  | South | 174°06.704′ | 35°15.135′ |
+| Whangaruru | North | 174°22.531′ | 35°22.755′ |
+|  | South | 174°22.167′ | 35°24.886′ |
+| Whangarei | North | 174°31.791′ | 35°51.841′ |
+|  | South | 174°30.057′ | 35°50.585′ |
+| Mangawhai | North | 174°27.790′ | 35°53.984′ |
+|  | South | 174°27.674′ | 35°54.479′ |
+| Whitianga | North | 175°44.852′ | 36°47.563′ |
+|  | South | 175°46.086′ | 36°49.305′ |
+| Tairua | North | 175°52.061′ | 37°0.413′ |
+|  | South | 175°51.798′ | 37°0.527′ |
+| Tauranga—Katikati entrance | North | 175°59.492′ | 37°28.002′ |
+|  | South | 175°59.745′ | 37°28.455′ |
+| Tauranga—Mt Maunganui entrance | North | 176°09.646′ | 37°38.252′ |
+|  | South | 176°10.086′ | 37°38.246′ |
+| Ohiwa | North | 177°08.751′ | 37°59.276′ |
+|  | South | 177°09.629′ | 37°59.377′ |
+| Aotea and Kawhia—Kawhia | North | 174°46.862′ | 38°05.191′ |
+|  | South | 174°46.460′ | 38°05.391′ |
+| Aotea and Kawhia—Aotea | North | 174°47.829′ | 38°01.084′ |
+|  | South | 174°47.981′ | 38°01.189′ |
+| Raglan | North | 174°50.465′ | 37°48.089′ |
+|  | South | 174°50.497′ | 37°48.318′ |
+| Port Waikato | North | 174°42.540′ | 37°22.049′ |
+|  | South | 174°42.312′ | 37°22.460′ |
+| Manukau | North | 174°31.848′ | 37°02.052′ |
+|  | South | 174°32.507′ | 37°02.950′ |
+| Kaipara | North | 174°09.438′ | 36°23.270′ |
+|  | South | 174°11.705′ | 36°25.989′ |
+| Hokianga | North | 173°21.416′ | 35°31.511′ |
+|  | South | 173°21.822′ | 36°32.553′ |
+| *Marlborough Sounds* |  |  |  |
 | Admiralty Bay | North | 173°54.440′ | 40°55.712′ |
 |  | South | 173°51.334′ | 40°55.882′ |
-| Croisilles Harbour | North | 173°40.262' | 41°02.322' |
-|  | South | 173°35.629' | 41°03.211' |
-| Pelorus Sound | North (Day Point) | 174°01.398' | 40°54.737' |
-|  | South (Alligator Head) | 174°09.531' | 40°58.180' |
+| Croisilles Harbour | North | 173°40.262′ | 41°02.322′ |
+|  | South | 173°35.629′ | 41°03.211′ |
+| Pelorus Sound | North (Clay Point) | 174°01.398′ | 40°54.737′ |
+|  | South (Alligator Head) | 174°09.531′ | 40°58.180′ |
 | Port Gore | North | 174°13.927′ | 40°59.255′ |
 |  | South | 174°18.789′ | 40°59.716′ |
 | Port Underwood | North | 174°7.181′ | 41°21.152′ |
 |  | South | 174°5.411′ | 41°21.261′ |
-| Queen Charlotte Sound (northern entrance) | North (Cape Jackson) | 174°18.896' | 40°59.742' |
-|  | South (Cape Koamaru) | 174°22.957' | 41°05.389' |
-| Queen Charlotte South (East and West Head entrance) | North (East Head) | 174°19.358' | 41°12.748' |
-|  | South (West Head) | 174°18.913' | 41°12.918' |
+| Queen Charlotte Sound (northern entrance) | North (Cape Jackson) | 174°18.896′ | 40°59.742′ |
+|  | South (Cape Koamaru) | 174°22.957′ | 41°05.389′ |
+| Queen Charlotte South (East and West Head entrance) | North (East Head) | 174°19.358′ | 41°12.748′ |
+|  | South (West Head) | 174°18.913′ | 41°12.918′ |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was amended, as from 4 May 2006, by clause [4](../../../secondary-legislation/pco-drafted/2006/88-maori-commercial-aquaculture-claims-settlement-schedule-2-order-2006.md#DLM377146) Maori Commercial Aquaculture Claims Settlement (Schedule 2) Order 2006 (SR 2006/88) by inserting the Admiralty Bay, Port Gore, and Port Underwood harbour items into the Marlborough Sounds harbours list.
+- Schedule 2 *Marlborough Sounds* Admiralty Bay: inserted, on 4 May 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/88-maori-commercial-aquaculture-claims-settlement-schedule-2-order-2006.md#DLM377146) of the Maori Commercial Aquaculture Claims Settlement (Schedule 2) Order 2006 (SR 2006/88).
+- Schedule 2 *Marlborough Sounds* Port Gore: inserted, on 4 May 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/88-maori-commercial-aquaculture-claims-settlement-schedule-2-order-2006.md#DLM377146) of the Maori Commercial Aquaculture Claims Settlement (Schedule 2) Order 2006 (SR 2006/88).
+- Schedule 2 *Marlborough Sounds* Port Underwood: inserted, on 4 May 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/88-maori-commercial-aquaculture-claims-settlement-schedule-2-order-2006.md#DLM377146) of the Maori Commercial Aquaculture Claims Settlement (Schedule 2) Order 2006 (SR 2006/88).
 
 </details>
 
-**Legislative history**
+**Notes**
 
-14 December 2004 Divided from Aquaculture Reform Bill (Bill 181-2), third reading
+### 1 General
+
+This is a reprint of the Maori Commercial Aquaculture Claims Settlement Act 2004. The reprint incorporates all the amendments to the Act as at 28 September 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Maori Commercial Aquaculture Claims Settlement Amendment Act 2008](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629407) (2008 No 94)
+
+[Maori Commercial Aquaculture Claims Settlement Amendment Act 2006](../2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md#DLM398938) (2006 No 79)
+
+[Maori Commercial Aquaculture Claims Settlement (Schedule 2) Order 2006](../../../secondary-legislation/pco-drafted/2006/88-maori-commercial-aquaculture-claims-settlement-schedule-2-order-2006.md#DLM377136) (SR 2006/88)
