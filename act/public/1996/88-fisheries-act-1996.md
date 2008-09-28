@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2008-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 28 September 2008
 
 **Assent:** 13 August 1996
 
@@ -1311,15 +1311,23 @@ that apply to the coastal marine area and are considered by the Minister to be r
   - (ii) Within a period appropriate to the stock, having regard to the biological characteristics of the stock and any environmental conditions affecting the stock; or
 - (c) Enables the level of any stock whose current level is above that which can produce the maximum sustainable yield to be altered in a way and at a rate that will result in the stock moving towards or above a level that can produce the maximum sustainable yield, having regard to the interdependence of stocks.
 
-(3) In considering the way in which and rate at which a stock is moved towards or above a level that can produce maximum sustainable yield under paragraph [(b)](#DLM395507) or paragraph [(c)](#DLM395507) of subsection [(2)](#DLM395507) of this section, the Minister shall have regard to such social, cultural, and economic factors as he or she considers relevant.
+(2A) For the purposes of setting a total allowable catch under this section, if the Minister considers that the current level of the stock or the level of the stock that can produce the maximum sustainable yield is not able to be estimated reliably using the best available information, the Minister must—
 
-(4) The Minister may from time to time, by notice in the *Gazette*, vary any total allowable catch set for any quota management stock under this section by increasing or reducing the total allowable catch. When considering any variation, the Minister is to have regard to the matters specified in subsections [(2)](#DLM395507) and [(3)](#DLM395507).
+- (a) not use the absence of, or any uncertainty in, that information as a reason for postponing or failing to set a total allowable catch for the stock; and
+- (b) have regard to the interdependence of stocks, the biological characteristics of the stock, and any environmental conditions affecting the stock; and
+- (c) set a total allowable catch—
+  - (i) using the best available information; and
+  - (ii) that is not inconsistent with the objective of maintaining the stock at or above, or moving the stock towards or above, a level that can produce the maximum sustainable yield.
+
+(3) In considering the way in which and rate at which a stock is moved towards or above a level that can produce maximum sustainable yield under subsection (2)(b) or (c), or (2A) (if applicable), the Minister shall have regard to such social, cultural, and economic factors as he or she considers relevant.
+
+(4) The Minister may from time to time, by notice in the *Gazette*, vary any total allowable catch set for any quota management stock under this section by increasing or reducing the total allowable catch. When considering any variation, the Minister is to have regard to the matters specified in subsections (2), (2A) (if applicable), and (3).
 
 (5) Without limiting subsection [(1)](#DLM395507) or subsection [(4)](#DLM395507) of this section, the Minister may set or vary any total allowable catch at, or to, zero.
 
 (6) Except as provided in subsection [(7)](#DLM395507) of this section, every setting or variation of a total allowable catch shall have effect on and from the first day of the next fishing year for the stock concerned.
 
-(7) After considering information about the abundance during the current fishing year of any stock listed in Schedule [2](#DLM401477) to this Act, and after having regard to the matters specified in subsections [(2)](#DLM395507) and [(3)](#DLM395507), the Minister may, by notice in the *Gazette*, increase the total allowable catch for the stock with effect from such date in the fishing year in which the notice is published as may be stated in the notice.
+(7) After considering information about the abundance during the current fishing year of any stock listed in Schedule [2](#DLM401477) to this Act, and after having regard to the matters specified in subsections (2), (2A) (if applicable), and (3), the Minister may, by notice in the *Gazette*, increase the total allowable catch for the stock with effect from such date in the fishing year in which the notice is published as may be stated in the notice.
 
 (8) If a total allowable catch for any stock has been increased during any fishing year under subsection [(7)](#DLM395507) of this section, the total allowable catch for that stock shall, at the close of that fishing year, revert to the total allowable catch that applied to that stock at the beginning of that fishing year; but this subsection does not prevent a variation under subsection [(4)](#DLM395507) of this section of the total allowable catch that applied at the beginning of that fishing year.
 
@@ -1333,7 +1341,11 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 - Subsection (1) was amended, as from 23 June 1998, by section [4(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by adding the words “, or until an alteration of the quota management area for that stock takes effect in accordance with sections 25 and 26”.
 - Subsection (2)(b) was substituted, as from 23 June 1998, by section [4(2)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(2A): inserted, on 28 September 2008, by [section 4(1)](../2008/96-fisheries-act-1996-amendment-act-2008.md#DLM1444808) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
+- Section 13(3): amended, on 28 September 2008, by [section 4(2)](../2008/96-fisheries-act-1996-amendment-act-2008.md#DLM1444808) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
+- Section 13(4): amended, on 28 September 2008, by [section 4(3)](../2008/96-fisheries-act-1996-amendment-act-2008.md#DLM1444808) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
 - Subsection (4) was amended, as from 23 June 1998, by section [4(3)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by adding the words “When considering any variation, the Minister is to have regard to the matters specified in subsections (2) and (3).”
+- Section 13(7): amended, on 28 September 2008, by [section 4(3)](../2008/96-fisheries-act-1996-amendment-act-2008.md#DLM1444808) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
 - Subsection (7) was amended, as from 23 June 1998, by section [4(4)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by adding the words “and after having regard to the matters specified in subsections (2) and (3),”.
 - Subsection (8) was amended, as from 23 June 1998, by section [4(5)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by substituting the expression “subsection (7)” for the words “subsection (6)”.
 - Subsection (10) was inserted, as from 23 June 1998, by section [4(6)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
@@ -7821,13 +7833,17 @@ In this Part,—
 
 #### 186D Request for aquaculture decision
 
-(1) A regional council may request the chief executive to make an aquaculture decision in relation to an aquaculture management area.
+(1) A regional council may request the chief executive to make—
 
-(2) However, the regional council must not make a request in relation to an aquaculture management area that contains an area to which section [186F(1)(a)](#DLM397997), [(b)](#DLM397997), or [(c)](#DLM397997) applies.
+- (a) an aquaculture decision in relation to an area to be included as an aquaculture management area in a proposed regional coastal plan:
+- (b) a further aquaculture decision for the purposes of [section 186H(1)(d)(ii)](#DLM397993) of this Act or [section 41(1)(d)(ii)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324744) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+
+(2) However, the regional council must not make a request under subsection (1)(a) if the area is an area in relation to which [section 186F](#DLM397997) precludes the chief executive from making an aquaculture decision.
 
 <details><summary>Amendment history</summary>
 
 - Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section [8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186D: substituted, on 28 September 2008, by [section 4](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629374) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
 
 </details>
 
@@ -7860,17 +7876,17 @@ In this Part,—
 
 #### 186F Aquaculture decisions must not be made in relation to certain areas
 
-(1) The chief executive must not make an aquaculture decision if the decision would apply to an area for which—
+(1) The chief executive must not make an aquaculture decision if the decision would apply to an area—
 
-- (a) a coastal permit under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) authorises occupation for the purposes of an aquaculture activity; or
-- (b) a deemed coastal permit under section [10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760) of the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737) is in force; or
-- (c) an application for a coastal permit under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), other than an application to which section [150B(2)](../1991/69-resource-management-act-1991.md#DLM235436) of that Act applies, has been made but not determined.
+- (a) that is subject to a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
+- (b) that is an aquaculture management area in relation to which a determination has already been made under [section 186E](#DLM397995) of this Act or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
 
-(2) However, subsection [(1)](#DLM397997) does not prevent the chief executive making an aquaculture decision for the purposes of section [186H(1)(d)(ii)](#DLM398301).
+(2) However, subsection (1) does not prevent the chief executive making a further aquaculture decision for the purposes of [section 186H(1)(d)(ii)](#DLM398301) of this Act or [section 41(1)(d)(ii)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324744) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
 
 <details><summary>Amendment history</summary>
 
 - Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section [8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186F: substituted, on 28 September 2008, by [section 5](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629376) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
 
 </details>
 
@@ -8390,11 +8406,15 @@ In this subpart, unless the context otherwise requires,—
 
 (4) After an aquaculture agreement is lodged with the chief executive, no person whose consent is contained in the agreement may revoke the consent.
 
-(5) For the purposes of this section, subsection [(2)](#DLM398355) applies to the persons specified in that subsection as at 5 pm on the date on which notice is given under section [165G(2)(a)](../1991/69-resource-management-act-1991.md#DLM236034) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(5) Where the regional council proposes to make an offer of authorisations for available space in an aquaculture management area under [section 165E](../1991/69-resource-management-act-1991.md#DLM236030) of the Resource Management Act 1991, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which notice is given under [section 165G(2)(a)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991.
+
+(6) Where space in the coastal marine area is subject to applications to which  [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of the Resource Management Act 1991 applies, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which notice is given under [section 165G(2)(c)](../1991/69-resource-management-act-1991.md#DLM236034) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section [8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZF(5): substituted, on 28 September 2008, by [section 6](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629378) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
+- Section 186ZF(6): added, on 28 September 2008, by [section 6](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629378) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
 
 </details>
 
@@ -8457,9 +8477,10 @@ In this subpart, unless the context otherwise requires,—
 (1) An aquaculture agreement must be lodged with the chief executive for registration—
 
 - (a) on the approved form; and
-- (b) within 6 months after—
-  - (i) the date referred to in section [186ZF(5)](#DLM398355); or
-  - (ii) the date on which a notice of receipt is given under section [15(3)](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324509) of the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
+- (b) within 6 months after,—
+  - (i) where an offer of authorisations is to be made under [section 165E](../1991/69-resource-management-act-1991.md#DLM236030) of the Resource Management Act 1991, the date referred to in [section 186ZF(5)](#DLM398355); or
+  - (ii) where space in the coastal marine area is subject to applications to which [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of the Resource Management Act 1991 applies, the date referred to in [section 186ZF(6)](#DLM398355); or
+  - (iii) the date on which a notice of receipt is given under [section 15(3)](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324509) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
 (2) However, the chief executive may give a person a further 3 months to lodge an aquaculture agreement if the chief executive is satisfied that—
 
@@ -8481,6 +8502,7 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section [8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZI(1)(b): substituted, on 28 September 2008, by [section 7](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629379) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
 
 </details>
 
@@ -8523,21 +8545,32 @@ In this subpart, unless the context otherwise requires,—
 
 #### 186ZL Memorials
 
-(1) If a regional council notifies its intention under section [165G](../1991/69-resource-management-act-1991.md#DLM236034) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to allocate space to undertake aquaculture activities in aquaculture management areas that are subject to a reservation in relation to commercial fishing, the chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under section [186H](#DLM398301) of this Act in relation to the reservation.
+(1) Subsection (2) applies if—
 
-(2) A memorial must be to the effect that—
+- (a) a regional council gives notice under—
+  - (i) [section 165G(2)(a)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991 in relation to available space in an aquaculture management area; or
+  - (ii) [section 165G(2)(c)](../1991/69-resource-management-act-1991.md#DLM236034) of the Resource Management Act 1991 in relation to space in the coastal marine area that is subject to an application to which [section 165BC](../1991/69-resource-management-act-1991.md#DLM1649230) of that Act applies; and
+- (b) the space is subject to a reservation in relation to commercial fishing.
 
-- (a) the chief executive has made a reservation under section [186E](#DLM397995); and
+(2) The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under [section 186H](#DLM398301) of this Act or [section 41](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325307) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation.
+
+(3) A memorial must be to the effect that—
+
+- (a) the chief executive has made a reservation under [section 186E](#DLM397995) of this Act or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
 - (b) as a result, an aquaculture agreement can be registered under this Part; and
 - (c) if an agreement is registered, fishing may be affected by the allocation of space in the area subject to the reservation for aquaculture activities.
 
-(3) A memorial recorded in a register under subsection [(1)](#DLM398368) must be cancelled on the expiry of the period specified in section [186ZI(1)(b)](#DLM398362).
+(4) A memorial recorded in a register under subsection (2) that relates to a notice referred to in—
 
-(4) If a memorial recorded in a register under subsection [(1)](#DLM398368) applies to space that is the subject of an authorisation allocated to the trustee under section [9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348), the memorial does not expire until the end of the period specified in section [186ZI(1)(b)](#DLM398362).
+- (a) subsection (1)(a)(i) must be cancelled on the expiry of the period specified in [section 186ZI(1)(b)(i)](#DLM398362):
+- (b) subsection (1)(a)(ii) must be cancelled on the expiry of the period specified in [section 186ZI(1)(b)(ii)](#DLM398362).
+
+(5) If a memorial recorded in a register under subsection (2) applies to space that is the subject of an authorisation allocated to the trustee under [section 9](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004, the memorial does not expire until the end of the period specified in [section 186ZI(1)(b)(iii)](#DLM398362).
 
 <details><summary>Amendment history</summary>
 
 - Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section [8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZL: substituted, on 28 September 2008, by [section 8](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629380) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
 
 </details>
 
@@ -18196,19 +18229,23 @@ s [369T(2)](#DLM400798)
 
 ### 1 General
 
-This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 28 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries Act 1996 Amendment Act 2008](../2008/96-fisheries-act-1996-amendment-act-2008.md#DLM1444800) (2008 No 96)
+
+[Fisheries Amendment Act (No 2) 2008](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629382) (2008 No 93)
 
 [Fisheries Amendment Act 2008](../2008/11-fisheries-amendment-act-2008.md#DLM1209425) (2008 No 11)
 
 [Fisheries (Schedule 6) Order 2008](../../../secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md#DLM1151300) (SR 2008/33)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Fisheries (Amalgamation of Quota Management Areas) Order 2007](../../../secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md#DLM441519) (SR 2007/175)
 
