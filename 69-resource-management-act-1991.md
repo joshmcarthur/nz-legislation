@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 August 2008
+**Version as at:** 28 September 2008
 
 **Assent:** 22 July 1991
 
@@ -166,17 +166,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **aquaculture management area**—
 
-- (a) means a coastal marine area described as an aquaculture management area and included in a regional coastal plan or proposed regional coastal plan in accordance with section [165C](#DLM236025); and
-- (b) includes—
-  - (i) an interim aquaculture management area that becomes an aquaculture management area under section [44](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325310) of the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737); and
-  - (ii) part of an aquaculture management area
-
-<details><summary>Amendment history</summary>
-
-- aquaculture management area: this definition was inserted, as from 26 March 2002, by section [4](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131360) Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5).
-- aquaculture management area: this definition was substituted, as from 1 January 2005, by section [4(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-
-</details>
+- (a) means an area established as an aquaculture management area in accordance with [section 165AB](#DLM1649224); and
+- (b) includes part of an aquaculture management area
 
 **aquatic life** has the same meaning as in section [2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
@@ -1288,6 +1279,9 @@ and **production** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **aquaculture management area**: substituted, on 28 September 2008, by [section 4](../2008/95-resource-management-amendment-act-2008.md#DLM1629416) of the Resource Management Amendment Act 2008 (2008 No 95).
+- aquaculture management area: this definition was inserted, as from 26 March 2002, by section [4](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131360) Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5).
+- aquaculture management area: this definition was substituted, as from 1 January 2005, by section [4(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Road: this definition was amended, as from 7 July 1993, by section [2(17)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) Resource Management Amendment Act 1993 (1993 No 65) by adding the words “; and includes a motorway as defined in section 2(1) of the Transit New Zealand Act 1989”.
 - Section 2(1) **State highway**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1693,17 +1687,21 @@ in a manner that contravenes a rule in a regional coastal plan or a proposed reg
 - (a) except in an aquaculture management area in a regional coastal plan; and
 - (b) if the coastal marine area is vested in the Crown or a regional council, unless expressly authorised by a coastal permit.
 
+(1A) No person may apply for a coastal permit to occupy a coastal marine area for the purpose of an aquaculture activity except in an aquaculture management area in a regional coastal plan.
+
 (2) In an aquaculture management area, any other activity requiring occupation may be undertaken only as—
 
 - (a) a restricted discretionary activity; or
 - (b) a discretionary activity; or
 - (c) a non-complying activity.
 
-(3) However, an activity that is not an aquaculture activity may not be undertaken in an aquaculture management area, except to the extent that the activity is compatible with aquaculture activities.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Sections 12A and 12B were inserted, as from 1 January 2005, by section [6](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323917) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 12A(1A): inserted, on 28 September 2008, by [section 5(1)](../2008/95-resource-management-amendment-act-2008.md#DLM1629420) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 12A(3): repealed, on 28 September 2008, by [section 5(2)](../2008/95-resource-management-amendment-act-2008.md#DLM1629420) of the Resource Management Amendment Act 2008 (2008 No 95).
 
 </details>
 
@@ -5674,7 +5672,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - (a) have regard to trade competition when considering an application:
 - (b) when considering an application, have regard to any effect on a person who has given written approval to the application:
 - (c) grant a resource consent contrary to—
-  - (i) section [107](#DLM234392) or section [107A](#DLM234801) or section [217](#DLM236782):
+  - (i) [section 107](#DLM234392), [107A](#DLM234801), [107E](#DLM1649220), or [217](#DLM236782):
   - (ii) an Order in Council in force under section [152](#DLM235468):
   - (iii) any regulations:
   - (iv) a *Gazette* notice referred to in section [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md), and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md):
@@ -5688,11 +5686,12 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 - Section 104 was substituted, as from 7 July 1993, by section [54](../1993/65-resource-management-amendment-act-1993.md#DLM303372) Resource Management Amendment Act 1993 (1993 No 65).
 - Subsection (3) was amended, as from 20 August 1998, by section [21(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421727) Resource Management Amendment Act 1997 (1997 No 104) by inserting the expression “or 15B”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/210-resource-management-amendment-act-1997-commencement-order-1998.md#DLM254542) [Resource Management Amendment Act 1997 Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/210-resource-management-amendment-act-1997-commencement-order-1998.md#DLM254537) (SR 1998/210).
-- Subsection (3)(c) was substituted, as from 17 January 2005, by section [24](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320771) Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94). *See* sections [40 to 43](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320796) of that Act.
 - Subsection (5) was amended, as from 17 December 1997, by section [21(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421727) Resource Management Amendment Act 1997 (1997 No 104) by substituting the expression “108(2)(g)” for the expression “108(1)(g)”. *See* section [78](../1997/104-resource-management-amendment-act-1997.md#DLM421794) of that Act as to the transitional provisions.
 - Subsection (8) was substituted, as from 17 December 1997, by section [21(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421727) Resource Management Amendment Act 1997 (1997 No 104). *See* section [78](../1997/104-resource-management-amendment-act-1997.md#DLM421794) of that Act as to the transitional provisions.
 - Section 104 was substituted, as from 1 August 2003, by section [44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) Resource Management Amendment Act 2003 (2003 No 23). *See* sections [109 to 113](../2003/23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
 - Subsection (2A) was inserted, as from 10 August 2005, by section [59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) Resource Management Amendment Act 2005 (2005 No 87). *See* sections [131 to 135](../2005/87-resource-management-amendment-act-2005.md#DLM360638) of that Act as to the transitional provisions.
+- Subsection (3)(c) was substituted, as from 17 January 2005, by section [24](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320771) Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94). *See* sections [40 to 43](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320796) of that Act.
+- Section 104(3)(c)(i): substituted, on 28 September 2008, by [section 6](../2008/95-resource-management-amendment-act-2008.md#DLM1629421) of the Resource Management Amendment Act 2008 (2008 No 95).
 
 </details>
 
@@ -5972,6 +5971,28 @@ and that it is consistent with the purpose of this Act to do so.
 <details><summary>Amendment history</summary>
 
 - Sections 107A to 107D were inserted, as from 17 January 2005, by section [25](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320772) Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94). *See* sections [40 to 43](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320796) of that Act.
+
+</details>
+
+### Decisions on applications relating to non-aquaculture activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 September 2008, by [section 7](../2008/95-resource-management-amendment-act-2008.md#DLM1629422) of the Resource Management Amendment Act 2008 (2008 No 95).
+
+</details>
+
+<a id="DLM1649220"></a>
+
+#### 107E Decision on application to undertake non-aquaculture activity in aquaculture management area
+
+(1) This section applies when a person applies for a coastal permit to undertake an activity in an aquaculture management area and the activity is not an aquaculture activity.
+
+(2) The consent authority may grant the permit only to the extent to which the activity is compatible with the aquaculture activities that may be undertaken in the aquaculture management area.
+
+<details><summary>Amendment history</summary>
+
+- Section 107E: inserted, on 28 September 2008, by [section 7](../2008/95-resource-management-amendment-act-2008.md#DLM1629422) of the Resource Management Amendment Act 2008 (2008 No 95).
 
 </details>
 
@@ -8181,7 +8202,7 @@ In this subpart and subpart 2, unless the context otherwise requires,—
   - (iii) a deemed coastal permit under the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737) that authorises occupation of the space; or
   - (iv) an application for a coastal permit to occupy space in a coastal marine area for aquaculture activities; or
   - (v) a lease or licence under the Marine Farming Act 1971 until the lease or licence becomes a deemed coastal permit under section [10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760) of the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737); or
-  - (vi) a coastal permit, or an application for a coastal permit, to occupy space in an aquaculture management area for activities that are not aquaculture activities; and
+  - (vi) a coastal permit to occupy space in an aquaculture management area for activities that are not aquaculture activities if the activities authorised by the coastal permit are not compatible with aquaculture activities; and
 - (b) does not include an actual space (as defined in section [53(12)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325323) of the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737))
 
 **chief executive** means the chief executive of the Ministry of Fisheries
@@ -8195,6 +8216,22 @@ In this subpart and subpart 2, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Part 7A (comprising sections 165A to 165ZJ) was inserted, as from 1 January 2005, by section [20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165A **available space** paragraph (a)(vi): substituted, on 28 September 2008, by [section 8](../2008/95-resource-management-amendment-act-2008.md#DLM1629425) of the Resource Management Amendment Act 2008 (2008 No 95).
+
+</details>
+
+<a id="DLM1649224"></a>
+
+#### 165AB Establishment of aquaculture management areas
+
+An area may be established as an aquaculture management area only in the following ways:
+
+- (a) by being included in a regional coastal plan or proposed regional coastal plan in accordance with [section 165C](#DLM236025):
+- (b) by becoming an aquaculture management area under [section 44](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325310) or [45](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325312) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 165AB: inserted, on 28 September 2008, by [section 9](../2008/95-resource-management-amendment-act-2008.md#DLM1629426) of the Resource Management Amendment Act 2008 (2008 No 95).
 
 </details>
 
@@ -8207,6 +8244,51 @@ For the purposes of this subpart, a consent authority may refuse to receive an a
 <details><summary>Amendment history</summary>
 
 - Part 7A (comprising sections 165A to 165ZJ) was inserted, as from 1 January 2005, by section [20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+
+</details>
+
+<a id="DLM1649229"></a>
+
+#### 165BB Some applications for coastal permits must be cancelled
+
+A consent authority must cancel an application for a coastal permit for the occupation of space in the coastal marine area for the purpose of aquaculture activities if the application—
+
+- (a) is made after 9 May 2006 but before the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437); and
+- (b) does not relate to an aquaculture management area in a regional coastal plan as at the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437).
+
+<details><summary>Amendment history</summary>
+
+- Section 165BB: inserted, on 28 September 2008, by [section 10](../2008/95-resource-management-amendment-act-2008.md#DLM1629428) of the Resource Management Amendment Act 2008 (2008 No 95).
+
+</details>
+
+<a id="DLM1649230"></a>
+
+#### 165BC Certain applications not to be processed or determined until aquaculture management area established in regional coastal plan
+
+(1) This section applies to applications for coastal permits for the occupation of space in the coastal marine area for the purpose of aquaculture activities made on or after 1 January 2005 but before 10 May 2006, being applications that (at the time of being made) did not relate to an aquaculture management area in a regional coastal plan.
+
+(2) A consent authority must not process or determine an application until such time as the area to which the application relates becomes an aquaculture management area in a regional coastal plan.
+
+(3) An application referred to in subsection (2) must be processed and determined under the rules in the regional coastal plan and any proposed regional coastal plan at the time the consent authority resumes processing the application.
+
+(4) However, a consent authority must not grant a coastal permit to occupy space for aquaculture activities in an aquaculture management area that is subject to a reservation relating to commercial fishing, except to a person specified in a notice given by the chief executive under [section 186ZK](../1996/88-fisheries-act-1996.md#DLM398366) of the Fisheries Act 1996 as the holder of an aquaculture agreement under that Act.
+
+(5) An application is deemed to be cancelled on and from the date on which a proposed regional coastal plan is notified under [clause 5](#DLM241213) of Schedule 1 after the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437) and to the extent that the application relates to an area covered by the plan and the plan provides for an aquaculture management area, but it does not include the area that the application relates to.
+
+(6) An application is deemed to be cancelled on and from the day that is 10 years after the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437) to the extent that, by that date,—
+
+- (a) no proposed regional coastal plan covering the area that the application relates to has been notified under [clause 5](#DLM241213) of Schedule 1; or
+- (b) a proposed regional coastal plan covering the area that the application relates to has been notified under [clause 5](#DLM241213) of Schedule 1, but the plan contains no aquaculture management areas.
+
+(7) This section—
+
+- (a) prevails over [Part 7A](#DLM236003); but
+- (b) applies subject to the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
+
+<details><summary>Amendment history</summary>
+
+- Section 165BC: inserted, on 28 September 2008, by [section 10](../2008/95-resource-management-amendment-act-2008.md#DLM1629428) of the Resource Management Amendment Act 2008 (2008 No 95).
 
 </details>
 
@@ -8238,16 +8320,12 @@ For the purposes of this subpart, a consent authority may refuse to receive an a
 
 (4) A regional coastal plan or proposed regional coastal plan that provides for aquaculture management areas must be prepared in the manner set out in Schedule [1A](#DLM241574).
 
-(5) To avoid doubt,—
-
-- (a) subsections [(2)](#DLM236025) and [(4)](#DLM236025)—
-  - (i) do not apply to a proposed regional coastal plan notified under clause [5](#DLM241213) of Schedule 1 before the commencement of this Part; but
-  - (ii) do apply to a variation to a proposed regional coastal plan referred to in subparagraph [(i)](#DLM236025) if the variation is notified on or after the commencement of this Part:
-- (b) this section applies subject to section [12A](#DLM231965).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Part 7A (comprising sections 165A to 165ZJ) was inserted, as from 1 January 2005, by section [20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165C(5): repealed, on 28 September 2008, by [section 11](../2008/95-resource-management-amendment-act-2008.md#DLM1629431) of the Resource Management Amendment Act 2008 (2008 No 95).
 
 </details>
 
@@ -8399,10 +8477,20 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 #### 165K Applications not to be made or granted unless applicant holds authorisation
 
-If this Act or a regional coastal plan provides for space in the coastal marine area to be allocated by tender of authorisations or other allocation of authorisations, a person must not apply for, and a consent authority must not grant, a coastal permit authorising occupation of a space in a coastal marine area unless the person is the holder of an authorisation for the space.
+(1) Subsection (2) applies to space in the coastal marine area if—
+
+- (a) the space is available space and a regional coastal plan does not provide for the allocation of the space by an alternative to an offer of authorisations; or
+- (b) the space has been identified by a regional council as space for allocation to the trustee under [section 9(1)](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324399) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+
+(2) A person must not apply for, and a consent authority must not grant, a coastal permit authorising occupation of the space or identified space (as the case may be) for aquaculture activities unless the person is the holder of an authorisation for the space.
+
+(3) Subsection (4) applies to space in a coastal marine area and the regional coastal plan provides for the allocation of authorisations of space by public tender or another method.
+
+(4) A person must not apply for, and a regional council must not grant, a coastal permit authorising occupation of the space for activities that are not aquaculture activities unless the person is a holder of an authorisation for the space.
 
 <details><summary>Amendment history</summary>
 
+- Section 165K: substituted, on 28 September 2008, by [section 12](../2008/95-resource-management-amendment-act-2008.md#DLM1629432) of the Resource Management Amendment Act 2008 (2008 No 95).
 - Part 7A (comprising sections 165A to 165ZJ) was inserted, as from 1 January 2005, by section [20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 
 </details>
@@ -18116,15 +18204,74 @@ s [64](#DLM233606)
 
 #### 1 Preparation and change of regional coastal plans providing for aquaculture activities
 
+(1AA) This Schedule applies to the preparation of, and changes to, a regional coastal plan to the extent that the plan provides for aquaculture activities.
+
 (1) Schedule [1](#DLM240686) applies, subject to this schedule, to the preparation of, and changes to, a regional coastal plan to the extent that the plan provides for aquaculture activities.
 
 (2) The provisions of this schedule apply, with all necessary modifications, to a variation to a proposed plan or proposed change of a plan as if it were a change.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 1(1AA): inserted, on 28 September 2008, by [section 13(1)](../2008/95-resource-management-amendment-act-2008.md#DLM1629434) of the Resource Management Amendment Act 2008 (2008 No 95).
+
+</details>
+
+<a id="DLM1649801"></a>
+
+#### 1A Proposed regional coastal plan or proposed change to regional coastal plan must not describe certain areas as aquaculture management areas
+
+(1) A proposed regional coastal plan or a proposed change to a regional coastal plan must not describe an area as an aquaculture management area if the area comprises or includes space—
+
+- (a) that is subject to an application—
+  - (i) to which [section 25(3)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324778) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 applies; and
+  - (ii) made by a person to whom [section 25(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324778) of that Act applies; and
+  - (iii) which has not been determined or withdrawn; or
+- (b) that is, or may be, subject to an application—
+  - (i) referred to in [section 26(1)(b)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324779) of that Act; and
+  - (ii) made by a person referred to in [section 26(1)(a)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324779) of that Act; and
+  - (iii) where an application has been made, it has not been determined or withdrawn; or
+- (c) that is subject to an application to which [section 50(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325319) of that Act applies and the application has not been determined or withdrawn; or
+- (d) that was subject to an application to which [section 50(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325319) of that Act applied and—
+  - (i) the coastal permit applied for has been granted; and
+  - (ii) the coastal permit has not lapsed or been cancelled or surrendered; but
+  - (iii) the application for a marine farming permit or spat catching permit referred to in [section 50(3)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325319) of that Act has not been made or has been made but has not been determined or withdrawn.
+
+(2) To avoid doubt, subclause (1) does not prevent a proposed regional coastal plan or a proposed change to a regional coastal plan describing as an aquaculture management area an area to which a deemed coastal permit under the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737) relates.
+
+(3) Subclause (1) does not apply to a proposed regional coastal plan or a proposed change to a regional coastal plan if the proposed plan or proposed change has been notified under clause [5](#DLM241213) or clause [26](#DLM241530) of Schedule 1 before the commencement of the [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437).
+
+(4) If a proposed regional coastal plan or a proposed change to a regional coastal plan describes an area as an aquaculture management area in breach of subclause (1), then (to avoid doubt)—
+
+- (a) the area is not, and is not to be treated as, an aquaculture management area; and
+- (b) the breach does not invalidate the rest of the plan to the extent that the rest of the plan is not inconsistent with the area not being an aquaculture management area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 1A: inserted, on 28 September 2008, by [section 13(2)](../2008/95-resource-management-amendment-act-2008.md#DLM1629434) of the Resource Management Amendment Act 2008 (2008 No 95).
+
+</details>
 
 <a id="DLM241577"></a>
 
 #### 2 Assessment of undue adverse effects on fishing
 
-Before notifying a proposed regional coastal plan under clause [5](#DLM241213) or clause [26](#DLM241530) of Schedule 1, a regional council must request the chief executive of the Ministry of Fisheries to make an aquaculture decision.
+(1) The regional council must not notify a proposed regional coastal plan or a proposed change to a regional coastal plan under clause [5](#DLM241213) or clause [26](#DLM241530) of Schedule 1 until—
+
+- (a) the chief executive of the Ministry of Fisheries has made an aquaculture decision under [section 186E](../1996/88-fisheries-act-1996.md#DLM397995) of the Fisheries Act 1996 in relation to any area described in the plan as an aquaculture management area; and
+- (b) the regional council has complied with [clause 3](#DLM241578) of this Schedule.
+
+(2) However, subclause (1) does not apply in relation to an area that is—
+
+- (a) subject to a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
+- (b) an aquaculture management area in relation to which a determination has already been made under [section 186E](../1996/88-fisheries-act-1996.md#DLM397995) of the Fisheries Act 1996 or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+
+(3) Subclause (2)(b) does not include a determination to which [section 186H(1)(d)(ii)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996 or [section 41(1)(d)(ii)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325307) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 applies, if the proposed regional coastal plan or proposed change to a regional coastal plan proposes to revoke or amend the rule on which the determination was based.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 2: substituted, on 28 September 2008, by [section 13(3)](../2008/95-resource-management-amendment-act-2008.md#DLM1629434) of the Resource Management Amendment Act 2008 (2008 No 95).
+
+</details>
 
 <a id="DLM241578"></a>
 
@@ -18139,9 +18286,15 @@ Before notifying a proposed regional coastal plan under clause [5](#DLM241213) o
 
 (3) If the chief executive of the Ministry of Fisheries makes a reservation about commercial fishing relating to fish, aquatic life, or seaweed that is not subject to the quota management system under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) and that is not listed in Schedule [4C](../1996/88-fisheries-act-1996.md#DLM401704) or Schedule [4D](../1996/88-fisheries-act-1996.md#DLM401719) of that Act, the regional council must exclude the area that the reservation relates to from the plan.
 
-(4) If the chief executive of the Ministry of Fisheries makes a reservation relating to commercial fishing, the regional council must note the details of the reservation on the plan, specifying any stocks subject to the quota management system, any stocks or species specified in Schedules [4C](../1996/88-fisheries-act-1996.md#DLM401704) or [4D](../1996/88-fisheries-act-1996.md#DLM401719) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), and any other stocks or species not subject to the quota management system.
+(4) If the chief executive of the Ministry of Fisheries makes a reservation relating to commercial fishing, the regional council must note the details of the reservation on the plan, specifying any stocks subject to the quota management system, any stocks or species specified in Schedules [4C](../1996/88-fisheries-act-1996.md#DLM401704) or [4D](../1996/88-fisheries-act-1996.md#DLM401719) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
 (5) A determination or reservation does not form part of the plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 3(4): amended, on 28 September 2008, by [section 13(4)](../2008/95-resource-management-amendment-act-2008.md#DLM1629434) of the Resource Management Amendment Act 2008 (2008 No 95).
+
+</details>
 
 <a id="DLM241579"></a>
 
@@ -19007,13 +19160,15 @@ The Minister of Conservation may—
 
 ### 1 General
 
-This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 9 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 28 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437) (2008 No 95)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
