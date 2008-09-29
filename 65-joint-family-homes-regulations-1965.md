@@ -2,6 +2,7 @@
 title: "Joint Family Homes Regulations 1965"
 work: "secondary-legislation/pco-drafted/1965/65"
 number: "SR 1965/65"
+made: "1965-05-03"
 gazetted: "1965-05-06"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1965-05-06"
 
 # Joint Family Homes Regulations 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1965/65/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1965/65/en/2008-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 September 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Justice.
 
@@ -84,6 +91,23 @@ Every application to the Registrar under section [5](../../../act/public/1964/45
 #### 5
 
 As soon as practicable after the receipt of an application under section [5](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353011) of the Act, if the applicant or applicants so request in writing and pay the prescribed advertising fee, the Registrar shall give notice thereof in such newspaper or newspapers as he thinks desirable for the purpose of bringing the application to the notice of all persons likely to be creditors of any applicant. Every such notice shall be in the form numbered 2, and shall appear in each such newspaper at least twice on dates specified or approved by the Registrar.
+
+<a id="DLM1641363"></a>
+
+#### 5A Electronic lodgement of applications under section 5 or 12A of Act
+
+(1) An application to the Registrar under [section 5](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353011) or [12A](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353055) of the Act to register land as a joint family home may be made and lodged as an electronic instrument under the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md).
+
+(2) The application must be supported by a copy of—
+
+- (a) a statutory declaration in [form 1](#DLM21907) or [1A](#DLM21911) (as the case may require); and
+- (b) the husband or wife’s consent under [section 5(1)](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353011) of the Act (if applicable).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 29 September 2008, by [regulation 4](../2008/280-joint-family-homes-amendment-regulations-2008.md#DLM1563546) of the Joint Family Homes Amendment Regulations 2008 (SR 2008/280).
+
+</details>
 
 <a id="DLM21383"></a>
 
@@ -377,3 +401,17 @@ These regulations consolidate and amend the Joint Family Homes Regulations 1951 
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 6 May 1965.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Joint Family Homes Regulations 1965. It incorporates all the amendments to the Joint Family Homes Regulations 1965 as at 29 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Joint Family Homes Amendment Regulations 2008](../2008/280-joint-family-homes-amendment-regulations-2008.md#DLM1563539) (SR 2008/280)
