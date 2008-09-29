@@ -10,9 +10,9 @@ gazetted: "2002-07-25"
 
 # Land Transfer Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2008-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2008-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2008
+**Version as at:** 29 September 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -90,7 +90,7 @@ In these regulations, unless the context otherwise requires,—
 
 **digital cadastral survey dataset** has the same meaning as in section [4](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142402) of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994)
 
-**discharge instrument** means an instrument of any of the kinds listed under the item discharge instrument in Part 2 of [Schedule 1](#DLM138099)
+**discharge instrument** means an instrument of any of the kinds listed under the item discharge instrument in [Part 1](#DLM1640412) of Schedule 1
 
 **plan** means a graphical representation of 1 or more cadastral surveys.
 
@@ -99,6 +99,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **charge**: inserted, on 8 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
 - Regulation 3 **chargeholder**: inserted, on 8 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
 - Regulation 3 **discharge instrument**: inserted, on 8 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
+- Regulation 3 **discharge instrument**: amended, on 29 September 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) of the Land Transfer Amendment Regulations (No 2) 2008 (SR 2008/283).
 
 </details>
 
@@ -112,11 +113,10 @@ In these regulations, unless the context otherwise requires,—
 
 (1) An instrument is capable of being an electronic instrument if it meets the requirements of subclause [(2)](#DLM138032) or, in the case of a deposit document, meets the requirements of subclause [(3)](#DLM138032).
 
-(2) The instrument must—
+(2) The instrument—
 
-- (a) *\[Revoked\]*
-- (b) belong to a class of permissible instrument described in Part [2](#DLM138502) of Schedule 1; and
-- (c) contain the necessary elements that are set out for that class of permissible instrument in Part [3](#DLM138504) of Schedule 1.
+- (a) must belong to a class of permissible instrument described in [Part 1](#DLM1640412) of Schedule 1; and
+- (b) is subject to the restrictions set out for instruments of that class in [Part 2](#DLM1640414) of Schedule 1.
 
 (3) A deposit document is capable of being an electronic instrument if—
 
@@ -127,6 +127,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Subclause (1) was amended, as from 30 October 2003, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/274-land-transfer-amendment-regulations-no-2-2003.md) Land Transfer Amendment Regulations (No 2) 2003 (SR 2003/274) by adding the words “or, in the case of a deposit document, meets the requirements of subclause (3)”.
+- Regulation 4(2): substituted, on 29 September 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) of the Land Transfer Amendment Regulations (No 2) 2008 (SR 2008/283).
 - Regulation 4(2)(a): revoked, on 31 March 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) of the Land Transfer Amendment Regulations 2008 (SR 2008/15).
 - Subclause (3) was inserted, as from 30 October 2003, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/274-land-transfer-amendment-regulations-no-2-2003.md) Land Transfer Amendment Regulations (No 2) 2003 (SR 2003/274).
 
@@ -276,14 +277,50 @@ If the instrument is of a class described in the first column of the following t
 
 | **Electronic instrument** | **Case** | **Specified party** |
 | --- | --- | --- |
-| Transfer instrument ([section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the transferor | The transferor |
+| Transfer instrument [(section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the transferor | The transferor |
 |  | A conveyancer acting for the transferee | The transferee |
+| Easement instrument ([sections 90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the grantor | The grantor |
+|  | A conveyancer acting for the grantee | The grantee |
+| Easement variation instrument ([sections 90C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the grantor | The grantor |
+|  | A conveyancer acting for the grantee | The grantee |
 | Mortgage instrument ([section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the mortgagor | The mortgagor |
 |  | A conveyancer acting for the mortgagee | The mortgagee |
+| Encumbrance instrument ([section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the encumbrancer | The encumbrancer |
+|  | A conveyancer acting for the encumbrancee | The encumbrancee |
+| Mortgage variation instrument ([section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the mortgagor | The mortgagor |
+|  | A conveyancer acting for the mortgagee | The mortgagee |
+| Mortgage priority instrument ([section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the mortgagor | The mortgagor |
+|  | A conveyancer or conveyancers acting for 1 or more mortgagees giving priority | Every mortgagee giving priority |
+|  | A conveyancer or conveyancers acting for 1 or more mortgagees taking priority | Every mortgagee taking priority |
 | Discharge instrument ([section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act and various other enactments) | A conveyancer acting for the chargeholder | The chargeholder |
+| Lease instrument ([section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the lessor | The lessor |
+|  | A conveyancer acting for the lessee | The lessee |
+| Lease variation instrument ([section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the lessor | The lessor |
+|  | A conveyancer acting for the lessee | The lessee |
+| Lease surrender instrument ([section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the lessor | The lessor |
+|  | A conveyancer acting for the lessee | The lessee |
+| Licence to occupy ([section 121C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the licensor | The licensor |
+|  | A conveyancer acting for the licensee | The licensee |
+| Surrender of licence to occupy ([section 121K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the licensor | The licensor |
+|  | A conveyancer acting for the licensee | The licensee |
+| Application for transmission ([sections 99A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the applicant | The applicant |
+| Caveat ([sections 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [205(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the caveator | The caveator |
+| Application to note merger of lease ([regulation 25](#DLM138073) of these regulations) | A conveyancer acting for the applicant | The applicant |
+| Application for correction or change of name ([regulation 26](#DLM138074) of these regulations) | A conveyancer acting for the applicant | The applicant |
+| Notice of claim ([section 42(3)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723), Property (Relationships) Act 1976) | A conveyancer acting for the claimant | The claimant |
+| Application to settle land as a joint family home ([sections 4](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353005), [5](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353011), [12A](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353055), Joint Family Homes Act 1964) | A conveyancer acting for the registered proprietor | The applicant |
+| Application to cancel a joint family home ([section 10(1)(a)](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353044), Joint Family Homes Act 1964) | A conveyancer acting for the registered proprietor | The applicant |
+| Application for deposit of unit title plan ([section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), Unit Titles Act 1972) | A conveyancer acting for the registered proprietor | The applicant |
+| Esplanade strip ([sections 232](../../../act/public/1991/69-resource-management-act-1991.md#DLM237259), [235](../../../act/public/1991/69-resource-management-act-1991.md#DLM237266), Resource Management Act 1991) | A conveyancer acting for the registered proprietor | The registered proprietor |
+|  | A conveyancer acting for the territorial authority | The territorial authority |
+| Easement for access strip ([section 237B](../../../act/public/1991/69-resource-management-act-1991.md#DLM237280), Resource Management Act 1991) | A conveyancer acting for the registered proprietor | The registered proprietor |
+|  | A conveyancer acting for the territorial authority | The territorial authority |
+| Covenant against transfer, lease, or other disposition ([section 240](../../../act/public/1991/69-resource-management-act-1991.md#DLM237606), Resource Management Act 1991) | A conveyancer acting for the registered proprietor | The registered proprietor |
+|  | A conveyancer acting for the territorial authority | The territorial authority |
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11: substituted, on 29 September 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) of the Land Transfer Amendment Regulations (No 2) 2008 (SR 2008/283).
 - Regulation 11: substituted, on 8 October 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
 - Regulation 11 table Transfer instrument: amended, on 31 March 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) of the Land Transfer Amendment Regulations 2008 (SR 2008/15).
 
@@ -295,18 +332,24 @@ If the instrument is of a class described in the first column of the following t
 
 A certification that is given on behalf of a party specified in the third column of the table in [regulation 11](#DLM138047) must be in the following form:
 
-- I certify that I have the authority to act for \[*insert description of the appropriate party from the third column of the table in regulation 11*\] and that the party has the legal capacity to authorise me to lodge this instrument.
-- I certify that I have taken reasonable steps to confirm the identity of the person who gave me authority to lodge this instrument.
-- I certify that any statutory provisions specified by the Registrar for this class of instrument have been complied with or do not apply, and—
-  - I certify that any statutory provisions specified by the Registrar relating to Maori freehold land have been complied with or do not apply \[*use this form if an electronic workspace facility generates a notification that the land is or could be Maori land*\]; *or*
-  - I certify that the caveator of the caveat \[*insert caveat number here*\] has consented to this transaction, which is subject to the caveat, and I hold that consent \[*use this form if the transaction is to be registered with caveator's consent*\]; *or*
-  - I certify that the chargeholder of the \[*insert type and registration number of charge here*\] has consented to this transaction and I hold that consent, or the charge does not prevent registration \[*use this form if the title affected by the transaction is subject to a charge*\]; *or*
-  - I certify that the mortgagee of the mortgage \[*insert the mortgage number here*\] has consented to this transaction and I hold that consent \[*use this form if the transaction is to be registered with the mortgagee's consent*\]; *or*
-  - I certify that the licensor or lessor of the affected licence or lease has consented to this transaction, or notice has been given to the Commissioner of Crown Lands, or (in the case of mortgages) the licensor' s or lessor's consent or notice to the Commissioner is not required under the Land Act 1948 \[*use this form if the transaction is to be registered against a licence or lease under that Act*\].
-- I certify that I hold evidence showing the truth of the certifications I have given and will retain that evidence for the prescribed period.
+|  |  |
+| --- | --- |
+| ‘I certify that I have the authority to act for \[*insert description of the appropriate party from the third column of the table in [regulation 11](#DLM138047)*\] and that the party has the legal capacity to authorise me to lodge this instrument. |  |
+| I certify that I have taken reasonable steps to confirm the identity of the person who gave me authority to lodge this instrument. |  |
+| I certify that any statutory provisions specified by the Registrar for this class of instrument have been complied with or do not apply, and \[*whichever of the following apply*\]— |  |
+|  | I certify that any statutory provisions specified by the Registrar relating to Maori freehold land have been complied with or do not apply \[*use this form if an electronic workspace facility generates a notification that the land is or could be Maori land*\]; *or* |
+|  | I certify that the caveator or claimant under \[*insert Caveat, or Notice of Claim, and number here*\] has consented to this transaction, which is subject to the caveat or notice of claim, and I hold that consent \[*use this form if the transaction is to be registered with caveator's or claimant's consent*\]; *or* |
+|  | I certify that the chargeholder under \[*insert type and registration number of charge here*\] has consented to this transaction and I hold that consent, or the charge does not prevent registration \[*use this form if the title affected by the transaction is subject to a charge*\]; *or* |
+|  | I certify that the mortgagee under Mortgage \[*insert the mortgage number here*\] has consented to this transaction and I hold that consent \[*use this form if the transaction is to be registered with the mortgagee's consent*\]; *or* |
+|  | I certify that the licensor or lessor of the affected licence or lease has consented to this transaction, or notice has been given to the Commissioner of Crown Lands, or (in the case of mortgages) the licensor's or lessor's consent or notice to the Commissioner is not required under the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585) \[*use this form if the transaction is to be registered against a licence or lease under that Act*\]; *or* |
+|  | I certify that the mortgagee under Submortgage \[*insert the submortgage number here*\] has consented to this transaction and I hold that consent, or the mortgage postponed by this transaction is not subject to the submortgage \[*use this form if the title affected by the transaction is affected by a submortgage*\]; *or* |
+|  | I certify that the applicant is entitled to be registered as proprietor by virtue of transmission \[*use this form if the transaction is an application for transmission*\]; *or* |
+|  | I certify that the territorial authority has consented to this transaction and I hold that consent, or the affected easement is not the subject of a condition imposed by the territorial authority \[*use this form if the transaction to be registered is a variation of easement or a surrender of easement*\]. |
+| I certify that I hold evidence showing the truth of the certifications I have given and will retain that evidence for the prescribed period.’ |  |
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12: substituted, on 29 September 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) of the Land Transfer Amendment Regulations (No 2) 2008 (SR 2008/283).
 - Regulation 12: substituted, on 31 March 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) of the Land Transfer Amendment Regulations 2008 (SR 2008/15).
 
 </details>
@@ -315,22 +358,60 @@ A certification that is given on behalf of a party specified in the third column
 
 #### 13 Legal effect of certifications
 
-(1) For the purposes of section [164E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, on the registration of an instrument of a class described in the first column of the following table, the instrument has the same effect as a deed executed by the party or parties specified (opposite that description) in the second column:
+(1) For the purposes of [section 164E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, on the registration of an instrument of a class described in the first column of the following table, the instrument has the same effect as a deed executed by the party or parties specified (opposite that description) in the second column:
 
-| **Instrument**<br>Transfer instrument (section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | **Parties deemed to have executed instrument**<br>The transferor and the transferee |
+| **Instrument** | **Parties deemed to have executed instrument** |
 | --- | --- |
-| Mortgage instrument (section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The registered proprietor of the land or estate or interest affected by the mortgage |
+| Transfer instrument ([section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The transferor and the transferee |
+| Easement instrument ([sections 90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The grantor and the grantee |
+| Easement variation instrument ([sections 90C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The grantor and the grantee |
+| Mortgage instrument ([section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The registered proprietor of the land, estate, or interest affected by the mortgage |
+| Encumbrance instrument ([section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The encumbrancer |
+| Mortgage variation instrument ([section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The mortgagor and the mortgagee |
+| Mortgage priority instrument ([section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The mortgagor; and<br>Every mortgagee under every mortgage that, as a result of the mortgage priority instrument, will be ranked after any mortgage over which it previously had priority |
+| Lease instrument ([section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The lessor and the lessee |
+| Lease variation instrument ([section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The lessor and the lessee |
+| Lease surrender instrument ([section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The lessor and the lessee |
 
-(2) For the purposes of section [164E(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, on the registration of an instrument of a class described in the first column of the following table, the instrument has effect as an instrument made in writing and duly executed by the party or parties specified (opposite that description) in the second column:
+(2) For the purposes of [section 164E(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, on the registration of an instrument of a class described in the first column of the following table where the case described in the second column of that table applies, the instrument has effect as an instrument made in writing and duly executed by the party or parties specified (opposite that description) in the third column:
 
-| **Instrument**<br>Transfer instrument (section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | **Parties deemed to have executed**<br>The transferor |
-| --- | --- |
-| Mortgage instrument (section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The registered proprietor of the land or estate or interest affected by the mortgage |
-| Discharge instrument ([section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act and various other enactments) | The chargeholder |
+| **Instrument** | **Case** | **Parties deemed to have executed** |
+| --- | --- | --- |
+| Transfer instrument ([section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | Any land, estate, or interest in land is transferred | The transferor |
+|  | An easement is reserved | The transferor and the transferee |
+|  | An easement or *profit à prendre* is created or surrendered, or the transfer contains covenants binding on the person who is to take the interest under the transfer | The transferor and the person who is to take the interest |
+| Easement instrument ([sections 90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The easement to be created or surrendered is not in gross | The registered proprietors of the dominant and servient tenements |
+|  | The easement to be created or surrendered is in gross | The registered proprietor of the servient tenement and the grantee |
+|  | A land covenant is to be created or surrendered | The registered proprietors of the dominant and servient tenements |
+| Easement variation instrument ([sections 90C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The easement to be varied is not in gross | The registered proprietors of the dominant and servient tenements |
+|  | The easement to be varied is in gross | The registered proprietor of the servient tenement and the grantee |
+|  | A land covenant is to be varied | The registered proprietors of the dominant and servient tenements |
+| Mortgage instrument ([section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The registered proprietor of the land, estate, or interest affected by the mortgage |
+| Encumbrance instrument ([section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The encumbrancer |
+| Mortgage variation instrument ([section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The mortgagor and the mortgagee |
+| Mortgage priority instrument ([section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The mortgagor; and<br>Every mortgagee under every mortgage that, as a result of the mortgage priority instrument, will be ranked after any mortgage over which it previously had priority |
+| Discharge instrument ([section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act and various other enactments) | All cases | The chargeholder |
+| Lease instrument ([section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The lessor and the lessee |
+| Lease variation instrument ([section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The lessor and the lessee |
+| Lease surrender instrument ([section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The lessor and the lessee |
+| Licence to occupy ([section 121C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The flat or office owning company and the share-holder |
+| Surrender of licence to occupy ([section 121K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The flat or office owning company and the licensee |
+| Application for transmission ([sections 99A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The applicant |
+| Caveat ([sections 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [205(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The caveator or the caveator's attorney or agent |
+| Application to note merger of lease ([regulation 25](#DLM138073) of these regulations) | All cases | The registered proprietor |
+| Application for correction or change of name ([regulation 26](#DLM138074) of these regulations) | All cases | The registered proprietor |
+| Notice of claim ([section 42(3)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723), Property (Relationships) Act 1976) | All cases | The claimant or claimant’s attorney or agent |
+| Application to settle land as a joint family home ([sections 4](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353005), [5](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353011), [12A](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353055), Joint Family Homes Act 1964) | All cases | The applicant |
+| Application to cancel a joint family home ([section 10(1)(a)](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353044), Joint Family Homes Act 1964) | All cases | The applicant |
+| Application for deposit of unit title plan ([section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), Unit Titles Act 1972) | All cases | The applicant |
+| Esplanade strip ([sections 232](../../../act/public/1991/69-resource-management-act-1991.md#DLM237259), [235](../../../act/public/1991/69-resource-management-act-1991.md#DLM237266), Resource Management Act 1991) | All cases | The registered proprietor and the local authority |
+| Easement for access strip ([section 237B](../../../act/public/1991/69-resource-management-act-1991.md#DLM237280), Resource Management Act 1991) | All cases | The registered proprietor and the local authority |
+| Covenant against transfer, lease, or other disposition ([section 240](../../../act/public/1991/69-resource-management-act-1991.md#DLM237606), Resource Management Act 1991) | All cases | The owner and the territorial authority |
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(2): substituted, on 8 October 2007, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
+- Regulation 13: substituted, on 29 September 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) of the Land Transfer Amendment Regulations (No 2) 2008 (SR 2008/283).
+- Regulation 13(2): substituted, on 8 October 2007, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
 
 </details>
 
@@ -484,13 +565,13 @@ SR 1966/25 r 40
 
 (2) A partially registered instrument may, in the same manner, be subsequently accepted for registration as to the remainder or any other part of the land affected by the instrument, subject to payment in respect of each registration of the same fees as if each registration were effected by a separate instrument.
 
-(3) However, this regulation does not apply to electronic instruments.
+(3) *\[Revoked\]*
 
 SR 1966/25 r 9
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24(3): added, on 8 October 2007, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
+- Regulation 24(3): revoked, on 29 September 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) of the Land Transfer Amendment Regulations (No 2) 2008 (SR 2008/283).
 
 </details>
 
@@ -756,45 +837,44 @@ The Land Transfer Regulations 1966 (SR 1966/25) are revoked.
 
 <a id="DLM138099"></a>
 
-## Schedule 1 Electronic instruments
+## Schedule 1 Electronic instrument
 
 r [4](#DLM138032)
 
-<a id="DLM138500"></a>
-
-### Part 1 Permissible transactions
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1: revoked, on 31 March 2008, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) of the Land Transfer Amendment Regulations 2008 (SR 2008/15).
+- Schedule 1: substituted, on 29 September 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) of the Land Transfer Amendment Regulations (No 2) 2008 (SR 2008/283).
 
 </details>
 
-*\[Revoked\]*
+<a id="DLM1640412"></a>
 
-<a id="DLM138502"></a>
+## Part 1 Permissible instruments
 
-### Part 2 Permissible instruments
-
-The following table describes, for the purposes of regulation [4(2)(b)](#DLM138032), the classes of permissible instrument:
+The following table describes, for the purposes of [regulation 4(2)(a)](#DLM138032), the classes of permissible instrument:
 
 | **Class of permissible instrument** |  | **Description** |
 | --- | --- | --- |
-| Mortgage instrument |  | Made under [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)of Act |
-| Transfer instrument |  | Made for the purpose of registering a transfer of land under [section 90(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Transfer instrument |  | Made under [section 90(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Easement instrument |  | Made under [sections 90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Easement variation instrument |  | Made under [sections 90C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Mortgage instrument |  | Made under [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Encumbrance instrument |  | Made under [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Mortgage variation instrument |  | Made under [section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Mortgage priority instrument |  | Made under [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
 | Discharge instrument— |  |  |
-| (a) | discharge of mortgage (includes discharge of encumbrance) | [Section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)of Act |
-| (b) | discharge of family benefit charge | [Section 14(3) or (4)](../../../act/public/1964/32-family-benefits-home-ownership-act-1964.md#DLM351983), Family Benefits (Home Ownership) Act 1964 |
+| (a) | discharge of mortgage (includes discharge of encumbrance) | [Section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| (b) | discharge of family benefit charge | [Section 14(3)](../../../act/public/1964/32-family-benefits-home-ownership-act-1964.md#DLM351983) or (4), Family Benefits (Home Ownership) Act 1964 |
 | (c) | discharge of charging order | [Rule 599](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), District Courts Rules 1992 |
 |  |  | [Rule 577](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), High Court Rules |
 |  |  | [Section 184](../../../act/public/1991/142-child-support-act-1991.md#DLM257033), Child Support Act 1991 |
 |  |  | Section 101, Domestic Proceedings Act 1968 |
 |  |  | [Section 118](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41281), Family Proceedings Act 1980 |
-|  |  | [Section 66](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132725) or [101](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132789), Local Government (Rating) Act 2002 |
+|  |  | [Sections 66](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132725), [101](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132789), Local Government (Rating) Act 2002 |
 |  |  | [Section 55](../../../act/public/1989/68-maori-affairs-restructuring-act-1989.md#DLM170648), Maori Affairs Restructuring Act 1989 |
-|  |  | Section 80 or 153, Rating Act 1967 |
-|  |  | Section 143 or 186, Rating Powers Act 1988 |
-|  |  | [Section 82](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290975) or [333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875), Te Ture Whenua Maori Act 1993 |
+|  |  | Sections 80, 153, Rating Act 1967 |
+|  |  | Sections 143, 186, Rating Powers Act 1988 |
+|  |  | [Sections 82](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290975), [333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875), Te Ture Whenua Maori Act 1993 |
 |  |  | Any other provision of an enactment that authorises the discharge of a charging order against land noted on the register |
 | (d) | discharge of statutory land charge | [Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), Statutory Land Charges Registration Act 1928 |
 |  |  | Section 52, Electricity Act 1968 |
@@ -802,20 +882,20 @@ The following table describes, for the purposes of regulation [4(2)(b)](#DLM1380
 |  |  | [Section 14L(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md), Farm Ownership Savings Act 1974 |
 |  |  | Section 18, Legal Aid Act 1969 |
 |  |  | Section 40, Legal Services Act 1991 |
-|  |  | Section [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md), Legal Services Act 2000 |
-|  |  | Section [326(10)](../../../act/public/1974/66-local-government-act-1974.md#DLM420421), [331(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM420447), [335(7)](../../../act/public/1974/66-local-government-act-1974.md#DLM420465), [355(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM420698), [465](../../../act/public/1974/66-local-government-act-1974.md#DLM421249), [468(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM421258), [511(6)](../../../act/public/1974/66-local-government-act-1974.md#DLM421478), [626(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM423147), [650(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM423522), [674(7)](../../../act/public/1974/66-local-government-act-1974.md#DLM423657), or [692ZK(3)](../../../act/public/1974/66-local-government-act-1974.md#DLM424234)Local Government Act 1974, |
+|  |  | [Section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md), Legal Services Act 2000 |
+|  |  | [Sections 326(10)](../../../act/public/1974/66-local-government-act-1974.md#DLM420421), [331(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM420447), [335(7)](../../../act/public/1974/66-local-government-act-1974.md#DLM420465), [355(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM420698), [465](../../../act/public/1974/66-local-government-act-1974.md#DLM421249), [468(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM421258), [511(6)](../../../act/public/1974/66-local-government-act-1974.md#DLM421478), [626(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM423147), [650(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM423522), [674(7)](../../../act/public/1974/66-local-government-act-1974.md#DLM423657), [692ZK(3)](../../../act/public/1974/66-local-government-act-1974.md#DLM424234), Local Government Act 1974 |
 |  |  | Section 372, Municipal Corporations Act 1954 |
-|  |  | Section [73(5)](../../../act/public/1981/35-public-works-act-1981.md#DLM46396), section [74(5)](../../../act/public/1981/35-public-works-act-1981.md#DLM46904), or section [107(6)](../../../act/public/1981/35-public-works-act-1981.md#DLM46969), Public Works Act 1981 |
+|  |  | [Sections 73(5)](../../../act/public/1981/35-public-works-act-1981.md#DLM46396), [74(5)](../../../act/public/1981/35-public-works-act-1981.md#DLM46904), [107(6)](../../../act/public/1981/35-public-works-act-1981.md#DLM46969), Public Works Act 1981 |
 |  |  | Section 162(5), Rating Powers Act 1988 |
-|  |  | Section [109(5)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234840) or section [315(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238540), Resource Management Act 1991 |
+|  |  | [Sections 109(5)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234840), [315(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238540), Resource Management Act 1991 |
 |  |  | Section 5A, Rural Housing Act 1939 |
-|  |  | Section [125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Social Security Act 1964 |
-|  |  | Section [25](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230788), Soil Conservation and River Control Act 1941 |
+|  |  | [Section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Social Security Act 1964 |
+|  |  | [Section 25](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230788), Soil Conservation and Rivers Control Act 1941 |
 |  |  | Any other provision of an enactment that authorises the discharge of a statutory land charge against land noted on the register |
-| (e) | withdrawal of caveat | Section [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
-| (f) | withdrawal of notice of claim | Section [42(3)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723), Property (Relationships) Act 1976 |
+| (e) | withdrawal of caveat | [Section 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| (f) | withdrawal of notice of claim | [Section 42(3)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723), Property (Relationships) Act 1976 |
 | (g) | cancellation or expiration of consent notice | [Section 221(5)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237203), Resource Management Act 1991 |
-| (h) | cancellation of bond | [Section 304](../../../act/public/1974/66-local-government-act-1974.md#DLM420279) or [348](../../../act/public/1974/66-local-government-act-1974.md#DLM420676), Local Government Act 1974, or [section 109(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234840), Resource Management Act 1991 |
+| (h) | cancellation of bond | [Sections 304](../../../act/public/1974/66-local-government-act-1974.md#DLM420279), [348](../../../act/public/1974/66-local-government-act-1974.md#DLM420676), Local Government Act 1974, or [section 109(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234840), Resource Management Act 1991 |
 | (i) | discharge of lien | Section 42, Wages Protection and Contractors' Liens Act 1939 |
 | (j) | cancellation of building-line restriction | [Section 327A](../../../act/public/1974/66-local-government-act-1974.md#DLM420432), Local Government Act 1974 |
 | (k) | withdrawal of notice of desire to acquire land | [Section 18](../../../act/public/1981/35-public-works-act-1981.md#DLM45783), Public Works Act 1981 |
@@ -827,48 +907,38 @@ The following table describes, for the purposes of regulation [4(2)(b)](#DLM1380
 | (q) | discharge of Earthquake Commission notice | [Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md), Earthquake Commission Act 1993 |
 | (r) | removal of notification of building consent | [Section 74](../../../act/public/2004/72-building-act-2004.md#DLM306821), Building Act 2004 |
 | (s) | discharge of tax charge | Section 367, Income Tax Act 1976 |
+| (t) | cancellation of amalgamation condition | [Section 241](../../../act/public/1991/69-resource-management-act-1991.md#DLM237612), Resource Management Act 1991 |
+| (u) | revocation of compulsory easement condition | [Section 243(f)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237620), Resource Management Act 1991 |
+| Lease instrument |  | Made under [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Lease variation instrument |  | Made under [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Lease surrender instrument |  | Made under [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Licence to occupy |  | Made under [section 121C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Surrender of licence to occupy |  | Made under [section 121K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Application for transmission |  | Made under [sections 99A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Caveat |  | Made under [sections 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [205(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
+| Application to note merger of lease |  | Made under [regulation 25](#DLM138073) of these regulations |
+| Application for correction or change of name |  | Made under [regulation 26](#DLM138074) of these regulations |
+| Notice of claim |  | Made under[section 42(3)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723), Property (Relationships) Act 1976 |
+| Application to settle land as a joint family home |  | Made under [sections 4](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353005), [5](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353011), [12A](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353055), Joint Family Homes Act 1964 |
+| Application to cancel a joint family home |  | Made under [section 10(1)(a)](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353044), Joint Family Homes Act 1964 |
+| Application for deposit of unit title plan |  | Made under [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), Unit Titles Act 1972 |
+| Esplanade strip |  | Made under [sections 232](../../../act/public/1991/69-resource-management-act-1991.md#DLM237259), [235](../../../act/public/1991/69-resource-management-act-1991.md#DLM237266), Resource Management Act 1991 |
+| Easement for access strip |  | Made under [section 237B](../../../act/public/1991/69-resource-management-act-1991.md#DLM237280), Resource Management Act 1991 |
+| Covenant against transfer, lease, or other disposition |  | Made under [section 240](../../../act/public/1991/69-resource-management-act-1991.md#DLM237606), Resource Management Act 1991 |
 
-Item (p): Earthquake and War Damage Regulations 1984 revoked 1 Jan 1994 by Earthquake Commission Act (1993 No 84)— not in database so not linked (SH)
+<a id="DLM1640414"></a>
 
-<details><summary>Amendment history</summary>
+## Part 2 Restrictions on electronic instruments
 
-- Schedule 1 Part 2: substituted, on 8 October 2007, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
-- Schedule 1 Part 2 Discharge instrument item (h): amended, on 31 March 2008, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) of the Land Transfer Amendment Regulations 2008 (SR 2008/15).
-- Schedule 1 Part 2 Discharge instrument item (p): amended, on 31 March 2008, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) of the Land Transfer Amendment Regulations 2008 (SR 2008/15).
+The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM138032), restrictions for each class of permissible instrument:
 
-</details>
-
-<a id="DLM138504"></a>
-
-### Part 3 Necessary elements of electronic instruments
-
-The following table sets out, for the purposes of [regulation 4(2)(c)](#DLM138032), necessary elements for each class of permissible instrument:
-
-| **Class of permissible instrument** | **Necessary elements** |  |  |
-| --- | --- | --- | --- |
-| Discharge instrument | affects only 1 charge |  |  |
-| Mortgage instrument | is a mortgage of any land, estate, or interest— |  |  |
-|  | (a) | for which 1 computer register has been created; or |  |
-|  | (b) | comprised in 1 registered instrument; or |  |
-|  | (c) | for which more than 1 computer register has been created (if the mortgagor is the same in each case); or |  |
-|  | (d) | comprised in more than 1 registered instrument (if the type of estate or interest, and mortgagor, are the same in each case) |  |
-| Transfer instrument | (a) | is a transfer of any land, estate, or interest— |  |
-|  |  | (i) | for which 1 computer register has been created; or |
-|  |  | (ii) | comprised in 1 registered instrument; or |
-|  |  | (iii) | for which more than 1 computer register has been created (if the transferor is the same in each case); or |
-|  |  | (iv) | comprised in more than 1 registered instrument (if the type of estate or interest, and transferor, are the same in each case); and |
-|  | (b) | does not register the creation or surrender of any easement or *profit a prendre*; and |  |
-|  | (c) | is a transfer in which the transferor is the registered proprietor or a local authority acting under the provisions of the [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393); and |  |
-|  | (d) | is not a transfer required by any enactment to be executed by a court registrar. |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 Part 3: substituted, on 31 March 2008, by [regulation 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) of the Land Transfer Amendment Regulations 2008 (SR 2008/15).
-- Schedule 1 Part 3 Discharge of mortgage: revoked, on 8 October 2007, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
-- Schedule 1 Part 3 Discharge instrument: inserted, on 8 October 2007, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
-- Schedule 1 Part 3 Withdrawal instrument: revoked, on 8 October 2007, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) of the Land Transfer Amendment Regulations (No 2) 2007 (SR 2007/261).
-
-</details>
+| **Class of permissible instrument** | **Restrictions** |
+| --- | --- |
+| All instruments | An instrument required by any enactment to be executed by a court registrar or under a court seal cannot be an electronic instrument |
+| Mortgage variation instrument | May affect only 1 mortgage |
+| Discharge instrument | May affect only 1 charge |
+| Transfer instrument, mortgage instrument, mortgage variation instrument, mortgage priority instrument, application for transmission, caveat, notice of claim, or application for correction or change of name | An instrument affecting any land, estate, or interest—<br>- (a) for which 1 computer register has been created; or<br>- (b) comprised in 1 registered instrument; or<br>- (c) for which more than 1 computer register has been created (if the affected registered proprietor is the same in each case); or<br>- (d) comprised in more than 1 registered instrument (if the type of estate or interest, and affected registered proprietor, are the same in each case). |
+| Application for transmission | May not relate to a transmission of any land, estate, or interest comprised in a computer register noted with the words “No survivorship”. |
 
 <a id="DLM138506"></a>
 
@@ -1561,13 +1631,15 @@ Date of notification in *Gazette*: 25 July 2002.
 
 ### 1 General
 
-This is an eprint of the Land Transfer Regulations 2002. It incorporates all the amendments to the Land Transfer Regulations 2002 as at 31 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transfer Regulations 2002. It incorporates all the amendments to the Land Transfer Regulations 2002 as at 29 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transfer Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) (SR 2008/283)
 
 [Land Transfer Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) (SR 2008/15)
 
