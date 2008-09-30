@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2008
+**Version as at:** 30 September 2008
 
 **Assent:** 22 July 1991
 
@@ -18914,6 +18914,8 @@ Sections [93](#DLM234301), [94](#DLM234306), and [274](#DLM237755)
 
 [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397)
 
+[Te Roroa Claims Settlement Act 2008](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132300).
+
 [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882)
 
 <details><summary>Amendment history</summary>
@@ -18926,6 +18928,7 @@ Sections [93](#DLM234301), [94](#DLM234306), and [274](#DLM237755)
 - Schedule 11 was amended, as from 24 May 2005, by section [63](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350255) Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72) by adding the item “Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005”.
 - Schedule 11 was amended, as from 1 March 2001, by section [51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) Pouakani Claims Settlement Act 2000 (2000 No 90) by adding the item “Pouakani Claims Settlement Act 2000”.
 - Schedule 11 was amended, as from 26 September 2006, by section [70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) Te Arawa Lakes Settlement Act 2006 (2006 No 43) by adding the item “Te Arawa Lakes Settlement Act 2006”.
+- Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 - Schedule 11 was amended, as from 18 October 2002, by section [74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) Te Uri o Hau Claims Settlement Act 2002 (2002 No 36) by adding the item “Te Uri o Hau Claims Settlement Act 2002”. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md#DLM21610) [Pouakani Claims Settlement Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md#DLM21605) (SR 2001/19).
 
 </details>
@@ -19160,13 +19163,15 @@ The Minister of Conservation may—
 
 ### 1 General
 
-This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 28 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Te Roroa Claims Settlement Act 2008 (2008 No 100): [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566)
 
 [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437) (2008 No 95)
 
