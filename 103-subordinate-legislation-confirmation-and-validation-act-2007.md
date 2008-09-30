@@ -9,9 +9,9 @@ assent: "2007-11-26"
 
 # Subordinate Legislation (Confirmation and Validation) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/103/en/2007-12-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/103/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 30 September 2008
 
 **Assent:** 26 November 2007
 
@@ -21,7 +21,11 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Subordinate Legislation (Confirmation and Validation) Act 2007 is administered by the Department of the Prime Minister and Cabinet.
+<details><summary>Amendment history</summary>
+
+- Subordinate Legislation (Confirmation and Validation) Act 2007: repealed, on 30 September 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/102-subordinate-legislation-confirmation-and-validation-act-2008.md) of the Subordinate Legislation (Confirmation and Validation) Act 2008 (2008 No 102).
+
+</details>
 
 <a id="DLM1034624"></a>
 
@@ -146,7 +150,7 @@ The [War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2
 
 ### 1 General
 
-This is a reprint of the Subordinate Legislation (Confirmation and Validation) Act 2007. The reprint incorporates all the amendments to the Subordinate Legislation (Confirmation and Validation) Act 2007 as at 3 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Subordinate Legislation (Confirmation and Validation) Act 2007. The reprint incorporates all the amendments to the Subordinate Legislation (Confirmation and Validation) Act 2007 as at 30 September 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -186,3 +190,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Subordinate Legislation (Confirmation and Validation) Act 2008 (2008 No 102): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/102-subordinate-legislation-confirmation-and-validation-act-2008.md)
