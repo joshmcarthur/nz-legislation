@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2008
+**Version as at:** 30 September 2008
 
 **Assent:** 26 June 1975
 
@@ -1110,6 +1110,7 @@ Section [13](#DLM431123)
 - New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise
 - New Zealand Transport Agency
 - New Zealand Venture Investment Fund Limited
+- New Zealand Walking Access Commission
 - The Office of Film and Literature Classification
 - The Pacific Islands Polynesian Education Foundation Board
 - The Parliamentary Service
@@ -1341,6 +1342,7 @@ Section [13](#DLM431123)
 - The New Zealand Trades Certification Board: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - New Zealand Venture Investment Fund: this item was inserted, as from 1 January 2003, by clause [4(4)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+- Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Office of Film and Literature Classification: this item was inserted, as from 1 October 1994, by section [150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) Films, Videos, and Publications Classification Act 1993 Act (1993 No 94).
 - Parent Advocacy Council: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
 - Parliamentary Service Commission: this item was inserted, as from 1 October 1985, by section 67(3) Parliamentary Service Act 1985 (1985 No 128).
@@ -1594,13 +1596,15 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
 
 [Ombudsmen Act (Schedule 1) Order 2008](../../../secondary-legislation/pco-drafted/2008/264-ombudsmen-act-schedule-1-order-2008.md#DLM1493200) (SR 2008/264)
 
