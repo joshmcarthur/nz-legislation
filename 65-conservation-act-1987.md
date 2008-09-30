@@ -9,9 +9,15 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2008
 
 **Assent:** 31 March 1987
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Conservation
 
@@ -685,14 +691,6 @@ but does not include any person who has seized or taken custody of the dog under
 
 </details>
 
-**Walkway** has the same meaning as in section 2 of the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md).
-
-<details><summary>Amendment history</summary>
-
-- Walkway: this definition was inserted, as from 10 April 1990, by section [3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) Conservation Law Reform Act 1990 (1990 No 31).
-
-</details>
-
 **Warranted officer** means a person—
 
 - (a) Who—
@@ -726,6 +724,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **walkway**: repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Subsection (3) was inserted, as from 10 April 1990, by section [3(2)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -806,12 +805,12 @@ There is hereby established an authority to be called the New Zealand Conservati
 
 (1) The functions of the Authority shall be—
 
-- (a) To advise the Minister on statements of general policy prepared under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md), and this Act:
-- (b) To approve conservation management strategies and conservation management plans, and review and amend such strategies and plans, as required under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md), and this Act:
-- (c) To review and report to the Minister or the Director-General on the effectiveness of the Department's administration of general policies prepared under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md), and this Act:
+- (a) To advise the Minister on statements of general policy prepared under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), and this Act:
+- (b) To approve conservation management strategies and conservation management plans, and review and amend such strategies and plans, as required under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), and this Act:
+- (c) To review and report to the Minister or the Director-General on the effectiveness of the Department's administration of general policies prepared under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), and this Act:
 - (d) To investigate any nature conservation or other conservation matters the Authority considers are of national importance, and to advise the Minister or the Director-General, as appropriate on such matters:
 - (e) To consider and make proposals for the change of status or classification of areas of national and international importance:
-- (f) To advise the Minister or the Director-General, as appropriate, on any matter relating to or affecting walkways:
+- (f) *\[Repealed\]*
 - (g) To encourage and participate in educational and publicity activities for the purposes of bringing about a better understanding of nature conservation in New Zealand:
 - (h) To advise the Minister and the Director-General annually on priorities for the expenditure of money:
 - (i) To liaise with the New Zealand Fish and Game Council:
@@ -822,6 +821,10 @@ There is hereby established an authority to be called the New Zealand Conservati
 <details><summary>Amendment history</summary>
 
 - This Part, except sections 6A and 6L, was inserted, as from 10 April 1990, by section [5](../1990/31-conservation-law-reform-act-1990.md#DLM207990) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6B(1)(a): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 6B(1)(b): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 6B(1)(c): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 6B(1)(f): repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 
 </details>
 
@@ -1036,7 +1039,7 @@ The Authority shall be serviced by the Department in such manner as the Minister
 - (d) To advise the Conservation Authority or the Director-General—
   - (i) On any proposed change of status or classification of any area of national or international importance; and
   - (ii) On any other conservation matter relating to any area within the jurisdiction of the Board:
-- (e) To advise the Conservation Authority and the Director-General on proposals for new walkways in any area within the jurisdiction of the Board:
+- (e) *\[Repealed\]*
 - (f) To liaise with any Fish and Game Council on matters within the jurisdiction of the Board:
 - (g) To exercise such powers and functions as may be delegated to it by the Minister under this Act or any other Act.
 
@@ -1045,6 +1048,7 @@ The Authority shall be serviced by the Department in such manner as the Minister
 <details><summary>Amendment history</summary>
 
 - This Part, except sections 6A and 6L, was inserted, as from 10 April 1990, by section [5](../1990/31-conservation-law-reform-act-1990.md#DLM207990) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6M(1)(e): repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 
 </details>
 
@@ -1602,13 +1606,14 @@ Subject to this Act, the Department shall administer and manage all conservation
 
 #### 17C General policy under more than one Act
 
-(1) The Director-General may from time to time prepare and recommend for approval by the Minister a general statement of policy for any area or areas of land or water, or for any natural or historic resources, managed by the Department for the purposes of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md), or this Act, or any of them.
+(1) The Director-General may from time to time prepare and recommend for approval by the Minister a general statement of policy for any area or areas of land or water, or for any natural or historic resources, managed by the Department for the purposes of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), or this Act, or any of them.
 
 (2) Where any part of any such statement of policy is subject to any of the Acts referred to in subsection [(1)](#DLM104297) of this section, it may be approved only in accordance with the relevant approval procedures set out in that Act; and the relevant provisions of that Act shall apply accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Part 3A, comprising sections 17A to 17N, was inserted, as from 10 April 1990, by section [13(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208330) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17C(1): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 
 </details>
 
@@ -1616,7 +1621,7 @@ Subject to this Act, the Department shall administer and manage all conservation
 
 #### 17D Conservation management strategies
 
-(1) The purpose of a conservation management strategy is to implement general policies and establish objectives for the integrated management of natural and historic resources, including any species, managed by the Department under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md), the [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) or this Act, or any of them, and for recreation, tourism, and other conservation purposes.
+(1) The purpose of a conservation management strategy is to implement general policies and establish objectives for the integrated management of natural and historic resources, including any species, managed by the Department under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) or this Act, or any of them, and for recreation, tourism, and other conservation purposes.
 
 (2) Within 5 years after the commencement of this section, such conservation management strategies as may be necessary to establish such objectives for all areas managed by the Department shall be prepared by the Director-General for approval by the Conservation Authority in accordance with section [17F](#DLM104608) of this Act.
 
@@ -1639,6 +1644,7 @@ Subject to this Act, the Department shall administer and manage all conservation
 <details><summary>Amendment history</summary>
 
 - Part 3A, comprising sections 17A to 17N, was inserted, as from 10 April 1990, by section [13(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208330) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17D(1): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Subsection (1) was amended, as from 27 February 2000, by section [49](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53193) Hauraki Gulf Marine Park Act 2000 (2000 No 1) by inserting the words “Hauraki Gulf Marine Park Act 2000”.
 - Subsection (8) was amended, as from 1 July 1996, by section [4](../1996/1-conservation-amendment-act-1996.md#DLM372892) Conservation Amendment Act 1996 (1996 No 1) by inserting, after the words “have regard to”, the words “any relevant concessions for the time being in force and to”.
 
@@ -4261,7 +4267,7 @@ Provided that nothing in this subsection applies to sports fish taken legally pu
 - (b) The [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (c) The [Sugar Loaf Islands Marine Protected Area Act 1991](../1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md#DLM228384):
 - (d) The [Waitangi Endowment Act 1932–33](../1932/44-waitangi-endowment-act-193233.md#DLM213292):
-- (e) The [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md):
+- (e) *\[Repealed\]*
 - (f) The [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
 - (g) This Act,—
 
@@ -4274,6 +4280,7 @@ to be either a controlled dog area or an open dog area.
 - Part 5C (comprising sections 26ZS to 26ZZT) was inserted, as from 2 May 1996, by section 3 Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Subsection (1)(a) was amended, as from 25 November 2004, by section [103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) Foreshore and Seabed Act 2004 (2004 No 93) by inserting the words “so far as it is saved by section 30(2) of the Foreshore and Seabed Act 2004” after the expression “1991”.
 - Subsection (1)(ab) was inserted, as from 25 November 2004, by section [103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 26ZS(1)(e): repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 
 </details>
 
@@ -6250,7 +6257,6 @@ Section [6](#DLM104081)
 - The [Mount Egmont Vesting Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/38-mount-egmont-vesting-act-1978.md)
 - The [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 - The [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730)
-- The [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md)
 - The [Ngai Tahu (Tutaepatu Lagoon Vesting) Act 1998](../1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md#DLM425352)
 - The [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800)
 - The [Queenstown Reserves Vesting and Empowering Act 1971](../../local/1971/14-queenstown-reserves-vesting-and-empowering-act-1971.md#DLM69344)
@@ -6274,6 +6280,7 @@ Section [6](#DLM104081)
 - Historic Places Act 1993: this item was substituted for the Historic Places Act 1980 (as from 1 July 1993) by section [118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) Historic Places Act 1993 (1993 No 38).
 - Historic Places Act 1993: this item was repealed, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Nature Conservation Council Act 1962: this item was omitted, as from 19 July 1990, by section [38](../1990/31-conservation-law-reform-act-1990.md#DLM208751) Conservation Law Reform Act 1990 (1990 No 31).
+- Schedule 1 New Zealand Walkways Act 1990: repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - New Zealand Walkways Act 1990: this item was substituted, as from 10 April 1990, for the New Zealand Walkways Act 1975 by section [31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) New Zealand Walkways Act 1990 (1990 No 32).
 - Ngai Tahu (Tutaepatu Lagoon Vesting) Act 1998: this item was inserted, as from 1 June 1998, by section [15](../1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md#DLM425391) Ngai Tahu (Tutaepatu Lagoon Vesting) Act 1998 (1998 No 16).
 - Sand Drift Act 1908: this item was repealed, as from 22 October 2003, by section [4](../2003/65-conservation-amendment-act-2003.md#DLM216552) Conservation Amendment Act 2003 (2003 No 65).
@@ -6502,3 +6509,17 @@ Section [46](#DLM106681)
 | One One Creek Wildlife Management Reserve | Category B | Wildlife Management Area |  |
 | Pye Creek Wildlife Management Reserve | Category B | Wildlife Management Area |  |
 | Wanganui River Flat Wildlife Management Reserve | Category B | Wildlife Management Area |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Conservation Act 1987. It incorporates all the amendments to the Conservation Act 1987 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
