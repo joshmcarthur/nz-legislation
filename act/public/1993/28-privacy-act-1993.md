@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2008
+**Version as at:** 30 September 2008
 
 **Assent:** 17 May 1993
 
@@ -3055,6 +3055,7 @@ Sections [58](#DLM297424), [65](#DLM297438)
 | Dog Control and Hydatids Act 1982 \_\_\_\_ |  |
 | Electoral Act 1956 \_\_\_\_ |  |
 | [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) \_\_\_\_ | Sections [100](87-electoral-act-1993.md#DLM309131), [101](87-electoral-act-1993.md#DLM309133), [103](87-electoral-act-1993.md#DLM309138), [104](87-electoral-act-1993.md#DLM309140), [105](87-electoral-act-1993.md#DLM309141), [106](87-electoral-act-1993.md#DLM309142), [107](87-electoral-act-1993.md#DLM309143), [108](87-electoral-act-1993.md#DLM309144), [109](87-electoral-act-1993.md#DLM309145), [211](87-electoral-act-1993.md#DLM310313), and [212](87-electoral-act-1993.md#DLM310315) |
+| Financial Service Providers (Registration and Dispute Resolution) Act 2008 | [Section 24](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109527) |
 | [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) \_\_\_\_ | Sections [98](../1996/88-fisheries-act-1996.md#DLM396955), [124](../1996/88-fisheries-act-1996.md#DLM397621) |
 | [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) \_\_\_\_ | Sections [5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
 | [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) | section [204](../2003/51-gambling-act-2003.md#DLM209389) |
@@ -3126,6 +3127,7 @@ Sections [58](#DLM297424), [65](#DLM297438)
 - The item relating to the Electoral Act 1956 was repealed, as from 6 December 1995, by the item relating to the Electoral Act 1993, by section [96](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371026) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - The item relating to the Electoral Act 1956 was repealed, as from 6 December 1995, by section [96](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371026) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - The item relating to the Electoral Act 1993 was inserted, as from 6 December 1995, by section [96](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371026) Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Schedule 2 Part 1 Financial Service Providers (Registration and Dispute Resolution) Act 2008: inserted, on 30 September 2008, by [section 81](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109606) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97).
 - The item relating to the Fisheries Act 1996 was inserted, as from 1 October 2001, by section [316](../1996/88-fisheries-act-1996.md#DLM399975) (Schedule 12, Part 4) Fisheries Act 1996 (1996 No 88). *See* clause [2(4)](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
 - The item relating to the Gambling Act 2003 was inserted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
 - The item relating to the Health Practitioners Competence Assurance Act 2003 was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
@@ -3697,13 +3699,15 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 8 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): [section 81](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109606)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
@@ -3713,7 +3717,7 @@ Limited Partnerships Act 2008 (2008 No 1): [section 120](../2008/1-limited-partn
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 296 to 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172335)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Privacy Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) (2007 No 73)
 
