@@ -10,9 +10,9 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2008
+**Version as at:** 30 September 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -266,37 +266,6 @@ meaning of *building*—
 
 **Building work** Work for or in connection with the construction, alteration, demolition, or removal of a *building*; and includes sitework.
 
-**climate zone 1** means—
-
-- (a) all areas that at the close of 30 October 2007 were within the district of one of the following territorial authorities:
-  - (i) Far North District Council:
-  - (ii) Whangarei District Council:
-  - (iii) Kaipara District Council:
-  - (iv) Rodney District Council:
-  - (v) Auckland City Council:
-  - (vi) North Shore City Council:
-  - (vii) Waitakere City Council:
-  - (viii) Manukau City Council:
-  - (ix) Papakura District Council:
-  - (x) Franklin District Council:
-  - (xi) Thames-Coromandel District Council; and
-- (b) all areas in those islands situated in the South Pacific Ocean lying between the 177th and 180th degrees of west longitude and between the 29th and 32nd parallels of south latitude, commonly known as the Kermadec Group; and
-- (c) all areas in other land territories, islands, and islets lying north of the 42nd parallel of south latitude and within the internal waters of New Zealand (as defined by [section 4](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
-
-**climate zone 2** means all areas that at the close of 30 October 2007—
-
-- (a) were in any land territories, islands, and islets lying within the internal waters of New Zealand (as defined by [section 4](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977); and
-- (b) did not fall within *climate zone 1* or *climate zone 3*
-
-**climate zone 3** means—
-
-- (a) all areas in the North Island that at the close of 30 October 2007 were within the districts of one of the following territorial authorities:
-  - (i) Taupo District Council:
-  - (ii) Ruapehu District Council; and
-- (b) all areas north of 39°50′ south latitude that at the close of 30 October 2007 were within the district of the Rangitikei District Council; and
-- (c) all areas in the South Island; and
-- (d) the Chatham Islands, Stewart Island, and all other land territories, islands, and islets lying between the 162nd degree of east longitude and the 173rd degree of west longitude and between the 42nd and 53rd parallels of south latitude
-
 **Code compliance certificate** means a certificate to that effect issued by a *territorial authority* or a *building certifier* pursuant to section 43 of the Act.
 
 **Combustion appliance** A slow combustion stove, a free standing metal cone fireplace, a cast iron pot belly stove, an oil burning space heater, or a vented gas burning heater.
@@ -308,34 +277,6 @@ meaning of *building*—
 **Construct** In relation to a *building*, includes to build, erect, prefabricate, and relocate; and **construction** has a corresponding meaning.
 
 **Contaminant** has the meaning ascribed to it by the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
-
-**cool location** means a location in New Zealand where the *degree-day total* is 920 or more
-
-<details><summary>Amendment history</summary>
-
-- cool location: this definition was inserted as from 29 December 2000, by regulation 3(2) Building Amendment Regulations 2000 (SR 2000/119).
-
-</details>
-
-**degree-day**, in relation to any location on any day,—
-
-- (a) if a base temperature of 15°C is greater than the mean of the maximum and minimum outdoor temperatures at that location on that day, means the number of degrees Celsius by which that base temperature is greater than that mean:
-- (b) if a base temperature of 15°C is not greater than the mean of the maximum and minimum outdoor temperatures at that location on that day, means 0
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1, clause A2, of the original definition of Degree-day was inserted, as from 22 December 1994, by regulation 3(2)(d) Building Regulations 1992, Amendment No 1 (SR 1994/263).
-- degree-day: this definition was substituted as from 29 December 2000, by regulation 3(2) Building Amendment Regulations 2000 (SR 2000/119).
-
-</details>
-
-**degree-day total**, in relation to any location, means the sum of the *degree-days* for that location for the period of 1 May to 31 August, as derived from *Average Degree-day Tables—Selected NZ Stations* (Miscellaneous Publication 159, 1978 of the New Zealand Meteorological Service)
-
-<details><summary>Amendment history</summary>
-
-- degree-day total: this definition was inserted as from 29 December 2000, by regulation 3(2) Building Amendment Regulations 2000 (SR 2000/119).
-
-</details>
 
 **Drain** A pipe normally laid below ground level including fittings and equipment and intended to convey *foul water* or *surface water* to an *outfall*.
 
@@ -444,16 +385,6 @@ meaning of *building*—
 </details>
 
 **Occupied space** Any space within a *building* in which a person will be present from time to time during the *intended use* of the *building*.
-
-**old measure building performance index**, in relation to a *building*, means the energy from a *network utility operator* or a depletable resource (measured in kilowatt-hours per square metre of *floor area* and per *degree-day*, and calculated using the Building Research Association of New Zealand's Annual Loss Factor Design Manual 1990 or some other method that can be correlated with that manual) needed to maintain the *building* at a constant internal temperature for the period from 1 May to the close of 31 August under the following standard conditions
-
-- (a) a continuous temperature of 20°C throughout the *building*:
-- (b) an air change rate of 1 change per hour or the actual air leakage rate, whichever is the greater:
-- (c) a heat emission contribution arising from internal heat sources for that period of 1000 kilowatt-hours for the first 50 m<sup>2</sup> of *floor area*, and 10 kilowatt-hours for every additional square metre of *floor area*:
-- (d) no allowance for—
-  - (i) carpets; or
-  - (ii) blinds, curtains, or drapes, on windows:
-- (e) windows to have a shading coefficient of 0.6 (made up of 0.8 for windows and recesses and 0.75 for site shading)
 
 **Open path** That part of an *escape route* (including dead ends) not protected by *fire* or *smoke separations*, and which terminates at a *final exit* or *exitway*.
 
@@ -584,14 +515,6 @@ and includes any road.
 
 **wall area**, in relation to a *building*, means the area (expressed in square metres) of internally exposed external walls, including any door openings, of the *building*
 
-**warm location** means a location in New Zealand where the *degree-day total* is less than 920.
-
-<details><summary>Amendment history</summary>
-
-- warm location: this definition was inserted as from 29 December 2000, by regulation 3(2) Building Amendment Regulations 2000 (SR 2000/119).
-
-</details>
-
 **Water main** A water supply pipe that is under the control of, or maintained by a *network utility operator*.
 
 **Water supply system** Pipes, fittings and tanks used or intended to be used for the storage and reticulation of water from a *water main* or other water source, to *sanitary fixtures*, *sanitary appliances* and fittings within a *building*.
@@ -607,17 +530,21 @@ and includes any road.
 - Schedule 1 clause A2 **approved temperature data**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **building performance index**: revoked, on 31 October 2007, by [regulation 4(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **building performance index (BPI)**: inserted, on 31 October 2007, by [regulation 4(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
-- Schedule 1 clause A2 **climate zone 1**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
-- Schedule 1 clause A2 **climate zone 2**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
-- Schedule 1 clause A2 **climate zone 3**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **climate zone 1**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **climate zone 2**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **climate zone 3**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **cool location**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **degree-day**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **degree-day total**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **floor area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating degrees**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating degrees total**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating energy**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating month**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
-- Schedule 1 clause A2 **old measure building performance index**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **old measure building performance index**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **total wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **warm location**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 
 </details>
 
@@ -1739,11 +1666,9 @@ and includes any road.
 | **H1.3.1** The *building* envelope enclosing spaces where the temperature or humidity (or both) are modified must be constructed to— |  |
 | (a) provide *adequate thermal resistance*; and |  |
 | (b) limit uncontrollable airflow. |  |
-| **H1.3.2C** *Buildings* must be constructed to ensure that,— | Performance H1.3.2C applies only to *Housing*. |
-| (a) if they are *buildings* in *climate zone 2* or *climate zone 3*, their *building performance index* does not exceed 1.55; and |  |
-| (b) if they are *buildings* in *climate zone 1* and are in a *warm location*, their *old measure building performance index* does not exceed 0.13; and |  |
-| (c) if they are *buildings* in *climate zone 1* and are in a *cool location*, their *old measure building performance index* does not exceed 0.12. |  |
-| **H1.3.2D** For the purpose of performance H1.3.2C, a *building* partly in *climate zone 2* and partly in *climate zone 1* must be treated as if it were a building in *climate zone 1*. |  |
+| H1.3.2C<br>*Revoked* |  |
+| H1.3.2D<br>*Revoked*<br>. |  |
+| **H1.3.2E** *Buildings* must be constructed to ensure that their *building performance index* does not exceed 1.55. | Performance H1.3.2E applies only to *Housing*. |
 | **H1.3.3** Account must be taken of physical conditions likely to affect energy performance of *buildings*, including— |  |
 | (a) the thermal mass of *building elements*; and |  |
 | (b) the building orientation and shape; and |  |
@@ -1762,10 +1687,13 @@ and includes any road.
 
 - Clause H1 was substituted, as from 29 December 2000, by regulation 5 Building Amendment Regulations 2000 (SR 2000/119).
 - Schedule 1 clause H1.3.2: revoked, on 31 October 2007, by [regulation 5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
-- Schedule 1 clause H1.3.2A: revoked, on 31 October 2007, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
-- Schedule 1 clause H1.3.2B: revoked, on 31 October 2007, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
-- Schedule 1 clause H1.3.2C: inserted, on 31 October 2007, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
-- Schedule 1 clause H1.3.2D: inserted, on 31 October 2007, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2A: revoked, on 30 June 2008, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2B: revoked, on 30 June 2008, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2C: revoked, on 30 September 2008, by [regulation 7(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2C: inserted, on 30 June 2008, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2D: revoked, on 30 September 2008, by [regulation 7(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2D: inserted, on 30 June 2008, by [regulation 6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause H1.3.2E: inserted, on 30 September 2008, by [regulation 7(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 
 </details>
 
@@ -1840,11 +1768,11 @@ Date of notification in *Gazette*: 16 August 2007.
 
 ### 1 General
 
-This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the Building Regulations 1992 as at 30 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the Building Regulations 1992 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
