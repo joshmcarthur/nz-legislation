@@ -9,9 +9,9 @@ assent: "1979-11-02"
 
 # Litter Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 30 September 2008
 
 **Assent:** 2 November 1979
 
@@ -87,17 +87,9 @@ This Act may be cited as the Litter Act 1979.
 - (i) Any cemetery within the meaning of section [2](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078):
 - (j) Any land vested in or controlled by any local authority (within the meaning of section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)) or the Crown, being land that is not occupied pursuant to any lease, licence, or other authority by any private person:
 - (k) Any National Park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
-- (l) Any other place whether public or private in the open air, including any walkway within the meaning of section 2 of the New Zealand Walkways Act 1975, to which the public has access, whether with or without payment of any fee,—
+- (l) Any other place whether public or private in the open air, including any walkway within the meaning of [section 4](../2008/101-walking-access-act-2008.md#DLM1244023) of the Walking Access Act 2008, to which the public has access, whether with or without payment of any fee,—
 
 but does not include any site for the disposal of litter, or any receptacle installed in any such public place pursuant to this Act or any other Act
-
-<details><summary>Amendment history</summary>
-
-- Public place: paragraph (g) of this definition was substituted, as from 1 April 1987, by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
-- Public place: paragraph (j) of this definition was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “section 5(1) of the Local Government Act 2002” for the words “section 2 of the Local Authorities Loans Act 1956”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Public place: paragraph (k) of this definition was amended, as from 1 April 1981, by section [80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66) by substituting the words “National Parks Act 1980” for the words “National Parks Act 1952”.
-
-</details>
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -124,6 +116,10 @@ but does not include any site for the disposal of litter, or any receptacle inst
 - Section 2(1) **public authority** paragraph (a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Public authority: paragraph (a) of this definition was amended, as from 1 April 1981, by section [80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66) by omitting the words “a Board constituted under section 15 of the National Parks Act 1952”.
 - Public Authority: the words “Transit New Zealand” in paragraph (a) were substituted, as from 1 October 1989, for the words “National Roads Board” pursuant to section [116(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75). This amendment was repealed, as from 1 July 1996, by section [29](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368384) Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Public place: paragraph (g) of this definition was substituted, as from 1 April 1987, by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
+- Public place: paragraph (j) of this definition was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “section 5(1) of the Local Government Act 2002” for the words “section 2 of the Local Authorities Loans Act 1956”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Public place: paragraph (k) of this definition was amended, as from 1 April 1981, by section [80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66) by substituting the words “National Parks Act 1980” for the words “National Parks Act 1952”.
+- Section 2(1) **public place** paragraph (l): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
 </details>
 
@@ -184,7 +180,7 @@ Keep New Zealand Beautiful Incorporated shall be the body primarily responsible 
 - (c) Every warranted officer within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
 - (d) Every officer within the meaning of section [93(5)](../1977/66-reserves-act-1977.md#DLM444968) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) while he is acting in the exercise of his powers or the discharge of his duties in any public, nature, or scientific reserve (being in each case a reserve to which this Act applies) in respect of which he is for the time being authorised to act:
 - (e) Every harbourmaster appointed under section 7 or section 42 of the Harbours Act 1950 or pursuant to the Lake Taupo Regulations 1976 while acting in the exercise of his powers or the discharge of his duties in the harbour in respect of which he was appointed:
-- (f) Every ranger within the meaning of the New Zealand Walkways Act 1975 while he is acting in the exercise of his powers and the discharge of his duties on any walkway:
+- (f) every enforcement officer and honorary enforcement officer within the meaning of the [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) while that officer is acting in the exercise of his or her powers and the discharge of his or her duties on any walkway:
 - (g) Any officer appointed pursuant to section [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or section [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and any ranger appointed pursuant to section [38](../1953/31-wildlife-act-1953.md#DLM277803) of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
 - (h) Every ranger appointed under section [40](../1980/66-national-parks-act-1980.md#DLM37984) of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) while he is acting in the exercise of his powers and the discharge of his duties in any National Park in respect of which he is authorised to act:
 - (j) *\[Repealed\]*
@@ -198,6 +194,7 @@ Keep New Zealand Beautiful Incorporated shall be the body primarily responsible 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(c) was substituted, as from 1 April 1987, by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
+- Section 6(1)(f): substituted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Subsection (1)(g) was amended, as from 19 March 1990, by section [3](../1990/9-litter-amendment-act-1990.md#DLM203545) Litter Amendment Act 1990 (1990 No 9) by substituting the words “section 76 or section 77 of the Fisheries Act 1983” for the words “section 79 of the Fisheries Act 1908”.
 - Subsection (1)(h) was substituted, as from 1 April 1981, by section [80(1)](../1980/66-national-parks-act-1980.md#DLM38526) National Parks Act 1980 (1980 No 66).
 - Subsection (1)(j) was repealed, as from 1 April 1987, by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
@@ -626,12 +623,14 @@ Section [14(4)](#DLM33463)
 
 ### 1 General
 
-This is an eprint of the Litter Act 1979. It incorporates all the amendments to the Litter Act 1979 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Litter Act 1979. It incorporates all the amendments to the Litter Act 1979 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Walking Access Act 2008 (2008 No 101) [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
