@@ -9,11 +9,23 @@ assent: "1990-04-10"
 
 # New Zealand Walkways Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/32-new-zealand-walkways-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/32-new-zealand-walkways-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/32/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/32-new-zealand-walkways-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/32-new-zealand-walkways-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/32/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2008
 
 **Assent:** 10 April 1990
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Department of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Walkways Act 1990: repealed, on 30 September 2008, by [section 81](../2008/101-walking-access-act-2008.md#DLM1244215) of the Walking Access Act 2008 (2008 No 101).
+
+</details>
 
 An Act to consolidate and amend the law relating to walkways in New Zealand
 
@@ -566,3 +578,92 @@ The New Zealand Walkway Commission and every District Walkway Committee establis
 - The words “Sport, Fitness, and Leisure” were substituted, as from 1 July 1992, for the words “Recreation and Sport” by section [2(1)](../1992/18-sport-fitness-and-leisure-amendment-act-1992.md#DLM259694) Sport, Fitness and Leisure Amendment Act 1992 (1992 No 18).
 
 </details>
+
+**Walking Access Act 2008**
+
+2008-09-29
+
+see section 2
+
+#### 1 Title
+
+This Act is the Walking Access Act 2008.
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 4 Compliance, enforcement, and miscellaneous provisions
+
+### Subpart 3 Miscellaneous provisions
+
+### Transitional provisions
+
+#### 72 Existing controlling authorities of walkways to continue
+
+(1) An entity that, immediately before the commencement of this Act, is a controlling authority appointed under [section 11](#DLM209931) of the New Zealand Walkways Act 1990 is to be treated as a controlling authority appointed under [section 35](../2008/101-walking-access-act-2008.md#DLM1244147) of this Act.
+
+(2) If an administering authority or the Minister of Conservation is, immediately before the commencement of this Act, still deemed to be a controlling authority under [section 11(3)](#DLM209931) or (4) of the New Zealand Walkways Act 1990, the administering authority or the Minister is to be treated as having become a controlling authority under [section 36](../2008/101-walking-access-act-2008.md#DLM1244148) of this Act.
+
+<a id="DLM1655408"></a>
+
+#### 73 Easements, leases, and agreements to vest in Commission
+
+(1) On the commencement of this Act, all easements, leases, and agreements entered into for the purposes of the [New Zealand Walkways Act 1990](#DLM209477) and in existence immediately before the commencement of this Act vest in the Commission.
+
+(2) If an enactment provides for an easement to be granted or provided to the Crown under the [New Zealand Walkways Act 1990](#DLM209477), and the easement has not been granted or provided on the commencement of this Act, it must instead be granted or provided to the Commission as grantee.
+
+(3) However, the Crown and the Commission are, together and separately, subject to any obligation or liability to which—
+
+- (a) the Crown was subject, immediately before the commencement of this Act, under an easement, lease, or agreement referred to in subsection (1); and
+- (b) the Commission is subject under an easement referred to in subsection (2)  when that easement is granted or provided to the Commission.
+
+(4) The Crown is not in breach of any obligation referred to in subsection (3) as long as it takes all reasonable steps to satisfy the obligation.
+
+(5) Subsections (1) and (2) have effect whether or not any enactment, deed, or agreement permits, or requires consent to, those matters.
+
+(6) This section is subject to [section 74](../2008/101-walking-access-act-2008.md#DLM1244209).
+
+<a id="DLM1655409"></a>
+
+#### 74 Agreements made under New Zealand Walkways Act 1990
+
+(1) This section applies to all agreements—
+
+- (a) made under [section 16(1)(a)](#DLM209936) of the New Zealand Walkways Act 1990; and
+- (b) that were in existence immediately before the commencement of this Act.
+
+(2) The agreements referred to in subsection (1) are administered by the Minister of Conservation.
+
+<a id="DLM1655410"></a>
+
+#### 75 Grants and gifts to Commission
+
+(1) All money received under [section 18](#DLM209938) of the New Zealand Walkways Act 1990 and held in the Department of Conservation Grants and Gifts Trust Account (a Trust Bank Account established under [section 67](../1989/44-public-finance-act-1989.md#DLM162983) of the Public Finance Act 1989) immediately before the commencement of this Act—
+
+- (a) vests in the Commission; and
+- (b) must be applied for the purposes for which the money was granted or gifted.
+
+(2) The vesting referred to in subsection (1)(a) occurs on the commencement of this Act.
+
+<a id="DLM1655411"></a>
+
+#### 76 Liability of Commission
+
+(1) The Commission is not liable for acts or omissions of any person under the [New Zealand Walkways Act 1990](#DLM209477).
+
+(2) However, a proceeding commenced under the [New Zealand Walkways Act 1990](#DLM209477) that, immediately before the commencement of this Act, is pending by or against the Director-General of Conservation may be carried on, completed, or enforced by or against the Director-General of Conservation as if that Act had not been repealed.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the New Zealand Walkways Act 1990. It incorporates all the amendments to the New Zealand Walkways Act 1990 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Walking Access Act 2008 (2008 No 101): [section 81](../2008/101-walking-access-act-2008.md#DLM1244215)
