@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2008-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 29 November 1988
 
@@ -360,6 +360,12 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 
   at the rate so specified.
 
+- (j) in the case of goods—
+  - (i) being the produce or manufacture of China; and
+  - (ii) being goods included in a Tariff item in respect of which a rate of duty is specified after the abbreviation “CN” in the column headed “Preferential Tariff”,—
+
+  at the rate so specified.
+
 (1A) For the purposes of subsection [(1)(e)(i)](#DLM137077) of this section, any certificate given by the Secretary of Foreign Affairs and Trade to the effect that any country is or is not one in relation to which, at the time of the importation or entry of the goods into New Zealand, the South Pacific Regional Trade and Economic Co-operation Agreement was in force shall be conclusive evidence of that fact.
 
 (1B) Any Court or any person acting judicially to which or to whom, in any proceeding, any certificate under subsection [(1A)](#DLM137077) of this section is produced shall take judicial notice of the signature on it of the Secretary of Foreign Affairs and Trade.
@@ -403,6 +409,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 - Subsection (1)(e)(i) was substituted, as from 23 February 1995, by section 3(2) Tariff Amendment Act 1994 (1994 No 163). *See* regulation [2](../../../secondary-legislation/pco-drafted/1995/2-tariff-amendment-act-commencement-order-1995.md#DLM198552) [Tariff Trade Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/2-tariff-amendment-act-commencement-order-1995.md#DLM198547) (SR 1995/2).
 - Subsection (1)(h) was inserted, as from 1 July 2005, by section [4](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353725) Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Subsection (1)(i) was inserted, as from 1 May 2006, by section [6(1)](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370790) Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
+- Section 7(1)(j): added, on 1 October 2008, by [section 5](../2008/49-tariff-amendment-act-2008.md#DLM1314223) of the Tariff Amendment Act 2008 (2008 No 49).
 - Subsections (1A) to (1C) were inserted, as from 23 February 1995, by section 3(3) Tariff Amendment Act 1994 (1994 No 163). *See* regulation [2](../../../secondary-legislation/pco-drafted/1995/2-tariff-amendment-act-commencement-order-1995.md#DLM198552) [Tariff Trade Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/2-tariff-amendment-act-commencement-order-1995.md#DLM198547) (SR 1995/2).
 - Subsections (5) to (7) were inserted, as from 1 May 2006, by section [6(2)](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370790) Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 
@@ -556,9 +563,14 @@ For the purposes of this Act—
 
 In this section and sections [15B to 15H](#DLM137516), unless the context otherwise requires,—
 
+**China FTA** means the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008
+
 **directly competitive goods**, in relation to any goods, means goods that, as a matter of fact and commercial common sense, are substitutable for imported goods
 
-**free trade agreement** means the New Zealand-Thailand Closer Economic Partnership Agreement done at Bangkok on 19 April 2005
+**free trade agreement** means—
+
+- (a) the Thai FTA; or
+- (b) the China FTA
 
 **industry**, in relation to any goods, means—
 
@@ -574,11 +586,16 @@ In this section and sections [15B to 15H](#DLM137516), unless the context otherw
 
 **serious injury** means a significant overall impairment in the position of a domestic industry
 
+**Thai FTA** means the New Zealand–Thailand Closer Economic Partnership Agreement done at Bangkok on 19 April 2005
+
 **transitional safeguard measure** means a transitional safeguard measure applied under section [15F](#DLM137524).
 
 <details><summary>Amendment history</summary>
 
 - Sections 15A to 15H were inserted, as from 1 July 2005, by section [7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15A **China FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15A **free trade agreement**: substituted, on 1 October 2008, by [section 7(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15A **Thai FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
 
 </details>
 
@@ -586,7 +603,7 @@ In this section and sections [15B to 15H](#DLM137516), unless the context otherw
 
 #### 15B Chief executive may undertake transitional safeguard investigation
 
-(1) The chief executive may undertake a transitional safeguard investigation to ascertain whether goods that have been subject to tariff reduction or removal after the entry into force of the free trade agreement—
+(1) The chief executive may undertake a transitional safeguard investigation to ascertain whether goods that have been subject to tariff reduction or removal after the entry into force of a free trade agreement—
 
 - (a) are being imported in increased quantities (in absolute terms or relative to domestic production); and
 - (b) are causing, or threatening to cause, serious injury to an industry producing a like or directly competitive good.
@@ -596,11 +613,13 @@ In this section and sections [15B to 15H](#DLM137516), unless the context otherw
 - (a) either—
   - (i) after receiving a written request by or on behalf of an industry concerned, if the chief executive is satisfied that the request contains evidence to justify the investigation; or
   - (ii) on his or her own initiative; and
-- (b) only if the free trade agreement provides for the application of a transitional safeguard measure.
+- (b) only if the relevant free trade agreement provides for the application of a transitional safeguard measure.
 
 <details><summary>Amendment history</summary>
 
 - Sections 15A to 15H were inserted, as from 1 July 2005, by section [7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15B(1): amended, on 1 October 2008, by [section 8(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314234) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15B(2)(b): amended, on 1 October 2008, by [section 8(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314234) of the Tariff Amendment Act 2008 (2008 No 49).
 
 </details>
 
@@ -684,8 +703,8 @@ When the chief executive is investigating, for the purposes of section [15B](#DL
 (4) The Minister must ensure that—
 
 - (a) any transitional safeguard measure is applied only to the extent necessary to prevent or remedy serious injury and facilitate adjustment; and
-- (b) the nature, rate, extent, and duration of the transitional safeguard measure is consistent with New Zealand's international obligations as a party to the free trade agreement; and
-- (c) any transitional safeguard measure is consistent with the provisions of the free trade agreement; and
+- (b) the nature, rate, extent, and duration of the transitional safeguard measure is consistent with New Zealand's international obligations as a party to the relevant free trade agreement; and
+- (c) any transitional safeguard measure is consistent with the provisions of the relevant free trade agreement; and
 - (d) any transitional safeguard measure is not inconsistent with New Zealand's other international obligations.
 
 (5) The Minister's decision to apply a transitional safeguard measure must be published as soon as practicable in the *Gazette*.
@@ -695,6 +714,8 @@ When the chief executive is investigating, for the purposes of section [15B](#DL
 <details><summary>Amendment history</summary>
 
 - Sections 15A to 15H were inserted, as from 1 July 2005, by section [7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15F(4)(b): amended, on 1 October 2008, by [section 9(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314235) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15F(4)(c): amended, on 1 October 2008, by [section 9(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314235) of the Tariff Amendment Act 2008 (2008 No 49).
 
 </details>
 
@@ -702,10 +723,14 @@ When the chief executive is investigating, for the purposes of section [15B](#DL
 
 #### 15G Extension of transitional safeguard measure
 
-The Minister may extend the transitional safeguard measure applied under section [15F](#DLM137524) if the extension is consistent with New Zealand's international obligations.
+The Minister may extend a transitional safeguard measure applied under [section 15F](#DLM137524) if the extension is—
+
+- (a) consistent with the provisions of the relevant free trade agreement; and
+- (b) not inconsistent with New Zealand's other international obligations.
 
 <details><summary>Amendment history</summary>
 
+- Section 15G: substituted, on 1 October 2008, by [section 10](../2008/49-tariff-amendment-act-2008.md#DLM1314236) of the Tariff Amendment Act 2008 (2008 No 49).
 - Sections 15A to 15H were inserted, as from 1 July 2005, by section [7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 
 </details>
@@ -716,10 +741,12 @@ The Minister may extend the transitional safeguard measure applied under section
 
 (1) Following the initiation of an investigation under section [15B](#DLM137516), the Minister may make a determination that there are grounds for applying a provisional transitional safeguard measure if he or she is satisfied that—
 
-- (a) goods that have been subject to tariff reduction or removal after the entry into force of the free trade agreement—
+- (a) goods that have been subject to tariff reduction or removal after the entry into force of the relevant free trade agreement—
   - (i) are being imported in increased quantities (in absolute terms or relative to domestic production); and
   - (ii) are causing, or threatening to cause, serious injury to an industry producing a like or directly competitive good; and
-- (b) there exist highly unusual and critical circumstances; and
+- (b) there exist,—
+  - (i) in relation to a provisional transitional safeguard measure to be applied under the Thai FTA, highly unusual and critical circumstances; or
+  - (ii) in relation to a provisional transitional safeguard measure to be applied under the China FTA, critical circumstances; and
 - (c) the delay in applying a transitional safeguard measure under section [15F](#DLM137524) would cause serious injury to the industry which would be difficult to repair.
 
 (2) A provisional transitional safeguard measure applies on and from—
@@ -732,8 +759,8 @@ The Minister may extend the transitional safeguard measure applied under section
 (4) The Minister must ensure that—
 
 - (a) any provisional transitional safeguard measure is applied only to the extent necessary to prevent or remedy serious injury and facilitate adjustment; and
-- (b) the nature, rate, extent, and duration of the provisional transitional safeguard measure is consistent with New Zealand's international obligations as a party to the free trade agreement; and
-- (c) any provisional transitional safeguard measure is consistent with the provisions of the free trade agreement; and
+- (b) the nature, rate, extent, and duration of the provisional transitional safeguard measure is consistent with New Zealand's international obligations as a party to the relevant free trade agreement; and
+- (c) any provisional transitional safeguard measure is consistent with the provisions of the relevant free trade agreement; and
 - (d) any provisional transitional safeguard measure is not inconsistent with New Zealand's other international obligations.
 
 (5) The Minister's decision to apply a provisional transitional safeguard measure must be published as soon as practicable in the *Gazette*.
@@ -751,6 +778,10 @@ The Minister may extend the transitional safeguard measure applied under section
 <details><summary>Amendment history</summary>
 
 - Sections 15A to 15H were inserted, as from 1 July 2005, by section [7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15H(1)(a): amended, on 1 October 2008, by [section 11(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(1)(b): substituted, on 1 October 2008, by [section 11(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(4)(b): amended, on 1 October 2008, by [section 11(3)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(4)(c): amended, on 1 October 2008, by [section 11(4)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 
 </details>
 
@@ -830,6 +861,12 @@ Section [3](#DLM137062)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 note 2: substituted, on 1 October 2008, by [section 4(1)](../2008/62-tariff-amendment-act-no-2-2008.md#DLM1583701) of the Tariff Amendment Act (No 2) 2008 (2008 No 62).
+- Schedule 1: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md#DLM1621106) of the Tariff Amendment Order (No 2) 2008 (SR 2008/337)
+- Schedule 1: amended, on 1 October 2008, by [section 4(2)](../2008/62-tariff-amendment-act-no-2-2008.md#DLM1583701) of the Tariff Amendment Act (No 2) 2008 (2008 No 62).
+- Schedule 1: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md#DLM1511200) of the Tariff (Other Spirits Restructure) Amendment Order 2008 (SR 2008/259).
+- Schedule 1: amended, on 1 October 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md#DLM1511200) of the Tariff (Other Spirits Restructure) Amendment Order 2008 (SR 2008/259).
+- Schedule 1: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/221-tariff-amendment-order-2008.md#DLM1465800) of the Tariff Amendment Order 2008 (SR 2008/221).
 - Schedule 1: amended, on 6 June 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359906) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
 - Schedule 1: amended, on 6 June 2008, by [clause 4(a)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
 - Schedule 1: amended, on 6 June 2008, by [clause 4(b)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
@@ -878,13 +915,23 @@ Section [18(2)](#DLM137536)
 
 ### 1 General
 
-This is an eprint of the Tariff Act 1988. It incorporates all the amendments to the Tariff Act 1988 as at 6 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 31 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tariff Act 1988. It incorporates all the amendments to the Tariff Act 1988 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 31 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Tariff Amendment Order (No 2) 2008](../../../secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md#DLM1621100) (SR 2008/337)
+
+[Tariff Amendment Act (No 2) 2008](../2008/62-tariff-amendment-act-no-2-2008.md#DLM1583302) (2008 No 62)
+
+[Tariff (Other Spirits Restructure) Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md#DLM1511200) (SR 2008/259)
+
+[Tariff Amendment Act 2008](../2008/49-tariff-amendment-act-2008.md#DLM1314200) (2008 No 49)
+
+[Tariff Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/221-tariff-amendment-order-2008.md#DLM1465800) (SR 2008/221)
 
 [Tariff (Concession Reference Number 80) Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359900) (SR 2008/154)
 
