@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 31 March 1987
 
@@ -4600,7 +4600,7 @@ The Director-General may amend or revoke any dog control permit issued under sec
 
 (1) Any person being—
 
-- (a) A member of the Police; or
+- (a) A Police employee; or
 - (b) A warranted officer; or
 - (c) An officer or employee of the Department; or
 - (d) A Customs Officer; or
@@ -4615,6 +4615,7 @@ may, in the course of his or her official duties or in the course of his or her 
 <details><summary>Amendment history</summary>
 
 - Part 5C (comprising sections 26ZS to 26ZZT) was inserted, as from 2 May 1996, by section 3 Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZZK(1)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -6514,7 +6515,7 @@ Section [46](#DLM106681)
 
 ### 1 General
 
-This is an eprint of the Conservation Act 1987. It incorporates all the amendments to the Conservation Act 1987 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Conservation Act 1987. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -6523,3 +6524,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
