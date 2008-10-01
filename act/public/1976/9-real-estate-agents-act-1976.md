@@ -9,9 +9,9 @@ assent: "1976-08-27"
 
 # Real Estate Agents Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/9/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/9-real-estate-agents-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/9/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 27 August 1976
 
@@ -2343,7 +2343,7 @@ Provided that he or she shall not exercise the power conferred by section [89](#
 
 (4) The person so appointed to make any examination of accounts for the purposes of this section shall not, otherwise than in the course of his or her report to the Council, communicate to any person any matter that may come to his or her knowledge in the course of his or her examination.
 
-(5) The Council shall consider the report in committee, but may disclose the contents to any member of the Police, or to the Council of the Institute of Chartered Accountants of New Zealand.
+(5) The Council shall consider the report in committee, but may disclose the contents to any Police employee, or to the Council of the Institute of Chartered Accountants of New Zealand.
 
 (6) No member or officer of the Council shall communicate to any person any information disclosed in the report, except in the performance of his or her duty.
 
@@ -2352,6 +2352,7 @@ Provided that he or she shall not exercise the power conferred by section [89](#
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants Act 1996 )” for the words “member of the New Zealand Society of Accountants”.
+- Section 91(5): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (5) was amended, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words “Institute of Chartered Accountants of New Zealand” for the words “New Zealand Society of Accountants”.
 - See section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/12-real-estate-agents-amendment-act-1992.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/12-real-estate-agents-amendment-act-1992.md) and [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/12-real-estate-agents-amendment-act-1992.md) Real Estate Agents Amendment Act 1992 (1992 No 12) for the following amendments, as from 23 March 1992:—
 - “insertion of “or she” after “He” and “he””: section 91(3).
@@ -3054,12 +3055,14 @@ Sections [76(1)](#DLM438557), [78](#DLM438564), [79(1)](#DLM438566), [123](#DLM4
 
 ### 1 General
 
-This is an eprint of the Real Estate Agents Act 1976. It incorporates all the amendments to the Real Estate Agents Act 1976 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Real Estate Agents Act 1976. It incorporates all the amendments to the Real Estate Agents Act 1976 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [sections 340](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367834) and [341](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367835)
