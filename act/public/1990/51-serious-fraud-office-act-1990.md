@@ -9,23 +9,25 @@ assent: "1990-07-03"
 
 # Serious Fraud Office Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 3 July 1990
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** 3 July 1990
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the \[Ministry of Justice\].
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
 
 An Act—
 
-- (a) To facilitate the detection and investigation by the Serious Fraud Office of cases of serious or complex fraud; and
-- (b) To enable proceedings relating to such fraud to be taken expeditiously; and
-- (c) To provide for matters incidental upon the establishment of the Serious Fraud Office
+- (a) to facilitate the detection and investigation by the Serious Fraud Office of cases of serious or complex fraud; and
+- (b) to enable proceedings relating to such fraud to be taken expeditiously; and
+- (c) to provide for matters incidental upon the establishment of the Serious Fraud Office
 
 <a id="DLM210994"></a>
 
@@ -39,70 +41,66 @@ This Act may be cited as the Serious Fraud Office Act 1990.
 
 In this Act, unless the context otherwise requires,—
 
-**Corporation** means a body of persons, whether incorporated or not, and whether incorporated or established in New Zealand or elsewhere
+**corporation** means a body of persons, whether incorporated or not, and whether incorporated or established in New Zealand or elsewhere
 
-**Designated member** means the Director and any other employee of the Serious Fraud Office who is designated by the Director as a person whose position in the Office enables him or her to exercise the powers conferred by this Act
+**designated member** means the Director and any other employee of the Serious Fraud Office who is designated by the Director as a person whose position in the Office enables him or her to exercise the powers conferred by this Act
 
 **Director** means the Director of the Serious Fraud Office
 
-**Document** means a document in any form whether signed or initialled or otherwise authenticated by its maker or not; and includes—
+**document** means a document in any form whether signed or initialled or otherwise authenticated by its maker or not; and includes—
 
-- (a) Any writing on any material:
-- (b) Any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
-- (c) Any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
-- (d) Any book, map, plan, graph, or drawing:
-- (e) Any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced:
+- (a) any writing on any material:
+- (b) any information recorded or stored by means of any tape recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
+- (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
+- (d) any book, map, plan, graph, or drawing:
+- (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-**Employee**, in relation to the Serious Fraud Office,—
+**employee**, in relation to the Serious Fraud Office,—
 
-- (a) Means the Director and any other person employed by the Serious Fraud Office, whether paid by salary, wages, or otherwise:
-- (b) Includes, for the period of his or her secondment, any person seconded to the Serious Fraud Office from any other Department or other employer:
-- (c) Does not include a person appointed under section [34](#DLM211469) of this Act:
+- (a) means the Director and any other person employed by the Serious Fraud Office, whether paid by salary, wages, or otherwise:
+- (b) includes, for the period of his or her secondment, any person seconded to the Serious Fraud Office from any other department or other employer:
+- (c) does not include a person appointed under [section 34](#DLM211469)
 
-**Information** includes data, documents, and forecasts
+**information** includes data, documents, and forecasts
 
-**Inland Revenue offence** means—
+**inland revenue offence** means—
 
-- (a) Any offence against any Act specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) to the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
-- (b) Any offence against any Act in relation to any tax imposed or payable, or any refund made or claimed, under any of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) to the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-
-<details><summary>Amendment history</summary>
-
-- Inland Revenue offence: amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
-
-</details>
+- (a) any offence against any Act specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994; and
+- (b) any offence against any Act in relation to any tax imposed or payable, or any refund made or claimed, under any of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994
 
 **Judge** means any Judge of the High Court or the District Court
 
-**Member**, in relation to the Serious Fraud Office,—
+**member**, in relation to the Serious Fraud Office,—
 
-- (a) Means any employee of the Serious Fraud Office; and
-- (b) Includes, for the purposes of any particular investigation, any person who is deemed to be a member in accordance with section [34(2)](#DLM211469) of this Act:
+- (a) means any employee of the Serious Fraud Office; and
+- (b) includes, for the purposes of any particular investigation, any person who is deemed to be a member in accordance with [section 34(2)](#DLM211469)
 
-**Person** includes a body of persons whether incorporated or not
+**person** includes a body of persons whether incorporated or not
 
-**Place** includes any premises, building, aircraft, ship, carriage, vehicle, box, or receptacle
+**place** includes any premises, building, aircraft, ship, carriage, vehicle, box, or receptacle
 
-**Prescribed** means prescribed by regulations made under this Act
+**prescribed** means prescribed by regulations made under this Act
 
-**Protected information** means any information that is protected from disclosure—
+**protected information** means any information that is protected from disclosure—
 
-- (a) Under section [36](#DLM211472) of this Act; or
-- (b) Under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); or
-- (c) Under any other Act,—
+- (a) under [section 36](#DLM211472); or
+- (b) under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); or
+- (c) under any other Act,—
 
 but does not include—
 
-- (d) Information that has been lawfully released under any other Act in circumstances where the person to whom it has been released is under no obligation to maintain secrecy in respect of the information; or
-- (e) Information that has ceased to be protected information in accordance with section [43](#DLM211484) of this Act:
+- (d) information that has been lawfully released under any other Act in circumstances where the person to whom it has been released is under no obligation to maintain secrecy in respect of the information; or
+- (e) information that has ceased to be protected information in accordance with [section 43](#DLM211484)
+
+**serious or complex fraud** includes a series of connected incidents of fraud which, if taken together, amount to serious or complex fraud.
 
 <details><summary>Amendment history</summary>
 
-- Protected information: amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
+- Section 2 **Inland Revenue offence** paragraph (a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 **Inland Revenue offence** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 **protected information** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
-
-**Serious or complex fraud** includes a series of connected incidents of fraud which, if taken together, amount to serious or complex fraud.
 
 <a id="DLM211426"></a>
 
@@ -118,7 +116,7 @@ This Act shall bind the Crown.
 
 #### 4 Exercise of powers under this Part
 
-Where the Director has reason to suspect that an investigation into the affairs of any person may disclose serious or complex fraud, the Director may exercise any power conferred by this Part of this Act.
+Where the Director has reason to suspect that an investigation into the affairs of any person may disclose serious or complex fraud, the Director may exercise any power conferred by this Part.
 
 <a id="DLM211429"></a>
 
@@ -126,17 +124,17 @@ Where the Director has reason to suspect that an investigation into the affairs 
 
 (1) The Director may, by notice in writing, require any person, at the time and place specified in the notice,—
 
-- (a) To produce for inspection any documents which are specified in the notice and which the Director has reason to believe may be relevant to any suspected case of serious or complex fraud:
-- (b) To answer, to the best of that person's knowledge and belief, questions with respect to the whereabouts or existence of any further documents that may be relevant to the investigation.
+- (a) to produce for inspection any documents which are specified in the notice and which the Director has reason to believe may be relevant to any suspected case of serious or complex fraud:
+- (b) to answer, to the best of that person's knowledge and belief, questions with respect to the whereabouts or existence of any further documents that may be relevant to the investigation.
 
 (2) Where any document is produced pursuant to this section, the Director may do any one or both of the following things:
 
-- (a) Take copies of the document, or of extracts from the document:
-- (b) Where necessary, require the person producing the document to reproduce, or to assist any person nominated by the Director to reproduce, in usable form, any information recorded or stored in the document.
+- (a) take copies of the document, or of extracts from the document:
+- (b) where necessary, require the person producing the document to reproduce, or to assist any person nominated by the Director to reproduce, in usable form, any information recorded or stored in the document.
 
 (3) Nothing in this section requires any person to supply any other information or to answer any other questions.
 
-(4) Section [18](#DLM211446) of this Act shall apply to any notice given under this section.
+(4) [Section 18](#DLM211446) shall apply to any notice given under this section.
 
 <a id="DLM211430"></a>
 
@@ -146,15 +144,15 @@ Where the Director has reason to suspect that an investigation into the affairs 
 
 (2) Any Judge who, on such an application, is satisfied—
 
-- (a) That there are reasonable grounds for believing—
-  - (i) That a person has failed to produce all of the documents specified in a notice given pursuant to section [5(1)](#DLM211429) of this Act; or
-  - (ii) That a person has failed to answer any question asked pursuant to section [5(1)](#DLM211429) of this Act or that any answer given to any such question is false or misleading in a material particular or is incomplete; or
-  - (iii) That it is not practicable to serve a notice under section [5](#DLM211429) of this Act by reason of the fact that the person cannot be located or is absent from New Zealand or other good cause; and
-- (b) That there are reasonable grounds for believing that there may be, at the place specified in the application, any documents or other thing that may be relevant to an investigation or may be evidence of any offence involving serious or complex fraud,—
+- (a) that there are reasonable grounds for believing—
+  - (i) that a person has failed to produce all of the documents specified in a notice given pursuant to [section 5(1)](#DLM211429); or
+  - (ii) that a person has failed to answer any question asked pursuant to [section 5(1)](#DLM211429) or that any answer given to any such question is false or misleading in a material particular or is incomplete; or
+  - (iii) that it is not practicable to serve a notice under [section 5](#DLM211429) by reason of the fact that the person cannot be located or is absent from New Zealand or other good cause; and
+- (b) that there are reasonable grounds for believing that there may be, at the place specified in the application, any documents or other thing that may be relevant to an investigation or may be evidence of any offence involving serious or complex fraud,—
 
 may issue a warrant in the prescribed form.
 
-(3) Part [3](#DLM211437) of this Act shall apply to any such warrant.
+(3) [Part 3](#DLM211437) shall apply to any such warrant.
 
 <a id="DLM211431"></a>
 
@@ -164,7 +162,7 @@ may issue a warrant in the prescribed form.
 
 #### 7 Exercise of powers under this Part
 
-Where the Director has reasonable grounds to believe that an offence involving serious or complex fraud may have been committed, the Director may exercise any power conferred by this Part of this Act.
+Where the Director has reasonable grounds to believe that an offence involving serious or complex fraud may have been committed, the Director may exercise any power conferred by this Part.
 
 <a id="DLM211433"></a>
 
@@ -172,10 +170,10 @@ Where the Director has reasonable grounds to believe that an offence involving s
 
 For the purpose of determining whether any suspected offence involves serious or complex fraud, the Director may, among other things, have regard to—
 
-- (a) The suspected nature and consequences of the fraud:
-- (b) The suspected scale of the fraud:
-- (c) The legal, factual, and evidential complexity of the matter:
-- (d) Any relevant public interest considerations.
+- (a) the suspected nature and consequences of the fraud:
+- (b) the suspected scale of the fraud:
+- (c) the legal, factual, and evidential complexity of the matter:
+- (d) any relevant public interest considerations.
 
 <a id="DLM211434"></a>
 
@@ -183,30 +181,30 @@ For the purpose of determining whether any suspected offence involves serious or
 
 (1) The Director may, by notice in writing, require—
 
-- (a) Any person whose affairs are being investigated; or
-- (b) Any other person who the Director has reason to believe may have information or documents relevant to an investigation,—
+- (a) any person whose affairs are being investigated; or
+- (b) any other person who the Director has reason to believe may have information or documents relevant to an investigation,—
 
-at the time and place specified in the notice, to do any one or more of the following things:
+at the time and place specified in the notice, to do any 1 or more of the following things:
 
-- (c) To attend before the Director:
-- (d) To answer questions with respect to any matter that the Director has reason to believe may be relevant to the investigation:
-- (e) To supply any information specified in the notice with respect to any matter that the Director has reason to believe may be relevant to the investigation:
-- (f) To produce for inspection any documents which are specified in the notice and which the Director has reason to believe may be relevant to the investigation.
+- (c) to attend before the Director:
+- (d) to answer questions with respect to any matter that the Director has reason to believe may be relevant to the investigation:
+- (e) to supply any information specified in the notice with respect to any matter that the Director has reason to believe may be relevant to the investigation:
+- (f) to produce for inspection any documents which are specified in the notice and which the Director has reason to believe may be relevant to the investigation.
 
-(2) Where any document is produced pursuant to this section, the Director may do any one or more of the following things:
+(2) Where any document is produced pursuant to this section, the Director may do any 1 or more of the following things:
 
-- (a) Retain the original document produced, provided that a copy of the document is taken and returned as soon as practicable thereafter:
-- (b) Take copies of the document, or of extracts from the document:
-- (c) Require the person producing the document to provide an explanation of the history, subject-matter, and contents of the document and to answer any other questions which arise from that explanation and which the Director has reason to believe may be relevant to the investigation:
-- (d) Where necessary, require the person producing the document to reproduce, or to assist any person nominated by the Director to reproduce, in usable form, any information recorded or stored in the document.
+- (a) retain the original document produced, provided that a copy of the document is taken and returned as soon as practicable thereafter:
+- (b) take copies of the document, or of extracts from the document:
+- (c) require the person producing the document to provide an explanation of the history, subject matter, and contents of the document and to answer any other questions which arise from that explanation and which the Director has reason to believe may be relevant to the investigation:
+- (d) where necessary, require the person producing the document to reproduce, or to assist any person nominated by the Director to reproduce, in usable form, any information recorded or stored in the document.
 
 (3) Where any person is required to produce any document pursuant to this section and fails to do so, the Director may require that person to state, to the best of his or her knowledge and belief, where the document is.
 
-(4) Where any person is required to supply any information under this section, and does so by producing a document containing that information, the powers conferred by subsection [(2)](#DLM211434) of this section shall apply in all respects to that document.
+(4) Where any person is required to supply any information under this section, and does so by producing a document containing that information, the powers conferred by subsection (2) shall apply in all respects to that document.
 
 (5) Any person who is required to attend before the Director under this section, shall, before being required to comply with any requirements imposed under this section, be given a reasonable opportunity to arrange for a barrister or solicitor to accompany him or her.
 
-(6) Section [18](#DLM211446) of this Act shall apply to any notice given under this section.
+(6) [Section 18](#DLM211446) shall apply to any notice given under this section.
 
 <a id="DLM211435"></a>
 
@@ -216,16 +214,16 @@ at the time and place specified in the notice, to do any one or more of the foll
 
 (2) Any Judge who, on such an application, is satisfied—
 
-- (a) That there are reasonable grounds for believing—
-  - (i) That any information supplied pursuant to section [9](#DLM211434) of this Act is false or misleading in a material particular; or
-  - (ii) That a person has failed to comply with any obligation imposed pursuant to section [9](#DLM211434) of this Act; or
-  - (iii) That it is not practicable to serve a notice under section [9](#DLM211434) of this Act by reason of the fact that the person cannot be located or is absent from New Zealand or other good cause; or
-  - (iv) That the service of a notice under section [9](#DLM211434) of this Act might seriously prejudice the investigation; and
-- (b) That there are reasonable grounds for believing that there may be, at the place specified in the application, any documents or other thing that may be relevant to an investigation or may be evidence of any offence involving serious or complex fraud,—
+- (a) that there are reasonable grounds for believing—
+  - (i) that any information supplied pursuant to [section 9](#DLM211434) is false or misleading in a material particular; or
+  - (ii) that a person has failed to comply with any obligation imposed pursuant to [section 9](#DLM211434); or
+  - (iii) that it is not practicable to serve a notice under [section 9](#DLM211434) by reason of the fact that the person cannot be located or is absent from New Zealand or other good cause; or
+  - (iv) that the service of a notice under [section 9](#DLM211434) might seriously prejudice the investigation; and
+- (b) that there are reasonable grounds for believing that there may be, at the place specified in the application, any documents or other thing that may be relevant to an investigation or may be evidence of any offence involving serious or complex fraud,—
 
 may issue a warrant in the prescribed form.
 
-(3) Part [3](#DLM211437) of this Act shall apply to any such warrant.
+(3) [Part 3](#DLM211437) shall apply to any such warrant.
 
 <a id="DLM211436"></a>
 
@@ -233,14 +231,14 @@ may issue a warrant in the prescribed form.
 
 (1) The Director may, by notice in writing to the Commissioner of Police,—
 
-- (a) Assume the responsibility for investigating any case that the Director believes on reasonable grounds to involve serious or complex fraud:
-- (b) Require the Commissioner of Police to provide, as soon as reasonably practicable, any information, including Police records, that is held by the Commissioner of Police and that is relevant to the investigation of any case in respect of which the Director has assumed responsibility under this section.
+- (a) assume the responsibility for investigating any case that the Director believes on reasonable grounds to involve serious or complex fraud:
+- (b) require the Commissioner of Police to provide, as soon as reasonably practicable, any information, including Police records, that is held by the Commissioner of Police and that is relevant to the investigation of any case in respect of which the Director has assumed responsibility under this section.
 
 (2) If the Commissioner of Police declines to provide any information that is relevant to the investigation of any such case,—
 
-- (a) The Commissioner shall forthwith inform the Director of the general nature of the information withheld and the reasons for withholding it; and
-- (b) The Director may refer the matter to the Solicitor-General for determination; and
-- (c) The determination of the Solicitor-General shall be binding on the Director and the Commissioner of Police.
+- (a) the Commissioner shall forthwith inform the Director of the general nature of the information withheld and the reasons for withholding it; and
+- (b) the Director may refer the matter to the Solicitor-General for determination; and
+- (c) the determination of the Solicitor-General shall be binding on the Director and the Commissioner of Police.
 
 <a id="DLM211437"></a>
 
@@ -254,14 +252,14 @@ may issue a warrant in the prescribed form.
 
 (1) Every warrant issued under this Act shall authorise the person executing the warrant—
 
-- (a) To enter and search the place specified in the warrant on one occasion within 14 days of the date of issue of the warrant at any time which is reasonable in the circumstances:
-- (b) To use such assistance as is reasonable in the circumstances:
-- (c) To use such force both for gaining entry and for breaking open anything in or on the place searched as is reasonable in the circumstances:
-- (d) To search for and remove any documents or other thing that the person executing the warrant believes on reasonable grounds may be relevant to the investigation or may be evidence of any offence involving serious or complex fraud:
-- (e) Where necessary, to take copies of any documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant to the investigation:
-- (f) Where necessary, to require any person to reproduce, or to assist any person executing the warrant to reproduce, in usable form, any information recorded or stored in any such documents.
+- (a) to enter and search the place specified in the warrant on 1 occasion within 14 days of the date of issue of the warrant at any time which is reasonable in the circumstances:
+- (b) to use such assistance as is reasonable in the circumstances:
+- (c) to use such force both for gaining entry and for breaking open anything in or on the place searched as is reasonable in the circumstances:
+- (d) to search for and remove any documents or other thing that the person executing the warrant believes on reasonable grounds may be relevant to the investigation or may be evidence of any offence involving serious or complex fraud:
+- (e) where necessary, to take copies of any documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant to the investigation:
+- (f) where necessary, to require any person to reproduce, or to assist any person executing the warrant to reproduce, in usable form, any information recorded or stored in any such documents.
 
-(2) Every person called upon to assist the person or persons executing the warrant shall have the powers contained in paragraphs [(c)](#DLM211439) and [(d)](#DLM211439) of subsection (1) of this section.
+(2) Every person called upon to assist the person or persons executing the warrant shall have the powers contained in paragraphs (c) and (d) of subsection (1).
 
 (3) Any warrant shall be subject to such reasonable conditions as the issuer may specify in the warrant.
 
@@ -277,8 +275,8 @@ Any person who, in executing any warrant issued under this Act, removes any docu
 
 Any person applying for a warrant under this Act shall, having made reasonable enquiries, disclose on the application—
 
-- (a) Details of any other applications for a warrant which that person knows to have been made within the previous 28 days by a member of the Serious Fraud Office in respect of the place specified; and
-- (b) The result of that application or those applications.
+- (a) details of any other applications for a warrant which that person knows to have been made within the previous 28 days by a member of the Serious Fraud Office in respect of the place specified; and
+- (b) the result of that application or those applications.
 
 <a id="DLM211442"></a>
 
@@ -286,8 +284,8 @@ Any person applying for a warrant under this Act shall, having made reasonable e
 
 Every search warrant issued under this Act shall be directed to all or any of the following:
 
-- (a) Any constable by name or generally every constable; or
-- (b) Any designated member by name or generally every designated member of the Serious Fraud Office,—
+- (a) any constable by name or generally every constable; or
+- (b) any designated member by name or generally every designated member of the Serious Fraud Office,—
 
 and may be executed by all or any of the persons to whom it is directed.
 
@@ -297,12 +295,12 @@ and may be executed by all or any of the persons to whom it is directed.
 
 Every person authorised to enter upon and search any place pursuant to a warrant issued under this Act shall,—
 
-- (a) On first entering that place, and, if requested, at any subsequent time during the search, produce—
-  - (i) Evidence of that person's authority to enter the place; and
-  - (ii) Evidence of that person's identity; and
-- (b) If requested at any time, provide a copy of the warrant within 7 days of the request being made.
+- (a) on first entering that place, and, if requested, at any subsequent time during the search, produce—
+  - (i) evidence of that person's authority to enter the place; and
+  - (ii) evidence of that person's identity; and
+- (b) if requested at any time, provide a copy of the warrant within 7 days of the request being made.
 
-[1989 No 11](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) s [22(3)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144923)
+1989 No 11 [s 22(3)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144923)
 
 <a id="DLM211444"></a>
 
@@ -310,26 +308,26 @@ Every person authorised to enter upon and search any place pursuant to a warrant
 
 (1) Any person executing any warrant issued under this Act shall, before departing from the place searched, leave in a prominent position at that place a written notice stating,—
 
-- (a) In the case of a search carried out at a time when the owner or occupier is not present,—
-  - (i) The date and time of the execution of the warrant; and
-  - (ii) The name of the person in charge of the search; and
-- (b) In the case of a search where any document or other thing is removed from the place being searched, an inventory of documents or other things removed from the place during the search.
+- (a) in the case of a search carried out at a time when the owner or occupier is not present,—
+  - (i) the date and time of the execution of the warrant; and
+  - (ii) the name of the person in charge of the search; and
+- (b) in the case of a search where any document or other thing is removed from the place being searched, an inventory of documents or other things removed from the place during the search.
 
 (2) If it is not practicable to prepare such an inventory before departing, or if the owner or occupier of the place being searched consents, the person executing the warrant—
 
-- (a) May, instead of leaving an inventory, leave a notice stating that an inventory will be given within 7 days of the search; and
-- (b) Shall, within 7 days of the search, give the inventory to the owner or occupier of the place searched.
+- (a) may, instead of leaving an inventory, leave a notice stating that an inventory will be given within 7 days of the search; and
+- (b) shall, within 7 days of the search, give the inventory to the owner or occupier of the place searched.
 
 (3) Every inventory required under this section shall state—
 
-- (a) Which documents or other things were removed in the course of executing the warrant; and
-- (b) From where those documents or things were removed; and
-- (c) Where those documents or things are now held.
+- (a) which documents or other things were removed in the course of executing the warrant; and
+- (b) from where those documents or things were removed; and
+- (c) where those documents or things are now held.
 
-(4) Notwithstanding subsection [(3)](#DLM211444) of this section, any such inventory—
+(4) Notwithstanding subsection (3), any such inventory—
 
-- (a) Need not refer to any document or thing that is returned to the owner or occupier of the place searched before the inventory is given:
-- (b) May refer to groups of documents or things removed, rather than to each document and thing.
+- (a) need not refer to any document or thing that is returned to the owner or occupier of the place searched before the inventory is given:
+- (b) may refer to groups of documents or things removed, rather than to each document and thing.
 
 ### General provisions relating to exercise of powers under Parts 1 and 2
 
@@ -337,24 +335,24 @@ Every person authorised to enter upon and search any place pursuant to a warrant
 
 #### 18 Form and content of notices
 
-(1) Every notice under section [5](#DLM211429) or section [9](#DLM211434) of this Act shall be in the prescribed form.
+(1) Every notice under [section 5](#DLM211429) or [section 9](#DLM211434) shall be in the prescribed form.
 
 (2) Any information or document shall be sufficiently specified in any such notice if the information or document is described—
 
-- (a) In a general rather than a specific way; or
-- (b) By reference only to its class, nature, content, or effect.
+- (a) in a general rather than a specific way; or
+- (b) by reference only to its class, nature, content, or effect.
 
 (3) The time at which any thing is required to be done shall be sufficiently specified in any such notice if the time is described as—
 
-- (a) Forthwith; or
-- (b) Any other stated time.
+- (a) forthwith; or
+- (b) any other stated time.
 
 (4) Every such notice that requires attendance before the Director shall inform the person to whom it is addressed that that person may, if that person so wishes, be accompanied by a barrister or a solicitor.
 
-(5) Every notice under section [5](#DLM211429) or section [9](#DLM211434) of this Act shall inform the person to whom it is addressed—
+(5) Every notice under [section 5](#DLM211429) or [section 9](#DLM211434) shall inform the person to whom it is addressed—
 
-- (a) Of the relevant circumstances in which the Director may apply for a search warrant pursuant to section [6](#DLM211430) or section [10](#DLM211435) of this Act (as appropriate):
-- (b) Of any relevant offences that are set out in section [45](#DLM211487) or section [46](#DLM211488) of this Act.
+- (a) of the relevant circumstances in which the Director may apply for a search warrant pursuant to [section 6](#DLM211430) or [section 10](#DLM211435) (as appropriate):
+- (b) of any relevant offences that are set out in [section 45](#DLM211487) or [section 46](#DLM211488).
 
 <a id="DLM211447"></a>
 
@@ -370,50 +368,50 @@ Any documents that are in a person's possession or under a person's control shal
 
 Any decision by the Director—
 
-- (a) To investigate any case which the Director suspects may involve serious or complex fraud; or
-- (b) To take proceedings relating to any such case; or
-- (c) To take proceedings relating to any offence which the Director suspects may have been committed against this Act,—
+- (a) to investigate any case which the Director suspects may involve serious or complex fraud; or
+- (b) to take proceedings relating to any such case; or
+- (c) to take proceedings relating to any offence which the Director suspects may have been committed against this Act,—
 
-shall not be challenged, reviewed, quashed, or called in question in any Court.
+shall not be challenged, reviewed, quashed, or called in question in any court.
 
 <a id="DLM211450"></a>
 
 #### 21 Effect of proceedings
 
-(1) Where any person commences any proceedings in any Court in respect of—
+(1) Where any person commences any proceedings in any court in respect of—
 
-- (a) The exercise of any power conferred by this Act; or
-- (b) The discharge of any duty imposed by this Act,—
+- (a) the exercise of any power conferred by this Act; or
+- (b) the discharge of any duty imposed by this Act,—
 
 until a final decision in relation to those proceedings is given, the power or duty may be, or may continue to be, exercised or discharged as if no such proceedings had been commenced, and no person shall be excused from fulfilling any obligation under this Act by reason of those proceedings.
 
 (2) This section shall apply notwithstanding any other provision of any Act or rule of law or equity.
 
-(3) The expression **final decision** in subsection [(1)](#DLM211450) of this section does not include a decision in proceedings for an interim order under section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
+(3) The expression **final decision** in subsection (1) does not include a decision in proceedings for an interim order under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972.
 
-[1989 No 11](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) s [26](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144928)
+1989 No 11 [s 26](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144928)
 
 <a id="DLM211452"></a>
 
 #### 22 Effect of final decision that exercise of powers unlawful
 
-(1) In any case where it is declared, in a final decision given in any proceedings in respect of the exercise of any powers conferred by this Act, that the exercise of any powers conferred by this Act is unlawful, to the extent to which the exercise of those powers is declared unlawful the Director shall ensure that forthwith after the decision of the Court is given—
+(1) In any case where it is declared, in a final decision given in any proceedings in respect of the exercise of any powers conferred by this Act, that the exercise of any powers conferred by this Act is unlawful, to the extent to which the exercise of those powers is declared unlawful the Director shall ensure that forthwith after the decision of the court is given—
 
-- (a) Any information obtained pursuant to the exercise of powers declared to be unlawful, and any record of such information, is destroyed:
-- (b) Any documents, or extracts from documents, or other things removed pursuant to the exercise of powers declared to be unlawful are returned to the person previously having possession of them, or previously having them under his or her control, and any copies of such documents or extracts are destroyed:
-- (c) Any information derived from or based upon such information, documents, extracts, or things is destroyed.
+- (a) any information obtained pursuant to the exercise of powers declared to be unlawful, and any record of such information, is destroyed:
+- (b) any documents, or extracts from documents, or other things removed pursuant to the exercise of powers declared to be unlawful are returned to the person previously having possession of them, or previously having them under his or her control, and any copies of such documents or extracts are destroyed:
+- (c) any information derived from or based upon such information, documents, extracts, or things is destroyed.
 
-(2) Notwithstanding subsection [(1)](#DLM211452) of this section, the Court may, in the Court's discretion, order that any information, record, or copy of any document or extract may, instead of being destroyed,—
+(2) Notwithstanding subsection (1), the court may, in the court's discretion, order that any information, record, or copy of any document or extract may, instead of being destroyed,—
 
-- (a) Be returned to the person from whom it was obtained; or
-- (b) Be retained by the Serious Fraud Office subject to such terms and conditions as the Court may impose.
+- (a) be returned to the person from whom it was obtained; or
+- (b) be retained by the Serious Fraud Office subject to such terms and conditions as the court may impose.
 
 (3) No information obtained, and no documents or extracts from documents or other things removed, pursuant to the exercise of any powers declared to be unlawful, and no record of any such information or documents, shall be—
 
-- (a) Admissible as evidence in any proceedings unless the Court hearing the proceedings in which the evidence is sought to be adduced is satisfied that there was no unfairness in obtaining the evidence:
-- (b) Used in connection with the exercise of any power conferred by this Act unless the Court that declared the exercise of the powers to be unlawful is satisfied that there was no unfairness in obtaining the evidence.
+- (a) admissible as evidence in any proceedings unless the court hearing the proceedings in which the evidence is sought to be adduced is satisfied that there was no unfairness in obtaining the evidence:
+- (b) used in connection with the exercise of any power conferred by this Act unless the court that declared the exercise of the powers to be unlawful is satisfied that there was no unfairness in obtaining the evidence.
 
-[1989 No 11](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) ss [27](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144929), [28](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144930)
+1989 No 11 [ss 27](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144929), [28](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144930)
 
 ### Effect of powers on duty of confidentiality
 
@@ -423,37 +421,37 @@ until a final decision in relation to those proceedings is given, the power or d
 
 (1) The Director may require any person who claims to have a duty of confidentiality to his or her client or customer (including, without limiting the generality of the foregoing, any person carrying on the business of banking)—
 
-- (a) To comply with any requirement imposed under Part [1](#DLM211427) or Part [2](#DLM211431) of this Act; and
-- (b) In particular, but without limiting the generality of the foregoing, to answer questions, supply information, and produce documents relating to any person whose affairs are being investigated under this Act,—
+- (a) to comply with any requirement imposed under [Part 1](#DLM211427) or [Part 2](#DLM211431); and
+- (b) in particular, but without limiting the generality of the foregoing, to answer questions, supply information, and produce documents relating to any person whose affairs are being investigated under this Act,—
 
-and sections [5](#DLM211429), [6](#DLM211430), [9](#DLM211434), and [10](#DLM211435) of this Act shall apply in all respects to any such person, and to the registers, records, accounts, books, or papers of any such person in so far as the Director has reason to believe that they may be relevant to the investigation.
+and [sections 5](#DLM211429), [6](#DLM211430), [9](#DLM211434), and [10](#DLM211435) shall apply in all respects to any such person, and to the registers, records, accounts, books, or papers of any such person in so far as the Director has reason to believe that they may be relevant to the investigation.
 
-(2) This section shall apply subject to section [24](#DLM211455) of this Act, but notwithstanding any other enactment or rule of law or equity.
+(2) This section shall apply subject to [section 24](#DLM211455), but notwithstanding any other enactment or rule of law or equity.
 
 <a id="DLM211455"></a>
 
 #### 24 Legal professional privilege
 
-(1) Except as provided in subsection [(2)](#DLM211455) of this section, nothing in this Act shall require any legal practitioner to disclose any privileged communication.
+(1) Except as provided in subsection (2), nothing in this Act shall require any legal practitioner to disclose any privileged communication.
 
 (2) The Director may, by notice in writing to any legal practitioner who the Director has reason to believe may have acted for any person who may be connected with any investigation, require that legal practitioner to supply to the Director the last known name and address of that client.
 
 (3) For the purposes of this section, a communication is a privileged communication only if—
 
-- (a) It is a confidential communication, whether oral or written, passing between—
-  - (i) A legal practitioner in his or her professional capacity and another legal practitioner in such capacity; or
-  - (ii) A legal practitioner in his or her professional capacity and his or her client,—
+- (a) it is a confidential communication, whether oral or written, passing between—
+  - (i) a legal practitioner in his or her professional capacity and another legal practitioner in such capacity; or
+  - (ii) a legal practitioner in his or her professional capacity and his or her client,—
 
   whether made directly or indirectly through an agent of either; and
 
-- (b) It is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
-- (c) It is not made or brought into existence for the purpose of committing or furthering the commission of some illegal or wrongful act.
+- (b) it is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
+- (c) it is not made or brought into existence for the purpose of committing or furthering the commission of some illegal or wrongful act.
 
 (4) Where the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a legal practitioner, his or her client, or any other person), it shall not be a privileged communication if it is contained in, or comprises the whole or part of, any book, account, statement or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
 (5) Where any person refuses to disclose any information or document on the ground that it is a privileged communication under this section, the Director or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the District Court Judge may require the information or document to be produced to him or her.
 
-(6) For the purposes of this section, the term legal practitioner means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or incorporated law firm (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) in which he or she is, or is held out to be, a partner, director, or shareholder.
+(6) For the purposes of this section, the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or incorporated law firm (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) in which he or she is, or is held out to be, a partner, director, or shareholder.
 
 1966 No 19 s 218A; 1985 No 145 s 15
 
@@ -470,36 +468,43 @@ and sections [5](#DLM211429), [6](#DLM211430), [9](#DLM211434), and [10](#DLM211
 
 #### 25 Certain provisions not to apply to Police, Inland Revenue, and Statistics Department officers
 
-Nothing in section [5](#DLM211429) or section [6](#DLM211430) or section [9](#DLM211434) or section [10](#DLM211435) of this Act shall require—
+Nothing in [section 5](#DLM211429) or [section 6](#DLM211430) or [section 9](#DLM211434) or [section 10](#DLM211435) shall require—
 
-- (a) Any person in his or her capacity as an officer of the Inland Revenue Department; or
-- (b) Any person in his or her capacity as a member of the Police or the Police Department; or
-- (c) Any person in his or her capacity as a member of the Department of Statistics,—
+- (a) any person in his or her capacity as an officer of the Inland Revenue Department; or
+- (b) any person in his or her capacity as a constable or the Police Department; or
+- (c) any person in his or her capacity as a member of the Statistics New Zealand,—
 
 to comply with any requirement imposed pursuant to any of those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 25(c): amended, on 15 December 1994, pursuant to [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
+
+</details>
 
 <a id="DLM211459"></a>
 
 #### 26 Admissibility of evidence
 
-Subject to section [28](#DLM211461) of this Act, no evidence that is lawfully obtained under section [5](#DLM211429) or section [6](#DLM211430) or section [9](#DLM211434) or section [10](#DLM211435) of this Act shall be inadmissible by reason only of the fact that it was so obtained.
+Subject to [section 28](#DLM211461), no evidence that is lawfully obtained under [section 5](#DLM211429) or [section 6](#DLM211430) or [section 9](#DLM211434) or [section 10](#DLM211435) shall be inadmissible by reason only of the fact that it was so obtained.
 
 <a id="DLM211460"></a>
 
 #### 27 Privilege against self-incrimination no excuse
 
-No person shall be excused from answering any question, supplying any information, producing any document, or providing any explanation pursuant to section [5](#DLM211429) or section [9](#DLM211434) of this Act on the ground that to do so would or might incriminate or tend to incriminate that person.
+No person shall be excused from answering any question, supplying any information, producing any document, or providing any explanation pursuant to [section 5](#DLM211429) or [section 9](#DLM211434) on the ground that to do so would or might incriminate or tend to incriminate that person.
 
 <a id="DLM211461"></a>
 
 #### 28 Admissibility of self-incriminating statements
 
-(1) A self-incriminating statement made orally by a person (whether or not the statement is recorded in writing) in the course of answering any question, or supplying any information, or producing any document, or providing any explanation, as required pursuant to section [5](#DLM211429) or section [9](#DLM211434) of this Act, may be used in evidence against that person only in a prosecution for an offence where the person gives evidence inconsistent with the statement.
+(1) A self-incriminating statement made orally by a person (whether or not the statement is recorded in writing) in the course of answering any question, or supplying any information, or producing any document, or providing any explanation, as required pursuant to [section 5](#DLM211429) or [section 9](#DLM211434), may be used in evidence against that person only in a prosecution for an offence where the person gives evidence inconsistent with the statement.
 
-(2) Notwithstanding subsection [(1)](#DLM211461) of this section, any statement made in relation to—
+(2) Notwithstanding subsection (1), any statement made in relation to—
 
-- (a) A refusal or failure to answer any question, supply any information, produce any document, provide any explanation, or comply with any other requirement may be used in evidence against that person in any prosecution for any offence under section [45(d)](#DLM211487) of this Act arising from that refusal or failure:
-- (b) The answering of any question in a way that is false or misleading in a material particular, or the supply of any information, or the production of any document, or the providing of any explanation that is false or misleading in a material particular, may be used in evidence against that person in any prosecution for any offence under section [45(e)](#DLM211487) of this Act arising from that act.
+- (a) a refusal or failure to answer any question, supply any information, produce any document, provide any explanation, or comply with any other requirement may be used in evidence against that person in any prosecution for any offence under [section 45(d)](#DLM211487) arising from that refusal or failure:
+- (b) the answering of any question in a way that is false or misleading in a material particular, or the supply of any information, or the production of any document, or the providing of any explanation that is false or misleading in a material particular, may be used in evidence against that person in any prosecution for any offence under [section 45(e)](#DLM211487) arising from that act.
 
 <a id="DLM211462"></a>
 
@@ -517,13 +522,13 @@ For the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/
 
 #### 30 Independence in matters relating to investigations
 
-(1) Notwithstanding section [29](#DLM211464) of this Act, in any matter relating to any decision to investigate any suspected case of serious or complex fraud, or to take proceedings relating to any such case or any offence against this Act, the Director shall not be responsible to the Attorney-General, but shall act independently.
+(1) Notwithstanding [section 29](#DLM211464), in any matter relating to any decision to investigate any suspected case of serious or complex fraud, or to take proceedings relating to any such case or any offence against this Act, the Director shall not be responsible to the Attorney-General, but shall act independently.
 
 (2) Nothing in this section shall limit or affect any power exercisable by the Attorney-General in relation to any proceedings.
 
 <a id="DLM211466"></a>
 
-#### 31 Chief Executive of Serious Fraud Office
+#### 31 Chief executive of Serious Fraud Office
 
 The chief executive of the Serious Fraud Office shall be known as the Director.
 
@@ -539,10 +544,10 @@ Judicial notice shall be taken of the signature of the Director and of the fact 
 
 (1) The provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) relating to the delegation of functions or powers shall apply in all respects to the Serious Fraud Office:
 
-Provided that no delegation of—
+provided that no delegation of—
 
-- (a) Any power conferred by Part [1](#DLM211427) or Part [2](#DLM211431) of this Act; or
-- (b) Any power to authorise, under section [36(2)](#DLM211472) or section [37(3)(b)](#DLM211473) or section [39(2)(b)](#DLM211478) of this Act, the disclosure of protected information,—
+- (a) any power conferred by [Part 1](#DLM211427) or [Part 2](#DLM211431); or
+- (b) any power to authorise, under [section 36(2)](#DLM211472) or [section 37(3)(b)](#DLM211473) or [section 39(2)(b)](#DLM211478), the disclosure of protected information,—
 
 shall be valid unless it is to a designated member and is in writing.
 
@@ -552,13 +557,19 @@ shall be valid unless it is to a designated member and is in writing.
 
 #### 34 Exercise of powers by outside investigators
 
-(1) Any person (other than a member of the Police) who is appointed by the Director to investigate the affairs, or any aspect of the affairs, of any other person may be authorised by the Director—
+(1) Any person (other than a constable) who is appointed by the Director to investigate the affairs, or any aspect of the affairs, of any other person may be authorised by the Director—
 
-- (a) To exercise, in the company of a designated member of the Serious Fraud Office, all or any of the powers conferred by section [5](#DLM211429) or section [9](#DLM211434) of this Act:
-- (b) To obtain, subject to section [15](#DLM211442) of this Act, a search warrant under this Act:
-- (c) To assist any constable or designated member of the Serious Fraud Office to execute any search warrant issued under this Act.
+- (a) to exercise, in the company of a designated member of the Serious Fraud Office, all or any of the powers conferred by [section 5](#DLM211429) or [section 9](#DLM211434):
+- (b) to obtain, subject to [section 15](#DLM211442), a search warrant under this Act:
+- (c) to assist any constable or designated member of the Serious Fraud Office to execute any search warrant issued under this Act.
 
 (2) Any person so appointed shall be deemed to be a member of the Serious Fraud Office for the purposes of the investigation in respect of which he or she is appointed.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM211470"></a>
 
@@ -568,16 +579,22 @@ shall be valid unless it is to a designated member and is in writing.
 
 (2) Any money required for the purposes of this section—
 
-- (a) Shall be paid out of the Crown Bank Account without further appropriation than this section; and
-- (b) Shall be shown as a separate item in the annual financial statements of the Serious Fraud Office.
+- (a) shall be paid out of a Crown Bank Account without further appropriation than this section; and
+- (b) shall be shown as a separate item in the annual financial statements of the Serious Fraud Office.
 
-(3) The indemnity conferred by subsection [(1)](#DLM211470) of this section extends to legal costs incurred in defending a proceeding.
+(3) The indemnity conferred by subsection (1) extends to legal costs incurred in defending a proceeding.
 
-(4) No reference in this section to a liability relating to any omission to exercise any power shall limit the provisions of section [49](#DLM211492) of this Act.
+(4) No reference in this section to a liability relating to any omission to exercise any power shall limit the provisions of [section 49](#DLM211492).
 
 (5) Nothing in this section shall limit or affect any provision of the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) or the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) relating to the liability of the Crown or to matters of justification or excuse.
 
-[1989 No 11](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) s [63](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145318)
+1989 No 11 [s 63](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145318)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2)(a): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 ### Secrecy
 
@@ -587,25 +604,25 @@ shall be valid unless it is to a designated member and is in writing.
 
 (1) Every member of the Serious Fraud Office shall observe the strictest secrecy in relation to—
 
-- (a) Information supplied to or obtained by the Director under or in connection with the exercise of any power conferred by section [5](#DLM211429) or section [9](#DLM211434) of this Act or in the course of executing any search warrant issued under this Act:
-- (b) Information derived from or based upon any such information:
-- (c) Information relating to the exercise or possible exercise of any power conferred by Part [2](#DLM211431) of this Act,—
+- (a) information supplied to or obtained by the Director under or in connection with the exercise of any power conferred by [section 5](#DLM211429) or [section 9](#DLM211434) or in the course of executing any search warrant issued under this Act:
+- (b) information derived from or based upon any such information:
+- (c) information relating to the exercise or possible exercise of any power conferred by [Part 2](#DLM211431),—
 
-and, except as provided in subsection [(2)](#DLM211472) of this section, shall not disclose any such information in any way whatever to any person who is not a member of the Serious Fraud Office.
+and, except as provided in subsection (2), shall not disclose any such information in any way whatever to any person who is not a member of the Serious Fraud Office.
 
-(2) Notwithstanding subsection [(1)](#DLM211472) of this section, the Director may disclose such information, or authorise any other member of the Serious Fraud Office to disclose such information,—
+(2) Notwithstanding subsection (1), the Director may disclose such information, or authorise any other member of the Serious Fraud Office to disclose such information,—
 
-- (a) If the person who disclosed the information to the Serious Fraud Office consents to that disclosure; or
-- (b) To the extent that the information is available to the public under any Act; or
-- (c) For the purposes of this Act or in connection with the exercise of powers under this Act; or
-- (d) For the purposes of any prosecution anywhere; or
-- (e) To any person who the Director is satisfied has a proper interest in receiving such information.
+- (a) if the person who disclosed the information to the Serious Fraud Office consents to that disclosure; or
+- (b) to the extent that the information is available to the public under any Act; or
+- (c) for the purposes of this Act or in connection with the exercise of powers under this Act; or
+- (d) for the purposes of any prosecution anywhere; or
+- (e) to any person who the Director is satisfied has a proper interest in receiving such information.
 
-(3) This section is subject to section [37](#DLM211473) and section [39](#DLM211478) of this Act.
+(3) This section is subject to [section 37](#DLM211473) and [section 39](#DLM211478).
 
 (4) Every member of the Serious Fraud Office commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who knowingly contravenes this section.
 
-SR 1985/259, reg 33; [1988 No 2](../1988/2-police-complaints-authority-act-1988.md#DLM126221) s [32](../1988/2-police-complaints-authority-act-1988.md#DLM126508); [1989 No 11](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) s [23](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144925)
+SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-1988.md#DLM126508); 1989 No 11 [s 23](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144925)
 
 <a id="DLM211473"></a>
 
@@ -615,23 +632,24 @@ SR 1985/259, reg 33; [1988 No 2](../1988/2-police-complaints-authority-act-1988.
 
 (2) For the purposes of this section, **revenue information** means any information—
 
-- (a) That is subject to an obligation of secrecy under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
-- (b) That has been disclosed by the Commissioner of Inland Revenue to a member of the Serious Fraud Office.
+- (a) that is subject to an obligation of secrecy under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
+- (b) that has been disclosed by the Commissioner of Inland Revenue to a member of the Serious Fraud Office.
 
-(3) Notwithstanding subsection [(1)](#DLM211473) of this section or anything in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
+(3) Notwithstanding subsection (1) or anything in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
 
-- (a) Any member of the Serious Fraud Office may disclose any revenue information to any other member of the Serious Fraud Office for the purpose of investigating or prosecuting any inland revenue offence; and
-- (b) The Director may disclose any revenue information, or authorise any other member of the Serious Fraud Office to disclose any revenue information,—
-  - (i) With the consent of the Commissioner of Inland Revenue, to any person; or
-  - (ii) To any Judge for the purpose of obtaining a search warrant under this Act for the purpose of investigating or prosecuting any inland revenue offence; or
-  - (iii) To any person commencing or conducting any proceedings relating to any suspected inland revenue offence; or
-  - (iv) To any Court hearing any proceedings relating to any suspected inland revenue offence.
+- (a) any member of the Serious Fraud Office may disclose any revenue information to any other member of the Serious Fraud Office for the purpose of investigating or prosecuting any inland revenue offence; and
+- (b) the Director may disclose any revenue information, or authorise any other member of the Serious Fraud Office to disclose any revenue information,—
+  - (i) with the consent of the Commissioner of Inland Revenue, to any person; or
+  - (ii) to any Judge for the purpose of obtaining a search warrant under this Act for the purpose of investigating or prosecuting any inland revenue offence; or
+  - (iii) to any person commencing or conducting any proceedings relating to any suspected inland revenue offence; or
+  - (iv) to any court hearing any proceedings relating to any suspected inland revenue offence.
 
 (4) Every member of the Serious Fraud Office commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000, who knowingly contravenes this section.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
+- Section 37(2)(a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 37(3): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -647,7 +665,7 @@ SR 1985/259, reg 33; [1988 No 2](../1988/2-police-complaints-authority-act-1988.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
+- Section 38(1): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -657,20 +675,20 @@ SR 1985/259, reg 33; [1988 No 2](../1988/2-police-complaints-authority-act-1988.
 
 (1) Every member of the Serious Fraud Office shall observe the strictest secrecy in relation to any information which is protected under any Act other than the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-(2) Notwithstanding subsection [(1)](#DLM211478) of this section or anything in the Act that protects the information,—
+(2) Notwithstanding subsection (1) or anything in the Act that protects the information,—
 
-- (a) Any member of the Serious Fraud Office may disclose any such information to any other member of the Serious Fraud Office for the purpose of investigating or prosecuting any offence involving serious or complex fraud; and
-- (b) The Director may disclose any such information, or authorise any other member of the Serious Fraud Office to disclose any such information,—
-  - (i) With the consent of the person who disclosed the information to the Serious Fraud Office, to any other person:
-  - (ii) To any Judge for the purpose of obtaining a search warrant under this Act:
-  - (iii) To any person commencing or conducting any proceedings relating to any suspected offence involving serious or complex fraud:
-  - (iv) To any Court hearing any proceedings relating to any suspected offence involving serious or complex fraud.
+- (a) any member of the Serious Fraud Office may disclose any such information to any other member of the Serious Fraud Office for the purpose of investigating or prosecuting any offence involving serious or complex fraud; and
+- (b) the Director may disclose any such information, or authorise any other member of the Serious Fraud Office to disclose any such information,—
+  - (i) with the consent of the person who disclosed the information to the Serious Fraud Office, to any other person:
+  - (ii) to any Judge for the purpose of obtaining a search warrant under this Act:
+  - (iii) to any person commencing or conducting any proceedings relating to any suspected offence involving serious or complex fraud:
+  - (iv) to any court hearing any proceedings relating to any suspected offence involving serious or complex fraud.
 
 (3) Every member of the Serious Fraud Office commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who knowingly contravenes this section.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
+- Section 39(1): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -680,8 +698,8 @@ SR 1985/259, reg 33; [1988 No 2](../1988/2-police-complaints-authority-act-1988.
 
 (1) Every person who discloses any protected information pursuant to this Act shall inform the recipient—
 
-- (a) That the recipient is, in accordance with section [41](#DLM211481) of this Act, under an obligation to observe the strictest secrecy in relation to the information; and
-- (b) That, if the recipient discloses the information pursuant to section [41](#DLM211481) of this Act, the recipient will be bound by the obligation that is imposed by paragraph [(a)](#DLM211480) of this subsection.
+- (a) that the recipient is, in accordance with [section 41](#DLM211481), under an obligation to observe the strictest secrecy in relation to the information; and
+- (b) that, if the recipient discloses the information pursuant to [section 41](#DLM211481), the recipient will be bound by the obligation that is imposed by paragraph (a).
 
 (2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who knowingly contravenes this section.
 
@@ -691,23 +709,24 @@ SR 1985/259, reg 33; [1988 No 2](../1988/2-police-complaints-authority-act-1988.
 
 (1) No person to whom any protected information is disclosed pursuant to this Act (whether by a member of the Serious Fraud Office or by any other person) shall disclose that information in any way whatever to any other person unless the disclosure is,—
 
-- (a) In the case of information protected under section [36](#DLM211472) of this Act,—
-  - (i) Authorised by the Director; or
-  - (ii) Necessary or desirable for the purposes of commencing or conducting any proceedings relating to any suspected offence involving serious or complex fraud:
-- (b) In the case of any revenue information protected under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
-  - (i) Authorised by the Commissioner of Inland Revenue; or
-  - (ii) Necessary for the purposes of commencing or conducting any proceedings relating to any suspected inland revenue offence:
-- (c) In the case of any information protected under any Act other than the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
-  - (i) Authorised by the person who disclosed the information to the Serious Fraud Office; or
-  - (ii) Necessary for the purposes of commencing or conducting any proceedings relating to any suspected offence involving serious or complex fraud.
+- (a) in the case of information protected under [section 36](#DLM211472),—
+  - (i) authorised by the Director; or
+  - (ii) necessary or desirable for the purposes of commencing or conducting any proceedings relating to any suspected offence involving serious or complex fraud:
+- (b) in the case of any revenue information protected under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
+  - (i) authorised by the Commissioner of Inland Revenue; or
+  - (ii) necessary for the purposes of commencing or conducting any proceedings relating to any suspected inland revenue offence:
+- (c) in the case of any information protected under any Act other than the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
+  - (i) authorised by the person who disclosed the information to the Serious Fraud Office; or
+  - (ii) necessary for the purposes of commencing or conducting any proceedings relating to any suspected offence involving serious or complex fraud.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who knowingly contravenes subsection [(1)(a)](#DLM211481) or subsection [(1)(c)](#DLM211481) of this section.
+(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who knowingly contravenes subsection (1)(a) or subsection (1)(c).
 
-(3) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000, who knowingly contravenes subsection [(1)(b)](#DLM211481) of this section.
+(3) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000, who knowingly contravenes subsection (1)(b).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) and (c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
+- Section 41(1)(b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 41(1)(c): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -715,13 +734,13 @@ SR 1985/259, reg 33; [1988 No 2](../1988/2-police-complaints-authority-act-1988.
 
 #### 42 Authorisations to disclose protected information
 
-Every authorisation given pursuant to section [36(2)](#DLM211472) or section [37(3)(b)](#DLM211473) or section [39(2)(b)](#DLM211478) of this Act—
+Every authorisation given pursuant to [section 36(2)](#DLM211472) or [section 37(3)(b)](#DLM211473) or [section 39(2)(b)](#DLM211478)—
 
-- (a) Shall be in writing; and
-- (b) May be given subject to such conditions as the Director thinks fit; and
-- (c) May authorise the disclosure of information to any person or class of persons, or, subject to paragraph [(d)](#DLM211483) of this subsection, may authorise the general disclosure of information; and
-- (d) In the case of an authorisation given pursuant to section [37(3)(b)](#DLM211473) or section [39(2)(b)](#DLM211478) of this Act, shall only authorise the disclosure of specified information; and
-- (e) Shall expire at the time when the person to whom it is given ceases to be a member of the Serious Fraud Office.
+- (a) shall be in writing; and
+- (b) may be given subject to such conditions as the Director thinks fit; and
+- (c) may authorise the disclosure of information to any person or class of persons, or, subject to paragraph (d), may authorise the general disclosure of information; and
+- (d) in the case of an authorisation given pursuant to [section 37(3)(b)](#DLM211473) or [section 39(2)(b)](#DLM211478), shall only authorise the disclosure of specified information; and
+- (e) shall expire at the time when the person to whom it is given ceases to be a member of the Serious Fraud Office.
 
 <a id="DLM211484"></a>
 
@@ -729,10 +748,10 @@ Every authorisation given pursuant to section [36(2)](#DLM211472) or section [37
 
 (1) For the purposes of this Act, protected information shall cease to be protected information if—
 
-- (a) It is lawfully released in any Court proceedings; or
-- (b) It is lawfully released under section [36](#DLM211472) or section [37(3)(b)(i)](#DLM211473) or section [39(2)(b)(i)](#DLM211478) of this Act in circumstances where the Director informs the person to whom the information is disclosed, by notice in writing, that the information is no longer protected information.
+- (a) it is lawfully released in any court proceedings; or
+- (b) it is lawfully released under [section 36](#DLM211472) or [section 37(3)(b)(i)](#DLM211473) or [section 39(2)(b)(i)](#DLM211478) in circumstances where the Director informs the person to whom the information is disclosed, by notice in writing, that the information is no longer protected information.
 
-(2) The Director shall not serve any such notice in respect of information that is released under section [37(3)(b)(i)](#DLM211473) or section [39(2)(b)(i)](#DLM211478) of this Act unless the person who disclosed the information to the Serious Fraud Office consents.
+(2) The Director shall not serve any such notice in respect of information that is released under [section 37(3)(b)(i)](#DLM211473) or [section 39(2)(b)(i)](#DLM211478) unless the person who disclosed the information to the Serious Fraud Office consents.
 
 <a id="DLM211485"></a>
 
@@ -740,8 +759,8 @@ Every authorisation given pursuant to section [36(2)](#DLM211472) or section [37
 
 Every person who ceases to be a member of the Serious Fraud Office—
 
-- (a) Shall continue to observe the strictest secrecy in relation to any protected information that was disclosed to him or her in his or her capacity as a member of the Serious Fraud Office; and
-- (b) May be charged and convicted of any offence against section [36(4)](#DLM211472) or section [37(4)](#DLM211473) or section [39(3)](#DLM211478) or section [40(2)](#DLM211480) of this Act in all respects as if he or she had not ceased to be a member of the Serious Fraud Office.
+- (a) shall continue to observe the strictest secrecy in relation to any protected information that was disclosed to him or her in his or her capacity as a member of the Serious Fraud Office; and
+- (b) may be charged and convicted of any offence against [section 36(4)](#DLM211472) or [section 37(4)](#DLM211473) or [section 39(3)](#DLM211478) or [section 40(2)](#DLM211480) in all respects as if he or she had not ceased to be a member of the Serious Fraud Office.
 
 ### Miscellaneous offences and penalties
 
@@ -751,25 +770,25 @@ Every person who ceases to be a member of the Serious Fraud Office—
 
 Every person commits an offence, and is liable on conviction on indictment,—
 
-- (a) In the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $15,000:
-- (b) In the case of a corporation, to a fine not exceeding $40,000,—
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $15,000:
+- (b) in the case of a corporation, to a fine not exceeding $40,000,—
 
 who,—
 
-- (c) Without lawful justification or excuse, resists, obstructs, or delays any member of the Serious Fraud Office in the exercise of any power conferred by section [9](#DLM211434) of this Act; or
-- (d) Without lawful justification or excuse, refuses or fails to—
-  - (i) Attend before the Director; or
-  - (ii) Answer any question; or
-  - (iii) Supply any information; or
-  - (iv) Produce any document; or
-  - (v) Provide any explanation; or
-  - (vi) Comply with any other requirement,—
+- (c) without lawful justification or excuse, resists, obstructs, or delays any member of the Serious Fraud Office in the exercise of any power conferred by [section 9](#DLM211434); or
+- (d) without lawful justification or excuse, refuses or fails to—
+  - (i) attend before the Director; or
+  - (ii) answer any question; or
+  - (iii) supply any information; or
+  - (iv) produce any document; or
+  - (v) provide any explanation; or
+  - (vi) comply with any other requirement,—
 
-  as required pursuant to the exercise of any power conferred by section [9](#DLM211434) of this Act; or
+  as required pursuant to the exercise of any power conferred by [section 9](#DLM211434); or
 
-- (e) In the course of complying with any requirement imposed pursuant to section [5](#DLM211429) or section [9](#DLM211434) of this Act, gives an answer to any question, or supplies any information, or produces any document, or provides any explanation, knowing that it is false or misleading in a material particular or being reckless as to whether it is so false or misleading.
+- (e) in the course of complying with any requirement imposed pursuant to [section 5](#DLM211429) or [section 9](#DLM211434), gives an answer to any question, or supplies any information, or produces any document, or provides any explanation, knowing that it is false or misleading in a material particular or being reckless as to whether it is so false or misleading.
 
-[1989 No 11](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) ss [20](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144921), [70](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145329)
+1989 No 11 [ss 20](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144921), [70](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145329)
 
 <a id="DLM211488"></a>
 
@@ -777,17 +796,17 @@ who,—
 
 (1) Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000, who, with intent to defeat any investigation being carried out or likely to be carried out by the Serious Fraud Office, or with intent to prevent the Serious Fraud Office exercising any power under this Act,—
 
-- (a) Destroys, alters, or conceals any book, document, or record; or
-- (b) Sends any book, document, or record out of New Zealand.
+- (a) destroys, alters, or conceals any book, document, or record; or
+- (b) sends any book, document, or record out of New Zealand.
 
 (2) If, in any prosecution for any such alleged offence, it is proved that the person charged with the offence has—
 
-- (a) Destroyed, altered, or concealed any book, document, or record; or
-- (b) Sent any book, document, or record out of New Zealand,—
+- (a) destroyed, altered, or concealed any book, document, or record; or
+- (b) sent any book, document, or record out of New Zealand,—
 
 the onus of proving that in so doing that person had not acted in contravention of this section shall lie on that person.
 
-[1989 No 11](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) s [68](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145326)
+1989 No 11 [s 68](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145326)
 
 <a id="DLM211489"></a>
 
@@ -813,9 +832,9 @@ Every person commits an offence, and is liable on summary conviction to imprison
 
 Nothing in this Act shall be regarded as imposing on the Director or any other person any duty or obligation—
 
-- (a) To investigate any particular case of fraud; or
-- (b) To take proceedings relating to any particular case of fraud; or
-- (c) To otherwise exercise any power conferred by this Act in respect of any particular case of fraud.
+- (a) to investigate any particular case of fraud; or
+- (b) to take proceedings relating to any particular case of fraud; or
+- (c) to otherwise exercise any power conferred by this Act in respect of any particular case of fraud.
 
 <a id="DLM211493"></a>
 
@@ -823,9 +842,9 @@ Nothing in this Act shall be regarded as imposing on the Director or any other p
 
 The Director may exercise any power conferred by this Act notwithstanding—
 
-- (a) That the Police or any other person may also be investigating the suspected offence:
-- (b) That any criminal or other proceedings have been commenced in respect of any matter related to the investigation:
-- (c) That the suspected offence occurred before the date on which the Serious Fraud Office was established or before the date on which this Act comes into force.
+- (a) that the Police or any other person may also be investigating the suspected offence:
+- (b) that any criminal or other proceedings have been commenced in respect of any matter related to the investigation:
+- (c) that the suspected offence occurred before the date on which the Serious Fraud Office was established or before the date on which this Act comes into force.
 
 <a id="DLM211494"></a>
 
@@ -833,20 +852,20 @@ The Director may exercise any power conferred by this Act notwithstanding—
 
 (1) The Director may enter into any agreement or agreements with any person in any other country whose functions are or include the detection and investigation of cases of fraud or the prosecution of any proceedings which relate to fraud, if—
 
-- (a) The agreement relates to a particular case or cases of fraud; and
-- (b) In the case of an agreement providing for the supply of information by the Serious Fraud Office,—
-  - (i) The Director is satisfied that compliance with the agreement will not substantially prejudice the performance of the Serious Fraud Office's functions in relation to any other investigations; and
-  - (ii) The Director has recommended to the Attorney-General that the agreement be entered into and the Attorney-General has accepted the recommendation.
+- (a) the agreement relates to a particular case or cases of fraud; and
+- (b) in the case of an agreement providing for the supply of information by the Serious Fraud Office,—
+  - (i) the Director is satisfied that compliance with the agreement will not substantially prejudice the performance of the Serious Fraud Office's functions in relation to any other investigations; and
+  - (ii) the Director has recommended to the Attorney-General that the agreement be entered into and the Attorney-General has accepted the recommendation.
 
 (2) Any such agreement—
 
-- (a) May be made orally or in writing:
-- (b) May provide for the supply or the receipt of information by the Serious Fraud Office:
-- (c) Shall contain a condition that no person who receives information pursuant to the agreement shall disclose the information except for any purpose specified in the agreement or with the consent of all of the parties to the agreement.
+- (a) may be made orally or in writing:
+- (b) may provide for the supply or the receipt of information by the Serious Fraud Office:
+- (c) shall contain a condition that no person who receives information pursuant to the agreement shall disclose the information except for any purpose specified in the agreement or with the consent of all of the parties to the agreement.
 
 (3) Nothing in this section shall limit the general powers of the Director to enter into agreements.
 
-(4) This section is subject to the provisions of sections [37](#DLM211473) and [39](#DLM211478) of this Act.
+(4) This section is subject to the provisions of [sections 37](#DLM211473) and [39](#DLM211478).
 
 <a id="DLM211495"></a>
 
@@ -854,15 +873,15 @@ The Director may exercise any power conferred by this Act notwithstanding—
 
 (1) Where a notice or other document is to be given to a person for the purposes of this Act, it may be given—
 
-- (a) By delivering it personally to the person; or
-- (b) By delivering it at the usual or last known place of residence or business of the person, including by facsimile; or
-- (c) By sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person.
+- (a) by delivering it personally to the person; or
+- (b) by delivering it at the usual or last known place of residence or business of the person, including by facsimile; or
+- (c) by sending it by prepaid post addressed to the person at the usual or last known place of residence or business of the person.
 
-(2) Where a notice or other document is to be given to a corporation for the purposes of this Act, service on an officer of the corporation, or on the registered office of the corporation, in accordance with subsection [(1)](#DLM211495) of this section shall be deemed to be service on the corporation.
+(2) Where a notice or other document is to be given to a corporation for the purposes of this Act, service on an officer of the corporation, or on the registered office of the corporation, in accordance with subsection (1) shall be deemed to be service on the corporation.
 
-(3) Where a notice or other document is to be given to a partnership for the purposes of this Act, service on any one of the partners in accordance with subsections [(1)](#DLM211495) and [(2)](#DLM211495) of this section shall be deemed to be service on the partnership.
+(3) Where a notice or other document is to be given to a partnership for the purposes of this Act, service on any one of the partners in accordance with subsections (1) and (2) shall be deemed to be service on the partnership.
 
-(4) Where a notice or other document is sent by post to a person in accordance with subsection [(1)(c)](#DLM211495) of this section, it shall be deemed, in the absence of proof to the contrary, to have been given on the 3rd day after the day on which it was posted.
+(4) Where a notice or other document is sent by post to a person in accordance with subsection (1)(c), it shall be deemed, in the absence of proof to the contrary, to have been given on the third day after the day on which it was posted.
 
 <a id="DLM211496"></a>
 
@@ -870,31 +889,22 @@ The Director may exercise any power conferred by this Act notwithstanding—
 
 The Governor-General may from time to time, by Order in Council, make regulations for any of the following purposes:
 
-- (a) Prescribing the form of notices required under this Act:
-- (b) Providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+- (a) prescribing the form of notices required under this Act:
+- (b) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 ### Amendments to other Acts
 
 <a id="DLM211498"></a>
 
-#### 54 Amendment to [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
+#### 54 Amendment to Summary Proceedings Act 1957
 
-The [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) is hereby amended by inserting in Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1, before the item relating to the Shipping and Seamen Act 1952, the following item:
-
-> |  |  |  |
-> | --- | --- | --- |
-> | The Serious Fraud Office Act 1990 | 45 | Offences as to obstructing investigation, etc |
-> |  | 46 | Offence to destroy, alter, or conceal records, etc |
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314).*
 
 <a id="DLM211800"></a>
 
 #### 55 Amendment to Inland Revenue Department Act 1974
 
-Section 13(4) of the Inland Revenue Department Act 1974 (as amended by section 4 of the Inland Revenue Department Amendment Act 1976 and section 3 of the Inland Revenue Department Amendment Act (No 2) 1988) is hereby amended by inserting, after paragraph (aa), the following paragraph:
-
-> - (ab) Divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any Court any book or document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected inland revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such book or document shall be deemed to be produced, for the purpose of carrying into effect the Acts referred to in subparagraphs (i) and (ii) of section 13(1)(a) of this Act or any other enactment imposing taxes or duties payable to the Crown:
-
-.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM211801"></a>
 
@@ -902,7 +912,7 @@ Section 13(4) of the Inland Revenue Department Act 1974 (as amended by section 4
 
 <details><summary>Amendment history</summary>
 
-- Section 56 was repealed, as from 1 July 1993, by section [129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) Privacy Act 1993 (1993 No 28).
+- Section 56: repealed, on 1 July 1993, by [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
 
 </details>
 
@@ -912,11 +922,11 @@ Section 13(4) of the Inland Revenue Department Act 1974 (as amended by section 4
 
 ## Schedule Amendments to Wanganui Computer Centre Act 1976
 
-Section [56(2)](#DLM211801)
+[s 56(2)](#DLM211801)
 
 <details><summary>Amendment history</summary>
 
-- This Schedule was repealed by section [129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) Privacy Act 1993 (1993 No 28).
+- Schedule: repealed, on 1 July 1993, by [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
 
 </details>
 
@@ -924,12 +934,55 @@ Section [56(2)](#DLM211801)
 
 ### 1 General
 
-This is an eprint of the Serious Fraud Office Act 1990. It incorporates all the amendments to the Serious Fraud Office Act 1990 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Serious Fraud Office Act 1990. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+Statistics Amendment Act 1994 (1994 No 159): [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md)
+
+Privacy Act 1993 (1993 No 28): [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
