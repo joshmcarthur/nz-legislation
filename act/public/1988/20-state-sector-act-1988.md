@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 October 2008
 
 **Assent:** 30 March 1988
 
@@ -1397,7 +1397,7 @@ Provided that the chief executive shall not delegate any functions or powers del
 - (a) The Solicitor-General shall be the chief executive of the Crown Law Office:
 - (b) *\[Repealed\]*
 - (c) The State Services Commissioner shall be the chief executive in respect of the State Services Commission:
-- (d) The Commissioner of Police shall be the chief executive in respect of the Police Department (civilian staff):
+- (d) The Commissioner of Police is the chief executive of the New Zealand Police.
 - (e) the director of the Government Communications Security Bureau is the chief executive of the Government Communications Security Bureau.
 
 <details><summary>Amendment history</summary>
@@ -1408,6 +1408,7 @@ Provided that the chief executive shall not delegate any functions or powers del
 - Subsection (2)(b) was repealed, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
 - Subsection (2)(c) was amended, as from 19 December 1989, pursuant to section [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136) by substituting the words “State Services Commission” for the words “Office of the State Services Commission”.
 - Subsection (2)(c) was amended, as from 19 December 1989, pursuant to section [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136) by substituting the words “State Services Commissioner” for the words “Chief Commissioner”.
+- Section 44(2)(d): substituted, on 1 October 2008, by [section 125(2)](../2008/72-policing-act-2008.md#DLM1102365) of the Policing Act 2008 (2008 No 72).
 - Subsection (2)(e) was inserted, as from 2 April 2003, by section [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) Government Communications Security Bureau Act 2003 (2003 No 9).
 
 </details>
@@ -3530,12 +3531,14 @@ Section [89](#DLM130376)
 
 ### 1 General
 
-This is an eprint of the State Sector Act 1988. It incorporates all the amendments to the State Sector Act 1988 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the State Sector Act 1988. It incorporates all the amendments to the State Sector Act 1988 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 125](../2008/72-policing-act-2008.md#DLM1102365)
 
 [State Sector Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/82-state-sector-amendment-act-2007.md) (2007 No 82)
