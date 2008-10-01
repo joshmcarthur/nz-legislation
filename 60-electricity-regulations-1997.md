@@ -2,6 +2,7 @@
 title: "Electricity Regulations 1997"
 work: "secondary-legislation/pco-drafted/1997/60"
 number: "SR 1997/60"
+made: "1997-04-07"
 gazetted: "1997-04-10"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1997-04-10"
 
 # Electricity Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/60/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/60/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Commerce.
 
@@ -55,6 +62,10 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 **certificate of verification** means a document certifying that any inspection, checking, and testing necessary to verify compliance with section 5 of NZS 3019 has been successfully completed
 
 **conductor** means a wire, cable, bar, or tube, used or placed in position for the conveyance of electricity; but does not include the wire of an electric fence
+
+**Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008
+
+**Conformity Cooperation Agreement marks** means the marks that are required by the Conformity Cooperation Agreement
 
 **d.c**. means direct current
 
@@ -290,6 +301,8 @@ PURSUANT to section [169](../../../act/public/1992/122-electricity-act-1992.md#D
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **Conformity Cooperation Agreement**: inserted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
+- Regulation 2(1) **Conformity Cooperation Agreement marks**: inserted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 - “ECP 3”: this definition was substituted, as from 18 November 1999, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
 - “ECP 52” and “ECP 60”: these definitions were inserted, as from 18 November 1999, by regulation [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
 - Regulation 2 was substituted, as from 1 January 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
@@ -1672,7 +1685,7 @@ on 1 April 1993.
 
 #### 69B Compliance with regulation 69(1)
 
-Works, electrical installations, fittings, electrical appliances, and associated equipment comply with regulation [69(1)](#DLM229489) if they comply with—
+(1) Works, electrical installations, fittings, electrical appliances, and associated equipment comply with regulation [69(1)](#DLM229489) if they comply with—
 
 - (a) AS/NZS 2500, AS/NZS 3003, AS/NZS 3551, and NZS 3003.1, in the case of electrical installations, fittings, and electrical appliances located in patient treatment areas of hospitals or medical or dental practices:
 - (b) AS/NZS 2381.1, in the case of works, electrical installations, fittings, electrical appliances, and associated equipment located in hazardous areas:
@@ -1680,10 +1693,16 @@ Works, electrical installations, fittings, electrical appliances, and associated
 - (d) AS/NZS 3012, in the case of electrical installations and electrical appliances located in construction or demolition sites:
 - (e) AS/NZS 4249, in the case of electrical installations and electrical appliances in film, video, and television sites.
 
+(2) Fittings or electrical appliances that are imported into New Zealand in purported compliance with the Conformity Cooperation Agreement comply with [regulation 69(1)](#DLM229489) if they comply with—
+
+- (a) the requirements of the Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it); and
+- (b) the standards or rules referred to in the Conformity Cooperation Agreement (including any standards or rules that have been amended or replaced in accordance with that agreement).
+
 <details><summary>Amendment history</summary>
 
 - Regulations 69A to 69C were inserted, as from 1 January 2003, by regulation [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
 - Paragraph (a) was amended, as from 8 January 2004, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/355-electricity-amendment-regulations-2003.md) Electricity Amendment Regulations 2003 (SR 2003/355) by substituting the words “AS/NZS 3551, and NZS 3003.1” for the words “and AS/NZS 3551”.
+- Regulation 69B(2): added, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 
 </details>
 
@@ -1855,10 +1874,13 @@ so that they may operate safely in the particular situation in which they are be
   - (i) connected to a supply of electricity by a flexible cord and plug; and
   - (ii) protected by a residual current device that forms part of the plug or is mounted in the supply lead.
 
+(8) However, despite subclauses (1) and (7), fittings or electrical appliances that are imported into New Zealand in purported compliance with the Conformity Cooperation Agreement are exempt from subclauses (1) and (7) in relation to installation, maintenance, use, inspection, sale, and testing if they comply with [regulation 69(1)](#DLM229489) as provided in [regulation 69B(2)](#DLM229495).
+
 <details><summary>Amendment history</summary>
 
 - Subclause (4) was substituted, as from 18 November 1999, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369).
 - Regulation 76 was substituted, as from 1 January 2003, by regulation [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+- Regulation 76(8): added, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 
 </details>
 
@@ -1913,6 +1935,21 @@ so that they may operate safely in the particular situation in which they are be
 <details><summary>Amendment history</summary>
 
 - Regulation 77 was substituted, as from 1 January 2003, by regulation [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
+
+</details>
+
+<a id="DLM1657111"></a>
+
+#### 78 Compliance with Conformity Cooperation Agreement marks
+
+Fittings or electrical appliances that are imported into New Zealand in purported compliance with the Conformity Cooperation Agreement must—
+
+- (a) bear the Conformity Cooperation Agreement marks; and
+- (b) comply with the requirements of the agreement in relation to those marks.
+
+<details><summary>Amendment history</summary>
+
+- First regulation 78: inserted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 
 </details>
 
@@ -2375,6 +2412,7 @@ A person must not interfere with, or move or attempt to move, any works, whether
 Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who,—
 
 - (a) Manufactures, designs, constructs, installs, sells, hires out, or leases out any works, electrical installation, fittings, electrical appliance, or associated equipment that is not electrically safe; or
+- (ab) installs, sells, hires out, or leases out any fitting or electrical appliance that is imported into New Zealand in purported compliance with the Conformity Cooperation Agreement that does not comply with [regulation 69(1)](#DLM229489) as provided in [regulation 69B(2)](#DLM229495); or
 - (b) Uses any works, electrical installation, fittings, electrical appliance, or associated equipment that is not electrically safe, knowing that the works, electrical installation, fittings, electrical appliance, or associated equipment, as the case may be, is not electrically safe; or
 - (c) installs or uses any—
   - (i) cable contrary to the requirements of regulation [70(1)](#DLM229702); or
@@ -2395,14 +2433,18 @@ Every person commits an offence and is liable on summary conviction to a fine no
 - (f) Manufactures or installs any connectable installation contrary to the requirements of regulation [97(1)](#DLM229772); or
 - (g) Being a person who hires out or leases out any vehicle, relocatable building, or pleasure vessel that contains a connectable installation, fails to comply with the requirements of regulation [97(4)](#DLM229772); or
 - (h) Not being a person authorised by or pursuant to regulation [97(5)](#DLM229772) to issue warrants of electrical fitness, issues a warrant of electrical fitness under regulation [97](#DLM229772); or
-- (i) Sells, or offers to sell, any fitting or electrical appliance that has a regulatory compliance mark but does not comply with AS/NZS 4417.
+- (i) Sells, or offers to sell, any fitting or electrical appliance that has a regulatory compliance mark but does not comply with AS/NZS 4417, or
+- (j) sells, or offers to sell, any fitting or electrical appliance that is imported into New Zealand in purported compliance with the Conformity Cooperation Agreement that does not comply with [regulation 78](#DLM229723).
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (a) was amended, as from 18 November 1999, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369) by inserting, after the word “installs,”, the word “sells,”.
+- Regulation 100(ab): inserted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 - Paragraphs (c) and (d) were substituted, as from 1 January 2003, by regulation [51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413).
 - Paragraph (h) was amended, as from 18 November 1999, by regulation [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/369-electricity-amendment-regulations-1999.md) Electricity Amendment Regulations 1999 (SR 1999/369) by adding the expression “; or”. Paragraph (i) was inserted by regulation [12(2)](#DLM229257) of those Regulations.
+- Regulation 100(i): amended, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 - Paragraph (i) was amended, as from 1 January 2003, by regulation [51(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/413-electricity-amendment-regulations-2002.md) Electricity Amendment Regulations 2002 (SR 2002/413) by substituting the expression “AS/NZS 4417” for the expression “AS/NZS 4417:1998”.
+- Regulation 100(j): added, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
 
 </details>
 
@@ -2485,16 +2527,27 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) The Secretary may, in the manner provided for in subclause [(2)](#DLM229799), prohibit the manufacture, importation, sale, installation, and use of any fittings or electrical appliance that constitutes or may constitute an electrical hazard.
 
+(1A) The Secretary may, in the manner provided for in subclause (2), prohibit the importation, sale, installation, and use of any fitting or electrical appliance imported into New Zealand in purported compliance with the Conformity Cooperation Agreement that does not comply with [regulation 78](#DLM1657111).
+
 (2) A prohibition under this regulation—
 
 - (a) Must be made by notice in the *Gazette*; and
 - (b) Takes effect on and from the date specified for the purpose in the notice, which date must be later than the date of publication of the notice in the *Gazette*; and
 - (c) Must adequately describe the fittings or electrical appliance being prohibited; and
-- (d) Must give brief reasons for the belief that the fittings or electrical appliance constitutes or may constitute an electrical hazard.
+- (d) must give brief reasons for the belief that the fitting or electrical appliance,—
+  - (i) if subclause (1) applies, constitutes or may constitute an electrical hazard; or
+  - (ii) if subclause (2) applies, does not comply with [regulation 78](#DLM1657111).
 
 (3) Where the Secretary knows the New Zealand address of the manufacturer, importer, seller, or user concerned, the Secretary must cause notice of the prohibition to be given to that person before the date specified in the notice in the *Gazette* as the date on which the prohibition takes effect.
 
 (4) A prohibition made under this regulation may in the same manner be varied or revoked.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 102(1A): inserted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
+- Regulation 102(2)(d): substituted, on 1 October 2008, by [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418) of the Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223).
+
+</details>
 
 <a id="DLM230000"></a>
 
@@ -3472,3 +3525,17 @@ Offence provisions are contained in *regulations [51](#DLM229453), [67](#DLM2294
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 10 April 1997.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electricity Regulations 1997. It incorporates all the amendments to the Electricity Regulations 1997 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223): [regulation 9](../2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459418)
