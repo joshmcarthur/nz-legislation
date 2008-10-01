@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 20 December 1994
 
@@ -3760,9 +3760,9 @@ Provided that this subsection shall not require retention of any records, pay sh
 
 - (a) ‘M’ for primary employment earnings when the employee is not entitled to a tax credit under section LC 4 of the Income Tax Act 2007:
 - (b) ‘ML’ for primary employment earnings when the employee is entitled to a tax credit under section LC 4 of the Income Tax Act 2007:
-- (c) ‘S’ for secondary employment earnings for an employee whose annual income is not more than $38,000:
-- (d) ‘SH’ for secondary employment earnings for an employee whose annual income is more than $38,000 but is not more than $60,000:
-- (e) ‘ST’ for secondary employment earnings for an employee whose annual income is more than $60,000:
+- (c) “S” for secondary employment earnings for an employee whose annual income is not more than $40,000:
+- (d) “SH” for secondary employment earnings for an employee whose annual income is more than $40,000 but is not more than $70,000:
+- (e) “ST” for secondary employment earnings for an employee whose annual income is more than $70,000:
 - (f) ‘CAE’ for salary or wages for employment as a casual agricultural employee:
 - (g) ‘EDW’ for salary or wages for employment as an election day worker:
 - (h) ‘no notification’ when the employee has not provided their employer with a tax code notification or a tax code certificate.
@@ -3774,6 +3774,9 @@ Provided that this subsection shall not require retention of any records, pay sh
 <details><summary>Amendment history</summary>
 
 - Section 24B: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24B(3)(c): substituted, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 24B(3)(d): substituted, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 24B(3)(e): substituted, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -9852,7 +9855,7 @@ Where information is supplied to the Commissioner under section [85B(2)](#DLM352
 
 **authorised officer of the Ministry** means an officer of the Ministry who is authorised by the chief executive of the Ministry to provide information under this section
 
-**authorised officer of the police** means a member of the New Zealand Police who is authorised by the Commissioner of Police to provide information under this section
+**authorised officer of the police** means a Police employee who is authorised by the Commissioner of Police to provide information under this section
 
 **Ministry** means the Ministry of Justice
 
@@ -9863,6 +9866,7 @@ Where information is supplied to the Commissioner under section [85B(2)](#DLM352
 <details><summary>Amendment history</summary>
 
 - Sections 85K and 85L were inserted, as from 26 September 2006, by section [52](../2006/42-child-support-amendment-act-2006.md#DLM381382) Child Support Amendment Act 2006 (2006 No 42).
+- Section 85K(5) **authorised officer of the police**: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -21946,7 +21950,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 8 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -21954,7 +21958,9 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 10(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032), [11(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033), [54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107), [55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109)
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 10(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032), [11(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033), [18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046), [54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107), [55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109)
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): [sections 28](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) and [29](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185184)
 
@@ -21962,7 +21968,7 @@ Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 14–25](../2007/110-taxa
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [Part 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172139)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [sections 52–55](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504)
 
