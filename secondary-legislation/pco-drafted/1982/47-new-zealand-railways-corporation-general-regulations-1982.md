@@ -10,17 +10,27 @@ gazetted: "1982-03-18"
 
 # New Zealand Railways Corporation (General) Regulations 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/47/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/47/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+David Beattie, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the New Zealand Government Railways Department.
+At the Government Buildings at Wellington this 15th day of March 1982
 
-PURSUANT to the [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) and the Regulations Act 1936, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Present:<br>The Right Hon D MacIntyre presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Treasury.
+
+Pursuant to the [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) and the Regulations Act 1936, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM80314"></a>
 
@@ -32,7 +42,7 @@ PURSUANT to the [New Zealand Railways Corporation Act 1981](../../../act/public/
 
 (1) These regulations may be cited as the New Zealand Railways Corporation (General) Regulations 1982.
 
-(2) These regulations shall come into force on the 1st day of April 1982.
+(2) These regulations shall come into force on 1 April 1982.
 
 <a id="DLM80316"></a>
 
@@ -40,74 +50,70 @@ PURSUANT to the [New Zealand Railways Corporation Act 1981](../../../act/public/
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**The Act** means the [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005)
+**Act** means the [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005)
 
 **Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
-**Authorised officer** means any Corporation officer and employee, any police officer, and any traffic officer
+**authorised officer** means any Corporation officer and employee, any constable, and any traffic officer
 
-**Axle** means any part of a vehicle through which weight is transmitted directly through a bearing to a road wheel, or the equivalent thereof, or to 2 or more road wheels or their equivalent being substantially in alignment, and which forms an axis for the road wheel or road wheels or its or their equivalent
+**axle** means any part of a vehicle through which weight is transmitted directly through a bearing to a road wheel, or the equivalent thereof, or to 2 or more road wheels or their equivalent being substantially in alignment, and which forms an axis for the road wheel or road wheels or its or their equivalent:
 
-Provided that where 2 or more wheels of a motor vehicle are substantially in the same line transversely and some or all of them have separate axles, the axles of all of those wheels shall be deemed to be one axle:
+provided that where 2 or more wheels of a motor vehicle are substantially in the same line transversely and some or all of them have separate axles, the axles of all of those wheels shall be deemed to be 1 axle
 
-**Bridge** means any bridge on or over a railway whether used for railway or road traffic only or for both road and railway traffic
+**bridge** means any bridge on or over a railway whether used for railway or road traffic only or for both road and railway traffic
 
-**Carriage** means a carriage on the Corporation railways, and includes a railcar, an electric multiple unit coach, an omnibus, a coach, an aircraft, and a rail ferry or any other vessel, operated by the Corporation
+**carriage** means a carriage on the Corporation railways, and includes a railcar, an electric multiple unit coach, an omnibus, a coach, an aircraft, and a rail ferry or any other vessel, operated by the Corporation
 
 **Chief Civil Engineer** means the Chief Civil Engineer of the Corporation
 
-**Combined bridge** means any bridge used for both road and railway traffic whether on the same level or not
+**combined bridge** means any bridge used for both road and railway traffic whether on the same level or not
 
 **Corporation service** means any transport service carried on by the Corporation, and includes a train, a railcar, an electric multiple unit coach, an omnibus, a coach, an aircraft, and a rail ferry or any other vessel operated by the Corporation
 
 **District Railway Engineer** means the Railway Engineer in charge for the time being of any railway civil engineer's district
 
-**Footbridge** means any bridge or part of a bridge on or over a railway used only for pedestrians; and includes any ramps or stairways leading thereto or therefrom
+**footbridge** means any bridge or part of a bridge on or over a railway used only for pedestrians; and includes any ramps or stairways leading thereto or therefrom
 
-**General scale of charges** means the scales of charges, terms, and conditions, fixed under section [111](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM58258) of the Act and for the time being in force in respect of the carriage of goods and the conveyance of passengers and any other service carried on or provided by the Corporation
+**general scale of charges** means the scales of charges, terms, and conditions, fixed under [section 111](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM58258) of the Act and for the time being in force in respect of the carriage of goods and the conveyance of passengers and any other service carried on or provided by the Corporation
 
-**Guard** means any employee of the Corporation wearing any uniform of the Corporation who is in charge or apparent charge of any Corporation service; and includes any other employee wearing any such uniform; and any person who has authority or apparent authority to examine or collect tickets whether on any Corporation service or elsewhere on a railway
+**guard** means any employee of the Corporation wearing any uniform of the Corporation who is in charge or apparent charge of any Corporation service; and includes any other employee wearing any such uniform; and any person who has authority or apparent authority to examine or collect tickets whether on any Corporation service or elsewhere on a railway
 
-**Guide dog** means a dog certified by the Royal New Zealand Foundation of the Blind as being a trained guide dog of quiet disposition
+**guide dog** means a dog certified by the Royal New Zealand Foundation of the Blind as being a trained guide dog of quiet disposition
 
-<details><summary>Amendment history</summary>
+**heavy vehicle** means—
 
-- Guide Dog: this definition was substituted, as from 30 April 2003, by section [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) Royal New Zealand Foundation of the Blind Act (2002 No 3(P)). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/56-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2003.md) [Royal New Zealand Foundation of the Blind Act Commencement Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/56-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2003.md) (SR 2003/56) for the commencement provisions.
+- (a) any motor vehicle (other than a private motorcar) that itself, or together with the load it is for the time being carrying, weighs more than 2 000 kg:
+- (b) any vehicle (whether a motor vehicle or not) that itself, or together with the load it is for the time being carrying, weighs more than 1 500 kg for any axle
 
-</details>
-
-**Heavy vehicle** means—
-
-- (a) Any motor vehicle (other than a private motorcar) that itself, or together with the load it is for the time being carrying, weighs more than 2000 kg:
-- (b) Any vehicle (whether a motor vehicle or not) that itself, or together with the load it is for the time being carrying, weighs more than 1500 kg for any axle:
-
-**Level crossing** has the meaning assigned to it in the Act; and includes any crossing made pursuant to section [169](../../../act/public/1981/35-public-works-act-1981.md#DLM47757) of the [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md#DLM45426) or granted pursuant to section [35](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57674) of the Act
+**level crossing** has the meaning assigned to it in the Act; and includes any crossing made pursuant to [section 169](../../../act/public/1981/35-public-works-act-1981.md#DLM47757) of the Public Works Act 1981 or granted pursuant to [section 35](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57674) of the Act
 
 **motor vehicle**—
 
 - (a) means a vehicle that is drawn or propelled by mechanical power; and includes a trailer and a caravan; but
-- (b) does not include a vehicle that the Agency has declared is not a motor vehicle under section [168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
+- (b) does not include a vehicle that the Agency has declared is not a motor vehicle under [section 168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the Land Transport Act 1998
 
-**Operate** means to use or drive, or cause or permit to be used or driven, whether the person operating is present in person or not
+**operate** means to use or drive, or cause or permit to be used or driven, whether the person operating is present in person or not
 
-**Pedestrian subway** means any underground passage on a railway used only for pedestrians and includes any ramps or stairways leading thereto or therefrom
+**pedestrian subway** means any underground passage on a railway used only for pedestrians and includes any ramps or stairways leading thereto or therefrom
 
-**Pneumatic tyre** means a tyre which, when in use, is inflated by air introduced from time to time under pressure so as to enclose under normal inflation a cushion of air forming altogether at least half of the total area of an average cross section of the tyre so inflated
+**pneumatic tyre** means a tyre which, when in use, is inflated by air introduced from time to time under pressure so as to enclose under normal inflation a cushion of air forming altogether at least half of the total area of an average cross section of the tyre so inflated
 
-**Railway approach road** means any road, street, or way, and any portion of any road, street, or way constructed on railway land to which the public have access
+**railway approach road** means any road, street, or way, and any portion of any road, street, or way constructed on railway land to which the public have access
 
 **Traffic Manager** means the officer in charge of any railway traffic district
 
-**Vehicle** includes a contrivance that is equipped with wheels or revolving runners or self-laying tracks or skids upon which it moves or is moved
+**vehicle** includes a contrivance that is equipped with wheels or revolving runners or self-laying tracks or skids upon which it moves or is moved
 
-**Weight**, in relation to a vehicle on a bridge, means the weight of the vehicle and its load, including any equipment or accessories, which is transmitted to the bridge surface by the tyre or tyres which are attached to the wheels of the vehicle.
+**weight**, in relation to a vehicle on a bridge, means the weight of the vehicle and its load, including any equipment or accessories, which is transmitted to the bridge surface by the tyre or tyres which are attached to the wheels of the vehicle.
 
-(2) When the longitudinal centre line of any axle of a vehicle is closer than one metre to the longitudinal centre line of another axle, then the 2 axles shall be deemed to be one axle (in these regulations referred to as **a dual axle**). For the purpose of measuring the distance of any dual axle from another axle, the measurement shall be taken from the longitudinal centre line of that one of the 2 axles comprising the dual axle which is nearer to the axle from which the distance is to be measured.
+(2) When the longitudinal centre line of any axle of a vehicle is closer than 1 metre to the longitudinal centre line of another axle, then the 2 axles shall be deemed to be 1 axle (in these regulations referred to as **a dual axle**). For the purpose of measuring the distance of any dual axle from another axle, the measurement shall be taken from the longitudinal centre line of that one of the 2 axles comprising the dual axle which is nearer to the axle from which the distance is to be measured.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- motor vehicle: this definition was substituted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 2(1) **authorised officer**: amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 2(1) **guide dog**: substituted, on 30 April 2003, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
+- Regulation 2(1) **motor vehicle**: substituted, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Regulation 2(1) **motor vehicle** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -130,7 +136,7 @@ Every person when travelling on a Corporation service shall at the appropriate t
 
 <a id="DLM80368"></a>
 
-#### 5 Excursion ticket
+#### 5 Excursion tickets
 
 No person having paid the fare for a ticket entitling him to travel by an excursion or other specified Corporation service shall travel by any Corporation service other than that in respect of which the fare was paid without previously obtaining the proper ticket and paying the proper fare for travelling in the other Corporation service.
 
@@ -172,7 +178,7 @@ Every person on arriving at the point to which the fare has been paid shall quit
 
 <a id="DLM80375"></a>
 
-## Part 3 Offences on corporation services
+## Part 3 Offences on Corporation services
 
 <a id="DLM80376"></a>
 
@@ -206,7 +212,7 @@ No person shall, while wearing footwear, place his foot or feet upon any seat or
 
 No person shall take any dog or other animal into or upon any part of any Corporation service otherwise than for the purpose of transporting any dog or other animal in accordance with the provisions of the Corporation's general scale of charges:
 
-Provided that nothing herein shall prevent guide dogs properly muzzled and held in an approved harness by their owners from accompanying their blind owners in a Corporation service, subject to compliance by such blind owners with any reasonable conditions imposed by the Corporation.
+provided that nothing herein shall prevent guide dogs properly muzzled and held in an approved harness by their owners from accompanying their blind owners in a Corporation service, subject to compliance by such blind owners with any reasonable conditions imposed by the Corporation.
 
 <a id="DLM80381"></a>
 
@@ -216,7 +222,13 @@ Provided that nothing herein shall prevent guide dogs properly muzzled and held 
 
 #### 17 Remaining on railway
 
-No person shall remain in or upon the railway or any part thereof or in any Corporation service after having been requested by any Corporation employee or police officer to depart, unless the person shall have lawful business thereon, or the person shall have been authorised to remain thereon.
+No person shall remain in or upon the railway or any part thereof or in any Corporation service after having been requested by any Corporation employee or constable to depart, unless the person shall have lawful business thereon, or the person shall have been authorised to remain thereon.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM80383"></a>
 
@@ -264,7 +276,7 @@ No person who is present on any part of the railway, or who is delivering or rec
 
 <a id="DLM80390"></a>
 
-#### 24 Person to be placed in charge of loading dock, etc.
+#### 24 Person to be placed in charge of loading dock, etc
 
 The owner or the person for the time being having charge of each loading dock, loading bay, loading bank, stage, platform, chute, gangway, crane, or other appliance used for or in connection with the receipt or delivery of goods or passengers to or from any part of the railway or any siding connected therewith or adjacent to any part of the railway or any siding connected therewith, shall place a person in control of the same, whose duty it shall be to prevent the loading dock, loading bay, loading bank, stage, platform, gangway, chute, crane, or other appliance, or any person or vehicle using the same, from obstructing or hindering the shunting or working of the railway or siding.
 
@@ -298,14 +310,14 @@ Any person who finds any property in or upon any part of the railway including a
 
 (1) No person shall operate on or over any bridge, or on or over any level crossing,—
 
-- (a) Any heavy vehicle if it is fitted with any tyre which is not pneumatic; or
-- (b) Any vehicle if it is fitted with any tyre having lugs, cleats, or similar projections; or
-- (c) Any vehicle if it is so constructed that any part of the vehicle other than the tyres, or so loaded that any part of its load, will come in contact with the deck of the bridge, or road surface, or railway lines, sleepers, or fastenings, as the case may be; or
-- (d) Any vehicle if it exceeds the weight limits allowed in terms of the [Heavy Motor Vehicle Regulations 1974](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788),—
+- (a) any heavy vehicle if it is fitted with any tyre which is not pneumatic; or
+- (b) any vehicle if it is fitted with any tyre having lugs, cleats, or similar projections; or
+- (c) any vehicle if it is so constructed that any part of the vehicle other than the tyres, or so loaded that any part of its load, will come in contact with the deck of the bridge, or road surface, or railway lines, sleepers, or fastenings, as the case may be; or
+- (d) any vehicle if it exceeds the weight limits allowed in terms of the [Heavy Motor Vehicle Regulations 1974](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788),—
 
 unless permission in writing is first obtained from a District Railway Engineer, which permission may be given subject to such conditions as the District Railway Engineer thinks fit to impose. The permission shall be signed by the District Railway Engineer or by any member of his staff or other person authorised by him in that behalf and may apply to any particular trip or to any number of trips or to a specified period or periods and may at any time be revoked or amended by any District Railway Engineer.
 
-(2) In subclause [(1)](#DLM80396) of this regulation the term **tyre** includes a self-laying track.
+(2) In subclause (1) the term **tyre** includes a self-laying track.
 
 (3) Every person operating a vehicle under a permission given as aforesaid shall comply with all the conditions of the permission and the person driving the vehicle shall produce the permission when requested to do so by any authorised officer.
 
@@ -317,10 +329,10 @@ unless permission in writing is first obtained from a District Railway Engineer,
 
 (1) The Chief Civil Engineer may from time to time, with respect to traffic using, or passing under, any bridge, fix—
 
-- (a) The maximum weight for heavy vehicles:
-- (b) The maximum portion of the weight of any heavy vehicle borne on any one axle or group of axles:
-- (c) The maximum speed at which any vehicle may be operated on the bridge:
-- (d) The maximum height of any vehicle or of its load.
+- (a) the maximum weight for heavy vehicles:
+- (b) the maximum portion of the weight of any heavy vehicle borne on any one axle or group of axles:
+- (c) the maximum speed at which any vehicle may be operated on the bridge:
+- (d) the maximum height of any vehicle or of its load.
 
 (2) The weight limits or speed limit or height limit fixed with respect to traffic using any bridge shall become effective for the purposes of this regulation as soon as there shall be erected at each end of the bridge a sign indicating the weight limits or speed limit or height limit so fixed.
 
@@ -328,17 +340,17 @@ unless permission in writing is first obtained from a District Railway Engineer,
 
 (4) No person shall—
 
-- (a) Operate on or over any bridge any heavy vehicle which exceeds the weight limits for the time being in force and fixed with respect to that bridge pursuant to this regulation; or
-- (b) Operate any vehicle on or over any bridge at a speed exceeding the speed limit for the time being in force and fixed with respect to that bridge pursuant to this regulation; or
-- (c) Operate on, over, or under any bridge any vehicle that itself or the load thereon exceeds the height limit for the time being in force and fixed with respect to that bridge pursuant to this regulation.
+- (a) operate on or over any bridge any heavy vehicle which exceeds the weight limits for the time being in force and fixed with respect to that bridge pursuant to this regulation; or
+- (b) operate any vehicle on or over any bridge at a speed exceeding the speed limit for the time being in force and fixed with respect to that bridge pursuant to this regulation; or
+- (c) operate on, over, or under any bridge any vehicle that itself or the load thereon exceeds the height limit for the time being in force and fixed with respect to that bridge pursuant to this regulation.
 
 (5) For the purposes of this regulation the weight of a heavy vehicle shall be deemed to include the weight of any trailer drawn by the heavy vehicle.
 
-(6) The following provisions shall apply with respect to every such sign which may be in the form of diagram No 4 in Schedule [4](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44788) to the [Heavy Motor Vehicle Regulations 1974](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788) in addition to the foregoing provisions of this regulation:
+(6) The following provisions shall apply with respect to every such sign which may be in the form of diagram No 4 in [Schedule 4](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44788) of the Heavy Motor Vehicle Regulations 1974 in addition to the foregoing provisions of this regulation:
 
-- (a) Panel 1 of the sign may show the words “Class II”, in which case the weight limits which apply to individual axles on Class II roads shall apply on the bridge. Alternatively panel 1 of the sign may show a weight in kilograms in which case the weight shown shall be the weight limit on any one axle on the bridge. If no special axle weight limits are determined, the word “Axles” and panel 1 may be omitted from the sign, and its height may be reduced accordingly:
-- (b) Panel 2 of the sign may show any of the figures “30”, “40”, “50”, “60”, “70”, “80” or “90” followed by “% of Class I,” in which case the maximum sum of any 2 or more adjacent axles shall not exceed the stated percentage of the sum of axle weights allowed on Class I roads by Tables No 2 and No 3 in Schedule [2](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44781) to the [Heavy Motor Vehicle Regulations 1974](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788). Alternatively panel 2 of the sign may show a weight in kilograms in which case the weight shown shall be the gross weight limit of any heavy motor vehicle on the bridge. If no special gross weight limits are fixed the word “Gross” and panel 2 may be omitted from the sign, and its height may be reduced accordingly:
-- (c) Panel 3 of the sign shall show the maximum speed limit for heavy motor vehicles in kilometres per hour. If no special speed limit is determined for heavy motor vehicles the word “Speed” may be omitted from the sign and its height may be reduced accordingly.
+- (a) panel 1 of the sign may show the words “Class II”, in which case the weight limits which apply to individual axles on Class II roads shall apply on the bridge. Alternatively panel 1 of the sign may show a weight in kilograms in which case the weight shown shall be the weight limit on any one axle on the bridge. If no special axle weight limits are determined, the word “Axles” and panel 1 may be omitted from the sign, and its height may be reduced accordingly:
+- (b) panel 2 of the sign may show any of the figures “30”, “40”, “50”, “60”, “70”, “80” or “90” followed by “% of Class I,” in which case the maximum sum of any 2 or more adjacent axles shall not exceed the stated percentage of the sum of axle weights allowed on Class I roads by tables No 2 and No 3 in [Schedule 2](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44781) of the Heavy Motor Vehicle Regulations 1974. Alternatively panel 2 of the sign may show a weight in kilograms in which case the weight shown shall be the gross weight limit of any heavy motor vehicle on the bridge. If no special gross weight limits are fixed the word “Gross” and panel 2 may be omitted from the sign, and its height may be reduced accordingly:
+- (c) panel 3 of the sign shall show the maximum speed limit for heavy motor vehicles in kilometres per hour. If no special speed limit is determined for heavy motor vehicles the word “Speed” may be omitted from the sign and its height may be reduced accordingly.
 
 (7) Notwithstanding anything in the foregoing provisions of this regulation, a District Railway Engineer may give written permission for any specified vehicle, being a vehicle the weight of which (whether laden or unladen) exceeds the weight limits fixed with respect to any bridge, to be taken on to or over that bridge subject to such conditions as the District Railway Engineer thinks fit to impose. The permission shall be signed by the District Railway Engineer or by any member of his staff or other person authorised by him in that behalf and may apply to any particular trip or to any number of trips or to a specified period or specified periods and may, at any time, be revoked or amended by any District Railway Engineer.
 
@@ -352,12 +364,12 @@ unless permission in writing is first obtained from a District Railway Engineer,
 
 #### 29 Speed limit for vehicles not fitted with pneumatic tyres
 
-(1) Notwithstanding anything in the foregoing provisions of this Part of these regulations, no person shall operate on or over any bridge, or on or over any level crossing,—
+(1) Notwithstanding anything in the foregoing provisions of this Part, no person shall operate on or over any bridge, or on or over any level crossing,—
 
-- (a) Any tracked vehicle or other vehicle of which any tyre is solid but no tyre is metal, at a speed exceeding 15 kilometres an hour:
-- (b) Any vehicle of which any tyre is metal at a speed exceeding 10 kilometres per hour.
+- (a) any tracked vehicle or other vehicle of which any tyre is solid but no tyre is metal, at a speed exceeding 15 kilometres an hour:
+- (b) any vehicle of which any tyre is metal at a speed exceeding 10 kilometres per hour.
 
-(2) In any case in which the maximum speed fixed so as to apply to any such vehicle by the Chief Civil Engineer for any bridge is greater than the speed specified by subclause [(1)](#DLM80399) of this regulation, the maximum speed of that vehicle for that bridge shall be that specified by subclause [(1)](#DLM80399) of this regulation.
+(2) In any case in which the maximum speed fixed so as to apply to any such vehicle by the Chief Civil Engineer for any bridge is greater than the speed specified by subclause (1), the maximum speed of that vehicle for that bridge shall be that specified by subclause (1).
 
 <a id="DLM81100"></a>
 
@@ -365,10 +377,10 @@ unless permission in writing is first obtained from a District Railway Engineer,
 
 (1) Every person about to operate on any combined bridge any vehicle that itself or the load whereon exceeds 2.5 metres in width shall—
 
-- (a) In the case of a combined bridge at which any railway employee is for the time being engaged in controlling traffic thereon, notify the employee of the width of the vehicle or its load and shall cross the combined bridge only when permission has been given by the employee:
-- (b) In the case of a combined bridge at which no such employee is for the time being so employed, take all necessary precautions against the possibility of collision with other traffic and of damage to the combined bridge:
+- (a) in the case of a combined bridge at which any railway employee is for the time being engaged in controlling traffic thereon, notify the employee of the width of the vehicle or its load and shall cross the combined bridge only when permission has been given by the employee:
+- (b) in the case of a combined bridge at which no such employee is for the time being so employed, take all necessary precautions against the possibility of collision with other traffic and of damage to the combined bridge:
 
-  Provided that no person shall operate on any such combined bridge any vehicle that itself, or together with the load that it is for the time being carrying, exceeds 3.3 metres in width; unless permission in writing is first obtained from a District Railway Engineer, which permission may be given subject to such conditions as the District Railway Engineer thinks fit to impose. The permission shall be signed by the District Railway Engineer or by some member of his staff or other person authorised by him in that behalf, and may apply to any particular trip or to any number of trips or to a specified period or periods, and may at any time be revoked or amended by any District Railway Engineer.
+  provided that no person shall operate on any such combined bridge any vehicle that itself, or together with the load that it is for the time being carrying, exceeds 3.3 metres in width; unless permission in writing is first obtained from a District Railway Engineer, which permission may be given subject to such conditions as the District Railway Engineer thinks fit to impose. The permission shall be signed by the District Railway Engineer or by some member of his staff or other person authorised by him in that behalf, and may apply to any particular trip or to any number of trips or to a specified period or periods, and may at any time be revoked or amended by any District Railway Engineer.
 
 (2) Every person operating a vehicle as aforesaid shall comply with all the conditions of the permission and no person shall operate the vehicle unless the permission is carried therein. The person driving the vehicle shall produce the permission when requested to do so by any authorised officer.
 
@@ -378,7 +390,7 @@ unless permission in writing is first obtained from a District Railway Engineer,
 
 No person whether on foot or driving or riding any vehicle or animal, shall enter on or cross over or attempt to enter on or cross over any combined bridge when there is any risk of the person, vehicle, or animal being involved in a collision with any opposing road traffic:
 
-Provided that there shall be deemed to be no risk of collision by reason only of the fact that a person whether on foot or driving or riding a vehicle or animal enters on a combined bridge occupied by opposing road traffic if the bridge is equipped with passing bays and the opposing traffic has, at the time when the person enters on the bridge, still to reach at least one of the passing bays on the bridge.
+provided that there shall be deemed to be no risk of collision by reason only of the fact that a person whether on foot or driving or riding a vehicle or animal enters on a combined bridge occupied by opposing road traffic if the bridge is equipped with passing bays and the opposing traffic has, at the time when the person enters on the bridge, still to reach at least 1 of the passing bays on the bridge.
 
 <a id="DLM81102"></a>
 
@@ -390,7 +402,7 @@ Rail traffic shall at all times be entitled to the right of way on combined brid
 
 #### 33 Warning signs at private level crossings
 
-(1) The Corporation may require or cause to be erected at any crossing made pursuant to section [169](../../../act/public/1981/35-public-works-act-1981.md#DLM47757) of the [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md#DLM45426) or granted pursuant to section [35](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57674) of the Act, such notices and warning devices as it considers necessary for the protection of persons using the crossing.
+(1) The Corporation may require or cause to be erected at any crossing made pursuant to [section 169](../../../act/public/1981/35-public-works-act-1981.md#DLM47757) of the Public Works Act 1981 or granted pursuant to [section 35](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57674) of the Act, such notices and warning devices as it considers necessary for the protection of persons using the crossing.
 
 (2) It shall be the duty of every person driving a motor vehicle when approaching or crossing a level crossing or elsewhere on a railway to keep a vigilant look out for any approaching locomotive, railcar, carriage, wagon, or other vehicle using the railway line.
 
@@ -404,15 +416,15 @@ Rail traffic shall at all times be entitled to the right of way on combined brid
 
 #### 34 Vehicles and animals prohibited on platforms
 
-(1) No person shall drive or lead or attempt to drive or lead any cow, horse, sheep, or other similarly large animal, or drive or attempt to drive any vehicle including a cycle, or a motor cycle, on to any platform at which Corporation services arrive or from which such services depart, except for the purpose of loading or unloading the animal or vehicle into or from a Corporation vehicle.
+(1) No person shall drive or lead or attempt to drive or lead any cow, horse, sheep, or other similarly large animal, or drive or attempt to drive any vehicle including a cycle, or a motorcycle, on to any platform at which Corporation services arrive or from which such services depart, except for the purpose of loading or unloading the animal or vehicle into or from a Corporation vehicle.
 
-(2) No person shall ride or attempt to ride any animal or cycle, or motor cycle on to or upon any such platform for any purpose whatever.
+(2) No person shall ride or attempt to ride any animal or cycle, or motorcycle on to or upon any such platform for any purpose whatever.
 
 <a id="DLM81106"></a>
 
 #### 35 Vehicles and animals prohibited on footbridges and in subways
 
-No person shall ride or drive or attempt to ride or drive any vehicle, including a cycle, or a motor cycle, or ride or drive or lead or attempt to ride or drive or lead any cow or horse or sheep or similar large animal, on to or over any footbridge or into or through any pedestrian subway whether or not there shall be displayed a notice indicating that the footbridge or pedestrian subway shall be used for pedestrian traffic only.
+No person shall ride or drive or attempt to ride or drive any vehicle, including a cycle, or a motorcycle, or ride or drive or lead or attempt to ride or drive or lead any cow or horse or sheep or similar large animal, on to or over any footbridge or into or through any pedestrian subway whether or not there shall be displayed a notice indicating that the footbridge or pedestrian subway shall be used for pedestrian traffic only.
 
 <a id="DLM81107"></a>
 
@@ -430,9 +442,9 @@ Every person operating or about to operate any vehicle in or upon any railway ap
 
 Unless otherwise directed by an authorised officer, every person operating or about to operate any vehicle in or upon any railway approach road shall comply with all notices, traffic signs, and markings, maintained or exhibited on or about the approach road for the control or guidance of vehicular traffic, and in particular shall—
 
-- (a) Where an entrance to any railway approach road is indicated by any such notice, traffic sign, or marking, enter upon the railway approach road only by that entrance; and
-- (b) Where an exit from any railway approach road is indicated by any such notice, traffic sign, or marking, depart from the railway approach road only by that exit; and
-- (c) Stop, stand, or park the vehicle only upon a stand set apart for the particular class of vehicle as indicated by any such notice, traffic sign, or marking.
+- (a) where an entrance to any railway approach road is indicated by any such notice, traffic sign, or marking, enter upon the railway approach road only by that entrance; and
+- (b) where an exit from any railway approach road is indicated by any such notice, traffic sign, or marking, depart from the railway approach road only by that exit; and
+- (c) stop, stand, or park the vehicle only upon a stand set apart for the particular class of vehicle as indicated by any such notice, traffic sign, or marking.
 
 <a id="DLM81110"></a>
 
@@ -448,43 +460,45 @@ Any railway approach road may be closed to vehicular traffic during such period 
 
 #### 39 Revocations
 
-The orders and regulations specified in the [Schedule](#DLM81113) to these regulations are hereby revoked.
+The orders and regulations specified in the [Schedule](#DLM81113) are hereby revoked.
 
 <a id="DLM81113"></a>
 
 ## Schedule Orders and regulations revoked
 
-Reg [39](#DLM81112)
+[r 39](#DLM81112)
 
-| Title | Serial Number |
-| --- | --- |
-| The Government Railways Amendment Act Commencement Order 1972 \_\_\_\_ | 1972/98 |
-| The Government Railways Amendment Act Commencement Order 1981 \_\_\_\_ | 1981/56 |
-| The Government Railways (Fees for Documents) Order 1979 \_\_\_\_ | 1979/121 |
-| The Government Railways (Fees for Documents) Order 1979, Amendment No 1 \_\_\_\_ | 1981/247 |
-| The Government Railways (General) Regulations 1957 \_\_\_\_ | 1957/99 |
-| The Government Railways (General) Regulations 1957, Amendment No 1 \_\_\_\_ | 1962/18 |
-| The Government Railways (General) Regulations 1957, Amendment No 2 \_\_\_\_ | 1975/169 |
+<a id="DLM3212800"></a>
 
-P G MILLEN,
+#### Government Railways Amendment Act Commencement Order 1972 (SR 1972/98)
 
-Clerk of the Executive Council.
+<a id="DLM3212801"></a>
 
-<a id="DLM81116"></a>
+#### Government Railways Amendment Act Commencement Order 1981 (SR 1981/56)
 
-## Explanatory note
+<a id="DLM3212802"></a>
 
-*This note is not part of the regulations, but is intended to indicate their general effect.*
+#### Government Railways (Fees for Documents) Order 1979 (SR 1979/121)
 
-These regulations consolidate and amend the Government Railways (General) Regulations 1957 and their amendments.
+<a id="DLM3212803"></a>
 
-The main amendments are those consequential upon the commencement of the [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) on 1 April 1982.
+#### Government Railways (Fees for Documents) Order 1979, Amendment No 1 (SR 1981/247)
 
-Certain spent regulations and other regulations the provisions of which are covered by other enactments have been omitted.
+<a id="DLM3212804"></a>
 
-These regulations come into force on 1 April 1982.
+#### Government Railways (General) Regulations 1957 (SR 1957/99)
 
-Issued under the authority of the Regulations Act 1936.
+<a id="DLM3212805"></a>
+
+#### Government Railways (General) Regulations 1957, Amendment No 1 (SR 1962/18)
+
+<a id="DLM3212806"></a>
+
+#### Government Railways (General) Regulations 1957, Amendment No 2 (SR 1975/169)
+
+P G Millen,<br>Clerk of the Executive Council.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 March 1982.
 
@@ -492,12 +506,51 @@ Date of notification in *Gazette*: 18 March 1982.
 
 ### 1 General
 
-This is an eprint of the New Zealand Railways Corporation (General) Regulations 1982. It incorporates all the amendments to the New Zealand Railways Corporation (General) Regulations 1982 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the New Zealand Railways Corporation (General) Regulations 1982. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
