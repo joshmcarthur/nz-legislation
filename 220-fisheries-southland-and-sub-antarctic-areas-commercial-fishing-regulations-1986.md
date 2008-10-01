@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2007-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2007
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -433,6 +433,12 @@ and in relation to any permit holder during the period when the permit holder is
 </details>
 
 **Longimactra** means the shellfish that has the scientific name *Longimactra elongata*
+
+**low headline height trawl net** means a trawl net that—
+
+- (a) has been manufactured or modified with the intention of having a net opening with a vertical height of no more than 1 metre; and
+- (b) is fitted with a device (for example, a spreader bar, rope, or wire) that is no more than 1 metre long on the wing-end to constrain the wing-end height to below 1 metre; and
+- (c) has buoyancy on the headline that does not exceed 60 kilograms
 
 **Macrocystis**
 
@@ -870,6 +876,7 @@ but does not include a Danish seine net
 <details><summary>Amendment history</summary>
 
 - Regulation 2 was substituted by regulation 2 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/323) and further substituted by regulation 2(1) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/164).
+- Regulation 2(1) **low headline height trawl net**: inserted, on 1 October 2008, by [regulation 4](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564116) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
 - Subclause (3) was inserted, as from 1 April 2004, by regulation [3(4)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
 
 </details>
@@ -949,6 +956,36 @@ but does not include a Danish seine net
 - Regulations 3A, 3B and 3C and headings were inserted by regulation 3 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1993/283).
 - Regulation 3A was amended, as from 1 October 2001, by regulation [4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 - Subclause (1)(b) was substituted, as from 30 June 2005, by regulation [5](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331324) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
+
+</details>
+
+<a id="DLM1658803"></a>
+
+#### 3AB Set net fishing prohibited in defined area from Slope Point to Sand Hill Point
+
+(1) A commercial fisher must not use a set net for fishing in the waters lying within an area bounded by a line that—
+
+- (a) extends from Slope Point (at 46°40.50′S and 169°00.00′E); and
+- (b) then proceeds west along the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.94′S and 168°47.94′E); and
+- (c) then proceeds in a straight line to the western entrance of Toetoes Harbour (at 46°34.87′S and 168°47.73′E); and
+- (d) then proceeds in a generally westerly direction along the mean high-water mark to Tiwai Point (at 46°36.13′S and 168°22.23′E); and
+- (e) then proceeds in a straight line to Stirling Point (at 46°36.73′S and 168°21.56′E); and
+- (f) then proceeds in a generally westerly direction along the mean high-water mark to the southern side of the New River Estuary mouth (at 46°31.00′S and 168°16.24′E); and
+- (g) then proceeds in a straight line to the northern side of the New River Estuary mouth (at 46°29.49′S and 168°16.24′E); and
+- (h) then proceeds in a generally westerly direction along the mean high-water mark to the northern entrance to Jacobs River Estuary (at 46°21.46′S and 168°01.34′E); and
+- (i) then proceeds in a straight line to Talls Point (at 46°21.60′S and 168°01.34′E); and
+- (j) then proceeds in a generally westerly direction along the mean high-water mark to Sand Hill Point (at 46°15.20′S and 167°19.05′E); and
+- (k) then in a straight line 4 nautical miles south-east from Sand Hill Point (at 46°19.29′S and 167°19.89′E); and
+- (l) then proceeds at a distance of 4 nautical miles from the mean high-water mark to a point (at 46°17.13′S and 167°25.38′E); and
+- (m) then proceeds in a straight line to a point (at 46°20.15′S and 167°35.97′E); and
+- (n) then proceeds in a generally easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point on the Southland and Sub-Antarctic Fishery Management Area boundary (at 46°44.36′S and 169°03.57′E); and
+- (o) then proceeds in a straight line to Slope point (at 46°40.50′S and 169°00.00′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3AB: inserted, on 1 October 2008, by [regulation 5](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564119) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
 
 </details>
 
@@ -1083,6 +1120,36 @@ are held in a container that complies with subclause [(2)](#DLM112265) of this r
 </details>
 
 *\[Revoked\]*
+
+<a id="DLM1658805"></a>
+
+#### 4 Trawling prohibited in defined area from Slope Point to Sand Hill Point
+
+(1) A commercial fisher must not use a trawl net for fishing in the waters lying within an area bounded by a line that—
+
+- (a) extends from Slope Point (at 46°40.50′S and 169°00.00′E); and
+- (b) then proceeds west along the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.94′S and 168°47.94′E); and
+- (c) then proceeds in a straight line to the western entrance of Toetoes Harbour (at 46°34.87′S and 168°47.73′E); and
+- (d) then proceeds in a generally westerly direction following a line by the mean high-water mark to Tiwai Point (at 46°36.13′S and 168°22.23′E); and
+- (e) then proceeds in a straight line to Stirling Point (at 46°36.73′S and 168°21.56′E); and
+- (f) then proceeds in a generally westerly direction along the mean high-water mark to the southern side of New River Estuary mouth (at 46°31.00′S and 168°16.24′E); and
+- (g) then proceeds in a straight line to the northern side of New River Estuary mouth (at 46°29.49′S and 168°16.24′E); and
+- (h) then proceeds in a generally westerly direction following a line by the mean high-water mark to Talls Point (at 46°21.60′S and 168°01.34′E); and
+- (i) then proceeds in a straight line to the southernmost point of the northern entrance to Jacobs River Estuary (at 46°21.46′S and 168°01.34′E); and
+- (j) then proceeds in a generally northerly direction following a line by the mean high-water mark to Sand Hill Point (at 46°15.20′S and 167°19.05′E); and
+- (k) then proceeds in a straight line in a south-easterly direction to a point (at 46°17.31′S and 167°19.49′E); and
+- (l) then proceeds easterly at a distance of 2 nautical miles from the mean high-water mark to a point along the Southland and Sub-Antarctic Fishery Management Area boundary (at 46°42.32′S and 169°01.68′E); and
+- (m) then proceeds in a generally northerly direction to Slope Point (at 46°40.50′S and 169°00.00′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific coordinates are provided.
+
+(3) This regulation does not apply to a commercial fisher who uses a low headline height trawl net.
+
+<details><summary>Amendment history</summary>
+
+- Second regulation 4: inserted, on 1 October 2008, by [regulation 6](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564121) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
+
+</details>
 
 <a id="DLM112275"></a>
 
@@ -1742,7 +1809,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 (1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of regulations [3C](#DLM112259), [3F](#DLM112267), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), [15A(2)](#DLM112466), or [15I](#DLM112628).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [3 to 3BA](#DLM112239), [3D](#DLM112262), [3E](#DLM112265), [4 to 4B](#DLM112271), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [13A to 15](#DLM112449), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
+(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [13A to 15](#DLM112449), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
 
 <details><summary>Amendment history</summary>
 
@@ -1753,6 +1820,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 - Subclause (1) was amended, as from 10 May 2001, by regulation [4](../2001/68-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM24838) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2001 (SR 2001/68) by inserting, after the expression “15J(3),” the expression “15JA,”.
 - Regulation 16 was substituted, as from 1 October 2001, by regulation [14](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83297) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Subclause (1) was amended, as from 11 July 2002, by regulation [4(a)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158) by omitting the expression “5A, 5B,”.
+- Regulation 16(2): amended, on 1 October 2008, by [regulation 7](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564123) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
 - Subclause (2) was amended, as from 11 July 2002, by regulation [4(b)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158) by omitting the expression “6A,”.
 - Subclause (2) was amended, as from 1 October 2002, by regulation [8(a)](../2002/278-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM157510) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/278) by substituting the words “3 to 3BA, 3D, 3E, 4 to 4B,” for the words “3 to 3B, 3D to 4B,”.
 - Subclause (2) was amended, as from 1 October 2002, by regulation [8(b)](../2002/278-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM157510) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/278) by substituting the words “15F(2) and (3), 15H, 15HA” for the words “15F to 15HA”.
@@ -1831,12 +1899,14 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986 as at 15 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564109) (SR 2008/279)
 
 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/310)
