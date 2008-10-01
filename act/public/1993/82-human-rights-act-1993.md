@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 10 August 1993
 
@@ -1101,11 +1101,18 @@ Nothing in section [22](#DLM304483) of this Act shall prevent restrictions impos
 
 <a id="DLM304603"></a>
 
-#### 34 Regular forces and Police
+#### 34 Regular forces
 
 (1) Nothing in section [22(1)(c)](#DLM304483) or section [22(1)(d)](#DLM304483) of this Act shall prevent the Chief of Defence Force from instituting, under section [57A](../1990/28-defence-act-1990.md#DLM206409) of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972), the discharge or release of a member of the regular forces.
 
-(2) Nothing in section [22(1)(c)](#DLM304483) or section [22(1)(d)](#DLM304483) of this Act shall prevent the Commissioner of Police from instituting, under section [5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), the removal of a member of the Police.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 34 heading: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 34(2): repealed, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM304604"></a>
 
@@ -4704,13 +4711,15 @@ Section [146](#DLM305712)
 
 ### 1 General
 
-This is an eprint of the Human Rights Act 1993. It incorporates all the amendments to the Human Rights Act 1993 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Human Rights Act 1993. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Human Rights Amendment Act 2008](../2008/65-human-rights-amendment-act-2008.md#DLM1582300) (2008 No 65)
 
