@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 19 September 2001
 
@@ -1173,7 +1173,7 @@ This Part uses and defines the following key terms:
 
 <a id="DLM100687"></a>
 
-#### 20 Cover for personal injury suffered in New Zealand (except mental injury caused by certain criminal acts)
+#### 20 Cover for personal injury suffered in New Zealand (except mental injury caused by certain criminal acts or work-related mental injury)
 
 (1) A person has cover for a personal injury if—
 
@@ -1205,6 +1205,7 @@ This Part uses and defines the following key terms:
 
 <details><summary>Amendment history</summary>
 
+- Section 20 heading: amended, on 1 October 2008, by [section 5(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107503) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (2)(b) was substituted, as from 1 July 2005, by section [7(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347076) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subsection (2)(c) was substituted, as from 1 July 2005, by section [7(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347076) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subsection (2)(d) was substituted, as from 1 July 2005, by section [7(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347076) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -1290,9 +1291,58 @@ This Part uses and defines the following key terms:
 
 </details>
 
+<a id="DLM1671503"></a>
+
+#### 21B Cover for work-related mental injury
+
+(1) A person has cover for a personal injury that is a work-related mental injury if—
+
+- (a) he or she suffers the mental injury inside or outside New Zealand on or after 1 October 2008; and
+- (b) the mental injury is caused by a single event of a kind described in subsection (2).
+
+(2) Subsection (1)(b) applies to an event that—
+
+- (a) the person experiences, sees, or hears directly in the circumstances described in [section 28(1)](#DLM100918); and
+- (b) is an event that could reasonably be expected to cause mental injury to people generally; and
+- (c) occurs—
+  - (i) in New Zealand; or
+  - (ii) outside New Zealand to a person who is ordinarily resident in New Zealand when the event occurs.
+
+(3) For the purposes of this section, it is irrelevant whether or not the person is ordinarily resident in New Zealand on the date on which he or she suffers the mental injury.
+
+(4) [Section 36(1)](#DLM100952) describes how the date referred to in subsection (3) is determined.
+
+(5) In subsection (2)(a), a person experiences, sees, or hears an event directly if that person—
+
+- (a) is involved in or witnesses the event himself or herself; and
+- (b) is in close physical proximity to the event at the time it occurs.
+
+(6) To avoid doubt, a person does not experience, see, or hear an event directly if that person experiences, sees, or hears it through a secondary source, for example, by—
+
+- (a) seeing it on television (including closed circuit television):
+- (b) seeing pictures of, or reading about, it in news media:
+- (c) hearing it on radio or by telephone:
+- (d) hearing about it from radio, telephone, or another person.
+
+(7) In this section, **event**—
+
+- (a) means—
+  - (i) an event that is sudden; or
+  - (ii) a direct outcome of a sudden event; and
+- (b) includes a series of events that—
+  - (i) arise from the same cause or circumstance; and
+  - (ii) together comprise a single incident or occasion; but
+- (c) does not include a gradual process.
+
+<details><summary>Amendment history</summary>
+
+- Section 21B: inserted, on 1 October 2008, by [section 6](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1309300) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
+
 <a id="DLM100697"></a>
 
-#### 22 Cover for personal injury suffered outside New Zealand (except mental injury caused by certain criminal acts)
+#### 22 Cover for personal injury suffered outside New Zealand (except mental injury caused by certain criminal acts or work-related mental injury)
 
 (1) A person has cover for a personal injury if—
 
@@ -1315,13 +1365,17 @@ This Part uses and defines the following key terms:
 
 (6) A person who suffers personal injury that is mental injury in circumstances described in section [21](#DLM100693) has cover under section [21](#DLM100693), but not under this section.
 
+(7) A person who suffers personal injury that is work-related mental injury in circumstances described in [section 21B](#DLM1671503) has cover under section 21B, but not under this section.
+
 1998 No 114 s 41
 
 <details><summary>Amendment history</summary>
 
+- Section 22 heading: amended, on 1 October 2008, by [section 7(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107506) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (3) was substituted, as from 1 July 2005, by section [9(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347080) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Subsection (4)(b) was amended, as from 1 July 2005, by section [9(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347080) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by substituting the word “treatment” for the words “medical misadventure”.
 - Subsection (5) was substituted, as from 1 July 2005, by section [9(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347080) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 22(7): added, on 1 October 2008, by [section 7(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107506) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -1411,6 +1465,7 @@ This Part uses and defines the following key terms:
 - (b) physical injuries suffered by a person, including, for example, a strain or a sprain; or
 - (c) mental injury suffered by a person because of physical injuries suffered by the person; or
 - (d) mental injury suffered by a person in the circumstances described in section [21](#DLM100693); or
+- (da) work-related mental injury that is suffered by a person in the circumstances described in [section 21B](#DLM1671503); or
 - (e) damage (other than wear and tear) to dentures or prostheses that replace a part of the human body.
 
 (2) **Personal injury** does not include personal injury caused wholly or substantially by a gradual process, disease, or infection unless it is personal injury of a kind described in section [20(2)(e) to (h)](#DLM100687).
@@ -1425,6 +1480,12 @@ This Part uses and defines the following key terms:
 (5) For the purposes of subsection [(1)(e)](#DLM100910) and to avoid doubt, **prostheses** does not include hearing aids, spectacles, or contact lenses.
 
 1998 No 114 s 29
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(da): inserted, on 1 October 2008, by [section 8](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107507) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM100916"></a>
 
@@ -1456,6 +1517,8 @@ This Part uses and defines the following key terms:
 
 (4) **Work-related personal injury** includes personal injury caused by a work-related gradual process, disease, or infection.
 
+(4A) **Work-related personal injury** includes work-related mental injury that is suffered in the circumstances described in [section 21B](#DLM1671503).
+
 (5) **Work-related personal injury** includes personal injury suffered by a person resulting from treatment for a work-related personal injury as defined in subsections [(1)](#DLM100918), [(3)](#DLM100918), or [(4)](#DLM100918), whether or not the injury is a treatment injury as defined in section [32](#DLM100934).
 
 (6) **Work-related personal injury** does not include personal injury suffered by a person when all the following conditions exist:
@@ -1477,6 +1540,7 @@ This Part uses and defines the following key terms:
 
 <details><summary>Amendment history</summary>
 
+- Section 28(4A): inserted, on 1 October 2008, by [section 9](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107508) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (5) was amended, as from 1 July 2005, by section [11](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347082) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by substituting the words “treatment injury as defined in section 32” for the words “personal injury caused by medical misadventure”.
 
 </details>
@@ -1708,10 +1772,12 @@ This Part uses and defines the following key terms:
 
 #### 35 Motor vehicle injury
 
-(1) **Motor vehicle injury** means—
+(1) **Motor vehicle injury**—
 
-- (a) a personal injury suffered because of the movement of a motor vehicle; or
-- (b) a personal injury suffered because of a stationary motor vehicle being struck by another motor vehicle or some other means of conveyance.
+- (a) means—
+  - (i) a personal injury suffered because of the movement of a motor vehicle; or
+  - (ii) a personal injury suffered because of a stationary motor vehicle being struck by another motor vehicle or some other means of conveyance; but
+- (b) does not include a personal injury that is a work-related mental injury.
 
 (2) However, **motor vehicle injury** does not include a personal injury suffered—
 
@@ -1725,13 +1791,19 @@ This Part uses and defines the following key terms:
 
 1998 No 114 s 38
 
+<details><summary>Amendment history</summary>
+
+- Section 35(1): substituted, on 1 October 2008, by [section 11](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107511) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
+
 ### Relevant dates of injury
 
 <a id="DLM100952"></a>
 
 #### 36 Date on which person is to be regarded as suffering mental injury
 
-(1) The date on which a person suffers mental injury in the circumstances described in section [21](#DLM100693) is the date on which the person first receives treatment for that mental injury as that mental injury.
+(1) The date on which a person suffers mental injury in the circumstances described in section [21](#DLM100693) or [21B](#DLM1671503) is the date on which the person first receives treatment for that mental injury as that mental injury.
 
 (2) The date on which a person suffers mental injury because of physical injuries suffered by the person is the date on which the physical injuries are suffered.
 
@@ -1740,6 +1812,12 @@ This Part uses and defines the following key terms:
 (4) This section does not apply for the purposes of clause [55](#DLM105411) of Schedule 1.
 
 1998 No 114 s 44
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1): amended, on 1 October 2008, by [section 12](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107513) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM100954"></a>
 
@@ -2061,7 +2139,7 @@ The Corporation must make every decision on a claim on reasonable grounds, and i
 
 (1) This section applies to a claim for cover—
 
-- (a) for mental injury in the circumstances described in section [21](#DLM100693):
+- (a) for mental injury in the circumstances described in section [21](#DLM100693) or [21B](#DLM1671503):
 - (b) for personal injury caused by a work-related gradual process, disease, or infection:
 - (c) for personal injury caused by treatment:
 - (d) lodged outside the period stated in section [53](#DLM100979).
@@ -2089,6 +2167,7 @@ The Corporation must make every decision on a claim on reasonable grounds, and i
 
 <details><summary>Amendment history</summary>
 
+- Section 57(1)(a): amended, on 1 October 2008, by [section 14](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107515) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Subsection (1)(c) was amended, as from 1 July 2005, by section [17](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347099) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by substituting the word “treatment” for the words “medical misadventure”.
 
 </details>
@@ -2574,7 +2653,7 @@ The purpose of social rehabilitation is to assist in restoring a claimant's inde
 
 #### 85 Corporation liable to provide vocational rehabilitation
 
-The Corporation is liable to provide vocational rehabilitation to a claimant who—
+(1) The Corporation is liable to provide vocational rehabilitation to a claimant who—
 
 - (a) has suffered personal injury for which he or she has cover; and
 - (b) is—
@@ -2582,7 +2661,15 @@ The Corporation is liable to provide vocational rehabilitation to a claimant who
   - (ii) likely, unless he or she has vocational rehabilitation, to be entitled to weekly compensation; or
   - (iii) on parental leave.
 
+(2) Despite subsection (1)(b)(i), the Corporation is liable to provide vocational rehabilitation to a person who was entitled to weekly compensation and who would, but for [clause 52](#DLM105404) of Schedule 1 (relationship between weekly compensation and New Zealand superannuation), continue to be entitled to weekly compensation.
+
 1998 No 114 Schedule 1 cl 53
+
+<details><summary>Amendment history</summary>
+
+- Section 85(2): added, on 1 October 2008, by [section 15](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107516) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM101433"></a>
 
@@ -2613,6 +2700,16 @@ The Corporation is liable to provide vocational rehabilitation to a claimant who
 
 (2) The corporation must provide the vocational rehabilitation for the minimum period necessary to achieve its purpose, but must not provide any vocational rehabilitation for longer than 3 years (which need not be consecutive).
 
+(2A) Subsection (2) is subject to subsection (2B).
+
+(2B) Despite subsection (2), the Corporation may, at its discretion, provide vocational rehabilitation for longer than 3 years if the Corporation considers that—
+
+- (a) the vocational rehabilitation would be likely to achieve its purpose under the claimant’s individual rehabilitation plan; and
+- (b) the vocational rehabilitation would be likely to be cost-effective, having regard to the likelihood that costs of entitlements under this Act will be reduced as a result of the provision of vocational rehabilitation; and
+- (c) the vocational rehabilitation would be appropriate in the circumstances.
+
+(2C) However, despite subsections (1)(b) and (2B)(b), the Corporation must not take into account as a factor against providing vocational rehabilitation that the claimant is, or may become, a person to whom [clause 52](#DLM105404) of Schedule 1 (relationship between weekly compensation and New Zealand superannuation) applies.
+
 (3) This section is subject to any regulations made under section [324](#DLM103487).
 
 1998 No 114 Schedule 1 cl 56
@@ -2620,6 +2717,9 @@ The Corporation is liable to provide vocational rehabilitation to a claimant who
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was substituted, as from 11 May 2005, by section [60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 87(2A): inserted, on 1 October 2008, by [section 16](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107517) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 87(2B): inserted, on 1 October 2008, by [section 16](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107517) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 87(2C): inserted, on 1 October 2008, by [section 16](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107517) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
 </details>
 
@@ -2668,9 +2768,17 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 - (b) discuss with the claimant all the types of work that are available in New Zealand and suitable for the claimant; and
 - (c) consider any comments the claimant makes to the assessor about those types of work.
 
+(1A) In considering the suitability of the types of work referred to in subsection (1)(b), the occupational assessor must take into account, among other things, the claimant’s earnings before the claimant’s incapacity.
+
 (2) The Corporation must provide to an occupational assessor all information the Corporation has that is relevant to an initial occupational assessment.
 
 1998 No 114 s 96
+
+<details><summary>Amendment history</summary>
+
+- Section 91(1A): inserted, on 1 October 2008, by [section 17](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107518) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM101440"></a>
 
@@ -5310,6 +5418,13 @@ A self-employed person who purchases weekly compensation under section [209](#DL
 - (a) at the rate or rates per litre or other unit prescribed by regulations made under this Act; or
 - (b) in the absence of regulations for the time being in force for the purpose of paragraph [(a)](#DLM102821), at the rate of 5.08 cents per litre of motor spirit in respect of which excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
+(4A) In this section and in [section 213](#DLM102817), a reference to excise duty or excise-equivalent duty being payable includes a reference to excise duty or excise-equivalent duty being payable except that the rate of duty is zero.
+
+(4B) The levy must be paid to the New Zealand Customs Service—
+
+- (a) by the person who would be liable to pay excise duty or excise-equivalent duty if any were payable; and
+- (b) when any excise duty or excise-equivalent duty would be paid if any were payable.
+
 (5) The rate or rates of the levy prescribed by regulations made under this Act, and the rate prescribed by subsection [(4)(b)](#DLM102821), are exclusive of goods and services tax.
 
 1998 No 114 s 292
@@ -5317,6 +5432,8 @@ A self-employed person who purchases weekly compensation under section [209](#DL
 <details><summary>Amendment history</summary>
 
 - Subsections (4) and (5) were inserted, as from 1 July 2003, by section [6](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198336) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 214(4A): inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 214(4B): inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 
 </details>
 
@@ -9648,7 +9765,15 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 - (c) discuss with the claimant all the types of work that the assessor identifies as suitable for the claimant; and
 - (d) consider any comments the claimant makes to the assessor about those types of work.
 
+(1A) In considering the suitability of the types of work referred to in subclause (1)(c), the occupational assessor must take into account, among other things, the claimant’s earnings before the claimant’s incapacity.
+
 (2) The Corporation must provide to an occupational assessor all information the Corporation has that is relevant to an occupational assessment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25(1A): inserted, on 1 October 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
 
 <a id="DLM104817"></a>
 
@@ -12846,13 +12971,15 @@ s [339](#DLM104119)
 
 ### 1 General
 
-This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
 [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106382) (2008 No 46)
 
