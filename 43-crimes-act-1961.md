@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 1 November 1961
 
@@ -107,7 +107,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **Commonwealth ship** means a ship registered or required to be registered in any Commonwealth country, or recognised by the law of any Commonwealth country as a ship belonging to that country; and includes any ship for the time being used as a ship of any of the armed forces of any Commonwealth country
 
-**Constable** includes any member of the Police
+**constable** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **Crime** means an offence for which the offender may be proceeded against by indictment
 
@@ -341,6 +341,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsections (1A) and (1B) were inserted, as from 20 May 2005, by section [3(2)](../2005/41-crimes-amendment-act-2005.md#DLM346161) Crimes Amendment Act 2005 (2005 No 41). *See* sections [12](../2005/41-crimes-amendment-act-2005.md#DLM346421) and [13](../2005/41-crimes-amendment-act-2005.md#DLM346422) of that Act for the transitional provisions.
 
 </details>
@@ -8078,7 +8079,7 @@ such evidence shall remain privileged and shall not be given in any Court, excep
 
 #### 312Q Commissioner of Police to give information to Parliament
 
-The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) the following information in respect of the period under review:
+The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of [section 101](../2008/72-policing-act-2008.md#DLM1102339) of the Policing Act 2008 the following information in respect of the period under review:
 
 - (a) The number of applications for warrants made under section [312B](#DLM330932); and
 - (b) The number of applications for warrants made under section [312CA](#DLM330945); and
@@ -8090,6 +8091,7 @@ The Commissioner of Police must include in every annual report prepared by the C
   - (ii) The number of warrants that authorised the use of an interception device to intercept private communications at specified premises or a specified place:
   - (iii) The number of warrants that authorised entry onto private premises; and
 - (g) The number of occasions on which telephonic communications were intercepted under an emergency permit granted under section [312G](#DLM330972); and
+- (ga) the number of occasions on which the police used an interception device in reliance on [section 216B(3)(b)](#DLM329814):
 - (h) The average duration of warrants (including renewals); and
 - (i) The number of prosecutions that have been instituted in which evidence obtained directly or indirectly from an interception carried out pursuant to a warrant or permit has been adduced, and the result of those prosecutions; and
 - (j) The number of prosecutions that have been instituted against members of the Police (including former members of the Police where the prosecution relates to behaviour occurring while they were members of the Police) for—
@@ -8100,14 +8102,21 @@ The Commissioner of Police must include in every annual report prepared by the C
   - (ii) the number of times the powers have been used:
   - (iii) the circumstances in which the powers were used:
   - (iv) the results of using the powers; and
+- (ka) in relation to road blocks authorised under [section 317B](#DLM331245),—
+  - (i) the number of road blocks authorised; and
+  - (ii) the reason for each authorisation; and
+  - (iii) the number of persons (if any) arrested as a result of that authorisation; and
 - (l) the number of warrants that did not result in any charges being laid within 90 days of the date on which the warrant expired.
 
 <details><summary>Amendment history</summary>
 
 - Part 11A, comprising sections 312A to 312Q, was inserted, as from 1 August 1987, by section 4 Crimes Amendment Act (No 2) 1987 (1987 No 167).
 - Section 312Q was substituted, as from 1 February 1998, by section [20](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418028) Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312Q: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Paragraph (f) was amended, as from 1 October 2003, by section [31(1)](../2003/39-crimes-amendment-act-2003.md#DLM200431) Crimes Amendment Act 2003 (2003 No 39) by substituting the words “an interception device” for the words “a listening device” in both places where they appear.
+- Section 312Q(ga): inserted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Paragraphs (k) and (l) were inserted, as from 1 October 2003, by section [31(2)](../2003/39-crimes-amendment-act-2003.md#DLM200431) Crimes Amendment Act 2003 (2003 No 39).
+- Section 312Q(ka): inserted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8401,7 +8410,7 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 #### 317B Road blocks
 
-(1) Where any senior member of the Police (holding a rank not lower than sergeant) has reasonable grounds to suspect that there is in or on any vehicle any person who—
+(1) Where any senior member of the Police (holding a level of position not lower than sergeant) has reasonable grounds to suspect that there is in or on any vehicle any person who—
 
 - (a) Has committed an offence punishable by a term of imprisonment of 7 years or more; or
 - (b) Is unlawfully at large,—
@@ -8451,6 +8460,7 @@ that senior member of the Police may authorise the establishment of a road block
 <details><summary>Amendment history</summary>
 
 - Sections 317A and 317B were inserted, as from 1 September 1993, by section 3 Crimes Amendment Act (No 2) 1993 (1993 No 46).
+- Section 317B(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (4) was amended, as from 1 January 1998, by section [23(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) Crimes Amendment Act (No 2) 1997 (1997 No 93) by substituting the words “subsection (5)” for the words “subsections (5) and (6)”.
 - Subsection (4)(c) was substituted, as from 1 January 1998, by section [23(2)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Subsection (6) was repealed, as from 1 January 1998, by section [23(3)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) Crimes Amendment Act (No 2) 1997 (1997 No 93).
@@ -11741,13 +11751,15 @@ Despite [section 384A](#DLM1402138) of the Crimes Act 1961, every appeal filed b
 
 ### 1 General
 
-This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 26 June 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Crimes Amendment Act (No 2) 2008](../2008/37-crimes-amendment-act-no-2-2008.md#DLM999000) (2008 No 37)
 
