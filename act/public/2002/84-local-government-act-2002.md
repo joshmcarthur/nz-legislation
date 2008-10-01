@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 24 December 2002
 
@@ -7280,11 +7280,11 @@ The following provisions apply to each reorganisation scheme unless amended or d
 
 <a id="DLM175177"></a>
 
-#### 70 Apportionment of petroleum tax revenue
+#### 70 Apportionment of fuel tax revenue
 
 (1) This clause applies if, under an Order in Council giving effect to a proposal in a final reorganisation scheme under this Act,—
 
-- (a) any proceeds of a petroleum tax levied under Part [11](../1974/66-local-government-act-1974.md#DLM419245) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) are distributed among the component authorities affected by the proposal in accordance with Part [11](../1974/66-local-government-act-1974.md#DLM419245) of that Act; and
+- (a) any proceeds of a fuel tax levied under Part [11](../1974/66-local-government-act-1974.md#DLM419245) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) are distributed among the component authorities affected by the proposal in accordance with Part [11](../1974/66-local-government-act-1974.md#DLM419245) of that Act; and
 - (b) either—
   - (i) a new district of a component authority is constituted comprising or including only part of another such district then existing; or
   - (ii) the boundaries of the district of a component authority are altered by the inclusion of an area of land forming part of another such district.
@@ -7296,6 +7296,13 @@ The following provisions apply to each reorganisation scheme unless amended or d
 (4) Nothing in this clause has the effect of altering the provisions of Part [11](../1974/66-local-government-act-1974.md#DLM419245) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) in respect of the proportion of the proceeds of any tax distributed under that Part to any constituent authorities whose districts are not altered by the Order in Council or other instrument.
 
 [1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [37G](../1974/66-local-government-act-1974.md#DLM416435); 1977 No 109 s 2, cl 59 of Schedule 3B
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 70 heading: amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Schedule 3 clause 70(1)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+
+</details>
 
 <a id="DLM175178"></a>
 
@@ -16790,7 +16797,7 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -16803,6 +16810,8 @@ Waste Minimisation Act 2008 (2008 No 89): [section 63](../2008/89-waste-minimisa
 Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 7](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037)
+
+Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
