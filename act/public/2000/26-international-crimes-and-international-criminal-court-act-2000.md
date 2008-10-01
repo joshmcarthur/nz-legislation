@@ -9,9 +9,9 @@ assent: "2000-09-06"
 
 # International Crimes and International Criminal Court Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 October 2008
 
 **Assent:** 6 September 2000
 
@@ -564,13 +564,19 @@ Statute, articles [93(5)](#DLM66056), [93(8)(b)](#DLM66056) and [(c)](#DLM66056)
 
 - (a) the Attorney-General:
 - (b) the Minister:
-- (c) every member of the police:
+- (c) every Police employee:
 - (d) every prison officer:
 - (e) every employee of or contractor engaged by a New Zealand agency that is authorised to deal with the request.
 
 (4) Subsection [(2)](#DLM64186) does not limit subsection [(1)](#DLM64186).
 
 Statute, articles [87(3)](#DLM66050) and [(4)](#DLM66050)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM64188"></a>
 
@@ -1023,12 +1029,20 @@ A surrender order made under section [47](#DLM64421) or a temporary surrender or
 
 - (a) specify all the international crimes in relation to which the person is being surrendered; and
 - (b) either—
-  - (i) require the person in whose custody the person to be surrendered is being held (if the person is being held in custody) to release the person to be surrendered into the custody of a member of the police, or a prison officer; or
-  - (ii) if the person to be surrendered is on bail, authorise any member of the police to take the person into custody; and
-- (c) authorise the police officer, or prison officer, as the case may be, to transport the person in custody and, if necessary or convenient, to detain the person in custody, for the purpose of enabling the person to be placed in the custody of a person who is, in the opinion of the Minister, duly authorised to receive the person to be surrendered in the name of and on behalf of the ICC; and
+  - (i) require the person in whose custody the person to be surrendered is being held (if the person is being held in custody) to release the person to be surrendered into the custody of a Police employee, or a prison officer; or
+  - (ii) if the person to be surrendered is on bail, authorise any Police employee to take the person into custody; and
+- (c) authorise the Police employee, or prison officer, as the case may be, to transport the person in custody and, if necessary or convenient, to detain the person in custody, for the purpose of enabling the person to be placed in the custody of a person who is, in the opinion of the Minister, duly authorised to receive the person to be surrendered in the name of and on behalf of the ICC; and
 - (d) authorise the duly authorised person referred to in paragraph [(c)](#DLM64427) to take the person to be surrendered into custody and transport the person out of New Zealand as soon as practicable to the ICC to be dealt with there according to law.
 
 [1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [67](../1999/55-extradition-act-1999.md#DLM26744)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(b)(i): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 53(b)(ii): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 53(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM64428"></a>
 
@@ -1439,7 +1453,7 @@ To avoid doubt, the discharge of a person under any provision of this Part does 
 
 (2) If there is no suitable searcher available at the place where the search is to take place, the person to be searched may be taken to another place to be searched.
 
-(3) Nothing in this section limits or affects the right at common law of a constable to search a person on that person's arrest or any power under section [57A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md).
+(3) Nothing in this section limits or affects the right at common law of a constable to search a person on that person's arrest or any power under [section 37](../2008/72-policing-act-2008.md#DLM1102237) of the Policing Act 2008.
 
 (4) If any thing is seized under subsection [(1)](#DLM64458) from the person arrested,—
 
@@ -1447,6 +1461,12 @@ To avoid doubt, the discharge of a person under any provision of this Part does 
 - (b) the Minister must, on receipt of the report referred to in paragraph [(a)](#DLM64458), provide the ICC with a report on the seizure.
 
 [1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [82](../1999/55-extradition-act-1999.md#DLM26769)
+
+<details><summary>Amendment history</summary>
+
+- Section 77(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM64459"></a>
 
@@ -1829,7 +1849,7 @@ Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
 
 - (a) direct that the prisoner be released from the prison in which that person is detained, for the purpose of the transfer to the ICC; and
 - (b) make arrangements for the prisoner to travel to the ICC in the custody of—
-  - (i) a member of the police; or
+  - (i) a Police employee; or
   - (ii) a prison officer; or
   - (iii) a person authorised for the purpose by the ICC.
 
@@ -1843,6 +1863,7 @@ Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
 
 <details><summary>Amendment history</summary>
 
+- Section 97(2)(b)(i): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (4) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “in legal custody for the time being under the Corrections Act 2004” for the words “in the legal custody of the superintendent of the penal institution from which he or she is so released”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (5) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “Corrections Act 2004” for the words “Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
@@ -2714,7 +2735,7 @@ Statute, article [103(1)](#DLM66067) and [(2)](#DLM66067)
 
 (1) If the Minister accepts the designation of New Zealand as the State in which a sentence of imprisonment imposed by the ICC is to be served, the ICC prisoner may be transported to New Zealand in the custody of—
 
-- (a) a member of the police; or
+- (a) a Police employee; or
 - (b) a prison officer; or
 - (c) a person authorised for the purpose by the ICC.
 
@@ -2733,6 +2754,7 @@ Statute, articles [106](#DLM66070), [110(1)](#DLM66074)
 
 <details><summary>Amendment history</summary>
 
+- Section 141(1)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (2) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “Corrections Act 2004” for the words “Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (3)(c) and (d) was substituted, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50). *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
@@ -2791,11 +2813,17 @@ Statute, articles [106(1)](#DLM66070), [110(1)](#DLM66074) and [(2)](#DLM66074)
 
 (4) On the giving of a direction under subsection [(2)](#DLM64966), the prisoner may be transported to the ICC and, if necessary, from the ICC in the custody of—
 
-- (a) a member of the police; or
+- (a) a Police employee; or
 - (b) a prison officer; or
 - (c) a person authorised for the purpose by the ICC.
 
 Statute, articles [105(2)](#DLM66069), [110(3)](#DLM66074) and [(5)](#DLM66074)
+
+<details><summary>Amendment history</summary>
+
+- Section 144(4)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM64967"></a>
 
@@ -2821,11 +2849,17 @@ Statute, articles [105(2)](#DLM66069), [110(3)](#DLM66074) and [(5)](#DLM66074)
 
 If an ICC prisoner of any nationality is to be transferred from New Zealand to another State to complete that sentence, the prisoner may be transported from New Zealand to that State in the custody of—
 
-- (a) a member of the police; or
+- (a) a Police employee; or
 - (b) a prison officer; or
 - (c) a person authorised for the purpose by the ICC.
 
 Statute, article [104(1)](#DLM66068)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM64969"></a>
 
@@ -2952,9 +2986,9 @@ The Minister must cancel the certificate issued under section [150](#DLM64975) a
 (1) A removal order made by the Minister under this section—
 
 - (a) may either—
-  - (i) require the person who is the subject of the order to be released into or taken into the custody of a member of the police; or
-  - (ii) if the person is not in custody, authorise any member of the police to take the person into custody; and
-- (b) must specify that the person is to be taken by a member of the police and placed on board any craft for the purpose of effecting the person's removal from New Zealand; and
+  - (i) require the person who is the subject of the order to be released into or taken into the custody of a Police employee; or
+  - (ii) if the person is not in custody, authorise any Police employee to take the person into custody; and
+- (b) must specify that the person is to be taken by a Police employee and placed on board any craft for the purpose of effecting the person's removal from New Zealand; and
 - (c) may authorise the detention in custody of the person while awaiting removal from New Zealand.
 
 (2) The removal order must be served on the person named in the order by personal service.
@@ -2969,6 +3003,14 @@ The Minister must cancel the certificate issued under section [150](#DLM64975) a
 (5) In this section, **personal service**, in relation to a removal order, means personal delivery of the order to the person to whom it relates or, if the person refuses to accept the order, bringing the order to the person's attention.
 
 [1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [96](../1999/55-extradition-act-1999.md#DLM26786)
+
+<details><summary>Amendment history</summary>
+
+- Section 153(1)(a)(i): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 153(1)(a)(ii): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 153(1)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM64980"></a>
 
@@ -5599,12 +5641,14 @@ DONE at Rome, this 17th day of July 1998.
 
 ### 1 General
 
-This is an eprint of the International Crimes and International Criminal Court Act 2000. It incorporates all the amendments to the International Crimes and International Criminal Court Act 2000 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the International Crimes and International Criminal Court Act 2000. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
