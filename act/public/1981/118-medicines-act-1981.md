@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 23 October 1981
 
@@ -2066,7 +2066,7 @@ SR 1964/64, reg 20A; SR 1969/45, reg 6
 - (g) Dentists:
 - (ga) Registered midwives:
 - (gb) Designated prescribers:
-- (h) Members of the Police:
+- (h) Police employees:
 - (i) Persons who deal in prescription medicines or restricted medicines in the course of business.
 
 (4) Nothing in subsection [(1)](#DLM55484) or subsection [(2)](#DLM55484) of this section shall limit or affect any right or duty that a Medical Officer of Health may otherwise possess to publish a statement to any person.
@@ -2083,6 +2083,7 @@ SR 1964/64, reg 20A; SR 1969/45, reg 6
 - Subsection (3)(c) was substituted, as from 1 October 2002, by section [58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section [11](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120540) of that Act for transitional provisions.
 - Subsection (3)(d) was substituted, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50). *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (3)(ga) and (gb) were inserted, as from 15 October 1999, by section [11](../1999/117-medicines-amendment-act-1999.md#DLM43982) Medicines Amendment Act 1999 (1999 No 117).
+- Section 49A(3)(h): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -3967,13 +3968,15 @@ Section [115](#DLM57000)
 
 ### 1 General
 
-This is an eprint of the Medicines Act 1981. It incorporates all the amendments to the Medicines Act 1981 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Medicines Act 1981. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
