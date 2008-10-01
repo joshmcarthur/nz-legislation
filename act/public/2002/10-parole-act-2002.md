@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 October 2008
 
 **Assent:** 5 May 2002
 
@@ -1690,7 +1690,7 @@ information relevant to, the substantive matter to be decided at a hearing refer
 
 #### 55 Release for purpose of deportation
 
-(1) The Minister of Immigration may, by notice in writing to the manager of a prison, order the release of an offender into the custody of any member of the police if—
+(1) The Minister of Immigration may, by notice in writing to the manager of a prison, order the release of an offender into the custody of any Police employee if—
 
 - (a) the offender is subject to a sentence of imprisonment, including a sentence of imprisonment imposed under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062); and
 - (b) the offender has been ordered to be deported from New Zealand by the Governor-General under section [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), or by the Minister of Immigration under any of sections [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), or [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act; and
@@ -1700,17 +1700,17 @@ information relevant to, the substantive matter to be decided at a hearing refer
   - (ii) the time for bringing that appeal has expired and the offender has not brought an appeal:
   - (iii) any such appeal has been determined and the order has not been quashed.
 
-(2) A notice issued under subsection [(1)](#DLM138868) is sufficient authority for the manager to release the offender accordingly on request by any member of the police.
+(2) A notice issued under subsection [(1)](#DLM138868) is sufficient authority for the manager to release the offender accordingly on request by any Police employee.
 
-(3) When a ship or aircraft becomes available to take the offender from New Zealand, and it is practicable in all the circumstances for the offender to leave on that ship or aircraft, a member of the police may require the manager, in accordance with subsection [(1)](#DLM138868), to deliver the offender into the custody of the member; and the member must escort the offender (or arrange for him or her to be escorted) to the seaport or airport and ensure that the offender is placed upon the ship or aircraft and detained there until the ship or aircraft leaves New Zealand.
+(3) When a ship or aircraft becomes available to take the offender from New Zealand, and it is practicable in all the circumstances for the offender to leave on that ship or aircraft, a Police employee may require the manager, in accordance with subsection [(1)](#DLM138868), to deliver the offender into the custody of the member; and the member must escort the offender (or arrange for him or her to be escorted) to the seaport or airport and ensure that the offender is placed upon the ship or aircraft and detained there until the ship or aircraft leaves New Zealand.
 
 (4) If for any reason that ship or aircraft is delayed in New Zealand for more than 24 hours, the offender must be returned to the custody of the manager, and, for that purpose, the warrant by which the offender was originally committed to the institution is deemed to be still in force.
 
-(5) If an offender is returned to custody under subsection [(4)](#DLM138868), the manager must, on request by any member of the police, release the offender into the custody of that member for deportation, and the provisions of this section apply in respect of every request until the offender is finally deported.
+(5) If an offender is returned to custody under subsection [(4)](#DLM138868), the manager must, on request by any Police employee, release the offender into the custody of that member for deportation, and the provisions of this section apply in respect of every request until the offender is finally deported.
 
-(6) Despite subsection [(1)](#DLM138868), in respect of any offender to whom paragraphs [(a) to (d)](#DLM138868) of that subsection apply, the chief executive may, at any time within 28 days preceding the offender's statutory release date, by notice in writing to the manager of the prison in which the offender is detained, order the release of the offender into the custody of any member of the police in possession of the notice; and that notice is sufficient authority for the manager to release the offender accordingly.
+(6) Despite subsection [(1)](#DLM138868), in respect of any offender to whom paragraphs [(a) to (d)](#DLM138868) of that subsection apply, the chief executive may, at any time within 28 days preceding the offender's statutory release date, by notice in writing to the manager of the prison in which the offender is detained, order the release of the offender into the custody of any Police employee in possession of the notice; and that notice is sufficient authority for the manager to release the offender accordingly.
 
-(7) If an offender is released into the custody of a member of the police under subsection [(6)](#DLM138868), subsections [(3) to (5)](#DLM138868) apply as if the release were ordered by the Minister of Immigration.
+(7) If an offender is released into the custody of a Police employee under subsection [(6)](#DLM138868), subsections [(3) to (5)](#DLM138868) apply as if the release were ordered by the Minister of Immigration.
 
 (8) If an offender is released and deported under this section, his or her sentence continues to run and, if the offender subsequently returns to New Zealand before the sentence expiry date, the offender is liable to resume serving it.
 
@@ -1718,8 +1718,14 @@ information relevant to, the substantive matter to be decided at a hearing refer
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsections (1) and (6) were amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsections (1) to (6) were amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever they appeared. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 55(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 55(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 55(5): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 55(6): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 55(7): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -2038,11 +2044,12 @@ The grounds for recall are that—
 
 #### 66A Protection of members of police
 
-Section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) applies to protect members of the police as if a warrant issued under section [63(1)](#DLM138886) or section [66(3)](#DLM138893) were a process issued out of a court.
+[Section 44](../2008/72-policing-act-2008.md#DLM1102245) of the Policing Act 2008 applies to protect members of the police as if a warrant issued under section [63(1)](#DLM138886) or section [66(3)](#DLM138893) were a process issued out of a court.
 
 <details><summary>Amendment history</summary>
 
 - Section 66A was inserted, as from 8 July 2004, by section [26](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304546) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 66A: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -4179,12 +4186,14 @@ This Act comes into force on a day to be appointed by the Governor-General by Or
 
 ### 1 General
 
-This is an eprint of the Parole Act 2002. It incorporates all the amendments to the Parole Act 2002 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Parole Act 2002. It incorporates all the amendments to the Parole Act 2002 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-[Parole Amendment Act 200](../2007/28-parole-amendment-act-2007.md#DLM411030)7 (2007 No 28)
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+[Parole Amendment Act 2007](../2007/28-parole-amendment-act-2007.md#DLM411030)(2007 No 28)
