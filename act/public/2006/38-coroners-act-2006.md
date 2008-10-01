@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 29 August 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Coroners Act 2006 is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM377060"></a>
 
@@ -881,9 +881,15 @@ A coroner may, by written notice to a doctor who attended a person before death,
 
 (1) A coroner who decides not to direct a pathologist to perform a post-mortem of a body under [section 31](#DLM377553) must not authorise its release under [section 42](#DLM377576) earlier than 24 hours after notifying a member of the police of the decision.
 
-(2) Subsection (1) does not apply if a member of the police of the rank of senior sergeant or above agrees to the coroner authorising the release of the body within the 24-hour period referred to in that subsection.
+(2) Subsection (1) does not apply if a member of the police of the level of position of senior sergeant or above agrees to the coroner authorising the release of the body within the 24-hour period referred to in that subsection.
 
 1988 No 111 [s 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM377578"></a>
 
@@ -1942,11 +1948,17 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 
 #### 115 Police to help coroners' investigations
 
-(1) The Commissioner of Police must cause members of the police to help coroners' investigations under this Act.
+(1) The Commissioner of Police must cause Police employees to help coroners' investigations under this Act.
 
 (2) This section does not limit [section 17](#DLM377536).
 
 1988 No 111 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 115(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM377869"></a>
 
@@ -2786,7 +2798,7 @@ Heading to [section 19](../2004/59-visiting-forces-act-2004.md#DLM302835): omit 
 
 ### 1 General
 
-This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Coroners Act 2006 as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Coroners Act 2006 as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2826,6 +2838,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
