@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -111,6 +111,15 @@ In these regulations, unless the context otherwise requires,—
 - Butterfish: this definition was inserted by regulation 2 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1993/285).
 
 </details>
+
+**drift net** means a net that—
+
+- (a) acts by enmeshing, entrapping, or entangling any fish or marine life; and
+- (b) acts by drifting in the water or on the surface of the water; and
+- (c) is not attached to—
+  - (i) a vessel; or
+  - (ii) any point of land; or
+  - (iii) the sea bed or river bed
 
 **Fishing method** means the way in which any fishing gear is operated to take fish or any other practice which is likely to result in taking fish
 
@@ -292,6 +301,12 @@ In these regulations, unless the context otherwise requires,—
 **Tuna** means the family of fish of which the scientific name is *Scrombridae*
 
 **Yellow-eyed mullet** means the fish of which the scientific name is *Aldrichetta forsteri*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **drift net**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
+
+</details>
 
 <a id="DLM114477"></a>
 
@@ -562,7 +577,7 @@ No person shall use or possess for fishing a set net, or a line to which more th
 
 #### 6C Set netting prohibited in defined areas
 
-No person shall use any set net within the following waters:
+(1) No person shall use any set net within the following waters:
 
 - (a) *Three Kings Islands:* The waters lying inside a line every point of which is 1 nautical mile from the mean high water mark on all the islands, islets, and rocks of the Three Kings Islands group:
 - (b) *Bay of Islands:*
@@ -592,21 +607,42 @@ No person shall use any set net within the following waters:
 - (l) *Northwest coast:*
   - (i) *Cape Reinga-Scott Point:* The waters lying within 1 nautical mile from the mean high water mark of the shore that extends from the northernmost extremity of Cape Reinga (at 34°25.40′S and 172°40.70′E) to the southernmost extremity of Scott Point (at 34°31.90′S and 172°43.20′E):
   - (ii) *Tauroa Point (Reef Point)-Whangape Harbour:* The waters lying within one-half nautical mile from the mean high water mark of the shore that extends from the easternmost extremity of Tauroa Point (otherwise known as Reef Point) (at 35°10.15′S and 173°05.20′E) to the north head of Herekino Harbour (at 35°17.70′S and 173°09.90′E); then by a straight line in a southerly direction to the south head of Herekino Harbour (at 35°17.95′S and 173°09.80′E); then by the mean high water mark to the north head of Whangape Harbour (at 35°22.70′S and 173°13.10′E):
-  - (iii) Maunganui Bluff—Tirua Point: the waters lying within 4 nautical miles from the mean high-water mark that extends from Maunganui Bluff (at approximately 35°45.54′S and 173°33.3′E); then in a generally southerly direction by the mean high-water mark to the southernmost extremity of the north head of Kaipara Harbour (at approximately 36°23.81′E and 174°03.92′E); then by a straight line to Pukitu on the south head of Kaipara Harbour (at approximately 36°28.06′S and 174°09.73′E); then by the mean high-water mark to a point on the easternmost extremity of Paratutae Island (at approximately 37°02.83′S and 174°30.72′E); then by a straight line to the signal staff on the south head of Manukau Harbour (at approximately 37°03.33′S and 174°32.19′E); then by the mean high-water mark to a point north of the Waikato River mouth (at 37°21.1′S and 174°41.33′E); then by a straight line to the south head of the Waikato River mouth (at 37°22.49′S and 174°42.13′E); then by the mean high-water mark to Rangitoto Point (at approximately 37°47.95′S and 174°50.5′E); then by a straight line to the south head of Raglan Harbour (at approximately 37°48.22′S and 174°50.50′E); then by the mean high-water mark to Potahi Point (at approximately 38°00.56′S and 174°47.97′E); then by a straight line to Kahua Point (at approximately 38°02.19′S and 174°47.09′E); then by the mean high-water mark to Tauratahi Point (at approximately 38°05.05′S and 174°46.86′E); then by a straight line to Urawitiki Point (at approximately 38°05.26′S and 174°46.25′E); then by the mean high-water mark to Tirua Point (at approximately 38°23.22′S and 174°38.04′E):
-  - (iv) *Manukau Harbour entrance to Kauri Point*: The waters lying within that part of the Manukau Harbour commencing at the mean high-water mark of the eastern extremity of Paratutae Island (at approximately 37°02.92'S and 174°30.50'E); then proceeding to a point on the mean high-water mark at South Head that intersects with a transect line from Paratutae Island to the Signal Station on South Head (at approximately 37°03.17'S and 174°32.65'E); then proceeding along the mean high-water mark of Awhitu Peninsula in an easterly direction to Kauri Point (at approximately 37°02.65'S and 174°39.42'E); then proceeding by a straight line due north for a half nautical mile to a point in the main harbour channel; then proceeding by a straight line in a north-westerly direction to Puponga Point (at approximately 37°01.28'S and 174°36.74'E); then proceeding along the mean high-water mark of the northern Manukau Harbour to the point of commencement:
+  - (iii) *Maunganui Bluff–Tirua Point*: the waters lying within an area bounded by a line that extends from Maunganui Bluff (at 35°45.54′S and 173°33.30′E); then in a generally southerly direction by the mean high-water mark to Kaipara Harbour–Pouto Point light (at 36°21.76′S and 174°10.87′E); then by a straight line to Kaipara Harbour–South Head light (at 36°25.80′S and 174°14.20′E); then by the mean high-water mark to Lawry Point (at 36°59.31′S and 174°37.05′E) on the northern side of Manukau Harbour; then by a straight line to the Channel Marker No. 4 in Manukau Harbour (at 37°02.00′S and 174°42.10′E); then by a straight line to a point (at 37°04.04′S and 174°39.92′E); then by the mean high-water mark to a point on the northern side of the Waikato River (at 37°22.59′S and 174°43.94′E); then by a straight line to the jetty on the south head of the Waikato River (at 37°23.16′S and 174°43.94′E); then by the mean high-water mark to a point on the northern side of Raglan Harbour (at 37°47.74′S and 174°51.54′E); then by a straight line to Putoetoe Point (at 37°48.01′S and 174°51.87′E); then by the mean high-water mark to Potahi Point at Aotea Harbour (at 38°00.56′S and 174°47.97′E); then in a straight line to Kahua Point at Aotea Harbour (at 38°02.19′S and 174°47.09′E); then by the mean high-water mark to Kawhia Harbour at Tauratahi Point (at 38°05.05′S and 174°46.86′E); then by a straight line to Urawitiki Point (at 38°05.26′S and 174°46.25′E); then by the mean high-water mark to Tirua Point (at 38°23.22′S and 174°38.04′E) extending seaward due west 7 nautical miles from this line along the Auckland and Kermadec Fishery Management Area boundary to a point (at 38°21.80′S and 174°29.43′E), then proceeds in a northerly direction at a distance of 7 nautical miles from the mean high-water mark to a point 7 nautical miles due west from Maunganui Bluff (at 35°45.54′S and 173°22.78′E), then due east to Maunganui Bluff (at 35°45.54′S and 173°33.30′E):
+  - (iv) *\[Revoked\]*
 - (m) *Tairua/Pauanui:* The waters inside an area defined by a line beginning at the mean high-water mark at the northernmost point of Storm Beach (37°02.77′S and 175°53.23′E); then in a straight line in a generally easterly direction to a position at the southernmost point of Home Bay (at 37°03.11′S and 175°56.05′E); then in a straight line in a generally northerly direction to Big King Rock (at 36°59.92′S and 175°55.34′E); then by a straight line in a generally north-westerly direction to the mean high-water mark at the northern end of Te Karo Bay (at 36°57.70′S and 175°50.75′E); then following the mean high-water mark in a southerly direction to the southernmost point of land near Te Huruhuru Point (at 37°00.40′S and 175°52.10′E); then in a straight line across the Tairua harbour entrance in a south-westerly direction to the northernmost point of land of the southern harbour headland (at 37°00.45′S and 175°51.70′E); then following the mean high-water mark in a generally southerly direction to the point of commencement.
 - (n) *Cape Runaway:* The waters within the area defined by a line beginning at the mean high-water mark at Cape Runaway (at approximately 37°32.3′S and 177°59′E); then proceeding in a straight line in a northerly direction to a position 2 nautical miles from the point of commencement at approximately 37°30.3′S and 177°59′E; then in a generally westerly direction by a line every point of which is 2 nautical miles from the mean high-water mark of Cape Runaway to a point at 37°31.2′S and 177°56.8′E; then in a straight line in a southerly direction to the mean high-water mark of a position (at 37°37.2′S and 177°56.8′E) adjacent to, or on, a stream tributary on Oruiti Beach; and then proceeding along the line of the mean high-water mark in a generally easterly and northerly direction to the point of commencement at Cape Runaway.
+
+(2) For the purposes of the area defined in subclause (1)(l)(iii), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 6B and 6C were inserted by regulation 4 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1993/285).
 - Paragraph (i) was substituted, as from 30 November 1995, by regulation 2(1) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1995/231).
+- Regulation 6C(1)(l)(iii): substituted, on 1 October 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
 - Paragraph (l)(iii) was substituted, as from 21 September 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/277-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/277).
 - Paragraph (l)(iii) was substituted, as from 1 October 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/191-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2005.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/191).
 - Paragraph (l)(iii) was substituted, as from 5 January 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/312-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/312).
-- Paragraph (l)(iv) was inserted, as from 2 October 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/224-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/224).
+- Regulation 6C(1)(l)(iv): revoked, on 1 October 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
 - Paragraph (m) was inserted, as from 30 November 1995, by regulation 2(2) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1995/231)
 - Paragraph (n) was inserted, as from 23 October 1996, by regulation 2 Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986, Amendment No 8 (SR 1996/276).
+- Regulation 6C(2): added, on 1 October 2008, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
+
+</details>
+
+<a id="DLM1650508"></a>
+
+#### 6CA Drift net fishing prohibited in Port Waikato
+
+(1) A person must not use a drift net for fishing within the waters lying inside a line with the co-ordinates set out in subclause (2) (which are at each side of the harbour entrance of Port Waikato joined by a straight line) and extending landward from that line.
+
+(2) The coordinates are—
+
+- (a) North Waikato River mouth (at 37°21.10′S and 174°41.33′E); and
+- (b) South Waikato River mouth (at 37°23.69′S and 174°42.72′E).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6CA: inserted, on 1 October 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
 
 </details>
 
@@ -711,9 +747,9 @@ No person shall take or be in possession of any spotted black groper taken from 
 
 #### 11 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(8)](#DLM114477), [3AB(2)](#DLM114486), [3B](#DLM114491), [3C](#DLM114497), [3D](#DLM114608), [4 to 6F](#DLM114610) (other than regulation [5(5)(c)](#DLM114612),[6C(l)(iii)](#DLM114621) or [(iv)](#DLM114621)), [7(1)](#DLM114638), [8](#DLM114642), [9](#DLM114644), or [10](#DLM114645).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(8)](#DLM114477), [3AB(2)](#DLM114486), [3B](#DLM114491), [3C](#DLM114497), [3D](#DLM114608), [4 to 6F](#DLM114610) (other than regulation [5(5)(c)](#DLM114612), [6C(1)(l)(iii)](#DLM114621)), [7(1)](#DLM114638), [8](#DLM114642), [9](#DLM114644), or [10](#DLM114645).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [3A(9)](#DLM114477), [3AB(3)](#DLM114486), or [5(5)(c)](#DLM114612), or regulation [6C(l)(iii)](#DLM114621) or [(iv)](#DLM114621).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [3A(9)](#DLM114477), [3AB(3)](#DLM114486), or [5(5)(c)](#DLM114612), or regulation [6C(1)(l)(iii)](#DLM114621) or [6CA](#DLM1650508).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
@@ -721,6 +757,7 @@ No person shall take or be in possession of any spotted black groper taken from 
 
 - Subclauses (2) and (3) were inserted, as from 15 July 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/179-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-1999.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/179).
 - Regulation 11 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/265-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2001.md) Fisheries (Auckland And Kermadec Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/265).
+- Regulation 11(1): amended, on 1 October 2008, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
 - Subclause (1) was amended, as from 2 October 2003, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/224-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/224) by substituting “6F (other than regulation 6C(1)(iv))” for “6E”.
 - Subclause (1) was amended, as from 2 October 2003, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/224-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/224) by omitting “8,”.
 - Subclauses (1) and (2) were amended, as from 15 January 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/377-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 3) 2003 (SR 2003/377) by substituting “6C(l)(iii) or (iv)” for “6C(l)(iv)”.
@@ -728,6 +765,7 @@ No person shall take or be in possession of any spotted black groper taken from 
 - Subclause (1) was amended, as from 1 October 2004, by regulation [7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/282-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2004.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2004 (SR 2004/282) by inserting “5(5)(c),” after “other than regulation”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/30-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2007.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/30) by inserting “3D,” after “3C,”.
 - Subclause (1) was amended, as from 1 April 2007, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/30-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2007.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/30) by inserting “8,” after “7(1),”.
+- Regulation 11(2): amended, on 1 October 2008, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
 - Subclause (2) was amended, as from 2 October 2003, by regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/224-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/224) by inserting “, or regulation 6C(1)(iv)”.
 - Subclause (2) was amended, as from 1 October 2004, by regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/282-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2004.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2004 (SR 2004/282) by substituting “5(5)(c)” for “3D(2)(b) or (3)(b)”.
 
@@ -791,12 +829,14 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) (SR 2008/266)
 
 [Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/24-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2008.md) (SR 2008/24)
