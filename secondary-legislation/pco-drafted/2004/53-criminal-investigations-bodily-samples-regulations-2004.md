@@ -10,11 +10,27 @@ gazetted: "2004-03-18"
 
 # Criminal Investigations (Bodily Samples) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Justice.
+**Version as at:** 1 October 2008
 
-Pursuant to section [80](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369866) of the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 15th day of March 2004
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 80](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369866) of the Criminal Investigations (Bodily Samples) Act 1995, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM247951"></a>
 
@@ -36,7 +52,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903)
 
-**order** means a compulsion order, a Part [3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369243) order, or an order that a databank compulsion notice is of no effect
+**order** means a compulsion order, a [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369243) order, or an order that a databank compulsion notice is of no effect
 
 **Registrar** means the Registrar of a court and includes a Deputy Registrar of a court.
 
@@ -44,9 +60,9 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Forms
 
-(1) The forms set out in the Schedule must be used in respect of the matters under the Act to which those forms relate.
+(1) The forms set out in the [Schedule](#DLM247968) must be used in respect of the matters under the Act to which those forms relate.
 
-(2) Nothing in subclause [(1)](#DLM247960) limits section [64](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369815) of the Act (which relates to the translation of notices).
+(2) Nothing in subclause (1) limits [section 64](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369815) of the Act (which relates to the translation of notices).
 
 <a id="DLM247961"></a>
 
@@ -58,19 +74,27 @@ In these regulations, unless the context otherwise requires,—
 - (b) by leaving it for the person to whom it relates at the person's place of residence with any person—
   - (i) who is normally resident at that place with the person to whom it relates; and
   - (ii) who appears to be over the age of 18 years; or
-- (c) in the case of a person detained in a penal institution, by delivering the notice to the Superintendent or other officer apparently in charge of the penal institution in which the person is detained, who must deal with the notice under regulation 185 of the Penal Institutions Regulations 2000.
+- (c) in the case of a person detained in a prison, by delivering the notice to the manager or other officer apparently in charge of the prison in which the person is detained, who must deal with the notice under [regulation 194](../2005/53-corrections-regulations-2005.md#DLM317082)of the Corrections Regulations 2005.
 
-(2) If an attempt to give or serve a notice in a manner set out in subclause [(1)](#DLM247961) is unsuccessful, the notice may be given or served—
+(2) If an attempt to give or serve a notice in a manner set out in subclause (1) is unsuccessful, the notice may be given or served—
 
 - (a) by sending it by post in a registered letter addressed to the person to whom it is to be given or served at the person's usual or last known place of residence or business; or
 - (b) by leaving it with a lawyer or other person who indicates that he or she is authorised to accept the notice on behalf of the person.
 
-(3) If a notice is sent to any person by post under subclause [(2)(a)](#DLM247961),—
+(3) If a notice is sent to any person by post under subclause (2)(a),—
 
 - (a) the notice is deemed to have been delivered to the person at the time when the registered letter would be delivered in the ordinary course of post; and
 - (b) it is sufficient in proving delivery of the notice, if it is proved that the letter was properly addressed and posted.
 
 (4) Nothing in this regulation applies to any notice that is required by the Act to be handed to a person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1)(c): amended, on 1 June 2005, pursuant to [section 208(2)](../../../act/public/2004/50-corrections-act-2004.md#DLM297138) of the Corrections Act 2004 (2004 No 50).
+- Regulation 5(1)(c): amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
+- Regulation 5(1)(c): amended, on 1 June 2005, pursuant to [section 235(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
+
+</details>
 
 <a id="DLM247962"></a>
 
@@ -78,27 +102,35 @@ In these regulations, unless the context otherwise requires,—
 
 (1) A Registrar must, as soon as practicable after the making of an order, take all reasonable steps to serve a copy of the order on the person to whom it relates.
 
-(2) An order served under subclause [(1)](#DLM247962) must be served—
+(2) An order served under subclause (1) must be served—
 
 - (a) by personally delivering it to the person to whom it relates or, if the person refuses to accept it, by putting it down in the person's presence and bringing it to the person's attention; or
 - (b) by leaving it for the person to whom it relates at the person's place of residence with any person—
   - (i) who is normally resident at that place with the person to whom it relates; and
   - (ii) who appears to be over the age of 18 years; or
-- (c) in the case of a person detained in a penal institution, by delivering the order to the Superintendent or other officer apparently in charge of the penal institution in which the person is detained, who must deal with the order under regulation 185 of the Penal Institutions Regulations 2000.
+- (c) in the case of a person detained in a prison, by delivering the order to the manager or other officer apparently in charge of the prison in which the person is detained, who must deal with the order under [regulation 194](../2005/53-corrections-regulations-2005.md#DLM317082)of the Corrections Regulations 2005.
 
-(3) If an attempt to serve an order in a manner set out in subclause [(2)](#DLM247962) is unsuccessful, a copy of the order may be served on the lawyer (if any) who represents the person to whom the order relates.
+(3) If an attempt to serve an order in a manner set out in subclause (2) is unsuccessful, a copy of the order may be served on the lawyer (if any) who represents the person to whom the order relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2)(c): amended, on 1 June 2005, pursuant to [section 208(2)](../../../act/public/2004/50-corrections-act-2004.md#DLM297138) of the Corrections Act 2004 (2004 No 50).
+- Regulation 6(2)(c): amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
+- Regulation 6(2)(c): amended, on 1 June 2005, pursuant to [section 235(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
+
+</details>
 
 <a id="DLM247963"></a>
 
 #### 7 Advising of time and place for databank compulsion notice hearing
 
-Regulation [6](#DLM247962) applies, with all necessary modifications, to a Registrar who must advise certain persons of the time and place of a databank compulsion notice hearing under section [41B(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369504) of the Act.
+[Regulation 6](#DLM247962) applies, with all necessary modifications, to a Registrar who must advise certain persons of the time and place of a databank compulsion notice hearing under [section 41B(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369504) of the Act.
 
 <a id="DLM247964"></a>
 
 #### 8 Notice of judicial variation of place and date for taking bodily sample
 
-If a compulsion order or databank compulsion notice is varied by a Judge under section [47](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369547) of the Act, a Registrar must, as soon as practicable after the variation, take all reasonable steps to give notice of the variation to—
+If a compulsion order or databank compulsion notice is varied by a Judge under [section 47](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369547) of the Act, a Registrar must, as soon as practicable after the variation, take all reasonable steps to give notice of the variation to—
 
 - (a) the person to whom the notice relates, if that person is not the applicant for the variation; or
 - (b) the Commissioner, if the person to whom the notice relates is the applicant for the variation.
@@ -111,16 +143,25 @@ If a compulsion order or databank compulsion notice is varied by a Judge under s
 
 - (a) by affidavit made by the person serving the document showing that the document was served and when and how it was served; or
 - (b) on oath before a court by the person serving the document; or
-- (c) if the document was served by an officer of the court or by a sworn or non-sworn member of the police, by showing that it was served and when and how it was served—
-  - (i) in an endorsement on the original document or a copy of it, or
+- (c) if the document was served by an officer of the court or by a constable or Police employee who is not a constable, by showing that it was served and when and how it was served—
+  - (i) in an endorsement on the original document or a copy of it; or
   - (ii) in a certificate attached to the original document or a copy of it.
 
-(2) An endorsement or certificate under subclause [(1)(c)](#DLM247965) must be signed,—
+(2) An endorsement or certificate under subclause (1)(c) must be signed,—
 
 - (a) by the person who served the document; or
-- (b) if service was effected by registered letter, by an officer of the court or a sworn or non-sworn member of the police who knows of the service.
+- (b) if service was effected by registered letter, by an officer of the court or a constable or Police employee who is not a constable who knows of the service.
 
-(3) Subclauses [(1)](#DLM247965) and [(2)](#DLM247965) apply to the giving of a document to any person subject to any necessary modifications.
+(3) Subclauses (1) and (2) apply to the giving of a document to any person subject to any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 9(1)(c): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 9(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 9(2)(b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM247966"></a>
 
@@ -132,47 +173,183 @@ The Criminal Investigations (Blood Samples) Regulations 1996 (SR 1996/190) are r
 
 #### 11 Savings
 
-Despite regulation [10](#DLM247966), the Criminal Investigations (Blood Samples) Regulations 1996 continue to apply to any matter that is required by section [83](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369873) of the Act to be dealt with as if the [Criminal Investigations (Bodily Samples) Amendment Act 2003](../../../act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221438) had not been passed.
+Despite [regulation 10](#DLM247966), the Criminal Investigations (Blood Samples) Regulations 1996 continue to apply to any matter that is required by [section 83](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369873) of the Act to be dealt with as if the [Criminal Investigations (Bodily Samples) Amendment Act 2003](../../../act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221438) had not been passed.
 
 <a id="DLM247968"></a>
 
 ## Schedule Forms
 
-r [4](#DLM247960)
-
-|  |  |
-| --- | --- |
-| Form 1 | Notice of request to suspect of or over the age of 17 years to give bodily sample |
-| Form 2 | Notice of request to suspect of or over the age of 14 years but under the age of 17 years to give bodily sample |
-| Form 3 | Suspect compulsion order (for suspect of or over the age of 17 years) |
-| Form 4 | Juvenile compulsion order (for suspect under the age of 17 years) |
-| Form 5 | Notice of request to suspect of or over the age of 10 years but under the age of 14 years when offence committed to give bodily sample |
-| Form 6 | Notice of request to give bodily sample for DNA profile databank (for person of or over the age of 17 years) |
-| Form 7 | Notice of dual requests |
-| Form 8 | Databank compulsion notice (for person of or over the age of 17 years) |
-| Form 9 | Databank compulsion notice (for person under the age of 17 years) |
-| Form 10 | Notice of request for databank compulsion notice hearing |
-| Form 11 | Order that databank compulsion notice of no effect |
-| Form 12 | Part 3 order |
-| Form 13 | Warrant to arrest and detain under compulsion order or databank compulsion notice |
+[r 4](#DLM247960)
 
 <a id="DLM247970"></a>
 
 ### 1 Notice of request to suspect of or over the age of 17 years to give bodily sample
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.1_gph.6_v1.jpg)
+[Section 7](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369045), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.1_gph.7_v3.jpg)
+|  |
+| --- |
+| **Read this notice carefully—it contains important information you should know** |
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.1_gph.8_v2.jpg)
+###### What am I being asked to do?
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.1_gph.9_v2.jpg)
+You are being asked to consent to the taking of a bodily sample because—
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.1_gph.10_v1.jpg)
+- it is believed that you have or may have committed the indictable offence of \[*specify indictable offence*\]; and
+- there are reasonable grounds to believe that analysis of a bodily sample would tend to confirm or disprove your involvement in the commission of that offence.
+
+###### Can I seek legal advice about this request?
+
+Yes, you may wish to consult a lawyer before deciding whether or not to consent to the taking of a bodily sample or if there is anything you do not understand about this request.
+
+###### Do I have to give a bodily sample?
+
+No, you do not have to give a bodily sample.
+
+###### What will the bodily sample be used for if I consent to it being taken?
+
+If you do decide to give a bodily sample, it will be—
+
+- analysed on behalf of the Police; and
+- the results of that analysis may be used as evidence in criminal proceedings.
+
+###### What is the time limit for deciding?
+
+You have 48 hours from the time this request is made to decide whether or not you want to consent to the taking of a bodily sample. If you have not consented within that period, you will be taken to have refused to give your consent.
+
+###### Can I change my mind after I have given consent?
+
+Yes, you may withdraw your consent at any time before the bodily sample is taken. If you withdraw your consent, you will be taken as having refused to give consent.
+
+###### What will happen if I do not consent to give a bodily sample?
+
+If you refuse to give consent to the taking of a bodily sample, the Police may apply to a High Court Judge for a suspect compulsion order that requires you to give a bodily sample, but only if—
+
+- there is good cause to suspect that you committed the offence referred to at the beginning of this notice or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
+- it is a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
+
+###### How will the bodily sample be taken?
+
+You may choose whether you want the bodily sample to be taken by any of the following methods:
+
+- a buccal sample (a mouth swab); or
+- a blood sample from a vein; or
+- a blood sample from a fingerprick (taken from the tip of your finger or thumb).
+
+The Police may tell you that they prefer that the bodily sample be taken by a particular method, but the final decision is yours. However, if you do not choose a particular method and you do not have a preference as to which method is to be used, the Police may choose a method for the taking of the bodily sample.
+
+###### Who will take the bodily sample?
+
+The answer to this differs depending on the method you choose for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+If you choose a buccal sample (mouth swab), you must take a mouth swab yourself under the supervision of a constable.\*
+
+|  |
+| --- |
+| \*If you have a disability or injury that means you are unable to take a mouth swab yourself, the mouth swab must be taken by a suitably qualified person (being a medical practitioner, nurse, medical technologist, or phlebotomist). |
+
+###### Blood sample from vein
+
+If you choose a blood sample from a vein, it must be taken by a suitably qualified person.
+
+###### Blood sample from fingerprick
+
+If you choose a blood sample from a fingerprick, it must be taken by a suitably qualified person.
+
+###### Can I have someone with me when I give the bodily sample?
+
+Yes, you may have the bodily sample taken in the presence of one person of your choice. That person may be your lawyer, but it may be any other person.
+
+###### Can I get my own analysis done?
+
+Yes, but if you do want your own analysis done you have to make your own arrangements for this. The procedure for getting a sample for your own analysis differs depending on which method you choose for the taking of your bodily sample.
+
+###### Buccal sample (mouth swab) taken by you
+
+If you choose to take a mouth swab yourself, you will be asked by the constable who supervises you taking the mouth swab whether you want to take another mouth swab in order to have your own analysis done.
+
+If you do want to take another mouth swab—
+
+- a constable will give you the means to take a second mouth swab; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Buccal sample (mouth swab) taken by suitably qualified person (because of disability or injury)
+
+If you choose to take a mouth swab but you have a disability or injury that means you are unable to take a mouth swab yourself, you will be asked by the suitably qualified person who takes the mouth swab whether you want to have another mouth swab taken in order to have your own analysis done.
+
+If you do want another mouth swab taken—
+
+- the suitably qualified person will take another mouth swab from you; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from vein
+
+If you choose to have a blood sample taken from a vein you will be asked by the suitably qualified person who takes the blood sample whether you want to have part of the blood sample in order to have your own analysis done. If you do want to have your own analysis done, the blood sample will be divided into 2 parts. One part of the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from fingerprick
+
+If you choose to have a blood sample taken from a fingerprick you will be asked by the suitably qualified person who takes the fingerprick sample whether you want to have another fingerprick sample taken in order to have your own analysis done.
+
+If you do want another fingerprick sample taken—
+
+- the suitably qualified person will take another fingerprick sample; and
+- the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### How is the bodily sample dealt with once it is taken?
+
+The answer to this differs depending on which method you choose for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+In this situation the constable who supervises you taking a mouth swab or the suitably qualified person who takes the mouth swab will—
+
+- seal the buccal sample in a container once it has dried; or
+- place it in a container in a way that allows it to dry.
+
+###### Blood sample from vein
+
+In this situation the suitably qualified person who takes the blood sample from a vein will place it in a sealable container and may add a substance to it that ensures the blood remains in the best condition for testing.
+
+###### Blood sample from fingerprick
+
+In this situation the suitably qualified person who takes the blood sample from a fingerprick will seal it in a container as soon as practicable after it has dried.
+
+###### What information will I get about the analysis done on behalf of the Police?
+
+When the bodily sample has been analysed on behalf of the Police, a copy of the record of that analysis will be made available to you or your lawyer.
+
+The Police will also make available a copy of any record of any comparison made between that analysis and any analysis of material that may have come from the person who committed the offence referred to at the beginning of this notice.
+
+###### What will the Police do with the bodily sample and the analysis of it?
+
+Your bodily sample, and any information that comes from an analysis of it, will be held by or on behalf of the Police.
+
+Information that comes from the analysis of your bodily sample may be stored on a DNA profile databank maintained by or on behalf of the Police if—
+
+- you are convicted of the offence referred to at the beginning of this notice or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
+- that offence is a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
+
+###### How long will the Police hold the bodily sample and the analysis of it?
+
+Your bodily sample, every record of the analysis of the sample, all information about the sample, and all particulars that link you to the sample must be destroyed by the Police (within certain time periods specified in the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903)) in the following circumstances:
+
+- if you are not charged with the offence referred to at the beginning of this notice or a related offence; or
+- if you are charged, but the charge is withdrawn or you are acquitted; or
+- if you are convicted, but the offence is not a relevant offence; or
+- if you are convicted of a relevant offence. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
+
+###### Consent to taking of bodily sample
+
+I consent to give a bodily sample (please write “yes” or “no”)
+
+\_\_\_\_ <br>Signature of suspect<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
-- Form 1 was amended, as from 15 December 2005, by section [6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98) by substituting the word “nurse” for the words “registered nurse”.
+- Schedule form 1: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 1: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98).
 
 </details>
 
@@ -180,21 +357,200 @@ r [4](#DLM247960)
 
 ### 2 Notice of request to suspect of or over the age of 14 years but under the age of 17 years to give bodily sample
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.2_gph.11_v1.jpg)
+[Section 8](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369050), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.2_gph.12_v2.jpg)
+|  |
+| --- |
+| **Read this notice carefully—it contains important information both you and your parent should know** |
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.2_gph.13_v1.jpg)
+###### What am I and my parent being asked to do?
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.2_gph.14_v1.jpg)
+You and your parent\* are being asked to consent to the taking of a bodily sample from you because—
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.2_gph.15_v1.jpg)
+- it is believed that you have or may have committed the indictable offence of \[*specify indictable offence*\]; and
+- there are reasonable grounds to believe that analysis of a bodily sample would tend to confirm or disprove your involvement in the commission of that offence.
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.2_gph.16_v1.jpg)
+|  |
+| --- |
+| \*For the purposes of this request, a **parent**—<br>- (a) means a parent or guardian; and<br>- (b) includes a step-parent; and<br>- (c) includes, if no parent or guardian can be found with reasonable diligence or is capable of consenting to the taking of a bodily sample, a person in New Zealand who is acting in the place of a parent. |
+
+###### Can we seek legal advice about this request?
+
+Yes, you or your parent may wish to consult a lawyer before deciding whether or not to consent to the taking of a bodily sample or if there is anything you do not understand about this request.
+
+###### Do both of us need to consent?
+
+Yes, as you are under the age of 17 years, a bodily sample may only be taken as a result of this request if both you and one of your parents consent to it being taken.
+
+###### Do I have to give a bodily sample?
+
+No, you do not have to give a bodily sample. Your parent is under no obligation to consent either.
+
+###### What will the bodily sample be used for if we consent to it being taken?
+
+If you and your parent do decide that you will give a bodily sample, it will be—
+
+- analysed on behalf of the Police; and
+- the results of that analysis may be used as evidence in criminal proceedings.
+
+###### What is the time limit for deciding?
+
+You and your parent have 48 hours from the time this request is made to decide whether or not you want to consent to the taking of a bodily sample. If both you and your parent have not consented within that period, you will be taken to have refused to give consent.
+
+###### Can we change our minds after we have given consent?
+
+Yes, you or your parent may withdraw consent at any time before the bodily sample is taken. If you or your parent withdraw consent, you will be taken as having refused to give consent.
+
+###### What will happen if we do not consent to give a bodily sample?
+
+If you or your parent refuse to give consent to the taking of a bodily sample, the Police may apply to a High Court Judge for a juvenile compulsion order that requires you to give a bodily sample, but only if—
+
+- there is good cause to suspect that you committed the offence referred to at the beginning of this notice or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
+- it is a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
+
+###### How will the bodily sample be taken?
+
+You may choose whether you want the bodily sample to be taken by any of the following methods:
+
+- a buccal sample (a mouth swab); or
+- a blood sample from a vein; or
+- a blood sample from a fingerprick (taken from the tip of your finger or thumb).
+
+The Police may tell you that they prefer that the bodily sample be taken by a particular method, but the final decision is yours. However, if you do not choose a particular method and you do not have a preference as to which method is to be used, the Police may choose a method for the taking of the bodily sample.
+
+###### Who will take the bodily sample?
+
+The answer to this differs depending on the method you choose for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+If you choose a buccal sample (mouth swab), you may—
+
+- take a mouth swab yourself under the supervision of a constable\*; or
+- have a mouth swab taken by a suitably qualified person (being a medical practitioner, nurse, medical technologist, or phlebotomist).
+
+|  |
+| --- |
+| \*If you have a disability or injury that means you are unable to take a mouth swab yourself, the mouth swab must be taken by a suitably qualified person. |
+
+###### Blood sample from vein
+
+If you choose a blood sample from a vein, it must be taken by a suitably qualified person.
+
+###### Blood sample from fingerprick
+
+If you choose a blood sample from a fingerprick, it must be taken by a suitably qualified person.
+
+###### Can I have someone with me when I give the bodily sample?
+
+Yes, you may ask to have one of your parents, or the person who has the care of you, with you when the bodily sample is taken.
+
+You may also have the bodily sample taken in the presence of one other person of your choice. That person may be your lawyer, but it may be any other person. You may choose this person yourself or let your parent, or the person who has the care of you, choose for you.
+
+###### What happens if I choose to take a buccal sample (mouth swab) myself?
+
+If you choose to take a mouth swab yourself then there must be an independent adult present to hear you confirm that decision and also when you take the mouth swab.
+
+The independent adult may be a parent or the person who has the care of you, or the lawyer or other person either of you has chosen to be present. If none of those persons are present, the independent adult may be any person chosen by you who is of or over the age of 17 years and who is not a constable or a Police employee who is not a constable.
+
+If you fail or refuse to choose an independent adult, a constable may choose any person who is of or over the age of 17 years and who is not a constable or a Police employee who is not a constable to be the independent adult.
+
+###### Can I get my own analysis done?
+
+Yes, but if you do want your own analysis done, you have to make your own arrangements for this. The procedure for getting a sample for your own analysis differs depending on which method you choose for the taking of your bodily sample.
+
+###### Buccal sample (mouth swab) taken by you
+
+If you choose to take a mouth swab yourself, you will be asked by the constable who supervises you taking the mouth swab whether you want to take another mouth swab in order to have your own analysis done.
+
+If you do want to take another mouth swab—
+
+- a constable will give you the means to take a second mouth swab; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Buccal sample (mouth swab) taken by suitably qualified person
+
+If you choose to have a mouth swab taken by a suitably qualified person (*or* a mouth swab is taken by a suitably qualified person because you have a disability or injury that means you are unable to take a mouth swab yourself), you will be asked by the suitably qualified person who takes the mouth swab whether you want to have another mouth swab taken in order to have your own analysis done.
+
+If you do want another mouth swab taken—
+
+- the suitably qualified person will take another mouth swab from you or, if you choose (and you do not have a disability or injury that means you are unable to take a mouth swab yourself), will give you the means to take a second mouth swab yourself; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from vein
+
+If you choose to have a blood sample taken from a vein you will be asked by the suitably qualified person who takes the blood sample whether you want to have part of the blood sample in order to have your own analysis done. If you do want to have your own analysis done, the blood sample will be divided into 2 parts. One part of the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from fingerprick
+
+If you choose to have a blood sample taken from a fingerprick you will be asked by the suitably qualified person who takes the fingerprick sample whether you want to have another fingerprick sample taken in order to have your own analysis done.
+
+If you do want another fingerprick sample taken,—
+
+- the suitably qualified person will take another fingerprick sample; and
+- the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### How is the bodily sample dealt with once it is taken?
+
+The answer to this differs depending on which method you choose for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+In this situation the constable who supervises you taking a mouth swab or the suitably qualified person who takes the mouth swab will—
+
+- seal the buccal sample in a container once it has dried; or
+- place it in a container in a way that allows it to dry.
+
+###### Blood sample from vein
+
+In this situation the suitably qualified person who takes the blood sample from a vein will place it in a sealable container and may add a substance to it that ensures the blood remains in the best condition for testing.
+
+###### Blood sample from fingerprick
+
+In this situation the suitably qualified person who takes the blood sample from a fingerprick will seal it in a container as soon as practicable after it has dried.
+
+###### What information will I get about the analysis done on behalf of the Police?
+
+When the bodily sample has been analysed on behalf of the Police, a copy of the record of that analysis will be made available to you or your lawyer.
+
+The Police will also make available a copy of any record of any comparison made between that analysis and any analysis of material that may have come from the person who committed the offence referred to at the beginning of this notice.
+
+###### What will the Police do with the bodily sample and the analysis of it?
+
+Your bodily sample, and any information that comes from an analysis of it, will be held by or on behalf of the Police.
+
+Information that comes from the analysis of your bodily sample may be stored on a DNA profile databank maintained by or on behalf of the Police if—
+
+- you are convicted of the offence referred to at the beginning of this notice or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
+- that offence is a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
+
+###### How long will the Police hold the bodily sample and the analysis of it?
+
+Your bodily sample, every record of the analysis of the sample, all information about the sample, and all information linking you with the sample, must be destroyed by the Police (within certain time periods specified in the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903)) in the following circumstances:
+
+- if you are not charged with the offence referred to at the beginning of this notice or a related offence; or
+- if you are charged, but the charge is withdrawn or you are acquitted; or
+- if you are convicted, but the offence is not a relevant offence; or
+- if you are convicted of a relevant offence. (However in this situation information that comes from an analysis of the sample may be kept on a DNA profile databank.)
+
+###### Consent to taking of bodily sample
+
+I consent to give a bodily sample (please write “yes” or “no”)
+
+\_\_\_\_ <br>Signature of suspect<br> \_\_\_\_ <br>Date
+
+###### Parent's consent to taking of bodily sample
+
+I consent to a bodily sample being taken from \[*specify name of suspect*\] (please write “yes” or “no”)
+
+\_\_\_\_ <br>Signature of parent<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
-- Form 2 was amended, as from 15 December 2005, by section [6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98) by substituting the word “nurse” for the words “registered nurse”.
+- Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 2: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98).
 
 </details>
 
@@ -202,23 +558,239 @@ r [4](#DLM247960)
 
 ### 3 Suspect compulsion order (for suspect of or over the age of 17 years)
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.3_gph.17_v1.jpg)
+[Section 24](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369211), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.3_gph.18_v2.jpg)
+|  |
+| --- |
+| Case No:  \_\_\_\_ |
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.3_gph.19_v2.jpg)
+**To** \[*full name of respondent*\]
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.3_gph.20_v1.jpg)
+On an application made by \[*name of constable of or above level of position of inspector*\], the Honourable Justice \[*name of Judge*\] makes the following suspect compulsion order under [section 16](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369072) of the Criminal Investigations (Bodily Samples) Act 1995 subject to any other conditions specified in this order:
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.3_gph.21_v1.jpg)
+- (1) You are required to give a bodily sample:
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.3_gph.22_v1.jpg)
+\[*If the Judge has specified the type of bodily sample to be taken because of the respondent's state of health or because this is a further suspect compulsion order*\]
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.3_gph.23_v1.jpg)
+- (\*2) You must give the bodily sample by way of a buccal sample (*or* blood sample from a vein) (*or* blood sample from a fingerprick) because of your state of health (*or* because this is a further suspect compulsion order):
+
+|  |  |  |
+| --- | --- | --- |
+| 3 | You must attend to give the bodily sample (*or if the Judge has specified the method by which the bodily sample is to be taken, specify that method*)— |  |
+| \[*If the Judge believes good reasons exist for why the bodily sample must be taken at the specified place and on the specified date*\] |  |  |
+|  | (a) | at \[*specify place*\], which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\], which may not be varied by agreement between you and the Police: |
+
+|  |
+| --- |
+| ***or*** |
+
+- at \[*specify place*\] on \[*specify date*\], unless you and a constable agree to vary that place or vary that date to an earlier date, or both:
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the Judge believes good reasons exist for why the bodily sample must be taken on the specified date*\] |  |  |
+|  | (a) | at \[*specify place*\], unless you and a  constable agree to vary that place; and |
+|  | (b) | on \[*specify date*\], which may not be varied by agreement between you and the Police: |
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the Judge believes good reasons exist for why the bodily sample must be taken at the specified place*\] |  |  |
+|  | (a) | at \[*specify place*\], which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\], unless you and a  constable agree to vary that date to an earlier date: |
+
+\[*Note applicable if any of the above 3 options apply*.\]
+
+**Note**: If you are detained in custody (in a manner specified in [section 46(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369538) of the Criminal Investigations (Bodily Samples) Act 1995 (for example, in a prison)), an agreement reached between you and the Police to vary the date (*or* place) (*or* date and place) for the taking of the bodily sample is of no effect unless it has been approved by the person who has the custody of, or responsibility for, you.
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the respondent is serving a sentence by way of home detention*\] |  |  |
+|  | (a) | at the place where you are detained on home detention being \[*specify address*\], which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\] unless you and a  constable agree to vary that date to an earlier date (which must be approved by your supervising probation officer): |
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the respondent is serving a sentence by way of home detention but because of the respondent's state of health the Judge is of the view that it is necessary for the respondent to give the bodily sample at a place other than where the respondent is detained*\] |  |  |
+|  | (a) | at \[*specify place*\], being a place other than the residence at which you are detained on home detention, which may not be varied by agreement with the Police; and |
+|  | (b) | on \[*specify date*\], unless you and a  constable agree to vary that date to an earlier date (which must be approved by your supervising probation officer). |
+
+- (\*4) This suspect compulsion order is subject to the following conditions: \[*state any other conditions specified by the Judge*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+|  |
+| --- |
+| **Read the following carefully—it contains important information about being required to provide a bodily sample** |
+| **If there is anything you do not understand about this order, talk to your lawyer** |
+
+###### How will the bodily sample be taken?
+
+Unless a Judge has specified at the beginning of this order the method by which a bodily sample is to be taken, you may choose whether you want the bodily sample to be taken by any of the following methods:
+
+- a buccal sample (a mouth swab); or
+- a blood sample from a vein; or
+- a blood sample from a fingerprick (taken from the tip of your finger or thumb).
+
+If a Judge has not specified the method by which the bodily sample is to be taken, the Police may tell you that they prefer that the bodily sample be taken by a particular method, but the final decision is yours. However, if you do not choose a particular method and you do not have a preference as to which method is to be used, the Police may choose a method for the taking of the bodily sample.
+
+If you agree to give a bodily sample in compliance with this order, the sample will be taken by the method you choose (*or* specified by a Judge).
+
+###### What will the bodily sample be used for?
+
+Your bodily sample will be—
+
+- analysed on behalf of the Police; and
+- the results of that analysis may be used as evidence in criminal proceedings.
+
+###### Who will take the bodily sample?
+
+The answer to this differs depending on the method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+If you choose (*or* a Judge has specified) a buccal sample (mouth swab), you may—
+
+- take a mouth swab yourself under the supervision of a constable\*; or
+- have a mouth swab taken by a suitably qualified person (being a medical practitioner, nurse, medical technologist, or phlebotomist).
+
+|  |
+| --- |
+| \*If you have a disability or injury that means you are unable to take a mouth swab yourself, the mouth swab must be taken by a suitably qualified person. |
+
+###### Blood sample from vein
+
+If you choose (*or* a Judge has specified) a blood sample from a vein, it must be taken by a suitably qualified person.
+
+###### Blood sample from fingerprick
+
+If you choose (*or* a Judge has specified) a blood sample taken from a fingerprick, it must be taken by a suitably qualified person.
+
+###### Can I be forced to give a bodily sample?
+
+If you refuse to give a bodily sample in compliance with this order, a constable may use or cause to be used reasonable force to assist a suitably qualified person to take a bodily sample. If you are in a prison, a prison officer may also assist the constable.
+
+If force is used, the bodily sample will be taken—
+
+- by a blood sample from a fingerprick; or
+- by a mouth swab (but, only if a Judge has specified at the beginning of this order that a mouth swab must be taken because of your state of health).
+
+###### Can I have someone with me when I give the bodily sample?
+
+Yes, you may have the sample taken in the presence of one person of your choice. That person may be your lawyer, but may be any other person.
+
+###### Can I get my own analysis done?
+
+Yes, but if you do want your own analysis done, you have to make your own arrangements for this. The procedure for getting a sample for your own analysis differs depending on which method you choose (*or* a Judge has specified) for the taking of your bodily sample.
+
+###### Buccal sample (mouth swab) taken by you
+
+If you choose (*or* a Judge has specified) a mouth swab and you choose to take the mouth swab yourself, you will be asked by the constable who supervises you taking the mouth swab whether you want to take another mouth swab in order to have your own analysis done.
+
+If you do want to take another mouth swab—
+
+- a constable will give you the means to take a second mouth swab; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Buccal sample (mouth swab) taken by suitably qualified person
+
+If you choose (*or* a Judge has specified) a mouth swab and you choose to have the mouth swab taken by a suitably qualified person (*or* a mouth swab is taken by a suitably qualified person because you have a disability or injury that means you are unable to take a mouth swab yourself), you will be asked by the suitably qualified person who takes the mouth swab whether you want to have another mouth swab taken in order to have your own analysis done.
+
+If you do want another mouth swab taken—
+
+- the suitably qualified person will take another mouth swab from you or, if you choose (and you do not have a disability or injury that means you are unable to take a mouth swab yourself), will give you the means to take a second mouth swab yourself; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from vein
+
+If you choose (*or* a Judge has specified) a blood sample from a vein, you will be asked by the suitably qualified person who takes the blood sample whether you want to have part of the blood sample in order to have your own analysis done. If you do want to have your own analysis done, the blood sample will be divided into 2 parts. One part of the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from fingerprick
+
+If you choose (*or* a Judge has specified) a blood sample from a fingerprick, you will be asked by the suitably qualified person who takes the fingerprick sample whether you want to have another fingerprick sample taken in order to have your own analysis done.
+
+If you do want another fingerprick sample taken—
+
+- the suitably qualified person will take another fingerprick sample; and
+- the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### How is the bodily sample dealt with once it is taken?
+
+The answer to this differs depending on the method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+In this situation the constable who supervises you taking a mouth swab or the suitably qualified person who takes the mouth swab will—
+
+- seal the buccal sample in a container once it has dried; or
+- place it in a container in a way that allows it to dry.
+
+###### Blood sample from vein
+
+In this situation the suitably qualified person who takes the blood sample from a vein will place it in a sealable container and may add a substance to it that ensures the blood remains in the best condition for testing.
+
+###### Blood sample from fingerprick
+
+In this situation the suitably qualified person who takes the blood sample from a fingerprick will seal the blood sample in a container as soon as practicable after it has dried.
+
+###### What information will I get about the analysis done on behalf of the Police?
+
+When the bodily sample has been analysed on behalf of the Police, a copy of the record of that analysis will be made available to you or your lawyer.
+
+The Police will also make available a copy of any record of any comparison made between that analysis and any analysis of material that may have come from the person who committed the offence to which the application for this order relates.
+
+###### What will the Police do with the bodily sample and the analysis of it?
+
+Your bodily sample, and any information that comes from an analysis of it, will be held by or on behalf of the Police.
+
+Information that comes from the analysis of your bodily sample may be stored on a DNA profile databank maintained by or on behalf of the Police if—
+
+- you are convicted of the offence to which this order relates or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
+- that offence is a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
+
+###### How long will the Police hold the bodily sample and the analysis of it?
+
+Your bodily sample, every record of the analysis of the sample, all information about the sample, and all information linking you with the sample, must be destroyed by the Police (within certain periods specified in the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903)) in the following circumstances:
+
+- if you are not charged with the offence to which this order relates, or a related offence which is a relevant offence; or
+- if you are charged, but the charge is withdrawn or you are acquitted; or
+- if you are convicted, but the offence is not a relevant offence; or
+- if you are convicted of a relevant offence. (However, in this information that comes from an analysis of the sample may be kept on a DNA profile databank.)
+
+###### Can a court vary this order?
+
+You may apply to the High Court to have the date or place, or date and place, specified in this order varied by a High Court Judge. However, you may not apply to vary a date or place, or date and place, that has been varied by agreement between you and the Police.
+
+If you want to apply for this order to be varied by a High Court Judge, talk to your lawyer.
+
+Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
+
+\_\_\_\_ <br>(Deputy) Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form 3 was amended, as from 15 December 2005, by section [6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98) by substituting the word “nurse” for the words “registered nurse”.
+- Schedule form 3: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 3: amended, on 1 October 2008, pursuant to [section 116(b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 3: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Schedule form 3: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -226,23 +798,246 @@ r [4](#DLM247960)
 
 ### 4 Juvenile compulsion order (for suspect under the age of 17 years)
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.4_gph.24_v1.jpg)
+[Section 24](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369211), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.4_gph.25_v1.jpg)
+|  |
+| --- |
+| Case No:  \_\_\_\_ |
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.4_gph.26_v2.jpg)
+**To** \[*full name of respondent*\]
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.4_gph.27_v1.jpg)
+On an application made by \[*name of constable of or above level of position of inspector*\], the Honourable Justice \[*name of Judge*\] makes the following juvenile compulsion order under [section 23](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369098) of the Criminal Investigations (Bodily Samples) Act 1995 subject to any other conditions specified in this order:
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.4_gph.28_v1.jpg)
+- (1) You are required to give a bodily sample:
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.4_gph.29_v1.jpg)
+\[*If the Judge has specified the type of bodily sample to be taken because of the respondent's state of health or because this is a further juvenile compulsion order*\]
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.4_gph.30_v1.jpg)
+- (\*2) You must give the bodily sample by way of a buccal sample (*or* blood sample from a vein) (*or* blood sample from a fingerprick) because of your state of health (*or* because this is a further juvenile compulsion order):
+
+|  |  |  |
+| --- | --- | --- |
+| 3 | You must attend to give the bodily sample (*or if the Judge has specified the method by which the bodily sample is to be taken, specify that method*)— |  |
+| \[*If the Judge believes good reasons exist for why the bodily sample must be taken at the specified place and on the specified date*\] |  |  |
+|  | (a) | at \[*specify place*\], which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\], which may not be varied by agreement between you and the Police: |
+
+|  |
+| --- |
+| ***or*** |
+
+- at \[*specify place*\] on \[*specify date*\], unless you and a constable agree to vary that place or vary that date to an earlier date, or both:
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the Judge believes good reasons exist for why the bodily sample must be taken on the specified date*\] |  |  |
+|  | (a) | at \[*specify place*\], unless you and a constable agree to vary that place; and |
+|  | (b) | on \[*specify date*\], which may not be varied by agreement between you and the Police: |
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the Judge believes good reasons exist for why the bodily sample must be taken at the specified place*\] |  |  |
+|  | (a) | at \[*specify place*\], which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\], unless you and a constable agree to vary that date to an earlier date: |
+
+\[*Note applicable if any of the above 3 options apply*.\]
+
+**Note**: If you are detained in custody (in a manner specified in [section 46(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369538) of the Criminal Investigations (Bodily Samples) Act 1995 (for example, in a prison)), an agreement reached between you and the Police to vary the date (*or* place) (*or* date and place) for the taking of the bodily sample is of no effect unless it has been approved by the person who has the custody of, or responsibility for, you.
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the respondent is serving a sentence by way of home detention*\] |  |  |
+|  | (a) | at the place where you are detained on home detention being \[*specify address*\], which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\] unless you and a constable agree to vary that date to an earlier date (which must be approved by your supervising probation officer): |
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the respondent is serving a sentence by way of home detention but because of the respondent's state of health the Judge is of the view that it is necessary for the respondent to give the bodily sample at a place other than where the respondent is detained*\] |  |  |
+|  | (a) | at \[*specify place*\], being a place other than the residence at which you are detained on home detention, which may not be varied by agreement with the Police; and |
+|  | (b) | on \[*specify date*\], unless you and a constable agree to vary that date to an earlier date (which must be approved by your supervising probation officer). |
+
+- (\*4) This juvenile compulsion order is subject to the following conditions: \[*state any other conditions specified by the Judge*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+|  |
+| --- |
+| **Read the following carefully—it contains important information about being required to provide a bodily sample** |
+| **If there is anything you do not understand about this order, talk to your lawyer** |
+
+###### How will the bodily sample be taken?
+
+Unless a Judge has specified at the beginning of this order the method by which a bodily sample is to be taken, you may choose whether you want the bodily sample to be taken by any of the following methods:
+
+- a buccal sample (a mouth swab); or
+- a blood sample from a vein; or
+- a blood sample from a fingerprick (taken from the tip of your finger or thumb).
+
+If a Judge has not specified the method by which the bodily sample is to be taken, the Police may tell you that they prefer that the bodily sample be taken by a particular method, but the final decision is yours. However, if you do not choose a particular method and you do not have a preference as to which method is to be used, the Police may choose a method for the taking of the bodily sample.
+
+If you agree to give a bodily sample in compliance with this order, the sample will be taken by the method you choose (*or* specified by a Judge).
+
+###### What will the bodily sample be used for?
+
+Your bodily sample will be—
+
+- analysed on behalf of the Police; and
+- the results of that analysis may be used as evidence in criminal proceedings.
+
+###### Who will take the bodily sample?
+
+The answer to this differs depending on the method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+If you choose (*or* a Judge has specified) a buccal sample (mouth swab), you may—
+
+- take a mouth swab yourself under the supervision of a constable\*; or
+- have a mouth swab taken by a suitably qualified person (being a medical practitioner, nurse, medical technologist, or phlebotomist); or
+- if you are under the age of 14 years, have your parent† take a mouth swab under the supervision of a constable.
+
+|  |
+| --- |
+| \*If you have a disability or injury that means you are unable to take a mouth swab yourself, the mouth swab must be taken by a suitably qualified person or, if you are under the age of 14 years, you may choose whether the mouth swab is to be taken by a suitably qualified person or by a parent. |
+
+|  |
+| --- |
+| †For the purposes of this order, a **parent**—<br>- (a) means a parent or guardian; and<br>- (b) includes a step-parent; and<br>- (c) includes, if no parent or guardian can be found with reasonable diligence or is capable of consenting to the taking of a buccal sample, a person in New Zealand who is acting in the place of a parent. |
+
+###### Blood sample from vein
+
+If you choose (*or* a Judge has specified) a blood sample from a vein, it must be taken by a suitably qualified person.
+
+###### Blood sample from fingerprick
+
+If you choose (*or* a Judge has specified) a blood sample taken from a fingerprick, it must be taken by a suitably qualified person.
+
+###### Can I be forced to give a bodily sample?
+
+If you refuse to give a bodily sample in compliance with this order, a constable may use or cause to be used reasonable force to assist a suitably qualified person to take a bodily sample. If you are in a prison, a prison officer may also assist the constable.
+
+If force is used, the bodily sample will be taken—
+
+- by a blood sample from a fingerprick; or
+- by a mouth swab (but, only if a Judge has specified at the beginning of this order that a mouth swab must be taken because of your state of health).
+
+###### Can I have someone with me when I give the bodily sample?
+
+Yes, you may ask to have one of your parents, or the person who has the care of you, with you when the bodily sample is taken.
+
+You may also choose to have the bodily sample taken in the presence of one other person of your choice. That person may be your lawyer, but it may be any other person. You may choose this person yourself or let your parent, or the person who has the care of you, choose for you.
+
+###### Can I get my own analysis done?
+
+Yes, but if you do want your own analysis done, you have to make your own arrangements for this. The procedure for getting a sample for your own analysis differs depending on which method you choose *(or* a Judge has specified) for the taking of your bodily sample.
+
+###### Buccal sample (mouth swab) taken by you (or by parent if you are under the age of 14 years)
+
+If you choose (*or* a Judge has specified) a mouth swab and you choose to take the mouth swab yourself (*or* to have it taken by a parent), you will be asked by the constable who supervises you (*or* your parent) taking the mouth swab whether you want to take (*or* have your parent take) another mouth swab in order to have your own analysis done.
+
+If you do want to take (*or* have your parent take) another mouth swab—
+
+- a constable will give you (*or* your parent) the means to take a second mouth swab; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Buccal sample (mouth swab) taken by suitably qualified person
+
+If you choose (*or* a Judge has specified) a mouth swab and you choose to have the mouth swab taken by a suitably qualified person (*or* a mouth swab is taken by a suitably qualified person because you have a disability or injury that means you are unable to take a mouth swab yourself), you will be asked by the suitably qualified person who takes the mouth swab whether you want to have another mouth swab taken in order to have your own analysis done.
+
+If you do want another mouth swab taken—
+
+- the suitably qualified person will take another mouth swab from you or, if you choose (and you do not have a disability or injury that means you are unable to take a mouth swab yourself), will give you the means to take a second mouth swab yourself (*or* if you are under the age of 14 years and choose, give your parent the means to take a second mouth swab); and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from vein
+
+If you choose (*or* a Judge has specified) a blood sample from a vein, you will be asked by the suitably qualified person who takes the blood sample whether you want to have part of the blood sample in order to have your own analysis done. If you do want to have your own analysis done, the blood sample will be divided into 2 parts. One part of the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from fingerprick
+
+If you choose (*or* a Judge has specified) a blood sample from a fingerprick, you will be asked by the suitably qualified person who takes the fingerprick sample whether you want to have another fingerprick sample taken in order to have your own analysis done.
+
+If you do want another fingerprick sample taken—
+
+- the suitably qualified person will take another fingerprick sample; and
+- the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### How is the bodily sample dealt with once it is taken?
+
+The answer to this differs depending on the method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+In this situation the constable who supervises you (*or* your parent) taking a mouth swab or the suitably qualified person who takes the mouth swab will—
+
+- seal the buccal sample in a container once it has dried; or
+- place it in a container in a way that allows it to dry.
+
+###### Blood sample from vein
+
+In this situation the suitably qualified person who takes the blood sample from a vein will place it in a sealable container and may add a substance to it that ensures the blood remains in the best condition for testing.
+
+###### Blood sample from fingerprick
+
+In this situation the suitably qualified person who takes the blood sample from a fingerprick will seal the blood sample in a container as soon as practicable after it has dried.
+
+###### What information will I get about the analysis done on behalf of the Police?
+
+When the bodily sample has been analysed on behalf of the Police, a copy of the record of that analysis will be made available to you or your lawyer.
+
+The Police will also make available a copy of any record of any comparison made between that analysis and any analysis of material that may have come from the person who committed the offence to which the application for this order relates.
+
+###### What will the Police do with the bodily sample and the analysis of it?
+
+Your bodily sample, and any information that comes from an analysis of it, will be held by or on behalf of the Police.
+
+Information that comes from the analysis of your bodily sample may be stored on a DNA profile databank maintained by or on behalf of the Police if—
+
+- you are convicted of the offence to which this order relates or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
+- that offence is a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
+
+###### How long will the Police hold the bodily sample and the analysis of it?
+
+Your bodily sample, every record of the analysis of the sample, all information about the sample, and all information linking you with the sample, must be destroyed by the Police (within certain specified periods in the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903)) in the following circumstances:
+
+- if you are not charged with the offence to which this order relates, or a related offence, which is a relevant offence; or
+- if you are charged, but the charge is withdrawn or you are acquitted; or
+- if you are convicted, but the offence is not a relevant offence; or
+- if you are convicted of a relevant offence. (However, in this situation information that comes from an analysis of the sample may be kept on a DNA profile databank.)
+
+###### Can a court vary this order?
+
+You may apply to the High Court to have the date or place, or date and place, specified in this order varied by a High Court Judge. However, you may not apply to vary a date or place, or date and place, that has been varied by agreement between you and the Police.
+
+If you want to apply for this order to be varied by a High Court Judge, talk to your lawyer.
+
+Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
+
+\_\_\_\_ <br>(Deputy) Registrar
 
 <details><summary>Amendment history</summary>
 
-- Form 4 was amended, as from 15 December 2005, by section [6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98) by substituting the word “nurse” for the words “registered nurse”.
+- Schedule form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 4: amended, on 1 October 2008, pursuant to [section 116(b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 4: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Schedule form 4: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -250,19 +1045,140 @@ r [4](#DLM247960)
 
 ### 5 Notice of request to suspect of or over the age of 10 years but under the age of 14 years when offence committed to give bodily sample
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.5_gph.31_v1.jpg)
+[Section 24F](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369235), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.5_gph.32_v2.jpg)
+|  |
+| --- |
+| **Read this notice carefully—it contains important information both you and your parent should know** |
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.5_gph.33_v1.jpg)
+###### What am I and my parent being asked to do?
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.5_gph.34_v1.jpg)
+You and your parent\* are being asked to consent to the taking of a mouth swab from you in order to obtain a buccal sample because—
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.5_gph.35_v1.jpg)
+- it is believed that you have or may have committed the indictable offence of \[*specify indictable offence*\] for which you may not be lawfully prosecuted; and
+- there are reasonable grounds to believe that analysis of a buccal sample would tend to confirm or disprove your involvement in the commission of that offence.
+
+|  |
+| --- |
+| \*For the purposes of this request, a **parent**—<br>- (a) means a parent or guardian; and<br>- (b) includes a step-parent; and<br>- (c) includes, if no parent or guardian can be found with reasonable diligence or is capable of consenting to the taking of a bodily sample, a person in New Zealand who is acting in the place of a parent. |
+
+###### Can we seek legal advice about this request?
+
+Yes, you or your parent may wish to consult a lawyer before deciding whether or not to consent to the taking of a buccal sample (mouth swab) or if there is anything you do not understand about this request.
+
+###### Can we consult with anyone else?
+
+Yes, you or your parent may also wish to consult with any other person (who is not a constable) before deciding whether or not to consent to the taking of a buccal sample (mouth swab).
+
+###### Do both of us need to consent?
+
+Yes, as you are under the age of 17 years, a buccal sample (mouth swab) may only be taken as a result of this request if both you and one of your parents consent to it being taken.
+
+###### Do I have to give a buccal sample (mouth swab)?
+
+No, you do not have to give a buccal sample\*. Your parent is under no obligation to consent either.
+
+|  |
+| --- |
+| \*Due to you being under the age of 14 years at the time the offence was committed, there is no authority to request that you give any other type of bodily sample in response to a suspect request. |
+
+###### What will the buccal sample (mouth swab) be used for if we consent to it being taken?
+
+If you and your parent do decide that you will give a buccal sample by way of a mouth swab, it will be analysed on behalf of the Police. If the results of the analysis tend to confirm your involvement in the offence specified at the beginning of this notice the results may be used to make an application to the Family Court for a declaration that you are in need of care or protection on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989 (relating to the number, nature, or magnitude of your offending giving rise to serious concern for your well-being).
+
+**Note**: Due to you being under the age of 14 years when the offence was committed you may not be prosecuted for the offence.
+
+###### Can we change our minds after we have given consent?
+
+Yes, you or your parent may withdraw consent at any time before the buccal sample (mouth swab) is taken.
+
+###### Who will take the buccal sample (mouth swab)?
+
+You may,—
+
+- take a mouth swab yourself, under the supervision of a constable\*; or
+- have a mouth swab taken by a suitably qualified person (being a medical practitioner, nurse, medical technologist, or phlebotomist); or
+- if you are currently under the age of 14 years, have your parent take a mouth swab under the supervision of a constable.
+
+|  |
+| --- |
+| \*If you have a disability or injury that means you are unable to take a mouth swab yourself, the mouth swab may be taken by a suitably qualified person or, if you are under the age of 14 years, you may choose whether you want the mouth swab to be taken by a suitably qualified person or by a parent. (If you are under the age of 14 years and do not make that choice, the buccal sample will not be taken.) |
+
+###### Can I have someone with me when I give the buccal sample (mouth swab)?
+
+Yes, you may ask to have one of your parents, or the person who has the care of you, with you when the buccal sample is taken.
+
+You may also have the mouth swab taken in the presence of one other person of your choice. That person may be your lawyer, but it may be any other person. You may choose this person yourself or let your parent, or the person who has the care of you, choose for you.
+
+###### What happens if I choose to take a buccal sample (mouth swab) myself?
+
+If you choose to take a mouth swab yourself then there must be an independent adult present to hear you confirm that decision and also when you take the mouth swab.
+
+The independent adult may be a parent, or the person who has the care of you, or the lawyer or other person either of you has chosen to be present. If none of those persons are present, the independent adult may be any person chosen by you who is of or over the age of 17 years who is not a constable or a Police employee who is not a constable.
+
+If you fail or refuse to choose an independent adult, a constable may choose any person who is of or over the age of 17 years and who is not a constable or a Police employee who is not a constable to be the independent adult.
+
+###### Can I get my own analysis done?
+
+Yes, but if you do want your own analysis done, you have to make your own arrangements for this. The procedure for getting a sample for your own analysis differs depending on which method you choose for the taking of your buccal sample.
+
+###### Buccal sample (mouth swab) taken by you (or by parent if you are under the age of 14 years)
+
+If you choose to take a mouth swab yourself (*or* to have a mouth swab taken by a parent), you will be asked by the constable who supervises you (*or* your parent) taking the mouth swab whether you want to take (*or* have your parent take) another mouth swab in order to have your own analysis done.
+
+If you do want to take (*or* have your parent take) another mouth swab—
+
+- a constable will give you (*or* your parent) the means to take a second mouth swab; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Buccal sample (mouth swab) taken by suitably qualified person
+
+If you choose to have a mouth swab taken by a suitably qualified person (*or* a mouth swab is taken by a suitably qualified person because you have a disability or injury that means you are unable to take a mouth swab yourself) you will be asked by the suitably qualified person who takes the mouth swab whether you want to have another mouth swab taken in order that you can get your own analysis done.
+
+If you do want another mouth swab taken—
+
+- the suitably qualified person will take another mouth swab from you or, if you choose (and you do not have a disability or injury that means you are unable to take a mouth swab yourself), will give you the means to take a second mouth swab yourself (*or* if you are under the age of 14 years and choose, give your parent the means to take a second mouth swab); and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### How is the buccal sample dealt with once it is taken?
+
+The constable who supervises you (*or* your parent) taking a mouth swab or the suitably qualified person who takes the mouth swab will—
+
+- seal the buccal sample in a container once it has dried; or
+- place it in a container in a way that allows it to dry.
+
+###### What information will I get about the analysis done on behalf of the Police?
+
+When the buccal sample has been analysed on behalf of the Police, a copy of the record of that analysis will be made available to you or your lawyer.
+
+The Police will also make available a copy of any record of any comparison made between that analysis and any analysis of material that may have come from the person who committed the offence referred to at the beginning of this notice.
+
+###### How long will the Police hold the buccal sample and the analysis of it?
+
+Your buccal sample, every record of the analysis of the sample, all information about the sample, and all information linking you with the sample, must be destroyed by the Police,—
+
+- in a case where the results of the analysis of the buccal sample do not tend to confirm your involvement in the offence referred to at the beginning of this notice, as soon as practicable after the Police receive those results; or
+- in a case where the results of the analysis of the buccal sample tend to confirm your involvement in the offence referred to at the beginning of this notice, but an application has not been made for a declaration that you are in need of care or protection on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989, not later than 60 days after the Police receive the results of the analysis of those results; or
+- in a case where the results of the analysis of the buccal sample tend to confirm your involvement in the offence referred to at the beginning of this notice and an application has been made for a declaration that you are in need of care or protection on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989, as soon as practicable after a decision is made by the Family Court in relation to that application (whether or not a declaration is made).
+
+###### Consent to taking of buccal sample
+
+I consent to give a buccal sample (please write “yes” or “no”)
+
+\_\_\_\_ <br>Signature of suspect<br> \_\_\_\_ <br>Date
+
+###### Parent's consent to taking of buccal sample
+
+I consent to the taking of a buccal sample from \[*specify name of suspect*\] (please write “yes” or “no”)
+
+\_\_\_\_ <br>Signature of parent<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
-- Form 5 was amended, as from 15 December 2005, by section [6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98) by substituting the word “nurse” for the words “registered nurse”.
+- Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 5: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
 
 </details>
 
@@ -270,19 +1186,164 @@ r [4](#DLM247960)
 
 ### 6 Notice of request to give bodily sample for DNA profile databank (for person of or over the age of 17 years)
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.6_gph.36_v1.jpg)
+[Section 31](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369265), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.6_gph.37_v2.jpg)
+|  |
+| --- |
+| **Read this notice carefully—it contains important information you should know** |
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.6_gph.38_v1.jpg)
+###### What am I being asked to do?
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.6_gph.39_v1.jpg)
+You are being asked to consent to the taking of a bodily sample. The purpose of this request is to obtain information that will be stored on a DNA profile databank and that may be used by the Police in the investigation of criminal offences.
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.6_gph.40_v1.jpg)
+###### Can I seek legal advice about this request?
+
+Yes, you may wish to consult a lawyer before deciding whether or not to consent to the taking of a bodily sample or if there is anything you do not understand about this request.
+
+###### Do I have to give a bodily sample?
+
+No, you do not have to give a bodily sample.
+
+###### What will the bodily sample be used for if I consent to it being taken?
+
+If you do decide to give a bodily sample, it will be—
+
+- analysed on behalf of the Police to obtain a DNA profile; and
+- the DNA profile will be stored as a DNA profile databank maintained by or on behalf of the Police.
+
+###### Are there any controls on use of information on a DNA profile databank?
+
+Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank, except for 1 or more of the following purposes:
+
+- comparing a DNA profile on the databank with another DNA profile, in the course of a criminal investigation by the Police:
+- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- administering the DNA profile databank.
+
+Information stored on a DNA profile databank may also be used—
+
+- in applying for certain orders and issuing certain notices under the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903); and
+- in prosecuting people who commit certain offences against that Act.
+
+###### Can I change my mind after I have given consent?
+
+Yes, you may withdraw your consent at any time before the bodily sample is taken.
+
+###### How will the bodily sample be taken?
+
+You may choose whether you want the bodily sample to be taken by any of the following methods:
+
+- a buccal sample (a mouth swab); or
+- a blood sample from a vein; or
+- a blood sample from a fingerprick (taken from the tip of your finger or thumb).
+
+The Police may tell you that they prefer that the bodily sample be taken by a particular method, but the final decision is yours. However, if you do not choose a particular method and you do not have a preference as to which method is to be used, the Police may choose a method for the taking of the bodily sample.
+
+###### Who will take the bodily sample?
+
+The answer to this differs depending on the method you choose for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+If you choose a buccal sample (mouth swab) you must take a mouth swab yourself under the supervision of a constable.\*
+
+|  |
+| --- |
+| \*If you have a disability or injury that means you are unable to take a mouth swab yourself, the mouth swab must be taken by a suitably qualified person (being a medical practitioner, nurse, medical technologist, or phlebotomist). |
+
+###### Blood sample from vein
+
+If you choose a blood sample from a vein, it must be taken by a suitably qualified person.
+
+###### Blood sample from fingerprick
+
+If you choose a blood sample taken from a fingerprick, it must be taken by a suitably qualified person.
+
+###### Can I have someone with me when I give the bodily sample?
+
+Yes, you may have the bodily sample taken in the presence of one person of your choice. That person may be your lawyer, but it may be any other person.
+
+###### Can I get my own analysis done?
+
+Yes, but if you do want your own analysis done, you have to make your own arrangements for this. The procedure for getting a sample for your own analysis differs depending on which method you choose for the taking of your bodily sample.
+
+###### Buccal sample (mouth swab) taken by you
+
+If you choose to take a mouth swab yourself, you will be asked by the constable who supervises you taking the mouth swab whether you want to take another mouth swab in order to have your own analysis done.
+
+If you do want to take another mouth swab—
+
+- a constable will give you the means to take a second mouth swab; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Buccal sample (mouth swab) taken by suitably qualified person in the case of disability or injury
+
+If you choose to take a mouth swab yourself but you have a disability or injury that means you are unable to take a mouth swab yourself, you will be asked by the suitably qualified person who takes the mouth swab whether you want to have another mouth swab taken in order to have your own analysis done.
+
+If you do want another mouth swab taken—
+
+- the suitably qualified person will take another mouth swab from you; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from vein
+
+If you choose to have a blood sample taken from a vein you will be asked by the suitably qualified person who takes the sample whether you want to have part of the blood sample in order to have your own analysis done. If you do want to have your own analysis done, the blood sample will be divided into 2 parts. One part of the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from fingerprick
+
+If you choose to have a blood sample taken from a fingerprick you will be asked by the suitably qualified person who takes the fingerprick sample whether you want to have another fingerprick sample taken in order to have your own analysis done.
+
+If you do want another fingerprick sample taken—
+
+- the suitably qualified person will take another fingerprick sample; and
+- the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### How is the bodily sample dealt with once it is taken?
+
+The answer to this differs depending on which method you choose for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+In this situation the constable who supervises you taking a mouth swab (*or* in the case of disability or injury the suitably qualified person who has taken the mouth swab) will—
+
+- seal the buccal sample in a container once it has dried; or
+- place it in a container in a way that allows it to dry.
+
+###### Blood sample from vein
+
+In this situation the suitably qualified person who takes the blood sample from a vein will place it in a sealable container and may add a substance to it that ensures the blood remains in the best condition for testing.
+
+###### Blood sample from fingerprick
+
+In this situation the suitably qualified person who takes the blood sample from a fingerprick will seal the blood sample in a container as soon as practicable after it has dried.
+
+###### What information will I get about the analysis done on behalf of the Police?
+
+When the bodily sample has been analysed on behalf of the Police, a copy of the record of that analysis will be made available to you or your lawyer.
+
+###### Can I withdraw my consent to the use of the bodily sample?
+
+You may generally withdraw your consent to the use of the bodily sample at any time. To do this simply notify the Commissioner of Police in writing of your decision to withdraw your consent. The Police are then obliged to destroy the sample, every record of any analysis of the sample, all information about the sample, and all information linking you with the sample.
+
+###### When can't I withdraw my consent to the use of the bodily sample?
+
+In certain circumstances you may not withdraw your consent to the use of your bodily sample and the resulting data will remain on the databank.
+
+You may not withdraw your consent if, after the sample is taken, you are convicted of a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995), unless that conviction is later quashed.
+
+If you give a sample for a DNA profile databank, you may at the same time agree to let the Police use the sample in the investigation of a specific offence. In that case, you may withdraw your consent to the use of the sample for DNA databank purposes, but the Police may continue to use the sample for the purposes of that investigation.
+
+At the time you withdraw your consent, the Police may be taking, or may want to take, steps to obtain from you another bodily sample for use in the investigation of a specific offence. In that case, the bodily sample you gave for the DNA profile databank, and the DNA profile obtained from it, may be retained until those steps have been taken.
+
+###### Consent to taking of bodily sample
+
+I consent to give a bodily sample (please write “yes” or “no”)
+
+\_\_\_\_ <br>Signature<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
-- Form 6 was amended, as from 15 December 2005, by section [6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98) by substituting the word “nurse” for the words “registered nurse”.
+- Schedule form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 6: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
 
 </details>
 
@@ -290,29 +1351,258 @@ r [4](#DLM247960)
 
 ### 7 Notice of dual requests
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.7_gph.41_v1.jpg)
+[Section 33](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369272), Criminal Investigations (Bodily Samples) Act 1995
+
+|  |
+| --- |
+| **Read this notice carefully—it contains important information you should know** |
+| **If there is anything you do not understand about this notice, talk to your lawyer** |
+
+###### What am I being asked to do?
+
+You are being asked to consent to the taking of a bodily sample for 2 separate purposes.
+
+You will be given 2 other notices that explain what those 2 purposes are. The 2 notices are—
+
+- a notice of request to suspect of or over the age of 17 years to give a bodily sample; and
+- notice of request to give a bodily sample for a DNA profile databank (for a person of or over the age of 17 years).
+
+|  |
+| --- |
+| **You should read both the notices carefully.** |
+
+###### Do I have to comply with both of the notices?
+
+No, you do not have to give a bodily sample for either purpose.
+
+###### What are my choices?
+
+You may—
+
+- consent to the taking of a bodily sample for both purposes; or
+- consent to the taking of a bodily sample for one of the purposes and refuse to consent for the other purpose; or
+- refuse both of the requests.
+
+###### What happens if I agree to only one of the requests?
+
+If you consent to the taking of a bodily sample for only one purpose, then information obtained from the analysis of that sample may generally be used for that purpose only.
+
+###### Acknowledgment of receipt of notice
+
+I have received a copy of this notice:
+
+\_\_\_\_ <br>Signature<br> \_\_\_\_ <br>Date
 
 <a id="DLM248619"></a>
 
 ### 8 Databank compulsion notice (for person of or over the age of 17 years)
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.8_gph.42_v1.jpg)
+[Section 39A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369288), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.8_gph.43_v1.jpg)
+**To** \[*full name of person to whom this databank compulsion notice relates*\]
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.8_gph.44_v1.jpg)
+You are required to give a bodily sample for a DNA profile databank because you have been convicted of the offence of \[*specify relevant offence*\] which is a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.8_gph.45_v2.jpg)
+This notice is issued by \[*name of constable of or above the level of position of inspector who is issuing this notice*\] who is stationed at \[*name place*\].
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.8_gph.46_v1.jpg)
+You must attend to give a bodily sample (*or if this is a further databank compulsion notice then insert the type of bodily sample to be taken that has been specified by the Judge*)—
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.8_gph.47_v1.jpg)
+- at \[*specify place*\] on \[*specify date*\] unless you and a constable agree to vary the place or vary the date to an earlier date, or both.
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.8_gph.48_v1.jpg)
+**Note**: If you are detained in custody (in a manner referred to in [section 46(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369538) of the Criminal Investigations (Bodily Samples) Act 1995 (for example, in a prison)), an agreement reached between you and the Police to vary the date, place, or date and place for the taking of the bodily sample is of no effect unless it has been approved by the person who has the custody of, or responsibility for, you.
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the person to whom this notice relates is serving a sentence by way of home detention*\] |  |  |
+|  | (a) | at the place where you are detained on home detention being \[*specify address*\], which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\], unless you and a constable agree to vary that date to an earlier date (which must be approved by your supervising probation officer). |
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the person to whom this notice relates is serving a sentence by way of home detention, but because of the person's state of health the constable issuing this notice is of the view that it is necessary for the person to give the sample at a place other than where that person is detained*\] |  |  |
+|  | (a) | at \[*specify place*\], being a place other than the residence at which you are detained on home detention, which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\], unless you and a constable agree to vary that date to an earlier date (which must be approved by your supervising probation officer). |
+
+|  |
+| --- |
+| **Read the following carefully—it contains important information you should know** |
+| **If there is anything you do not understand about this notice, talk to your lawyer** |
+
+###### What can I do if I think this notice is incorrect?
+
+If there is any matter that you wish to bring to the attention of the Police (for example, you have never been convicted of an offence) call the number at the end of this notice and ask to speak to the constable who issued this notice.
+
+If you do not think the correct procedure has been followed by the Police, you may request a databank compulsion notice hearing before the date specified at the beginning of this notice as the date on which you must attend to give a bodily sample.
+
+###### On what grounds may I request a databank compulsion notice hearing?
+
+You may request a databank compulsion notice hearing under [section 41(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369500) of the Criminal Investigations (Bodily Samples) Act 1995 on any of the following grounds:
+
+- the offence in relation to which this notice has been issued is not a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995):
+- the conviction for the relevant offence in relation to which this notice has been issued is not a conviction to which [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369243) of the Criminal Investigations (Bodily Samples) Act 1995 applies:
+- the conviction for the relevant offence in relation to which this notice has been issued—
+  - was quashed before this notice was issued; or
+  - was quashed after this notice was issued but the bodily sample has not yet been taken and the Police have not notified you that this notice is of no effect:
+- that all 3 methods available for the taking of a bodily sample (buccal sample (mouth swab), blood sample from a vein, blood sample from a fingerprick) will cause serious harm to your health if taken on the date specified at the beginning of this notice on which you must attend to give a bodily sample:
+- that the date specified at the beginning of this notice on which you must attend to give a bodily sample is a date on or before the date that is 14 days after the date on which this notice was served on you:
+- that the date specified at the beginning of this notice on which you must attend to give a bodily sample is,—
+  - if you are not detained under a sentence of imprisonment (as defined in [section 4A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369024) of the Criminal Investigations (Bodily Samples) Act 1995) for the relevant offence in relation to which this notice is issued at the time this notice is served, a date that is on or after the date 6 months after the date of which conviction for the relevant offence to which this notice relates was entered; or
+  - if you are detained under a sentence of imprisonment for the relevant offence in relation to which this notice is issued at the time the notice is served, a date that is on or after the later of the 2 following dates:
+    - the date you are released from being detained under a sentence of imprisonment for the relevant offence to which this notice relates; or
+    - the date 6 months after the date your conviction for the relevant offence to which this notice relates was entered:
+- you were not served with this notice.
+
+###### How will the bodily sample be taken?
+
+Unless a Judge has specified the method by which a bodily sample is to be taken, you may choose whether you want the bodily sample to be taken by any of the following methods:
+
+- a buccal sample (a mouth swab); or
+- a blood sample from a vein; or
+- a blood sample from a fingerprick (taken from the tip of your finger or thumb).
+
+If a Judge has not specified the method by which a bodily sample is to be taken, the Police may tell you that they prefer that the bodily sample be taken by a particular method, but the final decision is yours. However, if you do not choose a particular method and you do not have a preference as to which method is to be used, the Police may choose a method for the taking of a bodily sample.
+
+If you agree to give a bodily sample in compliance with this notice, the sample will be taken by the method you choose (*or* a Judge has specified).
+
+###### What will the bodily sample be used for?
+
+Your bodily sample will be—
+
+- analysed on behalf of the Police to obtain a DNA profile; and
+- the DNA profile will be stored on a DNA profile databank maintained by or on behalf of the Police.
+
+###### Who will take the bodily sample?
+
+The answer to this differs depending on the method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+If you choose (*or* a Judge has specified) a buccal sample (mouth swab), you may—
+
+- take a mouth swab yourself under the supervision of a constable\*; or
+- have a mouth swab taken by a suitably qualified person (being a medical practitioner, nurse, medical technologist, or phlebotomist).
+
+|  |
+| --- |
+| \*If you have a disability or injury that means you are unable to take a mouth swab yourself, the mouth swab must be taken by a suitably qualified person. |
+
+###### Blood sample from vein
+
+If you choose (*or* a Judge has specified) a blood sample from a vein, it must be taken by a suitably qualified person.
+
+###### Blood sample from fingerprick
+
+If you choose (*or* a Judge has specified) a blood sample taken from a fingerprick, it must be taken by a suitably qualified person.
+
+###### Can I be forced to give a bodily sample?
+
+If you refuse to give a bodily sample in compliance with this notice, a constable may use or cause to be used reasonable force to assist a suitably qualified person to take a bodily sample. If you are in a prison, a prison officer may also assist the constable.
+
+If force is used, the bodily sample will be taken by a blood sample from a fingerprick.
+
+###### Can I have someone with me when I give the bodily sample?
+
+Yes, you may have the bodily sample taken in the presence of one person of your choice. That person may be your lawyer, but it may be any other person.
+
+###### What information will I get about the analysis done on behalf of the Police?
+
+When the bodily sample has been analysed on behalf of the Police, a copy of the record of that analysis will be made available to you or your lawyer.
+
+###### Is it against the law to refuse to give a bodily sample?
+
+Yes, if you refuse to allow a bodily sample to be taken and as a result no sample is taken, you are committing an offence. The offence carries a maximum penalty of 3 months' imprisonment or a fine of $2,000, or both.
+
+###### Can I get my own analysis done?
+
+Yes, but if you do want your own analysis done, you have to make your own arrangements for this. The procedure for getting a sample for your own analysis differs depending on which method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab) taken by you
+
+If you choose (*or* a Judge has specified) a mouth swab and you choose to take the mouth swab yourself, you will be asked by the constable who supervises you taking the mouth swab whether you want to take another mouth swab in order to have your own analysis done.
+
+If you do want to take another mouth swab—
+
+- a constable will give you the means to take a second mouth swab; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Buccal sample (mouth swab) taken by suitably qualified person
+
+If you choose (*or* a Judge has specified) a mouth swab and you choose to have the mouth swab taken by a suitably qualified person (*or* a mouth swab is taken by a suitably qualified person because you have a disability or injury that means you are unable to take a mouth swab yourself), you will be asked by the suitably qualified person who takes the mouth swab whether you want another mouth swab taken in order to have your own analysis done.
+
+If you do want another mouth swab taken—
+
+- the suitably qualified person will take the mouth swab or, if you choose (and you do not have a disability or injury that means you are unable to take a mouth swab yourself), will give you the means to take a second mouth swab yourself; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from vein
+
+If you choose (*or* a Judge has specified) a blood sample from a vein, you will be asked by the suitably qualified person who takes the sample whether you want to have part of the blood sample in order to have your own analysis done. If you do want to have your own analysis done, the sample will be divided into 2 parts. One part of the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from fingerprick
+
+If you choose (*or* a Judge has specified) a blood sample from a fingerprick, you will be asked by the suitably qualified person who takes your fingerprick sample whether you want to have another fingerprick sample taken in order to have your own analysis done.
+
+If you do want another fingerprick sample taken—
+
+- the suitably qualified person will take another fingerprick sample; and
+- the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### How is the bodily sample dealt with once it is taken?
+
+The answer to this differs depending on which method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+In this situation the constable who supervises you taking a mouth swab or the suitably qualified person who takes the mouth swab will—
+
+- seal the buccal sample in a container once it has dried; or
+- place it in a container in a way that allows it to dry.
+
+###### Blood sample from vein
+
+In this situation the suitably qualified person who takes the blood sample from a vein will place it in a sealable container and may add a substance to it that ensures the blood remains in the best condition for testing.
+
+###### Blood sample from fingerprick
+
+In this situation the suitably qualified person who takes the blood sample from a fingerprick will seal the sample in a container as soon as practicable after it has dried.
+
+###### Can a court vary this notice?
+
+You may apply to the court before which you were sentenced, or are to be sentenced, for the offence specified at the beginning of this notice, to have the date or place, or date and place, specified in this notice varied. However, you may not apply to have a date or place, or date and place, that has been varied by agreement between you and the Police varied by the court.
+
+If you want to apply to a court for this notice to be varied, talk to your lawyer.
+
+###### Are there any controls on the use of information on a DNA profile databank?
+
+Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank, except for 1 or more of the following purposes:
+
+- comparing a DNA profile on the databank with another DNA profile, in the course of a criminal investigation by the Police:
+- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- administering the DNA profile databank.
+
+Information stored on a DNA profile databank may also be used—
+
+- in applying for certain orders and issuing certain notices under the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903):
+- in prosecuting people who commit certain offences against that Act.
+
+\_\_\_\_ <br>Signature of constable of or above<br>the level of position of inspector<br> \_\_\_\_ <br><br>Printed name of constable of or above<br>the level of position of inspector <br> \_\_\_\_ <br>Date
+
+**Note**: The phone number of the Police station where the constable who issued this notice may be contacted is \[*specify number*\].
 
 <details><summary>Amendment history</summary>
 
-- Form 8 was amended, as from 15 December 2005, by section [6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98) by substituting the word “nurse” for the words “registered nurse”.
+- Schedule form 8: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 8: amended, on 1 October 2008, pursuant to [section 116(b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 8: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Schedule form 8: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -320,25 +1610,222 @@ r [4](#DLM247960)
 
 ### 9 Databank compulsion notice (for person under the age of 17 years)
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.9_gph.49_v1.jpg)
+[Sections 39A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369288) and [39B](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369290), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.9_gph.50_v1.jpg)
+**To** \[*full name of person to whom this databank compulsion notice relates*\]
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.9_gph.51_v1.jpg)
+You are required to give a bodily sample for a DNA profile databank because you have been convicted of the offence of \[*specify relevant offence*\] which is a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.9_gph.52_v2.jpg)
+This notice is issued by \[*name of constable of or above the level of position of inspector who is issuing this notice*\] who is stationed at \[*name place*\].
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.9_gph.53_v1.jpg)
+You must attend to give a bodily sample (*or if this is a further databank compulsion notice then insert the type of bodily sample to be taken that has been specified by the Judge*)—
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.9_gph.54_v1.jpg)
+- at \[*specify place*\] on \[*specify date*\] unless you and a constable agree to vary the place or vary the date to an earlier date, or both.
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.9_gph.55_v1.jpg)
+**Note**: If you are detained in custody (in a manner referred to in [section 46(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369538) of the Criminal Investigations (Bodily Samples) Act 1995 (for example, in a prison)), an agreement reached between you and the Police to vary the date, place, or date and place for the taking of the bodily sample is of no effect unless it has been approved by the person who has the custody of, or responsibility for, you.
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.9_gph.56_v1.jpg)
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the person to whom this notice relates is serving a sentence by way of home detention*\] |  |  |
+|  | (a) | at the place where you are detained on home detention being \[*specify address*\], which may not be varied by agreement between you and the Police; and |
+|  | (b) | on \[*specify date*\] unless you and a constable agree to vary that date to an earlier date (which must be approved by your supervising probation officer). |
+
+|  |
+| --- |
+| ***or*** |
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If the person to whom this notice relates is serving a sentence by way of home detention, but because of the person's state of health the constable issuing this notice is of the view that it is necessary for the person to give the sample at a place other than where the person is detained*\] |  |  |
+|  | (a) | at \[*specify place*\], being a place other than the residence at which you are detained on home detention, which may not be varied by agreement with the Police; and |
+|  | (b) | on \[*specify date*\], unless you and a constable agree to vary that date to an earlier date (which must be approved by your supervising probation officer). |
+
+|  |
+| --- |
+| **Read the following carefully—it contains important information you should know** |
+| **If there is anything you do not understand about this notice, talk to your lawyer** |
+
+###### What can I or my parent do if we think this notice is incorrect?
+
+If there is any matter that you or your parent\* or the person who has the care of you wish to bring to the attention of the Police (for example, you have never been convicted of an offence) call the number at the end of this notice and ask to speak to the constable who issued this notice.
+
+If you or your parent, or the person who has the care of you, do not think the correct procedure has been followed by the Police, you or your parent, or the person who has the care of you, may request a databank compulsion notice hearing before the date specified at the beginning of this notice.
+
+|  |
+| --- |
+| \*For the purposes of this notice, a **parent**—<br>- (a) means a parent or guardian; and<br>- (b) includes a step-parent; and<br>- (c) includes, if no parent or guardian can be found with reasonable diligence or is capable of consenting to the taking of a bodily sample, a person in New Zealand who is acting in the place of a parent. |
+
+You or your parent, or the person who has the care of you, may request a databank compulsion notice hearing under [section 41(1) and (3)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369500) of the Criminal Investigations (Bodily Samples) Act 1995 on any of the following grounds:
+
+- the offence in relation to which this notice has been issued is not a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995):
+- the conviction for the relevant offence in relation to which this notice has been issued is not a conviction to which [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369243) of the Criminal Investigations (Bodily Samples) Act 1995 applies:
+- the conviction for the relevant offence in relation to which this notice has been issued—
+  - was quashed before this notice was issued; or
+  - was quashed after this notice was issued but the bodily sample has not yet been taken and the Police have not notified you that the notice is of no effect:
+- that all 3 methods available for the taking of a bodily sample (buccal sample (mouth swab), blood sample from a vein, blood sample from a fingerprick) will cause serious harm to your health if taken on the date specified at the beginning of this notice on which you must attend to give a bodily sample:
+- that the date specified at the beginning of this notice on which you must attend to give a bodily sample is a date on or before the date that is 14 days after the date on which this notice was served on you:
+- that the date specified at the beginning of this notice on which you must attend to give a bodily sample is,—
+  - if you are not detained under a sentence of imprisonment (as defined in [section 4A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369024) of the Criminal Investigations (Bodily Samples) Act 1995) for the relevant offence in relation to which this notice is issued at the time this notice is served, a date that is on or after the date 6 months after the date of which conviction for the relevant offence to which this notice relates was entered; or
+  - if you are detained under a sentence of imprisonment for the relevant offence in relation to which this notice is issued at the time this notice is served, a date that is on or after the later of the 2 following dates:
+    - the date you are released from being detained under a sentence of imprisonment for the relevant offence to which this notice relates; or
+    - the date 6 months after the date your conviction for the relevant offence to which this notice relates was entered:
+- you were not served with this notice:
+- that all reasonable steps have not been taken to serve one of your parents or the person who has the care of you with a copy of this notice.
+
+###### How will the bodily sample be taken?
+
+Unless a Judge has specified the method by which a bodily sample is to be taken you may choose whether you want the bodily sample to be taken by any of the following methods:
+
+- a buccal sample (a mouth swab); or
+- a blood sample from a vein; or
+- a blood sample from a fingerprick (taken from the tip of your finger or thumb).
+
+If a Judge has not specified the method by which the bodily sample is to be taken, the Police may tell you that they prefer that the bodily sample be taken by a particular method, but the final decision is yours. However, if you do not choose a particular method and you do not have a preference as to which method is to be used, the Police may choose a method for the taking of the bodily sample.
+
+If you agree to give a bodily sample in compliance with this notice, the sample will be taken by the method you choose (*or* specified by the Judge).
+
+###### What will the bodily sample be used for?
+
+Your bodily sample will be—
+
+- analysed on behalf of the Police to obtain a DNA profile; and
+- the DNA profile will be stored on a DNA profile databank maintained by or on behalf of the Police.
+
+###### Who will take the bodily sample?
+
+The answer to this differs depending on the method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+If you choose (*or* a Judge has specified) a buccal sample (mouth swab) you may—
+
+- take a mouth swab yourself under the supervision of a constable\*; or
+- have a mouth swab taken by a suitably qualified person (being a medical practitioner, nurse, medical technologist, or phlebotomist); or
+- if you are under the age of 14 years, have a mouth swab taken by a parent, under the supervision of a constable.
+
+|  |
+| --- |
+| \*If you have a disability or injury that means you are unable to take a mouth swab yourself, the mouth swab must be taken by a suitably qualified person or, if you are under the age of 14 years, you may choose whether the mouth swab is to be taken by a suitably qualified person or by a parent. |
+
+###### Blood sample from vein
+
+If you choose (*or* a Judge has specified) a blood sample from a vein, it must be taken by a suitably qualified person.
+
+###### Blood sample from fingerprick
+
+If you choose (*or* a Judge has specified) a blood sample taken from a fingerprick, it must be taken by a suitably qualified person.
+
+###### Can I be forced to give a bodily sample?
+
+If you refuse to give a bodily sample in compliance with this notice, a constable may use or cause to be used reasonable force to assist a suitably qualified to take a bodily sample. If you are in a prison, a prison officer may also assist the constable.
+
+If force is used, the sample will be taken by a blood sample from a fingerprick.
+
+###### What if my parent or the person who has the care of me is not notified?
+
+A bodily sample must not be taken unless all reasonable steps have been taken to serve a copy of this notice on your parent or the person who has the care of you.
+
+###### Can I have someone with me when I give the bodily sample?
+
+Yes, you may have a parent, or the person who has the care of you, with you when the bodily sample is taken.
+
+You may also have the bodily sample taken in the presence of one other person of your choice. That person may be your lawyer, but it may be any other person. You may choose that person yourself or have your parent, or the person who has the care of you, choose for you.
+
+###### What information will I get about the analysis done on behalf of the Police?
+
+When the bodily sample has been analysed on behalf of the Police, a copy of the record of that analysis will be made available to you or your lawyer.
+
+###### Is it against the law to refuse to give a bodily sample?
+
+Yes, if you refuse to allow a bodily sample to be taken and as a result no sample is taken, you are committing an offence. The offence carries a maximum penalty of 3 months' imprisonment or a fine of $2,000, or both.
+
+###### Can I get my own analysis done?
+
+Yes, but if you do want your own analysis done, you have to make your own arrangements for this. The procedure for getting a sample for your own analysis differs depending on which method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab) taken by you (or by parent if you are under the age of 14 years)
+
+If you choose (*or* a Judge has specified) a mouth swab and you choose to take it yourself (*or* to have it taken by a parent), you will be asked by the constable who supervises you (*or* your parent) taking the mouth swab whether you want to take (*or* have your parent take) another mouth swab to have your own analysis done.
+
+If you do want to take (*or* have your parent take) another mouth swab—
+
+- a constable will give you (*or* your parent) the means to take a second mouth swab; and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Buccal sample (mouth swab) taken by suitably qualified person
+
+If you choose (*or* a Judge has specified) a mouth swab and you choose to have it taken by a suitably qualified person (*or* a mouth swab is taken by a suitably qualified person because you have a disability or injury that means you are unable to take a mouth swab yourself), you will be asked by the suitably qualified person who takes the mouth swab whether you want to have another mouth swab taken in order to have your own analysis done.
+
+If you do want another mouth swab taken—
+
+- the suitably qualified person will take another mouth swab from you, or if you choose (and you do not have a disability or injury that means you are unable to take a mouth swab yourself) will give you the means to take a second mouth swab yourself (*or* if you are under the age of 14 years and choose, give your parent the means to take a second mouth swab); and
+- the buccal sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from vein
+
+If you choose (*or* a Judge has specified) a blood sample from a vein, you will be asked by the suitably qualified person who takes the blood sample whether you want to have part of the blood sample in order to have your own analysis done. If you do want to have your own analysis done, the sample will be divided into 2 parts. One part of the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### Blood sample from fingerprick
+
+If you choose (*or* a Judge has specified) a blood sample from a fingerprick, you will be asked by the suitably qualified person who takes the fingerprick sample whether you want to have another fingerprick sample taken in order to have your own analysis done.
+
+If you do want another fingerprick sample taken—
+
+- the suitably qualified person will take another fingerprick sample; and
+- the blood sample will be given to you or, if you are in custody, to a person you have nominated.
+
+###### How is the bodily sample dealt with once it is taken?
+
+The answer to this differs depending on which method you choose (*or* a Judge has specified) for the taking of the bodily sample.
+
+###### Buccal sample (mouth swab)
+
+In this situation the constable who supervises you (*or* your parent) taking a mouth swab or the suitably qualified person who takes the mouth swab will—
+
+- seal the buccal sample in a container once it has dried; or
+- place it in a container in a way that allows it to dry.
+
+###### Blood sample from vein
+
+In this situation the suitably qualified person who takes the blood sample from a vein will place it in a sealable container and may add a substance to it to ensure the blood remains in the best condition for testing.
+
+###### Blood sample from fingerprick
+
+In this situation the suitably qualified person who takes the blood sample from a fingerprick will seal the blood sample in a container as soon as practicable after it has dried.
+
+###### Can a court vary this notice?
+
+You may apply to the court before which you were sentenced, or are to be sentenced, for the offence specified at the beginning of this notice, to have the date or place, or date and place, specified in this notice varied. However, you may not apply to have a date or place, or date and place, that has been varied by agreement between you and the Police varied by the court.
+
+If you want to apply to a court for this order to be varied, talk to your lawyer.
+
+###### Are there any controls on the use of information on a DNA profile databank?
+
+Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank, except for 1 or more of the following purposes:
+
+- comparing a DNA profile on the databank with another DNA profile, in the course of a criminal investigation by the Police:
+- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- administering the DNA profile databank.
+
+Information stored on a DNA profile databank may also be used—
+
+- in applying for certain orders and issuing certain notices under the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903):
+- in prosecuting people who commit certain offences against that Act.
+
+\_\_\_\_ <br>Signature of constable of or above<br>the level of position of inspector<br> \_\_\_\_ <br><br>Printed name of constable of or above<br>the level of position of inspector <br> \_\_\_\_ <br>Date
+
+**Note**: The phone number of the Police station where the officer who issued this notice may be contacted is \[*specify number*\].
 
 <details><summary>Amendment history</summary>
 
-- Form 9 was amended, as from 15 December 2005, by section [6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98) by substituting the word “nurse” for the words “registered nurse”.
+- Schedule form 9: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 9: amended, on 1 October 2008, pursuant to [section 116(b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 9: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Schedule form 9: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -346,45 +1833,225 @@ r [4](#DLM247960)
 
 ### 10 Notice of request for databank compulsion notice hearing
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.10_gph.57_v1.jpg)
+[Section 41B(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369504), Criminal Investigations (Bodily Samples) Act 1995
+
+- (To) the Registrar
+
+  \[*specify court*\]
+
+  at \[*place*\]
+
+I am filing this notice of request for a databank compulsion notice hearing because on \[*specify date*\] I \[*or specify name of other constable*\] received a request for a databank compulsion notice hearing from \[*specify full name of person who made a request for databank compulsion notice hearing*\] on the ground(s) that: \[*specify ground(s) relied on by the requester*\].
+
+The databank compulsion notice was issued on \[*specify date*\].
+
+\_\_\_\_ <br>Constable<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 10: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM248640"></a>
 
 ### 11 Order that databank compulsion notice of no effect
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.11_gph.58_v1.jpg)
+[Sections 42](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369510) and [43B](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369516), Criminal Investigations (Bodily Samples) Act 1995
+
+|  |
+| --- |
+| Case No: \_\_\_\_ |
+
+- (To) \[*full name of person who requested databank compulsion notice hearing*\]
+
+  \[*constable who applied for databank compulsion notice hearing*\]
+
+\[*Specify name of Judge*\] orders that the databank compulsion notice issued in relation to \[*specify full name of person in relation to whom the databank compulsion notice was issued*\] is of no effect because—
+
+- \*the offence in relation to which the databank compulsion notice was issued is not a relevant offence (as defined in [section 2(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995).
+- \*the offence in relation to which the databank compulsion notice was issued is not a relevant offence to which [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369243) of the Criminal Investigations (Bodily Samples) Act 1995 applies.
+- \*the conviction for the relevant offence in relation to which the databank compulsion notice was issued was quashed before the databank compulsion notice was issued.
+- \*the conviction for the relevant offence in relation to which the databank compulsion notice was issued was quashed after the notice was issued, but before the bodily sample was taken and the Police have not notified the above-named person that the notice is of no effect.
+- \*all 3 methods for the taking of a bodily sample will cause serious harm to the above-named person's health on the date specified in the databank compulsion notice and the state of the above-named person's health is unlikely to change.
+- \*the latest permissible date which could be specified in the databank compulsion notice as a date on which the above-named person could attend to give a bodily sample had passed when the databank compulsion notice was served.
+- \*\[*specify any other ground in the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) in relation to which the Judge has made an order that the databank compulsion notice is of no effect*.\]
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The effect of this order is that a bodily sample must not be taken pursuant to the databank compulsion notice issued on \[*date*\].
+
+Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
+
+\_\_\_\_ <br>(Deputy) Registrar
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 11: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM248642"></a>
 
 ### 12 Part 3 order
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.12_gph.59_v1.jpg)
+[Sections 42](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369510) and [43](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369512), Criminal Investigations (Bodily Samples) Act 1995
+
+|  |
+| --- |
+| Case No:  \_\_\_\_ |
+
+- (To) \[*full name of person who requested databank compulsion notice hearing*\]
+
+  \[*constable who applied for databank compulsion notice hearing*\]
+
+\[*Specify name of Judge*\] orders that a bodily sample is to be taken from \[*specify full name of person in relation to whom the databank compulsion notice was issued*\] in accordance with the databank compulsion notice that was issued in relation to that person on \[*specify date*\].
+
+This order is made on the basis that—
+
+- no ground has been established under the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) that requires an order to be made that the databank compulsion notice is of no effect; and
+- no other matter in the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) precludes this order being made.
+
+The databank compulsion notice is varied in the following way:
+
+- the above-named person is to attend to give a bodily sample on \[*specify date*\].
+
+|  |  |
+| --- | --- |
+| ***or*** |  |
+|  | the above-named person is to attend to give a bodily sample at \[*specify place*\]. |
+
+|  |  |
+| --- | --- |
+| ***or*** |  |
+|  | the above-named person is to attend to give a bodily sample on \[*specify date*\] and \[*specify place*\]. |
+
+|  |  |
+| --- | --- |
+| ***or*** |  |
+|  | the above-named person is to attend to give a bodily sample on \[*specify date*\] and the bodily sample is to be taken by way of a buccal sample (*or* a blood sample from a vein) (*or* a blood sample from a fingerprick)\*. |
+
+†The Judge also orders that the following conditions are imposed on the databank compulsion notice: \[*specify any other conditions the Judge imposes on the databank compulsion notice*\].
+
+|  |
+| --- |
+| \*An independent medical practitioner must certify that the taking of a bodily sample by this method and on this date will not cause serious harm to the person's health. |
+| †Delete if inapplicable. |
+
+Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
+
+\_\_\_\_ <br>(Deputy) Registrar
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM248644"></a>
 
 ### 13 Warrant to arrest and detain under compulsion order or databank compulsion notice
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.13_gph.60_v1.jpg)
+[Section 45A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369536), Criminal Investigations (Bodily Samples) Act 1995
 
-![Image](53-criminal-investigations-bodily-samples-regulations-2004/reg_nzl_pub.2004_053_end_sch_frm.13_gph.61_v1.jpg)
+|  |
+| --- |
+| Case No:  \_\_\_\_ |
 
-Diane Morcom,
+**To** every constable
 
-Clerk of the Executive Council.
+A compulsion order was made under the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) on \[*date*\] in the \[*court*\] at \[*place*\] requiring \[*full name or respondent*\], of \[*address*\], \[*occupation*\], to give a bodily sample.
 
-<a id="DLM248648"></a>
+|  |
+| --- |
+| ***or*** |
 
-## Explanatory note
+A databank compulsion notice was issued under the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) on \[*date*\] at \[*place*\] requiring \[*full name*\], of \[*address*\], \[*occupation*\], to give a bodily sample.
 
-*This note is not part of the regulations, but is intended to indicate their general effect.*
+A Judge of the High Court (*or* a District Court Judge) has directed the issue of a warrant to arrest that person and detain him (*or* her) to enable a bodily sample to be taken in accordance with the compulsion order (*or* databank compulsion notice).
 
-These regulations, which come into force on 15 April 2004,—
+\[*Applicable if the warrant is issued before the date specified in the compulsion order (or databank compulsion notice) on which the person is to attend to give a bodily sample has been reached*.\]
 
-- • make provision for various matters under the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903); and
-- • contain forms for various notices and orders that are issued and made under the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903).
+This warrant is issued on the basis that the Judge is satisfied by evidence given on oath that the above-named person is unlikely to attend on the date specified in the compulsion order (*or* databank compulsion notice) to give a bodily sample on the date specified in the compulsion order (*or* databank compulsion notice) because he (*or* she) has absconded (*or* there are reasonable grounds to believe he (*or* she) may abscond).
 
-Regulation [10](#DLM247966) revokes the Criminal Investigations (Blood Samples) Regulations 1996. Regulation [11](#DLM247967) saves those regulations for matters required to be dealt with under section [83](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369873) of the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) as if the [Criminal Investigations (Bodily Samples) Amendment Act 2003](../../../act/public/2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221438) had not been passed.
+|  |
+| --- |
+| ***or*** |
+
+\[*Applicable if the warrant is issued on or after the date specified in the compulsion order (or databank compulsion notice) on which the person was to attend to give a bodily sample*.\]
+
+This warrant is issued on the basis that the Judge is satisfied by evidence given on oath that the above-named person has failed to attend to give a bodily sample on the date specified in the compulsion order (*or* databank compulsion notice).
+
+This warrant authorises you—
+
+- to arrest \[*full name*\]; and
+- to detain him (*or* her) for as long as is reasonably necessary to take a bodily sample from him (*or* her), but in no case longer than 24 hours.
+
+This warrant expires immediately after a bodily sample is taken from the above-named person to whom the compulsion order (*or* databank compulsion notice) relates.
+
+The power to arrest and detain pursuant to this warrant may be exercised on one occasion only.
+
+**Note**: The bodily sample need not be taken at the place, on the date, or at the place and on the date specified in the compulsion order (*or* databank compulsion notice).
+
+Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
+
+\_\_\_\_ <br>(Deputy) Registrar
+
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 March 2004.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Criminal Investigations (Bodily Samples) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii), (vii), (b), (d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+
+Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98): [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193)
+
+Corrections Act 2004 (2004 No 50): [section 235(1), (3)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177)
