@@ -9,9 +9,21 @@ assent: "2004-04-05"
 
 # Crimes and Misconduct (Overseas Operations) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/17/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/17/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
 
 **Assent:** 5 April 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Crimes and Misconduct (Overseas Operations) Act 2004: repealed, on 1 October 2008, by [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -117,14 +129,16 @@ Nothing in this Act limits or affects the provision of any enactment or rule of 
 
 [1964 No 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/1-united-nations-police-act-1964.md) s [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/1-united-nations-police-act-1964.md)
 
-**Legislative history**
+**Notes**
 
-29 July 2003 Introduction (Bill 68-1)
+### 1 General
 
-5 August 2003 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is an eprint of the Crimes and Misconduct (Overseas Operations) Act 2004. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-21 October 2003 Reported from Foreign Affairs, Defence and Trade Committee (Bill 68-2)
+### 2 About this eprint
 
-17 February 2004 Second reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-30 March 2004 Committee of the whole House, third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383)
