@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 1 November 2007
 
@@ -5059,7 +5059,7 @@ amount , business , derived from New Zealand , fixed establishment , general ins
 (7) The superannuation fund may reduce the income by 25% for each income year to which both the following apply:
 
 - (a) the income year is 1 of the 4 income years before the income year in which the withdrawal is made; and
-- (b) in the corresponding tax year, the total of the member’s taxable income and the employer’s superannuation contributions to the fund for the member’s benefit is less than $60,000.
+- (b) in the corresponding tax year, the total of the member’s taxable income and the employer’s superannuation contributions to the fund for the member’s benefit is less than $70,000.
 
 **Timing of income**
 
@@ -5080,6 +5080,7 @@ amount , employer , employer-sourced superannuation savings , employer’s super
 
 - Section CS 1(6) **Tax rate**: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CS 1(6) **Tax rate**: amended, on 1 April 2008, by section 324 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CS 1(7)(b): amended, on 1 October 2008, by section 13(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -68582,7 +68583,7 @@ corresponding income year , final instalment , instalment date , pay , provision
 
 **Relationships and modification of standard method**
 
-(4) Subsections (5) to (7) override subsection (3). [Section RZ 3](#DLM1520553) (Standard method: 2008–09 and 2009–10 income years) modifies subsection (3).
+(4) Subsections (5) to (7) override subsection (3). [Sections RZ 3](#DLM1520553) and [RZ 5B](#DLM1799310) (which relate to tax rate changes) modify subsections (2) and (3).
 
 **Estimation method**
 
@@ -68603,6 +68604,12 @@ corresponding income year , final instalment , instalment date , pay , provision
 amount , business , Commissioner , corresponding income year , GST ratio , income tax , instalment date , life insurance , life insurance rules , notify , pay , policyholder base , provisional tax , residual income tax , return of income , tax year
 
 2004 No 35 s MB 4
+
+<details><summary>Amendment history</summary>
+
+- Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1519812"></a>
 
@@ -68760,7 +68767,7 @@ amount , Commissioner , corresponding income year , GST ratio , instalment date 
 
 **Modification**
 
-(9) [Section RZ 4](#DLM1520555) (GST ratio method: 2008–09 and 2009–10 income years) modifies this section.
+(9) [Sections RZ 4](#DLM1520555) and [RZ 5C](#DLM1799312) (which relate to tax rate changes) modify this section.
 
 amount , assessment , base amount , Commissioner , corresponding income year , GST , GST ratio , income tax , instalment date , pay , provisional tax , residual income tax , return , tax year , taxable supply , total taxable supplies , transitional year
 
@@ -68772,6 +68779,7 @@ amount , assessment , base amount , Commissioner , corresponding income year , G
 - Section RC 8(3B): inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(7B) heading: inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(7B): inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 8(9): amended, on 1 October 2008, by section 40 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -68881,8 +68889,8 @@ amount , corresponding income year , final instalment , GST , GST ratio , initia
 (3) In the formula,—
 
 - (a) **residual income tax** is a person’s residual income tax, as applicable—
-  - (i) for the preceding tax year, uplifted by 5% (modified as applicable by [section RZ 5](#DLM1520557) (Calculating amounts under standard method: 2008–09 and 2009–10 income years); or
-  - (ii) for the tax year before the preceding tax year, uplifted by 10% (modified as applicable by [section RZ 5](#DLM1520557)); or
+  - (i) for the preceding tax year, uplifted by 5% (modified as applicable by [sections RZ 5](#DLM1520557) and [RZ 5B](#DLM1799310) (which relate to tax rate changes); or
+  - (ii) for the tax year before the preceding tax year, uplifted by 10% (modified as applicable by [sections RZ 5](#DLM1520557) and [RZ 5B](#DLM1799310)); or
   - (iii) the amount estimated by them:
 - (b) **instalment number** is the number of the instalment for the tax year, whether first, second, or third:
 - (c) **total instalments** is the total number of instalments for the tax year:
@@ -68916,6 +68924,8 @@ amount , balance date , initial provisional tax liability , pay , provisional ta
 <details><summary>Amendment history</summary>
 
 - Section RC 10(1)(b): amended, on 1 April 2008, by section 530 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 10(3)(a)(i): amended, on 1 October 2008, by section 41(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 10(3)(a)(ii): amended, on 1 October 2008, by section 41(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -68939,11 +68949,17 @@ GST ratio for tax year × total taxable supplies.
 
 **Modification**
 
-(4) [Section RZ 4](#DLM1520555) (GST ratio method: 2008–09 and 2009–10 income years) modifies this section.
+(4) [Sections RZ 4](#DLM1520555) and [RZ 5C](#DLM1799312) (which relate to tax rate changes) modify this section.
 
 amount , GST , GST ratio , instalment date , pay , provisional tax , tax year , taxable period , taxable supply , total taxable supplies
 
 2004 No 35 s MB 10
+
+<details><summary>Amendment history</summary>
+
+- Section RC 11(4): amended, on 1 October 2008, by section 42 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1519837"></a>
 
@@ -70209,7 +70225,7 @@ amount of tax , pay , PAYE income payment
 
 (2) An employee who notifies their employer of their tax code may choose to have the amount of tax for an extra pay fixed as follows
 
-- (a) for an employee whose taxable income for the income year is expected to be no more than $60,000, the rate set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 2; or
+- (a) for an employee whose taxable income for the income year is expected to be no more than $70,000, the rate set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 2; or
 - (b) for other employees, the rate set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 3.
 
 **Schedular payments**
@@ -70228,6 +70244,12 @@ amount of tax , pay , PAYE income payment
 amount , amount of tax , Commissioner , employee , employer , extra pay , gross , income , income tax liability , income year , notify , pay , PAYE income payment , schedular payment , tax code , taxable income
 
 2004 No 35 ss [NC 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), NC 8(1A), Income Tax (Withholding Payments) Regulations 1979, regulation 3
+
+<details><summary>Amendment history</summary>
+
+- Section RD 10(2)(a): amended, on 1 October 2008, by section 14(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1519963"></a>
 
@@ -70397,17 +70419,26 @@ amount of tax , business , employer , employment , PAYE income payment , private
 
 (1) This section applies when a person pays an amount of extra pay to an employee who also receives a PAYE income payment from the person. The amount of tax for the extra pay is based on the sum of the extra pay and the annualised value of all PAYE income payments made to the employee in the period that starts 4 weeks before the date of the payment of the extra pay and ends on the date of that payment.
 
-**Between $38,000 and $60,000**
+**Between $40,000 and $70,000**
 
-(2) If the sum of the amounts referred to in subsection (1) is more than $38,000 but no more than $60,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 2 (Basic tax rates for PAYE income payments).
+(2) If the sum of the amounts referred to in subsection (1) is more than $40,000 but no more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232), part B, table 1, row 2 (Basic tax rates for PAYE income payments).
 
-**Over $60,000**
+**Over $70,000**
 
-(3) If the sum of the amounts referred to in subsection (1) is more than $60,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232), part [B](#DLM1523246), table 1, row 3.
+(3) If the sum of the amounts referred to in subsection (1) is more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232), part B, table 1, row 3.
 
 amount , amount of tax , employee , extra pay , pay , PAYE income payment
 
 2004 No 35 s [NC 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 17(2) heading: substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 17(2): substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 17(3) heading: substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 17(3): substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1519978"></a>
 
@@ -75278,6 +75309,113 @@ amount , basic tax rate , income year , new tax rate person , portfolio tax rate
 - Section RZ 5(1)(a): amended, on 1 April 2008, by section 549(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 5 list of defined terms **new tax rate person**: inserted, on 1 April 2008, by section 549(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 5 compare note: amended, on 1 April 2008, by section 549(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM1799310"></a>
+
+#### RZ 5B Standard method: new personal tax rate persons from 1 October 2008 to end 2012–13 income year
+
+**When this section applies**
+
+(1) This section applies for a new personal tax rate person to the calculation of their provisional tax liability from 1 October 2008 to the end of the 2012–13 income year.
+
+**Standard method modified: RIT reduction from 1 October 2008 to end 2008–09**
+
+(2) For the purpose of the person’s provisional tax liability calculation from 1 October to the end of the 2008–09 income year, under [section RC 5(2)](#DLM1519810) and (3), and [RC 10(3)(a)(i)](#DLM1519824) and (ii), the following amounts are reduced by $730:
+
+- (a) the person’s residual income tax for the preceding tax year:
+- (b) the person’s residual income tax for the tax year before the preceding tax year.
+
+**Standard method modified: RIT reduction 2009–10**
+
+(3) For the purpose of the person’s provisional tax liability calculation for the 2009–10 income year,––
+
+- (a) under [section RC 5(2)](#DLM1519810) and [RC 10(3)(a)(i)](#DLM1519824), the amount of the person’s residual income tax for the preceding tax year is reduced by $730:
+- (b) under [section RC 5(3)](#DLM1519810) and [RC 10(3)(a)(ii)](#DLM1519824), the amount of the person’s residual income tax for the tax year before the preceding tax year is reduced by $1,460.
+
+**Standard method modified: RIT reduction 2010–11**
+
+(4) For the purpose of the person’s provisional tax liability calculation for the 2010–11 income year,—
+
+- (a) under [section RC 5(2)](#DLM1519810) and [RC 10(3)(a)(i)](#DLM1519824), the amount of the person’s residual income tax for the preceding tax year is reduced by $597.50:
+- (b) under [section RC 5(3)](#DLM1519810) and [RC 10(3)(a)(ii)](#DLM1519824), the amount of the person’s residual income tax for the tax year before the preceding tax year is reduced by $1,327.50.
+
+**Standard method modified: RIT reduction 2011–12**
+
+(5) For the purpose of the person’s provisional tax liability calculation for the 2011–12 income year,—
+
+- (a) under [section RC 5(2)](#DLM1519810) and [RC 10(3)(a)(i)](#DLM1519824), the amount of the person’s residual income tax for the preceding tax year is reduced by $812.50:
+- (b) under [section RC 5(3)](#DLM1519810) and [RC 10(3)(a)(ii)](#DLM1519824), the amount of the person’s residual income tax for the tax year before the preceding tax year is reduced by $1,410.
+
+**Standard method modified: RIT reduction 2012–13**
+
+(6) For the purpose of the person’s provisional tax liability calculation for the 2012–13 income year, under [section RC 5(3)](#DLM1519810) and [RC 10(3)(a)(ii)](#DLM1519824), the amount of the person’s residual income tax for the tax year before the preceding tax year is reduced by $812.50.
+
+amount , income year , new personal tax rate person provisional tax liability residual income tax , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section RZ 5B: inserted, on 1 October 2008, by section 47(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
+
+<a id="DLM1799312"></a>
+
+#### RZ 5C GST ratio method: new personal tax rate persons from 1 October 2008 to end 2013–14 income year
+
+**When this section applies**
+
+(1) This section applies for a new personal tax rate person to the calculation of their provisional tax liability from 1 October 2008 to the end of the 2013–14 income year.
+
+**GST method modified: RIT reduction from 1 October 2008 to end 2008–09**
+
+(2) For the purposes of the person’s provisional tax liability and GST ratio calculation from 1 October 2008 to the end of the 2008–09 income year, under [section RC 8(2)](#DLM1519816) to (3B), and (7) to (7B), the following amounts are reduced by $730:
+
+- (a) the person’s residual income tax for the preceding tax year:
+- (b) the person’s income tax assessment or residual income tax for the tax year before the preceding tax year or the transitional year, as applicable:
+- (c) the person's income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable.
+
+**GST method modified: RIT reduction 2009–10**
+
+(3) For the purposes of the person’s provisional tax liability and GST ratio calculation for the 2009–10 income year,––
+
+- (a) under [section RC 8(2)](#DLM1519816), the amount of the person’s residual income tax for the preceding tax year is reduced by $730:
+- (b) under [section RC 8(3)](#DLM1519816) and (7), the amount of the person’s income tax assessment or residual income tax for the tax year before the preceding tax year or the transitional year, as applicable, is reduced by $1,460:
+- (c) under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $1,460.
+
+**GST method modified: RIT reduction 2010–11**
+
+(4) For the purposes of the person’s provisional tax liability and GST ratio calculation for the 2010–11 income year,—
+
+- (a) under [section RC 8(2)](#DLM1519816), the amount of the person’s residual income tax for the preceding year is reduced by $597.50:
+- (b) under [section RC 8(3)](#DLM1519816) and (7), the amount of the person’s income tax assessment or residual income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by $1,327.50:
+- (c) under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $2,057.50.
+
+**GST method modified: RIT reduction 2011–12**
+
+(5) For the purposes of the person’s provisional tax liability and GST ratio calculation for the 2011–12 income year,—
+
+- (a) under [section RC 8(2)](#DLM1519816), the amount of the person’s residual income tax for the preceding year is reduced by $812.50:
+- (b) under [section RC 8(3)](#DLM1519816) and (7), the amount of the person’s income tax assessment or residual income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by $1,410:
+- (c) under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $2,140.
+
+**GST method modified: RIT reduction 2012–13**
+
+(6) For the purposes of the person’s provisional tax liability calculation for the 2012–13 income year,—
+
+- (a) under [section RC 8(3)](#DLM1519816) and (7), the amount of the person’s income tax assessment or residual income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by $812.50:
+- (b) under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $1,410.
+
+**GST method modified: RIT reduction 2013–14**
+
+(7) For the purposes of the person’s provisional tax liability calculation for the 2013–14 income year, under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $812.50.
+
+amount , assessment , GST ratio , income tax , income year , new personal tax rate person provisional tax liability residual income tax , tax year , transitional year
+
+<details><summary>Amendment history</summary>
+
+- Section RZ 5C: inserted, on 1 October 2008, by section 47(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -82212,7 +82350,7 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 part A table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 7(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part A table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 7(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -82297,7 +82435,7 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 part C table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 8(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part C table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 8(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -82317,22 +82455,19 @@ If [section RD 67(a)](#DLM1520168) applies, the amount of tax is determined by a
 
 **Table 1**
 
-| **Row** | **ESCT rate threshold amount** | **Tax rate** |
+| Row | ESCT rate threshold amount | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $11,400 | 0.15 |
-| 2 | $11,401 – $45,600 | 0.21 |
-| 3 | $45,601 upwards | 0.33 |
-
-|  |
-| --- |
-| **How to use this table** |
-| Find the range, in the second column, for the last dollar of the amount of salary or wages under [section RD 69(1)](#DLM1520172) in order to find the relevant rate to apply, in the third column. |
+| 1 | $0 – $16,800 | 0.125 |
+| 2 | $16,801 – $48,000 | 0.210 |
+| 3 | $48,001 upwards | 0.330 |
+| How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under [section RD 69(1)](#DLM1520172), and apply the relevant rate in the third column. |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 part D table 1: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Schedule 1 part D table 1 row 2: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Schedule 1 part D table 1 row 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part D table 1: substituted, on 1 October 2008, by section 16(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part D table 1: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part D table 1 row 2: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part D table 1 row 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -82377,7 +82512,7 @@ If [clause 4](#DLM1523224) does not apply does not apply, the payment rate for a
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -82442,7 +82577,7 @@ The payment rate for a payment of passive resident income that consists of a tax
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 part D heading: added, on 1 April 2008, by section 554(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 1 Part D heading: added, on 1 April 2008, by section 554(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -82473,8 +82608,8 @@ The payment rate for an amount of a retirement scheme contribution made by a ret
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 part D clause 7: added, on 1 April 2008, by section 554(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 1 part D clause 7 table 5 row 4: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 1 Part D clause 7: added, on 1 April 2008, by section 554(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 1 Part D clause 7 table 5 row 4: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
 
@@ -82935,7 +83070,13 @@ In this part,—
 
 #### 1
 
-A personal service rehabilitation payment for a person under the Injury Prevention, Rehabilitation, and Compensation Act 2001 has a 0.15 rate of tax for each dollar of the payment.
+A personal service rehabilitation payment for a person under the Injury Prevention, Rehabilitation, and Compensation Act 2001 has a 0.125 rate of tax for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part I clause 1: amended, on 1 October 2008, by section 51 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1523319"></a>
 
@@ -83892,9 +84033,8 @@ ss MF 3, MF 7
 
 | *Column 1*<br>**Annual amount, calculated in accordance with section MF 3(2)(a)** | *Column 2*<br>**Annualised equivalent amount for section MF 3(2)(b)**<br>$ |
 | --- | --- |
-| Amount does not exceed $35,000 | 35,000 |
-| Amount exceeds $35,000 but does not exceed $36,500 | 36,500 |
-| Amount exceeds $36,500 but does not exceed $38,000 | 38,000 |
+| Amount does not exceed $36,827 | 36,827 |
+| Amount exceeds $36,827 but does not exceed $38,000 | 38,000 |
 | Amount exceeds $38,000 but does not exceed $39,500 | 39,500 |
 | Amount exceeds $39,500 but does not exceed $41,000 | 41,000 |
 | Amount exceeds $41,000 but does not exceed $42,500 | 42,500 |
@@ -83951,6 +84091,15 @@ ss MF 3, MF 7
 | Amount exceeds $117,500 but does not exceed $119,000 | 119,000 |
 | Amount exceeds $119,000 but does not exceed $120,500 | 120,500 |
 | Amount exceeds $120,500 | the number of dollars of the annual amount |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 31: amended, on 1 October 2008, by section 52(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 31: amended, on 1 October 2008, by section 52(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 31: amended, on 1 October 2008, by section 52(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 31: amended, on 1 October 2008, by section 52(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
 
 <a id="DLM1523393"></a>
 
@@ -96227,6 +96376,14 @@ In this Part, other than sections 4 and 9,—
 
 (3) Subsections (1) and (2) apply for the 2008–09 income year and later income years.
 
+<a id="DLM1800000"></a>
+
+#### 47 New sections RZ 5B and RZ 5C
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies for provisional tax instalments payable on or after 1 October 2008.
+
 <a id="DLM1772904"></a>
 
 #### 48 Definitions
@@ -96255,7 +96412,7 @@ In this Part, other than sections 4 and 9,—
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -96265,7 +96422,7 @@ This eprint has not been officialised. For more information about officialisatio
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5–8, 20–52
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5–8, 13–16, 20–52
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 4–26
 
