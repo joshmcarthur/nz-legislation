@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 27 May 1989
 
@@ -4961,10 +4961,16 @@ Where, in respect of any offence alleged or admitted to have been committed by a
 (2) The following provisions shall apply in respect of a formal Police caution given to a child or young person:
 
 - (a) Where practicable, the caution shall be given at a Police station:
-- (b) The caution shall be given by a member of the Police who is of or above the rank of sergeant, or if no such member of the Police is available, by the highest ranking member available:
+- (b) The caution shall be given by a member of the Police who is of or above the level of position of sergeant, or if no such member of the Police is available, by the most senior member available:
 - (c) The caution shall be given in the presence of—
   - (i) A parent or guardian or other person having the care of the child or young person; or
   - (ii) An adult person nominated by the child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 211(2)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM152198"></a>
 
@@ -8209,7 +8215,7 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 (1) In exercising a power of search conferred by sections [384B](#DLM154393) and [384C](#DLM154395), a member of staff may have with him or her, and use for the purposes of searching, any dog trained for that purpose.
 
-(2) A dog must not be used unless it is under the control of another person (being a member of the police, or a customs officer, or a member of the Armed Forces, or an employee of the Department of Corrections), who may accompany the member of staff for the purposes of the search.
+(2) A dog must not be used unless it is under the control of another person (being a Police employee, or a customs officer, or a member of the Armed Forces, or an employee of the Department of Corrections), who may accompany the member of staff for the purposes of the search.
 
 (3) A member of staff who uses a dog for the purposes of searching any child or young person must conduct the search with decency and sensitivity and in a manner that—
 
@@ -8219,6 +8225,7 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 <details><summary>Amendment history</summary>
 
 - Sections 384A to 384K, and the heading preceding section 384A, were inserted, as from 25 June 2001, by section [4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3). *See* section [6(1)](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85949) of that Act as to the enactment of these sections not affecting the validity of the provisions of the [Children, Young Persons, and Their Families (Residential Care) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM225696) (SR 1996/354).
+- Section 384D(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -9420,7 +9427,7 @@ and shall sign that endorsement.
 
 (5) A facsimile copy of a warrant in respect of which an authorisation granted under this section is in force shall be treated, for all purposes, as if it were the warrant, and the provisions of this Act (including, without limitation, sections [445A](#DLM155064) and [445C](#DLM155070) and section [446(1)(a)](#DLM155073) and [(b)](#DLM155073) of this Act) shall apply accordingly with all necessary modifications.
 
-(6) Without limiting any other enactment or rule of law, it is hereby declared that section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) (which relates to the protection of members of the Police for acts pursuant to process) applies in relation to a facsimile copy of a warrant in respect of which an authorisation granted under this section is in force as if that facsimile copy were the warrant.
+(6) Without limiting any other enactment or rule of law, it is hereby declared that [section 44](../2008/72-policing-act-2008.md#DLM1102245) of the Policing Act 2008 (which relates to protection of Police employees for acts pursuant to process) applies in relation to a facsimile copy of a warrant in respect of which an authorisation granted under this section is in force as if that facsimile copy were the warrant.
 
 <details><summary>Amendment history</summary>
 
@@ -9429,6 +9436,7 @@ and shall sign that endorsement.
 - Section 445B(2A): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
 - Section 445B(2B): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
 - Subsections (2) to (4) were amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting “Community Magistrate,”.
+- Section 445B(6): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -10019,7 +10027,7 @@ Section [456](#DLM155308)
 
 ### 1 General
 
-This is an eprint of the Children, Young Persons, and Their Families Act 1989. It incorporates all the amendments to the Children, Young Persons, and Their Families Act 1989 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Children, Young Persons, and Their Families Act 1989. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -10027,8 +10035,10 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
-[Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46)](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968120)
+[Children, Young Persons, and Their Families Amendment Act 2007](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968120) (2007 No 46)
