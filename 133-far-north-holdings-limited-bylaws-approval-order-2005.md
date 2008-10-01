@@ -2,6 +2,7 @@
 title: "Far North Holdings Limited Bylaws Approval Order 2005"
 work: "secondary-legislation/pco-drafted/2005/133"
 number: "SR 2005/133"
+made: "2005-05-23"
 gazetted: "2005-05-26"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2005-05-26"
 
 # Far North Holdings Limited Bylaws Approval Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/133-far-north-holdings-limited-bylaws-approval-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/133-far-north-holdings-limited-bylaws-approval-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/133-far-north-holdings-limited-bylaws-approval-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/133/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/133-far-north-holdings-limited-bylaws-approval-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/133-far-north-holdings-limited-bylaws-approval-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/133-far-north-holdings-limited-bylaws-approval-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/133/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Ministry of Transport.
+**Version as at:** 1 October 2008
 
-Pursuant to section [9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 23rd day of May 2005
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This order is administered by the Ministry of Transport.
+
+Pursuant to [section 9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
 
 <a id="DLM329448"></a>
 
@@ -25,19 +42,19 @@ This order is the Far North Holdings Limited Bylaws Approval Order 2005.
 
 #### 2 Approval of bylaws of Far North Holdings Limited
 
-The bylaws made on 8 February 2005 by Far North Holdings Limited and set out in the Schedule are approved.
+The bylaws made on 8 February 2005 by Far North Holdings Limited and set out in the [Schedule](#DLM329450) are approved.
 
 <a id="DLM329450"></a>
 
 ## Schedule Far North Holdings Limited Bylaws
 
-cl [2](#DLM329449)
+[cl 2](#DLM329449)
 
-Pursuant to section [9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823), Far North Holdings Limited makes the following bylaws.
+Pursuant to [section 9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, Far North Holdings Limited makes the following bylaws.
 
 <a id="DLM329451"></a>
 
-###### Bylaws
+##### Bylaws
 
 <a id="DLM329452"></a>
 
@@ -69,9 +86,7 @@ In these bylaws, unless the context otherwise requires,—
     - (B) Kerikeri/Bay of Islands Airport; or
     - (C) Kaikohe Aerodrome; and
   - (ii) intended or designed to be used either wholly or partly for the landing, departure, movement, or servicing of aircraft; and
-- (b) includes all buildings, installations, and equipment on or adjacent to any area owned or leased by or otherwise
-
-under the control of the company and used in conjunction with the airport or its administration
+- (b) includes all buildings, installations, and equipment on or adjacent to any area owned or leased by or otherwise under the control of the company and used in conjunction with the airport or its administration
 
 **airport manager** or **manager** means the person from time to time appointed by the company to that office; and includes that person's deputy or authorised representative
 
@@ -80,7 +95,7 @@ under the control of the company and used in conjunction with the airport or its
 **airport road** means any area within the airport—
 
 - (a) made available by the company for the movement, standing, or parking of vehicles; or
-- (b) that is a road as defined in section [2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
+- (b) that is a road as defined in [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **animal**—
 
@@ -91,7 +106,7 @@ under the control of the company and used in conjunction with the airport or its
 
 **authorised vehicle** means a vehicle authorised by the manager to enter and remain in a restricted area
 
-company means Far North Holdings Limited
+**company** means Far North Holdings Limited
 
 **fuel handling** means—
 
@@ -108,7 +123,7 @@ company means Far North Holdings Limited
 **parking**, in relation to—
 
 - (a) any part of an airport road where parking is governed by parking meters, means the stopping or standing of a vehicle for a period exceeding 5 minutes:
-- (b) any other part of an airport road, means the stopping or standing of a vehicle;
+- (b) any other part of an airport road, means the stopping or standing of a vehicle;—
 
 and **park** has a corresponding meaning
 
@@ -116,7 +131,7 @@ and **park** has a corresponding meaning
 
 **person** includes a body of persons whether corporate or unincorporate
 
-**publicly notified** has the same meaning as public notice in section [5](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872)
+**publicly notified** has the same meaning as public notice in [section 5](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **restricted area** means the movement area and any other part of the airport to which entry by members of the public is prohibited or restricted by or under these bylaws; but does not include any area (other than the movement area) to which entry by members of the public is subject to payment of a fee or charge
 
@@ -124,13 +139,13 @@ and **park** has a corresponding meaning
 
 **vehicle**—
 
-- (a) means a vehicle as defined in section [2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); and
-- (b) includes a large passenger service vehicle and a small passenger service vehicle as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); but
+- (a) means a vehicle as defined in [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; and
+- (b) includes a large passenger service vehicle and a small passenger service vehicle as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989; but
 - (c) does not include an aircraft.
 
 <a id="DLM329498"></a>
 
-### 1 General
+### Part 1 General
 
 <a id="DLM329499"></a>
 
@@ -143,20 +158,27 @@ and **park** has a corresponding meaning
   - (i) confined so as to make it impossible for it to escape; and
   - (ii) under proper control and properly cared for.
 
-(2) Subclause [(1)](#DLM329499) does not apply to a dog if the dog is—
+(2) Subclause (1) does not apply to a dog if the dog is—
 
 - (a) engaged in guiding or assisting a blind or disabled person and kept under restraint by harness; or
-- (b) under the control of a sworn or non-sworn member of the police, a government official or agency, or an airport official and being used in the course of duty.
+- (b) under the control of a constable or Police employee who is not a constable, a government official or agency, or an airport official and being used in the course of duty.
 
-(3) Subclause [(1)](#DLM329499) does not apply to eggs or carcasses if they are brought into the airport to be processed and consumed within any commercial premises situated in the airport.
+(3) Subclause (1) does not apply to eggs or carcasses if they are brought into the airport to be processed and consumed within any commercial premises situated in the airport.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 clause 4(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule Part 1 clause 4(2)(b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008  (2008 No 72).
+
+</details>
 
 <a id="DLM330000"></a>
 
 #### 5 Area control
 
-(1) For all or any of the purposes described in subclause [(2)](#DLM330000), the company may from time to time designate areas or places at the airport to which entry by members of the public is prohibited or restricted and may prescribe conditions of entry.
+(1) For all or any of the purposes described in subclause (2), the company may from time to time designate areas or places at the airport to which entry by members of the public is prohibited or restricted and may prescribe conditions of entry.
 
-(2) The purposes referred to in subclause [(1)](#DLM330000) are—
+(2) The purposes referred to in subclause (1) are—
 
 - (a) to ensure the safety of the public within the airport:
 - (b) to maintain airport security:
@@ -177,9 +199,9 @@ and **park** has a corresponding meaning
 
 (1) The company may from time to time restrict the speed at which vehicles may be driven on the movement area.
 
-(2) The company must notify any restrictions imposed under subclause [(1)](#DLM330001) by appropriate and conspicuous signs.
+(2) The company must notify any restrictions imposed under subclause (1) by appropriate and conspicuous signs.
 
-(3) No person may drive a vehicle on the movement area in excess of any speed prescribed under subclause [(1)](#DLM330001).
+(3) No person may drive a vehicle on the movement area in excess of any speed prescribed under subclause (1).
 
 <a id="DLM330002"></a>
 
@@ -199,7 +221,7 @@ and **park** has a corresponding meaning
 
 (1) The manager may direct any person or persons participating within the airport in any reception, parade, exhibition, display, demonstration, protest march, or organised assembly to leave the airport or move to an area of the airport designated by the manager.
 
-(2) The manager may only give a direction under subclause [(1)](#DLM330003) if he or she is satisfied that the direction is reasonably necessary in order to—
+(2) The manager may only give a direction under subclause (1) if he or she is satisfied that the direction is reasonably necessary in order to—
 
 - (a) ensure the safety of the public within the airport; or
 - (b) maintain airport security; or
@@ -207,7 +229,7 @@ and **park** has a corresponding meaning
 
 <a id="DLM330004"></a>
 
-### 2 Roads and vehicles
+### Part 2 Roads and vehicles
 
 <a id="DLM330005"></a>
 
@@ -240,7 +262,13 @@ and **park** has a corresponding meaning
 
 #### 10 Compliance with directions and signs
 
-Every driver and every person who is in charge of a vehicle must comply with any lawful direction for the regulation of traffic given by a member of the police, or airport official, and with every traffic sign, directional indicator, line, dome, zone, or marking laid down, placed, or made at the airport.
+Every driver and every person who is in charge of a vehicle must comply with any lawful direction for the regulation of traffic given by a constable, or airport official, and with every traffic sign, directional indicator, line, dome, zone, or marking laid down, placed, or made at the airport.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 clause 10: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM330007"></a>
 
@@ -256,7 +284,7 @@ The driver, or person in charge, of a vehicle that is involved in an accident th
 
 <a id="DLM330009"></a>
 
-### 3 Aircraft operation and gate position
+### Part 3 Aircraft operation and gate position
 
 <a id="DLM330010"></a>
 
@@ -264,7 +292,7 @@ The driver, or person in charge, of a vehicle that is involved in an accident th
 
 (1) Except with the prior permission of an airport official, no person may clean down or carry out maintenance or repair work on an aircraft or a vehicle used in connection with aircraft operations except in a hangar or an area designated by the company for the purpose.
 
-(2) Any permission under subclause [(1)](#DLM330010) may be amended or revoked at any time.
+(2) Any permission under subclause (1) may be amended or revoked at any time.
 
 <a id="DLM330011"></a>
 
@@ -299,7 +327,7 @@ No person may cause or permit an aircraft to be stationed on the apron except at
 - (a) that person is authorised to do so by the airport manager; and
 - (b) the use of the apron conforms with the parking pattern approved by the airport manager and all guidance lines, apron markings, and signage.
 
-(2) Every person operating, or in charge of, an aircraft using an apron in contravention of subclause [(1)](#DLM330014) must, when required to do so by an airport official, remove the aircraft in accordance with the directions of that airport official.
+(2) Every person operating, or in charge of, an aircraft using an apron in contravention of subclause (1) must, when required to do so by an airport official, remove the aircraft in accordance with the directions of that airport official.
 
 <a id="DLM330015"></a>
 
@@ -317,7 +345,7 @@ No person may use any vehicle or equipment, or allow any vehicle or equipment to
 - (b) injure or endanger any person; or
 - (c) create an environmental hazard or breach any environmental standard specified by the company or any regulatory body.
 
-(2) Any person who spills, drops, throws, or deposits in any area or place any substance or thing to which subclause [(1)](#DLM330016) applies must, at that person's own expense and in accordance with any instructions of the airport manager and any applicable statute or regulation,—
+(2) Any person who spills, drops, throws, or deposits in any area or place any substance or thing to which subclause (1) applies must, at that person's own expense and in accordance with any instructions of the airport manager and any applicable statute or regulation,—
 
 - (a) immediately advise an airport official; and
 - (b) have the substance or thing and any hazard created by it removed; and
@@ -353,28 +381,57 @@ No person may, in any part of the airport, place, store, or accumulate any flamm
 
 The above bylaws were made by Far North Holdings Limited by a resolution of its Board of Directors passed at a duly constituted meeting held on 8 February 2005.
 
-Malcolm Nicolson,
+Malcolm Nicolson,<br>Chairman.
 
-Chairman.
-
-Martin Bell,
-
-Acting for Clerk of the Executive Council.
-
-<a id="DLM330021"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order approves bylaws made by Far North Holdings Limited. The bylaws are set out in the Schedule of the order.
-
-Section [9(5)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823) (the **Act**) provides that bylaws made by an airport authority that is not a local authority have no force or effect until approved by the Governor-General by Order in Council.
-
-This order, which is made under section [9(5)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Act, approves the bylaws made under that Act by Far North Holdings Limited for Kaitaia and Kerikeri/Bay of Islands Airports, and Kaikohe Aerodrome.
-
-By virtue of section [9(6)(b)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Act, the order is deemed to be a regulation for the purposes of both the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+Martin Bell,<br>Acting for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 May 2005.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Far North Holdings Limited Bylaws Approval Order 2005. The reprint incorporates all the amendments to the order as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii), (vii), (d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
