@@ -9,9 +9,9 @@ assent: "1988-03-10"
 
 # Independent Police Conduct Authority Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/2-police-complaints-authority-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/2/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/2-police-complaints-authority-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/2/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 1 October 2008
 
 **Assent:** 10 March 1988
 
@@ -55,7 +55,7 @@ In this Act, unless the context otherwise requires,—
 
 **chairperson** means the chairperson of the Authority appointed under [section 5A(1)](#DLM1111068).
 
-**Commissioner** means the Commissioner of Police appointed under the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+**Commissioner** means the Commissioner of Police appointed under the [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100)
 
 **member** means a member of the Authority appointed under [section 5(1)](#DLM126243); and includes the chairperson.
 
@@ -63,6 +63,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **Authority**: substituted, on 29 November 2007, by [section 6(1)](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967929) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 2 **chairperson**: inserted, on 29 November 2007, by [section 6(1)](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967929) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 2 **Commissioner**: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2 **Deputy Authority**: repealed, on 29 November 2007, by [section 6(2)](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967929) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 2 **member**: added, on 29 November 2007, by [section 6(3)](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967929) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
@@ -370,20 +371,23 @@ The income of the Authority shall be exempt from income tax.
 (1) The functions of the Authority shall be—
 
 - (a) To receive complaints—
-  - (i) Alleging any misconduct or neglect of duty by any member of the Police; or
+  - (i) Alleging any misconduct or neglect of duty by any Police employee; or
   - (ii) Concerning any practice, policy, or procedure of the Police affecting the person or body of persons making the complaint in a personal capacity:
 - (b) To investigate of its own motion, where it is satisfied that there are reasonable grounds to carry out an investigation in the public interest, any incident involving death or serious bodily harm notified to the Authority by the Commissioner under section [13](#DLM126284) of this Act:
 - (c) To take such action in respect of complaints, incidents, and other matters as is contemplated by this Act.
 
-(2) In the course of taking action in respect of any complaint the Authority may investigate any apparent misconduct or neglect of duty by a member of the Police, or any Police practice, policy, or procedure, which appears to the Authority to relate to the complaint, notwithstanding that the complaint itself does not refer to that misconduct, neglect, practice, policy, or procedure.
+(2) In the course of taking action in respect of any complaint the Authority may investigate any apparent misconduct or neglect of duty by a Police employee, or any Police practice, policy, or procedure, which appears to the Authority to relate to the complaint, notwithstanding that the complaint itself does not refer to that misconduct, neglect, practice, policy, or procedure.
 
 (2A) The Authority may receive complaints relating to a matter specified in subsection (1)(a) that occurred before, on, or after 1 April 1989.
 
-(3) Nothing in subsection [(1)](#DLM126283) of this section shall authorise the Authority to investigate any matter relating to the terms and conditions of service of any person as a member of the Police.
+(3) Nothing in subsection [(1)](#DLM126283) of this section shall authorise the Authority to investigate any matter relating to the terms and conditions of service of any person as a Police employee.
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1)(a)(i): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 12(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 12(2A): inserted, on 29 November 2007, by [section 13](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967950) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 12(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -391,10 +395,11 @@ The income of the Authority shall be exempt from income tax.
 
 #### 13 Duty of Commissioner to notify Authority of certain incidents involving death or serious bodily harm
 
-Where a member of the Police acting in the execution of his or her duty causes, or appears to have caused, death or serious bodily harm to any person, the Commissioner shall as soon as practicable give to the Authority a written notice setting out particulars of the incident in which the death or serious bodily harm was caused.
+Where a Police employee acting in the execution of his or her duty causes, or appears to have caused, death or serious bodily harm to any person, the Commissioner shall as soon as practicable give to the Authority a written notice setting out particulars of the incident in which the death or serious bodily harm was caused.
 
 <details><summary>Amendment history</summary>
 
+- Section 13: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 13: amended, on 29 November 2007, by [section 14](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967951) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
@@ -407,7 +412,7 @@ Where a member of the Police acting in the execution of his or her duty causes, 
 
 (2) A complaint made orally shall be reduced to writing as soon as practicable.
 
-(3) A complaint may be made to the Authority, to any member of the Police, to an Ombudsman, or, where the complaint is in writing, to the Registrar or Deputy Registrar of any District Court.
+(3) A complaint may be made to the Authority, to any Police employee, to an Ombudsman, or, where the complaint is in writing, to the Registrar or Deputy Registrar of any District Court.
 
 (4) Any Ombudsman or Registrar or Deputy Registrar to whom a complaint is made shall forward it to the Authority as soon as practicable.
 
@@ -420,6 +425,7 @@ is addressed to the Authority, the person for the time being in charge of the pl
 
 <details><summary>Amendment history</summary>
 
+- Section 14(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 14(5)(b): amended, on 29 November 2007, by [section 15](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967952) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
@@ -468,7 +474,7 @@ The Authority shall notify the Commissioner as soon as practicable of every comp
 
 the Authority is not required to inform the complainant in accordance with subsection [(2)](#DLM126288) of this section of the procedure it proposes to follow.
 
-(3) Where any complaint appears to the Authority to be capable of resolution by conciliation in accordance with any conciliation procedure established by or under the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), it may indicate that view to the Commissioner.
+(3) Where any complaint appears to the Authority to be capable of resolution by conciliation, it may indicate that view to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
@@ -477,6 +483,7 @@ the Authority is not required to inform the complainant in accordance with subse
 - Section 17(1)(ca): inserted, on 29 November 2007, by [section 17(3)](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967954) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Subsection (2) was substituted, and subsection (2A) was inserted, as from 1 July 1994, by section 2 Police Complaints Authority Amendment Act 1994 (1994 No 53).
 - Section 17(2A)(b): amended, on 29 November 2007, by [section 17(4)](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967954) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 17(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -656,7 +663,13 @@ the Authority shall not require the information to be given, or, as the case may
 
 (1) Where the Authority itself undertakes an investigation under this Act it shall form an opinion on whether or not any decision, recommendation, act, omission, conduct, policy, practice, or procedure which was the subject-matter of the investigation was contrary to law, unreasonable, unjustified, unfair, or undesirable.
 
-(2) The Authority shall convey its opinion, with reasons, to the Commissioner, and may make such recommendations as it thinks fit, including a recommendation that disciplinary or criminal proceedings be considered or instituted against any member of the Police.
+(2) The Authority shall convey its opinion, with reasons, to the Commissioner, and may make such recommendations as it thinks fit, including a recommendation that disciplinary or criminal proceedings be considered or instituted against any Police employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM126503"></a>
 
@@ -667,7 +680,13 @@ the Authority shall not require the information to be given, or, as the case may
 (2) After considering the Commissioner's report and forming its opinion, the Authority—
 
 - (a) Shall indicate to the Commissioner whether or not it agrees with the Commissioner's decision or proposed decision in respect of the complaint:
-- (b) May, where it disagrees with the Commissioner's decision or proposed decision, make such recommendations, supported by reasons, as it thinks fit, including a recommendation that disciplinary or criminal proceedings be considered or instituted against any member of the Police.
+- (b) May, where it disagrees with the Commissioner's decision or proposed decision, make such recommendations, supported by reasons, as it thinks fit, including a recommendation that disciplinary or criminal proceedings be considered or instituted against any Police employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM126504"></a>
 
@@ -1001,12 +1020,14 @@ On the commencement of the Independent Police Conduct Authority Amendment Act 20
 
 ### 1 General
 
-This is an eprint of the Independent Police Conduct Authority Act 1988. It incorporates all the amendments to the Independent Police Conduct Authority Act 1988 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Independent Police Conduct Authority Act 1988. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Independent Police Conduct Authority Amendment Act 2007](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967918) (2007 No 38)
