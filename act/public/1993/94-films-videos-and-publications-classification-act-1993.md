@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 October 2008
 
 **Assent:** 26 August 1993
 
@@ -3069,11 +3069,11 @@ Notwithstanding anything in section [14](../1957/87-summary-proceedings-act-1957
 
 #### 145 Delegation of powers by Commissioner of Police
 
-(1) The Commissioner of Police may from time to time, by writing under the Commissioner's hand, either generally or particularly, delegate to such member or members of the Police, of a rank not less than Inspector, as the Commissioner thinks fit, all or any of the powers delegated to the Commissioner under section [144](#DLM314193) of this Act.
+(1) The Commissioner of Police may from time to time, by writing under the Commissioner's hand, either generally or particularly, delegate to such member or members of the Police, of a level of position not less than Inspector, as the Commissioner thinks fit, all or any of the powers delegated to the Commissioner under section [144](#DLM314193) of this Act.
 
 (2) Every person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation in the absence of proof to the contrary.
 
-(3) Subject to subsection [(1)](#DLM314195) of this section, any delegation under this section may be made to a specified member of the Police or to members of the Police of a specified rank or class, or may be made to the holder or holders for the time being of a specified office or class of offices.
+(3) Subject to subsection [(1)](#DLM314195) of this section, any delegation under this section may be made to a specified member of the Police or to members of the Police of a specified level of position or class, or may be made to the holder or holders for the time being of a specified office or class of offices.
 
 (4) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Commissioner of Police.
 
@@ -3082,6 +3082,13 @@ Notwithstanding anything in section [14](../1957/87-summary-proceedings-act-1957
 (6) The revocation of any such delegation shall not affect in any way anything done under the delegated authority.
 
 1963 No 22 s 30; 1987 No 85 s 63
+
+<details><summary>Amendment history</summary>
+
+- Section 145(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 145(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM314196"></a>
 
@@ -3961,12 +3968,14 @@ Section [150(2)](#DLM314425)
 
 ### 1 General
 
-This is an eprint of the Films, Videos, and Publications Classification Act 1993. It incorporates all the amendments to the Films, Videos, and Publications Classification Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Films, Videos, and Publications Classification Act 1993. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Films, Videos, and Publications Classification Amendment Act 2007](../2007/58-films-videos-and-publications-classification-amendment-act-2007.md#DLM968282) (2007 No 58)
