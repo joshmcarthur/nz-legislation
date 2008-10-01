@@ -9,9 +9,21 @@ assent: "1964-06-21"
 
 # United Nations (Police) Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/1-united-nations-police-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/1-united-nations-police-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/1-united-nations-police-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/1-united-nations-police-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/1-united-nations-police-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/1-united-nations-police-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/1/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
 
 **Assent:** 21 June 1964
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- United Nations (Police) Act 1964: repealed, on 1 October 2008, by [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 An Act to confer jurisdiction on the Courts of New Zealand in respect of acts or omissions of members of the Police while outside New Zealand as members of a unit of the Police forming part of a United Nations force and to provide for the discipline of such members in respect of misconduct or neglect of duty
 
@@ -78,3 +90,17 @@ This Act shall be administered in the Police Department.
 - This section was inserted, as from 16 December 1983, section 32(1) Foreign Affairs and Overseas Service Act 1983 (1983 No 128).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the United Nations (Police) Act 1964. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383)
