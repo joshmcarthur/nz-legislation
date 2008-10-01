@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2008-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 23 October 1981
 
@@ -41,6 +41,8 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **Assault** means the act of intentionally applying or attempting to apply force to the person of another, directly or indirectly, or threatening by any act or gesture to apply such force to the person of another, if the person making the threat has, or causes the other person to believe on reasonable grounds that he has, present ability to effect his purpose; and **to assault** has a corresponding meaning
 
+**authorised officer** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
 **claim of right** has the same meaning as it has in section [2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
 
 <details><summary>Amendment history</summary>
@@ -57,7 +59,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 </details>
 
-**Constable** includes any member of the Police
+> **constable** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **Crime** means an offence for which the offender may be proceeded against by indictment
 
@@ -90,6 +92,10 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 </details>
 
 **Newspaper** means any paper containing public news or observations on public news which is printed for sale or distribution and is published in New Zealand periodically at intervals not exceeding 40 days; but does not include any paper containing only matter wholly of a commercial nature
+
+**Police dog** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
+**Police dog handler** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **Prison officer** means an officer within the meaning of section [3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); and includes a **security officer** within the meaning of that section
 
@@ -141,6 +147,10 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **authorised officer**: inserted, on 1 October 2008, by [section 127(1)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **constable**: substituted, on 1 October 2008, by [section 127(2)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **Police dog**: inserted, on 1 October 2008, by [section 127(1)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **Police dog handler**: inserted, on 1 October 2008, by [section 127(1)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **shop**: inserted, on 25 September 2008, by [section 6(2)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151826) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 - Section 2(1) **spraycan**: inserted, on 26 June 2008, by [section 5(2)](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151817) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 
@@ -832,14 +842,18 @@ Provided that a person alleged to have committed any offence mentioned in this s
 
 Every person is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who resists or intentionally obstructs, or incites or encourages any other person to resist or obstruct,—
 
-- (a) Any constable, or any prison officer, or any traffic officer, acting in the execution of his duty; or
-- (b) Any other person acting in aid of any such constable, prison officer, or traffic officer.
+- (a) Any constable or any authorised officer,, or any prison officer, or any traffic officer, acting in the execution of his duty; or
+- (b) Any other person acting in aid of any such constable authorised officer,, prison officer, or traffic officer.
+- (c) any Police dog working under the control of a Police dog handler.
 
 1927 No 35 s 77; 1965 No 7 s 7; 1974 No 134 s 2(2)
 
 <details><summary>Amendment history</summary>
 
 - Section 23 was amended, as from 1 January 1998, by section [7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression “$2,000” for the expression “$1,000”.
+- Section 23(a): amended, on 1 October 2008, by [section 128(1)](../2008/72-policing-act-2008.md#DLM1102378) of the Policing Act 2008 (2008 No 72).
+- Section 23(b): amended, on 1 October 2008, by [section 128(2)](../2008/72-policing-act-2008.md#DLM1102378) of the Policing Act 2008 (2008 No 72).
+- Section 23(c): added, on 1 October 2008, by [section 128(3)](../2008/72-policing-act-2008.md#DLM1102378) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -849,7 +863,7 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 
 Every person is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who,—
 
-- (a) Contrary to the fact and without a belief in the truth of the statement, makes or causes to be made to any constable any written or verbal statement alleging that an offence has been committed; or
+- (a) Contrary to the fact and without a belief in the truth of the statement, makes or causes to be made to any Police employee any written or verbal statement alleging that an offence has been committed; or
 - (b) With the intention of causing wasteful deployment, or of diverting deployment, of Police personnel or resources, or being reckless as to that result,—
   - (i) Makes a statement to any person that gives rise to serious apprehension for his own safety or the safety of any person or property, knowing that the statement is false; or
   - (ii) Behaves in a manner that is likely to give rise to such apprehension, knowing that such apprehension would be groundless.
@@ -859,6 +873,7 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 <details><summary>Amendment history</summary>
 
 - Section 24 was amended, as from 1 January 1998, by section [7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression “$2,000” for the expression “$1,000”.
+- Section 24(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1558,12 +1573,14 @@ Section [2(1)](#DLM53353)
 
 ### 1 General
 
-This is an eprint of the Summary Offences Act 1981. It incorporates all the amendments to the Summary Offences Act 1981 as at 25 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Offences Act 1981. It incorporates all the amendments to the Summary Offences Act 1981 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [sections 127 to 128](../2008/72-policing-act-2008.md#DLM1102367) and [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151800) (2008 No 43)
