@@ -10,9 +10,9 @@ gazetted: "1958-03-20"
 
 # Summary Proceedings Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2008-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1844,15 +1844,13 @@ THE evidence of \[*Full names of witnesses*\] taken this  \_\_\_\_  day of  \_\_
 
 ### 49 Special constable's oath
 
-###### Section [192](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313771), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
-
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.49_parag.230_gph.231_v1.jpg) I, \[Full name\], swear that I will well and truly serve our Sovereign Lady the Queen in the office of special constable at and the neighbourhood thereof, without fear or favour, affection or ill will, and that I will to the best of my ability cause the peace to be kept and preserved, and prevent all offences against the persons and properties of Her Majesty's subjects, and that while I continue to hold the said office I will to the best of my skill and knowledge discharge all the duties thereof faithfully according to law. So help me God. worn at this day of 19 District Court Judge (or Justice of the Peace or Community Magistrate or Registrar) \[Not printed\]
-
 <details><summary>Amendment history</summary>
 
-- Form 49 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+- Schedule 1 form 49: revoked, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM11989"></a>
 
@@ -2102,13 +2100,15 @@ Date of notification of principal regulations in *Gazette*: 20 March 1958.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the Summary Proceedings Regulations 1958 as at 1 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the regulations as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
 
 [Summary Proceedings Amendment Regulations (No 2) 2007](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061600) (SR 2007/385)
 
