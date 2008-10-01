@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -270,6 +270,15 @@ PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Dredge oyster: this definition was revoked, as from 1 October 2001, by regulation [3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
 </details>
+
+**drift net** means a net that—
+
+- (a) acts by enmeshing, entrapping, or entangling any fish or marine life; and
+- (b) acts by drifting in the water or on the surface of the water; and
+- (c) is not attached to—
+  - (i) a vessel; or
+  - (ii) any point of land; or
+  - (iii) the sea bed or river bed
 
 **Durvillea**
 
@@ -950,6 +959,7 @@ but does not include a Danish seine net
 <details><summary>Amendment history</summary>
 
 - Regulation 2 was substituted, as from 1 November 1989, by regulation 2 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1989/291). It was further substituted, as from 26 September 1991, by regulation 2 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1991/161).
+- Regulation 2(1) **drift net**: inserted, on 1 October 2008, by [regulation 4](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563607) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
 
 </details>
 
@@ -1010,12 +1020,14 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 <a id="DLM105616"></a>
 
-#### 3 Trawling and Danish seining prohibited within 1 mile of west Auckland coast
+#### 3 Danish seining prohibited within 1 mile of west Auckland coast
 
-No commercial fisher shall use any trawl net or Danish seine net within 1 nautical mile to the seaward of a baseline commencing at Scott Point (at 34°31.35′S and 172°42.2′E); then by the mean high-water mark to the north head of Herekino Harbour (at 35°17.7′S and 173°09.9′E); then by a straight line to the south head of Herekino Harbour (at 35°17.95′S and 173°09.5′E); then by the mean high-water mark to the north head of Whangape Harbour at (35°22.5′S and 173°13.1′E); then by a straight line to the south head of Whangape Harbour (at 35°22.75′S and 173°13.25′E); then by the mean high-water mark to the north head of Hokianga Harbour (at 35°31.5′S and 173°21.45′E); then by a straight line to the south head of Hokianga Harbour (at 35°32.2′S and 173°22.3′E); then by the mean high-water mark to the southernmost extremity of the north head of Kaipara Harbour (at 36°24.2′S and 174°03′E); then by a straight line to Pukitu on the south head of Kaipara Harbour (at 36°30′S and 174°12.65′E); then by the mean high-water mark to a point on the easternmost extremity of Paratutai Island (at 37°02.92′S and 174°30.50′E); then by a straight line to the signal staff on the south head of Manukau Harbour (at 37°03.17′S and 174°32.65′E); then by the mean high-water mark to a point north of the Waikato River Mouth (at 37°21.45′S and 174°41.51′E); then by a straight line to the south head of the Waikato River Mouth (at 37°21.85′S and 174°41.70′E); then by the mean high-water mark to Rangitoto Point (at 37°48.08′S and 174°50.56′E); then by a straight line to the south head of Raglan Harbour (at 37°48.33′S and 174°50.74′E); then by the mean high-water mark to Potahi Point (at 38°00.50′S and 174°47.70′E); then by a straight line to Kahua Point (at 38°02.10′S and 174°47.00′E); then by the mean high-water mark to Tauratahi Point (at 38°05.10′S and 174°46.60′E); then by a straight line to Urawitiki Point (at 38°05.37′S and 174°46.22′E); then by the mean high-water mark to Tirua Point (at 38°23.40′S and 174°38.00′E).
+No commercial fisher shall use any Danish seine net within 1 nautical mile to the seaward of a baseline commencing at Scott Point (at 34°31.35′S and 172°42.2′E); then by the mean high-water mark to the north head of Herekino Harbour (at 35°17.7′S and 173°09.9′E); then by a straight line to the south head of Herekino Harbour (at 35°17.95′S and 173°09.5′E); then by the mean high-water mark to the north head of Whangape Harbour at (35°22.5′S and 173°13.1′E); then by a straight line to the south head of Whangape Harbour (at 35°22.75′S and 173°13.25′E); then by the mean high-water mark to the north head of Hokianga Harbour (at 35°31.5′S and 173°21.45′E); then by a straight line to the south head of Hokianga Harbour (at 35°32.2′S and 173°22.3′E); then by the mean high-water mark to the southernmost extremity of the north head of Kaipara Harbour (at 36°24.2′S and 174°03′E); then by a straight line to Pukitu on the south head of Kaipara Harbour (at 36°30′S and 174°12.65′E); then by the mean high-water mark to a point on the easternmost extremity of Paratutai Island (at 37°02.92′S and 174°30.50′E); then by a straight line to the signal staff on the south head of Manukau Harbour (at 37°03.17′S and 174°32.65′E); then by the mean high-water mark to a point north of the Waikato River Mouth (at 37°21.45′S and 174°41.51′E); then by a straight line to the south head of the Waikato River Mouth (at 37°21.85′S and 174°41.70′E); then by the mean high-water mark to Rangitoto Point (at 37°48.08′S and 174°50.56′E); then by a straight line to the south head of Raglan Harbour (at 37°48.33′S and 174°50.74′E); then by the mean high-water mark to Potahi Point (at 38°00.50′S and 174°47.70′E); then by a straight line to Kahua Point (at 38°02.10′S and 174°47.00′E); then by the mean high-water mark to Tauratahi Point (at 38°05.10′S and 174°46.60′E); then by a straight line to Urawitiki Point (at 38°05.37′S and 174°46.22′E); then by the mean high-water mark to Tirua Point (at 38°23.40′S and 174°38.00′E).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 heading: amended, on 1 October 2008, by [regulation 5(1)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563610) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 3: amended, on 1 October 2008, by [regulation 5(2)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563610) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
 - Regulation 3 was amended by regulation 3 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279) by substituting the words “then by the mean high-water mark to a point on the easternmost extremity of Paratutai Island … to Tirua Point (at 38°23.40′S and 174°38.00′E)” for the words “then by the mean high-water mark to Tirikohua Point (at 36°51.25′S and 174°26.15′E)”.
 - Regulation 3 was further amended, as from 1 October 2001, by regulation [4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) Fisheries (Auckland And Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 
@@ -1404,15 +1416,15 @@ No commercial fisher shall use or transport a Danish seine net on any fishing ve
 
 (1) No commercial fisher shall use for taking fish a box or teichi net, purse seine net, Danish seine net, trawl net, or lampara net, or set nets of a total length exceeding 1000 metres, in the following waters:
 
-- (a) *Kawhia Harbour:* The waters of Kawhia Harbour lying inside a straight line drawn from the northernmost extremity of Urawitiki Point (at 38°05.37′S and 174°46.22′E) to Tauratahi Point (at 38°05.19′S and 174°46.90′E):
-- (b) *Aotea Harbour:* The waters of Aotea Harbour lying inside a straight line drawn from Potahi Point (at 38°00.50′S and 174°47.70′E) to the westernmost extremity of Kahua Point (at 38°02.20′S and 174°47.0′E):
-- (c) *Raglan Harbour:* The waters of Raglan Harbour lying inside a straight line drawn from Rangitoto Point (at 37°48.08′S and 174°50.56′E) and to the southern point (at 37°48.33′S and 174°50.74′E):
-- (d) *Waikato River Mouth:* The waters of the Waikato River Mouth lying inside a straight line drawn from the northern point (at 37°21.45′S and 174°41.51′E) to the southern point (at 37°21.85′S and 174°41.70′E):
-- (e) *Manukau Harbour:* The waters of the Manukau Harbour lying inside a straight line drawn from the signal staff on the south head (at 37°03.17′S and 174°32.65′E) to the easternmost extremity of Paratutai Island (at 37°02.92′S and 174°30.50′E):
-- (f) *Kaipara Harbour:* The waters of Kaipara Harbour lying inside a straight line drawn from the southernmost extremity of North Head (at 36°23.80′S and 174°03.0′E), to Pukitu on the south head of the harbour (at 36°30.0′S and 174°12.65′E):
-- (g) *Hokianga Harbour:* The waters of Hokianga Harbour lying inside a straight line drawn from the north head of the harbour (at 35°31.50′S and 173°21.45′E) to the south head of the Harbour (at 35°32.20′S and 173°22.0′E):
-- (h) *Whangape Harbour:* The waters of Whangape Harbour lying inside a straight line drawn from the north head of the harbour (at 35°22.75′S and 173°13.0′E) to the south head of the Harbour (at 35°23.10′S and 173°13.25′E):
-- (i) *Herekino Harbour:* The waters of Herekino Harbour lying inside a straight line drawn from the north head of the harbour (at 35°17.70′S and 173°09.90′E) to the south head of the Harbour (at 35°17.95′S and 173°09.70′E):
+- (a) *Kawhia Harbour:* The waters of Kawhia Harbour lying inside a straight line drawn from the northernmost extremity of Urawitiki Point (at 38°05.26′S and 174°46.25′E) to Tauratahi Point (at 38°05.05′S and 174°46.86′E):
+- (b) *Aotea Harbour:* The waters of Aotea Harbour lying inside a straight line drawn from Potahi Point (at 38°00.56′S and 174°47.97′E) to the westernmost extremity of Kahua Point (at 38°02.19′S and 174°47.09′E):
+- (c) *Raglan Harbour:* The waters of Raglan Harbour lying inside a straight line drawn from Rangitoto Point (at 37°47.95′S and 174°50.50′E) to the south head of Raglan Harbour Entrance (at 37°48.22′S and 174°50.50′E):
+- (d) *Waikato River Mouth:* The waters of the Waikato River Mouth lying inside a straight line drawn from the northern point (at 37°21.10′S and 174°41.33′E) to the southern point (at 37°23.69′S and 174°42.72′E):
+- (e) *Manukau Harbour:* The waters of the Manukau Harbour lying inside a straight line drawn from the signal staff on the south head (at 37°03.20′S and 174°32.70′E) to the easternmost extremity of Paratutai Island (at 37°02.83′S and 174°30.72′E):
+- (f) *Kaipara Harbour:* The waters of Kaipara Harbour lying inside a straight line drawn from the southernmost extremity of north head (at 36°28.80′S and 174°03.00′E) to the south head of the harbour (at 36°23.80′S and 174°09.73′E):
+- (g) *Hokianga Harbour:* The waters of Hokianga Harbour lying inside a straight line drawn from the north head of the harbour (at 35°31.29′S and 173°21.41′E) to the south head of the harbour (at 35°32.20′S and 173°22.30′E):
+- (h) *Whangape Harbour:* The waters of Whangape Harbour lying inside a straight line drawn from the north head of the harbour (at 35°22.68′S and 173°12.93′E) to the south head of the harbour (at 35°22.80′S and 173°13.28′E):
+- (i) *Herekino Harbour:* The waters of Herekino Harbour lying inside a straight line drawn from the north head of the harbour (at 35°17.40′S and 173°09.85′E) to the south head of the harbour (at 35°17.64′S and 173°09.54′E):
 - (j) *Parengarenga Harbour:* The waters of Parengarenga Harbour lying inside a straight line drawn from the northeasternmost extremity of the Kokota Peninsula (at 34°32.0′S and 172°59.40′E) in a northeasterly direction to the easternmost extremity of Ohao Point (otherwise known as Coal Point) (at 34°30.64′S and 173°00.47′E):
 - (k) *Houhora Harbour:* The waters of Houhora Harbour lying inside a straight line drawn from Perpendicular Point (at 34°49.66′S and 173°10.0′E) to the southern headland (at 34°49.66′S and 173°09.29′E):
 - (l) *Rangaunu Harbour:* The waters of Rangaunu Harbour lying inside a straight line drawn from Blackney Point (at 34°51.81′S and 173°17.17′E) to Otiara Point (at 34°53.67′S and 173°16.79′E):
@@ -1449,6 +1461,53 @@ No commercial fisher shall use or transport a Danish seine net on any fishing ve
 
 - Regulation 10A was inserted by regulation 7 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
 - Regulation 10A was amended, as from 1 October 2001, by regulation [4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) Fisheries (Auckland And Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264) by substituting the words “commercial fisher” for the words “commercial fisherman”.
+- Regulation 10A(1)(a): amended, on 1 October 2008, by [regulation 6(1)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 10A(1)(b): amended, on 1 October 2008, by [regulation 6(2)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 10A(1)(c): amended, on 1 October 2008, by [regulation 6(3)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 10A(1)(d): amended, on 1 October 2008, by [regulation 6(4)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 10A(1)(e): amended, on 1 October 2008, by [regulation 6(5)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 10A(1)(f): amended, on 1 October 2008, by [regulation 6(6)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 10A(1)(g): amended, on 1 October 2008, by [regulation 6(7)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 10A(1)(h): amended, on 1 October 2008, by [regulation 6(8)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+- Regulation 10A(1)(i): amended, on 1 October 2008, by [regulation 6(9)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563611) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+
+</details>
+
+<a id="DLM1700943"></a>
+
+#### 10B Trawl fishing prohibited in defined areas
+
+(1) A commercial fisher must not use a trawl net for fishing within the following waters:
+
+- (a) *Scott Point to Maunganui Bluff*: the waters lying within 1 nautical mile to the seaward of a baseline commencing at Scott Point (at 34°31.35′S and 172°42.20′E); then by the mean high-water mark to the north head of Herekino Harbour (at 35°17.64′S and 173°09.54′E); then by a straight line to the south head of Herekino Harbour (at 35°17.64′S and 173°09.54′E); then by the mean high-water mark to the north head of Whangape Harbour (at 35°22.68′S and 173°12.93′E); then by a straight line to the south head of Whangape Harbour (at 35°22.80′S and 173°13.28′E); then by the mean high-water mark to the north head of Hokianga Harbour (at 35°31.29′S and 173°21.41′E); then by a straight line to the south head of Hokianga Harbour (at 35°32.20′S and 173°22.30′E); then southerly to Maunganui Bluff (at 35°45.54′S and 173°33.30′E):
+- (b) *Manukau Harbour to Port Waikato*: the waters lying within 4 nautical miles to the seaward of a baseline commencing from Windy Point (at 37°02.02′S and 174°28.98′E); then by the mean high-water mark to Paratutai Island (at 37°02.83′S and 174°30.72′E); then by a straight line to the signal staff on the south head of Manukau Harbour (at 37°03.20′S and 174°32.70′E); then by the mean high-water mark to a point north of the Waikato River mouth (at 37°21.10′S and 174°41.33′E); then by a straight line to the south head of the Waikato River mouth (at 37°23.69′S and 174°42.72′E):
+- (c) *Maunganui Bluff to Tirua Point*: the waters lying within 2 nautical miles to the seaward of a baseline—
+  - (i) commencing at Maunganui Bluff (at 35°45.54′S and 173°33.30′E), by the mean high-water mark to the southernmost extremity of the north head of Kaipara Harbour (at 36°23.80′S and 174°03.00′E); then by a straight line to the south head of Kaipara Harbour (at 36°28.06′S and 174°09.73′E); then by the mean high-water mark to a point on Paratutai Island (at 37°02.83′S and 174°30.72′E); and
+  - (ii) then by a straight line to the signal staff on the south head (at 37°03.20′S and 174°32.70′E); and
+  - (iii) then to the south head of the Waikato River mouth (at 37°23.69′S and 174°42.72′E); then proceeding southerly by the mean high-water mark to Rangitoto Point (at 37°47.95′S and 174°50.50′E); then by a straight line to the south head of Raglan Harbour (at 37°48.22′S and 174°50.50′E); then by the mean high-water mark to Potahi Point (at 38°00.56′S and 174°47.97′E); then by a straight line to Kahua Point (at 38°02.19′S and 174°47.09′E); then by the mean high-water mark to Tauratahi Point (at 38°05.05′S and 174°46.86′E); then by a straight line to Urawitiki Point (at 38°05.26′S and 174°46.25′E); then by the mean high-water mark to Tirua Point (at 38°23.22′S and 174°38.04′E).
+
+(2) For the purposes of the areas defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of those areas if they extend seawards or as the outer boundary of those areas if they extend landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10B: inserted, on 1 October 2008, by [regulation 7](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563612) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
+
+</details>
+
+<a id="DLM1700944"></a>
+
+#### 10C Drift net fishing prohibited in Port Waikato
+
+(1) A commercial fisher must not use a drift net for fishing within the waters lying inside a line with the co-ordinates set out in subclause (2) (which are at each side of the harbour entrance of Port Waikato joined by a straight line) and extending landward from that line.
+
+(2) The co-ordinates are—
+
+- (a) North Waikato River mouth (at 37°21.10′S and 174°41.33′E); and
+- (b) South Waikato River mouth (at 37°23.69′S and 174°42.72′E).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10C: inserted, on 1 October 2008, by [regulation 7](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563612) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
 
 </details>
 
@@ -1552,7 +1611,7 @@ No commercial fisher shall fish for or take any snapper, trevally, or rig within
 
 #### 15A Set netting prohibited in defined areas
 
-No commercial fisher shall use any set net within the following waters:
+(1) No commercial fisher shall use any set net within the following waters:
 
 - (a) *Three Kings Islands:* The waters lying inside a line every point of which is 1 nautical mile from the mean high water mark on all the islands, islets, and rocks of the Three Kings Islands group:
 - (b) *Bay of Islands:*
@@ -1582,22 +1641,27 @@ No commercial fisher shall use any set net within the following waters:
 - (l) *Northwest coast:*
   - (i) *Cape Reinga—Scott Point:* The waters lying within 1 nautical mile from the mean high water mark of the shore that extends from the northernmost extremity of Cape Reinga (at 34°25.40′S and 172°40.70′E) to the southernmost extremity of Scott Point (at 34°31.90′S and 172°43.20′E):
   - (ii) *Tauroa Point (Reef Point)—Whangape Harbour:* The waters lying within one-half nautical mile from the mean high water mark of the shore that extends from the easternmost extremity of Tauroa Point (otherwise known as Reef Point) (at 35°10.15′S and 173°05.20′E) to the north head of Herekino Harbour (at 35°17.70′S and 173°09.90′E); then by a straight line in a southerly direction to the south head of Herekino Harbour (at 35°17.95′S and 173°09.80′E); then by the mean high water mark to the north head of Whangape Harbour (at 35°22.70′S and 173°13.10′E):
-  - (iii) *Maunganui Bluff—Tirua Point*: the waters lying within 4 nautical miles from the mean high-water mark that extends from Maunganui Bluff (at approximately 35°45.54'S and 173°33.3'E); then in a generally southerly direction by the mean high-water mark to the southernmost extremity of the north head of Kaipara Harbour (at approximately 36°23.81'E and 174°03.92'E); then by a straight line to Pukitu on the south head of Kaipara Harbour (at approximately 36°28.06'S and 174°09.73'E); then by the mean high-water mark to a point on the easternmost extremity of Paratutae Island (at approximately 37°02.83'S and 174°30.72'E); then by a straight line to the signal staff on the south head of Manukau Harbour (at approximately 37°03.33'S and 174°32.19'E); then by the mean high-water mark to a point north of the Waikato River mouth (at 37°21.1'S and 174°41.33'E); then by a straight line to the south head of the Waikato River mouth (at 37°22.49'S and 174°42.13'E); then by the mean high-water mark to Rangitoto Point (at approximately 37°47.95'S and 174°50.5'E); then by a straight line to the south head of Raglan Harbour (at approximately 37°48.22'S and 174°50.50'E); then by the mean high-water mark to Potahi Point (at approximately 38°00.56'S and 174°47.97'E); then by a straight line to Kahua Point (at approximately 38°02.19'S and 174°47.09'E); then by the mean high-water mark to Tauratahi Point (at approximately 38°05.05'S and 174°46.86'E); then by a straight line to Urawitiki Point (at approximately 38°05.26'S and 174°46.25'E); then by the mean high-water mark to Tirua Point (at approximately 38°23.22'S and 174°38.04'E):
-  - (iv) *Manukau Harbour entrance to Kauri Point*: The waters lying within that part of the Manukau Harbour commencing at the mean high-water mark of the eastern extremity of Paratutae Island (at approximately 37°02.92'S and 174°30.50'E); then proceeding to a point on the mean high water mark at South Head that intersects with a transect line from Paratutae Island to the Signal Station on South Head (at approximately 37°03.17'S and 174°32.65'E); then proceeding along the mean high-water mark of Awhitu Peninsula in an easterly direction to Kauri Point (at approximately 37°02.65'S and 174°39.42'E); then proceeding by a straight line due north for a half nautical mile to a point in the main harbour channel; then proceeding by a straight line in a north-westerly direction to Puponga Point (at approximately 37°01.28'S and 174°36.74'E); then proceeding along the mean high-water mark of the northern Manukau Harbour to the point of commencement:
+  - (iii) *Maunganui Bluff–Tirua Point*: the waters lying within 7 nautical miles to the seaward of a baseline commencing from Maunganui Bluff (at 35°45.54′S and 173°33.30′E); then in a generally southerly direction by the mean high-water mark to Kaipara Harbour–Pouto Point light (at 36°21.76′S and 174°10.87′E); then by a straight line to Kaipara Harbour–South Head light (at 36°25.80′S and 174°14.20′E); then by the mean high-water mark to Lawry Point (at 36°59.31′S and 174°37.05′E) on the northern side of Manukau Harbour; then by a straight line to Channel Marker No 4 in Manukau Harbour (at 37°02.00′S and 174°42.10′E); then by a straight line to a point (at 37°04.04′S and 174°39.92′E); then by the mean high-water mark to a point on the northern side of the Waikato River (at 37°22.59′S and 174°43.94′E); then by a straight line to the jetty on the south head of the Waikato River (at 37°23.16′S and 174°43.94′E); then by the mean high-water mark to a point on the northern side of Raglan Harbour (at 37°47.74′S and 174°51.54′E); then by a straight line to Putoetoe Point (at 37°48.01′S and 174°51.87′E); then by the mean high-water mark to Potahi Point at Aotea Harbour (at 38°00.56′S and 174°47.97′E); then in a straight line to Kahua Point at Aotea Harbour (at 38°02.19′S and 174°47.09′E); then by the mean high-water mark to Kawhia Harbour at Tauratahi Point (at 38°05.05′S and 174°46.86′E); then by a straight line to Urawitiki Point (at 38°05.26′S and 174°46.25′E); then by the mean high-water mark to Tirua Point (at 38°23.22′S and 174°38.04′E):
+  - (iv) *\[Revoked\]*
 - (m) *Tairua/Pauanui:* The waters inside an area defined by a line beginning at the mean high-water mark at the northernmost point of Storm Beach (at 37°02.77′S and 175°53.23′E); then in a straight line in a generally easterly direction to a position at the southernmost point of Home Bay (at 37°03.11′S and 175°56.05′E); then by a straight line in a generally northerly direction to Big King Rock (at 36°59.92′S and 175°55.34′E); then by a straight line in a generally north-westerly direction to the mean high-water mark at the northern end of Te Karo Bay (36°57.70′S and 175°50.75′E); then following the mean high-water mark in a southerly direction to the southernmost point of land near Te Huruhuru Point (at 37°00.40′S and 175°52.10′E); then in a straight line across the Tairua harbour entrance in a south-westerly direction to the northernmost point of land of the southern harbour headland (at 37°00.45′S and 175°51.70′E); then following the mean high-water mark in a generally southerly direction to the point of commencement.
 - (n) *Cape Runaway* The waters within the area defined by a line beginning at the mean high-water mark at Cape Runaway (at approximately 37°32.3′S and 177°59′E); then proceeding in a straight line in a northerly direction to a position 2 nautical miles from the point of commencement at approximately 37°30.3′S and 177°59′E); then in a generally westerly direction by a line every point of which is 2 nautical miles from the mean high-water mark of Cape Runaway to a point at 37°31.2′S and 177°56.8′E; then in a straight line in a southerly direction to the mean high-water mark of a position (at 37°37.2′S and 177°56.8′E) adjacent to, or on, a stream tributary on Oruiti Beach; and then proceeding along the line of the mean high-water mark in a generally easterly and northerly direction to the point of commencement at Cape Runaway.
+
+(2) For the purposes of the area defined in subclause (1)(l)(iii), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 15A and 15B were inserted, as from 30 September 1993, by regulation 10 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
 - Regulation 15A was amended, as from 1 October 2001, by regulation [4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) Fisheries (Auckland And Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 - Paragraph (i) was substituted, as from 30 November 1995, by regulation 4(1) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1995/230).
+- Regulation 15A(1)(l)(iii): substituted, on 1 October 2008, by [regulation 8(1)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563615) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
 - Paragraph (l)(iii) was substituted, as from 21 September 2001, by regulation 3 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 4) 2001 (SR 2001/276).
 - Paragraph (l)(iii) was substituted, as from 2 October 2003, by regulation [3](../2003/223-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM208830) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2003 (SR 2003/223).
 - Paragraph (l)(iii) was substituted, as from 1 October 2005, by regulation [3](../2005/190-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM337080) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/190).
+- Regulation 15A(1)(l)(iv): revoked, on 1 October 2008, by [regulation 8(2)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563615) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
 - Paragraph (l)(iv) was inserted, as from 2 October 2003, by regulation [3](../2003/223-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM208830) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2003 (SR 2003/223).
 - Paragraph (m) was inserted, as from 30 November 1995, by regulation 4(2) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1995/230).
 - Paragraph (n) was inserted, as from 23 October 1996, by regulation 3 Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1996/279).
+- Regulation 15A(2): added, on 1 October 2008, by [regulation 8(3)](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563615) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
 
 </details>
 
@@ -1989,7 +2053,7 @@ No commercial fisher may take any kina from the waters of SUR1A, SUR1B, or SUR9,
 
 (1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of regulations [4A](#DLM105626) to [4E](#DLM105649), [4G](#DLM105656), [5A](#DLM105664) to [5C](#DLM105672), [7](#DLM105694), [9](#DLM105698), [10](#DLM105900), [14](#DLM105918), [18](#DLM105940),  or [22C](#DLM106507).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [2A to 4](#DLM105607), [4F](#DLM105653), [5](#DLM105658), [5F](#DLM105688), [6](#DLM105692), [8](#DLM105696), [10A](#DLM105902), [11](#DLM105905) to [13](#DLM105916), [15](#DLM105921), [15A](#DLM105923), [16](#DLM105936), [17](#DLM105938), [18A](#DLM105943) to [20B](#DLM105961), [20E](#DLM105979), [21](#DLM105982), [22](#DLM105984), [22B](#DLM106503), or [23](#DLM106509).
+(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [2A to 4](#DLM105607), [4F](#DLM105653), [5](#DLM105658), [5F](#DLM105688), [6](#DLM105692), [8](#DLM105696), [10A to 10C](#DLM105902), [11](#DLM105905) to [13](#DLM105916), [15](#DLM105921), [15A](#DLM105923), [16](#DLM105936), [17](#DLM105938), [18A](#DLM105943) to [20B](#DLM105961), [20E](#DLM105979), [21](#DLM105982), [22](#DLM105984), [22B](#DLM106503), or [23](#DLM106509).
 
 <details><summary>Amendment history</summary>
 
@@ -2002,6 +2066,7 @@ No commercial fisher may take any kina from the waters of SUR1A, SUR1B, or SUR9,
 - Subclause (1) was amended, as from 2 October 2003, by regulation [6](../2003/223-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM208834) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2003 (SR 2003/223) by substituting the expression “22A, or 22C” for the expression “or 22A”.
 - Subclause (1) was amended, as from 1 October 2004, by regulation [6](../2004/280-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM284631) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/280) by omitting the expression “5E,”.
 - Subclause (1) was amended, as from 5 January 2006, by regulation [6](../2005/313-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM360032) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2005 (SR 2005/313) by omitting the expression “22A,”.
+- Regulation 24(2): amended, on 1 October 2008, by [regulation 9](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563616) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/267).
 
 </details>
 
@@ -2147,13 +2212,15 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 2008](../2008/267-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1563600) (SR 2008/267)
 
 [Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2008](../2008/25-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM1164940) (SR 2008/25)
 
