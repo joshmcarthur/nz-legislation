@@ -10,9 +10,9 @@ gazetted: "2007-07-26"
 
 # Evidence Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2008-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 September 2008
+**Version as at:** 1 October 2008
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Evidence Regulations 2007 are administered by the Ministry of Justice.
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [sections 200](../../../act/public/2006/69-evidence-act-2006.md#DLM394529) and [201](../../../act/public/2006/69-evidence-act-2006.md#DLM394532) of the Evidence Act 2006 and, in relation to preliminary hearings, pursuant also to [section 212](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314098) of the Summary Proceedings Act 1957, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -95,11 +95,12 @@ In these regulations, unless the context otherwise requires,—
 This subpart applies to the video recording of the evidence of a witness if—
 
 - (a) it is intended that the video record may be offered later by the prosecution in a criminal proceeding as evidence in the proceeding; and
-- (b) the informant in the proceeding is a member of the police.
+- (b) the informant in the proceeding is a constable.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4: substituted, on 12 September 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 4(b): amended, on 1 October 2008, pursuant to [section 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -307,9 +308,9 @@ SR 1990/164 r 7(2)(b)
 (1) A master copy must be—
 
 - (a) sealed with a certificate in the form set out in the [Schedule](#DLM443470); and
-- (b) placed in safe custody with the police.
+- (b) placed in safe custody with the Police.
 
-(2) The police must keep a record of—
+(2) The Police must keep a record of—
 
 - (a) the date on which the master copy was received into safe custody; and
 - (b) the particulars of—
@@ -325,7 +326,7 @@ SR 1990/164 r 8
 (1) A working copy must be—
 
 - (a) identified as a working copy by a copy of the certificate in the form set out in the [Schedule](#DLM443470); and
-- (b) placed in safe custody with the police.
+- (b) placed in safe custody with the Police.
 
 (2) A record of every person who views, or had custody of, a working copy must be kept with it.
 
@@ -334,7 +335,7 @@ SR 1990/164 r 8
 - (a) the name and occupation of the person who viewed, or had custody of, the working copy; and
 - (b) the date on which that person viewed it or, as the case requires, the period during which the person had custody of it.
 
-(4) Nothing in subclause (1)(b) prevents the police from—
+(4) Nothing in subclause (1)(b) prevents the Police from—
 
 - (a) supplying the working copy under [subpart 2](#DLM443421); or
 - (b) making or supplying a copy of a working copy under [subpart 2](#DLM443421) or [3](#DLM443436).
@@ -359,9 +360,9 @@ This subpart applies to a video record that has been made of a witness's evidenc
 
 <a id="DLM443423"></a>
 
-#### 20 Limited purposes for which police may show working copy
+#### 20 Limited purposes for which Police may show working copy
 
-The police may only show a working copy for the following purposes:
+The Police may only show a working copy for the following purposes:
 
 - (a) to seek advice from a lawyer or any other person to determine whether—
   - (i) any, and if so what, charges ought to be laid; or
@@ -377,8 +378,8 @@ The police may only show a working copy for the following purposes:
 - (g) to enable any Judge to view it in order to—
   - (i) determine whether it is admissible in a proceeding; or
   - (ii) comply with any requirement in an enactment or imposed by a rule of law:
-- (h) to enable the Commissioner or any other member of the police to discharge his or her duties under an enactment:
-- (i) to assist the police in any further investigations of suspected offences that may have been committed by any person referred to in paragraph (b).
+- (h) to enable the Commissioner or any other member of the Police to discharge his or her duties under an enactment:
+- (i) to assist the Police in any further investigations of suspected offences that may have been committed by any person referred to in paragraph (b).
 
 SR 1990/164 r 10
 
@@ -395,12 +396,12 @@ SR 1990/164 r 10
 
 #### 21 Responsible department may request video record of certain complainants
 
-(1) The responsible department may ask the police for a copy of a video record of a child complainant or any other complainant of the kind described in [section 185CA(1)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313749) of the Summary Proceedings Act 1957 for the following purposes:
+(1) The responsible department may ask the Police for a copy of a video record of a child complainant or any other complainant of the kind described in [section 185CA(1)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313749) of the Summary Proceedings Act 1957 for the following purposes:
 
 - (a) allowing the complainant to view the video record:
 - (b) enabling the Director-General of the responsible department, or any social worker employed by the responsible department, to discharge his or her duties under an enactment.
 
-(2) In response to a request made under subclause (1), the police must supply one of the following to the responsible department:
+(2) In response to a request made under subclause (1), the Police must supply one of the following to the responsible department:
 
 - (a) the working copy; or
 - (b) a copy of the working copy.
@@ -409,7 +410,7 @@ SR 1990/164 r 10
 
 (4) This regulation does not give any person authority to make a copy of the working copy or a copy of the copy of the working copy supplied to the responsible department under subclause (2).
 
-(5) A working copy supplied to the responsible department under subclause (2)(a) must be returned to the police on request.
+(5) A working copy supplied to the responsible department under subclause (2)(a) must be returned to the Police on request.
 
 SR 1990/164 r 11A
 
@@ -417,14 +418,14 @@ SR 1990/164 r 11A
 
 #### 22 Family Court Judge may request video record of certain complainants
 
-(1) A Family Court Judge may ask the police for a copy of a video record of a child complainant or any other complainant of the kind described in [section 185CA(1)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313749) of the Summary Proceedings Act 1957 (the **child**) for the Family Court for any of the following purposes:
+(1) A Family Court Judge may ask the Police for a copy of a video record of a child complainant or any other complainant of the kind described in [section 185CA(1)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313749) of the Summary Proceedings Act 1957 (the **child**) for the Family Court for any of the following purposes:
 
 - (a) allowing parties to a proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the lawyer for any of those parties to view the video record:
 - (b) assisting a person that the Family Court Judge considers qualified to prepare a cultural, medical, psychiatric, or psychological report on the child under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
 - (c) allowing parties to a proceeding under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989 or the lawyer for any of those parties to view the video record:
 - (d) assisting a person to prepare a medical, psychiatric, or psychological report on the child under [section 178](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151614) of the Children, Young Persons, and Their Families Act 1989.
 
-(2) In response to a request made under subclause (1), the police must supply one of the following to the Family Court:
+(2) In response to a request made under subclause (1), the Police must supply one of the following to the Family Court:
 
 - (a) the working copy; or
 - (b) a copy of the working copy.
@@ -441,7 +442,7 @@ SR 1990/164 r 11A
 
 (5) This regulation does not give any person authority to make a copy of the working copy or a copy of the copy of the working copy supplied to a Family Court under subclause (2).
 
-(6) A working copy supplied to a Family Court under subclause (2)(a) must be returned to the police on request.
+(6) A working copy supplied to a Family Court under subclause (2)(a) must be returned to the Police on request.
 
 (7) This regulation does not affect whether or not a video record is admissible as evidence in any proceeding.
 
@@ -451,7 +452,7 @@ SR 1990/164 r 11B
 
 #### 23 Transcript to accompany video record supplied to responsible department or Family Court
 
-(1) The police must also supply a copy of any existing transcript of a video record if the video record is supplied to—
+(1) The Police must also supply a copy of any existing transcript of a video record if the video record is supplied to—
 
 - (a) the responsible department under [regulation 21](#DLM443425); or
 - (b) a Family Court under [regulation 22](#DLM443426).
@@ -476,7 +477,7 @@ SR 1990/164 r 11C(1), (2)
 
 (4) No person may make a copy of a transcript supplied under this regulation other than as provided for in this regulation.
 
-(5) A copy of any transcript supplied to the responsible department or a Family Court under [regulation 23](#DLM443428) must, if [regulation 21(5)](#DLM443425) or [22(6)](#DLM443426) applies, be returned to the police on request along with the working copy to which it relates.
+(5) A copy of any transcript supplied to the responsible department or a Family Court under [regulation 23](#DLM443428) must, if [regulation 21(5)](#DLM443425) or [22(6)](#DLM443426) applies, be returned to the Police on request along with the working copy to which it relates.
 
 (6) The responsible department or a Family Court may only show a transcript in its custody under [regulation 23](#DLM443428) to a person if—
 
@@ -568,7 +569,7 @@ SR 1990/164 r 13C
 - (a) if there is to be a preliminary hearing, at least 7 days before the date on which a video record is given in evidence at a preliminary hearing:
 - (b) if the defendant is to be tried summarily, as soon as is reasonably practicable after the defendant has pleaded not guilty.
 
-(2) The typed transcript is to be prepared by the police.
+(2) The typed transcript is to be prepared by the Police.
 
 (3) The court may adjourn the hearing to allow further time for the defendant to consider the transcript if satisfied that subclause (1) has not been complied with.
 
@@ -594,7 +595,7 @@ This subpart applies if a copy of a video record of a witness's evidence to whic
 
 #### 30 Lawyer's copy
 
-(1) If this subpart applies, the police must make a copy of the working copy and supply it to the lawyer (the **lawyer's copy**).
+(1) If this subpart applies, the Police must make a copy of the working copy and supply it to the lawyer (the **lawyer's copy**).
 
 (2) A lawyer's copy must be identified as a lawyer's copy by a copy of the certificate in the form set out in the [Schedule](#DLM443470).
 
@@ -604,9 +605,9 @@ This subpart applies if a copy of a video record of a witness's evidence to whic
 
 (1) A lawyer who has a lawyer's copy supplied to him or her under [regulation 30(1)](#DLM443438) must place it in safe custody.
 
-(2) A lawyer who has a lawyer's copy must return it to the police as soon as practicable after the criminal proceeding to which it relates is finally determined or discontinued.
+(2) A lawyer who has a lawyer's copy must return it to the Police as soon as practicable after the criminal proceeding to which it relates is finally determined or discontinued.
 
-(3) Nothing in subclause (2) prevents a lawyer from returning a lawyer's copy to the police at any earlier time.
+(3) Nothing in subclause (2) prevents a lawyer from returning a lawyer's copy to the Police at any earlier time.
 
 <a id="DLM443440"></a>
 
@@ -681,7 +682,7 @@ SR 1990/164 r 14(8)
 (1) The following must be produced at a criminal proceeding if a video record is to be offered as alternative evidence:
 
 - (a) the master copy; and
-- (b) a typed transcript of the master copy prepared by the police.
+- (b) a typed transcript of the master copy prepared by the Police.
 
 (2) Once given in evidence at a criminal proceeding, the master copy must be retained in the custody of the court until destroyed or erased in accordance with [regulation 39](#DLM443451).
 
@@ -710,36 +711,36 @@ SR 1990/164 r 14(3), (3A), (3B)
 
 <a id="DLM443453"></a>
 
-#### 40 Obligations of police to retain and destroy master copy
+#### 40 Obligations of Police to retain and destroy master copy
 
-(1) The police must retain custody of a master copy until—
+(1) The Police must retain custody of a master copy until—
 
 - (a) it is produced in court; or
 - (b) if no proceeding is brought, destruction date B.
 
-(2) On destruction date B, the police must destroy or erase the master copy.
+(2) On destruction date B, the Police must destroy or erase the master copy.
 
 SR 1990/164 r 14(2), (3)
 
 <a id="DLM443454"></a>
 
-#### 41 Obligations of police to retain and destroy working copy and copy of working copy
+#### 41 Obligations of Police to retain and destroy working copy and copy of working copy
 
-(1) The police must retain custody of the working copy until destruction date B.
+(1) The Police must retain custody of the working copy until destruction date B.
 
-(2) On destruction date B, the police must destroy or erase the working copy.
+(2) On destruction date B, the Police must destroy or erase the working copy.
 
-(3) On destruction date B, the police must destroy or erase any copy of the working copy in their custody.
+(3) On destruction date B, the Police must destroy or erase any copy of the working copy in their custody.
 
 SR 1990/164 r 14(4), (6)(a), (7)(a)
 
 <a id="DLM443455"></a>
 
-#### 42 Obligations of police to retain and destroy lawyer's copy
+#### 42 Obligations of Police to retain and destroy lawyer's copy
 
-(1) The police must retain custody of any lawyer's copy returned to them until destruction date B.
+(1) The Police must retain custody of any lawyer's copy returned to them until destruction date B.
 
-(2) On destruction date B, the police must destroy or erase the lawyer's copy.
+(2) On destruction date B, the Police must destroy or erase the lawyer's copy.
 
 ### Responsible department and Family Court retention and destruction obligations
 
@@ -749,7 +750,7 @@ SR 1990/164 r 14(4), (6)(a), (7)(a)
 
 (1) This regulation applies if the responsible department has custody of a working copy supplied to it in response to a request made under [regulation 21](#DLM443425).
 
-(2) The responsible department must retain custody of the working copy until destruction date B unless it is sooner asked to return the working copy to the police under [regulation 21(5)](#DLM443425).
+(2) The responsible department must retain custody of the working copy until destruction date B unless it is sooner asked to return the working copy to the Police under [regulation 21(5)](#DLM443425).
 
 (3) If the responsible department retains custody of the working copy on destruction date B, it must destroy or erase it on that date.
 
@@ -773,7 +774,7 @@ SR 1990/164 r 14(5), (7)(b)
 
 (1) This regulation applies if a Family Court has custody of a working copy supplied to it in response to a request made by a Family Court Judge under [regulation 22](#DLM443426).
 
-(2) The Family Court must retain custody of the working copy until destruction date B unless it is sooner asked to return the working copy to the police under [regulation 22(6)](#DLM443426).
+(2) The Family Court must retain custody of the working copy until destruction date B unless it is sooner asked to return the working copy to the Police under [regulation 22(6)](#DLM443426).
 
 (3) If the Family Court retains custody of the working copy on destruction date B, it must destroy or erase it on that date.
 
@@ -815,7 +816,7 @@ SR 1990/164 r 14(10), (11)
 Any reference in this subpart to a master copy, a copy of a master copy, a working copy, or a copy of a working copy must also apply, with any necessary modifications, to any transcript or copy of a transcript in the custody of any of the following:
 
 - (a) any lawyer for a party to a proceeding to which the transcript relates:
-- (b) the police:
+- (b) the Police:
 - (c) the responsible department:
 - (d) the Family Court:
 - (e) an authorised advisor.
@@ -885,7 +886,7 @@ Name of guardian(s) (if person interviewed is under 18 years or mentally impaire
 
 Name of interviewer:
 
-Designation/rank of interviewer:
+Designation/level of position of interviewer:
 
 Name and designation of all other persons present:
 
@@ -919,7 +920,14 @@ Signed:
 
 \[*Signature of interviewer or*
 
-*member of police*\]
+*constable*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form: amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
@@ -931,9 +939,9 @@ Date of notification in *Gazette*: 26 July 2007.
 
 ### 1 General
 
-This is a reprint of the Evidence Regulations 2007. The reprint incorporates all the amendments to the Evidence Regulations 2007 as at 12 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the *\[name of principal Act/Regulations reprinted\]*. The reprint incorporates all the amendments to the *\[type of legislation\]* as at *\[date of reprint\]*, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -943,7 +951,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -972,4 +980,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Evidence Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) (SR 2008/297)
+Policing Act 2008 (2008 No 72): [sections 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349), [130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
+
+Evidence Amendment Regulations 2008 (SR 2008/297)
