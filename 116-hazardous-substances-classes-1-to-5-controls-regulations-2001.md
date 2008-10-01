@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -269,6 +269,22 @@ Nothing in these regulations applies to class 1 to 5 substances when used in com
 <details><summary>Amendment history</summary>
 
 - Regulation 9A was inserted, as from 28 August 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+
+</details>
+
+<a id="DLM1673400"></a>
+
+#### 9B Exclusion for substances when used in policing
+
+Nothing in these regulations applies to class 1 to 5 substances when used—
+
+- (a) in policing operations by Police tactical groups; or
+- (b) on a vehicle, ship, or aircraft authorised to carry class 1 substances in policing operations by Police tactical groups; or
+- (c) in any Police training in respect of the activities referred to in paragraph (a) or (b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9B: inserted, on 1 October 2008, by [section 129(2)](../../../act/public/2008/72-policing-act-2008.md#DLM1102380) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -3737,13 +3753,15 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is an eprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001. It incorporates all the amendments to the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001. It incorporates all the amendments to the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 129](../../../act/public/2008/72-policing-act-2008.md#DLM1102380)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
