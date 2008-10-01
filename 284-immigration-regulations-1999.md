@@ -10,9 +10,9 @@ gazetted: "1999-08-26"
 
 # Immigration Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2008-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -172,7 +172,7 @@ Expressions defined in the Act have the meanings so defined.
 
 #### 6 Application for temporary visa
 
-(1) An application for a temporary visa under section [14D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act must be tendered to a visa officer together with—
+(1) An application for a temporary visa under section [14D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act (other than an application to which [regulation 6A](#DLM1656048) applies) must be tendered to a visa officer together with—
 
 - (a) The applicant's valid passport or travel document, or, where this is unavailable, a birth certificate or other identity document; and
 - (b) One passport-sized photograph of the applicant; and
@@ -190,7 +190,45 @@ Expressions defined in the Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1): amended, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/302-immigration-amendment-regulations-no-3-2008.md) of the Immigration Amendment Regulations (No 3) 2008 (SR 2008/302).
 - Subclause (1)(ba) was inserted, as from 28 June 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) Immigration Amendment Regulations 2004 (SR 2004/156).
+
+</details>
+
+<a id="DLM1656048"></a>
+
+#### 6A Applications for temporary visa under China working holiday scheme
+
+(1) An application for a temporary visa under [section 14D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Act made by a citizen of China under the China working holiday scheme must—
+
+- (a) be tendered online; and
+- (b) use the appropriate electronic form provided on the Internet site of the Department of Labour.
+
+(2) A form provided under subclause (1)(b) must require the applicant to state—
+
+- (a) the applicant's name; and
+- (b) the applicant's date of birth; and
+- (c) details of the applicant's passport or other travel document, including confirmation that the applicant is a citizen of China; and
+- (d) details of any current or any previous visa or permit held by the applicant; and
+- (e) any information required to determine whether the visa should be issued.
+
+(3) An application under subclause (2) must be completed by the applicant—
+
+- (a) acknowledging that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
+- (b) agreeing that if the applicant's circumstances change before any visa is issued the applicant will notify a visa officer or immigration officer of that change in circumstances; and
+- (c) paying the prescribed fee (if any) for the visa applied for, or arranging for its payment in a manner satisfactory to the visa officer or immigration officer.
+
+(4) The visa officer or immigration officer processing the application may, before determining the application, require the applicant to do 1 or more of the following:
+
+- (a) produce the applicant's valid passport or travel document:
+- (b) produce any evidence or information required by the visa officer or immigration officer to be tendered in order to determine whether the visa should be issued (including the physical production of documents):
+- (c) produce details and evidence of funds for maintenance while in New Zealand or details of sponsorship:
+- (d) produce details of travel tickets or evidence of onward travel arrangements from New Zealand:
+- (e) appear before an immigration officer for an interview.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/302-immigration-amendment-regulations-no-3-2008.md) of the Immigration Amendment Regulations (No 3) 2008 (SR 2008/302).
 
 </details>
 
@@ -1466,6 +1504,7 @@ rr [42](#DLM292440), [43A](#DLM292450)
 | 3 | Expression of interest, under the general (active) investor category, in invitation to apply for residence |  | 460 | 460 | 460 |
 | 4 | Request, under the business investor category, for consideration of a business plan (whether a first or subsequent business plan) or of an amended business plan |  | 750 | 750 | 750 |
 | 5 | Application for returning resident's visa |  | 140 | 140 | 140 |
+| 6 | Application for granting of second or subsequent residence permit by person without current returning resident's visa |  | 80 | – | – |
 | 7 | Application for temporary permit or visa— |  |  |  |  |
 |  | (a) | visitor permit or visa | 130 | 100 | 130 |
 |  | (b) | student permit |  |  |  |
@@ -1495,6 +1534,7 @@ rr [42](#DLM292440), [43A](#DLM292450)
 |  | (d) | further permit for the purpose of working for a recognised seasonal employer | 200 | - | - |
 |  | (e) | other | 130 | 100 | 130 |
 | 9 | Application for transit visa |  | 120 | 120 | 120 |
+| 10 | Application for group transit visa, per person (citizens of China only) |  | 60 | – | 60 |
 | 11 | Special direction fee |  | 140 | 140 | 140 |
 | 12 | For residence permit granted under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act |  | 700 | – | – |
 | 13 | For temporary permit granted under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act |  | 260 | – | – |
@@ -1521,6 +1561,13 @@ rr [42](#DLM292440), [43A](#DLM292450)
 | 26 | Application for recognised seasonal employer status |  | 700 | – | – |
 | 27 | Application for agreement to recruit under recognised seasonal employer policy |  | 180 | – | – |
 | \*Reduced by $90 if [regulation 43A](#DLM292450) applies |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 item 6: inserted, on 1 October 2008, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Schedule 3 Part 1 item 10: inserted, on 1 October 2008, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+
+</details>
 
 <a id="DLM292782"></a>
 
@@ -1605,53 +1652,19 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in the *Gazette*: 26 August 1999.
 
-**Immigration Amendment Regulations (No 2) 2008**
-
-Anand Satyanand, Governor-General
-
-At Wellington this 23rd day of June 2008
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
-
-**Regulations**
-
-#### 1 Title
-
-These regulations are the Immigration Amendment Regulations (No 2) 2008.
-
-#### 2 Commencement
-
-(1) [Regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md), in so far as it relates to items 6 and 10 of [Schedule 3](#DLM292748) of the principal regulations, comes into force on 1 October 2008.
-
-(2) The rest of these regulations come into force on 28 July 2008.
-
-2008-10-01
-
-Immigration Regulations 1999
-
-When this date occurs and items 6 and 10 have been added to Schedule 3 of these regs, this whole skeleton can go
-
-#### 9 Schedule 3 substituted
-
-[Schedule 3](#DLM292748) is revoked and Schedule 3 set out in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of these regulations is substituted.
-
-Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 26 June 2008.
-
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the Immigration Regulations 1999 as at 28 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the Immigration Regulations 1999 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Immigration Amendment Regulations (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/302-immigration-amendment-regulations-no-3-2008.md) (SR 2008/302)
 
 [Immigration Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) (SR 2008/173)
 
