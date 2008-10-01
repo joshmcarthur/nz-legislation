@@ -9,9 +9,15 @@ assent: "1978-10-16"
 
 # Misuse of Drugs Amendment Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
 
 **Assent:** 16 October 1978
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health
 
@@ -859,7 +865,7 @@ The powers conferred by sections [13A to 13I](#DLM23471) of this Act may be exer
 
 #### 13M Commissioner of Police and Chief Executive of New Zealand Customs Service to report to Parliament
 
-The Commissioner of Police shall include in every annual report prepared by the Commissioner for the purposes of section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), and the Chief Executive of the New Zealand Customs Service shall include in every annual report prepared by the Chief Executive for submission to Parliament, the following information in respect of the period under review:
+The Commissioner of Police shall include in every annual report prepared by the Commissioner for the purposes of [section 101](../2008/72-policing-act-2008.md#DLM1102339) of the Policing Act 2008, and the Chief Executive of the New Zealand Customs Service shall include in every annual report prepared by the Chief Executive for submission to Parliament, the following information in respect of the period under review:
 
 - (a) The number of applications for detention warrants made under section [13E](#DLM23482) of this Act by any member of the Police or (as the case may require) any officer of Customs:
 - (b) The number of applications for renewals of detention warrants made under section [13I](#DLM23603) of this Act by any member of the Police or (as the case may require) any officer of Customs:
@@ -872,6 +878,7 @@ The Commissioner of Police shall include in every annual report prepared by the 
 
 - Sections 13A to 13M (and the preceding heading “Internal concealment”) were inserted, as from 1 October 1985, by section 2 Misuse of Drugs Amendment Act 1985 (1985 No 130).
 - Section 13M was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+- Section 13M: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Paragraph (f) was inserted, as from 22 June 2005, by section [28](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356281) Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
@@ -941,7 +948,7 @@ The Commissioner of Police shall include in every annual report prepared by the 
 
 #### 15A Application by Police for warrant to intercept private communications in relation to prescribed cannabis offences
 
-(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any member of the Police to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
+(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any Police employee to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
 
 - (a) Any member of an organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, a prescribed cannabis offence; and
 - (b) The prescribed cannabis offence involves dealing in cannabis on a substantial scale; and
@@ -964,6 +971,7 @@ The Commissioner of Police shall include in every annual report prepared by the 
 <details><summary>Amendment history</summary>
 
 - Sections 15A and 15B, and the preceding heading “Applications for interception warrants in relation to prescribed cannabis offences” were inserted, as from 1 February 1998, by section [6](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418053) Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
+- Section 15A(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (1) was amended, as from 1 October 2003, by section [35](../2003/39-crimes-amendment-act-2003.md#DLM200438) Crimes Amendment Act 2003 (2003 No 39) by substituting the words “an interception device” for the words “a listening device”.
 - Subsection (2)(c) was substituted, as from 1 October 2003, by section [35](../2003/39-crimes-amendment-act-2003.md#DLM200438) Crimes Amendment Act 2003 (2003 No 39).
 
@@ -1007,7 +1015,7 @@ The Commissioner of Police shall include in every annual report prepared by the 
 - (b) state,—
   - (i) in the case of a warrant granted under section [15](#DLM23623), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect's name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any person involved in the drug dealing offence; or
   - (ii) in the case of a warrant granted under section [15B](#DLM23631), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect's name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and.
-- (c) Specify the commissioned officer of Police who (with any other member of the Police or officer of Customs for the time being assisting him) may intercept the private communications; and
+- (c) Specify the commissioned officer of Police who (with any other Police employee or officer of Customs for the time being assisting him) may intercept the private communications; and
 - (d) Where the Judge considers it necessary, contain express authority to enter (with force, where necessary) any craft, carriage, vehicle, or premises, for the purpose of placing, servicing, or retrieving an interception device; and
 - (e) Contain such additional terms and conditions as the Judge considers advisable in the public interest.
 
@@ -1019,6 +1027,7 @@ The Commissioner of Police shall include in every annual report prepared by the 
 
 - Subsection (1) was amended by substituting the words “prescribed form” for the words “form set out in the Schedule to this Act”, and subsection (1)(b) was substituted, as from 1 February 1998, by section [8](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418058) Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
 - Subsection (1)(b) was substituted, as from 1 October 2003, by section [35](../2003/39-crimes-amendment-act-2003.md#DLM200438) Crimes Amendment Act 2003 (2003 No 39).
+- Section 16(1)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (1)(c) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by omitting the word “proper”.
 - Subsection (1)(d) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the word “craft,” for the words “aircraft, ship, hovercraft,”.
 - Subsections (1)(d) and (2) were amended, as from 1 October 2003, by section [35](../2003/39-crimes-amendment-act-2003.md#DLM200438) Crimes Amendment Act 2003 (2003 No 39) by substituting the words “an interception device” for the words “a listening device”.
@@ -1118,7 +1127,7 @@ Every interception warrant shall have effect, according to its terms, to authori
 
 (6) Where a matter is referred to a Judge pursuant to subsection [(4)](#DLM23655) of this section, both the person requesting production of the documents and the member of the Police opposing production shall be given an opportunity to be heard.
 
-(7) If the Judge is satisfied that information in any document the production of which is in dispute identifies or is likely to lead to the identification of a person who gave information to the Police, or of any member of the Police whose identity was concealed for the purpose of any relevant investigation and has not been subsequently revealed, he may, if he believes it in the public interest to do so, order that the whole or any specified part of the document be not produced.
+(7) If the Judge is satisfied that information in any document the production of which is in dispute identifies or is likely to lead to the identification of a person who gave information to the Police, or of any Police employee whose identity was concealed for the purpose of any relevant investigation and has not been subsequently revealed, he may, if he believes it in the public interest to do so, order that the whole or any specified part of the document be not produced.
 
 (8) Subject to the provisions of subsection [(7)](#DLM23655) of this section, the judge shall order the production of the documents to the party requesting it.
 
@@ -1131,6 +1140,7 @@ Every interception warrant shall have effect, according to its terms, to authori
 <details><summary>Amendment history</summary>
 
 - The words “District Court Judge” were substituted, as from 1 April 1980, for the word “Magistrate” pursuant to section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 20(7): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1313,7 +1323,7 @@ such evidence shall remain privileged and shall not be given in any Court, excep
 
 #### 29 Commissioner of Police to give information to Parliament
 
-The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) the following information in respect of the period under review:
+The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of [section 101](../2008/72-policing-act-2008.md#DLM1102339) of the Policing Act 2008 the following information in respect of the period under review:
 
 - (a) The number of applications for warrants made under section [14](#DLM23619); and
 - (b) The number of applications for warrants made under section [15A](#DLM23627); and
@@ -1332,6 +1342,7 @@ The Commissioner of Police must include in every annual report prepared by the C
 <details><summary>Amendment history</summary>
 
 - Section 29 was substituted, as from 1 February 1998, by section [16](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418066) Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
+- Section 29: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Paragraph (f) was amended, as from 1 October 2003, by section [35](../2003/39-crimes-amendment-act-2003.md#DLM200438) Crimes Amendment Act 2003 (2003 No 39) by substituting the words “an interception device” for the words “a listening device” in both places where they appear.
 
 </details>
@@ -1746,3 +1757,17 @@ You will not be entitled to appear in Court while you are in detention. However,
 ###### Further advice:
 
 This is only a brief summary of your rights. If there is anything you do not understand, talk to the Court lawyer or your own lawyer.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Misuse of Drugs Amendment Act 1978. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
