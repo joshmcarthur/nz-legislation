@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2008-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 13 August 1996
 
@@ -16217,6 +16217,9 @@ Section [72](#DLM396514)
 | Porbeagle shark (Lamna nasus) | All New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken if— |  |
 |  |  |  | (a) that porbeagle shark is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the porbeagle shark is taken. |
+| Prawn killer (*Ibacus alticrenatus*) | All New Zealand fisheries waters | A commercial fisher may return any prawn killer to the waters from which it was taken if— |  |
+|  |  |  | (a) that prawn killer is likely to survive on return; and |
+|  |  |  | (b) the return takes place as soon as practicable after the prawn killer is taken. |
 | Queen scallop (*Zygochlamys delicatula*) | All New Zealand fisheries waters |  | A commercial fisher may return any queen scallop to the waters from which it is taken if— |
 |  |  |  | (a) the queen scallop is likely to survive the return: and |
 |  |  |  | (b) the return takes place as soon as practicable after the queen scallop is taken. |
@@ -16275,6 +16278,7 @@ Section [72](#DLM396514)
 - The item relating to “Pipi” was inserted, as from 1 October 2004, by clause [5](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284603) Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
 - The item relating to “Pipi” was amended, as from 5 January 2006, by clause [4(4)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317) by substituting the words “All New Zealand fisheries waters except fisheries management area 10” for the words in the second column.
 - The item relating to “Porbeagle shark” was inserted, as from 1 October 2004, by clause [5](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284603) Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
+- Schedule 6 Prawn killer: inserted, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/275-fisheries-schedule-6-order-no-2-2008.md#DLM1503403) of the Fisheries (Schedule 6) Order (No 2) 2008 (SR 2008/275).
 - The item relating to “Queen scallop *(Chlamys delicatula)*” was inserted, as from 1 October 2002, by clause [4](../../../secondary-legislation/pco-drafted/2002/279-fisheries-schedules-5a-and-6-order-2002.md#DLM157520) Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
 - The item relating to “Queen scallop” was amended, as from 5 January 2006, by clause [4(5)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317) by substituting “(*Zygochlamys delicatula*)” for “(*Chlamys delicatula*)” in the first column.
 - The item relating to “Rock Lobster” (Jasus verreauxi, Jasus Ewardsii) was amended, as from 8 September 1999, by section [88(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41013) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by repealing requirement 2.
@@ -18229,7 +18233,7 @@ s [369T(2)](#DLM400798)
 
 ### 1 General
 
-This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 28 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -18240,6 +18244,8 @@ This eprint has not been officialised. For more information about officialisatio
 [Fisheries Act 1996 Amendment Act 2008](../2008/96-fisheries-act-1996-amendment-act-2008.md#DLM1444800) (2008 No 96)
 
 [Fisheries Amendment Act (No 2) 2008](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629382) (2008 No 93)
+
+[Fisheries (Schedule 6) Order (No 2) 2008](../../../secondary-legislation/pco-drafted/2008/275-fisheries-schedule-6-order-no-2-2008.md#DLM1503405) (SR 2008/275)
 
 [Fisheries Amendment Act 2008](../2008/11-fisheries-amendment-act-2008.md#DLM1209425) (2008 No 11)
 
