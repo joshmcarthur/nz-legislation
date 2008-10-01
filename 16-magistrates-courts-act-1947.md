@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 24 October 1947
 
@@ -800,7 +800,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 (1) Every bailiff shall—
 
-- (a) Have the powers of a constable, and shall take the oath prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for special constables, or to the like effect, before any Justice:
+- (a) have the powers of a constable and take the oath in either of the forms set out in subsection (3) before any Justice:
 - (b) Attend each sitting of the Court to which he is appointed for such time as is required, unless his presence is excused by the Court:
 - (c) Serve all summonses and orders and execute all warrants issued out of any Court and coming to his hands for the purpose of service or execution, or may authorise any person to act for him in effecting any such service or execution:
 - (d) Conform to all rules and regulations affecting the execution of his office, and in other respects be subject to the directions of the Judge or Registrar:
@@ -808,13 +808,25 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 (2) In executing any process of the Court the bailiff shall have such powers and be subject to such liabilities as a Sheriff has or is subject to in like cases in executing the process of the High Court.
 
+(3) The oath referred to in subsection (1)(a) is as follows:
+
+> *English form*
+>
+> I, \[*name*\], swear that I will faithfully and diligently serve Her (*or* His) Majesty \[*specify the name of the reigning Sovereign, as in:* Queen Elizabeth the Second\], Queen (*or* King) of New Zealand, her (*or* his) heirs and successors, as a bailiff at \[*place*\], without favour or affection, malice or ill-will. While I hold this office I will, to the best of my power, keep the peace and prevent offences against the peace and will, to the best of my skill and knowledge, perform all the duties of the office of bailiff according to law. So help me God.
+>
+> *Māori form*
+>
+> Tēnei au, a \[*ingoa*\], e kī taurangi nei, ka rato pirihonga, urupū hoki ahau i Ia Arikinui \[*tohua te ingoa o te Arikinui kei runga i te torona, pērā ki a* Kuini Irahāpeti te Tuarua\], Kuini (Kīngi *rānei*) o Niu Tīreni, me ōna uri whakaheke, hei kaituku hāmene ki \[*wāhi*\] i roto i te kore tautoko, kore aroha rānei, kore mahi kino, kore whakaaro kino rānei. I te wā ke tēnei tūranga ahau ka pōkaikaha ahau ki te hohou i te rongo me te kaupare atu i nga mahi kotikoti i te rongo, ā, i roto i ōku tino pūkenga me ōku mōhio, ka whakatutuki i ngā mahi kua whakaritea hei mahi mā te kaituku hāmene, e ai ki te ture. Nō reira, āwhina mai i ahau e te Atua.
+
 1928 No 14 s 22
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1)(a): substituted, on 1 October 2008, by [section 118(2)](../2008/72-policing-act-2008.md#DLM1351225) of the Policing Act 2008 (2008 No 72).
 - The reference to the Summary Proceedings Act 1957 in subsection (1)(a) was substituted, as from 1 April 1958, for a reference to the Justices of the Peace Act 1927 by section [214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) Summary Proceedings Act 1957 (1957 No 87).
 - The word “Judge” in subsection (1)(d) was substituted, as from 1 April 1980, for the word “Magistrate” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 - The words “High Court” in subsection (2) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 17(3): added, on 1 October 2008, by [section 118(3)](../2008/72-policing-act-2008.md#DLM1351225) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -4293,13 +4305,15 @@ Date of notification in *Gazette*: 17 July 2008.
 
 ### 1 General
 
-This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 18 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 118](../2008/72-policing-act-2008.md#DLM1351225)
 
 [District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) (SR 2008/211)
 
