@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 3 June 2004
 
@@ -1057,17 +1057,17 @@ While any person is detained in a police station under section [35](#DLM295441),
 - (a) every person lawfully detained in—
   - (i) a police jail; or
   - (ii) if section [35](#DLM295441) applies, a police station:
-- (b) every person under the control of a member of the police or an officer of a police jail, while that person carries out courtroom custodial duties or escort duties.
+- (b) every person under the control of a Police employee, while that person carries out courtroom custodial duties or escort duties.
 
 (3) Legal custody under subsection [(1)](#DLM295445) commences as soon as the person is received within a corrections prison or placed under the control of any security officer or officer of a corrections prison and continues while the person—
 
 - (a) is detained in the prison; or
 - (b) is for any reason outside the prison under the control or supervision of any security officer or officer of a corrections prison, staff member of a corrections prison, or probation officer, under the authority of this Act.
 
-(4) Legal custody under subsection [(2)](#DLM295445) commences as soon as the person is received within a police jail or is placed under the control of an officer of a police jail or a member of the police and continues while the person—
+(4) Legal custody under subsection [(2)](#DLM295445) commences as soon as the person is received within a police jail or is placed under the control of a Police employee and continues while the person—
 
 - (a) is detained in the prison; or
-- (b) is for any reason outside the prison under the control of any officer of a police jail or member of the police, under the authority of this Act.
+- (b) is for any reason outside the prison under the control of any Police employee, under the authority of this Act.
 
 (5) Despite subsections [(3)](#DLM295445) and [(4)](#DLM295445), a person who is temporarily released from custody under section [62](#DLM295478) or under any other enactment is not in legal custody at any time while he or she is at large following his or her release.
 
@@ -1080,12 +1080,21 @@ While any person is detained in a police station under section [35](#DLM295441),
 
 (7) The status of any person under this section as a person in the legal custody of the chief executive or the Commissioner of Police, as the case may be, is not affected by the person's presence in a courtroom (whether or not, for the purposes of any other enactment, the person is also in the custody of the court before, during, or after that period).
 
-(8) However, any security officer, other officer, or member of the police who is responsible for the control or supervision of the prisoner under this Act must—
+(8) However, any security officer, other officer, or Police employee who is responsible for the control or supervision of the prisoner under this Act must—
 
 - (a) carry out, or facilitate the carrying out of, any directions given by the presiding Judge about the treatment or containment of the prisoner while the prisoner is on court premises; and
 - (b) facilitate the exercise of powers by a courts security officer under section [26](../1999/115-courts-security-act-1999.md#DLM43437) of the [Courts Security Act 1999](../1999/115-courts-security-act-1999.md#DLM43063) in relation to the prisoner.
 
 1954 No 51 s 16(1)-(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 38(4): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 38(4)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 38(8): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM295446"></a>
 
@@ -5854,13 +5863,15 @@ So much of the Schedule as relates to the Penal Institutions Act 1954.
 
 ### 1 General
 
-This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Corrections Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Corrections (Social Assistance) Amendment Act 2008](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149884) (2008 No 24)
 
