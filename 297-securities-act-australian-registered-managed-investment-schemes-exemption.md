@@ -10,15 +10,21 @@ gazetted: "2003-10-23"
 
 # Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/297/en/2008-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/297/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003: revoked, on 1 October 2008, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/327-securities-act-australian-registered-managed-investment-schemes-exemption.md) of the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2008 (SR 2008/327).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -406,16 +412,48 @@ The Common Seal of the Securities Commission was affixed in the presence of:
 
 Date of notification in *Gazette*: 6 March 2008.
 
+**Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2008**
+
+Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+
+**Notice**
+
+#### 1 Title
+
+This notice is the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2008.
+
+#### 2 Commencement
+
+This notice comes into force on the day after the date of its notification in the *Gazette*.
+
+#### 8 Transitional provision
+
+(1) If, before the revocation of the [Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003](#DLM220695), a person has relied on that notice, the offer of any Australian participatory securities, and the allotment of those securities in connection with the offer, may, until the close of 30 September 2010, be made by that person in accordance with that notice (as in force immediately before that notice was revoked as if that notice were still in force).
+
+(2) Subclause (1) does not prevent a person offering and allotting securities in accordance with [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/327-securities-act-australian-registered-managed-investment-schemes-exemption.md) and [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/327-securities-act-australian-registered-managed-investment-schemes-exemption.md) of this notice or the [Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md).
+
+Dated at Wellington this 23rd day of September 2008.
+
+The Common Seal of the Securities Commission was affixed in the presence of:
+
+\[Seal\]
+
+J Diplock,<br>Chairperson.
+
+Date of notification in *Gazette*: 25 September 2008.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003. It incorporates all the amendments to the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003 as at 7 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003. It incorporates all the amendments to the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2008 (SR 2008/327): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/327-securities-act-australian-registered-managed-investment-schemes-exemption.md)
 
 Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60): [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md)
