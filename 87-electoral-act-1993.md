@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 17 August 1993
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Electoral Act 1993 is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 An Act to reform the electoral system and to provide, in particular, if the proposal for the introduction of the mixed member proportional system is carried at the referendum held under the [Electoral Referendum Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/86-electoral-referendum-act-1993.md),—
 
@@ -1242,7 +1242,7 @@ A member of Parliament ceasing to be registered as an elector shall not from tha
 - (a) means—
   - (i) a public servant; and
   - (ii) any other person whose conditions of employment are prescribed under, or are required by any enactment to be prescribed in accordance with or having regard to provisions of, the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
-- (b) includes members of the New Zealand Police.
+- (b) includes employees of the New Zealand Police.
 
 (2) Any State servant who desires to become a candidate for election as a member of Parliament shall be placed on leave of absence for the purposes of his or her candidature.
 
@@ -1262,6 +1262,12 @@ provided that a candidate who, at the time of his or her nomination or of the in
 (6) Except as provided in the foregoing provisions of this section, a candidate’s rights as a State servant shall not be affected by his or her candidature.
 
 1956 No 107 s 30; 1981 No 120 s 10(1); 1988 No 20 [s 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM308526"></a>
 
@@ -9087,7 +9093,7 @@ Definition of **Registrar of Births and Deaths** in [section 3(1)](#DLM307525): 
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Electoral Act 1993 as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -9127,6 +9133,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
