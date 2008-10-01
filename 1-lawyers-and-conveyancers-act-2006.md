@@ -9,17 +9,19 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2008-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 20 March 2006
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-The Lawyers and Conveyancers Act 2006 is administered by the Ministry of Justice.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM364942"></a>
 
@@ -35,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Lawyers and Conveyancers Act 2006 brought into force, on 1 August 2008 by the [Lawyers and Conveyancers Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md#DLM1403219) (SR 2008/182).
+- Section 2: Lawyers and Conveyancers Act 2006 brought into force, on 1 August 2008, by the [Lawyers and Conveyancers Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md#DLM1403219) (SR 2008/182).
 
 </details>
 
@@ -157,12 +159,12 @@ In this Act, unless the context otherwise requires,—
 
 **department** has the meaning given to it by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**director**, in relation to an incorporated firm, means a director as defined in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
-
 **direct supervision** has,—
 
 - (a) in relation to a lawyer who provides regulated services, the meaning given to it by the practice rules of the New Zealand Law Society; and
 - (b) in relation to a conveyancing practitioner who provides regulated services, the meaning given to it by the practice rules of the New Zealand Society of Conveyancers
+
+**director**, in relation to an incorporated firm, means a director as defined in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993
 
 **Disciplinary Tribunal** means the New Zealand Lawyers and Conveyancers Disciplinary Tribunal established by [section 226](#DLM366779)
 
@@ -177,7 +179,7 @@ In this Act, unless the context otherwise requires,—
 **employee** includes,—
 
 - (a) in relation to the New Zealand Defence Force, a member of the Armed Forces; and
-- (b) in relation to the Police of New Zealand, a member of the police
+- (b) in relation to the Police of New Zealand, a constable
 
 **employer organisation** means an organisation—
 
@@ -200,7 +202,7 @@ In this Act, unless the context otherwise requires,—
   - (i) the professional standards of its members; and
   - (ii) the interests of its members in their capacity as health practitioners
 
-**High Court** means the High Court of New Zealand; and includes a Judge of that Court
+**High Court** means the High Court of New Zealand; and includes a Judge of that court
 
 **incorporated conveyancing firm** means, subject to [sections 15](#DLM365718) and [16](#DLM365719), a company that—
 
@@ -354,7 +356,7 @@ whether of New Zealand or any other country
   - (i) employs the practitioner to provide regulated services to the public; or
   - (ii) is a director or shareholder of an incorporated law firm or incorporated conveyancing firm in which the practitioner practices
 
-**relative**, in relation to a conveyancing practitioner or lawyer, means, for the purposes of the definitions in this section of **incorporated conveyancing firm** and **incorporated law firm**, any of the following
+**relative**, in relation to a conveyancing practitioner or lawyer, means, for the purposes of the definitions in this section of incorporated conveyancing firm and incorporated law firm, any of the following:
 
 - (a) a spouse, civil union partner, or de facto partner of the conveyancing practitioner or lawyer:
 - (b) a parent or grandparent of the conveyancing practitioner or lawyer:
@@ -423,6 +425,7 @@ whether of New Zealand or any other country
 
 <details><summary>Amendment history</summary>
 
+- Section 6 **employee**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 6 **employer organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 **health professional organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 **union**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
@@ -441,7 +444,7 @@ whether of New Zealand or any other country
   - (iii) that consists of a wilful or reckless failure on the part of the lawyer, or, in the case of an incorporated law firm, on the part of a lawyer who is actively involved in the provision by the incorporated law firm of regulated services, to comply with a condition or restriction to which a practising certificate held by the lawyer, or the lawyer so actively involved, is subject; or
   - (iv) that consists of the charging of grossly excessive costs for legal work carried out by the lawyer or incorporated law firm; and
 - (b) includes—
-  - (i) conduct of the lawyer or incorporated law firm that is misconduct under subsection [(2)](#DLM365705) or subsection [(3)](#DLM365705); and
+  - (i) conduct of the lawyer or incorporated law firm that is misconduct under subsection (2) or subsection (3); and
   - (ii) conduct of the lawyer or incorporated law firm which is unconnected with the provision of regulated services by the lawyer or incorporated law firm but which would justify a finding that the lawyer or incorporated law firm is not a fit and proper person or is otherwise unsuited to engage in practice as a lawyer or an incorporated law firm.
 
 (2) A lawyer or an incorporated law firm is guilty of misconduct if, at a time when he or she or it is providing regulated services, and without the consent of the High Court or of the Disciplinary Tribunal, the lawyer or incorporated law firm knowingly employs, or permits to act as a clerk or otherwise, in relation to the provision of regulated services, any person who, to the knowledge of the lawyer or incorporated law firm,—
@@ -449,19 +452,19 @@ whether of New Zealand or any other country
 - (a) is under suspension from practice as a barrister or as a solicitor or as a conveyancing practitioner; or
 - (b) has had his or her name struck off the roll of barristers and solicitors of the High Court; or
 - (c) has had his or her registration as a conveyancing practitioner cancelled by an order made under this Act; or
-- (d) is disqualified, by an order made under section [242(1)(h)](#DLM366797), from employment in connection with a practitioner's or incorporated firm's practice.
+- (d) is disqualified, by an order made under [section 242(1)(h)](#DLM366797), from employment in connection with a practitioner's or incorporated firm's practice.
 
 (3) A person is guilty of misconduct if that person, being a lawyer or an incorporated law firm, shares, with any person other than another lawyer or incorporated law firm, the income from any business involving the provision of regulated services to the public.
 
-(4) Despite subsection [(3)](#DLM365705), a lawyer or an incorporated law firm is not guilty of misconduct under that subsection by reason only of sharing with a patent attorney (in the circumstances, and in accordance with any conditions, prescribed by the practice rules) the income from any business involving the provision of regulated services to the public.
+(4) Despite subsection (3), a lawyer or an incorporated law firm is not guilty of misconduct under that subsection by reason only of sharing with a patent attorney (in the circumstances, and in accordance with any conditions, prescribed by the practice rules) the income from any business involving the provision of regulated services to the public.
 
-(5) Despite subsection [(3)](#DLM365705), neither an incorporated law firm nor a lawyer who is actively involved in the provision by an incorporated law firm of regulated services is guilty of misconduct under that subsection by reason only of the incorporated law firm making a distribution to shareholders of that firm.
+(5) Despite subsection (3), neither an incorporated law firm nor a lawyer who is actively involved in the provision by an incorporated law firm of regulated services is guilty of misconduct under that subsection by reason only of the incorporated law firm making a distribution to shareholders of that firm.
 
 <a id="DLM365707"></a>
 
 #### 8 Misconduct defined in relation to conveyancing practitioner and incorporated conveyancing firm
 
-(1) In this Act, misconduct, in relation to a conveyancing practitioner or an incorporated conveyancing firm,—
+(1) In this Act, **misconduct**, in relation to a conveyancing practitioner or an incorporated conveyancing firm,—
 
 - (a) means conduct of the conveyancing practitioner or incorporated conveyancing firm that occurs at a time when he or she or it is providing regulated services and is conduct—
   - (i) that would reasonably be regarded by conveyancing practitioners of good standing as disgraceful or dishonourable; or
@@ -469,7 +472,7 @@ whether of New Zealand or any other country
   - (iii) that consists of a wilful or reckless failure, on the part of the conveyancing practitioner, or, in the case of an incorporated conveyancing firm, on the part of a conveyancing practitioner who is actively involved in the provision by the incorporated conveyancing firm of regulated services, to comply with a condition or restriction to which a practising certificate held by the conveyancing practitioner, or the conveyancing practitioner so actively involved, is subject; or
   - (iv) that consists of the charging of grossly excessive costs for conveyancing carried out by the conveyancing practitioner or incorporated conveyancing firm; and
 - (b) includes—
-  - (i) conduct of the conveyancing practitioner or incorporated conveyancing firm that is misconduct under subsection [(2)](#DLM365707) or subsection [(3)](#DLM365707); and
+  - (i) conduct of the conveyancing practitioner or incorporated conveyancing firm that is misconduct under subsection (2) or subsection (3); and
   - (ii) conduct by the conveyancing practitioner or incorporated conveyancing firm which is unconnected with the provision of regulated services by the conveyancing practitioner or incorporated conveyancing firm but which would justify a finding that the conveyancing practitioner or incorporated conveyancing firm is not a fit and proper person or is otherwise unsuited to engage in practice as a conveyancing practitioner or an incorporated conveyancing firm.
 
 (2) A conveyancing practitioner or incorporated conveyancing firm is guilty of misconduct if, at a time when he or she or it is providing regulated services, and without the consent of the High Court or of the Disciplinary Tribunal, the conveyancing practitioner or incorporated conveyancing firm knowingly employs, or permits to act as a clerk or otherwise, in relation to the provision of regulated services, any person who, to the knowledge of the conveyancing practitioner or incorporated conveyancing firm,—
@@ -477,11 +480,11 @@ whether of New Zealand or any other country
 - (a) is under suspension from practice as a barrister or as a solicitor or as a conveyancing practitioner; or
 - (b) has had his or her name struck off the roll of barristers and solicitors of the High Court; or
 - (c) has had his or her registration as a conveyancing practitioner cancelled by an order made under this Act; or
-- (d) is disqualified, by an order made under section [242(1)(h)](#DLM366797), from employment in connection with a practitioner's or incorporated firm's practice.
+- (d) is disqualified, by an order made under [section 242(1)(h)](#DLM366797), from employment in connection with a practitioner's or incorporated firm's practice.
 
 (3) A person is guilty of misconduct if that person, being a conveyancing practitioner or an incorporated conveyancing firm, shares with any person other than another conveyancing practitioner or incorporated conveyancing firm, the income from any business involving the provision of regulated services to the public.
 
-(4) Despite subsection [(3)](#DLM365707), neither an incorporated conveyancing firm nor a conveyancing practitioner who is actively involved in the provision by an incorporated conveyancing firm of regulated services is guilty of misconduct under that subsection by reason only of the incorporated conveyancing firm making a distribution to shareholders of that firm.
+(4) Despite subsection (3), neither an incorporated conveyancing firm nor a conveyancing practitioner who is actively involved in the provision by an incorporated conveyancing firm of regulated services is guilty of misconduct under that subsection by reason only of the incorporated conveyancing firm making a distribution to shareholders of that firm.
 
 <a id="DLM365708"></a>
 
@@ -533,7 +536,7 @@ whether of New Zealand or any other country
 - (h) by the Maori Trustee; or
 - (i) by a trustee company.
 
-(3) This section is subject to section [10](#DLM365709).
+(3) This section is subject to [section 10](#DLM365709).
 
 <details><summary>Amendment history</summary>
 
@@ -549,19 +552,19 @@ whether of New Zealand or any other country
 
 #### 10 Exceptions to section 9
 
-(1) Nothing in section [9](#DLM365708) prevents—
+(1) Nothing in [section 9](#DLM365708) prevents—
 
-- (a) a lawyer from being employed by a person other than a person described in paragraphs (a) to (j) of section 9(1); or
-- (b) a conveyancing practitioner from being employed by a person other than a person described in paragraphs [(a) to (i)](#DLM365708) of section 9(2); or
-- (c) a lawyer who is employed by a person other than a person described in paragraphs (a) to (j) of section 9(1) from providing in the course of his or her employment regulated services to his or her employer; or
-- (d) a conveyancing practitioner who is employed by a person other than a person described in paragraphs [(a) to (i)](#DLM365708) of section 9(2) from providing in the course of his or her employment regulated services to his or her employer; or
-- (e) a lawyer to whom paragraph [(c)](#DLM365709) of this subsection applies from assisting or enabling his or her employer to provide to the public regulated services that are not—
+- (a) a lawyer from being employed by a person other than a person described in paragraphs (a) to (j) of [section 9(1)](#DLM365708); or
+- (b) a conveyancing practitioner from being employed by a person other than a person described in paragraphs (a) to (i) of [section 9(2)](#DLM365708); or
+- (c) a lawyer who is employed by a person other than a person described in paragraphs (a) to (j) of [section 9(1)](#DLM365708) from providing in the course of his or her employment regulated services to his or her employer; or
+- (d) a conveyancing practitioner who is employed by a person other than a person described in paragraphs (a) to (i) of [section 9(2)](#DLM365708) from providing in the course of his or her employment regulated services to his or her employer; or
+- (e) a lawyer to whom paragraph (c) of this subsection applies from assisting or enabling his or her employer to provide to the public regulated services that are not—
   - (i) legal services that come within the definition of reserved areas of work; or
-  - (ii) services that consist of the drafting, settling, or revising of any document that is to be filed in proceedings before any court or tribunal (if the drafting, settling, or revising of that document by the employer of the lawyer would contravene section [26](#DLM365731)); or
+  - (ii) services that consist of the drafting, settling, or revising of any document that is to be filed in proceedings before any court or tribunal (if the drafting, settling, or revising of that document by the employer of the lawyer would contravene [section 26](#DLM365731)); or
   - (iii) conveyancing services; or
   - (iv) services that a lawyer provides by undertaking the work of a real estate agent.
 
-(2) Nothing in section [9](#DLM365708) prevents—
+(2) Nothing in [section 9](#DLM365708) prevents—
 
 - (a) a lawyer who is acting in his or her capacity as a statutory officer, and not in his or her personal capacity,—
   - (i) from providing regulated services to the public in the discharge of his or her duties, or the exercise of his or her powers, under any enactment; or
@@ -570,16 +573,16 @@ whether of New Zealand or any other country
   - (i) from providing regulated services to the public in the discharge of any duties, or in the exercise of any powers, of the Crown organisation or statutory officer under any enactment; or
   - (ii) from doing any thing that is intended to facilitate, or is conducive or incidental to, the discharge of the functions conferred on the Crown organisation or statutory officer by any enactment.
 
-(3) Nothing in section [9](#DLM365708) prevents a lawyer who is both an employee and a lawyer practising on his or her own account from providing regulated services to the public in his or her capacity as a lawyer practising on his or her own account.
+(3) Nothing in [section 9](#DLM365708) prevents a lawyer who is both an employee and a lawyer practising on his or her own account from providing regulated services to the public in his or her capacity as a lawyer practising on his or her own account.
 
-(4) Despite subsections [(1) to (3)](#DLM365709), nothing in section [9](#DLM365708) or this section permits a lawyer who is employed by a person other than a person described in paragraphs (a) to (j) of section 9(1) to assist or enable his or her employer to provide regulated services to a person with whom the lawyer has a lawyer and client relationship.
+(4) Despite subsections (1) to (3), nothing in [section 9](#DLM365708) or this section permits a lawyer who is employed by a person other than a person described in paragraphs (a) to (j) of section 9(1) to assist or enable his or her employer to provide regulated services to a person with whom the lawyer has a lawyer and client relationship.
 
-(5) Nothing in section [9](#DLM365708) prevents a lawyer who is not an employee of a community law centre or citizens advice bureau from providing legal services to the public under the auspices of a community law centre or citizens advice bureau.
+(5) Nothing in [section 9](#DLM365708) prevents a lawyer who is not an employee of a community law centre or citizens advice bureau from providing legal services to the public under the auspices of a community law centre or citizens advice bureau.
 
-(6) Nothing in section [9](#DLM365708) or this section limits—
+(6) Nothing in [section 9](#DLM365708) or this section limits—
 
-- (a) the application of section [7](#DLM365705) to a lawyer who is an employee or statutory officer; or
-- (b) the application of section [8](#DLM365707) to a conveyancing practitioner who is an employee or statutory officer.
+- (a) the application of [section 7](#DLM365705) to a lawyer who is an employee or statutory officer; or
+- (b) the application of [section 8](#DLM365707) to a conveyancing practitioner who is an employee or statutory officer.
 
 <details><summary>Amendment history</summary>
 
@@ -608,8 +611,8 @@ In this Act, **unsatisfactory conduct**, in relation to a lawyer or an incorpora
 - (b) conduct of the lawyer or incorporated law firm that occurs at a time when he or she or it is providing regulated services and is conduct that would be regarded by lawyers of good standing as being unacceptable, including—
   - (i) conduct unbecoming a lawyer or an incorporated law firm; or
   - (ii) unprofessional conduct; or
-- (c) conduct consisting of a contravention of this Act, or of any regulations or practice rules made under this Act that apply to the lawyer or incorporated law firm, or of any other Act relating to the provision of regulated services (not being a contravention that amounts to misconduct under section [7](#DLM365705)); or
-- (d) conduct consisting of a failure on the part of the lawyer, or, in the case of an incorporated law firm, on the part of a lawyer who is actively involved in the provision by the incorporated law firm of regulated services, to comply with a condition or restriction to which a practising certificate held by the lawyer, or the lawyer so actively involved, is subject (not being a failure that amounts to misconduct under section [7](#DLM365705)).
+- (c) conduct consisting of a contravention of this Act, or of any regulations or practice rules made under this Act that apply to the lawyer or incorporated law firm, or of any other Act relating to the provision of regulated services (not being a contravention that amounts to misconduct under [section 7](#DLM365705)); or
+- (d) conduct consisting of a failure on the part of the lawyer, or, in the case of an incorporated law firm, on the part of a lawyer who is actively involved in the provision by the incorporated law firm of regulated services, to comply with a condition or restriction to which a practising certificate held by the lawyer, or the lawyer so actively involved, is subject (not being a failure that amounts to misconduct under [section 7](#DLM365705)).
 
 <a id="DLM365714"></a>
 
@@ -621,8 +624,8 @@ In this Act, **unsatisfactory conduct**, in relation to a conveyancing practitio
 - (b) conduct of the conveyancing practitioner or incorporated conveyancing firm that occurs at a time when he or she or it is providing regulated services and is conduct that would be regarded by conveyancing practitioners of good standing as being unacceptable, including—
   - (i) conduct unbecoming a conveyancing practitioner or an incorporated conveyancing firm; or
   - (ii) unprofessional conduct; or
-- (c) conduct consisting of a contravention of this Act, or of any regulations or practice rules made under this Act that apply to the conveyancing practitioner or incorporated conveyancing firm, or of any other Act relating to the provision of regulated services (not being a contravention that amounts to misconduct under section [8](#DLM365707)); or
-- (d) conduct consisting of a failure on the part of the conveyancing practitioner, or, in the case of an incorporated conveyancing firm, on the part of a conveyancing practitioner who is actively involved in the provision by the incorporated conveyancing firm of regulated services, to comply with a condition or restriction to which a practising certificate held by the conveyancing practitioner, or the conveyancing practitioner so actively involved, is subject (not being a failure that amounts to misconduct under section [8](#DLM365707)).
+- (c) conduct consisting of a contravention of this Act, or of any regulations or practice rules made under this Act that apply to the conveyancing practitioner or incorporated conveyancing firm, or of any other Act relating to the provision of regulated services (not being a contravention that amounts to misconduct under [section 8](#DLM365707)); or
+- (d) conduct consisting of a failure on the part of the conveyancing practitioner, or, in the case of an incorporated conveyancing firm, on the part of a conveyancing practitioner who is actively involved in the provision by the incorporated conveyancing firm of regulated services, to comply with a condition or restriction to which a practising certificate held by the conveyancing practitioner, or the conveyancing practitioner so actively involved, is subject (not being a failure that amounts to misconduct under [section 8](#DLM365707)).
 
 <a id="DLM365716"></a>
 
@@ -630,8 +633,8 @@ In this Act, **unsatisfactory conduct**, in relation to a conveyancing practitio
 
 In this Act, **unsatisfactory conduct**, in relation to a person who is not a practitioner but who is an employee of a practitioner or an incorporated firm,—
 
-- (a) means conduct of the person in the course of his or her employment by the practitioner or incorporated firm that would, if it were conduct of a practitioner, be unsatisfactory conduct under section [12](#DLM365712) or section [13](#DLM365714); and
-- (b) includes conduct consisting of a contravention of this Act, or of any regulations or practice rules made under this Act that apply to the person, or of any other Act relating to the provision of regulated services (not being a contravention that amounts to misconduct under section [11](#DLM365710)).
+- (a) means conduct of the person in the course of his or her employment by the practitioner or incorporated firm that would, if it were conduct of a practitioner, be unsatisfactory conduct under [section 12](#DLM365712) or [section 13](#DLM365714); and
+- (b) includes conduct consisting of a contravention of this Act, or of any regulations or practice rules made under this Act that apply to the person, or of any other Act relating to the provision of regulated services (not being a contravention that amounts to misconduct under [section 11](#DLM365710)).
 
 <a id="DLM365718"></a>
 
@@ -640,16 +643,16 @@ In this Act, **unsatisfactory conduct**, in relation to a person who is not a pr
 (1) A company does not cease to be an incorporated firm merely because a lawyer or conveyancing practitioner who is actively involved in the provision by the company of regulated services and who is a director of the company or is both a director and shareholder of the company dies or ceases, temporarily or permanently, to be actively involved in the provision of regulated services by the company if,—
 
 - (a) in the case where he or she is the only director of the company or is both the only director and a shareholder of the company, his or her powers as a director of that company are exercised or performed—
-  - (i) by the donee of a power of attorney given under, or treated by clause [12](#DLM368127) or clause [19(4)](#DLM368134) of Schedule 1 as given under, clause [3(1)](#DLM368118) or clause [5(1)](#DLM368120) of Schedule 1; or
-  - (ii) by the alternate of a donee of the kind described in subparagraph [(i)](#DLM365718); or
+  - (i) by the donee of a power of attorney given under, or treated by [clause 12](#DLM368127) or [clause 19(4)](#DLM368134) of Schedule 1 as given under, [clause 3(1)](#DLM368118) or [clause 5(1)](#DLM368120) of Schedule 1; or
+  - (ii) by the alternate of a donee of the kind described in subparagraph (i); or
 - (b) in any other case where he or she is a director of the company or is both a director and shareholder of the company, at least 1 other lawyer or 1 other conveyancing practitioner, as the case may require, who is actively involved in the provision of regulated services by the company is a director of the company.
 
-(2) A company is not prevented from being an incorporated firm merely because of the application of any of the provisions of section [126(1)(b) to (d)](../1993/105-companies-act-1993.md#DLM320630), [(2)](../1993/105-companies-act-1993.md#DLM320630), or [(3)](../1993/105-companies-act-1993.md#DLM320630) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to—
+(2) A company is not prevented from being an incorporated firm merely because of the application of any of the provisions of [section 126(1)(b) to (d), (2), or (3)](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993 to—
 
 - (a) a person who, in the case of an incorporated law firm, is not a lawyer who is actively involved in the provision by the incorporated law firm of regulated services; or
 - (b) a person who, in the case of an incorporated conveyancing firm, is not a conveyancing practitioner who is actively involved in the provision by that incorporated conveyancing firm of regulated services.
 
-(3) Subsection [(1)(b)](#DLM365718) is subject to section [16](#DLM365719).
+(3) Subsection (1)(b) is subject to [section 16](#DLM365719).
 
 <a id="DLM365719"></a>
 
@@ -658,11 +661,11 @@ In this Act, **unsatisfactory conduct**, in relation to a person who is not a pr
 (1) This section applies to any person who is a shareholder in a company that is an incorporated firm and who is qualified to be such a shareholder by reason of being—
 
 - (a) a lawyer or conveyancing practitioner who is actively involved in the provision of regulated services by the company; or
-- (b) a relative of a lawyer or conveyancing practitioner of the kind described in paragraph [(a)](#DLM365719).
+- (b) a relative of a lawyer or conveyancing practitioner of the kind described in paragraph (a).
 
-(2) If, as a result of a lawyer or conveyancing practitioner dying or ceasing, temporarily or permanently, to be actively involved in the provision of regulated services by a company that is an incorporated firm, a person to whom this section applies would cease to be qualified as a shareholder of that company, this Act is, unless the lawyer or conveyancing practitioner is the only director of that company, to be applied in relation to that company, until the date specified in subsection [(3)](#DLM365719), as if that person were qualified to be a shareholder of that company.
+(2) If, as a result of a lawyer or conveyancing practitioner dying or ceasing, temporarily or permanently, to be actively involved in the provision of regulated services by a company that is an incorporated firm, a person to whom this section applies would cease to be qualified as a shareholder of that company, this Act is, unless the lawyer or conveyancing practitioner is the only director of that company, to be applied in relation to that company, until the date specified in subsection (3), as if that person were qualified to be a shareholder of that company.
 
-(3) The date specified for the purposes of subsection [(2)](#DLM365719) is the earlier of—
+(3) The date specified for the purposes of subsection (2) is the earlier of—
 
 - (a) the date on which the shares in the company that are held by the person to whom this section applies are disposed of by or on behalf of that person or the administrator of that person's estate:
 - (b) the date of the last day of the period of 12 months beginning with the date on which the lawyer or conveyancing practitioner ceases to be actively involved in the provision of regulated services by that company.
@@ -671,31 +674,31 @@ In this Act, **unsatisfactory conduct**, in relation to a person who is not a pr
 
 #### 17 Liabilities of director or shareholder of incorporated firm
 
-(1) For the avoidance of doubt, and subject to sections [18](#DLM365721) and [19](#DLM365722), a practitioner who is a director or shareholder of an incorporated firm is not liable, on a joint or several basis, by reason only of being such a director or shareholder,—
+(1) For the avoidance of doubt, and subject to [sections 18](#DLM365721) and [19](#DLM365722), a practitioner who is a director or shareholder of an incorporated firm is not liable, on a joint or several basis, by reason only of being such a director or shareholder,—
 
 - (a) for any act or omission of any other director or shareholder of the firm; or
 - (b) for the debts or liabilities of the firm.
 
-(2) Subject to subsection [(1)](#DLM365720), a practitioner who is a director or shareholder of an incorporated firm is subject to all the professional obligations to which he or she would be subject if he or she were in practice on his or her own account.
+(2) Subject to subsection (1), a practitioner who is a director or shareholder of an incorporated firm is subject to all the professional obligations to which he or she would be subject if he or she were in practice on his or her own account.
 
 <a id="DLM365721"></a>
 
 #### 18 Liability of lawyer principals in respect of pecuniary loss by reason of theft
 
-(1) If a person suffers pecuniary loss by reason of the theft of any money or valuable property that has been entrusted to a lawyer or an incorporated law firm in the course of the lawyer's or incorporated law firm's practice, the persons specified in subsection [(2)](#DLM365721) are, in addition to the person who committed the theft, personally liable for that pecuniary loss if the theft was committed—
+(1) If a person suffers pecuniary loss by reason of the theft of any money or valuable property that has been entrusted to a lawyer or an incorporated law firm in the course of the lawyer's or incorporated law firm's practice, the persons specified in subsection (2) are, in addition to the person who committed the theft, personally liable for that pecuniary loss if the theft was committed—
 
 - (a) by any person who is, in relation to the lawyer, a related person or entity; or
 - (b) by any agent, employer, or employee of the lawyer or incorporated law firm (whether or not that agent, employer, or employee is also a lawyer); or
 - (c) by any agent or employee of a person who is, in relation to the lawyer, a related person or entity (whether or not that agent or employee is also a lawyer); or
 - (d) by any partner or director or other person who controls or manages the incorporated law firm or any body that is, in relation to the lawyer, a related entity.
 
-(2) The persons who are personally liable under subsection [(1)](#DLM365721) are as follows:
+(2) The persons who are personally liable under subsection (1) are as follows:
 
 - (a) the lawyer to whom, or the incorporated law firm to which, the money or other valuable property was entrusted:
-- (b) any person who is, in relation to the lawyer referred to in paragraph [(a)](#DLM365721), a related person or entity:
-- (c) any person who is a director or shareholder of the incorporated law firm referred to in paragraph [(a)](#DLM365721).
+- (b) any person who is, in relation to the lawyer referred to in paragraph (a), a related person or entity:
+- (c) any person who is a director or shareholder of the incorporated law firm referred to in paragraph (a).
 
-(3) Despite subsection [(2)](#DLM365721), a person who is a shareholder of the incorporated law firm referred to in subsection [(2)(a)](#DLM365721) is not personally liable under subsection [(1)](#DLM365721) if—
+(3) Despite subsection (2), a person who is a shareholder of the incorporated law firm referred to in subsection (2)(a) is not personally liable under subsection (1) if—
 
 - (a) that shareholder does not hold any shares in the incorporated law firm that confer voting rights; and
 - (b) that shareholder is not a person who is actively involved in the provision by the incorporated law firm of regulated services; and
@@ -707,20 +710,20 @@ In this Act, **unsatisfactory conduct**, in relation to a person who is not a pr
 
 #### 19 Liability of conveyancing practitioner principals in respect of pecuniary loss by reason of theft
 
-(1) If a person suffers pecuniary loss by reason of the theft of any money or valuable property that has been entrusted to a conveyancing practitioner or an incorporated conveyancing firm in the course of the conveyancing practitioner's or incorporated conveyancing firm's practice, the persons specified in subsection [(2)](#DLM365722) are, in addition to the person who committed the theft, personally liable for that pecuniary loss if the theft was committed—
+(1) If a person suffers pecuniary loss by reason of the theft of any money or valuable property that has been entrusted to a conveyancing practitioner or an incorporated conveyancing firm in the course of the conveyancing practitioner's or incorporated conveyancing firm's practice, the persons specified in subsection (2) are, in addition to the person who committed the theft, personally liable for that pecuniary loss if the theft was committed—
 
 - (a) by any person who is, in relation to the conveyancing practitioner, a related person or entity; or
 - (b) by any agent, employer, or employee of the conveyancing practitioner or incorporated conveyancing firm (whether or not that agent, employer, or employee is also a conveyancing practitioner); or
 - (c) by any agent or employee of a person who is, in relation to the conveyancing practitioner, a related person or entity (whether or not that agent or employee is also a conveyancing practitioner); or
 - (d) by any partner or director or other person who controls or manages the incorporated conveyancing firm or any body that is, in relation to the conveyancing practitioner, a related entity.
 
-(2) The persons who are personally liable under subsection [(1)](#DLM365722) are as follows:
+(2) The persons who are personally liable under subsection (1) are as follows:
 
 - (a) the conveyancing practitioner to whom, or the incorporated conveyancing firm to which, the money or other valuable property was entrusted:
-- (b) any person who is, in relation to the conveyancing practitioner referred to in paragraph [(a)](#DLM365722), a related person or entity:
-- (c) any person who is a director or shareholder of the incorporated conveyancing firm referred to in paragraph [(a)](#DLM365722).
+- (b) any person who is, in relation to the conveyancing practitioner referred to in paragraph (a), a related person or entity:
+- (c) any person who is a director or shareholder of the incorporated conveyancing firm referred to in paragraph (a).
 
-(3) Despite subsection [(2)](#DLM365722), a person who is a shareholder of the incorporated conveyancing firm referred to in subsection [(2)(a)](#DLM365722) is not personally liable under subsection [(1)](#DLM365722) if—
+(3) Despite subsection (2), a person who is a shareholder of the incorporated conveyancing firm referred to in subsection (2)(a) is not personally liable under subsection (1) if—
 
 - (a) that shareholder does not hold any shares in the incorporated conveyancing firm that confer voting rights; and
 - (b) that shareholder is not a person who is actively involved in the provision by the incorporated conveyancing firm of regulated services; and
@@ -757,13 +760,13 @@ This Act binds the Crown.
   - (vii) an attorney-at-law; or
   - (viii) counsel.
 
-(2) This section is subject to the exceptions set out in sections [25(2)](#DLM365730) and [27](#DLM365736).
+(2) This section is subject to the exceptions set out in [sections 25(2)](#DLM365730) and [27](#DLM365736).
 
 <a id="DLM365727"></a>
 
 #### 22 Misleading descriptions
 
-(1) A person commits an offence who holds himself or herself, or any other person, out (whether directly or indirectly) as providing legal services, or as being entitled, qualified, able, or willing to provide legal services, under the description of lawyer or any of the terms specified in subparagraphs [(ii) to (viii)](#DLM365726) of section 21(1)(b), if it would be an offence against section [21](#DLM365726) for that person or, as the case may be, that other person to provide legal services under that description.
+(1) A person commits an offence who holds himself or herself, or any other person, out (whether directly or indirectly) as providing legal services, or as being entitled, qualified, able, or willing to provide legal services, under the description of lawyer or any of the terms specified in subparagraphs (ii) to (viii) of [section 21(1)(b)](#DLM365726), if it would be an offence against section 21 for that person or, as the case may be, that other person to provide legal services under that description.
 
 (2) A person commits an offence who uses or permits to be used in connection with that person's name or business or with the name under which that person carries on business any words, letters, or symbols that the person intends to cause, or are reasonably likely to cause, anyone else to believe that the first-mentioned person or any other person—
 
@@ -774,7 +777,7 @@ unless the first-mentioned person or, as the case requires, that other person is
 
 (3) A person commits an offence who uses or permits to be used any words, letters, or symbols that the person intends to cause, or are reasonably likely to cause, anyone else to believe that the first-mentioned person or any other person possesses a qualification in law or any branch of the law or possesses special expertise in any branch of the law, unless the first-mentioned person or, as the case requires, that other person holds that qualification or possesses that special expertise.
 
-(4) This section is subject to the exceptions set out in sections [25(2)](#DLM365730) and [27](#DLM365736).
+(4) This section is subject to the exceptions set out in [sections 25(2)](#DLM365730) and [27](#DLM365736).
 
 1995 No 95 s 10
 
@@ -784,12 +787,12 @@ unless the first-mentioned person or, as the case requires, that other person is
 
 (1) A person commits an offence who, in connection with the supply or possible supply of legal services or with the promotion by any means of the supply or use of legal services, makes a false or misleading representation that the legal services are provided, or are to be provided, by, or under the direct supervision of, a person (being that person or any other person)—
 
-- (a) who is entitled to provide legal services under the description of lawyer or any other term specified in subparagraphs [(ii) to (viii)](#DLM365726) of section 21(1)(b); or
+- (a) who is entitled to provide legal services under the description of lawyer or any other term specified in subparagraphs (ii) to (viii) of [section 21(1)(b)](#DLM365726); or
 - (b) who possesses any qualification in law or any branch of law.
 
-(2) Section [45](../1986/121-fair-trading-act-1986.md#DLM97316) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) applies, with all necessary modifications, in relation to any proceedings for an offence against subsection [(1)](#DLM365728) as if those proceedings were proceedings under Part [5](../1986/121-fair-trading-act-1986.md#DLM96979) of that Act.
+(2) [Section 45](../1986/121-fair-trading-act-1986.md#DLM97316) of the Fair Trading Act 1986 applies, with all necessary modifications, in relation to any proceedings for an offence against subsection (1) as if those proceedings were proceedings under [Part 5](../1986/121-fair-trading-act-1986.md#DLM96979) of that Act.
 
-(3) It is a defence to a prosecution for an offence against subsection [(1)](#DLM365728) if the defendant proves that the contravention of that subsection was due—
+(3) It is a defence to a prosecution for an offence against subsection (1) if the defendant proves that the contravention of that subsection was due—
 
 - (a) to a reasonable mistake; or
 - (b) to reasonable reliance on information supplied by another person.
@@ -800,15 +803,15 @@ unless the first-mentioned person or, as the case requires, that other person is
 
 (1) A person commits an offence—
 
-- (a) who, for gain or reward (whether direct or indirect) and not being a lawyer or an incorporated law firm, carries out work of a kind described in paragraph (a) of the definition of **reserved areas of work** (as set out in section 6); or
-- (b) who, not being a lawyer, carries out work of a kind described in paragraph (b) or paragraph (c) or paragraph (d) of the definition of **reserved areas of work** (as set out in section 6).
+- (a) who, for gain or reward (whether direct or indirect) and not being a lawyer or an incorporated law firm, carries out work of a kind described in paragraph (a) of the definition of reserved areas of work (as set out in [section 6](#DLM364948)); or
+- (b) who, not being a lawyer, carries out work of a kind described in paragraph (b) or paragraph (c) or paragraph (d) of the definition of reserved areas of work (as set out in [section 6](#DLM364948)).
 
 (1A) For the purposes of subsection (1), an employer organisation or a union does not carry out work of the kind referred to in paragraph (a) or (b) of that subsection merely because—
 
 - (a) the employer organisation employs a lawyer who carries out work of that kind for members of the organisation, whether or not the organisation receives any gain or reward for that work:
 - (b) the union employs a lawyer who carries out work of that kind for members of the union, whether or not the union receives any gain or reward for that work.
 
-(2) This section is subject to the exceptions set out in sections [25(2)](#DLM365730) and [27](#DLM365736).
+(2) This section is subject to the exceptions set out in [sections 25(2)](#DLM365730) and [27](#DLM365736).
 
 <details><summary>Amendment history</summary>
 
@@ -820,7 +823,7 @@ unless the first-mentioned person or, as the case requires, that other person is
 
 #### 25 Lawyers of other jurisdictions
 
-(1) Nothing in sections [21 to 24](#DLM365726) prevents a person who is a member of the legal profession of a country outside New Zealand, but who does not hold any type of admission, enrolment, or practising certificate under this Act,—
+(1) Nothing in [sections 21 to 24](#DLM365726) prevents a person who is a member of the legal profession of a country outside New Zealand, but who does not hold any type of admission, enrolment, or practising certificate under this Act,—
 
 - (a) from providing in New Zealand legal services that do not involve carrying out work in any of the reserved areas of work; or
 - (b) from doing any work, or transacting any business, in New Zealand if that work is business concerning—
@@ -830,17 +833,17 @@ unless the first-mentioned person or, as the case requires, that other person is
   - (i) the law of a country or territory outside New Zealand; or
   - (ii) international law.
 
-(2) Nothing in sections [21 to 24](#DLM365726) prevents a person who is a member of the legal profession of a country outside New Zealand, but who does not hold any type of admission, enrolment, or practising certificate under this Act, from describing himself or herself in accordance with any of the terms specified in section [21(1)(b)](#DLM365726) if—
+(2) Nothing in [sections 21 to 24](#DLM365726) prevents a person who is a member of the legal profession of a country outside New Zealand, but who does not hold any type of admission, enrolment, or practising certificate under this Act, from describing himself or herself in accordance with any of the terms specified in section 21(1)(b) if—
 
 - (a) the person is able to practise under such a description in a country outside New Zealand; and
 - (b) the description incorporates a reference to the country in which the person is able to practise under that description and the fact that the ability to practise under such a description is connected with that country or territory; and
-- (c) the use of the description by the person does not contravene any of the provisions of Part [1](../1986/121-fair-trading-act-1986.md#DLM96901) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) and, in particular, does not contravene section [11](../1986/121-fair-trading-act-1986.md#DLM96905) or section [13(b)](../1986/121-fair-trading-act-1986.md#DLM96908) of that Act.
+- (c) the use of the description by the person does not contravene any of the provisions of [Part 1](../1986/121-fair-trading-act-1986.md#DLM96901) of the Fair Trading Act 1986 and, in particular, does not contravene [section 11](../1986/121-fair-trading-act-1986.md#DLM96905) or [section 13(b)](../1986/121-fair-trading-act-1986.md#DLM96908) of that Act.
 
 <a id="DLM365731"></a>
 
 #### 26 Drafting court documents
 
-(1) A person commits an offence who, for gain or reward (whether direct or indirect) and not being an authorised person within the meaning of subsection [(2)](#DLM365731) drafts, settles, or revises for or on behalf of any person who is a party to proceedings before any court or tribunal or who proposes to intervene in, or become a party to, any such proceedings any document that is to be filed in those proceedings.
+(1) A person commits an offence who, for gain or reward (whether direct or indirect) and not being an authorised person within the meaning of subsection (2) drafts, settles, or revises for or on behalf of any person who is a party to proceedings before any court or tribunal or who proposes to intervene in, or become a party to, any such proceedings any document that is to be filed in those proceedings.
 
 (2) In this section,—
 
@@ -850,69 +853,69 @@ unless the first-mentioned person or, as the case requires, that other person is
 - (b) a person who is entitled under an Act to draft, settle, or revise a document that is to be filed in those proceedings; or
 - (c) a person acting under the supervision of a lawyer
 
-**document** does not include any special document or class of document that is declared by the Governor-General by Order in Council to be a document or class of document to which subsection [(1)](#DLM365731) does not apply.
+**document** does not include any special document or class of document that is declared by the Governor-General by Order in Council to be a document or class of document to which subsection (1) does not apply.
 
-(3) This section is subject to the exceptions set out in section [27](#DLM365736).
+(3) This section is subject to the exceptions set out in [section 27](#DLM365736).
 
 <a id="DLM365736"></a>
 
 #### 27 Exceptions to sections 21, 22, 24, and 26
 
-(1) Sections [21](#DLM365726), [22](#DLM365727), [24](#DLM365729), and [26](#DLM365731) do not prevent—
+(1) [Sections 21](#DLM365726), [22](#DLM365727), [24](#DLM365729), and [26](#DLM365731) do not prevent—
 
 - (a) any person from representing himself or herself in proceedings before any court or tribunal; or
 - (b) any person from appearing as an advocate, or representing any other person before any court or tribunal if the appearance or representation is allowed or required—
   - (i) by any Act or regulations; or
   - (ii) by the court or tribunal; or
-- (c) any person who may, in accordance with paragraph [(b)](#DLM365736), appear in any proceedings as an advocate or representative from—
+- (c) any person who may, in accordance with paragraph (b), appear in any proceedings as an advocate or representative from—
   - (i) giving advice in relation to those proceedings; or
   - (ii) giving assistance in drafting, settling, or revising documents for filing in those proceedings.
 
-(2) Sections [21](#DLM365726), [24](#DLM365729), and [26](#DLM365731) do not prevent any person who works in a community law centre or who is employed by a community law centre from giving to a person who is or intends to be a litigant in person in any proceedings—
+(2) [Sections 21](#DLM365726), [24](#DLM365729), and [26](#DLM365731) do not prevent any person who works in a community law centre or who is employed by a community law centre from giving to a person who is or intends to be a litigant in person in any proceedings—
 
 - (a) advice in relation to those proceedings; or
 - (b) assistance in drafting, settling, or revising documents for filing in those proceedings.
 
-(3) A person does not commit an offence against any provision of sections [21](#DLM365726), [22](#DLM365727), [24](#DLM365729), and [26](#DLM365731) by reason only of filling in, on behalf of any other person, a printed form required for the purposes of any proceedings before any court or tribunal if—
+(3) A person does not commit an offence against any provision of [sections 21](#DLM365726), [22](#DLM365727), [24](#DLM365729), and [26](#DLM365731) by reason only of filling in, on behalf of any other person, a printed form required for the purposes of any proceedings before any court or tribunal if—
 
 - (a) the printed form is either—
   - (i) a form prescribed for the purpose of the proceedings; or
-  - (ii) a form prepared by a person who, at the time when it was prepared, was an authorised person within the meaning of section [26(2)](#DLM365731); and
-- (b) it is reasonable to expect that the form could be properly completed by persons who were not authorised persons within the meaning of section [26(2)](#DLM365731); and
+  - (ii) a form prepared by a person who, at the time when it was prepared, was an authorised person within the meaning of [section 26(2)](#DLM365731); and
+- (b) it is reasonable to expect that the form could be properly completed by persons who were not authorised persons within the meaning of [section 26(2)](#DLM365731); and
 - (c) no charge is made, directly or indirectly, for the filling in of the form or any service in relation to the filling in of the form.
 
-(4) Sections [24](#DLM365729) and [26](#DLM365731) do not prevent a statutory officer or Crown organisation, or any employee of a statutory officer or Crown organisation,—
+(4) [Sections 24](#DLM365729) and [26](#DLM365731) do not prevent a statutory officer or Crown organisation, or any employee of a statutory officer or Crown organisation,—
 
 - (a) from discharging any of his, her, or its duties, or exercising any of his, her, or its powers, under any enactment; or
 - (b) from doing any thing that is intended to facilitate, or is conducive or incidental to, the discharge of the functions conferred on the statutory officer or Crown organisation by any enactment.
 
-(5) Section [24](#DLM365729) does not prevent a conveyancing practitioner from providing conveyancing services.
+(5) [Section 24](#DLM365729) does not prevent a conveyancing practitioner from providing conveyancing services.
 
 <a id="DLM365737"></a>
 
 #### 28 Proceedings in respect of offences against any provision of sections 21 to 24
 
-(1) An information in respect of an offence against any provision of sections [21 to 24](#DLM365726) may be laid only—
+(1) An information in respect of an offence against any provision of [sections 21 to 24](#DLM365726) may be laid only—
 
 - (a) by the President of the New Zealand Law Society; or
 - (b) by a person authorised by the Council of the New Zealand Law Society to lay that information.
 
-(2) In any proceedings for an offence against any provision of sections [21 to 24](#DLM365726), a certificate purporting to be signed by the executive director of the New Zealand Law Society or a person authorised by the Council of the New Zealand Law Society to sign that certificate and stating that at any time or during any period specified in the certificate any person was not, and was not deemed to be, the holder of a current practising certificate as a barrister, or as a barrister and solicitor, as the case may require,—
+(2) In any proceedings for an offence against any provision of [sections 21 to 24](#DLM365726), a certificate purporting to be signed by the executive director of the New Zealand Law Society or a person authorised by the Council of the New Zealand Law Society to sign that certificate and stating that at any time or during any period specified in the certificate any person was not, and was not deemed to be, the holder of a current practising certificate as a barrister, or as a barrister and solicitor, as the case may require,—
 
 - (a) is admissible in evidence; and
 - (b) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in it.
 
-(3) The production of a certificate for the purposes of subsection [(2)](#DLM365737) purporting to be signed by the executive director of the New Zealand Law Society or a person authorised by the Council of the New Zealand Law Society to sign that certificate is prima facie evidence of the certificate without proof of the signature of the person purporting to have signed it.
+(3) The production of a certificate for the purposes of subsection (2) purporting to be signed by the executive director of the New Zealand Law Society or a person authorised by the Council of the New Zealand Law Society to sign that certificate is prima facie evidence of the certificate without proof of the signature of the person purporting to have signed it.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [56(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 56(5), (6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365738"></a>
 
 #### 29 Contempt of court
 
-A person who, in contravention of section [21](#DLM365726), acts as a barrister or as a solicitor in any court is guilty of both an offence against that section and a contempt of that court.
+A person who, in contravention of [section 21](#DLM365726), acts as a barrister or as a solicitor in any court is guilty of both an offence against that section and a contempt of that court.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365739"></a>
 
@@ -935,29 +938,29 @@ A person who, in contravention of section [21](#DLM365726), acts as a barrister 
 
 (6) A lawyer commits an offence who, in contravention of this section, commences practice on his or her own account.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365740"></a>
 
 #### 31 Exceptions to section 30
 
-(1) Despite anything in section [30](#DLM365739), a lawyer may, at any time, commence practice on his or her own account, whether in partnership or otherwise, if, immediately before the commencement of this section, he or she would have been entitled to do so under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) had this Act not been passed; and, for the purposes of this subsection, section [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act has effect as if it had not been repealed.
+(1) Despite anything in [section 30](#DLM365739), a lawyer may, at any time, commence practice on his or her own account, whether in partnership or otherwise, if, immediately before the commencement of this section, he or she would have been entitled to do so under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) had this Act not been passed; and, for the purposes of this subsection, [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act has effect as if it had not been repealed.
 
-(2) Section [30](#DLM365739) does not restrict the right of a lawyer—
+(2) [Section 30](#DLM365739) does not restrict the right of a lawyer—
 
 - (a) to practise as a barrister and solicitor on his or her own account, if at any time previously (whether before or after the commencement of this section) he or she has lawfully practised on his or her own account as a solicitor or as a barrister and solicitor; or
 - (b) to resume practice as a barrister on his or her own account, if at any time previously (whether before or after the commencement of this section) he or she has lawfully practised as a barrister on his or her own account.
 
-(3) Despite subsection [(2)](#DLM365740), if,—
+(3) Despite subsection (2), if,—
 
-- (a) in the case of a lawyer to whom subsection [(2)(a)](#DLM365740) applies, more than 10 years have elapsed since that lawyer last practised on his or her own account as a solicitor or as a barrister and solicitor; or
-- (b) in the case of a lawyer to whom subsection [(2)(b)](#DLM365740) applies, more than 10 years have elapsed since that lawyer last practised on his or her own account as a barrister,—
+- (a) in the case of a lawyer to whom subsection (2)(a) applies, more than 10 years have elapsed since that lawyer last practised on his or her own account as a solicitor or as a barrister and solicitor; or
+- (b) in the case of a lawyer to whom subsection (2)(b) applies, more than 10 years have elapsed since that lawyer last practised on his or her own account as a barrister,—
 
 that lawyer is not entitled to practise on his or her own account as a barrister and solicitor or as a barrister until he or she has received adequate instruction to the satisfaction of the Council of the New Zealand Law Society in the duties of a barrister and solicitor or of a barrister, as the case may require.
 
-(4) Section [30](#DLM365739) does not restrict the right of a lawyer who is not entitled to practise on his or her own account, to act in any community law centre whose employing body comprises one or more lawyers qualified to practise on his or her own account, under the direct supervision of a lawyer qualified to practise on his or her own account and employed by that community law centre, or with the approval of the Legal Services Agency.
+(4) [Section 30](#DLM365739) does not restrict the right of a lawyer who is not entitled to practise on his or her own account, to act in any community law centre whose employing body comprises 1 or more lawyers qualified to practise on his or her own account, under the direct supervision of a lawyer qualified to practise on his or her own account and employed by that community law centre, or with the approval of the Legal Services Agency.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [55(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 55(7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Conveyancing services
 
@@ -967,9 +970,9 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 
 (1) A person commits an offence who, not being a lawyer or an incorporated law firm or a conveyancing practitioner or an incorporated conveyancing firm, provides conveyancing services in New Zealand and describes himself or herself as a lawyer, a conveyancing practitioner, a conveyancer, or a land broker.
 
-(2) For the purposes of subsection [(1)](#DLM365742), a person describes himself or herself as a lawyer not only if he or she describes himself or herself as a lawyer but also if he or she uses, in describing himself or herself, any of the terms specified in subparagraphs [(ii) to (viii)](#DLM365726) of section 21(1)(b).
+(2) For the purposes of subsection (1), a person describes himself or herself as a lawyer not only if he or she describes himself or herself as a lawyer but also if he or she uses, in describing himself or herself, any of the terms specified in subparagraphs (ii) to (viii) of [section 21(1)(b)](#DLM365726).
 
-(3) This section is subject to the exceptions set out in section [36](#DLM365747) or section [388(3)](#DLM367898).
+(3) This section is subject to the exceptions set out in [section 36](#DLM365747) or [section 388(3)](#DLM367898).
 
 <a id="DLM365743"></a>
 
@@ -977,32 +980,32 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 
 (1) A person commits an offence who, not being a lawyer or an incorporated law firm or a conveyancing practitioner or an incorporated conveyancing firm, uses, in connection with his or her business, employment, or profession, any words, initials, abbreviations of words, symbols, or representations intended or likely to cause any other person to believe that the person is qualified to undertake conveyancing.
 
-(2) This section is subject to the exceptions set out in section [36](#DLM365747) or section [388(3)](#DLM367898).
+(2) This section is subject to the exceptions set out in [section 36](#DLM365747) or [section 388(3)](#DLM367898).
 
 <a id="DLM365744"></a>
 
 #### 34 Proceedings in respect of offence against section 32 or section 33
 
-(1) An information in respect of an offence against section [32](#DLM365742) or section [33](#DLM365743) may be laid only—
+(1) An information in respect of an offence against [section 32](#DLM365742) or [section 33](#DLM365743) may be laid only—
 
 - (a) by the President of the New Zealand Law Society; or
 - (b) by the President of the New Zealand Society of Conveyancers; or
 - (c) by a person authorised by the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers to lay that information.
 
-(2) In any proceedings for an offence against section [32](#DLM365742) or section [33](#DLM365743), a certificate of any of the following kinds is admissible in evidence and is, in the absence of proof to the contrary, sufficient evidence of the matters stated in it:
+(2) In any proceedings for an offence against [section 32](#DLM365742) or [section 33](#DLM365743), a certificate of any of the following kinds is admissible in evidence and is, in the absence of proof to the contrary, sufficient evidence of the matters stated in it:
 
 - (a) a certificate purporting to be signed by the executive director of the New Zealand Law Society or a person authorised by the Council of the New Zealand Law Society to sign that certificate and stating that at any time or during any period specified in the certificate any person was not, and was not deemed to be, the holder of a current practising certificate as a barrister, or as a barrister and solicitor, as the case may require:
 - (b) a certificate purporting to be signed by the executive director of the New Zealand Society of Conveyancers or a person authorised by the Council of the New Zealand Society of Conveyancers to sign that certificate and stating that at any time or during any period specified in the certificate any person was not, and was not deemed to be, the holder of a current practising certificate as a conveyancing practitioner.
 
-(3) The production of a certificate for the purposes of subsection [(2)](#DLM365744) purporting to be signed by the executive director of the New Zealand Law Society or by a person authorised by the Council of the New Zealand Law Society to sign that certificate or by the executive director of the New Zealand Society of Conveyancers or by a person authorised by the Council of the New Zealand Society of Conveyancers to sign that certificate is prima facie evidence of the certificate without proof of the signature of the person purporting to have signed it.
+(3) The production of a certificate for the purposes of subsection (2) purporting to be signed by the executive director of the New Zealand Law Society or by a person authorised by the Council of the New Zealand Law Society to sign that certificate or by the executive director of the New Zealand Society of Conveyancers or by a person authorised by the Council of the New Zealand Society of Conveyancers to sign that certificate is prima facie evidence of the certificate without proof of the signature of the person purporting to have signed it.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [56(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 56(5), (6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365745"></a>
 
 #### 35 Practice of conveyancing
 
-(1) A person commits an offence who, for gain or reward (whether direct or indirect) and not being an authorised person within the meaning of subsection [(2)](#DLM365745), provides conveyancing services to any other person.
+(1) A person commits an offence who, for gain or reward (whether direct or indirect) and not being an authorised person within the meaning of subsection (2), provides conveyancing services to any other person.
 
 (2) In this section, **authorised person** means—
 
@@ -1012,43 +1015,43 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 - (d) an incorporated conveyancing firm; or
 - (e) a person acting under the supervision of a lawyer or conveyancing practitioner.
 
-(3) This section is subject to the exceptions set out in section [36](#DLM365747) or section [388(5)](#DLM367898).
+(3) This section is subject to the exceptions set out in [section 36](#DLM365747) or [section 388(5)](#DLM367898).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 65(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365747"></a>
 
 #### 36 Exceptions to sections 32, 33, and 35
 
-(1) Sections [32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent any person from preparing for or on behalf of any other person any tenancy agreement or agreement evidencing a tenancy if—
+(1) [Sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent any person from preparing for or on behalf of any other person any tenancy agreement or agreement evidencing a tenancy if—
 
 - (a) the tenancy is for a term of 12 months or less; and
 - (b) no right of renewal is conferred on the tenant by the agreement.
 
-(2) Sections [32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent any real estate agent who holds a licence in force under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)—
+(2) [Sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent any real estate agent who holds a licence in force under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)—
 
 - (a) from preparing any agreement for sale and purchase of land or any interest in land or of the goodwill of a business or of chattels; or
-- (b) from giving advice about legal rights and obligations that is incidental to the preparing of an agreement of the kind referred to in paragraph [(a)](#DLM365747).
+- (b) from giving advice about legal rights and obligations that is incidental to the preparing of an agreement of the kind referred to in paragraph (a).
 
-(3) Sections [32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent a patent attorney from drawing, preparing, or reviewing—
+(3) [Sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) do not prevent a patent attorney from drawing, preparing, or reviewing—
 
 - (a) those provisions of any conveyance, deed, or agreement that relate to intellectual property rights; or
 - (b) any conveyance, deed, or agreement by which only intellectual property rights are assigned.
 
-(4) A person does not commit an offence against any provision of sections [32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) by reason only of preparing, on behalf of any other person, any conveyance, deed, or agreement that is prepared by filling in a printed form if—
+(4) A person does not commit an offence against any provision of [sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) by reason only of preparing, on behalf of any other person, any conveyance, deed, or agreement that is prepared by filling in a printed form if—
 
 - (a) the printed form is either—
   - (i) a prescribed form; or
-  - (ii) a form prepared by a person who, at the time when it was prepared, was an authorised person within the meaning of section [35(2)](#DLM365745); and
-- (b) it is reasonable to expect that the form could be properly completed by persons who were not authorised persons within the meaning of section [35(2)](#DLM365745); and
+  - (ii) a form prepared by a person who, at the time when it was prepared, was an authorised person within the meaning of [section 35(2)](#DLM365745); and
+- (b) it is reasonable to expect that the form could be properly completed by persons who were not authorised persons within the meaning of [section 35(2)](#DLM365745); and
 - (c) no charge is made, directly or indirectly, for the filling in of the form or any service in relation to the filling in of the form.
 
-(5) Section [35](#DLM365745) does not prevent a statutory officer or Crown organisation, or any employee of a statutory officer or Crown organisation,—
+(5) [Section 35](#DLM365745) does not prevent a statutory officer or Crown organisation, or any employee of a statutory officer or Crown organisation,—
 
 - (a) from discharging any of his, her, or its duties, or exercising any of his, her, or its powers, under any enactment; or
 - (b) from doing any thing that is intended to facilitate, or is conducive or incidental to, the discharge of the functions conferred on the statutory officer or Crown organisation by any enactment.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [65(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 65(1)(c), (2)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365748"></a>
 
@@ -1071,19 +1074,19 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 
 (6) A conveyancing practitioner commits an offence who, in contravention of this section, commences practice on his or her own account.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365749"></a>
 
 #### 38 Exceptions to section 37
 
-(1) Despite anything in section [37](#DLM365748), a conveyancing practitioner may, at any time, commence practice on his or her own account, whether in partnership or otherwise, if, immediately before the commencement of section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md), he or she held a licence as a landbroker under section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) Despite anything in [section 37](#DLM365748), a conveyancing practitioner may, at any time, commence practice on his or her own account, whether in partnership or otherwise, if, immediately before the commencement of [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002, he or she held a licence as a landbroker under [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
 
-(2) Section [37](#DLM365748) does not restrict the right of a conveyancing practitioner to practise as a conveyancing practitioner on his or her own account, if at any time previously (whether before or after the commencement of this section) he or she has lawfully practised on his or her own account as a landbroker or conveyancing practitioner.
+(2) [Section 37](#DLM365748) does not restrict the right of a conveyancing practitioner to practise as a conveyancing practitioner on his or her own account, if at any time previously (whether before or after the commencement of this section) he or she has lawfully practised on his or her own account as a landbroker or conveyancing practitioner.
 
-(3) Despite subsection [(2)](#DLM365749), if, in the case of a conveyancing practitioner to whom subsection [(2)](#DLM365749) applies, more than 10 years have elapsed since that conveyancing practitioner last practised on his or her own account as a landbroker or conveyancing practitioner, that conveyancing practitioner is not entitled to practise on his or her own account as a conveyancing practitioner until he or she has received adequate instruction to the satisfaction of the Council of the New Zealand Society of Conveyancers in the duties of a conveyancing practitioner.
+(3) Despite subsection (2), if, in the case of a conveyancing practitioner to whom subsection (2) applies, more than 10 years have elapsed since that conveyancing practitioner last practised on his or her own account as a landbroker or conveyancing practitioner, that conveyancing practitioner is not entitled to practise on his or her own account as a conveyancing practitioner until he or she has received adequate instruction to the satisfaction of the Council of the New Zealand Society of Conveyancers in the duties of a conveyancing practitioner.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [55(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 55(7), (8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Practising certificates
 
@@ -1095,19 +1098,19 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 
 (2) The New Zealand Society of Conveyancers, on application made to it by any person whose name is on the register of conveyancers, must issue to that person a practising certificate as a conveyancing practitioner.
 
-(3) Despite subsections [(1)](#DLM365751) and [(2)](#DLM365751), no person may hold at the same time both a practising certificate issued under subsection [(1)](#DLM365751) and a practising certificate issued under subsection [(2)](#DLM365751).
+(3) Despite subsections (1) and (2), no person may hold at the same time both a practising certificate issued under subsection (1) and a practising certificate issued under subsection (2).
 
-(4) Despite subsections [(1)](#DLM365751) and [(2)](#DLM365751), the society to which the application is made—
+(4) Despite subsections (1) and (2), the society to which the application is made—
 
 - (a) may decline to issue a practising certificate to a person until that person has paid to it any fees and levies then payable by that person under this Act or under any rules made or resolutions passed under this Act; and
 - (b) may refuse to issue a practising certificate to a person—
-  - (i) on the ground that the person does not meet the criteria prescribed by practice rules made under section [94(a)](#DLM366122); or
-  - (ii) on the ground set out in section [41(1)](#DLM365753), namely, that the person is not a fit and proper person to hold a practising certificate; and
-- (c) may refuse to issue a practising certificate to a person who, under section [19](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792), seeks the issue of the practising certificate, if that person does not meet the requirements that apply, under section [17](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411297) of the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792), in relation to an individual who seeks the issue of a practising certificate of the kind sought.
+  - (i) on the ground that the person does not meet the criteria prescribed by practice rules made under [section 94(a)](#DLM366122); or
+  - (ii) on the ground set out in [section 41(1)](#DLM365753), namely, that the person is not a fit and proper person to hold a practising certificate; and
+- (c) may refuse to issue a practising certificate to a person who, under [section 19](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997, seeks the issue of the practising certificate, if that person does not meet the requirements that apply, under [section 17](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411297) of the Trans-Tasman Mutual Recognition Act 1997, in relation to an individual who seeks the issue of a practising certificate of the kind sought.
 
 (5) A person who is suspended from practice must deposit his or her current practising certificate (if any) with the society that issued the certificate.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [59(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [59(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365752"></a>
 
@@ -1115,7 +1118,7 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 
 If a person who holds a practising certificate applies for a practising certificate for a further period and pays the prescribed fees and levies, and is otherwise entitled under this Act to the issue of the practising certificate applied for, that person is, until the certificate applied for is received by that person, or that person receives written notice that his or her application for a practising certificate has been refused, whichever first occurs, to be treated, for the purposes of this Act, as if that person were the holder of the practising certificate applied for.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [56(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 56(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365753"></a>
 
@@ -1125,21 +1128,21 @@ If a person who holds a practising certificate applies for a practising certific
 
 (2) For the purposes of determining whether or not a person is a fit and proper person to hold a practising certificate, the regulatory society may take into account any matters it considers relevant and, in particular, may take into account any of the following matters:
 
-- (a) in the case of lawyers, any of the matters that may be taken into account under section [55](#DLM365774) for the purpose of determining whether or not a person is a fit and proper person to be admitted as a barrister and solicitor of the High Court:
-- (b) in the case of conveyancing practitioners, any of the matters that may be taken into account under section [83](#DLM366109) for the purpose of determining whether or not a person is a fit and proper person to be granted registration as a conveyancer:
+- (a) in the case of lawyers, any of the matters that may be taken into account under [section 55](#DLM365774) for the purpose of determining whether or not a person is a fit and proper person to be admitted as a barrister and solicitor of the High Court:
+- (b) in the case of conveyancing practitioners, any of the matters that may be taken into account under [section 83](#DLM366109) for the purpose of determining whether or not a person is a fit and proper person to be granted registration as a conveyancer:
 - (c) the person has obtained a practising certificate because of incorrect or misleading information:
 - (d) the person has contravened a condition of a practising certificate held by the person:
 - (e) the person has contravened this Act or a corresponding law:
 - (f) the person has contravened an order of the Disciplinary Tribunal or a corresponding tribunal:
-- (g) the person has not undertaken any ongoing legal education required by practice rules made pursuant to section [97(1)(b)](#DLM366125) or section [98(1)(c)](#DLM366126):
+- (g) the person has not undertaken any ongoing legal education required by practice rules made pursuant to [section 97(1)(b)](#DLM366125) or [section 98(1)(c)](#DLM366126):
 - (h) without limiting any other paragraph,—
   - (i) the person's name has been removed from a foreign roll or a foreign register; or
   - (ii) the person has failed to pay a required contribution or levy to the Lawyers' Fidelity Fund or the Conveyancing Practitioners' Fidelity Fund; or
-  - (iii) the person does not hold any professional indemnity insurance required by rules made under section [99](#DLM366127) or is otherwise in breach of any such rules; or
+  - (iii) the person does not hold any professional indemnity insurance required by rules made under [section 99](#DLM366127) or is otherwise in breach of any such rules; or
   - (iv) the person has failed to pay any costs or expenses for which the person is liable under this Act or any regulations, rules, or resolutions made under this Act:
 - (i) any other matters the regulatory society thinks appropriate.
 
-(3) A person may be considered to be a fit and proper person to hold a practising certificate even though the person is within any of the categories of the matters referred to in subsection [(2)](#DLM365753), if the regulatory society considers that the circumstances warrant the determination.
+(3) A person may be considered to be a fit and proper person to hold a practising certificate even though the person is within any of the categories of the matters referred to in subsection (2), if the regulatory society considers that the circumstances warrant the determination.
 
 (4) If a matter was—
 
@@ -1148,10 +1151,10 @@ If a person who holds a practising certificate applies for a practising certific
 
 the matter cannot be taken into account as a ground for refusing to issue a practising certificate, unless later disclosures demonstrate that the matter is part of a course of conduct that may warrant refusal.
 
-(5) Subsection [(2)](#DLM365753) does not limit—
+(5) Subsection (2) does not limit—
 
 - (a) the grounds on which it may be determined whether or not a person is a fit and proper person to hold a practising certificate; or
-- (b) the criteria that may be prescribed under section [94(a)](#DLM366122).
+- (b) the criteria that may be prescribed under [section 94(a)](#DLM366122).
 
 (6) In this section, **regulatory society** means—
 
@@ -1164,12 +1167,12 @@ the matter cannot be taken into account as a ground for refusing to issue a prac
 
 (1) A person may appeal to the Disciplinary Tribunal against any decision of the New Zealand Law Society or the New Zealand Society of Conveyancers to decline to issue, or to refuse to issue, a practising certificate to the person.
 
-(2) Every appeal under subsection [(1)](#DLM365755)—
+(2) Every appeal under subsection (1)—
 
 - (a) must be by way of rehearing; and
-- (b) must be made within such time and in such form as may be prescribed by the Disciplinary Tribunal under section [227(g)](#DLM366780).
+- (b) must be made within such time and in such form as may be prescribed by the Disciplinary Tribunal under [section 227(g)](#DLM366780).
 
-(3) On hearing an appeal under subsection [(1)](#DLM365755), the Disciplinary Tribunal may confirm, reverse, or modify the decision appealed against.
+(3) On hearing an appeal under subsection (1), the Disciplinary Tribunal may confirm, reverse, or modify the decision appealed against.
 
 ### Injunctions
 
@@ -1179,14 +1182,14 @@ the matter cannot be taken into account as a ground for refusing to issue a prac
 
 The High Court or a District Court may, on the application of any person (including the New Zealand Law Society or the New Zealand Society of Conveyancers), grant an injunction restraining a person from engaging in conduct that constitutes or would constitute any of the following:
 
-- (a) a contravention of any of the provisions of sections [21](#DLM365726), [22](#DLM365727), [23](#DLM365728), [24](#DLM365729), [26](#DLM365731), [30(6)](#DLM365739), [32](#DLM365742), [33](#DLM365743), [35](#DLM365745), and [37(6)](#DLM365748):
+- (a) a contravention of any of the provisions of [sections 21](#DLM365726), [22](#DLM365727), [23](#DLM365728), [24](#DLM365729), [26](#DLM365731), [30(6)](#DLM365739), [32](#DLM365742), [33](#DLM365743), [35](#DLM365745), and [37(6)](#DLM365748):
 - (b) an attempt to contravene such a provision:
 - (c) aiding, abetting, counselling, or procuring any other person to contravene such a provision:
 - (d) inducing, or attempting to induce, any other person, whether by threats, promises, or otherwise, to contravene such a provision:
 - (e) being in any way (whether directly or indirectly) knowingly concerned in, or party to, the contravention by any other person of such a provision:
 - (f) conspiring with any other person to contravene such a provision.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [81](../1986/5-commerce-act-1986.md#DLM89466)
+1986 No 5 [s 81](../1986/5-commerce-act-1986.md#DLM89466)
 
 ### Appointment of agent to conduct sole practice or act as board of incorporated firm
 
@@ -1194,28 +1197,28 @@ The High Court or a District Court may, on the application of any person (includ
 
 #### 44 Practitioners to whom Schedule 1 applies
 
-(1) Schedule [1](#DLM368106) applies to—
+(1) [Schedule 1](#DLM368106) applies to—
 
 - (a) every lawyer who holds a practising certificate as a barrister and solicitor and who is providing legal services in New Zealand on his or her own account without partners:
 - (b) every lawyer who is the only director of an incorporated law firm:
 - (c) every conveyancing practitioner who is providing conveyancing services in New Zealand on his or her own account without partners:
 - (d) every conveyancing practitioner who is the only director of an incorporated conveyancing firm.
 
-(2) For the purposes of this section, a practitioner does not practise on his or her own account without partners only by reason of the application to that practitioner of section [30(2)](#DLM365739) or section [37(2)](#DLM365748).
+(2) For the purposes of this section, a practitioner does not practise on his or her own account without partners only by reason of the application to that practitioner of [section 30(2)](#DLM365739) or [section 37(2)](#DLM365748).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365760"></a>
 
 #### 45 Offences
 
-Without prejudice to Schedule [1](#DLM368106) or any of the provisions of this Part, a practitioner to whom Schedule [1](#DLM368106) applies commits an offence if, without lawful justification or excuse, he or she—
+Without prejudice to [Schedule 1](#DLM368106) or any of the provisions of this Part, a practitioner to whom Schedule 1 applies commits an offence if, without lawful justification or excuse, he or she—
 
-- (a) fails to give a power of attorney in accordance with clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120) of Schedule 1, as the case may require; or
-- (b) revokes a power of attorney otherwise than in accordance with clause [14](#DLM368129) of Schedule 1; or
-- (c) fails to give a notice under clause [20](#DLM368135) of Schedule 1.
+- (a) fails to give a power of attorney in accordance with [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120) of Schedule 1, as the case may require; or
+- (b) revokes a power of attorney otherwise than in accordance with [clause 14](#DLM368129) of Schedule 1; or
+- (c) fails to give a notice under [clause 20](#DLM368135) of Schedule 1.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Penalty
 
@@ -1223,7 +1226,7 @@ Without prejudice to Schedule [1](#DLM368106) or any of the provisions of this P
 
 #### 46 Penalty
 
-A person who commits an offence against section [21](#DLM365726) or section [22](#DLM365727) or section [23](#DLM365728) or section [24](#DLM365729) or section [26](#DLM365731) or section [30(6)](#DLM365739) or section [32](#DLM365742) or section [33](#DLM365743) or section [35](#DLM365745) or section [37(6)](#DLM365748) or section [45](#DLM365760) is liable on summary conviction,—
+A person who commits an offence against [section 21](#DLM365726) or [section 22](#DLM365727) or [section 23](#DLM365728) or [section 24](#DLM365729) or [section 26](#DLM365731) or [section 30(6)](#DLM365739) or [section 32](#DLM365742) or [section 33](#DLM365743) or [section 35](#DLM365745) or [section 37(6)](#DLM365748) or [section 45](#DLM365760) is liable on summary conviction,—
 
 - (a) in the case of a natural person, to a fine not exceeding $50,000:
 - (b) in the case of a corporation, to a fine not exceeding $150,000.
@@ -1236,18 +1239,18 @@ A person who commits an offence against section [21](#DLM365726) or section [22]
 
 This Part does not limit or affect—
 
-- (a) section [168](../1999/142-animal-welfare-act-1999.md#DLM51919) of the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663); or
-- (b) section [142](../1971/53-armed-forces-discipline-act-1971.md#DLM403622) of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062); or
-- (c) sections [323](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) and [324](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154036) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
-- (d) section [4A(3)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); or
-- (e) section [214(1)](../1994/143-copyright-act-1994.md#DLM346884) of the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633); or
-- (f) section [40](../1953/65-designs-act-1953.md#DLM281771) of the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070); or
-- (g) section [38](../1988/110-disputes-tribunals-act-1988.md#DLM133688) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281); or
-- (h) section [236](../2000/24-employment-relations-act-2000.md#DLM61477) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316); or
-- (i) section [108(3)](../1993/82-human-rights-act-1993.md#DLM305414) of the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211); or
-- (j) section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md); or
-- (k) section [37](../1957/87-summary-proceedings-act-1957.md#DLM311635) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
-- (l) section [190](../2002/49-trade-marks-act-2002.md#DLM165237) of the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239).
+- (a) [section 168](../1999/142-animal-welfare-act-1999.md#DLM51919) of the Animal Welfare Act 1999; or
+- (b) [section 142](../1971/53-armed-forces-discipline-act-1971.md#DLM403622) of the Armed Forces Discipline Act 1971; or
+- (c) [sections 323](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) and [324](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154036) of the Children, Young Persons, and Their Families Act 1989; or
+- (d) [section 4A(3)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150) of the Commissions of Inquiry Act 1908; or
+- (e) [section 214(1)](../1994/143-copyright-act-1994.md#DLM346884) of the Copyright Act 1994; or
+- (f) [section 40](../1953/65-designs-act-1953.md#DLM281771) of the Designs Act 1953; or
+- (g) [section 38](../1988/110-disputes-tribunals-act-1988.md#DLM133688) of the Disputes Tribunals Act 1988; or
+- (h) [section 236](../2000/24-employment-relations-act-2000.md#DLM61477) of the Employment Relations Act 2000; or
+- (i) [section 108(3)](../1993/82-human-rights-act-1993.md#DLM305414) of the Human Rights Act 1993; or
+- (j) [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953; or
+- (k) [section 37](../1957/87-summary-proceedings-act-1957.md#DLM311635) of the Summary Proceedings Act 1957; or
+- (l) [section 190](../2002/49-trade-marks-act-2002.md#DLM165237) of the Trade Marks Act 2002.
 
 <a id="DLM365765"></a>
 
@@ -1263,7 +1266,7 @@ This Part does not limit or affect—
 
 (2) Subject to this Act and to any order made under it, and to the express provisions of any other enactment, every person admitted as a barrister and solicitor is entitled, while his or her qualification continues, to practise in or before any court or tribunal.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 43(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365768"></a>
 
@@ -1275,18 +1278,18 @@ This Part does not limit or affect—
 
 - (a) have all the qualifications for admission prescribed or required by the New Zealand Council of Legal Education; and
 - (b) are fit and proper persons to be admitted as barristers and solicitors of the High Court; and
-- (c) meet the criteria prescribed by rules made under section [54](#DLM365773).
+- (c) meet the criteria prescribed by rules made under [section 54](#DLM365773).
 
 (3) The second category is persons who—
 
 - (a) have been admitted as a barrister, solicitor, barrister and solicitor, advocate, or attorney by the superior court of any other country; and
 - (b) have all the qualifications prescribed or required by the New Zealand Council of Legal Education in consultation with the Council of the New Zealand Law Society; and
 - (c) are fit and proper persons to be admitted as barristers and solicitors of the High Court; and
-- (d) meet the criteria prescribed by rules made under section [54](#DLM365773).
+- (d) meet the criteria prescribed by rules made under [section 54](#DLM365773).
 
-(4) The third category is persons who have been issued with a certificate by a Registrar stating that the candidate has given notice under section [19](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) to the Registrar acting as a local registration authority under that Act.
+(4) The third category is persons who have been issued with a certificate by a Registrar stating that the candidate has given notice under [section 19](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997 to the Registrar acting as a local registration authority under that Act.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365769"></a>
 
@@ -1296,34 +1299,34 @@ This Part does not limit or affect—
 
 (2) A document purporting to be signed by the chief executive of the New Zealand Council of Legal Education, or his or her delegate, and certifying that a candidate has all the qualifications for admission prescribed or required by the New Zealand Council of Legal Education is, in the absence of proof to the contrary, sufficient evidence of that fact.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365770"></a>
 
 #### 51 Evidence of suitability
 
-A certificate purporting to be signed by the executive director of the New Zealand Law Society, or a person authorised for the purpose, by name or office, by the Council of the New Zealand Law Society, and certifying that a candidate is both a fit and proper person to be admitted as a barrister and solicitor of the High Court and a person who meets the criteria prescribed by rules made under section [54](#DLM365773) is, in the absence of proof to the contrary, sufficient evidence of those facts.
+A certificate purporting to be signed by the executive director of the New Zealand Law Society, or a person authorised for the purpose, by name or office, by the Council of the New Zealand Law Society, and certifying that a candidate is both a fit and proper person to be admitted as a barrister and solicitor of the High Court and a person who meets the criteria prescribed by rules made under [section 54](#DLM365773) is, in the absence of proof to the contrary, sufficient evidence of those facts.
 
 <a id="DLM365771"></a>
 
 #### 52 Admission
 
-(1) A candidate seeking admission on the ground that he or she is qualified under section [49(2)](#DLM365768) or [(3)](#DLM365768) must apply to the High Court in accordance with this Act and with any rules made under this Act.
+(1) A candidate seeking admission on the ground that he or she is qualified under [section 49(2) or (3)](#DLM365768) must apply to the High Court in accordance with this Act and with any rules made under this Act.
 
 (2) The High Court must make an order admitting the candidate as a barrister and solicitor of the High Court if—
 
-- (a) the High Court is satisfied that the candidate is qualified for admission under section [49(2)](#DLM365768) or [(3)](#DLM365768); and
+- (a) the High Court is satisfied that the candidate is qualified for admission under [section 49(2) or (3)](#DLM365768); and
 - (b) the candidate has taken the following oath:
 
-  I, AB, swear that I will truly and honestly conduct myself in the practice of a barrister and solicitor according to the best of my knowledge and ability.
+  “I, AB, swear that I will truly and honestly conduct myself in the practice of a barrister and solicitor according to the best of my knowledge and ability.”
 
-(3) A candidate seeking admission on the ground that he or she is qualified under section [49(4)](#DLM365768) must apply to the High Court.
+(3) A candidate seeking admission on the ground that he or she is qualified under [section 49(4)](#DLM365768) must apply to the High Court.
 
-(4) The High Court must make an order admitting the candidate as a barrister and solicitor of the High Court if the High Court is satisfied that the candidate is qualified for admission under section [49(4)](#DLM365768).
+(4) The High Court must make an order admitting the candidate as a barrister and solicitor of the High Court if the High Court is satisfied that the candidate is qualified for admission under [section 49(4)](#DLM365768).
 
-(5) Nothing in subsection [(4)](#DLM365771) or section [49(4)](#DLM365768) limits the provisions of sections [20 to 28](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411301) of the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792).
+(5) Nothing in subsection (4) or [section 49(4)](#DLM365768) limits the provisions of [sections 20 to 28](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411301) of the Trans-Tasman Mutual Recognition Act 1997.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365772"></a>
 
@@ -1342,7 +1345,7 @@ the Governor-General may, by Order in Council, order that barristers or solicito
 
 (4) By the same or any subsequent order, the Governor-General may provide for all matters authorised by this section to be prescribed, and for all matters necessary to give effect to the order and to this section.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365773"></a>
 
@@ -1352,9 +1355,9 @@ the Governor-General may, by Order in Council, order that barristers or solicito
 
 (2) Rules made under this section may prescribe non-educational criteria to be met by candidates for admission as barristers or as barristers and solicitors, which criteria may preclude the admission of a person who has, at any time, been convicted of an offence of a kind or class specified in rules made under this section or who has, at any time, been declared bankrupt.
 
-(3) Nothing in subsection [(2)](#DLM365773) limits the generality of subsection [(1)](#DLM365773).
+(3) Nothing in subsection (2) limits the generality of subsection (1).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365774"></a>
 
@@ -1386,13 +1389,13 @@ the Governor-General may, by Order in Council, order that barristers or solicito
 
 (2) The High Court or the New Zealand Law Society may determine that a person is a fit and proper person to be admitted as a barrister and solicitor even though the person—
 
-- (a) is within any of the categories mentioned in any of the paragraphs of subsection [(1)](#DLM365774); or
-- (b) does not satisfy all of the criteria prescribed by rules made under section [54](#DLM365773).
+- (a) is within any of the categories mentioned in any of the paragraphs of subsection (1); or
+- (b) does not satisfy all of the criteria prescribed by rules made under [section 54](#DLM365773).
 
-(3) Subsection [(1)](#DLM365774) does not limit—
+(3) Subsection (1) does not limit—
 
 - (a) the grounds on which it may be determined that a candidate is not a fit and proper person for admission as a barrister and solicitor; or
-- (b) the criteria that may be prescribed by rules made under section [54](#DLM365773).
+- (b) the criteria that may be prescribed by rules made under [section 54](#DLM365773).
 
 ### Roll of barristers and solicitors
 
@@ -1402,7 +1405,7 @@ the Governor-General may, by Order in Council, order that barristers or solicito
 
 Every Registrar must keep in his or her office a roll of barristers and solicitors.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365777"></a>
 
@@ -1410,7 +1413,7 @@ Every Registrar must keep in his or her office a roll of barristers and solicito
 
 On the making by the High Court of an order admitting any person as a barrister and solicitor, and on payment of the prescribed admission fee, the Registrar must place that person's name on the roll.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365778"></a>
 
@@ -1422,7 +1425,7 @@ On the making by the High Court of an order admitting any person as a barrister 
 
 (3) In each case, the Registrar must make an entry in the roll of the date and effect of the order and of the fact that it was made by the Lawyers and Conveyancers Disciplinary Tribunal or by the High Court on appeal from that Tribunal, as the case may require.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 s [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365779"></a>
 
@@ -1430,16 +1433,16 @@ On the making by the High Court of an order admitting any person as a barrister 
 
 (1) The Registrar must remove from the roll the name of a barrister and solicitor who—
 
-- (a) was admitted under section [52(4)](#DLM365771); and
+- (a) was admitted under [section 52(4)](#DLM365771); and
 - (b) had deemed registration under the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) at the time he or she was admitted,—
 
-if the Registrar receives written notice from a Registrar acting as a local registration authority that the deemed registration has ceased for a reason set out in section [28(1)(a)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411310) or section [28(1)(c) to (e)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411310) of that Act.
+if the Registrar receives written notice from a Registrar acting as a local registration authority that the deemed registration has ceased for a reason set out in [section 28(1)(a) or section 28(1)(c) to (e)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411310) of that Act.
 
 (2) The Registrar must cause to be published in the *Gazette* a notice to the effect that the name has been removed from the roll under this section.
 
 (3) The expenses incurred in publishing the notice must be paid by the person whose name is removed.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365780"></a>
 
@@ -1456,7 +1459,7 @@ if the Registrar receives written notice from a Registrar acting as a local regi
 
 (4) The expenses incurred in publishing the notice must be paid by the person whose name is removed or restored.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365781"></a>
 
@@ -1473,7 +1476,7 @@ The Council of the New Zealand Law Society may, from time to time, with the appr
 - (a) by any candidate for admission as a barrister and solicitor:
 - (b) by any person for the restoration of his or her name to the roll.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123[s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365783"></a>
 
@@ -1483,7 +1486,7 @@ The Council of the New Zealand Law Society may, from time to time, with the appr
 
 #### 63 Continuation of New Zealand Law Society
 
-(1) This section continues in being the society called the New Zealand Law Society (being the society continued in being by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and existing at the commencement of this section).
+(1) This section continues in being the society called the New Zealand Law Society (being the society continued in being by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 and existing at the commencement of this section).
 
 (2) The New Zealand Law Society is a body corporate with perpetual succession and a common seal, and, except as provided in this Act, has and may exercise—
 
@@ -1495,7 +1498,7 @@ The Council of the New Zealand Law Society may, from time to time, with the appr
 
 (3) The New Zealand Law Society may not exercise any of its rights, powers, or privileges except for the purpose of performing its functions.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 3(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365785"></a>
 
@@ -1506,7 +1509,7 @@ The New Zealand Law Society has members in accordance with its constitution and 
 - (a) impose on the members any liability in respect of any contract, debt, or other obligation made or incurred by the New Zealand Law Society; or
 - (b) confer on the members any right, title, or interest in the property of the New Zealand Law Society.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123[s 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Functions
 
@@ -1519,10 +1522,10 @@ The regulatory functions of the New Zealand Law Society are—
 - (a) to control and regulate the practice in New Zealand by barristers and by barristers and solicitors of the profession of the law:
 - (b) to uphold the fundamental obligations imposed on lawyers who provide regulated services in New Zealand:
 - (c) to monitor and enforce the provisions of this Act, and of any regulations and rules made under it, that relate to the regulation of lawyers:
-- (d) to monitor and enforce, throughout the period specified in any order made under section [390](#DLM368101), the provisions of this Act, and of any regulations and rules made under it, that relate to the regulation of conveyancers:
+- (d) to monitor and enforce, throughout the period specified in any order made under [section 390](#DLM368101), the provisions of this Act, and of any regulations and rules made under it, that relate to the regulation of conveyancers:
 - (e) to assist and promote, for the purpose of upholding the rule of law and facilitating the administration of justice in New Zealand, the reform of the law.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365788"></a>
 
@@ -1538,7 +1541,7 @@ The representative functions of the New Zealand Law Society are to represent its
 
 (1) The New Zealand Law Society has all such powers, rights, and authorities as are necessary or expedient for or conducive to the performance of its regulatory functions.
 
-(2) Without limiting the generality of subsection [(1)](#DLM365790), the New Zealand Law Society has, in addition to any other powers conferred on it by this or any other Act, the following powers:
+(2) Without limiting the generality of subsection (1), the New Zealand Law Society has, in addition to any other powers conferred on it by this or any other Act, the following powers:
 
 - (a) to issue practising certificates to all barristers and barristers and solicitors who seek to provide legal services:
 - (b) to keep and maintain a register of the persons who hold practising certificates as barristers or as barristers and solicitors:
@@ -1553,7 +1556,7 @@ The representative functions of the New Zealand Law Society are to represent its
 
 (4) The New Zealand Law Society, in its regulatory capacity, may provide and charge for services, including premises, for the purpose of the Society's representative functions and powers, but the Society must not in its regulatory capacity subsidise the provision of any such services.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)(c)-(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 5(1), (2)(c)–(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365791"></a>
 
@@ -1561,7 +1564,7 @@ The representative functions of the New Zealand Law Society are to represent its
 
 (1) The New Zealand Law Society has all such powers, rights, and authorities as are necessary or expedient for, or conducive to, the performance of its representative functions.
 
-(2) Without limiting the generality of subsection [(1)](#DLM365791), the New Zealand Law Society has, in addition to any other powers conferred on it by this or any other Act, the following powers:
+(2) Without limiting the generality of subsection (1), the New Zealand Law Society has, in addition to any other powers conferred on it by this or any other Act, the following powers:
 
 - (a) to provide or arrange for the provision of services and facilities for lawyers, including seminars and educational and training services and facilities:
 - (b) to publish periodicals, pamphlets, and other materials:
@@ -1569,7 +1572,7 @@ The representative functions of the New Zealand Law Society are to represent its
 
 (3) The New Zealand Law Society, in its representative capacity, may provide and charge for services, including premises, for the purpose of the Society's regulatory functions and powers. Charges for the provision of such services must not exceed fair market rates.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 5(1), (2)(a), (b), (h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365792"></a>
 
@@ -1581,7 +1584,7 @@ The representative functions of the New Zealand Law Society are to represent its
 
 (3) The New Zealand Law Society has the power to mortgage, charge, or otherwise grant security over the assets held by it for the benefit of its members to secure borrowings made by it to enable it to perform its representative functions.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365793"></a>
 
@@ -1598,9 +1601,9 @@ The representative functions of the New Zealand Law Society are to represent its
 - (g) the appointment by the Council of an executive director of the New Zealand Law Society, who may be a member of the Council; and
 - (h) the amendment and replacement of the constitution.
 
-(2) In addition to the provisions required by subsection [(1)](#DLM365793), the constitution may contain any other provisions that are not inconsistent with this Act or any other Act or any rule of law.
+(2) In addition to the provisions required by subsection (1), the constitution may contain any other provisions that are not inconsistent with this Act or any other Act or any rule of law.
 
-[1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [6(1)(a)-(e)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405), [(k)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405), [(2)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405)
+1996 No 39 [s 6(1)(a)–(e), (k), (2)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405)
 
 <a id="DLM365794"></a>
 
@@ -1610,7 +1613,7 @@ The representative functions of the New Zealand Law Society are to represent its
 
 (2) The Council of the New Zealand Law Society must, no later than 14 days after the passing of any amendment to the constitution or the replacement of the constitution, deliver to the Registrar of Companies at Wellington for registration a copy of the amendment or the new constitution.
 
-[1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [6(3)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405), [(4)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405)
+1996 No 39 [s 6(3), (4)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405)
 
 <a id="DLM365795"></a>
 
@@ -1628,11 +1631,11 @@ The provisions of the constitution of the New Zealand Law Society and the provis
 
 (3) The money received by the New Zealand Law Society by way of practising fees is to be used by the Society for the sole purpose of funding the regulatory functions and powers of the Society.
 
-(4) A resolution under subsection [(2)](#DLM365796) may provide for the payment of practising fees of different amounts by different classes of lawyers.
+(4) A resolution under subsection (2) may provide for the payment of practising fees of different amounts by different classes of lawyers.
 
 (5) A practising fee is payable in such manner as the practice rules prescribe or authorise and is recoverable on behalf of the New Zealand Law Society as a debt due to it.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [60(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 60(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365797"></a>
 
@@ -1641,9 +1644,9 @@ The provisions of the constitution of the New Zealand Law Society and the provis
 (1) The Council of the New Zealand Law Society—
 
 - (a) may, by resolution, for the sole purpose of funding the regulatory functions and powers of the Society, impose on lawyers a levy or levies not exceeding in the aggregate in any year, in respect of any lawyer, an amount equal to one-quarter of the maximum practising fee payable by any lawyer for that year; and
-- (b) in addition, may, by resolution, for the purpose of section [221(1)](#DLM366772), impose on all lawyers a levy or levies to recover from those lawyers the amount of any levy paid by the Society under section [217](#DLM366768) or section [219](#DLM366770).
+- (b) in addition, may, by resolution, for the purpose of [section 221(1)](#DLM366772), impose on all lawyers a levy or levies to recover from those lawyers the amount of any levy paid by the Society under [section 217](#DLM366768) or [section 219](#DLM366770).
 
-(2) Any resolution under subsection [(1)](#DLM365797) may provide—
+(2) Any resolution under subsection (1) may provide—
 
 - (a) for payment of the levy—
   - (i) by all lawyers; or
@@ -1653,11 +1656,11 @@ The provisions of the constitution of the New Zealand Law Society and the provis
   - (i) by different classes of lawyers; or
   - (ii) by lawyers practising in different parts of New Zealand.
 
-(3) The proceeds of any levy imposed under subsection [(1)](#DLM365797) must not be used by the Society in the exercise of its representative functions and powers or to meet any debt or liability incurred by the Society in respect of its representative functions and powers.
+(3) The proceeds of any levy imposed under subsection (1) must not be used by the Society in the exercise of its representative functions and powers or to meet any debt or liability incurred by the Society in respect of its representative functions and powers.
 
-(4) The amount of any levy imposed under subsection [(1)](#DLM365797) is payable in such manner as the practice rules prescribe or authorise, and is recoverable on behalf of the New Zealand Law Society as a debt due to it.
+(4) The amount of any levy imposed under subsection (1) is payable in such manner as the practice rules prescribe or authorise, and is recoverable on behalf of the New Zealand Law Society as a debt due to it.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365798"></a>
 
@@ -1665,7 +1668,7 @@ The provisions of the constitution of the New Zealand Law Society and the provis
 
 (1) For the sole purpose of funding the representative functions and powers of the New Zealand Law Society, the Council of that Society may, by resolution, require the payment of a subscription by each member of that Society.
 
-(2) Any resolution under subsection [(1)](#DLM365798) may provide—
+(2) Any resolution under subsection (1) may provide—
 
 - (a) for the payment of the subscription—
   - (i) by all members; or
@@ -1727,7 +1730,7 @@ The regulatory functions of the New Zealand Society of Conveyancers are—
 - (a) to control and regulate the practice in New Zealand by conveyancers of the profession of conveyancing:
 - (b) to uphold the fundamental obligations imposed on conveyancing practitioners who provide regulated services:
 - (c) to monitor and enforce the provisions of this Act, and of any regulations and rules made under it, that relate to the regulation of conveyancing practitioners:
-- (d) to perform and exercise, in relation to the profession of conveyancing, functions and powers similar to those conferred on the New Zealand Council of Legal Education by sections [274](#DLM367336) and [275](#DLM367337).
+- (d) to perform and exercise, in relation to the profession of conveyancing, functions and powers similar to those conferred on the New Zealand Council of Legal Education by [sections 274](#DLM367336) and [275](#DLM367337).
 
 <a id="DLM366105"></a>
 
@@ -1743,9 +1746,9 @@ The representative functions of the New Zealand Society of Conveyancers are to r
 
 (1) The New Zealand Society of Conveyancers has all such powers, rights, and authorities as are necessary or expedient for, or conducive to, the performance of its regulatory functions.
 
-(2) Without limiting the generality of subsection [(1)](#DLM366107), the New Zealand Society of Conveyancers has, in addition to any other powers conferred on it by this or any other Act, the following powers:
+(2) Without limiting the generality of subsection (1), the New Zealand Society of Conveyancers has, in addition to any other powers conferred on it by this or any other Act, the following powers:
 
-- (a) to make, under section [82](#DLM366108), rules providing for the registration of conveyancers:
+- (a) to make, under [section 82](#DLM366108), rules providing for the registration of conveyancers:
 - (b) to issue practising certificates to all registered conveyancers who seek to provide conveyancing services:
 - (c) to keep and maintain a register of the registered conveyancers who hold practising certificates as conveyancers:
 - (d) to make practice rules that are binding on all conveyancing practitioners or any specified class of conveyancing practitioners:
@@ -1758,13 +1761,13 @@ The representative functions of the New Zealand Society of Conveyancers are to r
 
 (4) The New Zealand Society of Conveyancers, in its regulatory capacity, may provide and charge for services, including premises, for the purpose of the Society's representative functions and powers, but the Society must not in its regulatory capacity subsidise the provision of any such services.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)(c)-(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 5(1), (2)(c)–(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366108"></a>
 
 #### 82 Rules for registration of conveyancers
 
-(1) The New Zealand Society of Conveyancers must have, under section [81(2)(a)](#DLM366107), rules providing for the registration of conveyancers.
+(1) The New Zealand Society of Conveyancers must have, under [section 81(2)(a)](#DLM366107), rules providing for the registration of conveyancers.
 
 (2) The rules must—
 
@@ -1817,44 +1820,44 @@ The representative functions of the New Zealand Society of Conveyancers are to r
 - (k) whether the person is subject to an order under this Act or a corresponding law disqualifying the person from being employed by, or a partner of, a conveyancing practitioner or an incorporated conveyancing firm:
 - (l) whether, because of a mental or physical condition, the person is unable to perform the functions required for the provision of conveyancing services.
 
-(2) The New Zealand Society of Conveyancers, or any other person who is required to consider an application for the grant of registration as a conveyancer, may determine that a person is a fit and proper person to be granted registration as a conveyancer even though the person is within any of the categories mentioned in any of the paragraphs of subsection [(1)](#DLM366109).
+(2) The New Zealand Society of Conveyancers, or any other person who is required to consider an application for the grant of registration as a conveyancer, may determine that a person is a fit and proper person to be granted registration as a conveyancer even though the person is within any of the categories mentioned in any of the paragraphs of subsection (1).
 
-(3) Subsection [(1)](#DLM366109) does not limit—
+(3) Subsection (1) does not limit—
 
 - (a) the grounds on which it may be determined that a person is not a fit and proper person to be granted registration as a conveyancer; or
 - (b) the grounds on which it may be determined that a person does not have the qualifications or experience required for registration as a conveyancer; or
-- (c) the criteria that may be prescribed by rules made under section [82(2)(a)](#DLM366108).
+- (c) the criteria that may be prescribed by rules made under [section 82(2)(a)](#DLM366108).
 
 <a id="DLM366110"></a>
 
 #### 84 Rules relating to education
 
-(1) The rules referred to in section [82(3)](#DLM366108) may,—
+(1) The rules referred to in [section 82(3)](#DLM366108) may,—
 
 - (a) subject to this Act, set, or provide for the setting of, the qualification and educational requirements for candidates for registration as conveyancers:
 - (b) subject to this Act, define and prescribe, or provide for the defining and prescribing of, courses of study required to be undertaken by candidates for registration as conveyancers:
-- (c) provide for the delivery of the courses of study referred to in paragraph [(b)](#DLM366110):
-- (d) provide for the New Zealand Society of Conveyancers to deliver, where necessary, the courses of study referred to in paragraph [(b)](#DLM366110) or the courses of study referred to in paragraph [(e)](#DLM366110) or both:
+- (c) provide for the delivery of the courses of study referred to in paragraph (b):
+- (d) provide for the New Zealand Society of Conveyancers to deliver, where necessary, the courses of study referred to in paragraph (b) or the courses of study referred to in paragraph (e) or both:
 - (e) provide for the licensing of other persons to deliver courses of study in practical legal training for candidates for registration as conveyancers:
-- (f) provide for the making of arrangements under which the courses of study referred to in paragraph [(b)](#DLM366110) are to be monitored and assessed:
+- (f) provide for the making of arrangements under which the courses of study referred to in paragraph (b) are to be monitored and assessed:
 - (g) prescribe, in relation to the registration of conveyancers, mechanisms for—
   - (i) the recognition of foreign qualifications, registration, and experience; and
-  - (ii) the recognition of qualifications for the purposes of the principle set out in section [15](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411294) of the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792):
+  - (ii) the recognition of qualifications for the purposes of the principle set out in [section 15](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411294) of the Trans-Tasman Mutual Recognition Act 1997:
 - (h) subject to this Act, provide for the granting to any candidate for registration as a conveyancer such credits (whether *ad eundem* or otherwise) or exemptions as it thinks fit, and on such conditions as it thinks fit, for the purposes of any course of study:
 - (i) encourage and, where the New Zealand Society of Conveyancers thinks it necessary or appropriate, provide for research and postgraduate study:
 - (j) provide for the tendering of advice to the council of any university on any matter relating to the education of conveyancers:
 - (k) provide for the making to the Minister of any reports that the Minister requires relating to the education of conveyancers:
 - (l) subject to this Act and any other Act, provide for the New Zealand Society of Conveyancers to do whatever it considers necessary or expedient in order that it may best accomplish the purposes for which it exists.
 
-(2) Without limiting subsection [(1)](#DLM366110), rules of the kind described in that subsection—
+(2) Without limiting subsection (1), rules of the kind described in that subsection—
 
-- (a) may require that a candidate credited or exempted under rules of the kind described in subsection [(1)(h)](#DLM366110) must pass an examination in the law of New Zealand relating to conveyancing or in the practice of law in New Zealand relating to conveyancing or in both:
+- (a) may require that a candidate credited or exempted under rules of the kind described in subsection (1)(h) must pass an examination in the law of New Zealand relating to conveyancing or in the practice of law in New Zealand relating to conveyancing or in both:
 - (b) may provide for the New Zealand Society of Conveyancers to charge any person or organisation reasonable fees in respect of—
   - (i) any matter the person or organisation submits to the New Zealand Society of Conveyancers for its consideration:
   - (ii) any work or services the New Zealand Society of Conveyancers has done or performed for the person or organisation:
   - (iii) enrolling for or sitting any examination conducted or proposed to be conducted by, or on behalf of, the New Zealand Society of Conveyancers.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366111"></a>
 
@@ -1862,7 +1865,7 @@ The representative functions of the New Zealand Society of Conveyancers are to r
 
 (1) The New Zealand Society of Conveyancers has all such powers, rights, and authorities as are necessary or expedient for, or conducive to, the performance of its representative functions.
 
-(2) Without limiting the generality of subsection [(1)](#DLM366111), the New Zealand Society of Conveyancers has, in addition to any other powers conferred on it by this or any other Act, the following powers:
+(2) Without limiting the generality of subsection (1), the New Zealand Society of Conveyancers has, in addition to any other powers conferred on it by this or any other Act, the following powers:
 
 - (a) to provide or arrange for the provision of services and facilities for conveyancing practitioners, including seminars and educational and training services and facilities:
 - (b) to publish periodicals, pamphlets, and other materials:
@@ -1870,7 +1873,7 @@ The representative functions of the New Zealand Society of Conveyancers are to r
 
 (3) The New Zealand Society of Conveyancers, in its representative capacity, may provide and charge for services, including premises, for the purpose of the Society's regulatory functions and powers. Charges for the provision of such services must not exceed fair market rates.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 5(1), (2)(a), (b), (h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366112"></a>
 
@@ -1882,7 +1885,7 @@ The representative functions of the New Zealand Society of Conveyancers are to r
 
 (3) The New Zealand Society of Conveyancers has the power to mortgage, charge, or otherwise grant security over the assets held by it for the benefit of its members to secure borrowings made by it to enable it to perform its representative functions.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366113"></a>
 
@@ -1898,7 +1901,7 @@ The representative functions of the New Zealand Society of Conveyancers are to r
 - (f) an Executive Board of the New Zealand Society of Conveyancers; and
 - (g) the amendment and replacement of the constitution.
 
-(2) In addition to the provisions required by subsection [(1)](#DLM366113), the constitution may contain any other provisions that are not inconsistent with this Act or any other Act or any rule of law.
+(2) In addition to the provisions required by subsection (1), the constitution may contain any other provisions that are not inconsistent with this Act or any other Act or any rule of law.
 
 <a id="DLM366114"></a>
 
@@ -1924,11 +1927,11 @@ The provisions of the constitution of the New Zealand Society of Conveyancers an
 
 (3) The money received by the New Zealand Society of Conveyancers by way of practising fees is to be used by the Society for the sole purpose of funding the regulatory functions and powers of the Society.
 
-(4) A resolution under subsection [(2)](#DLM366116) may provide for the payment of practising fees of different amounts by different classes of conveyancing practitioners.
+(4) A resolution under subsection (2) may provide for the payment of practising fees of different amounts by different classes of conveyancing practitioners.
 
 (5) A practising fee is payable in such manner as the practice rules prescribe or authorise and is recoverable on behalf of the New Zealand Society of Conveyancers as a debt due to it.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [60(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 60(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366117"></a>
 
@@ -1937,9 +1940,9 @@ The provisions of the constitution of the New Zealand Society of Conveyancers an
 (1) The Council of the New Zealand Society of Conveyancers—
 
 - (a) may, by resolution, for the sole purpose of funding the regulatory functions and powers of the Society, impose on conveyancing practitioners a levy or levies not exceeding in the aggregate in any year, in respect of any conveyancing practitioner, an amount equal to one-quarter of the maximum practising fee payable by any conveyancing practitioner for that year; and
-- (b) in addition, may, by resolution, for the purpose of section [221(2)](#DLM366772), impose on all conveyancing practitioners a levy or levies to recover from those practitioners the amount of any levy paid by the Society under section [217](#DLM366768) or section [219](#DLM366770).
+- (b) in addition, may, by resolution, for the purpose of [section 221(2)](#DLM366772), impose on all conveyancing practitioners a levy or levies to recover from those practitioners the amount of any levy paid by the Society under [section 217](#DLM366768) or [section 219](#DLM366770).
 
-(2) Any resolution under subsection [(1)](#DLM366117) may provide—
+(2) Any resolution under subsection (1) may provide—
 
 - (a) for payment of the levy—
   - (i) by all conveyancing practitioners; or
@@ -1949,11 +1952,11 @@ The provisions of the constitution of the New Zealand Society of Conveyancers an
   - (i) by different classes of conveyancing practitioners; or
   - (ii) by conveyancing practitioners practising in different parts of New Zealand.
 
-(3) The proceeds of any levy imposed under subsection [(1)](#DLM366117) must not be used by the Society in the performance and exercise of its representative functions and powers or to meet any debt or liability incurred by the Society in respect of its representative functions and powers.
+(3) The proceeds of any levy imposed under subsection (1) must not be used by the Society in the performance and exercise of its representative functions and powers or to meet any debt or liability incurred by the Society in respect of its representative functions and powers.
 
-(4) The amount of any levy imposed under subsection [(1)](#DLM366117) is payable in such manner as the practice rules prescribe or authorise, and is recoverable on behalf of the New Zealand Society of Conveyancers as a debt due to it.
+(4) The amount of any levy imposed under subsection (1) is payable in such manner as the practice rules prescribe or authorise, and is recoverable on behalf of the New Zealand Society of Conveyancers as a debt due to it.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366118"></a>
 
@@ -1961,7 +1964,7 @@ The provisions of the constitution of the New Zealand Society of Conveyancers an
 
 (1) For the sole purpose of funding the representative functions and powers of the New Zealand Society of Conveyancers, the Council of that Society may, by resolution, require the payment of a subscription by each member of that Society.
 
-(2) Any resolution under subsection [(1)](#DLM366118) may provide—
+(2) Any resolution under subsection (1) may provide—
 
 - (a) for the payment of the subscription—
   - (i) by all members; or
@@ -1996,12 +1999,12 @@ The provisions of the constitution of the New Zealand Society of Conveyancers an
 The New Zealand Law Society and the New Zealand Society of Conveyancers must each have rules that include or provide for—
 
 - (a) the criteria for eligibility for a practising certificate:
-- (b) the payment of the practising fees that are payable under section [73](#DLM365796) or section [90](#DLM366116) and the issue of practising certificates under section [39(1)](#DLM365751) or section [39(2)](#DLM365751):
-- (c) the payment of levies imposed by a resolution made under section [74(1)](#DLM365797) or section [91(1)](#DLM366117), and the payment of subscriptions payable under a resolution made under section [75(1)](#DLM365798) or section [92(1)](#DLM366118):
+- (b) the payment of the practising fees that are payable under [section 73](#DLM365796) or [section 90](#DLM366116) and the issue of practising certificates under [section 39(1) or section 39(2)](#DLM365751):
+- (c) the payment of levies imposed by a resolution made under [section 74(1)](#DLM365797) or [section 91(1)](#DLM366117), and the payment of subscriptions payable under a resolution made under [section 75(1)](#DLM365798) or [section 92(1)](#DLM366118):
 - (d) the keeping and maintenance of a register of practitioners:
 - (e) standards of professional conduct and client care:
-- (f) in the case of the New Zealand Law Society, the matters relating to the Lawyers' Fidelity Fund that are referred to in section [309](#DLM367385):
-- (g) in the case of the New Zealand Society of Conveyancers, the matters relating to the Conveyancing Practitioners' Fidelity Fund that are referred to in section [310](#DLM367386):
+- (f) in the case of the New Zealand Law Society, the matters relating to the Lawyers' Fidelity Fund that are referred to in [section 309](#DLM367385):
+- (g) in the case of the New Zealand Society of Conveyancers, the matters relating to the Conveyancing Practitioners' Fidelity Fund that are referred to in [section 310](#DLM367386):
 - (h) in the case of the New Zealand Law Society, the circumstances in which, and the conditions subject to which, lawyers and incorporated law firms may share with patent attorneys the income from any business involving the provision of regulated services to the public:
 - (i) the requirements to be met before a practitioner may practise as such on his or her own account, whether as a sole practitioner, in partnership, or otherwise:
 - (j) a requirement for practitioners and incorporated firms to provide clients in advance with information on the principal aspects of client service, including—
@@ -2010,11 +2013,11 @@ The New Zealand Law Society and the New Zealand Society of Conveyancers must eac
   - (iii) the coverage provided by any fidelity fund; and
   - (iv) complaints mechanisms:
 - (k) the regulation of the receipt, holding, and disbursement of money and other property received or held by practitioners or incorporated firms on behalf of other persons:
-- (l) the operation of the complaints service established by it under section [121](#DLM366157):
+- (l) the operation of the complaints service established by it under [section 121](#DLM366157):
 - (m) the criteria to be met by persons who are candidates for appointment as investigators:
 - (n) the circumstances and manner in which the appointment of an investigator may be revoked:
 - (o) the kinds of conduct, including criminal offences, for which a practitioner or former practitioner may be disciplined:
-- (p) prescribing the maximum sum that a Standards Committee may order be paid under section [156(1)(d)](#DLM366196) by way of compensation:
+- (p) prescribing the maximum sum that a Standards Committee may order be paid under [section 156(1)(d)](#DLM366196) by way of compensation:
 - (q) the delegation of functions, duties, and powers under the practice rules:
 - (r) the amendment and replacement of the practice rules.
 
@@ -2022,7 +2025,7 @@ The New Zealand Law Society and the New Zealand Society of Conveyancers must eac
 
 #### 95 Code of professional conduct and client care
 
-The New Zealand Law Society and the New Zealand Society of Conveyancers, in exercising the powers conferred by section [94(e)](#DLM366122), must each have rules that include or provide for a code of professional conduct and client care, which will be a reference point for discipline and which will focus on, but need not be limited to,—
+The New Zealand Law Society and the New Zealand Society of Conveyancers, in exercising the powers conferred by [section 94(e)](#DLM366122), must each have rules that include or provide for a code of professional conduct and client care, which will be a reference point for discipline and which will focus on, but need not be limited to,—
 
 - (a) in the case of lawyers, the duties of lawyers as officers of the High Court and the duties of lawyers to their clients:
 - (b) in the case of conveyancing practitioners, the duties of conveyancing practitioners to their clients:
@@ -2037,7 +2040,7 @@ Practice rules made by the Council of the New Zealand Law Society must regulate,
 - (a) are operated by barristers and solicitors or incorporated law firms; and
 - (b) invest money in contributory mortgages or other securities on behalf of clients.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [17(2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 17(2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366125"></a>
 
@@ -2045,16 +2048,16 @@ Practice rules made by the Council of the New Zealand Law Society must regulate,
 
 (1) Practice rules made by the New Zealand Law Society—
 
-- (a) must provide for the issue of practising certificates to persons as **barristers** or **barristers and solicitors**:
+- (a) must provide for the issue of practising certificates to persons as “barristers” or “barristers and solicitors”:
 - (b) may require lawyers, or any class of lawyers, to undertake ongoing legal education relating to the law or the practice of law.
 
-(2) Practice rules made pursuant to subsection [(1)(b)](#DLM366125) may, without limitation,—
+(2) Practice rules made pursuant to subsection (1)(b) may, without limitation,—
 
 - (a) provide for the times or frequencies at which the legal education must be undertaken and the topics to be addressed:
 - (b) require that particular legal education be undertaken, or (in addition or as an alternative) require that the legal education comply with specified requirements:
-- (c) exempt, or provide for the exemption of, any lawyer or class of lawyer, from all or any practice rules made pursuant to subsection [(1)(b)](#DLM366125).
+- (c) exempt, or provide for the exemption of, any lawyer or class of lawyer, from all or any practice rules made pursuant to subsection (1)(b).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [17(2)(fa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 17(2)(fa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366126"></a>
 
@@ -2066,13 +2069,13 @@ Practice rules made by the Council of the New Zealand Law Society must regulate,
 - (b) must provide for, or include mechanisms providing for, the recognition of foreign qualifications, registration, and experience:
 - (c) may require conveyancing practitioners, or any class of conveyancing practitioners, to undertake ongoing education relating to the law or the practice of conveyancing.
 
-(2) Practice rules made pursuant to subsection [(1)(c)](#DLM366126) may, without limitation,—
+(2) Practice rules made pursuant to subsection (1)(c) may, without limitation,—
 
 - (a) provide for the times or frequencies at which the education must be undertaken and the topics to be addressed:
 - (b) require that particular education be undertaken, or (in addition or as an alternative) require that the education comply with specified requirements:
-- (c) exempt, or provide for the exemption of, any conveyancing practitioner or class of conveyancing practitioner from all or any rules made under section [94](#DLM366122) pursuant to subsection [(1)(c)](#DLM366126) of this section.
+- (c) exempt, or provide for the exemption of, any conveyancing practitioner or class of conveyancing practitioner from all or any rules made under [section 94](#DLM366122) pursuant to subsection (1)(c) of this section.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [17(2)(fa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 17(2)(fa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366127"></a>
 
@@ -2080,26 +2083,26 @@ Practice rules made by the Council of the New Zealand Law Society must regulate,
 
 (1) The New Zealand Law Society and the New Zealand Society of Conveyancers must each have practice rules concerning the indemnity of practitioners or any class of practitioners or any incorporated firms or any class of incorporated firms against claims made against them in respect of anything done or omitted by them in their professional capacity.
 
-(2) Practice rules made under subsection [(1)](#DLM366127)—
+(2) Practice rules made under subsection (1)—
 
 - (a) may authorise the New Zealand Law Society or the New Zealand Society of Conveyancers or both to establish or maintain a fund or funds:
 - (b) may authorise or require the New Zealand Law Society or the New Zealand Society of Conveyancers or both to take out and maintain insurance:
 - (c) may require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to hold professional indemnity insurance:
-- (d) may require that professional indemnity insurance held for the purposes of paragraph [(c)](#DLM366127) be held only with insurers approved by the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
+- (d) may require that professional indemnity insurance held for the purposes of paragraph (c) be held only with insurers approved by the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
 
-(3) Without prejudice to the generality of subsections [(1)](#DLM366127) and [(2)](#DLM366127), practice rules made under the provisions of those subsections—
+(3) Without prejudice to the generality of subsections (1) and (2), practice rules made under the provisions of those subsections—
 
 - (a) may specify the terms and conditions upon which indemnity is to be available, and any circumstances in which the right to it is to be excluded or modified:
-- (b) may provide for the management, administration, and protection of any fund maintained by virtue of subsection [(2)(a)](#DLM366127) and require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to make payments to any such fund:
-- (c) may require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to make payments by way of premium on any insurance policy maintained by the New Zealand Law Society or the New Zealand Society of Conveyancers by virtue of subsection [(2)(b)](#DLM366127):
-- (d) may specify the minimum terms and conditions that an insurance policy must satisfy for the purposes of subsection [(2)(c)](#DLM366127):
+- (b) may provide for the management, administration, and protection of any fund maintained by virtue of subsection (2)(a) and require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to make payments to any such fund:
+- (c) may require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to make payments by way of premium on any insurance policy maintained by the New Zealand Law Society or the New Zealand Society of Conveyancers by virtue of subsection (2)(b):
+- (d) may specify the minimum terms and conditions that an insurance policy must satisfy for the purposes of subsection (2)(c):
 - (e) may specify circumstances in which practitioners or any class of practitioners or incorporated firms or any class of incorporated firms are exempt from the rules or any provision of them:
 - (f) may empower the New Zealand Law Society or the New Zealand Society of Conveyancers or both to take steps to ascertain whether the rules are being complied with:
-- (g) may make such incidental, procedural, or supplementary provisions as are necessary to give full effect to subsections [(1)](#DLM366127) and [(2)](#DLM366127).
+- (g) may make such incidental, procedural, or supplementary provisions as are necessary to give full effect to subsections (1) and (2).
 
 (4) The New Zealand Law Society and the New Zealand Society of Conveyancers each has power to carry into effect any arrangements that it considers necessary or expedient for the purpose of indemnity under this section.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); Solicitors Act 1974 (UK) s 37(1), (2), (3)(a), (b), (c), (d), (g), (h), (i), (5)
+1982 No 123 [s 17(3), (4)(a), (b), (c), (h), (i), (j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); Solicitors Act 1974 s 37(1), (2), (3)(a), (b), (c), (d), (g), (h), (i), (5) (UK)
 
 <a id="DLM366128"></a>
 
@@ -2107,7 +2110,7 @@ Practice rules made by the Council of the New Zealand Law Society must regulate,
 
 (1) This section applies to—
 
-- (a) the rules made by the Council of the New Zealand Society of Conveyancers under section [81(2)(a)](#DLM366107); and
+- (a) the rules made by the Council of the New Zealand Society of Conveyancers under [section 81(2)(a)](#DLM366107); and
 - (b) the practice rules made by the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers, as the case may be.
 
 (2) The rules to which this section applies must be made with the approval of the Minister and after consultation with—
@@ -2133,26 +2136,26 @@ The Minister must, in deciding whether to approve any practice rules, have regar
 
 (1) The Council of the New Zealand Law Society must, no later than 14 days after the day on which this Part comes into force, deliver to the Registrar of Companies at Wellington for registration a copy of its practice rules (as approved by the Minister).
 
-(2) The Council of the New Zealand Society of Conveyancers must, no later than 14 days after the day on which the whole of Part [5](#DLM366100) comes into force, deliver to the Registrar of Companies at Wellington for registration—
+(2) The Council of the New Zealand Society of Conveyancers must, no later than 14 days after the day on which the whole of [Part 5](#DLM366100) comes into force, deliver to the Registrar of Companies at Wellington for registration—
 
-- (a) a copy of the rules in force under section [81(2)(a)](#DLM366107) (as approved by the Minister); and
+- (a) a copy of the rules in force under [section 81(2)(a)](#DLM366107) (as approved by the Minister); and
 - (b) a copy of its practice rules (as approved by the Minister).
 
 <a id="DLM366131"></a>
 
 #### 103 Amendment of rules
 
-The Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers may, at any time, with the approval of the Minister and after consultation with lawyers or conveyancers, as the case may be, and after consultation with such other persons or groups as the Minister may direct, amend any of its rules to which section [100](#DLM366128) applies, or revoke them and replace them with new rules.
+The Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers may, at any time, with the approval of the Minister and after consultation with lawyers or conveyancers, as the case may be, and after consultation with such other persons or groups as the Minister may direct, amend any of its rules to which [section 100](#DLM366128) applies, or revoke them and replace them with new rules.
 
 <a id="DLM366132"></a>
 
 #### 104 Power of Minister to amend rules
 
-(1) If the Minister considers any rules to which section [100](#DLM366128) applies to be deficient in any respect, the Minister may, subject to subsections [(2)](#DLM366132) and [(3)](#DLM366132), make such amendments to those rules as are necessary to remedy the deficiency.
+(1) If the Minister considers any rules to which [section 100](#DLM366128) applies to be deficient in any respect, the Minister may, subject to subsections (2) and (3), make such amendments to those rules as are necessary to remedy the deficiency.
 
-(2) Amendments made under subsection [(1)](#DLM366132) to rules to which section [100](#DLM366128) applies may relate only to matters in respect of which rules under section [81(2)(a)](#DLM366107) or practice rules, as the case may require, may be made.
+(2) Amendments made under subsection (1) to rules to which [section 100](#DLM366128) applies may relate only to matters in respect of which rules under [section 81(2)(a)](#DLM366107) or practice rules, as the case may require, may be made.
 
-(3) The Minister, in deciding whether to make amendments under subsection [(1)](#DLM366132) to any rules,—
+(3) The Minister, in deciding whether to make amendments under subsection (1) to any rules,—
 
 - (a) must consult the council by which the rules were made; and
 - (b) may consult such other persons or groups as the Minister thinks fit.
@@ -2163,18 +2166,18 @@ The Council of the New Zealand Law Society or the Council of the New Zealand Soc
 
 (1) The Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers must, no later than 14 days after—
 
-- (a) passing any amendment to any rules to which section [100](#DLM366128) applies; or
-- (b) revoking any rules to which section [100](#DLM366128) applies and replacing them with new rules,—
+- (a) passing any amendment to any rules to which [section 100](#DLM366128) applies; or
+- (b) revoking any rules to which [section 100](#DLM366128) applies and replacing them with new rules,—
 
 deliver to the Registrar of Companies at Wellington for registration a copy of the amendment (as approved by the Minister) or a copy of its new rules (as approved by the Minister).
 
-(2) If any rules are amended by the Minister under section [104](#DLM366132), the Minister must, within 14 days after making the amendment, deliver to the Registrar of Companies at Wellington for registration a copy of that amendment.
+(2) If any rules are amended by the Minister under [section 104](#DLM366132), the Minister must, within 14 days after making the amendment, deliver to the Registrar of Companies at Wellington for registration a copy of that amendment.
 
 <a id="DLM366134"></a>
 
 #### 106 Application of Acts and Regulations Publication Act 1989 and Regulations (Disallowance) Act 1989 to rules
 
-The rules to which section [100](#DLM366128) applies and amendments to any such rules are regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+The rules to which [section 100](#DLM366128) applies and amendments to any such rules are regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <a id="DLM366135"></a>
 
@@ -2196,11 +2199,11 @@ The rules to which section [100](#DLM366128) applies and amendments to any such 
 
 #### 108 Regulations in relation to practitioners
 
-(1) The Governor-General may, by Order in Council, make regulations providing for any of the matters in respect of which rules to which section [100](#DLM366128) applies may be made.
+(1) The Governor-General may, by Order in Council, make regulations providing for any of the matters in respect of which rules to which [section 100](#DLM366128) applies may be made.
 
-(2) Regulations made under subsection [(1)](#DLM366136) have general effect and are binding not only on practitioners and former practitioners but also on other persons to whom they apply.
+(2) Regulations made under subsection (1) have general effect and are binding not only on practitioners and former practitioners but also on other persons to whom they apply.
 
-(3) So far as any rules to which section [100](#DLM366128) applies are inconsistent with, or repugnant to, any regulations made under subsection [(1)](#DLM366136) or section [119(1)](#DLM366153), those rules are to be treated as subject to the regulations.
+(3) So far as any rules to which [section 100](#DLM366128) applies are inconsistent with, or repugnant to, any regulations made under subsection (1) or [section 119(1)](#DLM366153), those rules are to be treated as subject to the regulations.
 
 ### Investigations
 
@@ -2212,28 +2215,28 @@ The rules to which section [100](#DLM366128) applies and amendments to any such 
 
 - (a) to examine from time to time the accounts of lawyers or firms of lawyers or incorporated law firms; and
 - (b) to furnish to the Society confidential reports—
-  - (i) as to any irregularity in the accounts of any lawyer or firm of lawyers or incorporated law firm that may be disclosed by any examination conducted under paragraph [(a)](#DLM366138); and
+  - (i) as to any irregularity in the accounts of any lawyer or firm of lawyers or incorporated law firm that may be disclosed by any examination conducted under paragraph (a); and
   - (ii) as to any other matter that, in the opinion of the person so appointed, should be reported upon or further investigated.
 
 (2) The New Zealand Society of Conveyancers may, at any time, appoint a person—
 
 - (a) to examine from time to time the accounts of conveyancing practitioners or firms of conveyancing practitioners or incorporated conveyancing firms; and
 - (b) to furnish to the Society confidential reports—
-  - (i) as to any irregularity in the accounts of any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm that may be disclosed by any examination conducted under paragraph [(a)](#DLM366138); and
+  - (i) as to any irregularity in the accounts of any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm that may be disclosed by any examination conducted under paragraph (a); and
   - (ii) as to any other matter that, in the opinion of the person so appointed, should be reported upon or further investigated.
 
-(3) A person may be appointed under subsection [(1)](#DLM366138) or subsection [(2)](#DLM366138) only if he or she is—
+(3) A person may be appointed under subsection (1) or subsection (2) only if he or she is—
 
 - (a) an officer or member of the Society by which the appointment is made; or
 - (b) a chartered accountant; or
-- (c) in the case of an appointment to be made under subsection [(1)](#DLM366138), a person who holds office as an inspector appointed to the Law Society inspectorate; or
-- (d) in the case of an appointment to be made under subsection [(2)](#DLM366138), a person who holds office as an inspector appointed to the Conveyancers Society inspectorate.
+- (c) in the case of an appointment to be made under subsection (1), a person who holds office as an inspector appointed to the Law Society inspectorate; or
+- (d) in the case of an appointment to be made under subsection (2), a person who holds office as an inspector appointed to the Conveyancers Society inspectorate.
 
-(4) An appointment made under subsection [(1)](#DLM366138) or subsection [(2)](#DLM366138) must be in writing.
+(4) An appointment made under subsection (1) or subsection (2) must be in writing.
 
-(5) Schedule [2](#DLM368142) applies in relation to investigations conducted by persons appointed under this section.
+(5) [Schedule 2](#DLM368142) applies in relation to investigations conducted by persons appointed under this section.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Trust accounts
 
@@ -2260,9 +2263,9 @@ The rules to which section [100](#DLM366128) applies and amendments to any such 
   - (ii) a person who, or body that, is, in relation to the practitioner, a related person or entity; or
 - (b) the practitioner or incorporated firm takes control of money belonging to that person.
 
-(4) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection [(1)](#DLM366140) or subsection [(2)](#DLM366140).
+(4) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1) or subsection (2).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 89(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366141"></a>
 
@@ -2270,9 +2273,9 @@ The rules to which section [100](#DLM366128) applies and amendments to any such 
 
 (1) If, in the course of the practice of a practitioner or an incorporated firm, the practitioner, a related person or entity, or the incorporated firm receives or holds money or other valuable property on behalf of any person, the practitioner, related person or entity, or incorporated firm must account properly for the money or other valuable property to the person on whose behalf the money or other valuable property is held.
 
-(2) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection [(1)](#DLM366141).
+(2) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1).
 
-[SR 1998/17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) r [3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md)
+SR 1998/17 [r 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md)
 
 <a id="DLM366142"></a>
 
@@ -2287,7 +2290,7 @@ The rules to which section [100](#DLM366128) applies and amendments to any such 
   - (iii) if the property has been disposed of, give details of the disposition of the property, including the date on which, and the person to whom, the property was disposed of; and
 - (c) must keep the records required by this section in such a manner as to enable those records to be conveniently and properly audited or inspected.
 
-(2) Subsection [(1)](#DLM366142) does not apply to a person (being a practitioner, related person or entity, or incorporated firm)—
+(2) Subsection (1) does not apply to a person (being a practitioner, related person or entity, or incorporated firm)—
 
 - (a) who does not provide regulated services; or
 - (b) who, in the course of providing regulated services, does not, on that person's own behalf or in his or her capacity as a director or shareholder of an incorporated firm, do any of the following:
@@ -2296,19 +2299,19 @@ The rules to which section [100](#DLM366128) applies and amendments to any such 
   - (iii) have a trust account:
   - (iv) receive fees or disbursements in advance of an invoice being issued.
 
-(3) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection [(1)](#DLM366142).
+(3) A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1).
 
-[SR 1998/17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) r [3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md), [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md)
+SR 1998/17 [r 3(1)(b), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md)
 
 <a id="DLM366143"></a>
 
 #### 113 Protection of money received
 
-(1) No money to which section [110(1)](#DLM366140) or [(2)](#DLM366140) applies is available for the payment of the debts of any other creditor of the practitioner, related person or entity, or incorporated firm; nor is any such money liable to be attached or taken in execution under the order or process of any court at the instance of any such creditor.
+(1) No money to which [section 110(1) or (2)](#DLM366140) applies is available for the payment of the debts of any other creditor of the practitioner, related person or entity, or incorporated firm; nor is any such money liable to be attached or taken in execution under the order or process of any court at the instance of any such creditor.
 
-(2) Nothing in section [110](#DLM366140) or this section takes away or affects any just claim or lien that a practitioner, related person or entity, or incorporated firm who holds money to which section [110(1)](#DLM366140) or [(2)](#DLM366140) applies may have against that money.
+(2) Nothing in [section 110](#DLM366140) or this section takes away or affects any just claim or lien that a practitioner, related person or entity, or incorporated firm who holds money to which section 110(1) or (2) applies may have against that money.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 89(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366144"></a>
 
@@ -2319,7 +2322,7 @@ It is the duty of every practitioner and of every related person or entity and o
 - (a) that person instructs otherwise; or
 - (b) it is not reasonable or practicable (whether because of the smallness of the amount, the shortness of the period for which the practitioner, related person or entity, or incorporated firm is to hold the money, or for any other reason) for the practitioner, related person or entity, or incorporated firm to invest the money, at the direction of the person for whom the money is held, so that interest is payable on it for the benefit of that person.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [89A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 89A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366145"></a>
 
@@ -2334,7 +2337,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (e) regulating the receipt, banking, payment, investment, and recording of money and other valuable property entrusted to practitioners, related persons or entities, or incorporated firms:
 - (f) requiring the keeping of registers of properties, authorities, and appointments held by practitioners and related persons or entities and incorporated firms:
 - (g) requiring that a practitioner who intends to set up on his or her own account or to become a director or shareholder of an incorporated firm, or who manages or administers trust accounts, must undertake training in trust account management and in the obligations of lawyers or conveyancing practitioners or incorporated firms, as the case may require, in relation to trust accounts:
-- (h) prescribing the duties of persons appointed under section [109](#DLM366138) to conduct examinations of accounts, and prescribing the duties of practitioners and related persons or entities and incorporated firms in relation to such examinations and the circumstances in which a practitioner, related person or entity, or incorporated firm may be required to pay the cost of any such examination:
+- (h) prescribing the duties of persons appointed under [section 109](#DLM366138) to conduct examinations of accounts, and prescribing the duties of practitioners and related persons or entities and incorporated firms in relation to such examinations and the circumstances in which a practitioner, related person or entity, or incorporated firm may be required to pay the cost of any such examination:
 - (i) establishing a scheme for the protection of money entrusted to practitioners, related persons or entities, or incorporated firms:
 - (j) providing for the establishment of an inspectorate by the New Zealand Law Society or the New Zealand Society of Conveyancers or by both:
 - (k) prescribing functions, duties, rights, and powers of the Law Society inspectorate or the Conveyancers Society inspectorate or both:
@@ -2358,15 +2361,15 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (x) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, not exceeding $25,000 in respect of any offence:
 - (y) prescribing generally such requirements as may be necessary to ensure that trust accounts are duly kept, and that persons beneficially entitled to money and securities held by practitioners, related persons or entities, or incorporated firms on trust are informed of the money and securities held and of the investment of any such money or securities.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [17(2)(e)-(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [91(1)(a)-(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(i)-(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(q)-(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(v)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(w)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 17(2)(e)–(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [91(1)(a)–(f), (i)–(n), (q)–(s), (v), (w)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366146"></a>
 
 #### 116 Provisions relating to regulations relating to trust accounts
 
-(1) In section [115](#DLM366145), **client**, in relation to a practitioner or incorporated firm, includes any person on whose behalf money is, or securities are, held by the practitioner or incorporated firm.
+(1) In [section 115](#DLM366145), **client**, in relation to a practitioner or incorporated firm, includes any person on whose behalf money is, or securities are, held by the practitioner or incorporated firm.
 
-(2) In section [115](#DLM366145), **class of person connected with a practitioner or incorporated firm** includes,—
+(2) In [section 115](#DLM366145), **class of person connected with a practitioner or incorporated firm** includes,—
 
 - (a) in relation to a practitioner,—
   - (i) a spouse or partner or child of the practitioner; and
@@ -2379,21 +2382,21 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
   - (iii) any company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) of which the principal financial interest or effective control is directly or indirectly vested in the firm or any spouse or partner or child or children or nominee of a person who is a director or shareholder of the firm; and
   - (iv) any other incorporated or unincorporated body of which the principal financial benefit or effective control is directly or indirectly vested in the firm or any spouse or partner or child or children or nominee of a person who is a director or shareholder of the firm.
 
-(3) In subsection [(2)](#DLM366146), **partner**, in relation to a person, means a civil union partner or de facto partner of that person.
+(3) In subsection (2), **partner**, in relation to a person, means a civil union partner or de facto partner of that person.
 
-(4) Regulations made under section [115(g)](#DLM366145) may, without limitation,—
+(4) Regulations made under [section 115(g)](#DLM366145) may, without limitation,—
 
 - (a) provide that the training must be undertaken at specified times or frequencies, or in specified circumstances:
 - (b) require that a particular course or courses be undertaken, or (in addition, or as an alternative) require that the training comply with specified requirements or be provided by a particular agency or agencies:
 - (c) provide that satisfactory results from assessment or examination be required as part of training:
-- (d) exempt, or provide for the exemption of, any lawyer or class of lawyer or any conveyancing practitioner or class of conveyancing practitioner or any other person or class of person from all or any regulations made under section [115(g)](#DLM366145):
-- (e) provide that fees may be charged to any person applying for or undertaking the training required by regulations made under section [115(g)](#DLM366145).
+- (d) exempt, or provide for the exemption of, any lawyer or class of lawyer or any conveyancing practitioner or class of conveyancing practitioner or any other person or class of person from all or any regulations made under [section 115(g)](#DLM366145):
+- (e) provide that fees may be charged to any person applying for or undertaking the training required by regulations made under [section 115(g)](#DLM366145).
 
-(5) Regulations made under section [115](#DLM366145) do not limit or derogate from the disciplinary powers of a Standards Committee or the Disciplinary Tribunal under this Act or of the Appeals Council under the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363).
+(5) Regulations made under [section 115](#DLM366145) do not limit or derogate from the disciplinary powers of a Standards Committee or the Disciplinary Tribunal under this Act or of the Appeals Council under the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363).
 
-(6) Without prejudice to subsection [(5)](#DLM366146) of this section, wilful failure to comply with any regulations made under section [115](#DLM366145) is, if the High Court thinks fit, ground for the exercise of the High Court's summary jurisdiction under this Act.
+(6) Without prejudice to subsection (5), wilful failure to comply with any regulations made under [section 115](#DLM366145) is, if the High Court thinks fit, ground for the exercise of the High Court's summary jurisdiction under this Act.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [17(2)(ea)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [91(2)-(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 17(2)(ea)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [91(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Barristers, Senior Counsel, and Queen's Counsel
 
@@ -2403,7 +2406,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 Subject to this Act, barristers of the High Court have all the powers, privileges, duties, and responsibilities that barristers have at law.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366152"></a>
 
@@ -2411,7 +2414,7 @@ Subject to this Act, barristers of the High Court have all the powers, privilege
 
 (1) As from the commencement of this section, the office previously known in New Zealand as Queen's Counsel is to be known in New Zealand as Senior Counsel.
 
-(2) Despite anything in this Act or in any regulations made under section [119(1)](#DLM366153) or in any guidelines issued under any such regulations,—
+(2) Despite anything in this Act or in any regulations made under [section 119(1)](#DLM366153) or in any guidelines issued under any such regulations,—
 
 - (a) no lawyer who holds a current practising certificate as a barrister or as a barrister and solicitor is ineligible for appointment, under the Royal prerogative, as Senior Counsel by reason only of the fact that he or she—
   - (i) practises either alone or in partnership with any other lawyer; or
@@ -2426,15 +2429,15 @@ Subject to this Act, barristers of the High Court have all the powers, privilege
 
 (4) Nothing in this section prevents any barrister who held the rank of Queen's Counsel immediately before the commencement of this section from using, in relation to himself or herself, after the commencement of this section,—
 
-- (a) the words “Queen's Counsel” or the abbreviation “QC” ; or
+- (a) the words “Queen's Counsel” or the abbreviation “QC”; or
 - (b) if the Sovereign for the time being is a King, the words “King's Counsel” or the abbreviation “KC”.
 
-(5) Despite subsections [(3)](#DLM366152) and [(4)](#DLM366152), any barrister who held the rank of Queen's Counsel immediately before the commencement of this section may, after the commencement of this section, use, in relation to himself or herself,—
+(5) Despite subsections (3) and (4), any barrister who held the rank of Queen's Counsel immediately before the commencement of this section may, after the commencement of this section, use, in relation to himself or herself,—
 
 - (a) instead of the words “Queen's Counsel” or “King's Counsel”, the words “Senior Counsel”; and
 - (b) instead of the abbreviation “QC” or the abbreviation “KC”, the abbreviation “SC”.
 
-(6) Nothing in this section or section [119](#DLM366153) abrogates the power of the Crown to revoke, under the Royal prerogative, the appointment of any person who was appointed as a Queen's Counsel for New Zealand before the commencement of this section.
+(6) Nothing in this section or [section 119](#DLM366153) abrogates the power of the Crown to revoke, under the Royal prerogative, the appointment of any person who was appointed as a Queen's Counsel for New Zealand before the commencement of this section.
 
 (7) Nothing in this section affects the precedence to which any barrister is entitled by virtue of holding, immediately before the commencement of this section, the rank of Queen's Counsel.
 
@@ -2452,18 +2455,18 @@ Subject to this Act, barristers of the High Court have all the powers, privilege
 - (f) the precedence that Senior Counsel and Queen's Counsel are to have in the courts of New Zealand:
 - (g) such other matters as may be necessary in relation to Senior Counsel and Queen's Counsel.
 
-(2) Regulations made under subsection [(1)](#DLM366153) may authorise the Chief Justice and the Attorney-General to issue guidelines in relation to both the qualifications and experience that should be possessed by candidates for appointment as Senior Counsel and the process by which such candidates may be recommended for appointment.
+(2) Regulations made under subsection (1) may authorise the Chief Justice and the Attorney-General to issue guidelines in relation to both the qualifications and experience that should be possessed by candidates for appointment as Senior Counsel and the process by which such candidates may be recommended for appointment.
 
 (3) A person who holds the rank of Senior Counsel or Queen's Counsel ceases to hold that rank if—
 
 - (a) he or she is suspended from practice as a barrister; or
 - (b) his or her name is struck off the roll.
 
-(4) If the Sovereign for the time being is a King, every reference in this section, or in any regulations made under subsection [(1)](#DLM366153), to “Queen's Counsel” is, unless the context otherwise requires, to be read as a reference to “King's Counsel”.
+(4) If the Sovereign for the time being is a King, every reference in this section, or in any regulations made under subsection (1), to “Queen's Counsel” is, unless the context otherwise requires, to be read as a reference to “King's Counsel”.
 
 (5) The powers conferred by this section do not derogate from the power to appoint, under the Royal prerogative, persons to the office previously known as Queen's Counsel and to designate the persons appointed to that office as Senior Counsel.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366154"></a>
 
@@ -2484,13 +2487,13 @@ Subject to this Act, barristers of the High Court have all the powers, privilege
   - (iv) conveyancing practitioners and former conveyancing practitioners; and
   - (v) incorporated conveyancing firms and former incorporated conveyancing firms; and
   - (vi) persons who are not practitioners but who are employees or former employees of conveyancing practitioners and incorporated conveyancing firms; and
-- (b) one within which complaints of the kind referred to in paragraph [(a)](#DLM366155) may be processed and resolved expeditiously and, in appropriate cases, by negotiation, conciliation, or mediation.
+- (b) one within which complaints of the kind referred to in paragraph (a) may be processed and resolved expeditiously and, in appropriate cases, by negotiation, conciliation, or mediation.
 
-(3) The framework is, in relation to discipline, to be one within which disciplinary charges against persons of the kinds described in subparagraphs [(i) to (vi)](#DLM366155) of subsection (2)(a) may be heard and determined expeditiously.
+(3) The framework is, in relation to discipline, to be one within which disciplinary charges against persons of the kinds described in subparagraphs (i) to (vi) of subsection (2)(a) may be heard and determined expeditiously.
 
-(4) The second purpose of this Part is to require the New Zealand Law Society to make, in relation to persons of the kinds described in subparagraphs [(i) to (iii)](#DLM366155) of subsection (2)(a), rules necessary for the purposes of the framework referred to in this section.
+(4) The second purpose of this Part is to require the New Zealand Law Society to make, in relation to persons of the kinds described in subparagraphs (i) to (iii) of subsection (2)(a), rules necessary for the purposes of the framework referred to in this section.
 
-(5) The third purpose of this Part is to require the New Zealand Society of Conveyancers to make, in relation to persons of the kinds described in subparagraphs [(iv) to (vi)](#DLM366155) of subsection (2)(a), rules necessary for the purposes of the framework referred to in this section.
+(5) The third purpose of this Part is to require the New Zealand Society of Conveyancers to make, in relation to persons of the kinds described in subparagraphs (iv) to (vi) of subsection (2)(a), rules necessary for the purposes of the framework referred to in this section.
 
 (6) The fourth purpose of this Part is to preserve the inherent jurisdiction of the High Court to strike off the roll and discipline lawyers in their capacity as officers of the High Court.
 
@@ -2535,11 +2538,11 @@ Each complaints service—
 
 #### 124 Functions of New Zealand Law Society in relation to complaints service
 
-The functions of the New Zealand Law Society, in administering the complaints service established by it under section [121(1)](#DLM366157), are as follows:
+The functions of the New Zealand Law Society, in administering the complaints service established by it under [section 121(1)](#DLM366157), are as follows:
 
-- (a) to ensure that places are provided at which complaints about lawyers and other persons who belong to the classes of persons described in section [121(1)(a) to (c)](#DLM366157) may be lodged:
-- (b) to give appropriate publicity both to the places at which complaints about lawyers and other persons who belong to the classes of persons described in section [121(1)(a) to (c)](#DLM366157) may be lodged and to the procedure to be used in lodging such complaints:
-- (c) to publish information with a view to making it known that complaints about lawyers and other persons who belong to the classes of persons described in section [121(1)(a) to (c)](#DLM366157) must be in writing and be supported by appropriate documentation:
+- (a) to ensure that places are provided at which complaints about lawyers and other persons who belong to the classes of persons described in [section 121(1)(a) to (c)](#DLM366157) may be lodged:
+- (b) to give appropriate publicity both to the places at which complaints about lawyers and other persons who belong to the classes of persons described in [section 121(1)(a) to (c)](#DLM366157) may be lodged and to the procedure to be used in lodging such complaints:
+- (c) to publish information with a view to making it known that complaints about lawyers and other persons who belong to the classes of persons described in [section 121(1)(a) to (c)](#DLM366157) must be in writing and be supported by appropriate documentation:
 - (d) to enter into contracts, on behalf of the New Zealand Law Society, with persons who provide services to, or are employed to assist, Lawyers Standards Committees:
 - (e) to ensure throughout New Zealand both the consistency and the quality of the complaints service:
 - (f) to provide assistance to Lawyers Standards Committees and to the office of each such committee:
@@ -2550,14 +2553,14 @@ The functions of the New Zealand Law Society, in administering the complaints se
 
 #### 125 Functions of New Zealand Society of Conveyancers in relation to complaints service
 
-The functions of the New Zealand Society of Conveyancers, in administering the complaints service established by it under section [121(2)](#DLM366157), are as follows:
+The functions of the New Zealand Society of Conveyancers, in administering the complaints service established by it under [section 121(2)](#DLM366157), are as follows:
 
-- (a) to ensure that places are provided at which complaints about conveyancing practitioners and other persons who belong to the classes of persons described in section [121(2)(a) to (c)](#DLM366157) may be lodged:
-- (b) to give appropriate publicity both to the places at which complaints about conveyancing practitioners and other persons who belong to the classes of persons described in section [121(2)(a) to (c)](#DLM366157) may be lodged and to the procedure to be used in lodging such complaints:
-- (c) to publish information with a view to making it known that complaints about conveyancing practitioners and other persons who belong to the classes of persons described in section [121(2)(a) to (c)](#DLM366157) must be in writing and be supported by appropriate documentation:
+- (a) to ensure that places are provided at which complaints about conveyancing practitioners and other persons who belong to the classes of persons described in [section 121(2)(a) to (c)](#DLM366157) may be lodged:
+- (b) to give appropriate publicity both to the places at which complaints about conveyancing practitioners and other persons who belong to the classes of persons described in [section 121(2)(a) to (c)](#DLM366157) may be lodged and to the procedure to be used in lodging such complaints:
+- (c) to publish information with a view to making it known that complaints about conveyancing practitioners and other persons who belong to the classes of persons described in [section 121(2)(a) to (c)](#DLM366157) must be in writing and be supported by appropriate documentation:
 - (d) to enter into contracts, on behalf of the New Zealand Society of Conveyancers, with persons who provide services to, or are employed to assist, Conveyancing Practitioners Standards Committees:
 - (e) to ensure throughout New Zealand both the consistency and the quality of the complaints service:
-- (f) to provide assistance to. Conveyancing Practitioners Standards Committees and to the office of each such committee:
+- (f) to provide assistance to Conveyancing Practitioners Standards Committees and to the office of each such committee:
 - (g) to provide to the Legal Complaints Review Officer copies of any complaints that the New Zealand Society of Conveyancers receives about the operation of the complaints service:
 - (h) to ensure that decisions of Conveyancing Practitioners Standards Committees, the Legal Complaints Review Officer, and the Disciplinary Tribunal are enforced.
 
@@ -2599,7 +2602,7 @@ The functions of the New Zealand Society of Conveyancers, in administering the c
 
 (2) At least 1 member of each Standards Committee must be a lay member.
 
-(3) Subject to subsections [(1)](#DLM366166) and [(2)](#DLM366166), each Standards Committee is to consist of such number of persons as is specified in the rules by which that committee is established.
+(3) Subject to subsections (1) and (2), each Standards Committee is to consist of such number of persons as is specified in the rules by which that committee is established.
 
 (4) Subject to the provisions of this section, the rules establishing a Standards Committee must prescribe—
 
@@ -2617,9 +2620,9 @@ The functions of the New Zealand Society of Conveyancers, in administering the c
 
 The functions of each Standards Committee are (subject to any limitations imposed on the committee by or under this Act or the rules that govern the operation of the committee)—
 
-- (a) to inquire into and investigate complaints made under section [132](#DLM366170):
+- (a) to inquire into and investigate complaints made under [section 132](#DLM366170):
 - (b) to promote, in appropriate cases, the resolution of complaints by negotiation, conciliation, or mediation:
-- (c) to investigate of its own motion any act, omission, allegation, practice, or other matter that appears to indicate that there may have been misconduct or unsatisfactory conduct on the part of a practitioner or any other person who belongs to any of the classes of persons described in section [121](#DLM366157):
+- (c) to investigate of its own motion any act, omission, allegation, practice, or other matter that appears to indicate that there may have been misconduct or unsatisfactory conduct on the part of a practitioner or any other person who belongs to any of the classes of persons described in [section 121](#DLM366157):
 - (d) to intervene, in the circumstances prescribed by this Act, in the affairs of practitioners or former practitioners or incorporated firms:
 - (e) to make final determinations in relation to complaints:
 - (f) to lay, and prosecute, charges before the Disciplinary Tribunal.
@@ -2660,20 +2663,20 @@ The rules governing the operation of a Standards Committee must include, but are
 
 (2) Any person who is chargeable with a bill of costs, whether it has been paid or not, may complain to the appropriate complaints service about the amount of any bill of costs rendered by a practitioner or former practitioner or an incorporated firm or former incorporated firm (being a bill of costs that meets the criteria specified in the rules governing the operation of the Standards Committee that has the function of dealing with the complaint).
 
-(3) Nothing in subsection [(2)](#DLM366170) limits the provisions of sections [160](#DLM366702) and [161](#DLM366703).
+(3) Nothing in subsection (2) limits the provisions of [sections 160](#DLM366702) and [161](#DLM366703).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366171"></a>
 
 #### 133 Complaint of failure to comply with order or final determination
 
-(1) A complaint that a practitioner or former practitioner or an incorporated firm or former incorporated firm, or an employee or former employee of a practitioner or an incorporated firm, has failed to comply with an order or final determination of a Standards Committee may not be made under section [132(1)(c)](#DLM366170) if,—
+(1) A complaint that a practitioner or former practitioner or an incorporated firm or former incorporated firm, or an employee or former employee of a practitioner or an incorporated firm, has failed to comply with an order or final determination of a Standards Committee may not be made under [section 132(1)(c)](#DLM366170) if,—
 
 - (a) in any case in which an application for the review of the order or determination has been lodged with the Legal Complaints Review Officer within the time allowed, that application has not been disposed of; or
 - (b) in any other case, the time allowed for the lodging with the Legal Complaints Review Officer of an application for the review of the order or determination has not expired.
 
-(2) For the purposes of section [132(1)(c)](#DLM366170), a reasonable time for complying with an order or final determination of a Standards Committee must not be less than the time allowed for the lodging with the Legal Complaints Review Officer of an application for the review of that order or determination.
+(2) For the purposes of [section 132(1)(c)](#DLM366170), a reasonable time for complying with an order or final determination of a Standards Committee must not be less than the time allowed for the lodging with the Legal Complaints Review Officer of an application for the review of that order or determination.
 
 <a id="DLM366172"></a>
 
@@ -2685,15 +2688,15 @@ A complaint is made by giving written notice of the complaint to the appropriate
 
 #### 135 Appropriate complaints service
 
-(1) If the complaint relates to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm, or an employee or former employee of a lawyer or incorporated law firm, the appropriate complaints service, for the purposes of sections [132](#DLM366170) and [134](#DLM366172), is the complaints service established under section [121(1)](#DLM366157) by the New Zealand Law Society and the complaint must be referred by that service to a Lawyers Standards Committee.
+(1) If the complaint relates to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm, or an employee or former employee of a lawyer or incorporated law firm, the appropriate complaints service, for the purposes of [sections 132](#DLM366170) and [134](#DLM366172), is the complaints service established under [section 121(1)](#DLM366157) by the New Zealand Law Society and the complaint must be referred by that service to a Lawyers Standards Committee.
 
-(2) If the complaint relates to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or a former incorporated conveyancing practitioner, or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, the appropriate complaints service, for the purposes of sections [132](#DLM366170) and [134](#DLM366172), is the complaints service established under section [121(2)](#DLM366157) by the New Zealand Society of Conveyancers and the complaint must be referred by that service to a Conveyancers Standards Committee.
+(2) If the complaint relates to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or a former incorporated conveyancing practitioner, or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, the appropriate complaints service, for the purposes of [sections 132](#DLM366170) and [134](#DLM366172), is the complaints service established under [section 121(2)](#DLM366157) by the New Zealand Society of Conveyancers and the complaint must be referred by that service to a Conveyancers Standards Committee.
 
 <a id="DLM366174"></a>
 
 #### 136 Complaint by Law Society or Society of Conveyancers
 
-Without limiting the right of any person to make a complaint under section [132](#DLM366170), it is declared that a complaint under that section may be made by—
+Without limiting the right of any person to make a complaint under [section 132](#DLM366170), it is declared that a complaint under that section may be made by—
 
 - (a) a member of the council of the New Zealand Law Society or a person acting on its behalf; or
 - (b) a member of the council of the New Zealand Society of Conveyancers or a person acting on its behalf.
@@ -2705,12 +2708,12 @@ Without limiting the right of any person to make a complaint under section [132]
 (1) A Standards Committee, on receiving a complaint, may—
 
 - (a) inquire into the complaint; or
-- (b) give a direction under section [143](#DLM366181); or
-- (c) decide, in accordance with section [138](#DLM366176), to take no action on the complaint.
+- (b) give a direction under [section 143](#DLM366181); or
+- (c) decide, in accordance with [section 138](#DLM366176), to take no action on the complaint.
 
-(2) A Standards Committee that receives a complaint must, as soon as practicable, advise the complainant and the person to whom the complaint relates of the procedure that the Standards Committee proposes to adopt under subsection [(1)](#DLM366175).
+(2) A Standards Committee that receives a complaint must, as soon as practicable, advise the complainant and the person to whom the complaint relates of the procedure that the Standards Committee proposes to adopt under subsection (1).
 
-[1993 No 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) s [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+1993 No 28 [s 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="DLM366176"></a>
 
@@ -2725,9 +2728,9 @@ Without limiting the right of any person to make a complaint under section [132]
 - (e) the complainant does not have sufficient personal interest in the subject matter of the complaint; or
 - (f) there is in all the circumstances an adequate remedy or right of appeal, other than the right to petition the House of Representatives or to make a complaint to an Ombudsman, that it would be reasonable for the person aggrieved to exercise.
 
-(2) Despite anything in subsection [(1)](#DLM366176), a Standards Committee may, in its discretion, decide not to take any further action on a complaint if, in the course of the investigation of the complaint, it appears to the Standards Committee that, having regard to all the circumstances of the case, any further action is unnecessary or inappropriate.
+(2) Despite anything in subsection (1), a Standards Committee may, in its discretion, decide not to take any further action on a complaint if, in the course of the investigation of the complaint, it appears to the Standards Committee that, having regard to all the circumstances of the case, any further action is unnecessary or inappropriate.
 
-[1993 No 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) s [71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+1993 No 28 [s 71(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="DLM366177"></a>
 
@@ -2744,10 +2747,10 @@ Without limiting the right of any person to make a complaint under section [132]
 (2) The notice must—
 
 - (a) state the decision and the reasons for it; and
-- (b) describe the right of review conferred by section [193](#DLM366740); and
-- (c) state the period within which an application for a review of the decision may be lodged (which period is prescribed by section [198(b)](#DLM366745)).
+- (b) describe the right of review conferred by [section 193](#DLM366740); and
+- (c) state the period within which an application for a review of the decision may be lodged (which period is prescribed by [section 198(b)](#DLM366745)).
 
-[1993 No 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) s [71(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+1993 No 28 [s 71(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="DLM366178"></a>
 
@@ -2755,7 +2758,7 @@ Without limiting the right of any person to make a complaint under section [132]
 
 If a Standards Committee decides to inquire into a complaint, it must inquire into it as soon as practicable.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366179"></a>
 
@@ -2767,7 +2770,7 @@ The Standards Committee—
 - (b) may require the person complained against to appear before it to make an explanation in relation to the complaint or matter:
 - (c) may, by written notice served on the person complained against, request that specified information be supplied to the Standards Committee in writing.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [101(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 101(3)(a), (b), (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366180"></a>
 
@@ -2775,7 +2778,7 @@ The Standards Committee—
 
 (1) A Standards Committee must exercise and perform its duties, powers, and functions in a way that is consistent with the rules of natural justice.
 
-(2) A Standards Committee may, subject to subsection [(1)](#DLM366180), direct such publication of its decisions under sections [138](#DLM366176), [152](#DLM366192), [156](#DLM366196), and [157](#DLM366198) as it considers necessary or desirable in the public interest.
+(2) A Standards Committee may, subject to subsection (1), direct such publication of its decisions under [sections 138](#DLM366176), [152](#DLM366192), [156](#DLM366196), and [157](#DLM366198) as it considers necessary or desirable in the public interest.
 
 (3) Subject to this Act and to any rules made under this Act, a Standards Committee may regulate its procedure in such manner as it thinks fit.
 
@@ -2790,7 +2793,7 @@ The Standards Committee—
   - (ii) such issues relating to the complaint as the Standards Committee specifies; and
 - (b) report to the Standards Committee.
 
-(2) A Standards Committee must not give a direction under subsection [(1)](#DLM366181) if it considers that such a direction—
+(2) A Standards Committee must not give a direction under subsection (1) if it considers that such a direction—
 
 - (a) would not contribute constructively to resolving the complaint; or
 - (b) would not, in all the circumstances, be in the public interest; or
@@ -2798,7 +2801,7 @@ The Standards Committee—
 
 (3) If a complaint involves an issue of misconduct or unsatisfactory conduct, a Standards Committee may deal with, or continue to deal with, that complaint despite—
 
-- (a) any direction given under subsection [(1)](#DLM366181); and
+- (a) any direction given under subsection (1); and
 - (b) any negotiation, conciliation, or mediation in relation to the complaint or any issue involved in the complaint; and
 - (c) any settlement agreed by the parties to the complaint.
 
@@ -2807,9 +2810,9 @@ The Standards Committee—
 - (a) may record the terms of the settlement; and
 - (b) may, by consent of the parties, declare all or some of the terms of the settlement to be all or part of a final determination of the complaint by the Standards Committee.
 
-(5) No evidence is admissible in any court or before any person acting judicially or before a Standards Committee or before the Legal Complaints Review Officer or the Disciplinary Tribunal of any information, statement, or admission disclosed or made to any person in the course of any negotiation, conciliation, or mediation conducted, pursuant to a direction given under subsection [(1)](#DLM366181), for the purpose of resolving a complaint or any issue involved in a complaint.
+(5) No evidence is admissible in any court or before any person acting judicially or before a Standards Committee or before the Legal Complaints Review Officer or the Disciplinary Tribunal of any information, statement, or admission disclosed or made to any person in the course of any negotiation, conciliation, or mediation conducted, pursuant to a direction given under subsection (1), for the purpose of resolving a complaint or any issue involved in a complaint.
 
-(6) Nothing in this section prevents the discovery or affects the admissibility of any evidence (being evidence which is otherwise discoverable or admissible and which existed independently of any negotiation, conciliation, or mediation conducted pursuant to a direction given under subsection [(1)](#DLM366181) for the purpose of resolving a complaint or any issue involved in a complaint) merely because the evidence was presented in the course of the negotiation, conciliation, or mediation.
+(6) Nothing in this section prevents the discovery or affects the admissibility of any evidence (being evidence which is otherwise discoverable or admissible and which existed independently of any negotiation, conciliation, or mediation conducted pursuant to a direction given under subsection (1) for the purpose of resolving a complaint or any issue involved in a complaint) merely because the evidence was presented in the course of the negotiation, conciliation, or mediation.
 
 <a id="DLM366182"></a>
 
@@ -2820,17 +2823,17 @@ The Standards Committee—
 - (a) complaints and matters being inquired into by a Standards Committee; or
 - (b) any particular complaint or matter being inquired into by a Standards Committee.
 
-(2) Every appointment under subsection [(1)](#DLM366182) is to be made on such terms and conditions, including terms and conditions as to salary, fees, or expenses as the body making the appointment considers appropriate.
+(2) Every appointment under subsection (1) is to be made on such terms and conditions, including terms and conditions as to salary, fees, or expenses as the body making the appointment considers appropriate.
 
-(3) Every person appointed under subsection [(1)](#DLM366182) must meet the criteria prescribed, in respect of appointments under that subsection, by practice rules made by the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
+(3) Every person appointed under subsection (1) must meet the criteria prescribed, in respect of appointments under that subsection, by practice rules made by the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
 
-(4) Any appointment made under subsection [(1)](#DLM366182) may, at any time, be revoked in accordance with practice rules made by the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
+(4) Any appointment made under subsection (1) may, at any time, be revoked in accordance with practice rules made by the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
 
 <a id="DLM366183"></a>
 
 #### 145 Instrument of appointment
 
-(1) The body effecting an appointment under section [144(1)](#DLM366182) must supply to the person appointed a written instrument of appointment evidencing that the person appointed has the authority vested in an investigator appointed under this Act.
+(1) The body effecting an appointment under [section 144(1)](#DLM366182) must supply to the person appointed a written instrument of appointment evidencing that the person appointed has the authority vested in an investigator appointed under this Act.
 
 (2) The instrument must be signed by at least 2 members of—
 
@@ -2838,19 +2841,19 @@ The Standards Committee—
 - (b) the Council of the New Zealand Society of Conveyancers; or
 - (c) a Standards Committee.
 
-(3) The production by any person of the instrument of appointment supplied to that person under subsection [(1)](#DLM366183) is sufficient proof of that person's authority to act as an investigator appointed under this Act.
+(3) The production by any person of the instrument of appointment supplied to that person under subsection (1) is sufficient proof of that person's authority to act as an investigator appointed under this Act.
 
-(4) Every person appointed as an investigator under this Act must, if so required, produce the instrument of appointment supplied to that person under subsection [(1)](#DLM366183) before exercising any power under section [147](#DLM366185).
+(4) Every person appointed as an investigator under this Act must, if so required, produce the instrument of appointment supplied to that person under subsection (1) before exercising any power under [section 147](#DLM366185).
 
-(5) Every person appointed as an investigator under this Act must, on the termination of his or her appointment, surrender to the body by which he or she was appointed the instrument of appointment supplied to that person under subsection [(1)](#DLM366183).
+(5) Every person appointed as an investigator under this Act must, on the termination of his or her appointment, surrender to the body by which he or she was appointed the instrument of appointment supplied to that person under subsection (1).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366184"></a>
 
 #### 146 Investigations by investigators
 
-(1) A Standards Committee may, for the purpose of inquiring into any complaint or matter, require an investigator appointed under section [144(1)](#DLM366182)—
+(1) A Standards Committee may, for the purpose of inquiring into any complaint or matter, require an investigator appointed under [section 144(1)](#DLM366182)—
 
 - (a) to inquire into the complaint or matter and any matters related to, or arising from, the complaint or matter; and
 - (b) to furnish to the Standards Committee a report on the complaint or matter and any such related matters.
@@ -2892,12 +2895,12 @@ The Standards Committee—
   - (v) produce to the Standards Committee or investigator any trust account records required under this Act or any regulations or rules to be kept by a practitioner or former practitioner or an incorporated firm or former incorporated firm, whether or not those trust accounts are held by the practitioner or former practitioner or a related person or entity or the incorporated firm or former incorporated firm:
   - (vi) allow, to such extent as may reasonably be required in relation to the matters under inquiry or investigation, inspection of all records and documents relating to money received by the person to whom the complaint or inquiry relates or any related person or entity or any agent or banker of the related person or entity, whether the money has been paid into a private account or a trust account at a bank or has not been paid to the credit of any such account:
   - (vii) assist the Standards Committee or investigator by requiring the person or entity who is producing the record or document or trust account records to reproduce, in usable form, any information recorded or stored in the document or record or trust account records:
-- (b) may require that any written information or particulars or any copies or extracts furnished under paragraph [(a)](#DLM366185) are verified by statutory declaration or otherwise as the Standards Committee or investigator may require:
+- (b) may require that any written information or particulars or any copies or extracts furnished under paragraph (a) are verified by statutory declaration or otherwise as the Standards Committee or investigator may require:
 - (c) may employ any person or body to give assistance.
 
-(3) If a person or body is employed under subsection [(2)(c)](#DLM366185) by a Standards Committee or an investigator, the person or body so employed is to be treated as having been employed on behalf of the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
+(3) If a person or body is employed under subsection (2)(c) by a Standards Committee or an investigator, the person or body so employed is to be treated as having been employed on behalf of the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [101(3)(c)-(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [101(3)(c)–(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366187"></a>
 
@@ -2907,17 +2910,17 @@ The Standards Committee—
 
 (2) No person (being a member of a Standards Committee or a member of the staff of a Standards Committee) may publish to any other person any information disclosed in a report made to the Standards Committee except—
 
-- (a) pursuant to any provision of paragraphs [(a) to (h)](#DLM366734) of section 188(2); or
-- (b) pursuant to section [149](#DLM366188) or section [150](#DLM366189); or
+- (a) pursuant to any provision of paragraphs (a) to (h) of [section 188(2)](#DLM366734); or
+- (b) pursuant to [section 149](#DLM366188) or [section 150](#DLM366189); or
 - (c) in the performance of his or her duty as a member of a Standards Committee or a member of the staff of a Standards Committee.
 
-(3) A report that is, under section [146(1)(b)](#DLM366184), furnished to a Standards Committee may be adduced in evidence in proceedings before the Disciplinary Tribunal or the High Court.
+(3) A report that is, under [section 146(1)(b)](#DLM366184), furnished to a Standards Committee may be adduced in evidence in proceedings before the Disciplinary Tribunal or the High Court.
 
 <a id="DLM366188"></a>
 
 #### 149 Disclosure of report
 
-(1) Subject to subsection [(2)](#DLM366188), a Standards Committee that receives a report from an investigator must give a copy of that report to—
+(1) Subject to subsection (2), a Standards Committee that receives a report from an investigator must give a copy of that report to—
 
 - (a) any person to whom the report relates, being—
   - (i) a practitioner or former practitioner; or
@@ -2927,12 +2930,12 @@ The Standards Committee—
 - (b) any practitioner representing the person to whom the report relates; and
 - (c) the complainant.
 
-(2) Where, in the opinion of the Standards Committee there is good reason for not, under subsection [(1)](#DLM366188), giving a copy of the report to a person or for withholding from a person some of the information contained in the report, the Standards Committee may, as the case requires,—
+(2) Where, in the opinion of the Standards Committee there is good reason for not, under subsection (1), giving a copy of the report to a person or for withholding from a person some of the information contained in the report, the Standards Committee may, as the case requires,—
 
 - (a) refuse to give a copy of the report to that person; or
 - (b) make, to the copy given to that person, such deletions or alterations as the Standards Committee considers necessary.
 
-(3) If, under subsection [(2)](#DLM366188), a Standards Committee takes, in respect of any person, either of the actions referred to in subsection [(2)](#DLM366188), the Standards Committee must give to that person its reasons for the action.
+(3) If, under subsection (2), a Standards Committee takes, in respect of any person, either of the actions referred to in subsection (2), the Standards Committee must give to that person its reasons for the action.
 
 <a id="DLM366189"></a>
 
@@ -2947,12 +2950,18 @@ A Standards Committee that receives a report from an investigator may, in its di
 - (c) the Law Society inspectorate or the Conveyancers Society inspectorate, as the case may require:
 - (d) the auditor of the trust account of the practitioner or former practitioner to whom, or of an incorporated firm or former incorporated firm to which, the report relates:
 - (e) the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers, as the case may require:
-- (f) a chartered accountant (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)):
-- (g) any member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty:
+- (f) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the Institute of Chartered Accountants of New Zealand Act 1996):
+- (g) any Police employee or member of the Serious Fraud Office acting in the performance of his or her duty:
 - (h) the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment:
 - (i) any client of the practitioner or former practitioner to whom, or of the incorporated firm or former incorporated firm to which, the report relates.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(6)-(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(6)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 150(g): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM366190"></a>
 
@@ -2964,13 +2973,13 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 (3) A Standards Committee may permit a person appearing as a witness before it to give evidence by tendering a written statement and, if the Standards Committee thinks fit, verifying that statement by oath.
 
-(4) Subject to subsections [(1) to (3)](#DLM366190), the [Evidence Act 2006](69-evidence-act-2006.md#DLM393462) applies to a Standards Committee in the same manner as if it were a court within the meaning of that Act.
+(4) Subject to subsections (1) to (3), the [Evidence Act 2006](69-evidence-act-2006.md#DLM393462) applies to a Standards Committee in the same manner as if it were a court within the meaning of that Act.
 
-(5) This section is subject to sections [142(1)](#DLM366180) and [143(5)](#DLM366181).
+(5) This section is subject to [sections 142(1)](#DLM366180) and [143(5)](#DLM366181).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 1 August 2007, by section [216](69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “Evidence Act 2006” for “Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+- Section 151(4): amended, on 1 August 2007, by [section 216](69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -2981,9 +2990,9 @@ A Standards Committee that receives a report from an investigator may, in its di
 (1) A Standards Committee may,—
 
 - (a) after both inquiring into a complaint and conducting a hearing with regard to that complaint; or
-- (b) after both inquiring into a matter under section [130(c)](#DLM366167) and conducting a hearing with regard to that matter,—
+- (b) after both inquiring into a matter under [section 130(c)](#DLM366167) and conducting a hearing with regard to that matter,—
 
-make 1 or more of the determinations described in subsection [(2)](#DLM366192).
+make 1 or more of the determinations described in subsection (2).
 
 (2) The determinations that the Standards Committee may make are as follows:
 
@@ -2994,9 +3003,9 @@ make 1 or more of the determinations described in subsection [(2)](#DLM366192).
   - (iii) an employee or former employee of a practitioner or incorporated firm:
 - (c) a determination that the Standards Committee take no further action with regard to the complaint or matter or any issue involved in the complaint or matter.
 
-(3) Nothing in this section limits the power of a Standards Committee to make, at any time, a decision under section [138](#DLM366176) with regard to a complaint.
+(3) Nothing in this section limits the power of a Standards Committee to make, at any time, a decision under [section 138](#DLM366176) with regard to a complaint.
 
-(4) Subject to the right of review conferred by section [193](#DLM366740) and to section [156(4)](#DLM366196), every determination made under subsection [(1)](#DLM366192) and every order made under section [156](#DLM366196) or section [157](#DLM366198) is final.
+(4) Subject to the right of review conferred by [section 193](#DLM366740) and to [section 156(4)](#DLM366196), every determination made under subsection (1) and every order made under [section 156](#DLM366196) or [section 157](#DLM366198) is final.
 
 <details><summary>Amendment history</summary>
 
@@ -3008,9 +3017,9 @@ make 1 or more of the determinations described in subsection [(2)](#DLM366192).
 
 #### 153 Hearings on the papers
 
-(1) A hearing conducted under section [152(1)](#DLM366192) by a Standards Committee is to be a hearing on the papers, unless the Standards Committee otherwise directs.
+(1) A hearing conducted under [section 152(1)](#DLM366192) by a Standards Committee is to be a hearing on the papers, unless the Standards Committee otherwise directs.
 
-(2) Subsections [(3) to (8)](#DLM366193) apply to hearings under section [152(1)](#DLM366192) that are conducted on the papers.
+(2) Subsections (3) to (8) apply to hearings under [section 152(1)](#DLM366192) that are conducted on the papers.
 
 (3) If the hearing is with regard to a complaint, the persons who may make written, but not oral, submissions to the Standards Committee are—
 
@@ -3021,20 +3030,20 @@ make 1 or more of the determinations described in subsection [(2)](#DLM366192).
 - (e) the New Zealand Law Society (if the person in respect of whom the complaint was made is or was a lawyer or an incorporated law firm or an employee of a lawyer or an incorporated law firm):
 - (f) the New Zealand Society of Conveyancers (if the person in respect of whom the complaint was made is or was a conveyancing practitioner or an incorporated conveyancing firm or an employee of a conveyancing practitioner or an incorporated conveyancing firm).
 
-(4) If the hearing is with regard to a matter under section [130(c)](#DLM366167), the persons who may make written, but not oral, submissions to the Standards Committee are—
+(4) If the hearing is with regard to a matter under [section 130(c)](#DLM366167), the persons who may make written, but not oral, submissions to the Standards Committee are—
 
-- (a) the person to whom the inquiry under section [130(c)](#DLM366167) relates:
-- (b) a person who, or body that, is or was, in relation to the person to whom the inquiry under section [130(c)](#DLM366167) relates, a related person or entity:
-- (c) a person who is or was a director of an entity that is or was, in relation to the practitioner or former practitioner to whom the inquiry under section [130(c)](#DLM366167) relates, a related entity:
+- (a) the person to whom the inquiry under [section 130(c)](#DLM366167) relates:
+- (b) a person who, or body that, is or was, in relation to the person to whom the inquiry under [section 130(c)](#DLM366167) relates, a related person or entity:
+- (c) a person who is or was a director of an entity that is or was, in relation to the practitioner or former practitioner to whom the inquiry under [section 130(c)](#DLM366167) relates, a related entity:
 - (d) the New Zealand Law Society (if the person to whom the inquiry relates is or was a lawyer or an incorporated law firm or an employee of a lawyer or incorporated law firm):
 - (e) the New Zealand Society of Conveyancers (if the person to whom the inquiry relates is or was a conveyancing practitioner or an incorporated conveyancing firm or an employee of a conveyancing practitioner or incorporated conveyancing firm).
 
-(5) The persons specified in subsections [(3)](#DLM366193) and [(4)](#DLM366193) may include in their submissions—
+(5) The persons specified in subsections (3) and (4) may include in their submissions—
 
 - (a) additional relevant written material; and
 - (b) responses to any submissions made to the Standards Committee by any other person.
 
-(6) Neither the persons specified in subsections [(3)](#DLM366193) and [(4)](#DLM366193) nor their representatives may appear before the Standards Committee.
+(6) Neither the persons specified in subsections (3) and (4) nor their representatives may appear before the Standards Committee.
 
 (7) The Standards Committee must make its determination on the basis of the written material before it.
 
@@ -3056,7 +3065,7 @@ If a Standards Committee makes a determination that the complaint or matter be d
 
 #### 155 Application for suspension of practitioner
 
-If, under section [154(a)](#DLM366194), a Standards Committee lays before the Disciplinary Tribunal a charge against a practitioner, the Standards Committee may apply to the Tribunal for an order that, pending the determination of the charge, the practitioner be suspended from practice—
+If, under [section 154(a)](#DLM366194), a Standards Committee lays before the Disciplinary Tribunal a charge against a practitioner, the Standards Committee may apply to the Tribunal for an order that, pending the determination of the charge, the practitioner be suspended from practice—
 
 - (a) as a barrister; or
 - (b) as a solicitor; or
@@ -3069,7 +3078,7 @@ If, under section [154(a)](#DLM366194), a Standards Committee lays before the Di
 
 #### 156 Power of Standards Committee to make orders
 
-(1) If a Standards Committee makes a determination under section [152(2)(b)](#DLM366192), that Standards Committee may—
+(1) If a Standards Committee makes a determination under [section 152(2)(b)](#DLM366192), that Standards Committee may—
 
 - (a) order that all or some of the terms of an agreed settlement between the person to whom a complaint relates and the complainant are to have effect, by consent, as all or part of a final determination of the complaint:
 - (b) make an order censuring or reprimanding the person to whom a complaint relates:
@@ -3077,7 +3086,7 @@ If, under section [154(a)](#DLM366194), a Standards Committee lays before the Di
 - (d) where it appears to the Standards Committee that any person has suffered loss by reason of any act or omission of a practitioner or former practitioner or an incorporated firm or former incorporated firm or an employee or former employee of a practitioner or an incorporated firm, order the practitioner or former practitioner or incorporated firm or former incorporated firm, or employee or former employee of a practitioner or an incorporated firm, to pay to that person such sum by way of compensation as is specified in the order, being a sum not exceeding, as the case may require, the amount that is from time to time prescribed for the purposes of this paragraph by rules made under this Act by the New Zealand Law Society or the New Zealand Society of Conveyancers:
 - (e) order the practitioner or former practitioner or incorporated firm or former incorporated firm to reduce his, her, or its fees for any work (being work which has been done by the practitioner or former practitioner or incorporated firm and which is the subject of the proceedings before the Standards Committee) by such amount as is specified in the order:
 - (f) order the practitioner or former practitioner or incorporated firm or former incorporated firm to cancel his, her, or its fees for any work (being work which has been done by the practitioner or former practitioner or incorporated firm or former incorporated firm and which is the subject of the proceedings before the Standards Committee):
-- (g) for the purpose of giving effect to any order made under paragraph [(e)](#DLM366196) or paragraph [(f)](#DLM366196), order the practitioner or former practitioner or incorporated firm or former incorporated firm to refund any specified sum already paid to the practitioner or former practitioner or incorporated firm or former incorporated firm:
+- (g) for the purpose of giving effect to any order made under paragraph (e) or paragraph (f), order the practitioner or former practitioner or incorporated firm or former incorporated firm to refund any specified sum already paid to the practitioner or former practitioner or incorporated firm or former incorporated firm:
 - (h) order the practitioner or former practitioner or incorporated firm or former incorporated firm or employee or former employee of a practitioner or an incorporated firm—
   - (i) to rectify, at his or her or its own expense, any error or omission; or
   - (ii) where it is not practicable to rectify the error or omission, to take steps to provide, at his or her or its own expense, relief, in whole or in part, from the consequences of the error or omission:
@@ -3089,94 +3098,94 @@ If, under section [154(a)](#DLM366194), a Standards Committee lays before the Di
 - (n) order the practitioner or former practitioner or incorporated firm or former incorporated firm, or any director or shareholder of the incorporated firm or former incorporated firm, or any employee or former employee of the practitioner or incorporated firm, to pay to the New Zealand Law Society or the New Zealand Society of Conveyancers such sum as the Standards Committee thinks fit in respect of the costs and expenses of and incidental to the inquiry or investigation made, and any hearing conducted, by the Standards Committee:
 - (o) order the practitioner or former practitioner or incorporated firm or former incorporated firm, or any director or shareholder of the incorporated firm or former incorporated firm, or any employee or former employee of the practitioner or incorporated firm, to pay to the complainant any costs or expenses incurred by the complainant in respect of the inquiry, investigation, or hearing by the Standards Committee.
 
-(2) In paragraphs [(j)](#DLM366196) to [(l)](#DLM366196) of subsection (1), **specified**, in relation to any person, means specified either by name or as the holder for the time being of any particular office or appointment.
+(2) In paragraphs (j) to (l) of subsection (1), **specified**, in relation to any person, means specified either by name or as the holder for the time being of any particular office or appointment.
 
 (3) An order under this section may be made on and subject to such terms and conditions as the Standards Committee thinks fit.
 
 (4) The making of an order under this section for the payment of compensation to any person does not affect the right (if any) of that person to recover damages in respect of the same loss, but any sum ordered to be paid under this section, and the effect of any order made under this section for the reduction, cancellation, or refund of fees, must be taken into account in assessing any such damages.
 
-(5) Where an order made under any of the provisions of paragraphs [(d) to (g)](#DLM366196) of subsection (1) is binding on any practitioner, that practitioner and any person who is, in relation to that practitioner, a related person or entity are jointly and severally liable to pay any amount that is payable under the order.
+(5) Where an order made under any of the provisions of paragraphs (d) to (g) of subsection (1) is binding on any practitioner, that practitioner and any person who is, in relation to that practitioner, a related person or entity are jointly and severally liable to pay any amount that is payable under the order.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [106(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(7)-(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 106(2), (4)(a), (b), (e), (f), (g), (i), (j), (7)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366198"></a>
 
 #### 157 Further power to make order for payment of costs
 
-(1) If a Standards Committee makes a determination under section [152(2)(c)](#DLM366192), that Standards Committee may order that costs be awarded to any person to whom the complaint or matter related, and that those costs be paid—
+(1) If a Standards Committee makes a determination under [section 152(2)(c)](#DLM366192), that Standards Committee may order that costs be awarded to any person to whom the complaint or matter related, and that those costs be paid—
 
 - (a) by the New Zealand Law Society (if that person is a lawyer or former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or an incorporated law firm); or
 - (b) by the New Zealand Society of Conveyancers (if that person is a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm).
 
-(2) Even though, in proceedings relating to a complaint or matter, a Standards Committee has made a determination under section [152(2)(c)](#DLM366192) and has not made a finding that there has been unsatisfactory conduct on the part of a person (being a practitioner or former practitioner or an incorporated firm or former incorporated firm or an employee or former employee of a practitioner or an incorporated firm) to whom the proceedings relate, the Standards Committee may, if it considers that the proceedings were justified and that it is just to do so, order that person to pay to the New Zealand Law Society or the New Zealand Society of Conveyancers such sums as the Standards Committee thinks fit in respect of the expenses of and incidental to the proceedings and any investigation of that person's conduct or of that person's affairs or trust account carried out by, or on behalf of, the Standards Committee.
+(2) Even though, in proceedings relating to a complaint or matter, a Standards Committee has made a determination under [section 152(2)(c)](#DLM366192) and has not made a finding that there has been unsatisfactory conduct on the part of a person (being a practitioner or former practitioner or an incorporated firm or former incorporated firm or an employee or former employee of a practitioner or an incorporated firm) to whom the proceedings relate, the Standards Committee may, if it considers that the proceedings were justified and that it is just to do so, order that person to pay to the New Zealand Law Society or the New Zealand Society of Conveyancers such sums as the Standards Committee thinks fit in respect of the expenses of and incidental to the proceedings and any investigation of that person's conduct or of that person's affairs or trust account carried out by, or on behalf of, the Standards Committee.
 
 (3) In this section, **expenses** includes not only out-of-pocket expenses but also such amounts in respect of salaries of staff and overhead expenses incurred by either the New Zealand Law Society or the New Zealand Society of Conveyancers as the Standards Committee considers properly attributable to an investigation.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366700"></a>
 
 #### 158 Notice of determination
 
-(1) If a Standards Committee makes a determination of the kind described in section [152(2)(b)](#DLM366192) or [(c)](#DLM366192), that Standards Committee must forthwith give written notice of that determination to each of the persons who may, under section [193](#DLM366740), apply to the Legal Complaints Review Officer for a review of the determination.
+(1) If a Standards Committee makes a determination of the kind described in [section 152(2)(b) or (c)](#DLM366192), that Standards Committee must forthwith give written notice of that determination to each of the persons who may, under [section 193](#DLM366740), apply to the Legal Complaints Review Officer for a review of the determination.
 
 (2) The notice must—
 
 - (a) state the determination and the reasons for it; and
-- (b) specify any orders made under section [156](#DLM366196) or section [157](#DLM366198) and be accompanied by copies of any such orders; and
-- (c) describe the right of review conferred by section [193](#DLM366740); and
-- (d) state the period within which an application for a review of the determination or of any such order or both may be lodged (which period is prescribed by section [198(b)](#DLM366745)).
+- (b) specify any orders made under [section 156](#DLM366196) or [section 157](#DLM366198) and be accompanied by copies of any such orders; and
+- (c) describe the right of review conferred by [section 193](#DLM366740); and
+- (d) state the period within which an application for a review of the determination or of any such order or both may be lodged (which period is prescribed by [section 198(b)](#DLM366745)).
 
-[1993 No 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) s [71(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+1993 No 28 [s 71(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="DLM366701"></a>
 
 #### 159 Power to notify Registrar-General of Land
 
-(1) If a Standards Committee makes a determination of the kind described in section [152(2)(a)](#DLM366192) or [(b)](#DLM366192), that Standards Committee may give written notice of the making of the determination to the Registrar-General of Land if the Standards Committee considers that, the giving of notice of the making of that determination to the Registrar-General is or may be relevant to the discharge by the Registrar-General of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
+(1) If a Standards Committee makes a determination of the kind described in [section 152(2)(a) or (b)](#DLM366192), that Standards Committee may give written notice of the making of the determination to the Registrar-General of Land if the Standards Committee considers that the giving of notice of the making of that determination to the Registrar-General is or may be relevant to the discharge by the Registrar-General of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
 
-(2) If the determination is of the kind described in section [152(2)(a)](#DLM366192), the notice must—
+(2) If the determination is of the kind described in [section 152(2)(a)](#DLM366192), the notice must—
 
 - (a) state the determination; and
-- (b) contain a copy of the charge laid before the New Zealand Disciplinary Tribunal in accordance with section [154](#DLM366194).
+- (b) contain a copy of the charge laid before the New Zealand Disciplinary Tribunal in accordance with [section 154](#DLM366194).
 
-(3) If the determination is of the kind described in section [152(2)(b)](#DLM366192), the notice must comply with section [158(2)](#DLM366700) as if it were a notice given under section [158(1)](#DLM366700).
+(3) If the determination is of the kind described in [section 152(2)(b)](#DLM366192), the notice must comply with [section 158(2)](#DLM366700) as if it were a notice given under section 158(1).
 
 <a id="DLM366702"></a>
 
 #### 160 Complaints by beneficiaries in relation to costs
 
-(1) If a trustee, executor, or administrator has become chargeable with a bill of costs, any person interested in any property out of which a trustee, executor, or administrator has paid or is entitled to pay the bill may, under section [132(2)](#DLM366170), complain about the amount of the bill.
+(1) If a trustee, executor, or administrator has become chargeable with a bill of costs, any person interested in any property out of which a trustee, executor, or administrator has paid or is entitled to pay the bill may, under [section 132(2)](#DLM366170), complain about the amount of the bill.
 
-(2) If a Standards Committee, on a complaint made pursuant to subsection [(1)](#DLM366702), orders that any money be paid by a practitioner or former practitioner or an incorporated firm or former incorporated firm, it may, if it thinks fit, order that the money or any part of it be paid to the trustee, executor, or administrator chargeable with the bill, instead of to the complainant.
+(2) If a Standards Committee, on a complaint made pursuant to subsection (1), orders that any money be paid by a practitioner or former practitioner or an incorporated firm or former incorporated firm, it may, if it thinks fit, order that the money or any part of it be paid to the trustee, executor, or administrator chargeable with the bill, instead of to the complainant.
 
 (3) If the complainant pays any money to the practitioner or former practitioner or incorporated firm or former incorporated firm in respect of the bill, the complainant has the same right to be paid by the trustee, executor, or administrator chargeable with the bill as the practitioner or former practitioner or incorporated firm or former incorporated firm had.
 
-(4) This section does not limit the right of a trustee, executor, or administrator to complain under section [132(2)](#DLM366170) about the amount of a bill of costs with which the trustee, executor, or administrator has become chargeable.
+(4) This section does not limit the right of a trustee, executor, or administrator to complain under [section 132(2)](#DLM366170) about the amount of a bill of costs with which the trustee, executor, or administrator has become chargeable.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [147(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 147(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366703"></a>
 
 #### 161 Stay of proceedings for recovery of costs
 
-(1) If, under section [141](#DLM366179), a Standards Committee gives notice to a practitioner or former practitioner or an incorporated firm or former incorporated firm that it has received a complaint under section [132(2)](#DLM366170) about the amount of a bill of costs rendered by that practitioner or former practitioner or incorporated firm or former incorporated firm, no proceedings for the recovery of the amount of the bill may be commenced or proceeded with until after the complaint has been finally disposed of.
+(1) If, under [section 141](#DLM366179), a Standards Committee gives notice to a practitioner or former practitioner or an incorporated firm or former incorporated firm that it has received a complaint under [section 132(2)](#DLM366170) about the amount of a bill of costs rendered by that practitioner or former practitioner or incorporated firm or former incorporated firm, no proceedings for the recovery of the amount of the bill may be commenced or proceeded with until after the complaint has been finally disposed of.
 
-(2) Where a Standards Committee makes a final determination on a complaint made under section [132(2)](#DLM366170), it must certify the amount that is found by it to be due to or from the practitioner or former practitioner or incorporated firm or former incorporated firm in respect of the bill and under the determination.
+(2) Where a Standards Committee makes a final determination on a complaint made under [section 132(2)](#DLM366170), it must certify the amount that is found by it to be due to or from the practitioner or former practitioner or incorporated firm or former incorporated firm in respect of the bill and under the determination.
 
 (3) The certificate of the Standards Committee or, as the case may be, the decision of the Legal Complaints Review Officer on a review of the determination is final and conclusive as to the amount due.
 
 (4) For the purposes of this section, a complaint is finally disposed of—
 
 - (a) if—
-  - (i) the Standards Committee has made a final determination on the complaint or has, under section [138](#DLM366176), decided to take no action, or, as the case may require, no further action on the complaint; and
+  - (i) the Standards Committee has made a final determination on the complaint or has, under [section 138](#DLM366176), decided to take no action, or, as the case may require, no further action on the complaint; and
   - (ii) the complainant has not, within the time allowed, applied to the Legal Complaints Review Officer for a review of the determination or decision; or
 - (b) if the Legal Complaints Review Officer has conducted a review of the determination or decision made by the Standards Committee on the complaint and has reported the outcome of the review to—
   - (i) the complainant; and
   - (ii) the practitioner or former practitioner or incorporated firm or former incorporated firm; and
   - (iii) the Standards Committee.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [155(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [155(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Intervention in practice
 
@@ -3184,94 +3193,94 @@ If, under section [154(a)](#DLM366194), a Standards Committee lays before the Di
 
 #### 162 Purpose
 
-The purpose of sections [163 to 173](#DLM366706) is to give to each Standards Committee powers that may be exercised to protect the interests of persons who have suffered loss or are likely to suffer loss or are otherwise likely to be adversely affected as a result of circumstances of the kind described in section [163](#DLM366706).
+The purpose of [sections 163 to 173](#DLM366706) is to give to each Standards Committee powers that may be exercised to protect the interests of persons who have suffered loss or are likely to suffer loss or are otherwise likely to be adversely affected as a result of circumstances of the kind described in section 163.
 
 <a id="DLM366706"></a>
 
 #### 163 Circumstances justifying intervention
 
-A Standards Committee may exercise any power under section [164](#DLM366707) or section [169](#DLM366712) if it is satisfied, in respect of any practitioner or former practitioner, that—
+A Standards Committee may exercise any power under [section 164](#DLM366707) or [section 169](#DLM366712) if it is satisfied, in respect of any practitioner or former practitioner, that—
 
 - (a) there is reasonable cause to believe that the practitioner or former practitioner has been guilty of theft or of any improper conduct in relation to the money or other property of any other person; or
-- (b) there is reasonable cause to believe that any person who is an agent (within the meaning of section [305](#DLM367369)) of the practitioner or former practitioner has been guilty of theft or of any improper conduct in relation to any money or other property entrusted to the practitioner or former practitioner or any related person or entity; or
+- (b) there is reasonable cause to believe that any person who is an agent (within the meaning of [section 305](#DLM367369)) of the practitioner or former practitioner has been guilty of theft or of any improper conduct in relation to any money or other property entrusted to the practitioner or former practitioner or any related person or entity; or
 - (c) the practitioner is, because of his or her mental or physical condition, unable to properly administer any trust account that the practitioner is required to administer as a regulated trust account; or
 - (d) the practitioner is, because of his or her mental or physical condition, unable to properly conduct his or her practice; or
 - (e) the practitioner or former practitioner has died; or
 - (f) the practitioner or former practitioner has been adjudicated a bankrupt; or
-- (g) the body corporate by which the practitioner or former practitioner is or was employed is in receivership or liquidation other than for the purpose of amalgamation under Part [13](../1993/105-companies-act-1993.md#DLM321142) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
-- (h) the incorporated firm of which the practitioner or former practitioner is or was a director or shareholder is in receivership or liquidation other than for the purpose of amalgamation under Part [13](../1993/105-companies-act-1993.md#DLM321142) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
+- (g) the body corporate by which the practitioner or former practitioner is or was employed is in receivership or liquidation other than for the purpose of amalgamation under [Part 13](../1993/105-companies-act-1993.md#DLM321142) of the Companies Act 1993; or
+- (h) the incorporated firm of which the practitioner or former practitioner is or was a director or shareholder is in receivership or liquidation other than for the purpose of amalgamation under [Part 13](../1993/105-companies-act-1993.md#DLM321142) of the Companies Act 1993; or
 - (i) the name of the practitioner or former practitioner has been struck off the roll; or
 - (j) the practitioner or former practitioner has been suspended from practice; or
 - (k) the practitioner or former practitioner has been ordered by the Disciplinary Tribunal not to practise as a solicitor on his or her own account; or
 - (l) the practitioner or former practitioner has ceased to practise and has neglected to wind up any trust account required by this Act or by any rules made under this Act to be kept by the practitioner.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366707"></a>
 
 #### 164 Intervention in relation to regulated trust accounts
 
-(1) A Standards Committee, if satisfied that any of the circumstances specified in section [163](#DLM366706) exist in respect of a practitioner or former practitioner, may serve on any banker a notice, signed by 2 members of the Standards Committee, requiring the banker to pay to the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers all money held in any account that is, in relation to that practitioner or former practitioner, a regulated trust account.
+(1) A Standards Committee, if satisfied that any of the circumstances specified in [section 163](#DLM366706) exist in respect of a practitioner or former practitioner, may serve on any banker a notice, signed by 2 members of the Standards Committee, requiring the banker to pay to the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers all money held in any account that is, in relation to that practitioner or former practitioner, a regulated trust account.
 
 (2) On receipt of the notice, the banker must forthwith pay to the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers all money held by the banker in any such account; and the receipt of the Standards Committee (or the New Zealand Law Society or the New Zealand Society of Conveyancers) is a complete discharge to the banker from all liability in respect of the money.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 82(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366708"></a>
 
 #### 165 Administration of funds obtained from regulated trust accounts
 
-(1) A Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers, on receiving money paid to it under section [164(2)](#DLM366707), must forthwith cause that money to be paid into a separate account at such bank as the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers appoints; and that account may be operated on by such 2 or more persons as the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers appoints in that behalf.
+(1) A Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers, on receiving money paid to it under [section 164(2)](#DLM366707), must forthwith cause that money to be paid into a separate account at such bank as the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers appoints; and that account may be operated on by such 2 or more persons as the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers appoints in that behalf.
 
-(2) If any money which was contained in a regulated trust account and which was paid to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers under section [164(2)](#DLM366707) is money that was held on behalf of any person other than the practitioner or the person or persons in whose name or names the account was held, that money must be held by the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers in trust for the person on whose behalf the money was held.
+(2) If any money which was contained in a regulated trust account and which was paid to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers under [section 164(2)](#DLM366707) is money that was held on behalf of any person other than the practitioner or the person or persons in whose name or names the account was held, that money must be held by the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers in trust for the person on whose behalf the money was held.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [82(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 82(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366709"></a>
 
 #### 166 Claims in respect of money paid to Standards Committee
 
-(1) Where, under section [164(2)](#DLM366707), any money is paid to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers,—
+(1) Where, under [section 164(2)](#DLM366707), any money is paid to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers,—
 
 - (a) any person claiming to be adversely affected by the payment; and
 - (b) if the money was paid from the regulated account of a deceased practitioner, the executor or administrator of the deceased practitioner or any person claiming to be entitled to a grant of probate or letters of administration of the estate of the deceased practitioner,—
 
-may at any time apply to the Court for an order directing the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers to repay the money into the bank account from which it was paid or for such order as the Court thinks fit.
+may at any time apply to the court for an order directing the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers to repay the money into the bank account from which it was paid or for such order as the court thinks fit.
 
-(2) The Court, on hearing an application under subsection [(1)](#DLM366709), may make such order as it thinks fit.
+(2) The court, on hearing an application under subsection (1), may make such order as it thinks fit.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [82(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 82(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366710"></a>
 
 #### 167 Power of Standards Committee to repay money
 
-(1) Where, under section [164(2)](#DLM366707) any money is paid to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers, that Committee or that Society may at any time, in its discretion, repay the money or any part of it into the bank account from which it was paid.
+(1) Where, under [section 164(2)](#DLM366707) any money is paid to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers, that Committee or that Society may at any time, in its discretion, repay the money or any part of it into the bank account from which it was paid.
 
-(2) Subsection [(1)](#DLM366710) is subject to—
+(2) Subsection (1) is subject to—
 
-- (a) section [168](#DLM366711); and
-- (b) any order made by the Court under any provision of this Part.
+- (a) [section 168](#DLM366711); and
+- (b) any order made by the court under any provision of this Part.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [82(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 82(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366711"></a>
 
 #### 168 Directions relating to Fidelity Scheme
 
-(1) Where a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers has, in relation to a practitioner, served a notice under section [164(1)](#DLM366707) on the grounds that there is reasonable cause to believe—
+(1) Where a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers has, in relation to a practitioner, served a notice under [section 164(1)](#DLM366707) on the grounds that there is reasonable cause to believe—
 
 - (a) that the practitioner has been guilty of theft or of any improper conduct in relation to money or other property of any other person; or
-- (b) that any person who is an agent (within the meaning of section [305](#DLM367369)) of the practitioner has been guilty of theft or of any improper conduct in relation to any money or other property entrusted to the practitioner,—
+- (b) that any person who is an agent (within the meaning of [section 305](#DLM367369)) of the practitioner has been guilty of theft or of any improper conduct in relation to any money or other property entrusted to the practitioner,—
 
-the money paid to the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers under section [164(2)](#DLM366707) must be held by the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers on behalf of and subject to the general or special directions of the Management Committee.
+the money paid to the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers under [section 164(2)](#DLM366707) must be held by the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers on behalf of and subject to the general or special directions of the Management Committee.
 
-(2) Subsection [(1)](#DLM366711) is subject to—
+(2) Subsection (1) is subject to—
 
-- (a) section [165(2)](#DLM366708); and
-- (b) any order made by the Court under this Part.
+- (a) [section 165(2)](#DLM366708); and
+- (b) any order made by the court under this Part.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [82(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 82(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366712"></a>
 
@@ -3279,51 +3288,57 @@ the money paid to the Standards Committee or the New Zealand Law Society or the 
 
 A Standards Committee may take possession of any money or other property entrusted to a practitioner or former practitioner or any related person or entity and of any records or documents belonging to a practitioner or former practitioner or any related person or entity or held in a practitioner's or former practitioner's or related person's or entity's possession or under a practitioner's or former practitioner's or related person's or entity's control in the course of the practitioner's or former practitioner's or related person's or entity's practice—
 
-- (a) if satisfied that any of the circumstances specified in section [163](#DLM366706) exist in respect of the practitioner or former practitioner; and
+- (a) if satisfied that any of the circumstances specified in [section 163](#DLM366706) exist in respect of the practitioner or former practitioner; and
 - (b) if, in its opinion, it is expedient to do so.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366713"></a>
 
 #### 170 Power in relation to postal articles and email communications
 
-(1) For the purposes of section [169](#DLM366712), a Standards Committee may serve—
+(1) For the purposes of [section 169](#DLM366712), a Standards Committee may serve—
 
 - (a) on the practitioner or former practitioner or any related person or entity a notice requiring the practitioner or former practitioner or related person or entity to deliver to the Standards Committee all postal articles received at the practitioner's or former practitioner's office address by the practitioner or former practitioner or any related person or entity:
 - (b) on any postal operator or on any person in charge of a mail distribution centre operated by or on behalf of a postal operator or on both a notice requiring the postal operator or person or both to cause to be delivered to the Standards Committee all postal articles addressed to the practitioner or former practitioner at the practitioner's or former practitioner's office address:
-- (c) on any internet service provider a notice requiring the internet service provider to cause to be delivered to the Standards Committee exact copies of all emails addressed to the practitioner at any email address used at any time by the practitioner or former practitioner for business purposes.
+- (c) on any Internet service provider a notice requiring the Internet service provider to cause to be delivered to the Standards Committee exact copies of all emails addressed to the practitioner at any email address used at any time by the practitioner or former practitioner for business purposes.
 
-(2) Every person who is served with a notice under subsection [(1)](#DLM366713) must comply with that notice.
+(2) Every person who is served with a notice under subsection (1) must comply with that notice.
 
 (3) The notice must be signed by 2 of the members of the Standards Committee.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [83(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 83(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366714"></a>
 
 #### 171 Offences
 
-(1) Every person commits an offence against this Act who, having possession or control of any records or documents belonging to a practitioner or former practitioner or any related person or entity or held in a practitioner's or former practitioner's or related person's or entity's possession or under a practitioner's or former practitioner's or related person's or entity's control in the course of the practitioner's or former practitioner's or related person's or entity's practice, refuses or fails without lawful justification or excuse to deliver them or cause them to be delivered to a Standards Committee forthwith on demand made by that Standards Committee for the purposes of section [169](#DLM366712) or section [170](#DLM366713).
+(1) Every person commits an offence against this Act who, having possession or control of any records or documents belonging to a practitioner or former practitioner or any related person or entity or held in a practitioner's or former practitioner's or related person's or entity's possession or under a practitioner's or former practitioner's or related person's or entity's control in the course of the practitioner's or former practitioner's or related person's or entity's practice, refuses or fails without lawful justification or excuse to deliver them or cause them to be delivered to a Standards Committee forthwith on demand made by that Standards Committee for the purposes of [section 169](#DLM366712) or [section 170](#DLM366713).
 
 (2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $25,000.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [87(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 87(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366715"></a>
 
 #### 172 Warrant to search premises
 
-(1) A Standards Committee may apply to a Judge of the High Court or a District Court Judge for a warrant to empower any member of the Standards Committee, or any other person on its behalf, to enter upon any premises, by force if necessary, and search for any money or other property or any records or documents of which the Standards Committee is entitled to take possession under section [169](#DLM366712) and to remove them to such place as the member or person thinks fit.
+(1) A Standards Committee may apply to a Judge of the High Court or a District Court Judge for a warrant to empower any member of the Standards Committee, or any other person on its behalf, to enter upon any premises, by force if necessary, and search for any money or other property or any records or documents of which the Standards Committee is entitled to take possession under [section 169](#DLM366712) and to remove them to such place as the member or person thinks fit.
 
-(2) A warrant may be issued under subsection [(1)](#DLM366715) only if the Judge of the High Court or District Court Judge issuing the warrant is satisfied, in relation to a practitioner or former practitioner, that there is reasonable cause to believe—
+(2) A warrant may be issued under subsection (1) only if the Judge of the High Court or District Court Judge issuing the warrant is satisfied, in relation to a practitioner or former practitioner, that there is reasonable cause to believe—
 
-- (a) that any of the circumstances specified in section [163](#DLM366706) exist in respect of the practitioner or former practitioner; and
+- (a) that any of the circumstances specified in [section 163](#DLM366706) exist in respect of the practitioner or former practitioner; and
 - (b) that any money or other property entrusted to the practitioner or former practitioner or a related person or entity or any records or documents belonging to the practitioner or former practitioner or a related person or entity or held in the possession of the practitioner or former practitioner or under the control of the practitioner or former practitioner or related person or entity in the course of the practitioner's or former practitioner's practice are or may be held on the premises in respect of which the warrant is issued.
 
-(3) Where any person is empowered by a warrant issued under subsection [(1)](#DLM366715) to enter upon any premises, that person may be accompanied when so entering by a member of the police and must be so accompanied when so entering a dwellinghouse.
+(3) Where any person is empowered by a warrant issued under subsection (1) to enter upon any premises, that person may be accompanied when so entering by a constable and must be so accompanied when so entering a dwellinghouse.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [83(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 83(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 172(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM366716"></a>
 
@@ -3332,19 +3347,19 @@ A Standards Committee may take possession of any money or other property entrust
 (1) A Standards Committee may apply to a Judge of the High Court or a District Court Judge for a warrant to empower any member of the Standards Committee, or any other person on its behalf,—
 
 - (a) to examine or audit the account of any person in any bank; and
-- (b) for the purpose of the examination or audit—
+- (b) for the purpose of the examination or audit,—
   - (i) to require any officer of the bank to produce any document or provide any information that relates to that account and is in the bank's custody, care, or control; and
   - (ii) to take copies of any document so produced.
 
-(2) A warrant may be issued under subsection [(1)](#DLM366716) only if the Judge of the High Court or District Court Judge issuing the warrant is satisfied, in relation to the account in respect of which the warrant is issued, that there is reasonable cause to believe that money entrusted to a practitioner or former practitioner or a related person or entity in connection with legal or conveyancing services has been fraudulently or wrongfully paid into that account.
+(2) A warrant may be issued under subsection (1) only if the Judge of the High Court or District Court Judge issuing the warrant is satisfied, in relation to the account in respect of which the warrant is issued, that there is reasonable cause to believe that money entrusted to a practitioner or former practitioner or a related person or entity in connection with legal or conveyancing services has been fraudulently or wrongfully paid into that account.
 
-[2001 No 10](../2001/10-public-audit-act-2001.md#DLM88540) s [27](../2001/10-public-audit-act-2001.md#DLM88912)
+2001 No 10 [s 27](../2001/10-public-audit-act-2001.md#DLM88912)
 
 <a id="DLM366717"></a>
 
 #### 174 Obligation to produce warrant
 
-Any person who executes a warrant issued under section [172](#DLM366715) or section [173](#DLM366716)—
+Any person who executes a warrant issued under [section 172](#DLM366715) or [section 173](#DLM366716)—
 
 - (a) must carry the warrant with him or her; and
 - (b) must produce the warrant for inspection, along with evidence of his or her identity, on initial entry and, if requested, at any subsequent time; and
@@ -3354,13 +3369,13 @@ Any person who executes a warrant issued under section [172](#DLM366715) or sect
 
 #### 175 Notice of execution of warrant
 
-(1) If the occupier of the place is not present at the time at which a warrant issued under section [172](#DLM366715) is executed, the person executing the warrant must leave in a prominent location at the place a written statement of—
+(1) If the occupier of the place is not present at the time at which a warrant issued under [section 172](#DLM366715) is executed, the person executing the warrant must leave in a prominent location at the place a written statement of—
 
 - (a) the time and date of the execution of the warrant; and
 - (b) his or her name; and
 - (c) the address of his or her place of business or of any other place at which inquiries may be made.
 
-(2) If, in the execution of a warrant issued under section [172](#DLM366715), the person executing the warrant removes from the premises to which the warrant relates any money or other property or any records or documents, that person—
+(2) If, in the execution of a warrant issued under [section 172](#DLM366715), the person executing the warrant removes from the premises to which the warrant relates any money or other property or any records or documents, that person—
 
 - (a) must leave in a prominent place on the premises a written inventory of all things removed; or
 - (b) must, within 10 working days after the execution of the warrant, deliver, or send by registered mail, to the occupier of the premises or the person in charge of the premises, as the case may require, a written inventory of all things removed.
@@ -3369,33 +3384,33 @@ Any person who executes a warrant issued under section [172](#DLM366715) or sect
 
 #### 176 Powers and duties of Standards Committee in relation to documents and records
 
-(1) Where a Standards Committee, in exercising in relation to a practitioner or former practitioner or related person or entity any of its powers under sections [169 to 172](#DLM366712), receives any documents belonging to a person other than the practitioner or former practitioner or related person or entity, those documents must be held by the Standards Committee until—
+(1) Where a Standards Committee, in exercising in relation to a practitioner or former practitioner or related person or entity any of its powers under [sections 169 to 172](#DLM366712), receives any documents belonging to a person other than the practitioner or former practitioner or related person or entity, those documents must be held by the Standards Committee until—
 
-- (a) any application made under section [180](#DLM366723) and relating to those documents is disposed of by the High Court; or
-- (b) if no application relating to those documents is made under section [180](#DLM366723), the expiration of the time allowed for making such an application.
+- (a) any application made under [section 180](#DLM366723) and relating to those documents is disposed of by the High Court; or
+- (b) if no application relating to those documents is made under [section 180](#DLM366723), the expiration of the time allowed for making such an application.
 
-(2) Thereafter, subject to any order made by the High Court on an application under section [180](#DLM366723), the documents must, on demand made by the person to whom the documents belong, be delivered by the Standards Committee to that person or to such other person as that person may direct in writing.
+(2) Thereafter, subject to any order made by the High Court on an application under [section 180](#DLM366723), the documents must, on demand made by the person to whom the documents belong, be delivered by the Standards Committee to that person or to such other person as that person may direct in writing.
 
-(3) Where a Standards Committee, in exercising in relation to a practitioner or former practitioner or related person or entity any of its powers under sections [169 to 172](#DLM366712), obtains any records, it may, for the purpose of ascertaining the true position concerning any trust account of the practitioner or former practitioner or any related person or entity, or any money or other property entrusted to the practitioner or former practitioner or any related person or entity, cause such entries as may be necessary to be made in those records, or cause any entries in those records to be amended.
+(3) Where a Standards Committee, in exercising in relation to a practitioner or former practitioner or related person or entity any of its powers under [sections 169 to 172](#DLM366712), obtains any records, it may, for the purpose of ascertaining the true position concerning any trust account of the practitioner or former practitioner or any related person or entity, or any money or other property entrusted to the practitioner or former practitioner or any related person or entity, cause such entries as may be necessary to be made in those records, or cause any entries in those records to be amended.
 
-(4) A Standards Committee may at any time apply to the High Court for directions concerning any documents or records obtained by the Committee in the exercise of any of its powers under sections [169 to 172](#DLM366712).
+(4) A Standards Committee may at any time apply to the High Court for directions concerning any documents or records obtained by the Committee in the exercise of any of its powers under [sections 169 to 172](#DLM366712).
 
-(5) A Standards Committee may at any time in its discretion return any records or documents obtained by the Committee in the exercise of any of its powers under sections [169 to 172](#DLM366712) to the person or persons from whom those records or documents were received.
+(5) A Standards Committee may at any time in its discretion return any records or documents obtained by the Committee in the exercise of any of its powers under [sections 169 to 172](#DLM366712) to the person or persons from whom those records or documents were received.
 
-(6) Subsection [(5)](#DLM366719) is subject to—
+(6) Subsection (5) is subject to—
 
-- (a) any lawful demand made under subsection [(2)](#DLM366719); and
+- (a) any lawful demand made under subsection (2); and
 - (b) any order made by the High Court under any provision of this Part.
 
-(7) While any documents are in the possession of a Standards Committee pursuant to the powers conferred on it by sections [169 to 172](#DLM366712), any lien or right to a lien which, but for this section, could be exercised by the practitioner or former practitioner or any related person or entity enures for the benefit of the Standards Committee to the exclusion of the practitioner or former practitioner or related person or entity.
+(7) While any documents are in the possession of a Standards Committee pursuant to the powers conferred on it by [sections 169 to 172](#DLM366712), any lien or right to a lien which, but for this section, could be exercised by the practitioner or former practitioner or any related person or entity enures for the benefit of the Standards Committee to the exclusion of the practitioner or former practitioner or related person or entity.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [83(5)-(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 83(5)–(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366720"></a>
 
 #### 177 Notification to clients of practitioner or former practitioner
 
-A Standards Committee that exercises in respect of any practitioner or former practitioner or any related person or entity any power under section [164](#DLM366707) or section [169](#DLM366712)—
+A Standards Committee that exercises in respect of any practitioner or former practitioner or any related person or entity any power under [section 164](#DLM366707) or [section 169](#DLM366712)—
 
 - (a) may notify any client of the practitioner or former practitioner or any related person or entity of the actions taken by the Standards Committee and of the circumstances that have occasioned the intervention in the practice of the practitioner or former practitioner; and
 - (b) may seek from any client of the practitioner or former practitioner or the related person or entity the client's instructions as to the completion of any transactions then current and as to the future disposition of the client's records, documents, money, and other property; and
@@ -3405,13 +3420,13 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 
 #### 178 Power to notify Registrar-General of Land
 
-A Standards Committee that exercises in respect of any practitioner or former practitioner or any related person or entity any power under section [164](#DLM366707) or section [169](#DLM366712) may give written notice to the Registrar-General of Land of the actions taken by the Standards Committee and of the circumstances that have occasioned the intervention in the practice of the practitioner or former practitioner if the Standards Committee considers that the giving of notice of that intervention or of those circumstances or of both to the Registrar-General of Land is or may be relevant to the discharge by the Registrar-General of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
+A Standards Committee that exercises in respect of any practitioner or former practitioner or any related person or entity any power under [section 164](#DLM366707) or [section 169](#DLM366712) may give written notice to the Registrar-General of Land of the actions taken by the Standards Committee and of the circumstances that have occasioned the intervention in the practice of the practitioner or former practitioner if the Standards Committee considers that the giving of notice of that intervention or of those circumstances or of both to the Registrar-General of Land is or may be relevant to the discharge by the Registrar-General of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
 
 <a id="DLM366722"></a>
 
 #### 179 Notification of practitioner or former practitioner, partner, employer, or director
 
-(1) A Standards Committee must, on receiving any money or any records or documents or postal articles or email communications under any provision of sections [164](#DLM366707), [169](#DLM366712), [170](#DLM366713), and [172](#DLM366715), forthwith serve a notice on—
+(1) A Standards Committee must, on receiving any money or any records or documents or postal articles or email communications under any provision of [sections 164](#DLM366707), [169](#DLM366712), [170](#DLM366713), and [172](#DLM366715), forthwith serve a notice on—
 
 - (a) the practitioner or former practitioner or related person or entity concerned; and
 - (b) if the practitioner or former practitioner concerned is a partner in a firm of practitioners, on each partner in the firm; and
@@ -3428,28 +3443,28 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 - (a) may be served personally on the practitioner, former practitioner, related person or entity, partner, employer, or director; or
 - (b) may be sent to the practitioner, former practitioner, related person or entity, partner, employer, or director by registered letter addressed to the practitioner's, former practitioner's, related person's or entity's, partner's, employer's, or director's last known place of business or residence.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 84(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366723"></a>
 
 #### 180 Application to High Court by practitioner, former practitioner, related person or entity, partner, employer, or director
 
-(1) If a notice of the kind referred to in section [179](#DLM366722) is served on, or posted to, any person, that person may, within 14 days after the date when the notice was so served or posted, apply to the High Court—
+(1) If a notice of the kind referred to in [section 179](#DLM366722) is served on, or posted to, any person, that person may, within 14 days after the date when the notice was so served or posted, apply to the High Court—
 
 - (a) for an order directing the Standards Committee—
   - (i) to repay any money referred to in the notice into the bank account from which it was received; or
   - (ii) to return any records or documents or postal articles or emails referred to in the notice to the person or persons from whom they were received; or
 - (b) for such other order as the High Court thinks fit.
 
-(2) The High Court may, on hearing any application under subsection [(1)](#DLM366723), make such order as it thinks fit.
+(2) The High Court may, on hearing any application under subsection (1), make such order as it thinks fit.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [84(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 84(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366724"></a>
 
 #### 181 Recovery of expenses of Standards Committee
 
-(1) The reasonable expenses of a Standards Committee in performing or exercising, in respect of a practitioner or former practitioner or an incorporated firm or former incorporated firm or an employee or former employee of a practitioner or an incorporated firm, any of the functions and powers of the Standards Committee under sections [162 to 180](#DLM366705) are recoverable from the practitioner or former practitioner or incorporated firm or former incorporated firm as a debt.
+(1) The reasonable expenses of a Standards Committee in performing or exercising, in respect of a practitioner or former practitioner or an incorporated firm or former incorporated firm or an employee or former employee of a practitioner or an incorporated firm, any of the functions and powers of the Standards Committee under [sections 162 to 180](#DLM366705) are recoverable from the practitioner or former practitioner or incorporated firm or former incorporated firm as a debt.
 
 (2) If the functions or powers are performed or exercised in respect of a lawyer or former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or an incorporated law firm, the reasonable expenses are recoverable at the suit of the New Zealand Law Society.
 
@@ -3457,26 +3472,26 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 
 (4) In this section, **reasonable expenses**, in relation to the performance of any function or the exercise of any power, includes not only out-of-pocket expenses but also a reasonable sum in respect of salaries of staff and overhead expenses incurred by the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may be, and properly attributable to the performance of the function or the exercise of the power.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [86(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 86(1), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366726"></a>
 
 #### 182 Application of money in satisfaction of expenses
 
-(1) Subject to this section, a Standards Committee may apply any money belonging to a practitioner or former practitioner or an incorporated firm or former incorporated firm or to which he or she or it may be entitled, being money that comes into the possession of the Standards Committee, in or towards satisfaction of any reasonable expenses that are recoverable under section [181](#DLM366724) from the practitioner or former practitioner or incorporated firm or former incorporated firm; but nothing in this subsection affects any other remedy available to the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers.
+(1) Subject to this section, a Standards Committee may apply any money belonging to a practitioner or former practitioner or an incorporated firm or former incorporated firm or to which he or she or it may be entitled, being money that comes into the possession of the Standards Committee, in or towards satisfaction of any reasonable expenses that are recoverable under [section 181](#DLM366724) from the practitioner or former practitioner or incorporated firm or former incorporated firm; but nothing in this subsection affects any other remedy available to the Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers.
 
-(2) No money may be applied under subsection [(1)](#DLM366726) until a notice giving particulars of the expenses claimed has been served on—
+(2) No money may be applied under subsection (1) until a notice giving particulars of the expenses claimed has been served on—
 
 - (a) the practitioner or former practitioner or his or her personal representatives; or
 - (b) the incorporated firm or former incorporated firm.
 
-(3) A notice under subsection [(2)(a)](#DLM366726) may be served personally on the practitioner or former practitioner or any such representative, or may be forwarded to the practitioner or former practitioner or any such representative by registered letter addressed to his or her last known place of business or residence.
+(3) A notice under subsection (2)(a) may be served personally on the practitioner or former practitioner or any such representative, or may be forwarded to the practitioner or former practitioner or any such representative by registered letter addressed to his or her last known place of business or residence.
 
-(4) A notice under subsection [(2)(b)](#DLM366726) may be served on the incorporated firm or former incorporated firm in accordance with section [387(1)](../1993/105-companies-act-1993.md#DLM323270) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(4) A notice under subsection (2)(b) may be served on the incorporated firm or former incorporated firm in accordance with [section 387(1)](../1993/105-companies-act-1993.md#DLM323270) of the Companies Act 1993.
 
-(5) Within 14 days after a notice has been served or posted in accordance with subsection [(3)](#DLM366726) or subsection [(4)](#DLM366726), the practitioner or former practitioner or his or her personal representatives or the incorporated firm or former incorporated firm may apply to the High Court for a review of the expenses claimed; and on hearing any such application the High Court may make such order as it thinks fit.
+(5) Within 14 days after a notice has been served or posted in accordance with subsection (3) or subsection (4), the practitioner or former practitioner or his or her personal representatives or the incorporated firm or former incorporated firm may apply to the High Court for a review of the expenses claimed; and on hearing any such application the High Court may make such order as it thinks fit.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [86(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 86(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### General provisions in relation to Standards Committees
 
@@ -3495,16 +3510,16 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 
 #### 184 Delegation of functions and powers
 
-(1) A Standards Committee may from time to time delegate to any of its members or to any committee appointed under section [183(1)(b)](#DLM366728) or to any other person any of its functions and powers, including this power of delegation.
+(1) A Standards Committee may from time to time delegate to any of its members or to any committee appointed under [section 183(1)(b)](#DLM366728) or to any other person any of its functions and powers, including this power of delegation.
 
 (2) Every delegation under this section must be in writing.
 
 (3) No delegation under this section may include—
 
-- (a) the power to make a decision under section [138](#DLM366176); or
-- (b) the power to appoint an investigator under section [144](#DLM366182); or
-- (c) the power to make a final determination under section [152](#DLM366192); or
-- (d) the power to make an order under section [156](#DLM366196) or section [157](#DLM366198).
+- (a) the power to make a decision under [section 138](#DLM366176); or
+- (b) the power to appoint an investigator under [section 144](#DLM366182); or
+- (c) the power to make a final determination under [section 152](#DLM366192); or
+- (d) the power to make an order under [section 156](#DLM366196) or [section 157](#DLM366198).
 
 (4) Subject to any general or special directions given or conditions imposed by the Standards Committee, the person or committee to whom or to which any function or power is delegated under this section may perform or exercise that function or power in the same manner and with the same effect as if it had been conferred on that person or committee directly by this Act and not by delegation.
 
@@ -3514,7 +3529,7 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 
 (7) No delegation under this section affects or prevents the performance or exercise of any function or power by the Standards Committee that made the delegation, nor does any such delegation affect the responsibility of that Standards Committee for the actions of any person acting under the delegation.
 
-[1988 No 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) ss [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+1988 No 20 [ss 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 <a id="DLM366730"></a>
 
@@ -3528,7 +3543,7 @@ A person who is a member of a Standards Committee or an investigator or an agent
 
 unless that person has acted in bad faith.
 
-1995 No 95 s 135(1); [1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [12(1)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391412)
+1995 No 95 s 135(1); 1996 No 39 [s 12(1)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391412)
 
 <a id="DLM366731"></a>
 
@@ -3544,7 +3559,7 @@ as witnesses have in a court of law.
 
 (2) In this section, **Standards Committee** includes an investigator and any other person acting on behalf of, or as the delegate of, a Standards Committee.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366733"></a>
 
@@ -3552,7 +3567,7 @@ as witnesses have in a court of law.
 
 Every counsel appearing before a Standards Committee has the same privileges and immunities as counsel in a court of law.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366734"></a>
 
@@ -3563,27 +3578,33 @@ Every counsel appearing before a Standards Committee has the same privileges and
 - (a) any person, being a Standards Committee or a person who holds, or has held, office as a member of a Standards Committee:
 - (b) any person to whom any of the functions and powers of a Standards Committee are, or have been, delegated under this Act:
 - (c) any person who holds, or has held, office as an investigator:
-- (d) any person, being a person or body that is employed or has been employed under section [147(2)(c)](#DLM366185):
-- (e) any person, being an employee or former employee or officer or former officer of a person or body that is employed or has been employed under section [147(2)(c)](#DLM366185).
+- (d) any person, being a person or body that is employed or has been employed under [section 147(2)(c)](#DLM366185):
+- (e) any person, being an employee or former employee or officer or former officer of a person or body that is employed or has been employed under [section 147(2)(c)](#DLM366185).
 
-(2) No person to whom this section applies may Communicate any matter that came to the knowledge of that person or the employer of that person in the course of the exercise by that person, or the employer of that person, of powers conferred by this Act on that person, or the employer of that person, in relation to any complaint made, or inquiry or investigation conducted, under this Act except—
+(2) No person to whom this section applies may communicate any matter that came to the knowledge of that person or the employer of that person in the course of the exercise by that person, or the employer of that person, of powers conferred by this Act on that person, or the employer of that person, in relation to any complaint made, or inquiry or investigation conducted, under this Act except—
 
 - (a) for the purposes of the inquiry or investigation; or
 - (b) in the course of any report to a Standards Committee; or
-- (c) in accordance with a direction for publication given under section [142(2)](#DLM366180) by a Standards Committee; or
+- (c) in accordance with a direction for publication given under [section 142(2)](#DLM366180) by a Standards Committee; or
 - (d) in evidence in any proceedings before—
   - (i) a Standards Committee; or
   - (ii) the Legal Complaints Review Officer; or
   - (iii) the Disciplinary Tribunal; or
   - (iv) the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or
-- (e) to a member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty; or
+- (e) to a Police employee or member of the Serious Fraud Office acting in the performance of his or her duty; or
 - (f) to any person who—
-  - (i) holds office under section [109](#DLM366138) as a person appointed to examine the accounts of lawyers or firms of lawyers or incorporated law firms or as a person appointed to examine the accounts of conveyancing practitioners or firms of conveyancing practitioners or incorporated conveyancing firms; and
-  - (ii) is acting in the performance of his or her duty under section [109](#DLM366138); or
+  - (i) holds office under [section 109](#DLM366138) as a person appointed to examine the accounts of lawyers or firms of lawyers or incorporated law firms or as a person appointed to examine the accounts of conveyancing practitioners or firms of conveyancing practitioners or incorporated conveyancing firms; and
+  - (ii) is acting in the performance of his or her duty under [section 109](#DLM366138); or
 - (g) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment; or
 - (h) in evidence in any court.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 188(2)(e): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM366735"></a>
 
@@ -3593,7 +3614,7 @@ Every counsel appearing before a Standards Committee has the same privileges and
 
 (2) If a Standards Committee, acting in accordance with this Act or any rules made under this Act, orders any person who is or was a practitioner or an incorporated firm or an employee of a practitioner or an incorporated firm to pay a fine, expenses, or other monetary amount to the New Zealand Law Society or the New Zealand Society of Conveyancers, that amount is recoverable from that person by the society to which it is ordered to be paid as a debt due to that society, whether or not that person remains a practitioner or an incorporated firm or an employee of a practitioner or an incorporated firm.
 
-[1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [13](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391413)
+1996 No 39 [s 13](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391413)
 
 ### Legal Complaints Review Officer
 
@@ -3636,18 +3657,18 @@ The functions of the Legal Complaints Review Officer are—
 
 #### 193 Right of review
 
-A person who is specified in any provision of sections [194 to 197](#DLM366741) as a person who may apply under this section for a review may apply to the Legal Complaints Review Officer for that review.
+A person who is specified in any provision of [sections 194 to 197](#DLM366741) as a person who may apply under this section for a review may apply to the Legal Complaints Review Officer for that review.
 
 <a id="DLM366741"></a>
 
 #### 194 Applicants in relation to complaints
 
-(1) This section applies to any determination, requirement, or order made, or direction given, by a Standards Committee (or by any person on its behalf or with its authority)
+(1) This section applies to any determination, requirement, or order made, or direction given, by a Standards Committee (or by any person on its behalf or with its authority)—
 
 - (a) in relation to a complaint (including a decision to take no action or no further action on a complaint); or
 - (b) on a matter arising from a complaint.
 
-(2) A person may apply under section [193](#DLM366740) for a review of a determination, requirement, order, or direction to which this section applies if that person is—
+(2) A person may apply under [section 193](#DLM366740) for a review of a determination, requirement, order, or direction to which this section applies if that person is—
 
 - (a) the complainant; or
 - (b) the person in respect of whom the complaint was made; or
@@ -3659,9 +3680,9 @@ A person who is specified in any provision of sections [194 to 197](#DLM366741) 
 
 #### 195 Applicants in relation to inquiries
 
-(1) This section applies to any determination, requirement, or order made, or direction given, by a Standards Committee (or by any person on its behalf or with its authority) in relation to any act, omission, allegation, practice, or other matter that the Standards Committee (or any person on its behalf or with its authority) is inquiring into, of its own motion, under section [130(c)](#DLM366167).
+(1) This section applies to any determination, requirement, or order made, or direction given, by a Standards Committee (or by any person on its behalf or with its authority) in relation to any act, omission, allegation, practice, or other matter that the Standards Committee (or any person on its behalf or with its authority) is inquiring into, of its own motion, under [section 130(c)](#DLM366167).
 
-(2) A person may apply under section [193](#DLM366740) for a review of a determination, requirement, order, or direction to which this section applies if that person is—
+(2) A person may apply under [section 193](#DLM366740) for a review of a determination, requirement, order, or direction to which this section applies if that person is—
 
 - (a) the person to whom the inquiry relates; or
 - (b) a person or body that is, in relation to the person to whom the inquiry relates, a related person or entity; or
@@ -3672,13 +3693,13 @@ A person who is specified in any provision of sections [194 to 197](#DLM366741) 
 
 #### 196 Applicants in relation to power to intervene
 
-In the case of the exercise by a Standards Committee (or by any person on its behalf or with its authority) of any of its powers under section [164](#DLM366707), section [169](#DLM366712), or section [170](#DLM366713), a person may apply under section [193](#DLM366740) for a review of the exercise of those powers if that person is—
+In the case of the exercise by a Standards Committee (or by any person on its behalf or with its authority) of any of its powers under [section 164](#DLM366707), [section 169](#DLM366712), or [section 170](#DLM366713), a person may apply under [section 193](#DLM366740) for a review of the exercise of those powers if that person is—
 
 - (a) a practitioner or former practitioner who is directly affected by the exercise of the power; or
 - (b) a person who, or body that, is, in relation to the practitioner or former practitioner who is directly affected by the exercise of the power, a related person or entity; or
 - (c) an incorporated firm or former incorporated firm that is directly affected by the exercise of the power; or
-- (d) a banker on whom a notice under section [164(1)](#DLM366707) is served; or
-- (e) a person on whom a notice under section [170](#DLM366713) is served; or
+- (d) a banker on whom a notice under [section 164(1)](#DLM366707) is served; or
+- (e) a person on whom a notice under [section 170](#DLM366713) is served; or
 - (f) the New Zealand Law Society (if the person who is directly affected by the exercise of the power is or was a lawyer or an incorporated law firm); or
 - (g) the New Zealand Society of Conveyancers (if the person who is directly affected by the exercise of the power is or was a conveyancing practitioner or an incorporated conveyancing firm).
 
@@ -3686,7 +3707,7 @@ In the case of the exercise by a Standards Committee (or by any person on its be
 
 #### 197 Applicants in other cases
 
-(1) In the case of the performance or exercise by a Standards Committee (or by any other person on its behalf or with its authority) of any of its functions or powers (not being functions or powers to which sections [194 to 196](#DLM366741) apply), a person may apply under section [193](#DLM366740) for a review of the performance or exercise of those functions or powers if that person is—
+(1) In the case of the performance or exercise by a Standards Committee (or by any other person on its behalf or with its authority) of any of its functions or powers (not being functions or powers to which [sections 194 to 196](#DLM366741) apply), a person may apply under [section 193](#DLM366740) for a review of the performance or exercise of those functions or powers if that person is—
 
 - (a) the New Zealand Law Society; or
 - (b) the New Zealand Society of Conveyancers; or
@@ -3694,13 +3715,13 @@ In the case of the exercise by a Standards Committee (or by any person on its be
 
 (2) Nothing in this section authorises the review of any order of a Standards Committee that any complaint or matter be considered by the Tribunal.
 
-(3) This section is subject to section [205](#DLM366753).
+(3) This section is subject to [section 205](#DLM366753).
 
 <a id="DLM366745"></a>
 
 #### 198 Applications for review
 
-Every application for a review under section [193](#DLM366740) must—
+Every application for a review under [section 193](#DLM366740) must—
 
 - (a) be in the prescribed form; and
 - (b) be lodged with the Legal Complaints Review Officer within 30 working days after the determination, requirement, or order is made, or the direction is given, or the function or power is performed or exercised, by the Standards Committee (or by any person on its behalf or with its authority); and
@@ -3712,7 +3733,7 @@ Every application for a review under section [193](#DLM366740) must—
 
 (1) The Legal Complaints Review Officer must, on receiving an application for review that is made in accordance with this Act, conduct that review.
 
-(2) This section is subject to sections [200](#DLM366747), [201](#DLM366748), and [205](#DLM366753).
+(2) This section is subject to [sections 200](#DLM366747), [201](#DLM366748), and [205](#DLM366753).
 
 <a id="DLM366747"></a>
 
@@ -3724,7 +3745,7 @@ The Legal Complaints Review Officer must conduct any review with as little forma
 - (b) a proper consideration of the review; and
 - (c) the rules of natural justice.
 
-[1997 No 60](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) s [60](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411349)
+1997 No 60 [s 60](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411349)
 
 <a id="DLM366748"></a>
 
@@ -3737,7 +3758,7 @@ The Legal Complaints Review Officer must conduct any review with as little forma
   - (i) explore the possibility of resolving, by negotiation, conciliation, or mediation, the matter to which the review relates or any issue involved in that matter; and
   - (ii) report back to the Legal Complaints Review Officer.
 
-(2) A Legal Complaints Review Officer must not postpone the conduct of a review and give a direction under subsection [(1)](#DLM366748) if he or she considers that such a direction—
+(2) A Legal Complaints Review Officer must not postpone the conduct of a review and give a direction under subsection (1) if he or she considers that such a direction—
 
 - (a) would not contribute constructively to resolving the matter or issue; or
 - (b) would not, in all the circumstances, be in the public interest; or
@@ -3747,7 +3768,7 @@ The Legal Complaints Review Officer must conduct any review with as little forma
 
 (4) If the matter to which a review relates involves an issue of misconduct or unsatisfactory conduct, the Legal Complaints Review Officer may conduct the review in relation to that issue despite—
 
-- (a) any postponement effected or direction given under subsection [(1)](#DLM366748); and
+- (a) any postponement effected or direction given under subsection (1); and
 - (b) any negotiation, conciliation, or mediation in relation to the matter to which the review relates or any issue involved in that matter; and
 - (c) any settlement agreed by the parties to the review.
 
@@ -3756,9 +3777,9 @@ The Legal Complaints Review Officer must conduct any review with as little forma
 - (a) may record the terms of the settlement; and
 - (b) may, by consent of the parties, declare all or some of the terms of the settlement to be all or part of a final determination of the issues involved in the matter to which the review relates.
 
-(6) No evidence is admissible in any court or before any person acting judicially or before a Standards Committee or before the Legal Complaints Review Officer or before the Disciplinary Tribunal of any information, statement, or admission disclosed or made to any person in the course of any negotiation, conciliation, or mediation conducted, pursuant to a direction given under subsection [(1)](#DLM366748), for the purpose of resolving the matter to which the review relates or any issues involved in that matter.
+(6) No evidence is admissible in any court or before any person acting judicially or before a Standards Committee or before the Legal Complaints Review Officer or before the Disciplinary Tribunal of any information, statement, or admission disclosed or made to any person in the course of any negotiation, conciliation, or mediation conducted, pursuant to a direction given under subsection (1), for the purpose of resolving the matter to which the review relates or any issues involved in that matter.
 
-(7) Nothing in this section prevents the discovery or affects the admissibility of any evidence (being evidence which is otherwise discoverable or admissible and which existed independently of any negotiation, conciliation, or mediation conducted pursuant to a direction given under subsection [(1)](#DLM366748) for the purpose of resolving a complaint or any issue involved in a complaint) merely because the evidence was presented in the course of the negotiation, conciliation, or mediation.
+(7) Nothing in this section prevents the discovery or affects the admissibility of any evidence (being evidence which is otherwise discoverable or admissible and which existed independently of any negotiation, conciliation, or mediation conducted pursuant to a direction given under subsection (1) for the purpose of resolving a complaint or any issue involved in a complaint) merely because the evidence was presented in the course of the negotiation, conciliation, or mediation.
 
 ### Powers of Legal Complaints Review Officer
 
@@ -3790,7 +3811,7 @@ The Legal Complaints Review Officer may—
 - (c) make further inquiries or investigations into—
   - (i) any complaint or any aspect of a complaint; or
   - (ii) any aspect of the manner in which a complaint was handled or investigated:
-- (d) exercise, for the purpose of any inquiry or investigation conducted under paragraph [(c)](#DLM366752), all the powers of a Standards Committee or an investigator.
+- (d) exercise, for the purpose of any inquiry or investigation conducted under paragraph (c), all the powers of a Standards Committee or an investigator.
 
 <a id="DLM366753"></a>
 
@@ -3811,15 +3832,15 @@ The Legal Complaints Review Officer may, in conducting a review of a determinati
 - (a) it appears to the Legal Complaints Review Officer that a review can be adequately determined in the absence of the parties, their representatives, and witnesses; and
 - (b) the parties consent to the review being determined in the absence of the parties, their representatives, and witnesses,—
 
-the Legal Complaints Review Officer may conduct the review on the basis of such information, records, reports, or documents as are available to the Legal Complaints Review Officer (including any obtained by the Legal Complaints Review Officer as a result of a request made under section [204(b)](#DLM366752)).
+the Legal Complaints Review Officer may conduct the review on the basis of such information, records, reports, or documents as are available to the Legal Complaints Review Officer (including any obtained by the Legal Complaints Review Officer as a result of a request made under [section 204(b)](#DLM366752)).
 
-(3) Subject to subsection [(2)](#DLM366755) and to sections [205](#DLM366753), [207](#DLM366756), and [208](#DLM366757), the Legal Complaints Review Officer must perform his or her functions and duties and exercise his or her powers in a way that is consistent with the rules of natural justice.
+(3) Subject to subsection (2) and to [sections 205](#DLM366753), [207](#DLM366756), and [208](#DLM366757), the Legal Complaints Review Officer must perform his or her functions and duties and exercise his or her powers in a way that is consistent with the rules of natural justice.
 
-(4) The Legal Complaints Review Officer may, subject to subsection [(3)](#DLM366755), direct such publication of his or her decisions as he or she considers necessary or desirable in the public interest.
+(4) The Legal Complaints Review Officer may, subject to subsection (3), direct such publication of his or her decisions as he or she considers necessary or desirable in the public interest.
 
 (5) Subject to this Act and to any rules made under this Act, the Legal Complaints Review Officer may regulate his or her procedure in such manner as he or she thinks fit.
 
-[1988 No 2](../1988/2-police-complaints-authority-act-1988.md#DLM126221) s [23(2)](../1988/2-police-complaints-authority-act-1988.md#DLM126296), [(3)(b)](../1988/2-police-complaints-authority-act-1988.md#DLM126296), [(c)](../1988/2-police-complaints-authority-act-1988.md#DLM126296), [(4)](../1988/2-police-complaints-authority-act-1988.md#DLM126296)
+1988 No 2 [s 23(2), (3)(b), (c), (4)](../1988/2-police-complaints-authority-act-1988.md#DLM126296)
 
 <a id="DLM366756"></a>
 
@@ -3829,22 +3850,22 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 
 (2) The Legal Complaints Review Officer may receive and take into account any relevant evidence or information, whether or not that evidence or information would normally be inadmissible in a court of law.
 
-[1988 No 110](../1988/110-disputes-tribunals-act-1988.md#DLM133281) s [40(2)](../1988/110-disputes-tribunals-act-1988.md#DLM133690), [(4)](../1988/110-disputes-tribunals-act-1988.md#DLM133690)
+1988 No 110 [s 40(2), (4)](../1988/110-disputes-tribunals-act-1988.md#DLM133690)
 
 <a id="DLM366757"></a>
 
 #### 208 Disclosure of evidence and information to parties
 
-(1) Subject to subsection [(2)](#DLM366757), all evidence and information received or ascertained under section [207(1)](#DLM366756) must be disclosed to every party, and every party must be given an opportunity to comment on it.
+(1) Subject to subsection (2), all evidence and information received or ascertained under [section 207(1)](#DLM366756) must be disclosed to every party, and every party must be given an opportunity to comment on it.
 
-(2) Where, in the opinion of the Legal Complaints Review Officer, there is good reason for not disclosing to every party any evidence or information received or ascertained under section [207(1)](#DLM366756) or for withholding from a party some of the evidence or information so received or ascertained, the Legal Complaints Review Officer may, as the case requires,—
+(2) Where, in the opinion of the Legal Complaints Review Officer, there is good reason for not disclosing to every party any evidence or information received or ascertained under [section 207(1)](#DLM366756) or for withholding from a party some of the evidence or information so received or ascertained, the Legal Complaints Review Officer may, as the case requires,—
 
 - (a) refuse to disclose that evidence or information to that party; or
 - (b) give that evidence or information to that party after the Legal Complaints Review Officer has made to it such deletions or alterations as he or she considers necessary.
 
-(3) If, under subsection [(2)](#DLM366757), the Legal Complaints Review Officer takes, in respect of any party, either of the actions referred to in subsection [(2)](#DLM366757), the Legal Complaints Review Officer must give to that party the reasons for the action taken by the Legal Complaints Review Officer.
+(3) If, under subsection (2), the Legal Complaints Review Officer takes, in respect of any party, either of the actions referred to in subsection (2), the Legal Complaints Review Officer must give to that party the reasons for the action taken by the Legal Complaints Review Officer.
 
-[1988 No 110](../1988/110-disputes-tribunals-act-1988.md#DLM133281) s [40(3)](../1988/110-disputes-tribunals-act-1988.md#DLM133690)
+1988 No 110 [s 40(3)](../1988/110-disputes-tribunals-act-1988.md#DLM133690)
 
 <a id="DLM366758"></a>
 
@@ -3853,14 +3874,14 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 (1) The Legal Complaints Review Officer may—
 
 - (a) direct a Standards Committee to reconsider and determine, either generally or in respect of any specified matters, the whole or any part of the complaint, matter, or decision to which any application for review relates:
-- (b) give to a Standards Committee, in any case where the Legal Complaints Review Officer gives a direction under paragraph [(a)](#DLM366758),—
+- (b) give to a Standards Committee, in any case where the Legal Complaints Review Officer gives a direction under paragraph (a),—
   - (i) his or her reasons for the direction; and
   - (ii) such other directions as he or she thinks just as to the reconsideration or otherwise of the whole or any part of the complaint, matter, or decision that is referred back for reconsideration:
-- (c) request, in giving a direction under paragraph [(a)](#DLM366758), that the Standards Committee supply a follow-up report to him or her when it has complied with the direction.
+- (c) request, in giving a direction under paragraph (a), that the Standards Committee supply a follow-up report to him or her when it has complied with the direction.
 
-(2) A Standards Committee, in reconsidering any complaint, matter, or decision referred back to it under subsection [(1)(a)](#DLM366758), must have regard to the direction given by the Legal Complaints Review Officer and to his or her reasons for giving the direction.
+(2) A Standards Committee, in reconsidering any complaint, matter, or decision referred back to it under subsection (1)(a), must have regard to the direction given by the Legal Complaints Review Officer and to his or her reasons for giving the direction.
 
-[1972 No 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) s [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
+1972 No 130 [s 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
 
 <a id="DLM366759"></a>
 
@@ -3877,20 +3898,20 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 
 (4) In this section, **expenses** includes not only out-of-pocket expenses but also such amounts in respect of salaries of staff and overhead expenses incurred by either the New Zealand Law Society or the New Zealand Society of Conveyancers as the Legal Complaints Review Officer considers properly attributable to an investigation.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366761"></a>
 
 #### 211 Powers exercisable on review
 
-(1) The Legal Complaints Review Officer may, on a review under section [193](#DLM366740), do any 1 or more of the following things:
+(1) The Legal Complaints Review Officer may, on a review under [section 193](#DLM366740), do any 1 or more of the following things:
 
 - (a) confirm, modify, or reverse any decision of a Standards Committee, including any determination, requirement, or order made, or direction given, by the Standards Committee (or by any person on its behalf or with its authority):
 - (b) exercise any of the powers that could have been exercised by the Standards Committee in the proceedings in which the decision was made or the powers were exercised or could have been exercised.
 
-(2) Section [189](#DLM366735) applies, with all necessary modifications, to any order made or power exercised under this section by the Legal Complaints Review Officer as if that order had been made or that power had been exercised by a Standards Committee.
+(2) [Section 189](#DLM366735) applies, with all necessary modifications, to any order made or power exercised under this section by the Legal Complaints Review Officer as if that order had been made or that power had been exercised by a Standards Committee.
 
-(3) Nothing in this section limits section [209](#DLM366758), section [210](#DLM366759), section [212](#DLM366762), or section [215](#DLM366765).
+(3) Nothing in this section limits [section 209](#DLM366758), [section 210](#DLM366759), [section 212](#DLM366762), or [section 215](#DLM366765).
 
 <a id="DLM366762"></a>
 
@@ -3899,7 +3920,7 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 (1) The Legal Complaints Review Officer, if he or she decides that any complaint or matter should be considered by the Disciplinary Tribunal, must either—
 
 - (a) frame an appropriate charge and lay it before the Disciplinary Tribunal; or
-- (b) direct a Standards Committee to lay, under section [154](#DLM366194), a specified charge before the Disciplinary Tribunal.
+- (b) direct a Standards Committee to lay, under [section 154](#DLM366194), a specified charge before the Disciplinary Tribunal.
 
 (2) If the Legal Complaints Review Officer lays before the Disciplinary Tribunal a charge against a practitioner, the Legal Complaints Review Officer may apply to the Disciplinary Tribunal for an order that, pending the determination of the charge, the practitioner be suspended from practice—
 
@@ -3908,14 +3929,14 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 - (c) as a barrister and solicitor; or
 - (d) as a conveyancing practitioner.
 
-(3) If the Legal Complaints Review Officer directs that a specified charge against a practitioner be laid, under section [154](#DLM366194), by a Standards Committee, the Legal Complaints Review Officer may, at the same time, direct the Standards Committee to apply to the Disciplinary Tribunal under section [155](#DLM366195) for an order that, pending the determination of the charge, the practitioner be suspended from practice—
+(3) If the Legal Complaints Review Officer directs that a specified charge against a practitioner be laid, under [section 154](#DLM366194), by a Standards Committee, the Legal Complaints Review Officer may, at the same time, direct the Standards Committee to apply to the Disciplinary Tribunal under [section 155](#DLM366195) for an order that, pending the determination of the charge, the practitioner be suspended from practice—
 
 - (a) as a barrister; or
 - (b) as a solicitor; or
 - (c) as a barrister and solicitor; or
 - (d) as a conveyancing practitioner.
 
-(4) The Legal Complaints Review Officer may not, under section [211](#DLM366761), decide that a complaint or matter should be considered by the Disciplinary Tribunal unless he or she has given the person who would be the subject of the charge laid before the Disciplinary Tribunal a reasonable opportunity to be heard.
+(4) The Legal Complaints Review Officer may not, under [section 211](#DLM366761), decide that a complaint or matter should be considered by the Disciplinary Tribunal unless he or she has given the person who would be the subject of the charge laid before the Disciplinary Tribunal a reasonable opportunity to be heard.
 
 <a id="DLM366763"></a>
 
@@ -3926,16 +3947,16 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 - (a) report the outcome of each review to—
   - (i) the Standards Committee concerned; and
   - (ii) the applicant; and
-  - (iii) each of the other persons who was entitled, under section [193](#DLM366740), to apply to the Legal Complaints Review Officer for the review; and
+  - (iii) each of the other persons who was entitled, under [section 193](#DLM366740), to apply to the Legal Complaints Review Officer for the review; and
 - (b) report to the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require, both the outcome at each review and any recommendations made as a result of the review.
 
-(2) The report of the outcome of a review must state the reasons for any decision made, as a result of that review, under section [205](#DLM366753) or section [211](#DLM366761).
+(2) The report of the outcome of a review must state the reasons for any decision made, as a result of that review, under [section 205](#DLM366753) or [section 211](#DLM366761).
 
 <a id="DLM366764"></a>
 
 #### 214 Adverse comment
 
-The Legal Complaints Review Officer may not, in any decision, direction, or order made under section [211](#DLM366761) or in any report made under section [213](#DLM366763), make any comment that is adverse to any person unless that person has been given a reasonable opportunity to be heard.
+The Legal Complaints Review Officer may not, in any decision, direction, or order made under [section 211](#DLM366761) or in any report made under [section 213](#DLM366763), make any comment that is adverse to any person unless that person has been given a reasonable opportunity to be heard.
 
 <a id="DLM366765"></a>
 
@@ -3943,7 +3964,7 @@ The Legal Complaints Review Officer may not, in any decision, direction, or orde
 
 (1) For the purpose of enforcing any order of the Legal Complaints Review Officer for the payment of costs or expenses or both, a duplicate of the order may be filed by the person to whom the costs or expenses or both are payable in the office of the court named in the order and thereupon becomes enforceable in all respects as a final judgment of that court in its civil jurisdiction.
 
-(2) In every case where an order for costs or expenses or both is made by the Legal Complaints Review Officer, the order must name the court in. which the order may, if necessary, be enforced.
+(2) In every case where an order for costs or expenses or both is made by the Legal Complaints Review Officer, the order must name the court in which the order may, if necessary, be enforced.
 
 (3) The court so named must,—
 
@@ -3956,7 +3977,7 @@ The Legal Complaints Review Officer may not, in any decision, direction, or orde
 
 #### 216 Purpose
 
-The purpose of sections [217 to 221](#DLM366768) is to provide for the recovery from the New Zealand Law Society and the New Zealand Society of Conveyancers of the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer.
+The purpose of [sections 217 to 221](#DLM366768) is to provide for the recovery from the New Zealand Law Society and the New Zealand Society of Conveyancers of the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer.
 
 <a id="DLM366768"></a>
 
@@ -3969,10 +3990,10 @@ The purpose of sections [217 to 221](#DLM366768) is to provide for the recovery 
 
 (2) The cost to the Crown of the performance of the functions of the Legal Complaints Review Officer includes—
 
-- (a) the remuneration and allowances payable under clause [4](#DLM368155) of Schedule 3 to the Legal Complaints Review Officer and the Deputy Legal Complaints Review Officer; and
-- (b) the cost of the accommodation and services provided under clause [5](#DLM368156) of Schedule 3.
+- (a) the remuneration and allowances payable under [clause 4](#DLM368155) of Schedule 3 to the Legal Complaints Review Officer and the Deputy Legal Complaints Review Officer; and
+- (b) the cost of the accommodation and services provided under [clause 5](#DLM368156) of Schedule 3.
 
-(3) The amount of the unanticipated cost referred to in subsection [(1)(b)](#DLM366768) is not to exceed 10% of the actual and anticipated cost referred to in subsection [(1)(a)](#DLM366768).
+(3) The amount of the unanticipated cost referred to in subsection (1)(b) is not to exceed 10% of the actual and anticipated cost referred to in subsection (1)(a).
 
 (4) The rate of the levy—
 
@@ -3986,21 +4007,21 @@ The purpose of sections [217 to 221](#DLM366768) is to provide for the recovery 
 
 #### 218 Legal Complaints Review Officer Trust Account
 
-(1) Money paid to the Ministry of Justice by way of levy under section [217](#DLM366768) or section [219](#DLM366770) is money paid to the Crown in trust for the purpose of meeting the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer and is to be treated as trust money to which section [66](../1989/44-public-finance-act-1989.md#DLM162982) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) applies.
+(1) Money paid to the Ministry of Justice by way of levy under [section 217](#DLM366768) or [section 219](#DLM366770) is money paid to the Crown in trust for the purpose of meeting the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer and is to be treated as trust money to which [section 66](../1989/44-public-finance-act-1989.md#DLM162982) of the Public Finance Act 1989 applies.
 
-(2) The Ministry of Justice must establish under section [67(1)](../1989/44-public-finance-act-1989.md#DLM162983) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) a bank account to be known as the Legal Complaints Review Officer Trust Account.
+(2) The Ministry of Justice must establish under [section 67(1)](../1989/44-public-finance-act-1989.md#DLM162983) of the Public Finance Act 1989 a bank account to be known as the Legal Complaints Review Officer Trust Account.
 
 (3) The Legal Complaints Review Officer Trust Account is to be operated and maintained by the Ministry of Justice.
 
-(4) The trust money referred to in subsection [(1)](#DLM366769) must be lodged in the Legal Complaints Review Officer Trust Account.
+(4) The trust money referred to in subsection (1) must be lodged in the Legal Complaints Review Officer Trust Account.
 
 (5) The Ministry of Justice must from time to time pay into a Departmental Bank Account operated by that Ministry such sums as are required to reimburse that Ministry for the costs incurred by that Ministry, with the approval of the Minister, in meeting the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer.
 
-(6) The sums paid by way of reimbursement under subsection [(5)](#DLM366769) must be paid from the Legal Complaints Review Officer Trust Account.
+(6) The sums paid by way of reimbursement under subsection (5) must be paid from the Legal Complaints Review Officer Trust Account.
 
-(7) The Ministry of Justice may from time to time invest, in accordance with section [68](../1989/44-public-finance-act-1989.md#DLM162984) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), any money held in the Legal Complaints Review Officer Trust Account.
+(7) The Ministry of Justice may from time to time invest, in accordance with [section 68](../1989/44-public-finance-act-1989.md#DLM162984) of the Public Finance Act 1989, any money held in the Legal Complaints Review Officer Trust Account.
 
-(8) Subject to the provisions of this Act, Part [7](../1989/44-public-finance-act-1989.md#DLM162980) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) applies in relation to both the Legal Complaints Review Officer Trust Account and the trust money held in that account.
+(8) Subject to the provisions of this Act, [Part 7](../1989/44-public-finance-act-1989.md#DLM162980) of the Public Finance Act 1989 applies in relation to both the Legal Complaints Review Officer Trust Account and the trust money held in that account.
 
 <a id="DLM366770"></a>
 
@@ -4008,7 +4029,7 @@ The purpose of sections [217 to 221](#DLM366768) is to provide for the recovery 
 
 (1) If the amount held in the Legal Complaints Review Officer Trust Account is not sufficient to meet the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer, the Minister may, for the purpose of ensuring that the cost is met, impose a special circumstances levy on the New Zealand Law Society and the New Zealand Society of Conveyancers.
 
-(2) The rate of a special circumstances levy is to be determined by the Minister after consultation with the New Zealand Law Society and the New Zealand Society of Conveyancers; and paragraphs [(b)](#DLM366768) and [(c)](#DLM366768) of section 217(4) apply in relation to the determination of that rate.
+(2) The rate of a special circumstances levy is to be determined by the Minister after consultation with the New Zealand Law Society and the New Zealand Society of Conveyancers; and paragraphs (b) and (c) of [section 217(4)](#DLM366768) apply in relation to the determination of that rate.
 
 (3) Each society must pay to the Ministry of Justice each special circumstances levy imposed on that society.
 
@@ -4022,19 +4043,19 @@ The purpose of sections [217 to 221](#DLM366768) is to provide for the recovery 
 
 #### 220 Payment of levies
 
-(1) Each levy payable under section [217](#DLM366768) or section [219](#DLM366770) must be paid to the Ministry of Justice by such date as the Minister determines in respect of that levy.
+(1) Each levy payable under [section 217](#DLM366768) or [section 219](#DLM366770) must be paid to the Ministry of Justice by such date as the Minister determines in respect of that levy.
 
-(2) Money paid to the Ministry of Justice by way of levy under section [217](#DLM366768) or section [219](#DLM366770) must be lodged in the Legal Complaints Review Officer Trust Account.
+(2) Money paid to the Ministry of Justice by way of levy under [section 217](#DLM366768) or [section 219](#DLM366770) must be lodged in the Legal Complaints Review Officer Trust Account.
 
-(3) Every levy under section [217](#DLM366768) or section [219](#DLM366770) is recoverable in any court of competent jurisdiction as a debt due to the Crown.
+(3) Every levy under [section 217](#DLM366768) or [section 219](#DLM366770) is recoverable in any court of competent jurisdiction as a debt due to the Crown.
 
 <a id="DLM366772"></a>
 
 #### 221 Recovery of levy
 
-(1) The New Zealand Law Society may, by a levy imposed under section [74(1)(b)](#DLM365797) on all lawyers, recover from those lawyers the amount of any levy paid by the New Zealand Law Society under section [217](#DLM366768) or section [219](#DLM366770).
+(1) The New Zealand Law Society may, by a levy imposed under [section 74(1)(b)](#DLM365797) on all lawyers, recover from those lawyers the amount of any levy paid by the New Zealand Law Society under [section 217](#DLM366768) or [section 219](#DLM366770).
 
-(2) The New Zealand Society of Conveyancers may, by a levy imposed under section [91(1)(b)](#DLM366117) on all conveyancing practitioners, recover from those practitioners the amount of any levy paid by the New Zealand Society of Conveyancers under section [217](#DLM366768) or section [219](#DLM366770).
+(2) The New Zealand Society of Conveyancers may, by a levy imposed under [section 91(1)(b)](#DLM366117) on all conveyancing practitioners, recover from those practitioners the amount of any levy paid by the New Zealand Society of Conveyancers under [section 217](#DLM366768) or [section 219](#DLM366770).
 
 ### Annual reports
 
@@ -4044,11 +4065,11 @@ The purpose of sections [217 to 221](#DLM366768) is to provide for the recovery 
 
 (1) The annual report of the Ministry of Justice prepared in accordance with the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) must include, in relation to the financial year to which the report relates, a statement of—
 
-- (a) the amount received from the New Zealand Law Society by way of levy under section [217](#DLM366768); and
-- (b) the amount received from the New Zealand Law Society by way of levy under section [219](#DLM366770); and
-- (c) the amount received from the New Zealand Society of Conveyancers by way of levy under section [217](#DLM366768); and
-- (d) the amount received from the New Zealand Society of Conveyancers by way of levy under section [219](#DLM366770); and
-- (e) the amount paid under section [218(5)](#DLM366769) into a Departmental Bank Account operated by the Ministry of Justice; and
+- (a) the amount received from the New Zealand Law Society by way of levy under [section 217](#DLM366768); and
+- (b) the amount received from the New Zealand Law Society by way of levy under [section 219](#DLM366770); and
+- (c) the amount received from the New Zealand Society of Conveyancers by way of levy under [section 217](#DLM366768); and
+- (d) the amount received from the New Zealand Society of Conveyancers by way of levy under [section 219](#DLM366770); and
+- (e) the amount paid under [section 218(5)](#DLM366769) into a Departmental Bank Account operated by the Ministry of Justice; and
 - (f) the amount held in the Legal Complaints Review Officer Trust Account at the end of that financial year.
 
 (2) The annual report of the Ministry of Justice prepared in accordance with the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) must include a statement of the total amount expended by that Ministry in the financial year to which the report relates in meeting the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer.
@@ -4073,13 +4094,13 @@ The purpose of sections [217 to 221](#DLM366768) is to provide for the recovery 
 - (d) the outcomes of the reviews:
 - (e) the number of applications for review still outstanding.
 
-(2) Nothing in subsection [(1)](#DLM366776) requires disclosure of matters that may identify particular individuals or bodies corporate.
+(2) Nothing in subsection (1) requires disclosure of matters that may identify particular individuals or bodies corporate.
 
 <a id="DLM366777"></a>
 
 #### 225 Further provisions relating to Legal Complaints Review Officer
 
-The provisions of Schedule [3](#DLM368151) have effect in relation to the Legal Complaints Review Officer and the proceedings of the Legal Complaints Review Officer.
+The provisions of [Schedule 3](#DLM368151) have effect in relation to the Legal Complaints Review Officer and the proceedings of the Legal Complaints Review Officer.
 
 ### New Zealand Lawyers and Conveyancers Disciplinary Tribunal
 
@@ -4089,7 +4110,7 @@ The provisions of Schedule [3](#DLM368151) have effect in relation to the Legal 
 
 This section establishes a body to be known as the New Zealand Lawyers and Conveyancers Disciplinary Tribunal.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [108(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 108(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366780"></a>
 
@@ -4099,18 +4120,18 @@ The functions of the Disciplinary Tribunal are—
 
 - (a) to hear and determine any application made by a Standards Committee or the Legal Complaints Review Officer for the suspension of a practitioner pending the determination of a charge that the Standards Committee or the Legal Complaints Review Officer has laid against that practitioner:
 - (b) to hear and determine any charge against a practitioner or former practitioner or an incorporated firm or former incorporated firm or an employee or former employee of a practitioner or an incorporated firm that is made to it by a Standards Committee or the Legal Complaints Review Officer:
-- (c) to hear and determine any application made by a person under section [246](#DLM367301) for the restoration of his or her name to the roll or to the register of conveyancers:
-- (d) to hear and determine any application made by a person under section [247](#DLM367302) for the revocation of an order made under section [242(1)(h)](#DLM366797):
-- (e) to hear and determine any appeal under section [42](#DLM365755):
-- (f) to hear and determine any application made by a practitioner or an incorporated firm under section [248](#DLM367303) for the consent of the Disciplinary Tribunal to the employment by the practitioner or incorporated firm of a person who—
+- (c) to hear and determine any application made by a person under [section 246](#DLM367301) for the restoration of his or her name to the roll or to the register of conveyancers:
+- (d) to hear and determine any application made by a person under [section 247](#DLM367302) for the revocation of an order made under [section 242(1)(h)](#DLM366797):
+- (e) to hear and determine any appeal under [section 42](#DLM365755):
+- (f) to hear and determine any application made by a practitioner or an incorporated firm under [section 248](#DLM367303) for the consent of the Disciplinary Tribunal to the employment by the practitioner or incorporated firm of a person who—
   - (i) is under suspension from practice as a barrister or as a barrister and solicitor or as a conveyancing practitioner; or
   - (ii) has had his or her name struck off the roll otherwise than at his or her own request; or
   - (iii) has had his or her registration as a conveyancing practitioner cancelled by an order made under this Act; or
-  - (iv) is disqualified, by an order made under section [242(1)(h)](#DLM366797), from employment in connection with a practitioner's or incorporated flutes practice:
+  - (iv) is disqualified, by an order made under [section 242(1)(h)](#DLM366797), from employment in connection with a practitioner's or incorporated firm's practice:
 - (g) to make rules, not inconsistent with this Act, in respect of the making, hearing, and determination of applications, inquiries, appeals, and other proceedings before the Disciplinary Tribunal:
 - (h) to perform such other functions as are conferred on it by this Act or any other enactment.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366781"></a>
 
@@ -4124,7 +4145,7 @@ The Disciplinary Tribunal consists of—
 - (d) not less than 7 nor more than 15 members who are lawyers:
 - (e) not less than 3 nor more than 5 members who are conveyancing practitioners.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [108(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 108(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366782"></a>
 
@@ -4146,7 +4167,7 @@ The Disciplinary Tribunal consists of—
 
 (8) Any determination made by the chairperson of the Disciplinary Tribunal under this section may be revoked or amended by that chairperson by writing signed by that chairperson.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [16](../1986/5-commerce-act-1986.md#DLM88215); [1993 No 94](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) s [101](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313886)
+1986 No 5 [s 16](../1986/5-commerce-act-1986.md#DLM88215); 1993 No 94 [s 101](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313886)
 
 <a id="DLM366783"></a>
 
@@ -4159,7 +4180,7 @@ The Disciplinary Tribunal consists of—
 
 (2) The chairperson of the Disciplinary Tribunal and the deputy chairperson of the Disciplinary Tribunal are to be appointed by the Governor-General on the recommendation of the Minister.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [108(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 108(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366784"></a>
 
@@ -4172,9 +4193,9 @@ The Disciplinary Tribunal consists of—
 - (c) designating the times and places at which hearings will be conducted:
 - (d) designating, where necessary, the member who is to be the chairperson of any division of the Disciplinary Tribunal:
 - (e) training members of the Disciplinary Tribunal and making such arrangements for the training of members of the Disciplinary Tribunal as the chairperson considers necessary:
-- (f) furnishing in each year a report under section [259](#DLM367317).
+- (f) furnishing in each year a report under [section 259](#DLM367317).
 
-(2) Despite subsection [(1)(e)](#DLM366784), no member of the Disciplinary Tribunal is to be entitled, under the arrangements made under subsection [(1)(e)](#DLM366784), to receive more than 2 days of training in any period of 12 months.
+(2) Despite subsection (1)(e), no member of the Disciplinary Tribunal is to be entitled, under the arrangements made under subsection (1)(e), to receive more than 2 days of training in any period of 12 months.
 
 <a id="DLM366785"></a>
 
@@ -4190,7 +4211,7 @@ the deputy chairperson has and may perform or exercise all the functions, duties
 
 (2) The deputy chairperson is, while acting for the chairperson, deemed to be the chairperson of the Disciplinary Tribunal.
 
-(3) If, in any case to which subsection [(1)](#DLM366785) applies,—
+(3) If, in any case to which subsection (1) applies,—
 
 - (a) the deputy chairperson is incapable of acting as chairperson by reason of illness, absence, or other sufficient cause; or
 - (b) there is a vacancy in the office of deputy chairperson; or
@@ -4198,23 +4219,23 @@ the deputy chairperson has and may perform or exercise all the functions, duties
 
 the Minister may appoint a suitable person to act for the deputy chairperson for the period or purpose stated in the appointment.
 
-(4) No person is qualified for appointment under subsection [(3)](#DLM366785) unless that person is qualified under section [230(1)](#DLM366783) for appointment as the deputy chairperson of the Disciplinary Tribunal.
+(4) No person is qualified for appointment under subsection (3) unless that person is qualified under [section 230(1)](#DLM366783) for appointment as the deputy chairperson of the Disciplinary Tribunal.
 
-(5) Any person appointed under subsection [(3)](#DLM366785) to act for the deputy chairperson is, while acting as such, deemed to be the deputy chairperson, and has and may perform or exercise all the functions, duties, and powers of that office for the period or for the purpose stated in the appointment.
+(5) Any person appointed under subsection (3) to act for the deputy chairperson is, while acting as such, deemed to be the deputy chairperson, and has and may perform or exercise all the functions, duties, and powers of that office for the period or for the purpose stated in the appointment.
 
-(6) No appointment of a person to act for the deputy chairperson and no act done by the deputy chairperson while acting for the chairperson or by a person acting pursuant to an appointment under subsection [(3)](#DLM366785), and no act done by the Disciplinary Tribunal while the deputy chairperson or any such person is so acting may, in any proceedings, be questioned on the ground that the occasion for the deputy chairperson or any such person to so act had not arisen or had ceased.
+(6) No appointment of a person to act for the deputy chairperson and no act done by the deputy chairperson while acting for the chairperson or by a person acting pursuant to an appointment under subsection (3), and no act done by the Disciplinary Tribunal while the deputy chairperson or any such person is so acting may, in any proceedings, be questioned on the ground that the occasion for the deputy chairperson or any such person to so act had not arisen or had ceased.
 
 <a id="DLM366786"></a>
 
 #### 233 Appointment of other members
 
-(1) The members appointed under section [228(c)](#DLM366781) are to be appointed by the Governor-General on the recommendation of the Minister, after consultation by the Minister with the chairperson of the Disciplinary Tribunal, the Council of the New Zealand Law Society, and the Council of the New Zealand Society of Conveyancers.
+(1) The members appointed under [section 228(c)](#DLM366781) are to be appointed by the Governor-General on the recommendation of the Minister, after consultation by the Minister with the chairperson of the Disciplinary Tribunal, the Council of the New Zealand Law Society, and the Council of the New Zealand Society of Conveyancers.
 
-(2) The members appointed under section [228(d)](#DLM366781) are to be appointed by the Council of the New Zealand Law Society.
+(2) The members appointed under [section 228(d)](#DLM366781) are to be appointed by the Council of the New Zealand Law Society.
 
-(3) The members appointed under section [228(e)](#DLM366781) are to be appointed by the Council of the New Zealand Society of Conveyancers.
+(3) The members appointed under [section 228(e)](#DLM366781) are to be appointed by the Council of the New Zealand Society of Conveyancers.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [108(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 108(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366787"></a>
 
@@ -4228,16 +4249,16 @@ the Minister may appoint a suitable person to act for the deputy chairperson for
   - (iii) in the case of proceedings before a division of the Disciplinary Tribunal (being a division of which the deputy chairperson of the Disciplinary Tribunal, and not the chairperson of the Disciplinary Tribunal, is a member), either the deputy chairperson of the Disciplinary Tribunal or a member of the Disciplinary Tribunal designated by the chairperson of the Disciplinary Tribunal as the chairperson of that division; and
 - (b) such other members of the Disciplinary Tribunal as are selected in accordance with this section by the chairperson of the Disciplinary Tribunal.
 
-(2) The number of members of the Disciplinary Tribunal selected under subsection [(1)(b)](#DLM366787) must be an even number that is not less than 4.
+(2) The number of members of the Disciplinary Tribunal selected under subsection (1)(b) must be an even number that is not less than 4.
 
-(3) Half of the number of members selected under subsection [(1)(b)](#DLM366787) must be lay members.
+(3) Half of the number of members selected under subsection (1)(b) must be lay members.
 
-(4) Half of the number of members selected under subsection [(1)(b)](#DLM366787)—
+(4) Half of the number of members selected under subsection (1)(b)—
 
-- (a) must, if the proceedings relate to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or an incorporated law firm, be members who hold office under section [228(d)](#DLM366781); or
-- (b) must, if the proceedings relate to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, be members who hold office under section [228(e)](#DLM366781).
+- (a) must, if the proceedings relate to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or an incorporated law firm, be members who hold office under [section 228(d)](#DLM366781); or
+- (b) must, if the proceedings relate to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, be members who hold office under [section 228(e)](#DLM366781).
 
-(5) This section is subject to section [392](#DLM368104).
+(5) This section is subject to [section 392](#DLM368104).
 
 <a id="DLM366788"></a>
 
@@ -4245,14 +4266,14 @@ the Minister may appoint a suitable person to act for the deputy chairperson for
 
 (1) The quorum at any sitting of the Disciplinary Tribunal or a division of the Disciplinary Tribunal is 5 members of the Disciplinary Tribunal.
 
-(2) Despite subsection [(1)](#DLM366788), a quorum is not present if—
+(2) Despite subsection (1), a quorum is not present if—
 
 - (a) no lay member is present; or
-- (b) the number of lay members present exceeds the number of members present who hold office under section [228(d)](#DLM366781) or section [228(e)](#DLM366781).
+- (b) the number of lay members present exceeds the number of members present who hold office under [section 228(d) or section 228(e)](#DLM366781).
 
 (3) Every question before the Disciplinary Tribunal or a division of the Disciplinary Tribunal is to be determined by the opinion of the majority of the members present at a sitting of the Disciplinary Tribunal or division, and, if the members are equally divided in their opinions, that of the chairperson prevails.
 
-(4) This section is subject to sections [244](#DLM366799) and [392](#DLM368104).
+(4) This section is subject to [sections 244](#DLM366799) and [392](#DLM368104).
 
 ### Procedure
 
@@ -4262,7 +4283,7 @@ the Minister may appoint a suitable person to act for the deputy chairperson for
 
 The Disciplinary Tribunal must, in performing and exercising its functions and powers, observe the rules of natural justice.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [124(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); [1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [9](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391409)
+1982 No 123 [s 124(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); 1996 No 39 [s 9](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391409)
 
 <a id="DLM366791"></a>
 
@@ -4282,33 +4303,33 @@ The Disciplinary Tribunal must, in performing and exercising its functions and p
 
 #### 238 Hearings to be in public
 
-(1) Except as provided in subsections [(2)](#DLM366792) and [(3)](#DLM366792) and section [240](#DLM366795), every hearing of the Disciplinary Tribunal must be held in public.
+(1) Except as provided in subsections (2) and (3) and [section 240](#DLM366795), every hearing of the Disciplinary Tribunal must be held in public.
 
 (2) If the Disciplinary Tribunal is of the opinion that it is proper to do so, having regard to the interest of any person (including (without limitation) the privacy of the complainant (if any)) and to the public interest, it may hold a hearing or part of a hearing in private.
 
 (3) The Disciplinary Tribunal may, in any case, deliberate in private as to its decision or as to any question arising in the course of a hearing.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 111(1), (2)(a), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366793"></a>
 
 #### 239 Evidence
 
-(1) Subject to section [236](#DLM366790), the Disciplinary Tribunal may receive as evidence any statement, document, information, or matter that may, in its opinion, assist it to deal effectively with the matters before it, whether or not that statement, document, information, or matter would be admissible in a court of law.
+(1) Subject to [section 236](#DLM366790), the Disciplinary Tribunal may receive as evidence any statement, document, information, or matter that may, in its opinion, assist it to deal effectively with the matters before it, whether or not that statement, document, information, or matter would be admissible in a court of law.
 
 (2) The Disciplinary Tribunal may take evidence on oath, and, for that purpose, any member of the Disciplinary Tribunal may administer an oath.
 
 (3) The Disciplinary Tribunal may permit a person appearing as a witness before it to give evidence by tendering a written statement and verifying that statement by oath.
 
-(4) Subject to subsections [(1) to (3)](#DLM366793), the [Evidence Act 2006](69-evidence-act-2006.md#DLM393462) applies to the Disciplinary Tribunal in the same manner as if the Disciplinary Tribunal were a Court within the meaning of that Act.
+(4) Subject to subsections (1) to (3), the [Evidence Act 2006](69-evidence-act-2006.md#DLM393462) applies to the Disciplinary Tribunal in the same manner as if the Disciplinary Tribunal were a court within the meaning of that Act.
 
-(5) A hearing before the Disciplinary Tribunal is a judicial proceeding within the meaning of section [108](../1961/43-crimes-act-1961.md#DLM328793) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relates to perjury).
+(5) A hearing before the Disciplinary Tribunal is a judicial proceeding within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury).
 
-1995 No 95 Schedule 1, cl 6; [1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [10](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391410)
+1995 No 95 Schedule 1 cl 6; 1996 No 39 [s 10](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391410)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 1 August 2007, by section [216](69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “Evidence Act 2006” for “Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+- Section 239(4): amended, on 1 August 2007, by [section 216](69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -4320,24 +4341,24 @@ The Disciplinary Tribunal must, in performing and exercising its functions and p
 
 - (a) an order prohibiting the publication of any report or account of any part of any proceedings before it, whether held in public or in private:
 - (b) an order prohibiting the publication of the whole or any part of any books, papers, or documents produced at any hearing:
-- (c) subject to subsection [(3)](#DLM366795), an order prohibiting the publication of the name or any particulars of the affairs of the person charged or any other person.
+- (c) subject to subsection (3), an order prohibiting the publication of the name or any particulars of the affairs of the person charged or any other person.
 
-(2) Unless it is reversed or modified in respect of its currency by the High Court on appeal under section [253](#DLM367310), an order made under subsection [(1)](#DLM366795) continues in force until such time as may be specified in the order, or, if no time is specified, until the Disciplinary Tribunal, in its discretion, revokes it on the application of any party to the proceedings in which the order was made or any other person.
+(2) Unless it is reversed or modified in respect of its currency by the High Court on appeal under [section 253](#DLM367310), an order made under subsection (1) continues in force until such time as may be specified in the order, or, if no time is specified, until the Disciplinary Tribunal, in its discretion, revokes it on the application of any party to the proceedings in which the order was made or any other person.
 
-(3) Subsection [(1)(c)](#DLM366795) does not apply to, or in respect of,—
+(3) Subsection (1)(c) does not apply to, or in respect of,—
 
 - (a) any communications by or between any or all of the following:
   - (i) the Council of the New Zealand Law Society:
   - (ii) the Council of the New Zealand Society of Conveyancers:
-  - (iii) an officer of either of the societies specified in subparagraphs [(i)](#DLM366795) and [(ii)](#DLM366795):
-  - (iv) an employee of either of the societies specified in subparagraphs [(i)](#DLM366795) and [(ii)](#DLM366795):
+  - (iii) an officer of either of the societies specified in subparagraphs (i) and (ii):
+  - (iv) an employee of either of the societies specified in subparagraphs (i) and (ii):
   - (v) a Standards Committee:
   - (vi) an employee of a Standards Committee:
   - (vii) the Legal Complaints Review Officer:
   - (viii) the Disciplinary Tribunal:
-- (b) the publication pursuant to section [256](#DLM367314) of a notice in the *Gazette*.
+- (b) the publication pursuant to [section 256](#DLM367314) of a notice in the *Gazette*.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [111(2)(b)-(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 111(2)(b)–(d), (3), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366796"></a>
 
@@ -4350,18 +4371,18 @@ If the Disciplinary Tribunal, after hearing any charge against a person who is a
 - (c) has been guilty of negligence or incompetence in his or her professional capacity, and that the negligence or incompetence has been of such a degree or so frequent as to reflect on his or her fitness to practise or as to bring his or her profession into disrepute; or
 - (d) has been convicted of an offence punishable by imprisonment and the conviction reflects on his or her fitness to practise, or tends to bring his or her profession into disrepute,—
 
-it may, if it thinks fit, make any 1 or more of the orders authorised by section [242](#DLM366797).
+it may, if it thinks fit, make any 1 or more of the orders authorised by [section 242](#DLM366797).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [112(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 112(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366797"></a>
 
 #### 242 Orders that may be made where charge proved
 
-(1) In any case to which section [241](#DLM366796) applies, the Disciplinary Tribunal may make—
+(1) In any case to which [section 241](#DLM366796) applies, the Disciplinary Tribunal may make—
 
-- (a) any order that a Standards Committee has power to make under section [156](#DLM366196) on the final determination of a complaint:
-- (b) an order declaring that, in the opinion of the Disciplinary Tribunal, any of the circumstances specified in section [163](#DLM366706) exist in respect of the practitioner or former practitioner and directing a Standards Committee to exercise any power under section [164](#DLM366707) or section [169](#DLM366712):
+- (a) any order that a Standards Committee has power to make under [section 156](#DLM366196) on the final determination of a complaint:
+- (b) an order declaring that, in the opinion of the Disciplinary Tribunal, any of the circumstances specified in [section 163](#DLM366706) exist in respect of the practitioner or former practitioner and directing a Standards Committee to exercise any power under [section 164](#DLM366707) or [section 169](#DLM366712):
 - (c) if the person is a lawyer, an order that his or her name be struck off the roll:
 - (d) if the person is a conveyancing practitioner, an order that the person's registration as a conveyancer be cancelled:
 - (e) if the person is a lawyer, an order that the practitioner be suspended from practice as a barrister or as a solicitor, or as both, for such period, not exceeding 36 months, as the Disciplinary Tribunal thinks fit:
@@ -4374,41 +4395,41 @@ it may, if it thinks fit, make any 1 or more of the orders authorised by section
 - (i) if the person is a lawyer or former lawyer or an employee or former employee of a lawyer or an incorporated firm, an order that the person pay to the New Zealand Law Society in respect of any charge against him or her such sum by way of penalty, not exceeding $30,000, as the Disciplinary Tribunal thinks fit:
 - (j) if the person is a conveyancing practitioner or former conveyancing practitioner or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm, an order that the person pay to the New Zealand Society of Conveyancers in respect of any charge against him or her such sum by way of penalty, not exceeding $30,000, as the Disciplinary Tribunal thinks fit.
 
-(2) Paragraphs [(c)](#DLM366797) and [(d)](#DLM366797) of subsection (1) are subject to section [244](#DLM366799).
+(2) Paragraphs (c) and (d) of subsection (1) are subject to [section 244](#DLM366799).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [112(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [114(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 112(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [114(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366798"></a>
 
 #### 243 Power to refer bill of costs to Standards Committee
 
-(1) This section applies in relation to any case that is before the Disciplinary Tribunal and arises wholly or partly out of a complaint of overcharging by a practitioner or former practitioner or an incorporated form or former incorporated firm.
+(1) This section applies in relation to any case that is before the Disciplinary Tribunal and arises wholly or partly out of a complaint of overcharging by a practitioner or former practitioner or an incorporated firm or former incorporated firm.
 
-(2) If, in any case to which this section applies, the Disciplinary Tribunal considers that the practitioner's or former practitioner's or incorporated firm's or former incorporated firm's bill of costs in respect of any matter to which the complaint relates is unfair or unreasonable, the Disciplinary Tribunal may, whether or not it makes an order under section [242](#DLM366797), order that the bill be referred to a Standards Committee.
+(2) If, in any case to which this section applies, the Disciplinary Tribunal considers that the practitioner's or former practitioner's or incorporated firm's or former incorporated firm's bill of costs in respect of any matter to which the complaint relates is unfair or unreasonable, the Disciplinary Tribunal may, whether or not it makes an order under [section 242](#DLM366797), order that the bill be referred to a Standards Committee.
 
-(3) The Standards Committee must, after considering the bill of costs, make such order or orders under section [156](#DLM366196) as it would have made under that section if it had determined a complaint in respect of that bill of costs.
+(3) The Standards Committee must, after considering the bill of costs, make such order or orders under [section 156](#DLM366196) as it would have made under that section if it had determined a complaint in respect of that bill of costs.
 
-(4) This section does not limit section [242](#DLM366797).
+(4) This section does not limit [section 242](#DLM366797).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [112(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 112(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM366799"></a>
 
 #### 244 Making of order for striking off roll, cancellation of registration, or suspension from practice
 
-(1) The Disciplinary Tribunal may not make an order, under section [242(1)(c)](#DLM366797), striking the name of a practitioner off the roll or an order, under section [242(1)(d)](#DLM366797), cancelling the registration of a practitioner unless in its opinion the practitioner is, by reason of his or her conduct, not a fit and proper person to be a practitioner.
+(1) The Disciplinary Tribunal may not make an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner off the roll or an order, under section 242(1)(d), cancelling the registration of a practitioner unless in its opinion the practitioner is, by reason of his or her conduct, not a fit and proper person to be a practitioner.
 
 (2) Except by consent, the Disciplinary Tribunal may not make—
 
-- (a) an order, under section [242(1)(c)](#DLM366797), striking the name of a practitioner off the roll; or
-- (b) an order, under section [242(1)(d)](#DLM366797), cancelling the registration of a practitioner; or
-- (c) an order, under section [242(1)(e)](#DLM366797), suspending a practitioner from practice,—
+- (a) an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner off the roll; or
+- (b) an order, under [section 242(1)(d)](#DLM366797), cancelling the registration of a practitioner; or
+- (c) an order, under [section 242(1)(e)](#DLM366797), suspending a practitioner from practice,—
 
 unless at least 5 members of the Disciplinary Tribunal are present and vote in favour of the order and those members are either the only members present and voting at the sitting of the Disciplinary Tribunal or the division of the Disciplinary Tribunal or are a majority of the members present and voting at the sitting of the Disciplinary Tribunal or the division of the Disciplinary Tribunal.
 
-(3) Where the Disciplinary Tribunal makes an order, under section [242(1)(c)](#DLM366797), striking the name of a practitioner off the roll or an order, under section [242(1)(d)](#DLM366797), cancelling the registration of a practitioner, the order is, until the expiry of the time allowed for appeal under section [253](#DLM367310) or, if an appeal is commenced, until the determination of the appeal, to take effect only as an order that the practitioner be suspended from practice as a barrister or as a solicitor or as both, or from practice as a conveyancing practitioner, as the case may require.
+(3) Where the Disciplinary Tribunal makes an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner off the roll or an order, under section 242(1)(d), cancelling the registration of a practitioner, the order is, until the expiry of the time allowed for appeal under [section 253](#DLM367310) or, if an appeal is commenced, until the determination of the appeal, to take effect only as an order that the practitioner be suspended from practice as a barrister or as a solicitor or as both, or from practice as a conveyancing practitioner, as the case may require.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [117(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [117(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367300"></a>
 
@@ -4421,34 +4442,34 @@ unless at least 5 members of the Disciplinary Tribunal are present and vote in f
 
 make an order that the practitioner be suspended from practice as a barrister or as a solicitor or as both, or as a conveyancing practitioner, until the charge has been heard and disposed of.
 
-(2) The Disciplinary Tribunal may make an order under subsection [(1)](#DLM367300) only if it is satisfied that it is necessary or desirable to do so having regard to—
+(2) The Disciplinary Tribunal may make an order under subsection (1) only if it is satisfied that it is necessary or desirable to do so having regard to—
 
 - (a) the interests of the public; or
 - (b) the financial interests of any person.
 
-(3) On the making of an order under subsection [(1)](#DLM367300), or at any time while such an order is in force, the Disciplinary Tribunal may direct that, after the expiration of the period of 14 days beginning with the day on which the order is made, a notice stating the date and effect of the order is to be published in such publications as are specified by the Disciplinary Tribunal.
+(3) On the making of an order under subsection (1), or at any time while such an order is in force, the Disciplinary Tribunal may direct that, after the expiration of the period of 14 days beginning with the day on which the order is made, a notice stating the date and effect of the order is to be published in such publications as are specified by the Disciplinary Tribunal.
 
 (4) The practitioner in respect of whom an interim suspension order is made under this section may, at any time, apply to the Disciplinary Tribunal for the revocation of—
 
 - (a) the order; or
-- (b) any direction given under subsection [(3)](#DLM367300); or
+- (b) any direction given under subsection (3); or
 - (c) both.
 
-(5) An application under subsection [(4)](#DLM367300) must be heard within 7 days after the day on which it is received by the Disciplinary Tribunal, and the Disciplinary Tribunal may grant or refuse the application as it thinks fit.
+(5) An application under subsection (4) must be heard within 7 days after the day on which it is received by the Disciplinary Tribunal, and the Disciplinary Tribunal may grant or refuse the application as it thinks fit.
 
-(6) If an order under subsection [(1)](#DLM367300) is made or revoked by the Disciplinary Tribunal, the Disciplinary Tribunal must forthwith give written notice of the making or revocation of the order to the Registrar-General of Land.
+(6) If an order under subsection (1) is made or revoked by the Disciplinary Tribunal, the Disciplinary Tribunal must forthwith give written notice of the making or revocation of the order to the Registrar-General of Land.
 
 (7) For the purposes of this section, a quorum of the Disciplinary Tribunal is formed by—
 
 - (a) the chairperson of the Disciplinary Tribunal; and
 - (b) a lay member of the Disciplinary Tribunal; and
 - (c) either—
-  - (i) a member of the Disciplinary Tribunal appointed under section [228(d)](#DLM366781) (if the practitioner to whom the charge relates is a lawyer); or
-  - (ii) a member of the Disciplinary Tribunal appointed under section [228(e)](#DLM366781) (if the practitioner to whom the charge relates is a conveyancing practitioner).
+  - (i) a member of the Disciplinary Tribunal appointed under [section 228(d)](#DLM366781) (if the practitioner to whom the charge relates is a lawyer); or
+  - (ii) a member of the Disciplinary Tribunal appointed under [section 228(e)](#DLM366781) (if the practitioner to whom the charge relates is a conveyancing practitioner).
 
-(8) Nothing in this section or in section [236](#DLM366790) requires the Disciplinary Tribunal to give a practitioner an opportunity to appear or be heard before the Disciplinary Tribunal makes an order under subsection [(1)](#DLM367300) or gives a direction under subsection [(3)](#DLM367300).
+(8) Nothing in this section or in [section 236](#DLM366790) requires the Disciplinary Tribunal to give a practitioner an opportunity to appear or be heard before the Disciplinary Tribunal makes an order under subsection (1) or gives a direction under subsection (3).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [124(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [124(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367301"></a>
 
@@ -4458,25 +4479,25 @@ make an order that the practitioner be suspended from practice as a barrister or
 
 (2) Any person whose registration as a conveyancer has been cancelled under this Act may, in accordance with rules made under this Act, apply to the Disciplinary Tribunal for the restoration of his or her name to the register.
 
-(3) On hearing an application under subsection [(1)](#DLM367301) or subsection [(2)](#DLM367301), the Disciplinary Tribunal, if satisfied that the applicant is a fit and proper person to practise as a barrister or as a solicitor or as both, or as a conveyancing practitioner, may order that the applicant's name be restored to the roll or register, as the case may require.
+(3) On hearing an application under subsection (1) or subsection (2), the Disciplinary Tribunal, if satisfied that the applicant is a fit and proper person to practise as a barrister or as a solicitor or as both, or as a conveyancing practitioner, may order that the applicant's name be restored to the roll or register, as the case may require.
 
-(4) An order under subsection [(3)](#DLM367301) may impose the condition that the applicant must not practise as a solicitor or as a conveyancing practitioner on his or her own account, whether in partnership or otherwise, until authorised by the Disciplinary Tribunal to do so.
+(4) An order under subsection (3) may impose the condition that the applicant must not practise as a solicitor or as a conveyancing practitioner on his or her own account, whether in partnership or otherwise, until authorised by the Disciplinary Tribunal to do so.
 
-(5) Subsection [(4)](#DLM367301) does not limit subsection [(3)](#DLM367301).
+(5) Subsection (4) does not limit subsection (3).
 
-(6) No application by a person for the restoration of his or her name to the roll or to the register of conveyancers may be made except under section [60](#DLM365780) or under this section.
+(6) No application by a person for the restoration of his or her name to the roll or to the register of conveyancers may be made except under [section 60](#DLM365780) or under this section.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367302"></a>
 
 #### 247 Revocation of order in respect of employee
 
-(1) Any person in respect of whom an order has been made under section [242(1)(h)](#DLM366797) may apply to the Disciplinary Tribunal for the revocation of the order.
+(1) Any person in respect of whom an order has been made under [section 242(1)(h)](#DLM366797) may apply to the Disciplinary Tribunal for the revocation of the order.
 
-(2) Rules made for the purposes of this Part apply to the application as if it were an application under section [246(1)](#DLM367301) by a practitioner whose name had been struck off the roll.
+(2) Rules made for the purposes of this Part apply to the application as if it were an application under [section 246(1)](#DLM367301) by a practitioner whose name had been struck off the roll.
 
-(3) If, on hearing any application under subsection [(1)](#DLM367302), the Disciplinary Tribunal is satisfied that the applicant is a fit and proper person to be employed by a practitioner, it may revoke the order.
+(3) If, on hearing any application under subsection (1), the Disciplinary Tribunal is satisfied that the applicant is a fit and proper person to be employed by a practitioner, it may revoke the order.
 
 (4) The revocation of the order does not entitle the applicant to be reinstated in the employment that was terminated by the order.
 
@@ -4489,14 +4510,14 @@ make an order that the practitioner be suspended from practice as a barrister or
 - (a) is under suspension from practice as a barrister or as a barrister and solicitor or as a conveyancing practitioner; or
 - (b) has had his or her name struck off the roll otherwise than at his or her own request; or
 - (c) has had his or her registration as a conveyancing practitioner cancelled by an order made under this Act; or
-- (d) is disqualified, by an order made under section [242(1)(h)](#DLM366797), from employment in connection with a practitioner's or incorporated firm's practice.
+- (d) is disqualified, by an order made under [section 242(1)(h)](#DLM366797), from employment in connection with a practitioner's or incorporated firm's practice.
 
 (2) The applicant must,—
 
 - (a) if a lawyer or an incorporated law firm, serve notice of the application on the New Zealand Law Society (which is to be entitled to appear and be heard on the application); or
 - (b) if a conveyancing practitioner or an incorporated conveyancing firm, serve notice of the application on the New Zealand Society of Conveyancers (which is to be entitled to appear and be heard on the application).
 
-(3) If the Disciplinary Tribunal is satisfied, on the application of a practitioner or an incorporated firm, that there is good reason why the person to whom the application relates should be employed, the Disciplinary Tribunal may, in its discretion, after taking into consideration the matters specified in subsection [(4)](#DLM367303) and such other matters as it considers relevant, grant or refuse its consent to the employment of that person by that practitioner or incorporated firm.
+(3) If the Disciplinary Tribunal is satisfied, on the application of a practitioner or an incorporated firm, that there is good reason why the person to whom the application relates should be employed, the Disciplinary Tribunal may, in its discretion, after taking into consideration the matters specified in subsection (4) and such other matters as it considers relevant, grant or refuse its consent to the employment of that person by that practitioner or incorporated firm.
 
 (4) The matters that the Disciplinary Tribunal must consider in relation to the proposed employment of the person to whom the application relates are as follows:
 
@@ -4504,10 +4525,10 @@ make an order that the practitioner be suspended from practice as a barrister or
 - (b) the seriousness of the proved offending of that person:
 - (c) any matter relevant to the honesty of that person:
 - (d) the work on which that person will be employed and the extent to which, and the manner in which, the carrying out of that work by that person will be supervised:
-- (e) the previous record, in relation to disciplinary matters; of that person:
+- (e) the previous record, in relation to disciplinary matters, of that person:
 - (f) the relevance of the nature of the penalty imposed on that person by way of suspension, striking off, cancellation of registration, or disqualification.
 
-(5) Despite subsections [(3)](#DLM367303) and [(4)](#DLM367303), the Disciplinary Tribunal may take into account, but to a minor degree, the personal circumstances of the person to whom the application relates.
+(5) Despite subsections (3) and (4), the Disciplinary Tribunal may take into account, but to a minor degree, the personal circumstances of the person to whom the application relates.
 
 (6) Consideration of the personal circumstances of the person to whom the application relates must always be subordinated to the need to protect both the public and the standing of the profession.
 
@@ -4522,15 +4543,13 @@ make an order that the practitioner be suspended from practice as a barrister or
 (2) In particular, the Disciplinary Tribunal may order that costs be awarded to any person to whom the proceedings relate, and that those costs be paid—
 
 - (a) by the New Zealand Law Society (if that person is a lawyer or a former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or incorporated law firm); or
-- (b) by the New Zealand Society of Conveyancers (if that person is a conveyancing practitioner or a former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an
-
-employee or former employee of a conveyancing practitioner or incorporated conveyancing firm).
+- (b) by the New Zealand Society of Conveyancers (if that person is a conveyancing practitioner or a former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm).
 
 (3) In particular, without finding the person charged to be guilty, the Disciplinary Tribunal may, if it considers that the proceedings were justified and that it is just to do so, order that person to pay to the New Zealand Law Society or the New Zealand Society of Conveyancers such sums as the Disciplinary Tribunal thinks fit in respect of the expenses of and incidental to the proceedings and any investigation of that person's conduct or of that person's affairs or trust account carried out by, or on behalf of, a Standards Committee or the Legal Complaints Review Officer.
 
 (4) In this section, **expenses** includes not only out-of-pocket expenses but also such amounts in respect of salaries of staff and overhead expenses incurred by either the New Zealand Law Society or the New Zealand Society of Conveyancers as the Disciplinary Tribunal considers properly attributable to an investigation.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367306"></a>
 
@@ -4538,7 +4557,7 @@ employee or former employee of a conveyancing practitioner or incorporated conve
 
 The Disciplinary Tribunal may, from time to time, make rules, not inconsistent with this Act, in respect of the making, hearing, and determination of applications, inquiries, appeals, and other proceedings before it.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367307"></a>
 
@@ -4550,7 +4569,13 @@ The Disciplinary Tribunal may, from time to time, make rules, not inconsistent w
 - (b) wilfully interrupts or obstructs the proceedings of the Disciplinary Tribunal or otherwise misbehaves in the Disciplinary Tribunal; or
 - (c) wilfully and without lawful excuse disobeys any order or direction of the Disciplinary Tribunal in the course of the hearing of any proceedings.
 
-(2) A member of the Disciplinary Tribunal may order the exclusion from a sitting of the Disciplinary Tribunal of any person whose behaviour, in that member's opinion, constitutes an offence against subsection [(1)](#DLM367307), whether or not that person is charged with the offence; and any member of the police may take such steps as are reasonably necessary to enforce such an exclusion.
+(2) A member of the Disciplinary Tribunal may order the exclusion from a sitting of the Disciplinary Tribunal of any person whose behaviour, in that member's opinion, constitutes an offence against subsection (1), whether or not that person is charged with the offence; and any constable may take such steps as are reasonably necessary to enforce such an exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Section 251(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM367308"></a>
 
@@ -4558,7 +4583,7 @@ The Disciplinary Tribunal may, from time to time, make rules, not inconsistent w
 
 Except as provided by this Act or by rules made under this Act, the Disciplinary Tribunal may determine its own procedure.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [108(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 108(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Appeals
 
@@ -4566,34 +4591,34 @@ Except as provided by this Act or by rules made under this Act, the Disciplinary
 
 #### 253 Appeal against order or decision of Disciplinary Tribunal
 
-(1) Any of the persons specified in subsection [(2)](#DLM367310) may appeal to the High Court against any order or decision made under this Part by the Disciplinary Tribunal.
+(1) Any of the persons specified in subsection (2) may appeal to the High Court against any order or decision made under this Part by the Disciplinary Tribunal.
 
-(2) The persons who may appeal under subsection [(1)](#DLM367310) are—
+(2) The persons who may appeal under subsection (1) are—
 
 - (a) the practitioner or person to whom the order or decision relates:
 - (b) a Standards Committee, if the proceedings before the Disciplinary Tribunal were brought by that committee:
 - (c) the Legal Complaints Review Officer, if the proceedings before the Disciplinary Tribunal were brought by that officer:
-- (d) in relation to the decision made on an application under section [248(1)](#DLM367303),—
+- (d) in relation to the decision made on an application under [section 248(1)](#DLM367303),—
   - (i) the applicant:
   - (ii) the person to whom the application relates:
   - (iii) the New Zealand Law Society, if the applicant is a lawyer or an incorporated law firm:
   - (iv) the New Zealand Society of Conveyancers, if the applicant is a conveyancing practitioner or an incorporated conveyancing firm.
 
-(3) Every appeal under subsection [(1)](#DLM367310)—
+(3) Every appeal under subsection (1)—
 
 - (a) must be by way of rehearing; and
-- (b) must be made within such time and in such form as may be prescribed by rules of Court; and
-- (c) must be heard in such manner as may be prescribed by rules of Court.
+- (b) must be made within such time and in such form as may be prescribed by rules of court; and
+- (c) must be heard in such manner as may be prescribed by rules of court.
 
-(4) On hearing an appeal under subsection [(1)](#DLM367310), the High Court may confirm, reverse, or modify the order or decision appealed against.
+(4) On hearing an appeal under subsection (1), the High Court may confirm, reverse, or modify the order or decision appealed against.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367311"></a>
 
 #### 254 Appeal to Court of Appeal on question of law
 
-(1) Any party to an appeal under section [253(1)](#DLM367310) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of that Court, or, if the High Court refuses leave, with the leave of the Court of Appeal, appeal to the Court of Appeal against the determination; and section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) applies to any such appeal.
+(1) Any party to an appeal under [section 253(1)](#DLM367310) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of that court, or, if the High Court refuses leave, with the leave of the Court of Appeal, appeal to the Court of Appeal against the determination; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
 
 (2) In determining whether to grant leave to appeal under this section, the Court of Appeal must have regard to whether the question of law involved in the appeal is one that, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for its decision.
 
@@ -4601,7 +4626,7 @@ Except as provided by this Act or by rules made under this Act, the Disciplinary
 
 (4) The decision of the Court of Appeal on any appeal under this section is final.
 
-[1987 No 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) s [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <a id="DLM367312"></a>
 
@@ -4609,20 +4634,20 @@ Except as provided by this Act or by rules made under this Act, the Disciplinary
 
 (1) Where the Disciplinary Tribunal makes—
 
-- (a) an order under section [242(1)(c)](#DLM366797) striking the name of a lawyer off the roll; or
-- (b) an order under section [242(1)(d)](#DLM366797) cancelling the registration of a person as a conveyancer; or
-- (c) an order under section [242(1)(e)](#DLM366797) or [(f)](#DLM366797) suspending a practitioner from practice; or
-- (d) an order under section [246(3)](#DLM367301) that the name of any person be restored to the roll or register,—
+- (a) an order under [section 242(1)(c)](#DLM366797) striking the name of a lawyer off the roll; or
+- (b) an order under [section 242(1)(d)](#DLM366797) cancelling the registration of a person as a conveyancer; or
+- (c) an order under [section 242(1)(e) or (f)](#DLM366797) suspending a practitioner from practice; or
+- (d) an order under [section 246(3)](#DLM367301) that the name of any person be restored to the roll or register,—
 
 the chairperson of the Disciplinary Tribunal must ensure that the order is filed in the office of the High Court at Wellington.
 
-(2) Subject to subsection [(3)](#DLM367312), on the filing of the order it takes effect as if it were an order of the High Court to the like effect made within the jurisdiction of the High Court.
+(2) Subject to subsection (3), on the filing of the order it takes effect as if it were an order of the High Court to the like effect made within the jurisdiction of the High Court.
 
-(3) If the order filed is an order made under section [242(1)(c)](#DLM366797) or [(d)](#DLM366797), that order must, until the expiry of the time allowed for appeal under section [253](#DLM367310), or, if an appeal is commenced, until the determination of the appeal, take effect only as an order that the practitioner be suspended from practice as a barrister or as a barrister and solicitor or as a conveyancing practitioner, as the case may require.
+(3) If the order filed is an order made under [section 242(1)(c) or (d)](#DLM366797), that order must, until the expiry of the time allowed for appeal under [section 253](#DLM367310), or, if an appeal is commenced, until the determination of the appeal, take effect only as an order that the practitioner be suspended from practice as a barrister or as a barrister and solicitor or as a conveyancing practitioner, as the case may require.
 
 (4) An order filed in the High Court under this section may be inspected by any person during office hours without payment of any fee.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Miscellaneous provisions
 
@@ -4633,33 +4658,33 @@ the chairperson of the Disciplinary Tribunal must ensure that the order is filed
 (1) Where—
 
 - (a) the Disciplinary Tribunal makes—
-  - (i) an order under section [242(1)(c)](#DLM366797) striking the name of a practitioner from the roll; or
-  - (ii) an order under section [242(1)(d)](#DLM366797) cancelling the registration of a person as a conveyancer; or
-  - (iii) an order under section [242(1)(e)](#DLM366797) or [(f)](#DLM366797) suspending a practitioner from practice; or
-  - (iv) an order under section [242(1)(h)(ii)](#DLM366797) or [(iii)](#DLM366797) in respect of an employee or former employee of a practitioner or an incorporated firm; and
+  - (i) an order under [section 242(1)(c)](#DLM366797) striking the name of a practitioner from the roll; or
+  - (ii) an order under [section 242(1)(d)](#DLM366797) cancelling the registration of a person as a conveyancer; or
+  - (iii) an order under [section 242(1)(e) or (f)](#DLM366797) suspending a practitioner from practice; or
+  - (iv) an order under [section 242(1)(h)(ii) or (iii)](#DLM366797) in respect of an employee or former employee of a practitioner or an incorporated firm; and
 - (b) no appeal to the High Court is commenced against the order within the time allowed for appeal,—
 
 the chairperson of the Disciplinary Tribunal must, forthwith after the expiry of that time, publish in the *Gazette* a notice stating the date and the effect of the order.
 
 (2) Where—
 
-- (a) an appeal to the High Court against an order of the kind described in subsection [(1)](#DLM367314) results—
+- (a) an appeal to the High Court against an order of the kind described in subsection (1) results—
   - (i) in the name of a practitioner being ordered to be struck off the roll; or
   - (ii) in the registration of a person as a conveyancer being ordered to be cancelled; or
   - (iii) in the name of a practitioner being ordered to be restored to the roll or the register of conveyancers; or
   - (iv) in a practitioner being suspended from practice; or
-  - (v) in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in section [242(1)(h)(ii)](#DLM366797) or [(iii)](#DLM366797); and
+  - (v) in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in [section 242(1)(h)(ii) or (iii)](#DLM366797); and
 - (b) no appeal to the Court of Appeal is commenced against the determination of the High Court within the time allowed,—
 
 the chairperson of the Disciplinary Tribunal must forthwith cause a notice stating the date and effect of the determination to be published in the *Gazette*.
 
-(3) Where an appeal to the Court of Appeal against any determination of the High Court on an appeal under section [254](#DLM367311) results—
+(3) Where an appeal to the Court of Appeal against any determination of the High Court on an appeal under [section 254](#DLM367311) results—
 
 - (a) in the name of a practitioner being ordered to be struck off or restored to the roll; or
 - (b) in the registration of a person as a conveyancer being ordered to be cancelled; or
 - (c) in the name of a person being ordered to be restored to the register of conveyancers; or
 - (d) in a practitioner being suspended from practice; or
-- (e) in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in section [242(1)(h)(ii)](#DLM366797) or [(iii)](#DLM366797),—
+- (e) in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in [section 242(1)(h)(ii) or (iii)](#DLM366797),—
 
 the chairperson of the Disciplinary Tribunal must forthwith cause a notice stating the date and effect of the determination to be published in the *Gazette*.
 
@@ -4668,7 +4693,7 @@ the chairperson of the Disciplinary Tribunal must forthwith cause a notice stati
 - (a) if the notice relates to a lawyer or an employee or a former employee of a lawyer or an incorporated law firm, be paid by the New Zealand Law Society; or
 - (b) if the notice relates to a conveyancing practitioner or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm, be paid by the New Zealand Society of Conveyancers.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367315"></a>
 
@@ -4676,17 +4701,24 @@ the chairperson of the Disciplinary Tribunal must forthwith cause a notice stati
 
 (1) Except where any regulations made under this Act otherwise provide, where the Disciplinary Tribunal hears a charge against any person,—
 
-- (a) the New Zealand Law Society must, if that person is a lawyer or a former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or incorporated law firm, pay into the Crown Bank Account the amount required to reimburse the Crown for the costs of the hearing; and
-- (b) the New Zealand Society of Conveyancers must, if that person is a conveyancing practitioner or a former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, pay into the Crown Bank Account the amount required to reimburse the Crown for the costs of the hearing.
+- (a) the New Zealand Law Society must, if that person is a lawyer or a former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or incorporated law firm, pay into a Crown Bank Account the amount required to reimburse the Crown for the costs of the hearing; and
+- (b) the New Zealand Society of Conveyancers must, if that person is a conveyancing practitioner or a former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, pay into a Crown Bank Account the amount required to reimburse the Crown for the costs of the hearing.
 
 (2) The costs of the hearing—
 
 - (a) include not only out-of-pocket expenses in relation to the hearing but also a reasonable sum in respect of—
-  - (i) the remuneration and allowances payable under clause [4](#DLM368167) of Schedule 4 to the chairperson, deputy chairperson, and lay members of the Disciplinary Tribunal; and
+  - (i) the remuneration and allowances payable under [clause 4](#DLM368167) of Schedule 4 to the chairperson, deputy chairperson, and lay members of the Disciplinary Tribunal; and
   - (ii) the costs of the accommodation and the administrative and secretarial services provided to the Disciplinary Tribunal by the Ministry of Justice; but
 - (b) do not include any part of the costs of the hearing that are, under any order made by the Disciplinary Tribunal, recovered by the Tribunal from any other person.
 
-(3) The amount payable under subsection [(1)(a)](#DLM367315) and the amount payable under subsection [(1)(b)](#DLM367315) are to be fixed in each case by the chairperson of the Disciplinary Tribunal.
+(3) The amount payable under subsection (1)(a) and the amount payable under subsection (1)(b) are to be fixed in each case by the chairperson of the Disciplinary Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 257(1)(a): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 257(1)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM367316"></a>
 
@@ -4696,11 +4728,11 @@ the chairperson of the Disciplinary Tribunal must forthwith cause a notice stati
 
 (2) If the Disciplinary Tribunal, acting in accordance with this Act or any rules made under this Act, orders any person who is or was a practitioner or an incorporated firm or an employee of a practitioner or an incorporated firm to pay a fine, expenses, or other monetary amount to the New Zealand Law Society or the New Zealand Society of Conveyancers, that amount is recoverable from that person by the society to which it is ordered to be paid as a debt due to that society, whether or not that person remains a practitioner or an incorporated firm or an employee of a practitioner or an incorporated firm.
 
-(3) If the Disciplinary Tribunal makes an order under this Part, not being an order to which section [255](#DLM367312) applies, the order may be filed in an office of the High Court.
+(3) If the Disciplinary Tribunal makes an order under this Part, not being an order to which [section 255](#DLM367312) applies, the order may be filed in an office of the High Court.
 
 (4) On the filing of the order it takes effect as if it were an order of the High Court to the like effect made within its jurisdiction.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); [1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [13](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391413)
+1982 No 123 [s 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); 1996 No 39 [s 13](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391413)
 
 <a id="DLM367317"></a>
 
@@ -4716,7 +4748,7 @@ the chairperson of the Disciplinary Tribunal must forthwith cause a notice stati
 
 #### 260 Further provisions relating to Disciplinary Tribunal
 
-The provisions of Schedule [4](#DLM368163) have effect in relation to the Disciplinary Tribunal and its proceedings.
+The provisions of [Schedule 4](#DLM368163) have effect in relation to the Disciplinary Tribunal and its proceedings.
 
 ### Offences
 
@@ -4724,7 +4756,7 @@ The provisions of Schedule [4](#DLM368163) have effect in relation to the Discip
 
 #### 261 Failure to comply with summons
 
-(1) Every person summoned under clause [6](#DLM368169) of Schedule 4 to attend a hearing of the Disciplinary Tribunal commits an offence if he or she, without sufficient cause, does any or all of the following:
+(1) Every person summoned under [clause 6](#DLM368169) of Schedule 4 to attend a hearing of the Disciplinary Tribunal commits an offence if he or she, without sufficient cause, does any or all of the following:
 
 - (a) fails to attend in accordance with the summons:
 - (b) does not give evidence when required to do so:
@@ -4732,17 +4764,17 @@ The provisions of Schedule [4](#DLM368163) have effect in relation to the Discip
 - (d) does not answer any question that is lawfully asked by the Disciplinary Tribunal:
 - (e) does not provide any documents, things, or information the summons requires the person to provide.
 
-(2) A person summoned to attend a hearing of the Disciplinary Tribunal is not to be convicted of an offence against subsection [(1)](#DLM367320) unless witnesses' expenses are paid or tendered to that person in accordance with clause [7(4)](#DLM368170) of Schedule 4.
+(2) A person summoned to attend a hearing of the Disciplinary Tribunal is not to be convicted of an offence against subsection (1) unless witnesses' expenses are paid or tendered to that person in accordance with [clause 7(4)](#DLM368170) of Schedule 4.
 
 (3) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $25,000.
 
-[1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [16](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391417)
+1996 No 39 [s 16](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391417)
 
 <a id="DLM367321"></a>
 
 #### 262 Obstruction
 
-(1) Every person commits an offence who wilfully obstructs, hinders, resists, or deceives any Standards Committee, investigator, or other person in the execution of any powers conferred on that Standards Committee, investigator, or other person by section [147](#DLM366185) or section [164](#DLM366707) or section [169](#DLM366712) or section [170](#DLM366713) or section [172](#DLM366715) or section [173](#DLM366716).
+(1) Every person commits an offence who wilfully obstructs, hinders, resists, or deceives any Standards Committee, investigator, or other person in the execution of any powers conferred on that Standards Committee, investigator, or other person by [section 147](#DLM366185) or [section 164](#DLM366707) or [section 169](#DLM366712) or [section 170](#DLM366713) or [section 172](#DLM366715) or [section 173](#DLM366716).
 
 (2) Every person commits an offence who wilfully obstructs, hinders, resists, or deceives the Legal Complaints Review Officer, or any person to whom any of the functions and powers of the Legal Complaints Review Officer have been delegated under this Act, in the performance of any of the functions, or the exercise of any of the powers, conferred on the Legal Complaints Review Officer or any such delegate by this Act.
 
@@ -4752,29 +4784,29 @@ The provisions of Schedule [4](#DLM368163) have effect in relation to the Discip
 
 #### 263 Publication
 
-(1) Every person commits an offence who, without lawful excuse, acts in contravention of any order made by the Disciplinary Tribunal under any of paragraphs [(a) to (c)](#DLM366795) of section 240(1).
+(1) Every person commits an offence who, without lawful excuse, acts in contravention of any order made by the Disciplinary Tribunal under any of paragraphs (a) to (c) of [section 240(1)](#DLM366795).
 
 (2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $25,000.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [111(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 111(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367323"></a>
 
 #### 264 Liability of principal for acts of agent, etc
 
-(1) Where an offence is committed against any provision of sections [261 to 263](#DLM367320) by any person acting as the agent or employee of another person, or being otherwise subject to the supervision or instructions of another person for the purposes of any employment in the course of which the offence was committed, that other person is, without prejudice to the liability of the first-mentioned person, liable under that provision in the same manner and to the same extent as if he or she had committed the offence if it is proved that the act that constituted the offence was committed with his or her authority, permission, or consent or that it was attributable to any neglect on his or her part.
+(1) Where an offence is committed against any provision of [sections 261 to 263](#DLM367320) by any person acting as the agent or employee of another person, or being otherwise subject to the supervision or instructions of another person for the purposes of any employment in the course of which the offence was committed, that other person is, without prejudice to the liability of the first-mentioned person, liable under that provision in the same manner and to the same extent as if he or she had committed the offence if it is proved that the act that constituted the offence was committed with his or her authority, permission, or consent or that it was attributable to any neglect on his or her part.
 
-(2) Where any body corporate is convicted of an offence against any provision of sections [261 to 263](#DLM367320), every director and every person concerned in the management of the company is guilty of a like offence if it is proved that the act that constituted the offence was committed with his or her authority, permission, or consent or that it was attributable to neglect on his or her part.
+(2) Where any body corporate is convicted of an offence against any provision of [sections 261 to 263](#DLM367320), every director and every person concerned in the management of the company is guilty of a like offence if it is proved that the act that constituted the offence was committed with his or her authority, permission, or consent or that it was attributable to neglect on his or her part.
 
-[1975 No 116](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) s [17](../1975/116-misuse-of-drugs-act-1975.md#DLM436425)
+1975 No 116 [s 17](../1975/116-misuse-of-drugs-act-1975.md#DLM436425)
 
 <a id="DLM367324"></a>
 
 #### 265 Time for laying information
 
-Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information in respect of an offence against any provision of sections [261 to 263](#DLM367320) may be laid at any time within 2 years after the time when the matter of the information arose.
+Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information in respect of an offence against any provision of [sections 261 to 263](#DLM367320) may be laid at any time within 2 years after the time when the matter of the information arose.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [191(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 191(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Jurisdiction of High Court and Court of Appeal
 
@@ -4782,9 +4814,9 @@ Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 
 #### 266 Lawyer's name may be struck off on application to High Court
 
-On application to the High Court in that behalf, the name of a barrister and solicitor may be struck off the roll for reasonable cause, whenever and wherever it arises, in accordance with section [267](#DLM367327).
+On application to the High Court in that behalf, the name of a barrister and solicitor may be struck off the roll for reasonable cause, whenever and wherever it arises, in accordance with [section 267](#DLM367327).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367327"></a>
 
@@ -4795,35 +4827,35 @@ On application to the High Court in that behalf, the name of a barrister and sol
 - (a) the High Court may, if it thinks fit, dismiss the application; or
 - (b) if the High Court is of the opinion that the application ought to be granted, or that it is doubtful whether the application ought to be dismissed or granted, the High Court must reserve the case for the consideration of the Court of Appeal.
 
-(2) The High Court, if it reserves the case under subsection [(1)(b)](#DLM367327),—
+(2) The High Court, if it reserves the case under subsection (1)(b),—
 
 - (a) must cause the application and all affidavits made in support of the application, and all other proceedings, to be sent forthwith to the Registrar of the Court of Appeal; and
 - (b) may order that the barrister and solicitor be suspended from practice as a barrister or as a solicitor or as both until the decision of the Court of Appeal on the application is given.
 
-(3) If a case is reserved for the consideration of the Court of Appeal, that Court—
+(3) If a case is reserved for the consideration of the Court of Appeal, that court—
 
 - (a) must, as soon as practicable, consider the application and grant or dismiss it; and
 - (b) may make such other order in respect of the application as it thinks fit.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367328"></a>
 
 #### 268 Inherent jurisdiction of High Court
 
-(1) Nothing in this Act (other than sections [266](#DLM367326) and [267](#DLM367327)) affects the inherent jurisdiction and powers of the High Court over barristers and barristers and solicitors.
+(1) Nothing in this Act (other than [sections 266](#DLM367326) and [267](#DLM367327)) affects the inherent jurisdiction and powers of the High Court over barristers and barristers and solicitors.
 
-(2) Despite section [245](#DLM367300), the High Court has, in the exercise of its summary jurisdiction, full power, on reasonable cause being shown, to suspend any barrister and any barrister and solicitor from practice.
+(2) Despite [section 245](#DLM367300), the High Court has, in the exercise of its summary jurisdiction, full power, on reasonable cause being shown, to suspend any barrister and any barrister and solicitor from practice.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367329"></a>
 
 #### 269 Notice of order for striking off or suspension to be published in *Gazette*
 
-If the Court of Appeal or the High Court orders that the name of a barrister or solicitor be struck off the roll, or that a barrister or solicitor be suspended from practice, the Registrar of the Court in which the order is made must forthwith cause a notice stating the date and effect of the order to be published in the *Gazette*.
+If the Court of Appeal or the High Court orders that the name of a barrister or solicitor be struck off the roll, or that a barrister or solicitor be suspended from practice, the Registrar of the court in which the order is made must forthwith cause a notice stating the date and effect of the order to be published in the *Gazette*.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367330"></a>
 
@@ -4831,7 +4863,7 @@ If the Court of Appeal or the High Court orders that the name of a barrister or 
 
 Except as provided in this Part, nothing in this Part limits the jurisdiction of the High Court.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### General provisions
 
@@ -4839,7 +4871,7 @@ Except as provided in this Part, nothing in this Part limits the jurisdiction of
 
 #### 271 Legal professional privilege
 
-Nothing in this Part of this Act limits or affects legal professional privilege.
+Nothing in this Part limits or affects legal professional privilege.
 
 <a id="DLM367333"></a>
 
@@ -4853,7 +4885,7 @@ Neither the New Zealand Law Society nor the New Zealand Society of Conveyancers,
 
 unless it is proved to the satisfaction of the court before which any proceedings are taken that the defendant in those proceedings acted in bad faith.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367334"></a>
 
@@ -4863,9 +4895,9 @@ unless it is proved to the satisfaction of the court before which any proceeding
 
 #### 273 Continuation and renaming of Council
 
-(1) This section continues in being the council continued in being by section [31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and existing, immediately before the commencement of this section, under the name of the Council of Legal Education.
+(1) This section continues in being the council continued in being by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 and existing, immediately before the commencement of this section, under the name of the Council of Legal Education.
 
-(2) On the commencement of this section, the council continued in being by subsection [(1)](#DLM367335) is renamed the New Zealand Council of Legal Education.
+(2) On the commencement of this section, the council continued in being by subsection (1) is renamed the New Zealand Council of Legal Education.
 
 (3) The Council is a body corporate, with perpetual succession and a common seal, and, except as provided in this Act, has and may exercise—
 
@@ -4877,9 +4909,9 @@ unless it is proved to the satisfaction of the court before which any proceeding
 
 (4) The Council may not exercise any of its rights, powers, or privileges, except for the purpose of performing its functions.
 
-(5) Sections [153 to 156](../2004/115-crown-entities-act-2004.md#DLM330555) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to the Council as if it were a Crown entity within the meaning of that Act.
+(5) [Sections 153 to 156](../2004/115-crown-entities-act-2004.md#DLM330555) of the Crown Entities Act 2004 apply to the Council as if it were a Crown entity within the meaning of that Act.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [31A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [31A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367336"></a>
 
@@ -4889,16 +4921,16 @@ The functions of the Council are,—
 
 - (a) subject to this Act, to set the qualification and educational requirements for candidates for admission as barristers and solicitors of the High Court:
 - (b) subject to this Act, to define, prescribe, and approve, from time to time and as it thinks fit, the courses of study required to be undertaken by candidates for admission as barristers and solicitors:
-- (c) to arrange for the delivery of the courses of study referred to in paragraph [(b)](#DLM367336) or to provide those courses where necessary:
+- (c) to arrange for the delivery of the courses of study referred to in paragraph (b) or to provide those courses where necessary:
 - (d) to deliver courses of study in practical legal training for candidates for admission as barristers and solicitors or to license other persons to deliver those courses:
-- (e) to arrange for the courses of study referred to in paragraph [(b)](#DLM367336) to be monitored and assessed:
+- (e) to arrange for the courses of study referred to in paragraph (b) to be monitored and assessed:
 - (f) to prescribe, in relation to the admission of barristers and solicitors, mechanisms and criteria for—
   - (i) the recognition of foreign qualifications, registration, and experience; and
-  - (ii) the recognition of qualifications for the purposes of the principle set out in section [15](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411294) of the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792):
+  - (ii) the recognition of qualifications for the purposes of the principle set out in [section 15](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411294) of the Trans-Tasman Mutual Recognition Act 1997:
 - (g) to tender advice to the council of any university on any matter relating to legal education:
 - (h) to inquire into, consider, and report to the Minister on any matter relating to legal education as the Minister may, from time to time, require.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [38(1)(a)-(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 38(1)(a)–(c), (e), (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367337"></a>
 
@@ -4906,7 +4938,7 @@ The functions of the Council are,—
 
 (1) The Council has all such rights, powers, and authorities as are necessary or expedient for, or conducive to, the performance of its functions.
 
-(2) Without limiting the generality of subsection [(1)](#DLM367337), the Council has, in addition to the powers conferred on it by this or any other Act, the following powers:
+(2) Without limiting the generality of subsection (1), the Council has, in addition to the powers conferred on it by this or any other Act, the following powers:
 
 - (a) subject to this Act, to grant to any candidate for admission as a barrister and solicitor such credits (whether *ad eundem* or otherwise) or exemptions as it thinks fit, and on such conditions as it thinks fit, for the purposes of any course of study:
 - (b) to encourage and, where the Council thinks it necessary or appropriate, to arrange provision for research and postgraduate study:
@@ -4915,12 +4947,12 @@ The functions of the Council are,—
   - (ii) any work or services the Council has done or performed for the person or organisation:
   - (iii) enrolling for or sitting any examination conducted or proposed to be conducted by, or on behalf of, the Council.
 
-(3) The Council may, in exercising its powers under subsection [(2)(a)](#DLM367337),—
+(3) The Council may, in exercising its powers under subsection (2)(a),—
 
-- (a) require that a candidate credited or exempted under subsection [(2)(a)](#DLM367337) must pass an examination in the law of New Zealand or in the practice of law in New Zealand or in both; and
-- (b) set and conduct, or arrange for the setting and conducting of, any examination required for the purposes of paragraph [(a)](#DLM367337).
+- (a) require that a candidate credited or exempted under subsection (2)(a) must pass an examination in the law of New Zealand or in the practice of law in New Zealand or in both; and
+- (b) set and conduct, or arrange for the setting and conducting of, any examination required for the purposes of paragraph (a).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [38(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 38(1)(c), (d), (2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367338"></a>
 
@@ -4928,7 +4960,7 @@ The functions of the Council are,—
 
 The Council must consult the Council of the New Zealand Law Society—
 
-- (a) in prescribing under section [274(f)](#DLM367336) the mechanisms and criteria that will apply in relation to the admission as barristers and solicitors of the High Court of New Zealand of persons who are barristers or solicitors of the superior court of any country other than New Zealand; and
+- (a) in prescribing under [section 274(f)](#DLM367336) the mechanisms and criteria that will apply in relation to the admission as barristers and solicitors of the High Court of New Zealand of persons who are barristers or solicitors of the superior court of any country other than New Zealand; and
 - (b) in preparing the annual budget of the Council.
 
 <a id="DLM367339"></a>
@@ -4937,18 +4969,18 @@ The Council must consult the Council of the New Zealand Law Society—
 
 (1) For the purpose of providing funds for the Council in accordance with its annual budget, the Council of the New Zealand Law Society must, in each year, by resolution, impose a levy or levies on all lawyers.
 
-(2) Subject to subsection [(4)](#DLM367339), the levy or levies imposed under subsection [(1)](#DLM367339) may not exceed in the aggregate, in any year in respect of any lawyer, an amount equal to 5% of the maximum practising fee payable by any lawyer for that year.
+(2) Subject to subsection (4), the levy or levies imposed under subsection (1) may not exceed in the aggregate, in any year in respect of any lawyer, an amount equal to 5% of the maximum practising fee payable by any lawyer for that year.
 
-(3) Any levy imposed under subsection [(1)](#DLM367339) on any lawyer in any year is in addition to levies imposed on that lawyer in that year under section [74](#DLM365797).
+(3) Any levy imposed under subsection (1) on any lawyer in any year is in addition to levies imposed on that lawyer in that year under [section 74](#DLM365797).
 
-(4) The limitation imposed by subsection [(2)](#DLM367339) does not apply in relation to any year if—
+(4) The limitation imposed by subsection (2) does not apply in relation to any year if—
 
 - (a) that limitation would prevent the levies being sufficient to provide the amount of funding sought by the Council in respect of that year; and
-- (b) the Minister determines that, instead of that limitation, the levy or levies imposed under subsection [(1)](#DLM367339) in respect of that year are not to exceed in the aggregate in respect of any lawyer an amount equal to such percentage as the Minister determines of the maximum practising fee payable by any lawyer for that year.
+- (b) the Minister determines that, instead of that limitation, the levy or levies imposed under subsection (1) in respect of that year are not to exceed in the aggregate in respect of any lawyer an amount equal to such percentage as the Minister determines of the maximum practising fee payable by any lawyer for that year.
 
-(5) The proceeds of any levy imposed under subsection [(1)](#DLM367339) must be paid by the New Zealand Law Society to the Council.
+(5) The proceeds of any levy imposed under subsection (1) must be paid by the New Zealand Law Society to the Council.
 
-(6) The amount of any levy imposed under subsection [(1)](#DLM367339) is payable in such manner as the resolution prescribes or authorises and is recoverable on behalf of the New Zealand Law Society as a debt due to it.
+(6) The amount of any levy imposed under subsection (1) is payable in such manner as the resolution prescribes or authorises and is recoverable on behalf of the New Zealand Law Society as a debt due to it.
 
 <a id="DLM367340"></a>
 
@@ -4956,16 +4988,16 @@ The Council must consult the Council of the New Zealand Law Society—
 
 (1) Subject to this Act, the Council may, from time to time, by resolution, make, alter, or revoke any regulations not inconsistent with this Act that are necessary or expedient in respect of—
 
-- (a) any course of study and the practical training and experience of candidates for admission as barristers and solicitors of the Court:
+- (a) any course of study and the practical training and experience of candidates for admission as barristers and solicitors of the court:
 - (b) any matters that by this Act are required or permitted to be prescribed, or with respect to which regulations are necessary or expedient for giving effect to the provisions of this Act, in relation to legal education.
 
-(2) Without limiting subsection [(1)](#DLM367340), regulations made under that subsection may—
+(2) Without limiting subsection (1), regulations made under that subsection may—
 
 - (a) provide for the granting of credits or exemptions in special circumstances or in order to avoid hardship to any student:
 - (b) provide for the licensing of persons to provide practical legal training for candidates for admission as barristers and solicitors of the High Court:
-- (c) prescribe the terms and conditions on which persons may be licensed to provide practical legal training of the kind referred to in paragraph [(b)](#DLM367340):
-- (d) prescribe the standards to be observed, and the course prescriptions to be followed, in the provision of practical legal training of the kind referred to in paragraph [(b)](#DLM367340):
-- (e) provide for the courses of training provided by persons licensed to provide practical legal training of the kind referred to in paragraph [(b)](#DLM367340) to be monitored and assessed:
+- (c) prescribe the terms and conditions on which persons may be licensed to provide practical legal training of the kind referred to in paragraph (b):
+- (d) prescribe the standards to be observed, and the course prescriptions to be followed, in the provision of practical legal training of the kind referred to in paragraph (b):
+- (e) provide for the courses of training provided by persons licensed to provide practical legal training of the kind referred to in paragraph (b) to be monitored and assessed:
 - (f) provide for the expiry, cancellation, or withdrawal of licences issued under the regulations.
 
 (3) All such regulations have effect according to their tenor, and must be published by the Council.
@@ -4974,9 +5006,9 @@ The Council must consult the Council of the New Zealand Law Society—
 
 (5) For the purposes of this section, notice is to be taken judicially, without further proof, of the appointment or right to the office of the chairperson and his or her signature.
 
-(6) Regulations made under subsection [(1)](#DLM367340) must be made with the approval of the Minister.
+(6) Regulations made under subsection (1) must be made with the approval of the Minister.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367341"></a>
 
@@ -5001,30 +5033,30 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 
 (4) No delegation under this section may include—
 
-- (a) the power to delegate under subsection [(2)](#DLM367342):
-- (b) the power to impose levies under section [277](#DLM367339):
-- (c) the power to make regulations under section [278](#DLM367340):
-- (d) the power to make rules under section [279](#DLM367341).
+- (a) the power to delegate under subsection (2):
+- (b) the power to impose levies under [section 277](#DLM367339):
+- (c) the power to make regulations under [section 278](#DLM367340):
+- (d) the power to make rules under [section 279](#DLM367341).
 
 (5) Subject to any general or special directions given or conditions imposed by the Council, the committee to which, or the person to whom, any delegation is made under this section may, without confirmation by the Council, exercise or perform the delegated powers or functions in the same manner and with the same effect as the Council could itself have exercised or performed them.
 
 (6) It is not necessary for any person who is appointed to be a member of any such committee or to whom any delegation is made to be a member of the Council.
 
-(7) Despite paragraph [(a)](#DLM367342) of subsection (4), but subject to paragraphs [(b) to (d)](#DLM367342) of that subsection, the Council may, with the consent of the council of any university in New Zealand, delegate to the council of that university any of the powers and functions of the Council, together with power to subdelegate any of the powers and functions so delegated.
+(7) Despite paragraph (a) of subsection (4), but subject to paragraphs (b) to (d) of that subsection, the Council may, with the consent of the council of any university in New Zealand, delegate to the council of that university any of the powers and functions of the Council, together with power to subdelegate any of the powers and functions so delegated.
 
 (8) Every delegation under this section is revocable at will; and no such delegation prevents the exercise or performance of any power or function by the maker of the delegation.
 
 (9) Until any such delegation is revoked, it continues in force according to its tenor.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367343"></a>
 
 #### 281 Institute of Professional Legal Studies
 
-(1) Subject to subsection [(2)](#DLM367343), the Council—
+(1) Subject to subsection (2), the Council—
 
-- (a) must continue to maintain, as a committee of the Council, the committee known as the Institute of Professional Legal Studies (which committee is, at the commencement of this section, established under that name under section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)); and
+- (a) must continue to maintain, as a committee of the Council, the committee known as the Institute of Professional Legal Studies (which committee is, at the commencement of this section, established under that name under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982); and
 - (b) must ensure that the Institute of Professional Legal Studies continues to provide practical legal training for candidates for admission as barristers and solicitors of the High Court.
 
 (2) The Council may, with the consent of the Minister,—
@@ -5032,8 +5064,8 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 - (a) proceed to disestablish the Institute of Professional Legal Studies and any branches of that institute if the Council is satisfied that satisfactory arrangements can be made for the provision by other persons of the practical legal training required by candidates for admission as barristers and solicitors of the High Court; or
 - (b) proceed—
   - (i) to disestablish the Institute of Professional Legal Studies and any branches of that institute; and
-  - (ii) to establish or incorporate, or to join in establishing or incorporating, a body, whether corporate or not, that has, among other things, the capacity to carry out functions and activities comparable f to those that, at the commencement of this section, are being discharged and carried out by the Institute of Professional Legal Studies; and
-  - (iii) to transfer to any body corporate of the kind referred to in subparagraph [(ii)](#DLM367343), on such terms and conditions as the Council thinks fit, such of the funds of the Council and such of the other property of the Council as the Council considers appropriate, having regard to the manner in which the Council may be required to discharge its own functions; or
+  - (ii) to establish or incorporate, or to join in establishing or incorporating, a body, whether corporate or not, that has, among other things, the capacity to carry out functions and activities comparable to those that, at the commencement of this section, are being discharged and carried out by the Institute of Professional Legal Studies; and
+  - (iii) to transfer to any body corporate of the kind referred to in subparagraph (ii), on such terms and conditions as the Council thinks fit, such of the funds of the Council and such of the other property of the Council as the Council considers appropriate, having regard to the manner in which the Council may be required to discharge its own functions; or
 - (c) proceed—
   - (i) to disestablish the Institute of Professional Legal Studies and any branches of that institute; and
   - (ii) to sell, on such terms and conditions as the Council thinks fit, the business conducted by the Institute of Professional Legal Studies and its branches (if any), and all or any of the property of the Council used in that business, if the Council is satisfied that the purchaser has the capacity to provide the practical legal training required by candidates for admission as barristers and solicitors of the High Court.
@@ -5052,25 +5084,25 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 - (f) 1 member (not being a practitioner or a law student) nominated by the Minister of Justice:
 - (g) not more than 1 member nominated by the Council.
 
-(2) All members of the Council other than those referred to in subsection [(1)(d)](#DLM367344) are appointed by the Governor-General, on the advice of the Attorney-General.
+(2) All members of the Council other than those referred to in subsection (1)(d) are appointed by the Governor-General, on the advice of the Attorney-General.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 31(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367345"></a>
 
 #### 283 Term of office
 
-(1) Subject to section [284](#DLM367346), every appointed member of the Council holds office for such term not exceeding 3 years as the Governor-General on the advice of the Attorney-General specifies in the instrument appointing the member.
+(1) Subject to [section 284](#DLM367346), every appointed member of the Council holds office for such term not exceeding 3 years as the Governor-General on the advice of the Attorney-General specifies in the instrument appointing the member.
 
 (2) Every appointed member is eligible for reappointment from time to time.
 
-(3) Where the term for which an appointed member has been appointed expires, that member, unless he or she sooner vacates office under section [284](#DLM367346), continues to hold office, by virtue of the appointment for the term that has expired, until—
+(3) Where the term for which an appointed member has been appointed expires, that member, unless he or she sooner vacates office under [section 284](#DLM367346), continues to hold office, by virtue of the appointment for the term that has expired, until—
 
 - (a) that member is reappointed; or
 - (b) a successor to that member is appointed; or
 - (c) that member is informed in writing by the Attorney-General that the member is not to be reappointed and is not to hold office until a successor is appointed.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 32(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367346"></a>
 
@@ -5078,9 +5110,9 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 
 (1) An appointed member of the Council may, at any time, be removed from office by the Governor-General for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
-(2) An appointed member is deemed to have vacated his or her office if he or she is, under the Insolvency Act 2006, adjudged bankrupt.
+(2) An appointed member is deemed to have vacated his or her office if he or she is, under the [Insolvency Act 2006](55-insolvency-act-2006.md#DLM385298), adjudged bankrupt.
 
-(3) Despite subsection [(1)](#DLM367346), if at any time an appointed member holds judicial office, he or she may not be removed from the office of appointed member, except for inability to perform the functions of the office, unless he or she is removed or suspended from his or her judicial office.
+(3) Despite subsection (1), if at any time an appointed member holds judicial office, he or she may not be removed from the office of appointed member, except for inability to perform the functions of the office, unless he or she is removed or suspended from his or her judicial office.
 
 (4) An appointed member may, at any time, resign his or her office by giving notice in writing to that effect to the Attorney-General.
 
@@ -5088,7 +5120,7 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 
 (6) Every person appointed to fill an extraordinary vacancy in the office of an appointed member must be appointed for the residue of the term for which the vacating member was appointed.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <details><summary>Amendment history</summary>
 
@@ -5102,13 +5134,13 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 
 No act or proceeding of the Council, or of any committee of the Council, or of any person acting as a member of the Council or any such committee, is invalidated merely because of a vacancy in the number of the Council or committee at the time of the act or proceeding, or of the subsequent discovery that there was some defect in the appointment of any person so acting, or that he or she was incapable of being or had ceased to be such a member.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367348"></a>
 
 #### 286 Chairperson
 
-(1) Subject to subsection [(2)](#DLM367348), the Council may, from time to time, appoint 1 of its members to be the chairperson of the Council.
+(1) Subject to subsection (2), the Council may, from time to time, appoint one of its members to be the chairperson of the Council.
 
 (2) If the Chief Justice is a member, the Chief Justice is to be the chairperson unless he or she otherwise determines.
 
@@ -5118,25 +5150,25 @@ No act or proceeding of the Council, or of any committee of the Council, or of a
 
 (5) If the chairperson is not an appointed member, he or she holds that office for such period as the Council determines or until he or she sooner ceases to be a member or resigns the office of chairperson or is removed from that office by resolution of the Council.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367349"></a>
 
 #### 287 Further provisions applying to Council
 
-The provisions set out in Schedule [5](#DLM368175) apply in relation to the Council and its proceedings.
+The provisions set out in [Schedule 5](#DLM368175) apply in relation to the Council and its proceedings.
 
 <a id="DLM367350"></a>
 
 #### 288 Annual report
 
-(1) The Council must, in each year, give the Minister a report on the operation of this Part of this Act.
+(1) The Council must, in each year, give the Minister a report on the operation of this Part.
 
-(2) The Council must include in every annual report the financial statements prepared by the Council, in accordance with Part [4](../2004/115-crown-entities-act-2004.md#DLM330504) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), in respect of the financial year to which the report relates, together with the audit report and the statement of responsibility relating to those financial statements.
+(2) The Council must include in every annual report the financial statements prepared by the Council, in accordance with [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004, in respect of the financial year to which the report relates, together with the audit report and the statement of responsibility relating to those financial statements.
 
-(3) The Minister must present a copy of the report to the House of Representatives in accordance with section [150(3)](../2004/115-crown-entities-act-2004.md#DLM330552) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3) The Minister must present a copy of the report to the House of Representatives in accordance with [section 150(3)](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367351"></a>
 
@@ -5146,13 +5178,13 @@ The provisions set out in Schedule [5](#DLM368175) apply in relation to the Coun
 
 #### 289 Lawyers and Conveyancers Special Fund
 
-(1) The New Zealand Law Society Special Fund, which was established by section [91B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), continues in existence but is, as from the commencement of this Act, to be known as the Lawyers and Conveyancers Special Fund.
+(1) The New Zealand Law Society Special Fund, which was established by [section 91B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982, continues in existence but is, as from the commencement of this Act, to be known as the Lawyers and Conveyancers Special Fund.
 
-(2) Subject to subsection [(3)](#DLM367352), the Special Fund is, by this Act, vested in the New Zealand Law Society and the New Zealand Society of Conveyancers jointly and is to be held by those societies in trust for the purposes specified in this Part.
+(2) Subject to subsection (3), the Special Fund is, by this Act, vested in the New Zealand Law Society and the New Zealand Society of Conveyancers jointly and is to be held by those societies in trust for the purposes specified in this Part.
 
-(3) Until the whole of Part [5](#DLM366100) comes into force, the Special Fund remains the property of the New Zealand Law Society and is to be held in trust for the purposes specified in this Part.
+(3) Until the whole of [Part 5](#DLM366100) comes into force, the Special Fund remains the property of the New Zealand Law Society and is to be held in trust for the purposes specified in this Part.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367353"></a>
 
@@ -5160,10 +5192,10 @@ The provisions set out in Schedule [5](#DLM368175) apply in relation to the Coun
 
 The Special Fund consists of—
 
-- (a) all sums paid to, or on account of, the Special Fund by banks in accordance with section [302](#DLM367365); and
+- (a) all sums paid to, or on account of, the Special Fund by banks in accordance with [section 302](#DLM367365); and
 - (b) any interest earned on any money from time to time in the Special Fund pending its application in accordance with this Part.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367354"></a>
 
@@ -5171,7 +5203,7 @@ The Special Fund consists of—
 
 All money belonging to the Special Fund must, pending its application or investment in accordance with this Part, be paid into a bank to the credit of a separate account to be called the Lawyers and Conveyancers Special Fund Account.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367355"></a>
 
@@ -5181,24 +5213,24 @@ All money belonging to the Special Fund must, pending its application or investm
 
 (2) The Management Committee has the function of managing the Special Fund on behalf of the New Zealand Law Society and the New Zealand Society of Conveyancers.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367356"></a>
 
 #### 293 Membership of Management Committee
 
-(1) Subject to subsection [(2)](#DLM367356), the Management Committee consists of—
+(1) Subject to subsection (2), the Management Committee consists of—
 
 - (a) 2 persons appointed by the New Zealand Law Society; and
 - (b) 1 person appointed by the New Zealand Society of Conveyancers.
 
-(2) Until the whole of Part [5](#DLM366100) comes into force, the Management Committee consists of 3 persons appointed by the New Zealand Law Society.
+(2) Until the whole of [Part 5](#DLM366100) comes into force, the Management Committee consists of 3 persons appointed by the New Zealand Law Society.
 
 (3) One of the members appointed by the New Zealand Law Society must be appointed by the New Zealand Law Society as the chairperson of the Management Committee.
 
 (4) Each member of the Management Committee holds office at the pleasure of the society by which the member was appointed.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367357"></a>
 
@@ -5230,7 +5262,7 @@ All money belonging to the Special Fund must, pending its application or investm
 
 Any money belonging to the Special Fund may, pending its application in accordance with this Part, be kept in an interest-bearing account at a bank, but may not otherwise be invested.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367360"></a>
 
@@ -5238,7 +5270,7 @@ Any money belonging to the Special Fund may, pending its application in accordan
 
 The accounts of the Special Fund must be audited annually by a chartered accountant appointed for the purpose by the Management Committee.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367361"></a>
 
@@ -5253,7 +5285,7 @@ The accounts of the Special Fund must be audited annually by a chartered account
 - (a) auditing the accounts of the Special Fund; and
 - (b) paying any reasonable travelling expenses incurred by members of the Management Committee in connection with the management of the Special Fund.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91F(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91F(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367362"></a>
 
@@ -5263,52 +5295,52 @@ The accounts of the Special Fund must be audited annually by a chartered account
 
 (2) A trust account nominated for the purposes of this Part is known as a nominated trust account.
 
-(3) A practitioner to whom, and an incorporated firm to which, subsection [(1)](#DLM367362) applies must nominate 1 or more of the practitioner's or incorporated firm's trust accounts as a nominated trust account and must give notice of each such nomination to the bank at which the account is kept.
+(3) A practitioner to whom, and an incorporated firm to which, subsection (1) applies must nominate 1 or more of the practitioner's or incorporated firm's trust accounts as a nominated trust account and must give notice of each such nomination to the bank at which the account is kept.
 
 (4) All the provisions of this Act, and all rules and regulations for the time being in force, relating to trust accounts and their audit apply to nominated trust accounts.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367363"></a>
 
 #### 300 Money required to be held in nominated trust account
 
-(1) A practitioner to whom, and an incorporated firm to which, section [299(1)](#DLM367362) applies must hold in a nominated trust account any money that—
+(1) A practitioner to whom, and an incorporated firm to which, [section 299(1)](#DLM367362) applies must hold in a nominated trust account any money that—
 
 - (a) is held by the practitioner or incorporated firm on behalf of any person; and
 - (b) is money that the practitioner or incorporated firm is required to hold in a trust account; and
-- (c) is money that it is not reasonable or practicable, for any of the reasons referred to in section [114(b)](#DLM366144), for the practitioner or incorporated firm to invest so that interest is payable on it for the benefit of the person for whom the money is held.
+- (c) is money that it is not reasonable or practicable, for any of the reasons referred to in [section 114(b)](#DLM366144), for the practitioner or incorporated firm to invest so that interest is payable on it for the benefit of the person for whom the money is held.
 
-(2) Subsection [(1)](#DLM367363) does not limit the circumstances in which money that is not money to which that subsection applies may be held in a nominated trust account.
+(2) Subsection (1) does not limit the circumstances in which money that is not money to which that subsection applies may be held in a nominated trust account.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367364"></a>
 
 #### 301 Interest to be payable on nominated trust account
 
-(1) A bank at which a nominated trust account is kept must pay interest on the sums held in that account at the rate determined in accordance with subsection [(2)](#DLM367364).
+(1) A bank at which a nominated trust account is kept must pay interest on the sums held in that account at the rate determined in accordance with subsection (2).
 
-(2) The rate of interest payable under subsection [(1)](#DLM367364) by a bank in respect of a nominated trust account of a practitioner or incorporated firm must be—
+(2) The rate of interest payable under subsection (1) by a bank in respect of a nominated trust account of a practitioner or incorporated firm must be—
 
 - (a) the rate of interest paid by that bank, during the month immediately preceding the date on which the interest payable on that nominated trust account is to be calculated, in respect of funds deposited, at call, with that bank, on behalf of that practitioner's or incorporated firm's clients, in an interest-bearing account in that practitioner's or incorporated firm's name; or
 - (b) if the bank held no such interest-bearing deposit account in that practitioner's or incorporated firm's name during that month, the rate of interest that would have been paid by that bank, during that month, in respect of the money in that nominated trust account if that money had been deposited, at call, in an interest-bearing deposit account at that bank.
 
-(3) Interest payable on a nominated trust account is payable on the daily balance of that account (as that account stands at the close of business of each day or, where the bank is not open for business on any day; at the close of that day), and must be calculated monthly.
+(3) Interest payable on a nominated trust account is payable on the daily balance of that account (as that account stands at the close of business of each day or, where the bank is not open for business on any day, at the close of that day), and must be calculated monthly.
 
-(4) Where the rate of interest required to be applied for the purposes of subsection [(1)](#DLM367364) varies during any month, the rate of interest to be applied is to be the average rate of interest for that month (as determined in accordance with subsection [(2)](#DLM367364)).
+(4) Where the rate of interest required to be applied for the purposes of subsection (1) varies during any month, the rate of interest to be applied is to be the average rate of interest for that month (as determined in accordance with subsection (2)).
 
 (5) In lieu of all banking charges and fees that would otherwise be payable to it in respect of any nominated trust account, a bank is entitled to retain for its own use 40% of all interest payable by it on a nominated trust account.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367365"></a>
 
 #### 302 Banks to pay interest on nominated trust accounts to Special Fund
 
-(1) Subject to section [301(5)](#DLM367364), a bank must, as soon as practicable after the date on which it has calculated the interest on a nominated trust account kept at that bank, pay into the Lawyers and Conveyancers Special Fund Bank Account, in such manner as the Management Committee may approve, the monthly interest payable by that bank on that account.
+(1) Subject to [section 301(5)](#DLM367364), a bank must, as soon as practicable after the date on which it has calculated the interest on a nominated trust account kept at that bank, pay into the Lawyers and Conveyancers Special Fund Bank Account, in such manner as the Management Committee may approve, the monthly interest payable by that bank on that account.
 
-(2) Where any bank makes any payment into the Lawyers and Conveyancers Special Fund Bank Account in accordance with subsection [(1)](#DLM367365), that bank must forthwith provide to the Management Committee a return, in such form as the Management Committee may, from time to time, require, specifying—
+(2) Where any bank makes any payment into the Lawyers and Conveyancers Special Fund Bank Account in accordance with subsection (1), that bank must forthwith provide to the Management Committee a return, in such form as the Management Committee may, from time to time, require, specifying—
 
 - (a) the amount of the payment; and
 - (b) in respect of each nominated trust account on which any interest comprised in the payment has been calculated,—
@@ -5316,7 +5348,7 @@ The accounts of the Special Fund must be audited annually by a chartered account
   - (ii) the amount of the interest so calculated; and
   - (iii) the method by which that interest was calculated, including the rate of interest.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367366"></a>
 
@@ -5324,7 +5356,7 @@ The accounts of the Special Fund must be audited annually by a chartered account
 
 No practitioner who, or incorporated firm that, deposits in a nominated trust account of that practitioner or incorporated firm any money received for, or on behalf of, any person, and no bank that holds any such money in any nominated trust account kept at that bank, is liable to account to any person other than the New Zealand Law Society or the New Zealand Society of Conveyancers or the Management Committee for any interest payable in respect of that money while it is held in any such account.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [91N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 91N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367367"></a>
 
@@ -5349,12 +5381,13 @@ The purpose of this Part is—
 
 In this Part, unless the context otherwise requires,—
 
-**agent** means any of the following classes of persons: (a) in relation to a lawyer,—
+**agent** means any of the following classes of persons:
 
-- (i) any person who is, in relation to the lawyer, a related person or entity:
-- (ii) any agent, employer, or employee of the lawyer (whether or not that agent, employer, or employee is a lawyer):
-- (iii) any agent or employee of a person who is, in relation to the lawyer, a related person or entity (whether or not that agent or employee is a lawyer):
-- (iv) any partner or director or other person who controls or manages a body that is, in relation to the lawyer, a related entity:
+- (a) in relation to a lawyer,—
+  - (i) any person who is, in relation to the lawyer, a related person or entity:
+  - (ii) any agent, employer, or employee of the lawyer (whether or not that agent, employer, or employee is a lawyer):
+  - (iii) any agent or employee of a person who is, in relation to the lawyer, a related person or entity (whether or not that agent or employee is a lawyer):
+  - (iv) any partner or director or other person who controls or manages a body that is, in relation to the lawyer, a related entity:
 - (b) in relation to a conveyancing practitioner,—
   - (i) any person who is, in relation to the conveyancing practitioner, a related person or entity:
   - (ii) any agent, employer, or employee of the conveyancing practitioner (whether or not that agent, employer, or employee is also a conveyancing practitioner):
@@ -5366,9 +5399,9 @@ In this Part, unless the context otherwise requires,—
   - (iii) any agent or employee of the incorporated firm (whether or not that agent or employee is a practitioner):
   - (iv) any agent or employee of a person who is, in relation to a practitioner who is a director or shareholder of the incorporated firm, a related person or entity (whether or not that agent or employee is a practitioner)
 
-**claim event** has the meaning given to it by section [306](#DLM367382)
+**claim event** has the meaning given to it by [section 306](#DLM367382)
 
-**de facto partner** has the meaning given to it by section [2C](../1976/166-matrimonial-property-act-1976.md#DLM441110) of the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944); and includes a former de facto partner
+**de facto partner** has the meaning given to it by [section 2C](../1976/166-matrimonial-property-act-1976.md#DLM441110) of the Property (Relationships) Act 1976; and includes a former de facto partner
 
 **pecuniary loss**, in relation to a claim event, does not include consequential loss resulting from the claim event
 
@@ -5377,22 +5410,22 @@ In this Part, unless the context otherwise requires,—
 - (a) the New Zealand Law Society; or
 - (b) the New Zealand Society of Conveyancers
 
-**theft** means any crime described in sections [217](../1961/43-crimes-act-1961.md#DLM329886), [218](../1961/43-crimes-act-1961.md#DLM329895), [219](../1961/43-crimes-act-1961.md#DLM329897), [220](../1961/43-crimes-act-1961.md#DLM330201), and [222](../1961/43-crimes-act-1961.md#DLM330205) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+**theft** means any crime described in [sections 217](../1961/43-crimes-act-1961.md#DLM329886), [218](../1961/43-crimes-act-1961.md#DLM329895), [219](../1961/43-crimes-act-1961.md#DLM329897), [220](../1961/43-crimes-act-1961.md#DLM330201), and [222](../1961/43-crimes-act-1961.md#DLM330205) of the Crimes Act 1961.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367382"></a>
 
 #### 306 Claim event
 
-(1) For the purposes of section [304(a)](#DLM367368), a claim event occurs where a person suffers pecuniary loss by reason of the theft, by a person of the kind described in section [304(a)(i)](#DLM367368) or [(ii)](#DLM367368), of—
+(1) For the purposes of [section 304(a)](#DLM367368), a claim event occurs where a person suffers pecuniary loss by reason of the theft, by a person of the kind described in section 304(a)(i) or (ii), of—
 
 - (a) any money or other valuable property entrusted to that person in the course of the provision, or the purported provision, by that person of regulated services to the public; or
-- (b) any money or other valuable property entrusted to any person of the kind described in section [304(a)(i)](#DLM367368) in his or her capacity as a solicitor-trustee.
+- (b) any money or other valuable property entrusted to any person of the kind described in [section 304(a)(i)](#DLM367368) in his or her capacity as a solicitor-trustee.
 
-(2) For the purposes of section [304(b)](#DLM367368), a claim event occurs where a person suffers pecuniary loss by reason of the theft, by a person of the kind described in section [304(b)(i)](#DLM367368) or [(ii)](#DLM367368), of any money or other valuable property entrusted to that person in the course of the provision, or the purported provision, by that person of regulated services to the public.
+(2) For the purposes of [section 304(b)](#DLM367368), a claim event occurs where a person suffers pecuniary loss by reason of the theft, by a person of the kind described in section 304(b)(i) or (ii), of any money or other valuable property entrusted to that person in the course of the provision, or the purported provision, by that person of regulated services to the public.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [169(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 169(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367383"></a>
 
@@ -5403,20 +5436,20 @@ In this Part, unless the context otherwise requires,—
 - (a) every lawyer who—
   - (i) is in practice on his or her own account; and
   - (ii) provides regulated services to the public; and
-  - (iii) is a lawyer who is obliged by section [112(1)](#DLM366142) to keep records in respect of trust accounts and valuable property:
+  - (iii) is a lawyer who is obliged by [section 112(1)](#DLM366142) to keep records in respect of trust accounts and valuable property:
 - (b) every incorporated law firm that—
   - (i) provides regulated services to the public; and
-  - (ii) is an incorporated law firm that is obliged by section [112(1)](#DLM366142) to keep records in respect of trust accounts and valuable property:
+  - (ii) is an incorporated law firm that is obliged by [section 112(1)](#DLM366142) to keep records in respect of trust accounts and valuable property:
 - (c) every lawyer who is a director or shareholder of an incorporated law firm that, in the course of providing to the public services that are, in relation to a lawyer, regulated services,—
   - (i) receives or holds in trust money or other valuable property on behalf of any person; or
   - (ii) invests money for any other person; or
   - (iii) receives money by way of fees or disbursements in advance of an invoice being issued.
 
-(2) Except as provided in subsection [(3)](#DLM367383), this Part applies only to lawyers and incorporated law firms of the kind described in subsection [(1)](#DLM367383).
+(2) Except as provided in subsection (3), this Part applies only to lawyers and incorporated law firms of the kind described in subsection (1).
 
 (3) Every lawyer who is in fact employed by a lawyer who provides regulated services to the public or by a firm of lawyers that provides regulated services to the public but who is held out as a partner of the lawyer or as a partner in the firm is deemed, for the purposes of this Part, to be providing regulated services to the public on his or her own account.
 
-(4) For the purposes of this Part, a lawyer is not to be treated as being a lawyer of the kind described in subsection [(1)](#DLM367383) merely because he or she,—
+(4) For the purposes of this Part, a lawyer is not to be treated as being a lawyer of the kind described in subsection (1) merely because he or she,—
 
 - (a) in the course of his or her employment by a community law centre, provides to the public—
   - (i) community services within the meaning of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); or
@@ -5427,7 +5460,7 @@ In this Part, unless the context otherwise requires,—
 - (e) provides, in his or her capacity as an employee of an employer organisation, regulated services to that organisation or to a member of that organisation; or
 - (f) provides, in his or her capacity as an employee of a union, regulated services to that union or to a member of that union.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <details><summary>Amendment history</summary>
 
@@ -5446,20 +5479,20 @@ In this Part, unless the context otherwise requires,—
 - (a) every conveyancing practitioner who—
   - (i) is in practice on his or her own account; and
   - (ii) provides regulated services to the public; and
-  - (iii) is a conveyancing practitioner who is obliged by section [112(1)](#DLM366142) to keep records in respect. of trust accounts and valuable property:
+  - (iii) is a conveyancing practitioner who is obliged by [section 112(1)](#DLM366142) to keep records in respect of trust accounts and valuable property:
 - (b) every incorporated conveyancing firm that—
   - (i) provides regulated services to the public; and
-  - (ii) is an incorporated conveyancing firm that is obliged by section [112(1)](#DLM366142) to keep records in respect of trust accounts and valuable property:
+  - (ii) is an incorporated conveyancing firm that is obliged by [section 112(1)](#DLM366142) to keep records in respect of trust accounts and valuable property:
 - (c) every conveyancing practitioner who is a director or shareholder of an incorporated conveyancing firm that, in the course of providing to the public services that are, in relation to a conveyancing practitioner, regulated services,—
   - (i) receives or holds in trust money or other valuable property on behalf of any person; or
   - (ii) invests money for any other person; or
   - (iii) receives money by way of fees or disbursements in advance of an invoice being issued.
 
-(2) Except as provided in subsection [(3)](#DLM367384), this Part applies only to conveyancing practitioners and incorporated conveyancing firms of the kind described in subsection [(1)](#DLM367384).
+(2) Except as provided in subsection (3), this Part applies only to conveyancing practitioners and incorporated conveyancing firms of the kind described in subsection (1).
 
 (3) Every conveyancing practitioner who is in fact employed by a conveyancing practitioner who provides regulated services to the public or by a firm of conveyancing practitioners that provides regulated services to the public but who is held out as a partner of the conveyancing practitioner or as a partner in the firm is deemed, for the purposes of this Part, to be providing regulated services to the public on his or her own account.
 
-(4) For the purposes of this Part, a conveyancing practitioner is not to be treated as being a conveyancing practitioner of the kind described in subsection [(1)](#DLM367384) merely because he or she provides to the public, in his or her capacity as an employee of Public Trust or of the Maori Trustee or of a trustee company, regulated services that his or her employer is entitled to provide to the public.
+(4) For the purposes of this Part, a conveyancing practitioner is not to be treated as being a conveyancing practitioner of the kind described in subsection (1) merely because he or she provides to the public, in his or her capacity as an employee of Public Trust or of the Maori Trustee or of a trustee company, regulated services that his or her employer is entitled to provide to the public.
 
 <a id="DLM367385"></a>
 
@@ -5471,7 +5504,7 @@ In this Part, unless the context otherwise requires,—
 
 (3) The Lawyers' Fidelity Fund is to be the property of the New Zealand Law Society and is to be held in trust for the purposes specified in this Part.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [158(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [162(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 158(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [162(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367386"></a>
 
@@ -5483,7 +5516,7 @@ In this Part, unless the context otherwise requires,—
 
 (3) The Conveyancing Practitioners' Fidelity Fund is to be the property of the New Zealand Society of Conveyancers and is to be held in trust for the purposes specified in this Part.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [158(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [162(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 158(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [162(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367387"></a>
 
@@ -5499,23 +5532,23 @@ In this Part, unless the context otherwise requires,—
 - (f) providing for the making of insurance arrangements in relation to the fund:
 - (g) providing for the minimum size at which the fund is to be maintained if it is to be held out as a protection to clients of lawyers or conveyancing practitioners:
 - (h) providing for the investment of money held in the fund:
-- (i) subject to sections [320](#DLM367397) and [321](#DLM367398), prescribing the terms and conditions on which compensation to any claimant against the fund will be payable:
+- (i) subject to [sections 320](#DLM367397) and [321](#DLM367398), prescribing the terms and conditions on which compensation to any claimant against the fund will be payable:
 - (j) fixing the maximum amount that may be paid out of the fund to an individual claimant by way of compensation, which amount may be an amount prescribed by the rules or an amount determined in accordance with a formula prescribed by the rules:
 - (k) fixing the maximum amount of compensation that may, over a period of time specified in the rules, be paid out of the fund to all claimants, which amount may be an amount prescribed by the rules or an amount determined in accordance with a formula prescribed by the rules:
-- (l) fixing both a maximum amount for the purposes of paragraph [(j)](#DLM367387) and a maximum amount for the purposes of paragraph [(k)](#DLM367387):
+- (l) fixing both a maximum amount for the purposes of paragraph (j) and a maximum amount for the purposes of paragraph (k):
 - (m) prescribing circumstances in which a claimant's right to compensation from the fund may be excluded or modified:
 - (n) if the New Zealand Law Society is the regulatory society, exempting lawyers who practise in a class of organisation specified in the rules, or in an organisation named in the rules, from liability to pay contributions or levies to the Lawyers' Fidelity Fund:
 - (o) if the New Zealand Society of Conveyancers is the regulatory society, exempting conveyancing practitioners who practise in a class of organisation specified in the rules, or in an organisation named in the rules, from liability to pay contributions or levies to the Conveyancing Practitioners' Fidelity Fund:
-- (p) providing, if the New Zealand Law Society is the regulatory society, that no action of a lawyer exempted by rules made under paragraph [(n)](#DLM367387) is to give rise to a claim to compensation from the Lawyers' Fidelity Fund:
-- (q) providing, if the New Zealand Society of Conveyancers is the regulatory society, that no action of a conveyancing practitioner exempted by rules made under paragraph [(o)](#DLM367387) is to give rise to a claim to compensation from the Conveyancing Practitioners' Fidelity Fund:
-- (r) providing for any matter incidental to the matters specified in paragraphs [(a) to (q)](#DLM367387) for which it is expedient to make rules to facilitate, assist, or further the purposes of this Part.
+- (p) providing, if the New Zealand Law Society is the regulatory society, that no action of a lawyer exempted by rules made under paragraph (n) is to give rise to a claim to compensation from the Lawyers' Fidelity Fund:
+- (q) providing, if the New Zealand Society of Conveyancers is the regulatory society, that no action of a conveyancing practitioner exempted by rules made under paragraph (o) is to give rise to a claim to compensation from the Conveyancing Practitioners' Fidelity Fund:
+- (r) providing for any matter incidental to the matters specified in paragraphs (a) to (q) for which it is expedient to make rules to facilitate, assist, or further the purposes of this Part.
 
 (2) In this section, **fund** means,—
 
 - (a) in relation to a regulatory society that is the New Zealand Law Society, the Lawyers' Fidelity Fund; and
 - (b) in relation to a regulatory society that is the New Zealand Society of Conveyancers, the Conveyancing Practitioners' Fidelity Fund.
 
-(3) Nothing in subsection [(1)](#DLM367387) limits the generality of sections [309(1)](#DLM367385) and [310(1)](#DLM367386).
+(3) Nothing in subsection (1) limits the generality of [sections 309(1)](#DLM367385) and [310(1)](#DLM367386).
 
 <a id="DLM367389"></a>
 
@@ -5523,20 +5556,20 @@ In this Part, unless the context otherwise requires,—
 
 (1) Every lawyer to whom, and every incorporated law firm to which, this Part applies must pay into the Lawyers' Fidelity Fund contributions of such amounts as are from time to time prescribed by a resolution made by the Council of the New Zealand Law Society, with the approval of the Minister.
 
-(2) A resolution under subsection [(1)](#DLM367389) may provide for the amounts of the contributions to differ in all or any of the following ways:
+(2) A resolution under subsection (1) may provide for the amounts of the contributions to differ in all or any of the following ways:
 
 - (a) as between lawyers and incorporated law firms; and
 - (b) as between different classes of lawyers; and
 - (c) as between different classes of incorporated law firms.
 
-(3) The amount of every contribution payable under a resolution made under subsection [(1)](#DLM367389)—
+(3) The amount of every contribution payable under a resolution made under subsection (1)—
 
 - (a) is payable on such date or dates and in such manner as is fixed by the resolution; and
 - (b) is recoverable on behalf of the Lawyers' Fidelity Fund by the New Zealand Law Society as a debt due to that Society.
 
-(4) This section is subject to sections [314](#DLM367391) and [317](#DLM367394).
+(4) This section is subject to [sections 314](#DLM367391) and [317](#DLM367394).
 
-(5) Nothing in this section limits sections [311(1)(n)](#DLM367387) and [316](#DLM367393).
+(5) Nothing in this section limits [sections 311(1)(n)](#DLM367387) and [316](#DLM367393).
 
 <a id="DLM367390"></a>
 
@@ -5544,20 +5577,20 @@ In this Part, unless the context otherwise requires,—
 
 (1) Every conveyancing practitioner to whom, and every incorporated conveyancing firm to which, this Part applies must pay into the Conveyancing Practitioners' Fidelity Fund contributions of such amounts as are from time to time prescribed by a resolution made by the Council of the New Zealand Society of Conveyancers, with the approval of the Minister.
 
-(2) A resolution under subsection [(1)](#DLM367390) may provide for the amounts of the contributions to differ in all or any of the following ways:
+(2) A resolution under subsection (1) may provide for the amounts of the contributions to differ in all or any of the following ways:
 
 - (a) as between conveyancing practitioners and incorporated conveyancing firms:
 - (b) as between different classes of conveyancing practitioners:
 - (c) as between different classes of incorporated conveyancing firms.
 
-(3) The amount of every contribution payable under a resolution made under subsection [(1)](#DLM367390)—
+(3) The amount of every contribution payable under a resolution made under subsection (1)—
 
 - (a) is payable on such date or dates and in such manner as is fixed by the resolution; and
 - (b) is recoverable, on behalf of the Conveyancing Practitioners' Fidelity Fund, by the New Zealand Society of Conveyancers as a debt due to that Society.
 
-(4) This section is subject to sections [315](#DLM367392) and [317](#DLM367394).
+(4) This section is subject to [sections 315](#DLM367392) and [317](#DLM367394).
 
-(5) Nothing in this section limits sections [311(1)(o)](#DLM367387) and [316](#DLM367393).
+(5) Nothing in this section limits [sections 311(1)(o)](#DLM367387) and [316](#DLM367393).
 
 <a id="DLM367391"></a>
 
@@ -5568,22 +5601,22 @@ In this Part, unless the context otherwise requires,—
 - (a) the Lawyers' Fidelity Fund is not sufficient, or, in the opinion of the Council of the New Zealand Law Society, having regard to any prospective claims or liabilities likely to be received or incurred, may not be sufficient, to satisfy the liabilities of the New Zealand Law Society in relation to the fund or to meet the costs of establishing, maintaining, managing, and administering the fund; and
 - (b) the Minister approves both the imposition of an extraordinary levy by that resolution and the amount of that levy.
 
-(2) A resolution under subsection [(1)](#DLM367391) may provide for the amounts of the extraordinary levy to differ in all or any of the following ways:
+(2) A resolution under subsection (1) may provide for the amounts of the extraordinary levy to differ in all or any of the following ways:
 
 - (a) as between lawyers and incorporated law firms:
 - (b) as between different classes of lawyers:
 - (c) as between different classes of incorporated law firms.
 
-(3) The amount of every extraordinary levy imposed by a resolution made under subsection [(1)](#DLM367391)—
+(3) The amount of every extraordinary levy imposed by a resolution made under subsection (1)—
 
 - (a) is payable on a date or dates and in a manner to be fixed by the resolution; and
 - (b) is recoverable on behalf of the Lawyers' Fidelity Fund by the New Zealand Law Society as a debt due to that Society.
 
-(4) This section is subject to section [317](#DLM367394).
+(4) This section is subject to [section 317](#DLM367394).
 
-(5) Nothing in this section limits sections [311(1)(n)](#DLM367387) and [316](#DLM367393).
+(5) Nothing in this section limits [sections 311(1)(n)](#DLM367387) and [316](#DLM367393).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [167(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 167(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367392"></a>
 
@@ -5594,26 +5627,26 @@ In this Part, unless the context otherwise requires,—
 - (a) the Conveyancing Practitioners' Fidelity Fund is not sufficient, or, in the opinion of the Council of the New Zealand Society of Conveyancers, having regard to any prospective claims or liabilities likely to be received or incurred, may not be sufficient, to satisfy the liabilities of the New Zealand Society of Conveyancers in relation to the fund or to meet the costs of establishing, maintaining, managing, and administering the fund; and
 - (b) the Minister approves both the imposition of an extraordinary levy by the resolution and the amount of that levy.
 
-(2) A resolution under subsection [(1)](#DLM367392) may provide for the amounts of the levy to differ in all or any of the following ways:
+(2) A resolution under subsection (1) may provide for the amounts of the levy to differ in all or any of the following ways:
 
 - (a) as between conveyancing practitioners and incorporated conveyancing firms:
 - (b) as between different classes of conveyancing practitioners:
 - (c) as between different classes of incorporated conveyancing firms.
 
-(3) The amount of every extraordinary levy imposed by a resolution made under subsection [(1)](#DLM367392)—
+(3) The amount of every extraordinary levy imposed by a resolution made under subsection (1)—
 
 - (a) is payable on a date or dates and in a manner to be fixed by the resolution; and
 - (b) is recoverable on behalf of the Conveyancing Practitioners' Fidelity Fund by the New Zealand Society of Conveyancers as a debt due to that Society.
 
-(4) This section is subject to section [317](#DLM367394).
+(4) This section is subject to [section 317](#DLM367394).
 
-(5) Nothing in this section limits sections [311(1)(o)](#DLM367387) and [316](#DLM367393).
+(5) Nothing in this section limits [sections 311(1)(o)](#DLM367387) and [316](#DLM367393).
 
 <a id="DLM367393"></a>
 
 #### 316 Contributions and levies
 
-Contributions required, by a resolution made under section [312(1)](#DLM367389) or section [313(1)](#DLM367390) to be paid by any practitioner or class of practitioners or any incorporated firm or class of incorporated firms and extraordinary levies imposed, by a resolution made under section [314(1)](#DLM367391) or section [315(1)](#DLM367392), on any practitioner or class of practitioners or any incorporated firm or class of incorporated firms may be determined by reference to—
+Contributions required, by a resolution made under [section 312(1)](#DLM367389) or [section 313(1)](#DLM367390) to be paid by any practitioner or class of practitioners or any incorporated firm or class of incorporated firms and extraordinary levies imposed, by a resolution made under [section 314(1)](#DLM367391) or [section 315(1)](#DLM367392), on any practitioner or class of practitioners or any incorporated firm or class of incorporated firms may be determined by reference to—
 
 - (a) the total number of practitioners engaged in the practice in providing regulated services to the public; and
 - (b) other relevant matters.
@@ -5622,40 +5655,40 @@ Contributions required, by a resolution made under section [312(1)](#DLM367389) 
 
 #### 317 Election not to receive money or other valuable property in trust
 
-(1) No resolution made under any of the provisions of sections [312 to 315](#DLM367389) may require a practitioner or incorporated firm to pay to the Lawyers' Fidelity Fund or the Conveyancing Practitioners' Fidelity Fund any contribution or extraordinary levy that would otherwise become payable by that practitioner or incorporated firm to either fund in respect of any period if that practitioner or incorporated firm has elected, in respect of that period, not to receive, in the course of providing regulated services to the public during that period, any money or other valuable property in trust for any other person.
+(1) No resolution made under any of the provisions of [sections 312 to 315](#DLM367389) may require a practitioner or incorporated firm to pay to the Lawyers' Fidelity Fund or the Conveyancing Practitioners' Fidelity Fund any contribution or extraordinary levy that would otherwise become payable by that practitioner or incorporated firm to either fund in respect of any period if that practitioner or incorporated firm has elected, in respect of that period, not to receive, in the course of providing regulated services to the public during that period, any money or other valuable property in trust for any other person.
 
-(2) A practitioner or incorporated law firm may not make an election under subsection [(1)](#DLM367394) if he or she or it provides regulated services to the public and is a practitioner who, or an incorporated firm that, is obliged by section [112(1)](#DLM366142) to keep records of trust accounts and valuable property.
+(2) A practitioner or incorporated law firm may not make an election under subsection (1) if he or she or it provides regulated services to the public and is a practitioner who, or an incorporated firm that, is obliged by [section 112(1)](#DLM366142) to keep records of trust accounts and valuable property.
 
 <a id="DLM367395"></a>
 
-#### 318 Making, expiration, and revocation of election under section [317](#DLM367394)
+#### 318 Making, expiration, and revocation of election under section 317
 
-(1) A practitioner who, or an incorporated firm which, makes an election under section [317(1)](#DLM367394)—
+(1) A practitioner who, or an incorporated firm which, makes an election under [section 317(1)](#DLM367394)—
 
 - (a) must make that election in writing; and
 - (b) must, as soon as practicable after making the election, deliver the election to the society by which his or her practising certificate is issued.
 
-(2) An election made under section [317(1)](#DLM367394) by an incorporated firm must be signed by all the directors and shareholders of the incorporated firm.
+(2) An election made under [section 317(1)](#DLM367394) by an incorporated firm must be signed by all the directors and shareholders of the incorporated firm.
 
-(3) An election made under section [317(1)](#DLM367394) by a practitioner ceases to be in force if—
+(3) An election made under [section 317(1)](#DLM367394) by a practitioner ceases to be in force if—
 
 - (a) his or her practising certificate expires or otherwise ceases to be in force; or
 - (b) the election is revoked by the practitioner.
 
-(4) A practitioner who makes an election under section [317(1)](#DLM367394) may revoke the election by signing a written revocation of the election and delivering that written revocation to the society to which the election was delivered.
+(4) A practitioner who makes an election under [section 317(1)](#DLM367394) may revoke the election by signing a written revocation of the election and delivering that written revocation to the society to which the election was delivered.
 
-(5) An election made under section [317(1)](#DLM367394) by an incorporated firm ceases to be in force if—
+(5) An election made under [section 317(1)](#DLM367394) by an incorporated firm ceases to be in force if—
 
 - (a) all of the persons who signed the election cease to hold practising certificates; or
 - (b) the election is revoked.
 
-(6) A revocation of an election made under section [317(1)](#DLM367394) by an incorporated firm is effected by the delivery to the society to which the election was delivered of a written revocation signed by all the directors and shareholders of the incorporated firm.
+(6) A revocation of an election made under [section 317(1)](#DLM367394) by an incorporated firm is effected by the delivery to the society to which the election was delivered of a written revocation signed by all the directors and shareholders of the incorporated firm.
 
 <a id="DLM367396"></a>
 
 #### 319 Offence
 
-A practitioner commits an offence and is liable on summary conviction to a fine not exceeding $25,000 who, at a time when both an election made by that practitioner under section [317(1)](#DLM367394) and the practising certificate to which that election relates are in force, receives, in the course of providing regulated services to the public, any money or other valuable property in trust for another person.
+A practitioner commits an offence and is liable on summary conviction to a fine not exceeding $25,000 who, at a time when both an election made by that practitioner under [section 317(1)](#DLM367394) and the practising certificate to which that election relates are in force, receives, in the course of providing regulated services to the public, any money or other valuable property in trust for another person.
 
 <a id="DLM367397"></a>
 
@@ -5670,9 +5703,9 @@ A practitioner commits an offence and is liable on summary conviction to a fine 
 
 (3) No money may be paid out of the Lawyers' Fidelity Fund as interest on the amount of any judgment obtained or of any claim admitted against the fund.
 
-(4) This section is subject to any rules made under paragraphs [(j) to (l)](#DLM367387) of section 311(1).
+(4) This section is subject to any rules made under paragraphs (j) to (l) of [section 311(1)](#DLM367387).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [169(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 169(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [171(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367398"></a>
 
@@ -5687,9 +5720,9 @@ A practitioner commits an offence and is liable on summary conviction to a fine 
 
 (3) No money may be paid out of the Conveyancing Practitioners' Fidelity Fund as interest on the amount of any judgment obtained or of any claim admitted against the fund.
 
-(4) This section is subject to any rules made under paragraphs [(j) to (l)](#DLM367387) of section 311(1).
+(4) This section is subject to any rules made under paragraphs (j) to (l) of [section 311(1)](#DLM367387).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [169(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 169(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [171(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367399"></a>
 
@@ -5697,7 +5730,7 @@ A practitioner commits an offence and is liable on summary conviction to a fine 
 
 (1) Neither the Lawyers' Fidelity Fund nor the Conveyancing Practitioners' Fidelity Fund is to be applied in paying compensation to any person for any loss relating to money that a practitioner or incorporated firm has been instructed to invest on behalf of that person.
 
-(2) Subject to subsection [(3)](#DLM367399), for the purposes of this section, a practitioner or incorporated firm is instructed to invest money where a person—
+(2) Subject to subsection (3), for the purposes of this section, a practitioner or incorporated firm is instructed to invest money where a person—
 
 - (a) who entrusts money to the practitioner or incorporated firm; or
 - (b) for whom the practitioner or incorporated firm holds money,—
@@ -5711,7 +5744,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
   - (i) that person, being the lender, specifies the borrower to whom the money is to be lent; and
   - (ii) that person, being the lender, has not been introduced to the borrower by the practitioner or incorporated firm for the purpose of making that loan, other than, where that person is a financial institution within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), by an application for loan finance; and
   - (iii) the practitioner or incorporated firm has not made or participated in the decision to approve the making of the loan other than by advising in respect of the terms and conditions of the loan agreement:
-- (c) to apply money to give effect to any term of a conveyance to which that person is a party, other than a conveyance that is or gives effect to a loan agreement that does not come within the terms of paragraph [(b)](#DLM367399).
+- (c) to apply money to give effect to any term of a conveyance to which that person is a party, other than a conveyance that is or gives effect to a loan agreement that does not come within the terms of paragraph (b).
 
 (4) If the practitioner is a lawyer, nothing in this section applies to money that the lawyer is authorised to invest in any case where the only authority for investing the money is given or is capable of being given by the lawyer pursuant to a power under—
 
@@ -5733,7 +5766,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 
 (6) In this section,—
 
-**company** —
+**company**—
 
 - (a) means a company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be; and
 - (b) includes a company so registered in which the practitioner holds shares as a bare trustee, notwithstanding that he or she is entitled as a trustee to be remunerated out of the income or property of the trust; but
@@ -5742,21 +5775,21 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 **conveyance** means—
 
 - (a) a deed or agreement in writing—
-  - (i) for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of section [2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  - (i) for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
   - (ii) for the granting, in relation to any land or buildings, of a lease, tenancy, or licence to occupy, or for the sale and purchase or transfer or assignment of any such lease, tenancy, or licence:
   - (iii) for the sale and purchase of a business (including its shares and securities) and for any leases, licences, or rights connected with the business:
   - (iv) for the sale and purchase or lease of chattels, either separately or as part of an agreement to which subparagraph (i) or subparagraph (ii) or subparagraph (iii) applies:
 - (b) any other assignment or settlement by deed.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [169A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 169A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367804"></a>
 
 #### 323 Advances from fidelity fund for purposes of this Part
 
-Without limiting the generality of sections [311(1)(e)](#DLM367387) and [320 to 322](#DLM367397), a regulatory society may, from time to time, in its discretion, for the purpose of meeting any deficit in a practitioner's trust account, or reimbursing any client of the practitioner, or protecting the fund, or otherwise for the purpose of giving full effect to the intent of this Part, make advances from the fidelity fund held by it under this Part to any person or persons, on and subject to such terms and conditions, whether as to the method of repayment or the payment of interest or the giving of any securities, as it thinks fit.
+Without limiting the generality of [sections 311(1)(e)](#DLM367387) and [320 to 322](#DLM367397), a regulatory society may, from time to time, in its discretion, for the purpose of meeting any deficit in a practitioner's trust account, or reimbursing any client of the practitioner, or protecting the fund, or otherwise for the purpose of giving full effect to the intent of this Part, make advances from the fidelity fund held by it under this Part to any person or persons, on and subject to such terms and conditions, whether as to the method of repayment or the payment of interest or the giving of any securities, as it thinks fit.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367805"></a>
 
@@ -5768,7 +5801,7 @@ Without limiting the generality of sections [311(1)(e)](#DLM367387) and [320 to 
 
 (3) No person may bring a claim against a fidelity fund held under this Part by a regulatory society unless notice of the claim is given in writing to the regulatory society or the fund's management committee within 12 months after the claimant has become aware of the claim event, or within such further time as the regulatory society or committee may in its discretion allow.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [169(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [171(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 169(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [171(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367806"></a>
 
@@ -5776,7 +5809,7 @@ Without limiting the generality of sections [311(1)(e)](#DLM367387) and [320 to 
 
 In any action brought against the New Zealand Law Society in relation to the Lawyers' Fidelity Fund or against the New Zealand Society of Conveyancers in relation to the Conveyancing Practitioners' Fidelity Fund, all defences that would have been available to the defaulting practitioner or agent are available to the society that holds the fund.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367807"></a>
 
@@ -5784,12 +5817,12 @@ In any action brought against the New Zealand Law Society in relation to the Law
 
 (1) On payment out of the Lawyers' Fidelity Fund or the Conveyancing Practitioners' Fidelity Fund of any money in settlement in whole or in part of any claim under this Part, the society by which the money is paid is subrogated, to the extent of the payment, to all rights and remedies of the claimant against the practitioner or the agent of the practitioner in respect of whom the claim arose or, in the event of the death or insolvency or other disability of the practitioner or the agent of the practitioner, against his or her personal representatives or other persons having authority to administer his or her estate, and to all other rights and remedies.
 
-(2) A society to which subsection [(1)](#DLM367807) applies may, by virtue of the rights conferred by that subsection,—
+(2) A society to which subsection (1) applies may, by virtue of the rights conferred by that subsection,—
 
 - (a) exercise, in its own name, all relevant rights of action and other legal remedies available against the defaulting practitioner or any other person in respect of the loss suffered by the claimant; and
-- (b) if successful in any proceedings commenced pursuant to paragraph [(a)](#DLM367807), be entitled to recover from the defaulting practitioner or any other person against whom the proceedings are successfully taken the costs incurred by the society in taking those proceedings.
+- (b) if successful in any proceedings commenced pursuant to paragraph (a), be entitled to recover from the defaulting practitioner or any other person against whom the proceedings are successfully taken the costs incurred by the society in taking those proceedings.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367808"></a>
 
@@ -5805,9 +5838,9 @@ In any action brought against the New Zealand Law Society in relation to the Law
 
 (1) No money or other property belonging to a regulatory society other than the fund held by it under this Part is available for the satisfaction of any judgment obtained against the society in relation to the fund, or for the payment of any claim allowed by the society.
 
-(2) Subject to section [329](#DLM367811), if at any time the fund held by a regulatory society under this Part is not sufficient to provide for the satisfaction of all judgments obtained against the society in relation to the fund and for the payment of any claims allowed by the society, or for any other payments authorised under this Part or rules made under this Part, those judgments, claims, or payments must, to the extent to which they are not so satisfied, be charged against future accumulations of the fund.
+(2) Subject to [section 329](#DLM367811), if at any time the fund held by a regulatory society under this Part is not sufficient to provide for the satisfaction of all judgments obtained against the society in relation to the fund and for the payment of any claims allowed by the society, or for any other payments authorised under this Part or rules made under this Part, those judgments, claims, or payments must, to the extent to which they are not so satisfied, be charged against future accumulations of the fund.
 
-(3) A regulatory society may, in its absolute discretion, having regard to subsection [(4)](#DLM367809), determine the order in which the judgments and claims so charged against the fund are to be satisfied, and may, if the amount accumulated is not sufficient to satisfy all such judgments and claims in full, satisfy any of them in whole or in part.
+(3) A regulatory society may, in its absolute discretion, having regard to subsection (4), determine the order in which the judgments and claims so charged against the fund are to be satisfied, and may, if the amount accumulated is not sufficient to satisfy all such judgments and claims in full, satisfy any of them in whole or in part.
 
 (4) Without limiting the discretion of a regulatory society, in applying the fund towards the settlement of any such judgments and claims, it must have regard to the following rules:
 
@@ -5820,7 +5853,7 @@ In any action brought against the New Zealand Law Society in relation to the Law
 - (a) in relation to a regulatory society that is the New Zealand Law Society, the Lawyers' Fidelity Fund; and
 - (b) in relation to a regulatory society that is the New Zealand Society of Conveyancers, the Conveyancing Practitioners' Fidelity Fund.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [174(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 174(1), (2), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367811"></a>
 
@@ -5828,45 +5861,45 @@ In any action brought against the New Zealand Law Society in relation to the Law
 
 (1) The Governor-General may, by Order in Council, made on the recommendation of the Minister, rule off, from time to time, either the Lawyers' Fidelity Fund or the Conveyancing Practitioners' Fidelity Fund, and the fund to which the Order in Council applies will accordingly be ruled off on the date on which the Order in Council comes into force.
 
-(2) The Minister may not recommend the making of an Order in Council under subsection [(1)](#DLM367811) in relation to a fidelity fund unless—
+(2) The Minister may not recommend the making of an Order in Council under subsection (1) in relation to a fidelity fund unless—
 
 - (a) the regulatory society that holds that fidelity fund requests the Minister to recommend the making of an Order in Council under this section in relation to that fidelity fund; and
-- (b) the Minister is satisfied, on the basis of a report provided under subsection [(3)](#DLM367811), that the fidelity fund is not sufficient to meet—
+- (b) the Minister is satisfied, on the basis of a report provided under subsection (3), that the fidelity fund is not sufficient to meet—
   - (i) all judgments obtained and claims allowed against the fidelity fund; and
   - (ii) all other payments authorised under this Part, or rules made under this Part, to be made from the fund.
 
-(3) Any request made under subsection [(2)](#DLM367811) by a regulatory society must be accompanied by a report from the council of the society.
+(3) Any request made under subsection (2) by a regulatory society must be accompanied by a report from the council of the society.
 
-(4) The report under subsection [(3)](#DLM367811)—
+(4) The report under subsection (3)—
 
 - (a) must state the reasons why the council making the report is of the opinion that rule off is desirable; and
 - (b) must be accompanied by a report from an independent auditor outlining the basis for the opinion that rule off is desirable.
 
-(5) The Minister must, within 1 month after receiving a report under subsection [(3)](#DLM367811), decide whether to recommend the making, under subsection [(1)](#DLM367811), of an Order in Council in relation to the fidelity fund to which the report relates.
+(5) The Minister must, within 1 month after receiving a report under subsection (3), decide whether to recommend the making, under subsection (1), of an Order in Council in relation to the fidelity fund to which the report relates.
 
-(6) Subject to subsections [(2) to (5)](#DLM367811), the Minister, on receiving a report made under subsection [(3)](#DLM367811), has an absolute discretion to decide whether to recommend the making, under subsection [(1)](#DLM367811), of an Order in Council in relation to the fidelity fund to which the report relates.
+(6) Subject to subsections (2) to (5), the Minister, on receiving a report made under subsection (3), has an absolute discretion to decide whether to recommend the making, under subsection (1), of an Order in Council in relation to the fidelity fund to which the report relates.
 
 <a id="DLM367812"></a>
 
 #### 330 Consequences of rule off
 
-(1) If a fidelity fund is ruled off by an Order in Council made under section [329(1)](#DLM367811), the society by which that fund is held—
+(1) If a fidelity fund is ruled off by an Order in Council made under [section 329(1)](#DLM367811), the society by which that fund is held—
 
-- (a) must distribute the total amount of the fund at the time of rule off in accordance with subsection [(2)](#DLM367812); and
+- (a) must distribute the total amount of the fund at the time of rule off in accordance with subsection (2); and
 - (b) must make all reasonable efforts to recover any amount owing to the fund at the time of rule off; and
-- (c) must distribute, in accordance with subsection [(2)](#DLM367812), any amounts recovered.
+- (c) must distribute, in accordance with subsection (2), any amounts recovered.
 
-(2) Any amount to be distributed under subsection [(1)](#DLM367812) must be distributed as follows:
+(2) Any amount to be distributed under subsection (1) must be distributed as follows:
 
 - (a) first, by paying all liabilities and administrative costs properly payable from the fund at the time of rule off; and
-- (b) second, by distributing any residue that remains (after any amounts payable under paragraph [(a)](#DLM367812) have been deducted) by paying, on a pro-rata basis, all claimants who have, under subsection [(3)](#DLM367812), payable claims.
+- (b) second, by distributing any residue that remains (after any amounts payable under paragraph (a) have been deducted) by paying, on a pro rata basis, all claimants who have, under subsection (3), payable claims.
 
-(3) Claims that are subject to pro-rata distribution under subsection [(2)(b)](#DLM367812) are claims that, on the date the fund is ruled off,—
+(3) Claims that are subject to pro rata distribution under subsection (2)(b) are claims that, on the date the fund is ruled off,—
 
 - (a) are claims that have been approved for payment by the regulatory society that holds the fund; or
 - (b) are claims in respect of which judgment has been entered.
 
-(4) An Order in Council made under section [329(1)](#DLM367811) in relation to a fidelity fund does not affect claims made against that fund after the date on which that fund is ruled off by the Order in Council.
+(4) An Order in Council made under [section 329(1)](#DLM367811) in relation to a fidelity fund does not affect claims made against that fund after the date on which that fund is ruled off by the Order in Council.
 
 <a id="DLM367813"></a>
 
@@ -5880,7 +5913,7 @@ In any action brought against the New Zealand Law Society in relation to the Law
 
 (4) If any contract of insurance is entered into by a regulatory society in respect of any specified practitioner or incorporated firm, the regulatory society must, on the application of any other practitioner or practitioners or incorporated firm or incorporated firms, enter into a like contract of insurance in respect of the last-mentioned practitioners or incorporated firms if the insurer signifies his or her or its willingness to enter into such a contract on like terms and conditions.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367814"></a>
 
@@ -5890,7 +5923,7 @@ In any action brought against the New Zealand Law Society in relation to the Law
 
 (2) All money so paid by the insurer must be paid into the fund and must be applied in or towards the settlement of relevant claims.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [176](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 176](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367815"></a>
 
@@ -5902,7 +5935,7 @@ In any action brought against the New Zealand Law Society in relation to the Law
 
 #### 333 Definitions
 
-For the purposes of this section and sections [334](#DLM367824) and [335](#DLM367825),—
+For the purposes of this section and [sections 334](#DLM367824) and [335](#DLM367825),—
 
 **conditional fee agreement** means an agreement under which a lawyer agrees with a client that some or all of the lawyer's fees and expenses for the provision to that client of advocacy or litigation services in respect of a matter are payable only if the outcome of that matter is successful
 
@@ -5926,35 +5959,35 @@ For the purposes of this section and sections [334](#DLM367824) and [335](#DLM36
 - (a) that remuneration is either—
   - (i) a normal fee; or
   - (ii) a normal fee plus a premium; and
-- (b) the application of this section is not excluded by section [335](#DLM367825); and
+- (b) the application of this section is not excluded by [section 335](#DLM367825); and
 - (c) the agreement complies with such requirements (if any) as are prescribed by the practice rules.
 
-(2) If a conditional fee agreement is, by virtue of subsection [(1)](#DLM367824), not an illegal contract or an unenforceable contract, a lawyer does not by entering into that agreement make himself or herself liable to proceedings founded on the tort of maintenance or the tort of champerty.
+(2) If a conditional fee agreement is, by virtue of subsection (1), not an illegal contract or an unenforceable contract, a lawyer does not by entering into that agreement make himself or herself liable to proceedings founded on the tort of maintenance or the tort of champerty.
 
 <a id="DLM367825"></a>
 
 #### 335 Exclusions
 
-Section [334](#DLM367824) does not apply to any conditional fee agreement that relates to—
+[Section 334](#DLM367824) does not apply to any conditional fee agreement that relates to—
 
 - (a) criminal proceedings; or
 - (b) proceedings under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
 - (c) review proceedings in respect of a statutory power of decision arising out of or under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
 - (d) proceedings in respect of which a Family Court has jurisdiction; or
-- (e) appeals from, or applications for judicial review made in relation to, decisions made in any of the proceedings described in paragraphs [(a) to (d)](#DLM367825).
+- (e) appeals from, or applications for judicial review made in relation to, decisions made in any of the proceedings described in paragraphs (a) to (d).
 
 <a id="DLM367826"></a>
 
 #### 336 Practice rules in relation to conditional fee agreements
 
-(1) Practice rules made by the New Zealand Law Society may prescribe requirements for the purposes of section [334(1)(c)](#DLM367824).
+(1) Practice rules made by the New Zealand Law Society may prescribe requirements for the purposes of [section 334(1)(c)](#DLM367824).
 
-(2) The requirements prescribed pursuant to subsection [(1)](#DLM367826)—
+(2) The requirements prescribed pursuant to subsection (1)—
 
 - (a) may, among other things, require the lawyer who is to provide the advocacy or litigation services to which the conditional fee agreement relates to provide information to the client before the agreement is made; and
 - (b) may be different for different descriptions of conditional fee agreements (and, in particular, may be different for those that provide a success fee and those that do not).
 
-Courts and Legal Services Act 1990 (UK), s 58A(3)
+Courts and Legal Services Act 1990 s 58A(3) (UK)
 
 ### Unclaimed money in trust account
 
@@ -5966,18 +5999,18 @@ Courts and Legal Services Act 1990 (UK), s 58A(3)
 
 - (a) money that is held in a regulated trust account by a lawyer or incorporated law firm:
 - (b) money that—
-  - (i) has been paid, under section [164(2)](#DLM366707), to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers; and
+  - (i) has been paid, under [section 164(2)](#DLM366707), to a Standards Committee or the New Zealand Law Society or the New Zealand Society of Conveyancers; and
   - (ii) is still held by the committee or society to which it was so paid.
 
 (2) Where any money to which this section applies is held on behalf of a person who cannot be found and has no known agent with the authority to receive the money, the person by whom the money is held may, if that person thinks fit, pay the money to the Commissioner of Inland Revenue and send to the Commissioner particulars of the payment and of the person on whose behalf the money was held; and the person by whom the money was held is thereupon relieved from all further liability in respect of the money so paid.
 
-(3) All money paid to the Commissioner of Inland Revenue under this section is to be deemed to have been so paid as unclaimed money, and section [11](../1971/28-unclaimed-money-act-1971.md#DLM398462) of the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) is to apply to it.
+(3) All money paid to the Commissioner of Inland Revenue under this section is to be deemed to have been so paid as unclaimed money, and [section 11](../1971/28-unclaimed-money-act-1971.md#DLM398462) of the Unclaimed Money Act 1971 is to apply to it.
 
 (4) Where a person has paid any money to the Commissioner of Inland Revenue under this section, the Commissioner may at any time require that person or any other person to give to the Commissioner all such information as the Commissioner may require in relation to the ownership of the money, including information as to the steps taken to trace the person on whose behalf the money was held.
 
 (5) Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who refuses or wilfully neglects to give any such information that is in that person's possession or control when so required, or wilfully gives any false information in answer to any such requisition.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Protection of Councils of New Zealand Law Society and New Zealand Society of Conveyancers and other persons
 
@@ -5987,9 +6020,9 @@ Courts and Legal Services Act 1990 (UK), s 58A(3)
 
 (1) Neither the Council of the New Zealand Law Society nor the Council of the New Zealand Society of Conveyancers nor any committee appointed by either Council, nor any member, officer, agent, or employee of either of those bodies is to be under any criminal or civil liability in respect of any act done or omitted to be done in the course of the performance or exercise or intended performance or exercise of any of their functions, duties, or powers under this Act or any regulations or rules made under this Act unless the Council or the committee or person has acted in bad faith.
 
-(2) Nothing in this section limits section [272](#DLM367333).
+(2) Nothing in this section limits [section 272](#DLM367333).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [189](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 189](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 ### Regulations
 
@@ -6013,37 +6046,17 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 #### 340 Meaning of real estate agent
 
-(1) Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) is amended by repealing paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of subsection (2).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)*.
 
 OIC 2008-08-01
 
 [Section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976
 
-(2) Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) is amended by adding the following subsections:
-
-> (7) Despite anything to the contrary in this Act, any person who is—
->
-> - (a) a lawyer within the meaning of the Lawyers and Conveyancers Act 2006 or a person acting under the supervision of such a lawyer; or
-> - (b) a conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006 or a person acting under the supervision of such a conveyancing practitioner,—
->
-> may undertake the work of a real estate agent but, in respect of the sale or other disposal of any land or business, is not entitled to be remunerated for that work by commission in addition to, or instead of, the professional charges of that lawyer or conveyancing practitioner.
->
-> (8) When any person to whom subsection (7) applies is undertaking the work of a real estate agent, that person—
->
-> - (a) is deemed not to be doing so as a real estate agent; and
-> - (b) is not subject to any of the provisions of this Act; but
-> - (c) is deemed to be acting in his or her capacity—
->   - (i) as a lawyer within the meaning of the Lawyers and Conveyancers Act 2006; or
->   - (ii) as a person acting under the supervision of a lawyer within the meaning of the Lawyers and Conveyancers Act 2006; or
->   - (iii) as a conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006; or
->   - (iv) as a person acting under the supervision of a conveyancing practitioner within the meaning of the Lawyer and Conveyancers Act 2006; and
-> - (d) is subject accordingly to the provisions of the Lawyers and Conveyancers Act 2006.
-
 <a id="DLM367835"></a>
 
 #### 341 Repeal
 
-The [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) is amended by repealing section [61](#DLM365781).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)*.
 
 ### Amendments to Land Transfer Act 1952
 
@@ -6051,45 +6064,29 @@ The [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation
 
 #### 342 Interpretation
 
-Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended by inserting, in its appropriate alphabetical order, the following definition:
-
-> **practitioner** means—
->
-> - (a) a practitioner within the meaning of section 6 of the Lawyers and Conveyancers Act 2006; or
-> - (b) a landbroker licensed by the Registrar under section 229 of this Act
-
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)*.
 
 <a id="DLM367840"></a>
 
 #### 343 Correctness of instrument to be certified
 
-Section [164(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended by omitting “licensed landbroker or a solicitor of the High Court”, and substituting “practitioner”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)*.
 
 <a id="DLM367841"></a>
 
 #### 344 Who may give certification
 
-Section [164B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended by omitting “conveyancer”, and substituting “practitioner”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)*.
 
 <a id="DLM367842"></a>
 
 #### 345 Recovery of compensation paid and costs in case of fraud
 
-(1) Section [175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended—
-
-- (a) by omitting from subsections [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) “conveyancer” wherever it appears, and substituting in each case “practitioner” ; and
-- (b) by omitting from subsection [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) “conveyancer's”, and substituting “practitioner's”.
-
-  OIC 2008-08-01
-
-  [Section 175(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
-
-(2) The [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is consequentially amended by repealing so much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) as relates to section [175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)*.
 
 OIC 2008-08-01
 
-[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
+[Section 175(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
 ### Amendments to Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
@@ -6097,27 +6094,13 @@ OIC 2008-08-01
 
 #### 346 Interpretation
 
-(1) Section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is amended by repealing the definition of **conveyancer**.
-
-(2) Section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is amended by inserting, in its appropriate alphabetical order, the following definition:
-
-> **practitioner** means—
->
-> - (a) a practitioner within the meaning of section 6 of the Lawyers and Conveyancers Act 2006; or
-> - (b) a landbroker licensed by the Registrar under section 229 of the principal Act
-
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)*.
 
 <a id="DLM367847"></a>
 
 #### 347 Power to make electronic lodgement compulsory
 
-(1) The heading to section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is amended by omitting “**conveyancers**”, and substituting “**practitioners**”.
-
-(2) Section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is amended—
-
-- (a) by omitting from subsections [(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) “conveyancers” wherever it occurs, and substituting in each case “practitioners” ; and
-- (b) by omitting from subsection [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) “conveyancer”, and substituting “practitioner”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)*.
 
 ### Amendments to other enactments
 
@@ -6125,7 +6108,7 @@ OIC 2008-08-01
 
 #### 348 Amendments to other enactments
 
-The enactments specified in Schedule [6](#DLM368195) are amended in the manner indicated in that schedule.
+The enactments specified in [Schedule 6](#DLM368195) are amended in the manner indicated in that schedule.
 
 OIC 2008-08-01
 
@@ -6137,7 +6120,7 @@ OIC 2008-08-01
 
 #### 349 Repeals
 
-The enactments specified in Schedule [7](#DLM368266) are repealed.
+The enactments specified in [Schedule 7](#DLM368266) are repealed.
 
 OIC 2008-08-01
 
@@ -6147,21 +6130,21 @@ OIC 2008-08-01
 
 <a id="DLM367853"></a>
 
-#### 350 Prohibition on complaints and investigations under [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+#### 350 Prohibition on complaints and investigations under Law Practitioners Act 1982
 
 After the commencement of this section,—
 
-- (a) no complaint may be made under section [98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); and
-- (b) no complaint (other than a complaint received before the commencement of this section) may be referred, under section [98(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), to a District Law Society; and
-- (c) no investigation into any matter may be commenced under section [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+- (a) no complaint may be made under [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982; and
+- (b) no complaint (other than a complaint received before the commencement of this section) may be referred, under [section 98(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982, to a District Law Society; and
+- (c) no investigation into any matter may be commenced under [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
 
 <a id="DLM367854"></a>
 
 #### 351 Complaints about conduct before commencement of section
 
-(1) If a lawyer or former lawyer or employee or former employee of a lawyer is alleged to have been guilty, before the commencement of this section, of conduct in respect of which proceedings of a disciplinary nature could have been commenced under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), a complaint about that conduct may be made, after the commencement of this section, to the complaints service established under section [121(1)](#DLM366157) by the New Zealand Law Society.
+(1) If a lawyer or former lawyer or employee or former employee of a lawyer is alleged to have been guilty, before the commencement of this section, of conduct in respect of which proceedings of a disciplinary nature could have been commenced under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), a complaint about that conduct may be made, after the commencement of this section, to the complaints service established under [section 121(1)](#DLM366157) by the New Zealand Law Society.
 
-(2) Despite subsection [(1)](#DLM367854), no person is entitled to make under this Act—
+(2) Despite subsection (1), no person is entitled to make under this Act—
 
 - (a) a complaint that has been disposed of under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); or
 - (b) a complaint in respect of—
@@ -6169,7 +6152,7 @@ After the commencement of this section,—
   - (ii) regulated services that were delivered more than 6 years before the commencement of this section; or
   - (iii) a bill of costs that was rendered more than 6 years before the commencement of this section.
 
-(3) For the purposes of subsection [(2)](#DLM367854), a complaint is treated as having been disposed of under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)—
+(3) For the purposes of subsection (2), a complaint is treated as having been disposed of under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)—
 
 - (a) if a District Law Society, after considering the complaint, decided that the Society would not take any further steps or action on it and the complainant did not, within 3 months after the date on which the complainant was notified of the decision, refer to a Lay Observer, for examination, a written allegation concerning the District Law Society's treatment of the complaint; or
 - (b) if a Lay Observer, after examining a written allegation made by the complainant concerning the District Law Society's treatment of the complaint, has not indicated in his or her report that he or she would be taking further steps or making further inquiries with regard to the allegation; or
@@ -6187,7 +6170,7 @@ After the commencement of this section,—
 
 (1) If a complaint is made under this Act about conduct that occurred before the commencement of this section, any penalty imposed in respect of that conduct must be a penalty that could have been imposed in respect of that conduct at the time when that conduct occurred.
 
-(2) Despite subsection [(1)](#DLM367855), the penalties that may be imposed in respect of conduct that occurred before the commencement of this section may, with the consent of the person on whom 1 or more of those penalties may be imposed, include (either in substitution for, or in addition to, any of the penalties that could have been imposed in respect of that conduct at the time when the conduct occurred) any of the penalties that could have been imposed under this Act in respect of that conduct if it had occurred after the commencement of this section.
+(2) Despite subsection (1), the penalties that may be imposed in respect of conduct that occurred before the commencement of this section may, with the consent of the person on whom 1 or more of those penalties may be imposed, include (either in substitution for, or in addition to, any of the penalties that could have been imposed in respect of that conduct at the time when the conduct occurred) any of the penalties that could have been imposed under this Act in respect of that conduct if it had occurred after the commencement of this section.
 
 <a id="DLM367856"></a>
 
@@ -6196,96 +6179,96 @@ After the commencement of this section,—
 (1) This section applies to the following proceedings:
 
 - (a) all proceedings in relation to all investigations, inquiries, applications, appeals, and other proceedings of a disciplinary nature under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) which have been commenced before the commencement of this section and which have not been determined or completed before the commencement of this section:
-- (b) all proceedings in relation to applications by practitioners for the restoration of their names to the roll which have been made before the commencement of this section under section [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and which have not been determined before the commencement of this section:
-- (c) all proceedings which relate to the revision of bills of costs and which have been commenced but not completed. under Part [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) before the commencement of this section.
+- (b) all proceedings in relation to applications by practitioners for the restoration of their names to the roll which have been made before the commencement of this section under [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 and which have not been determined before the commencement of this section:
+- (c) all proceedings which relate to the revision of bills of costs and which have been commenced but not completed under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 before the commencement of this section.
 
-(2) The proceedings to which this section applies are, subject to sections [354 to 361](#DLM367857) of this Act, to be continued and completed as if the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) had not been repealed.
+(2) The proceedings to which this section applies are, subject to [sections 354 to 361](#DLM367857) of this Act, to be continued and completed as if the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) had not been repealed.
 
 <a id="DLM367857"></a>
 
 #### 354 Continuation of Lay Observers
 
-(1) Despite the repeals effected by this Act, every person who, immediately before the commencement of this section, holds office under section [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) as a Lay Observer is, unless he or she sooner vacates office under section [120(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act, to continue to hold office until the close of the period of 6 months beginning with the date of the commencement of this section for the purpose of discharging his or her functions or exercising his or her powers in relation to any complaints made or proceedings commenced before the commencement of this section.
+(1) Despite the repeals effected by this Act, every person who, immediately before the commencement of this section, holds office under [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 as a Lay Observer is, unless he or she sooner vacates office under [section 120(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act, to continue to hold office until the close of the period of 6 months beginning with the date of the commencement of this section for the purpose of discharging his or her functions or exercising his or her powers in relation to any complaints made or proceedings commenced before the commencement of this section.
 
-(2) For the purposes of subsection [(1)](#DLM367857), each Lay Observer to whom that subsection applies has all necessary powers and may exercise, despite the repeals effected by this Act, the powers conferred on a Lay Observer by the repealed enactments, which apply accordingly with all necessary modifications.
+(2) For the purposes of subsection (1), each Lay Observer to whom that subsection applies has all necessary powers and may exercise, despite the repeals effected by this Act, the powers conferred on a Lay Observer by the repealed enactments, which apply accordingly with all necessary modifications.
 
-(3) Sections [120 to 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) continue, despite the repeal of that Act, to have effect, until the close of the period of 6 months beginning with the date of the commencement of this section, in relation to any person continued in office by subsection [(1)](#DLM367857) of this section.
+(3) [Sections 120 to 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 continue, despite the repeal of that Act, to have effect, until the close of the period of 6 months beginning with the date of the commencement of this section, in relation to any person continued in office by subsection (1).
 
 <a id="DLM367858"></a>
 
 #### 355 Exercise by Legal Complaints Review Officer of role of Lay Observer
 
-(1) If any proceedings to which section [353](#DLM367856) of this Act applies have not been determined by the close of the period of 6 months beginning with the date of the commencement of this section or cannot be determined before the end of that period because a Lay Observer continued in office by section [354](#DLM367857) has, before the end of that period, vacated office, then, from the end of that period or from any earlier date on which the Lay Observer vacates office, the Legal Complaints Review Officer has, despite the repeals effected by this Act, the duties and powers that a Lay Observer would have, under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), in relation to those proceedings if that Act had not been repealed.
+(1) If any proceedings to which [section 353](#DLM367856) applies have not been determined by the close of the period of 6 months beginning with the date of the commencement of this section or cannot be determined before the end of that period because a Lay Observer continued in office by [section 354](#DLM367857) has, before the end of that period, vacated office, then, from the end of that period or from any earlier date on which the Lay Observer vacates office, the Legal Complaints Review Officer has, despite the repeals effected by this Act, the duties and powers that a Lay Observer would have, under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), in relation to those proceedings if that Act had not been repealed.
 
-(2) Despite subsection [(1)](#DLM367858), sections [97(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [97(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [97(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), and [97A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) are to have effect, for the purposes of that subsection, as if, for the words “District Law Society” wherever they occur, there were substituted in each case the words “complaints service established under section 121(1) of the Lawyers and Conveyancers Act 2006 by the New Zealand Law Society”.
+(2) Despite subsection (1), [sections 97(5), 97(6), 97(9),](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and [97A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 are to have effect, for the purposes of that subsection, as if, for the words “District Law Society” wherever they occur, there were substituted in each case the words “complaints service established under section 121(1) of the Lawyers and Conveyancers Act 2006 by the New Zealand Law Society”.
 
 <a id="DLM367859"></a>
 
 #### 356 Exercise by Lawyers Standards Committee of role of complaints committee
 
-If any proceedings to which section [353](#DLM367856) of this Act applies have not been determined by the close of the period of 6 months beginning with the date of the commencement of this section, the New Zealand Law Society must, despite the repeals effected by this Act, appoint a Lawyers Standards Committee (not being a Lawyers Standards Committee that has under section [357](#DLM367860) of this Act the powers of a District Disciplinary Tribunal in relation to those proceedings) to carry out the duties and exercise the powers that a complaints committee appointed pursuant to section [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) would have had, under that Act, in relation to those proceedings if that Act had not been repealed and the relevant complaint or matter had been referred to it.
+If any proceedings to which [section 353](#DLM367856) applies have not been determined by the close of the period of 6 months beginning with the date of the commencement of this section, the New Zealand Law Society must, despite the repeals effected by this Act, appoint a Lawyers Standards Committee (not being a Lawyers Standards Committee that has under [section 357](#DLM367860) the powers of a District Disciplinary Tribunal in relation to those proceedings) to carry out the duties and exercise the powers that a complaints committee appointed pursuant to [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 would have had, under that Act, in relation to those proceedings if that Act had not been repealed and the relevant complaint or matter had been referred to it.
 
 <a id="DLM367860"></a>
 
 #### 357 Exercise by Lawyers Standards Committee of role of District Disciplinary Tribunal
 
-(1) If any proceedings to which section [353](#DLM367856) of this Act applies have not been determined by the close of the period of 6 months beginning with the date of the commencement of this section, the New Zealand Law Society must, despite the repeals effected by this Act, appoint a Lawyers Standards Committee (not being a Lawyers Standards Committee that has, under section [356](#DLM367859), the powers of a complaints committee in relation to those proceedings) to carry out the duties and exercise the powers that a District Disciplinary Tribunal within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) would have had, under that Act, in relation to those proceedings if that Act had not been repealed.
+(1) If any proceedings to which [section 353](#DLM367856) applies have not been determined by the close of the period of 6 months beginning with the date of the commencement of this section, the New Zealand Law Society must, despite the repeals effected by this Act, appoint a Lawyers Standards Committee (not being a Lawyers Standards Committee that has, under [section 356](#DLM367859), the powers of a complaints committee in relation to those proceedings) to carry out the duties and exercise the powers that a District Disciplinary Tribunal within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) would have had, under that Act, in relation to those proceedings if that Act had not been repealed.
 
-(2) Section [106(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) has effect, for the purposes of subsection [(1)](#DLM367860) of this section, as if, for the words “District Law Society” in both places where they appear, there were substituted in each case the words “New Zealand Law Society”.
+(2) [Section 106(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 has effect, for the purposes of subsection (1) of this section, as if, for the words “District Law Society” in both places where they appear, there were substituted in each case the words “New Zealand Law Society”.
 
 <a id="DLM367861"></a>
 
 #### 358 Exercise by New Zealand Lawyers and Conveyancers Disciplinary Tribunal of role of New Zealand Law Practitioners Disciplinary Tribunal
 
-(1) If any proceedings to which section [353](#DLM367856) of this Act applies have not been determined by the close of the period of 6 months beginning with the date of the commencement of this section, then, from the close of that period, the New Zealand Lawyers and Conveyancers Disciplinary Tribunal has, despite the repeals effected by this Act, the duties and powers that the New Zealand Law Practitioners Disciplinary Tribunal established under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) would have had, under that Act, in relation to those proceedings if that Act had not been repealed.
+(1) If any proceedings to which [section 353](#DLM367856) applies have not been determined by the close of the period of 6 months beginning with the date of the commencement of this section, then, from the close of that period, the New Zealand Lawyers and Conveyancers Disciplinary Tribunal has, despite the repeals effected by this Act, the duties and powers that the New Zealand Law Practitioners Disciplinary Tribunal established under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) would have had, under that Act, in relation to those proceedings if that Act had not been repealed.
 
-(2) Despite subsection [(1)](#DLM367861), no conveyancer may sit as a member of the New Zealand Lawyers and Conveyancers Disciplinary Tribunal when it is carrying out the duties or exercising the powers of the New Zealand Law Practitioners Disciplinary Tribunal.
+(2) Despite subsection (1), no conveyancer may sit as a member of the New Zealand Lawyers and Conveyancers Disciplinary Tribunal when it is carrying out the duties or exercising the powers of the New Zealand Law Practitioners Disciplinary Tribunal.
 
 <a id="DLM367862"></a>
 
 #### 359 Appeal from decision of District Disciplinary Tribunal or Lawyers Standards Committee exercising powers of District Disciplinary Tribunal
 
-(1) Despite the repeals effected by this Act, an appeal to the New Zealand Lawyers and Conveyancers Disciplinary Tribunal may be brought under section [107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) against any order or decision made under Part [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by a District Disciplinary Tribunal or by the Lawyers Standards Committee appointed under section [357](#DLM367860) of this Act to carry out the duties and exercise the powers of a District Disciplinary Tribunal, not being a decision to refer a case to the New Zealand Law Practitioners Disciplinary Tribunal or the New Zealand Lawyers and Conveyancers Disciplinary Tribunal.
+(1) Despite the repeals effected by this Act, an appeal to the New Zealand Lawyers and Conveyancers Disciplinary Tribunal may be brought under [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 against any order or decision made under [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 by a District Disciplinary Tribunal or by the Lawyers Standards Committee appointed under [section 357](#DLM367860) of this Act to carry out the duties and exercise the powers of a District Disciplinary Tribunal, not being a decision to refer a case to the New Zealand Law Practitioners Disciplinary Tribunal or the New Zealand Lawyers and Conveyancers Disciplinary Tribunal.
 
-(2) An appeal under section [107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (as applied and modified by sections [356](#DLM367859) and [357](#DLM367860) of this Act and this section) may be brought only by—
+(2) An appeal under [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (as applied and modified by [sections 356](#DLM367859) and [357](#DLM367860) of this Act and this section) may be brought only by—
 
 - (a) the practitioner to whom the order or decision relates; or
-- (b) the Standards Committee referred to in section [361(2)](#DLM367864) of this Act.
+- (b) the Standards Committee referred to in [section 361(2)](#DLM367864) of this Act.
 
-(3) Section [107(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) has effect, for the purposes of subsection [(1)](#DLM367862) of this section, as if, for the words “New Zealand Disciplinary Tribunal”, there were substituted the words “New Zealand Lawyers and Conveyancers Disciplinary Tribunal”.
+(3) [Section 107(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 has effect, for the purposes of subsection (1) of this section, as if, for the words “New Zealand Disciplinary Tribunal”, there were substituted the words “New Zealand Lawyers and Conveyancers Disciplinary Tribunal”.
 
-(4) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is (subject to the modifications made to it by this Act) to have effect in relation to any appeal under section [107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) as if that Act had not been repealed.
+(4) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is (subject to the modifications made to it by this Act) to have effect in relation to any appeal under [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 as if that Act had not been repealed.
 
 <a id="DLM367863"></a>
 
 #### 360 Appeal from decision of New Zealand Law Practitioners Disciplinary Tribunal or New Zealand Lawyers and Conveyancers Disciplinary Tribunal
 
-(1) Despite the repeals effected by this Act, an appeal to the High Court may be brought under section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) against any order or decision made under Part [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) or under section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act by the New Zealand Law Practitioners Disciplinary Tribunal or by the New Zealand Lawyers and Conveyancers Disciplinary Tribunal.
+(1) Despite the repeals effected by this Act, an appeal to the High Court may be brought under [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 against any order or decision made under [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 or under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act by the New Zealand Law Practitioners Disciplinary Tribunal or by the New Zealand Lawyers and Conveyancers Disciplinary Tribunal.
 
-(2) An appeal under section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (as applied and modified by section [358](#DLM367861) of this Act and this section) may be brought only by—
+(2) An appeal under [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (as applied and modified by [section 358](#DLM367861) of this Act and this section) may be brought only by—
 
 - (a) the practitioner or person to whom the order or decision relates:
-- (b) the Standards Committee referred to in section [361(2)](#DLM367864) of this Act, where the proceedings before the New Zealand Law Practitioners Disciplinary Tribunal or the New Zealand Lawyers and Conveyancers Disciplinary Tribunal were—
-  - (i) brought by a District Council (within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)) or a committee appointed under section [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act; or
-  - (ii) commenced by the referral of a charge to the New Zealand Law Practitioners Disciplinary Tribunal or the New Zealand Lawyers and Conveyancers Disciplinary Tribunal by a District Disciplinary Tribunal within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) or a Lawyers Standards Committee appointed under section [357](#DLM367860) of this Act to carry out the duties and exercise the powers of such a District Disciplinary Tribunal;
-  - (iii) or by way of appeal against an order or decision of a District Disciplinary Tribunal (within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)) or a Lawyers Standards Committee appointed under section [357](#DLM367860) of this Act to carry out the duties and exercise the powers of such a District Disciplinary Tribunal:
-- (c) the Standards Committee referred to in section [361(2)](#DLM367864) of this Act, where the proceedings before the New Zealand Law Practitioners Disciplinary Tribunal or the New Zealand Lawyers and Conveyancers Disciplinary Tribunal were commenced by the referral to the Tribunal of a matter concerning the issue of a practising certificate under section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+- (b) the Standards Committee referred to in [section 361(2)](#DLM367864) of this Act, where the proceedings before the New Zealand Law Practitioners Disciplinary Tribunal or the New Zealand Lawyers and Conveyancers Disciplinary Tribunal were—
+  - (i) brought by a District Council (within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)) or a committee appointed under [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act; or
+  - (ii) commenced by the referral of a charge to the New Zealand Law Practitioners Disciplinary Tribunal or the New Zealand Lawyers and Conveyancers Disciplinary Tribunal by a District Disciplinary Tribunal within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) or a Lawyers Standards Committee appointed under [section 357](#DLM367860) of this Act to carry out the duties and exercise the powers of such a District Disciplinary Tribunal; or
+  - (iii) by way of appeal against an order or decision of a District Disciplinary Tribunal (within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)) or a Lawyers Standards Committee appointed under [section 357](#DLM367860) of this Act to carry out the duties and exercise the powers of such a District Disciplinary Tribunal:
+- (c) the Standards Committee referred to in [section 361(2)](#DLM367864) of this Act, where the proceedings before the New Zealand Law Practitioners Disciplinary Tribunal or the New Zealand Lawyers and Conveyancers Disciplinary Tribunal were commenced by the referral to the Tribunal of a matter concerning the issue of a practising certificate under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
 
-(3) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is (subject to the modifications made to it by this Act) to have effect in relation to any appeal under section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) as if that Act had not been repealed.
+(3) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is (subject to the modifications made to it by this Act) to have effect in relation to any appeal under [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 as if that Act had not been repealed.
 
 <a id="DLM367864"></a>
 
 #### 361 Revision of practitioner's bill of costs
 
-(1) If a District Council within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) has not completed, before the close of the period of 6 months beginning with the date of the commencement of this section, the revision under Part [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act of a practitioner's bill of costs, that revision must be undertaken by the Lawyers Standards Committee appointed under section [356](#DLM367859) of this Act to carry out the duties and exercise the powers of a complaints committee appointed pursuant to section [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+(1) If a District Council within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) has not completed, before the close of the period of 6 months beginning with the date of the commencement of this section, the revision under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act of a practitioner's bill of costs, that revision must be undertaken by the Lawyers Standards Committee appointed under [section 356](#DLM367859) of this Act to carry out the duties and exercise the powers of a complaints committee appointed pursuant to [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
 
-(2) Section [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) has effect, for the purposes of subsection [(1)](#DLM367864) of this section, as if, for the words “A District Law Society”, there were substituted the words “The Lawyers Standards Committee appointed under section 356 of the Lawyers and Conveyancers Act 2006 to carry out the duties and exercise the powers of a complaints committee appointed pursuant to section 100 of the Law Practitioners Act 1982”.
+(2) [Section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 has effect, for the purposes of subsection (1) of this section, as if, for the words “A District Law Society”, there were substituted the words “The Lawyers Standards Committee appointed under section 356 of the Lawyers and Conveyancers Act 2006 to carry out the duties and exercise the powers of a complaints committee appointed pursuant to section 100 of the Law Practitioners Act 1982”.
 
-(3) Despite the repeals effected by this Act, an appeal to the Registrar (within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)) may be brought under section [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) against the decision of the Lawyers Standards Committee referred to in subsection [(2)](#DLM367864) of this section if the decision could have been the subject of an appeal under section [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act if it had been made before the commencement of this section by a District Council.
+(3) Despite the repeals effected by this Act, an appeal to the Registrar (within the meaning of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)) may be brought under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 against the decision of the Lawyers Standards Committee referred to in subsection (2) of this section if the decision could have been the subject of an appeal under section 148 of that Act if it had been made before the commencement of this section by a District Council.
 
-(4) Section [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) has effect, for the purposes of an appeal of the kind described in subsection [(3)](#DLM367864) of this section, as if, for the words “a District Council” in both places where they occur, there were substituted in each case the words “the Standards Committee referred to in section 361(2) of the Lawyers and Conveyancers Act 2006”.
+(4) [Section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 has effect, for the purposes of an appeal of the kind described in subsection (3) of this section, as if, for the words “a District Council” in both places where they occur, there were substituted in each case the words “the Standards Committee referred to in section 361(2) of the Lawyers and Conveyancers Act 2006”.
 
-(5) An appeal to the High Court against any decision of the Registrar under section [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (as applied and modified by this section) may be brought under section [149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act as if that Act had not been repealed.
+(5) An appeal to the High Court against any decision of the Registrar under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (as applied and modified by this section) may be brought under [section 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act as if that Act had not been repealed.
 
 ### Transitional provision relating to Law Society inspectorate
 
@@ -6293,22 +6276,22 @@ If any proceedings to which section [353](#DLM367856) of this Act applies have n
 
 #### 362 Law Society inspectorate
 
-(1) Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by this Act, every person who, by virtue of an appointment under section [88A(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act as an inspector, is, at the commencement of this section, a member of the Law Society inspectorate both—
+(1) Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by this Act, every person who, by virtue of an appointment under [section 88A(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act as an inspector, is, at the commencement of this section, a member of the Law Society inspectorate both—
 
-- (a) continues to be, subject to his or her terms and conditions of employment and to subsection [(6)](#DLM367866) of this section, a member of that inspectorate; and
-- (b) is deemed to be, subject to his or her terms and conditions of employment and to subsection [(6)](#DLM367866) of this section, a member of the Law Society inspectorate established by the New Zealand Law Society pursuant to regulations made under section [115](#DLM366145) of this Act.
+- (a) continues to be, subject to his or her terms and conditions of employment and to subsection (6) of this section, a member of that inspectorate; and
+- (b) is deemed to be, subject to his or her terms and conditions of employment and to subsection (6), a member of the Law Society inspectorate established by the New Zealand Law Society pursuant to regulations made under [section 115](#DLM366145) of this Act.
 
-(2) An inspector continued in office by subsection [(1)(a)](#DLM367866) of this section may, in relation to any complaints made or proceedings commenced or reviews or investigations begun before the commencement of this Act, discharge his or her functions and duties under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and any regulations made under section [91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act.
+(2) An inspector continued in office by subsection (1)(a) may, in relation to any complaints made or proceedings commenced or reviews or investigations begun before the commencement of this Act, discharge his or her functions and duties under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and any regulations made under [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act.
 
-(3) For the purposes of subsection [(2)](#DLM367866) of this section, each inspector to whom that subsection applies has all necessary powers and may exercise, despite the repeals effected by this Act, the rights and powers conferred on the Law Society inspectorate by any regulations made, before the commencement of this section, under section [91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+(3) For the purposes of subsection (2), each inspector to whom that subsection applies has all necessary powers and may exercise, despite the repeals effected by this Act, the rights and powers conferred on the Law Society inspectorate by any regulations made, before the commencement of this section, under [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
 
-(4) Subsections [(4) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of section 88A of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) continue, despite the repeal of that Act, to have effect in relation to any person continued in office by subsection [(1)](#DLM367866) of this section.
+(4) Subsections (4) to (6) of [section 88A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 continue, despite the repeal of that Act, to have effect in relation to any person continued in office by subsection (1) of this section.
 
-(5) The Law Society inspectorate continued in office by subsection [(1)](#DLM367866) of this section must report on its operations to the Council of the New Zealand Law Society at such times and in such form as may from time to time be required by that Council.
+(5) The Law Society inspectorate continued in office by subsection (1) must report on its operations to the Council of the New Zealand Law Society at such times and in such form as may from time to time be required by that Council.
 
-(6) The New Zealand Law Society may remove from the office to which subsection [(1)(a)](#DLM367866) of this section relates or from the office to which subsection [(1)(b)](#DLM367866) of this section relates or from both any inspector continued in office by subsection [(1)](#DLM367866) of this section.
+(6) The New Zealand Law Society may remove from the office to which subsection (1)(a) relates or from the office to which subsection (1)(b) relates or from both any inspector continued in office by subsection (1).
 
-(7) The repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) does not affect the liability of any person to pay any fee that, at the commencement of this section, is payable by that person pursuant to a resolution made under section [88A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act.
+(7) The repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) does not affect the liability of any person to pay any fee that, at the commencement of this section, is payable by that person pursuant to a resolution made under [section 88A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act.
 
 ### Transitional provisions relating to Solicitors' Fidelity Guarantee Fund
 
@@ -6316,13 +6299,13 @@ If any proceedings to which section [353](#DLM367856) of this Act applies have n
 
 #### 363 Continuation of Part 9 of Law Practitioners Act 1982
 
-Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by section [349](#DLM367851), the provisions of Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and of the [Solicitors' Guarantee Fund Rules 1936](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1936/60-solicitors-guarantee-fund-rules-1936.md) (SR 1936/60) are, subject to sections [364 to 369](#DLM367869), to continue to be in force until section [370](#DLM367875) of this Act comes into force.
+Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by [section 349](#DLM367851), the provisions of [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 and of the [Solicitors' Guarantee Fund Rules 1936](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1936/60-solicitors-guarantee-fund-rules-1936.md) (SR 1936/60) are, subject to [sections 364 to 369](#DLM367869), to continue to be in force until [section 370](#DLM367875) comes into force.
 
 <a id="DLM367869"></a>
 
 #### 364 Money payable into Solicitors' Fidelity Guarantee Fund
 
-For the purposes of section [363](#DLM367868), section [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) must be read as if, for paragraphs [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and [(aa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), there were substituted the following paragraphs:
+For the purposes of [section 363](#DLM367868), [section 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 must be read as if, for paragraphs (a) and (aa), there were substituted the following paragraphs:
 
 > - (aa) all sums standing to the credit of the fund on the repeal of the Law Practitioners Act 1982 by section 349 of the Lawyers and Conveyancers Act 2006:
 > - (a) all sums paid to or on account of the fund by solicitors, either as annual contributions or as levies, in accordance with this Part of this Act:
@@ -6335,9 +6318,9 @@ For the purposes of section [363](#DLM367868), section [160](https://github.com/
 
 (1) No person has any claim against the Solicitors' Fidelity Guarantee Fund in relation to any theft committed on or after the date on which the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) takes effect.
 
-(2) No person has any claim against the Solicitors' Fidelity Guarantee Fund in respect of any theft committed before the date on which the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) takes effect unless that person has, on or before the last date for submitting claims, given notice of the claim in writing to the Council of the New Zealand Law Society or to the Management Committee appointed under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+(2) No person has any claim against the Solicitors' Fidelity Guarantee Fund in respect of any theft committed before the date on which the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) takes effect unless that person has, on or before the last date for submitting claims, given notice of the claim in writing to the Council of the New Zealand Law Society or to the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
 
-(3) The last date for submitting a claim is the last day of the period of 12 months beginning with the date on which a report under section [367](#DLM367872) is submitted by the New Zealand Law Society to the Minister.
+(3) The last date for submitting a claim is the last day of the period of 12 months beginning with the date on which a report under [section 367](#DLM367872) is submitted by the New Zealand Law Society to the Minister.
 
 <a id="DLM367871"></a>
 
@@ -6345,65 +6328,65 @@ For the purposes of section [363](#DLM367868), section [160](https://github.com/
 
 (1) The New Zealand Law Society must give public notice of the last date for submitting any claim against the Solicitors' Fidelity Guarantee Fund in respect of any theft committed before the date on which the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) takes effect.
 
-(2) The public notice under subsection [(1)](#DLM367871) must be given at least twice before that last date, the first such notice being given not less than 3 months before that date and the second being given not more than 1 month and not less than 14 days before that date.
+(2) The public notice under subsection (1) must be given at least twice before that last date, the first such notice being given not less than 3 months before that date and the second being given not more than 1 month and not less than 14 days before that date.
 
 <a id="DLM367872"></a>
 
 #### 367 Winding up of Solicitors' Fidelity Guarantee Fund
 
-(1) If the Council of the New Zealand Law Society or the Management Committee appointed under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) forms the opinion that all claims against the Solicitors' Fidelity Guarantee Fund that it is aware of have been received and fully dealt with, it must submit a report to the Minister stating that opinion and outlining the reasons for that opinion.
+(1) If the Council of the New Zealand Law Society or the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 forms the opinion that all claims against the Solicitors' Fidelity Guarantee Fund that it is aware of have been received and fully dealt with, it must submit a report to the Minister stating that opinion and outlining the reasons for that opinion.
 
-(2) If, in the period of 12 months beginning with the date on which the Council of the New Zealand Law Society or the Management Committee appointed under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) submits a report under subsection [(1)](#DLM367872), further claims against the Solicitors' Fidelity Guarantee Fund are submitted to the Council or the Committee, it must receive, and deal with, those claims.
+(2) If, in the period of 12 months beginning with the date on which the Council of the New Zealand Law Society or the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 submits a report under subsection (1), further claims against the Solicitors' Fidelity Guarantee Fund are submitted to the Council or the Committee, it must receive, and deal with, those claims.
 
-(3) After the expiration of the period of 12 months referred to in subsection [(2)](#DLM367872), the Council of the New Zealand Law Society and the Management Committee appointed under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) must decline to receive any further claims against the Solicitors' Fidelity Guarantee Fund.
+(3) After the expiration of the period of 12 months referred to in subsection (2), the Council of the New Zealand Law Society and the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 must decline to receive any further claims against the Solicitors' Fidelity Guarantee Fund.
 
 (4) If—
 
-- (a) no further claims against the Solicitor's Fidelity Guarantee Fund are received in the period referred to in subsection [(2)](#DLM367872); or
-- (b) the Council of the New Zealand Law Society or the Management Committee appointed under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) has fully dealt with any further claims against the Solicitor's Fidelity Guarantee Fund that were received in the period referred to in subsection [(2)](#DLM367872),—
+- (a) no further claims against the Solicitor's Fidelity Guarantee Fund are received in the period referred to in subsection (2); or
+- (b) the Council of the New Zealand Law Society or the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 has fully dealt with any further claims against the Solicitor's Fidelity Guarantee Fund that were received in the period referred to in subsection (2),—
 
 the New Zealand Law Society must so inform the Minister and submit to the Minister its final report and final audited accounts in respect of the Fund.
 
 (5) The Minister may, on receiving that report and those accounts, recommend to the Governor-General the making of an Order in Council declaring that the Solicitors' Fidelity Guarantee Fund is deemed to be wound up.
 
-(6) The Order in Council made under subsection [(5)](#DLM367872) must specify the date on which it comes into force.
+(6) The Order in Council made under subsection (5) must specify the date on which it comes into force.
 
 <a id="DLM367873"></a>
 
 #### 368 Completion of determination of claim
 
-(1) For the purposes of section [367](#DLM367872), a claim is fully dealt with when—
+(1) For the purposes of [section 367](#DLM367872), a claim is fully dealt with when—
 
-- (a) the Council of the New Zealand Law Society or the Management Committee within the meaning of Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) has notified a claimant of its final determination in relation to the claim; and
+- (a) the Council of the New Zealand Law Society or the Management Committee within the meaning of [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 has notified a claimant of its final determination in relation to the claim; and
 - (b) either—
-  - (i) the claimant does not, in the manner prescribed by subsection [(2)](#DLM367873) or subsection [(3)](#DLM367873), lodge an objection to the determination within 90 days after the date on which a copy of the determination is given to the claimant; or
-  - (ii) any objection lodged, in the manner prescribed by subsection [(2)](#DLM367873) or subsection [(3)](#DLM367873), is finally disposed of.
+  - (i) the claimant does not, in the manner prescribed by subsection (2) or subsection (3), lodge an objection to the determination within 90 days after the date on which a copy of the determination is given to the claimant; or
+  - (ii) any objection lodged, in the manner prescribed by subsection (2) or subsection (3), is finally disposed of.
 
 (2) If, before a copy of the determination is given to the claimant, the claimant has commenced proceedings against the New Zealand Law Society in relation to the claim, the claimant may,—
 
 - (a) if the originating document in relation to the proceedings has been served on the New Zealand Law Society before the copy of the determination is given to the claimant, lodge an objection to the determination only by serving on the New Zealand Law Society a written notice stating that the claimant both objects to the determination and intends to proceed with the proceedings; or
 - (b) if the originating document in relation to the proceedings has not been served on the New Zealand Law Society before the copy of the determination is given to the claimant, lodge an objection to the determination only by serving that document on the New Zealand Law Society.
 
-(3) In any case to which subsection [(2)](#DLM367873) does not apply, the claimant may lodge an objection to the determination only by commencing proceedings against the New Zealand Law Society in relation to the claim and serving a copy of the originating document in relation to those proceedings on that society.
+(3) In any case to which subsection (2) does not apply, the claimant may lodge an objection to the determination only by commencing proceedings against the New Zealand Law Society in relation to the claim and serving a copy of the originating document in relation to those proceedings on that society.
 
-(4) If the claimant lodges, in accordance with subsection [(2)](#DLM367873) or subsection [(3)](#DLM367873), an objection to the determination, the determination is not to be treated as having been fully dealt with until the proceedings commenced by the claimant have been finally disposed of or discontinued.
+(4) If the claimant lodges, in accordance with subsection (2) or subsection (3), an objection to the determination, the determination is not to be treated as having been fully dealt with until the proceedings commenced by the claimant have been finally disposed of or discontinued.
 
 <a id="DLM367874"></a>
 
 #### 369 Application of Solicitors' Fidelity Guarantee Fund on winding up
 
-(1) From the commencement of the date on which the Solicitors' Fidelity Guarantee Fund is deemed to be wound up, any remaining assets of the fund cease to be held by the New Zealand Law Society in trust for the purposes appearing in Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and must be applied by the New Zealand Law Society in accordance with subsection [(2)](#DLM367874).
+(1) From the commencement of the date on which the Solicitors' Fidelity Guarantee Fund is deemed to be wound up, any remaining assets of the fund cease to be held by the New Zealand Law Society in trust for the purposes appearing in [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 and must be applied by the New Zealand Law Society in accordance with subsection (2).
 
 (2) The residue of the fund and any other money produced by the realisation of the other remaining assets of the fund must be applied as follows:
 
 - (a) one-third must be paid into the Lawyers' Fidelity Fund to be held and applied as part of that fund:
-- (b) the other two-thirds must be held in trust by the New Zealand Law Society to be applied by that society in carrying out its functions under section [66](#DLM365788) (representative functions).
+- (b) the other two-thirds must be held in trust by the New Zealand Law Society to be applied by that society in carrying out its functions under [section 66](#DLM365788) (representative functions).
 
 <a id="DLM367875"></a>
 
 #### 370 Repeal of provisions relating to Solicitors' Fidelity Guarantee Fund
 
-(1) Sections [363 to 369](#DLM367868) of this Act are repealed.
+(1) [Sections 363 to 369](#DLM367868) are repealed.
 
 (2) This section comes into force on a date to be appointed by the Governor-General by Order in Council.
 
@@ -6436,81 +6419,81 @@ Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmc
 
 #### 373 Assets and liabilities of District Law Societies
 
-(1) If the members of any District Law Society to which section [372](#DLM367879) applies resolve, before the close of the period of 6 months beginning with the date of the commencement of this section, that the assets and liabilities of the society become those of a society which is incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) and which is named in the resolution, those assets and liabilities become, as from the close of that period, assets and liabilities of that incorporated society if, as at the close of that period, the assets of the District Law Society exceed its liabilities.
+(1) If the members of any District Law Society to which [section 372](#DLM367879) applies resolve, before the close of the period of 6 months beginning with the date of the commencement of this section, that the assets and liabilities of the society become those of a society which is incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) and which is named in the resolution, those assets and liabilities become, as from the close of that period, assets and liabilities of that incorporated society if, as at the close of that period, the assets of the District Law Society exceed its liabilities.
 
-(2) If the assets and liabilities of a District Law Society to which section [372](#DLM367879) applies do not, under subsection [(1)](#DLM367880) of this section, become, as from the close of the period of 6 months beginning with the date of the commencement of this section, those of an incorporated society, those assets and liabilities become, as from the close of that period, assets and liabilities of the New Zealand Law Society.
+(2) If the assets and liabilities of a District Law Society to which [section 372](#DLM367879) applies do not, under subsection (1) of this section, become, as from the close of the period of 6 months beginning with the date of the commencement of this section, those of an incorporated society, those assets and liabilities become, as from the close of that period, assets and liabilities of the New Zealand Law Society.
 
-(3) The assets vested by subsection [(1)](#DLM367880) in an incorporated society do not include any records of the kind referred to in section [379(1)](#DLM367886).
+(3) The assets vested by subsection (1) in an incorporated society do not include any records of the kind referred to in [section 379(1)](#DLM367886).
 
 <a id="DLM367881"></a>
 
 #### 374 Power to transfer assets of District Law Society library
 
-(1) A District Law Society to which section [372](#DLM367879) applies may, before the close of the period of 6 months specified in section [373(1)](#DLM367880), transfer to any body specified in subsection [(2)](#DLM367881) of this section any assets of the law library provided and maintained by that District Law Society under section [26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+(1) A District Law Society to which [section 372](#DLM367879) applies may, before the close of the period of 6 months specified in [section 373(1)](#DLM367880), transfer to any body specified in subsection (2) of this section any assets of the law library provided and maintained by that District Law Society under [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
 
-(2) The bodies to which assets may be transferred under subsection [(1)](#DLM367881) are as follows:
+(2) The bodies to which assets may be transferred under subsection (1) are as follows:
 
-- (a) a District Law Society to which section [372](#DLM367879) applies:
-- (b) an incorporated society named in a resolution passed under section [373(1)](#DLM367880)—
+- (a) a District Law Society to which [section 372](#DLM367879) applies:
+- (b) an incorporated society named in a resolution passed under [section 373(1)](#DLM367880)—
   - (i) by the members of the District Law Society by which the transfer is made; or
-  - (ii) by the members of any other District Law Society to which section [372](#DLM367879) applies:
+  - (ii) by the members of any other District Law Society to which [section 372](#DLM367879) applies:
 - (c) the New Zealand Law Society.
 
-(3) Subject to subsections [(4)](#DLM367881) and [(5)](#DLM367881), a transfer made under subsection [(1)](#DLM367881) by a District Law Society may be made—
+(3) Subject to subsections (4) and (5), a transfer made under subsection (1) by a District Law Society may be made—
 
 - (a) with or without consideration or for an inadequate consideration, and upon such terms and conditions as may be agreed upon between the District Law Society and the body to which the assets are being transferred; and
-- (b) whether or not the members of the District Law Society have passed a resolution under section [373(1)](#DLM367880).
+- (b) whether or not the members of the District Law Society have passed a resolution under [section 373(1)](#DLM367880).
 
-(4) A transfer may be made under subsection [(1)](#DLM367881) by a District Law Society only if its assets—
+(4) A transfer may be made under subsection (1) by a District Law Society only if its assets—
 
 - (a) exceed its liabilities; and
 - (b) will, at the time when the transfer takes effect, exceed its liabilities.
 
-(5) A transfer made under subsection [(1)](#DLM367881) does not operate to affect the rights existing at the time of the transfer of any creditor of the District Law Society, whether secured or unsecured, and such rights are, if necessary, to enure against the transferee.
+(5) A transfer made under subsection (1) does not operate to affect the rights existing at the time of the transfer of any creditor of the District Law Society, whether secured or unsecured, and such rights are, if necessary, to enure against the transferee.
 
 <a id="DLM367882"></a>
 
 #### 375 Power of incorporated society to provide law library
 
-(1) If the assets of a District Law Society that become, under section [373(1)](#DLM367880), the assets of an incorporated society named in a resolution made under section [373(1)](#DLM367880) include the assets of a law library provided and maintained by a District Law Society under section [26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), the incorporated society so named may continue to provide and maintain law libraries in such towns in New Zealand as the governing body of that incorporated society directs.
+(1) If the assets of a District Law Society that become, under [section 373(1)](#DLM367880), the assets of an incorporated society named in a resolution made under section 373(1) include the assets of a law library provided and maintained by a District Law Society under [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982, the incorporated society so named may continue to provide and maintain law libraries in such towns in New Zealand as the governing body of that incorporated society directs.
 
-(2) Every library provided and maintained under subsection [(1)](#DLM367882) is to be for the use of the High Court and such other courts as the governing body of the incorporated society so named directs, and of lawyers, and must be managed as that governing body directs.
+(2) Every library provided and maintained under subsection (1) is to be for the use of the High Court and such other courts as the governing body of the incorporated society so named directs, and of lawyers, and must be managed as that governing body directs.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 26(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM367883"></a>
 
 #### 376 Power to contribute to funding of law libraries
 
-(1) The New Zealand Law Society may from time to time, in the period of 5 years beginning with the close of the period of 6 months referred to in section [373(1)](#DLM367880), contribute to the funding of law libraries provided and maintained under section [375(1)](#DLM367882).
+(1) The New Zealand Law Society may from time to time, in the period of 5 years beginning with the close of the period of 6 months referred to in [section 373(1)](#DLM367880), contribute to the funding of law libraries provided and maintained under [section 375(1)](#DLM367882).
 
-(2) For the purposes of sections [67](#DLM365790), [73(3)](#DLM365796), and [74](#DLM365797), the exercise by the New Zealand Law Society in the period referred to in subsection [(1)](#DLM367883) of the power conferred on that Society by that subsection is deemed to be the exercise by that Society of a regulatory power.
+(2) For the purposes of [sections 67](#DLM365790), [73(3)](#DLM365796), and [74](#DLM365797), the exercise by the New Zealand Law Society in the period referred to in subsection (1) of the power conferred on that Society by that subsection is deemed to be the exercise by that Society of a regulatory power.
 
 <a id="DLM367884"></a>
 
 #### 377 Members to have no right to property on dissolution of incorporated society
 
-(1) If, under section [373(1)](#DLM367880), assets and liabilities of a District Law Society become assets and liabilities of an incorporated society, the members of that incorporated society may not divide between them, on the dissolution of that incorporated society, all or any of its property.
+(1) If, under [section 373(1)](#DLM367880), assets and liabilities of a District Law Society become assets and liabilities of an incorporated society, the members of that incorporated society may not divide between them, on the dissolution of that incorporated society, all or any of its property.
 
-(2) Nothing in the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the rules of an incorporated society limits subsection [(1)](#DLM367884).
+(2) Nothing in the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the rules of an incorporated society limits subsection (1).
 
 <a id="DLM367885"></a>
 
 #### 378 Consequential provisions in relation to assets, money, and property
 
-(1) Where, under section [373](#DLM367880), assets of a District Law Society become assets of an incorporated society or the New Zealand Law Society,—
+(1) Where, under [section 373](#DLM367880), assets of a District Law Society become assets of an incorporated society or the New Zealand Law Society,—
 
-- (a) any real and personal property of that District Law Society that becomes, as from the close of the period of 6 months beginning with the date of the commencement of section [373](#DLM367880), an asset of an incorporated society or the New Zealand Law Society, vests, as from the close of that period, in the incorporated society or the New Zealand Law Society, as the case may require, subject to all liabilities, charges, obligations, and trusts affecting that property; and
-- (b) all money payable to the District Law Society becomes, as from the close of the period of 6 months beginning with the date of the commencement of section [373](#DLM367880), payable to the incorporated society or the New Zealand Law Society, as the case may require; and
-- (c) all proceedings pending by or against the District Law Society may, as from the close of the period of 6 months beginning with the date of the commencement of section [373](#DLM367880), be carried on, completed, or enforced by or against the incorporated society or the New Zealand Law Society, as the case may require.
+- (a) any real and personal property of that District Law Society that becomes, as from the close of the period of 6 months beginning with the date of the commencement of [section 373](#DLM367880), an asset of an incorporated society or the New Zealand Law Society, vests, as from the close of that period, in the incorporated society or the New Zealand Law Society, as the case may require, subject to all liabilities, charges, obligations, and trusts affecting that property; and
+- (b) all money payable to the District Law Society becomes, as from the close of the period of 6 months beginning with the date of the commencement of [section 373](#DLM367880), payable to the incorporated society or the New Zealand Law Society, as the case may require; and
+- (c) all proceedings pending by or against the District Law Society may, as from the close of the period of 6 months beginning with the date of the commencement of [section 373](#DLM367880), be carried on, completed, or enforced by or against the incorporated society or the New Zealand Law Society, as the case may require.
 
-(2) The property vested by subsection [(1)](#DLM367885) in an incorporated society does not include any records of the kind referred to in section [379(1)](#DLM367886).
+(2) The property vested by subsection (1) in an incorporated society does not include any records of the kind referred to in [section 379(1)](#DLM367886).
 
 <a id="DLM367886"></a>
 
 #### 379 Records relating to regulatory activities
 
-(1) Every District Law Society to which section [372](#DLM367879) applies must, before it is dissolved by section [372(b)](#DLM367879), transfer to the New Zealand Law Society all records that are held by the District Law Society and relate to the regulatory activities of the District Law Society under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) or any corresponding former Act, including, in particular, all documents relating to—
+(1) Every District Law Society to which [section 372](#DLM367879) applies must, before it is dissolved by section 372(b), transfer to the New Zealand Law Society all records that are held by the District Law Society and relate to the regulatory activities of the District Law Society under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) or any corresponding former Act, including, in particular, all documents relating to—
 
 - (a) the admission and enrolment of barristers and solicitors:
 - (b) the striking off the roll, or the restoration to the roll, of the names of practitioners:
@@ -6520,17 +6503,17 @@ Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmc
 - (f) the suspension from practice of practitioners practising within the District Law Society's district:
 - (g) the payment of practising fees:
 - (h) the commission of offences against the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) or any corresponding former Act:
-- (i) the exercise under sections [70 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), or the corresponding provisions of any former Act, of the powers of the Council of the District Law Society:
-- (j) the operation of Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (which relates to intervention in solicitor's practice) or the corresponding provisions of any former Act:
-- (k) the operation of Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (which relates to solicitors' trust accounts), or the corresponding provisions of any former Act:
-- (l) the operation of Part [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (which relates to discipline within the legal profession) or the corresponding provisions of any former Act:
-- (m) the operation of Part [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (which relates to practitioners' costs) or the corresponding provisions of any former Act:
-- (n) the operation of Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (which relates to the Solicitors' Fidelity Guarantee Fund).
+- (i) the exercise under [sections 70 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982, or the corresponding provisions of any former Act, of the powers of the Council of the District Law Society:
+- (j) the operation of [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (which relates to intervention in solicitor's practice) or the corresponding provisions of any former Act:
+- (k) the operation of [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (which relates to solicitors' trust accounts), or the corresponding provisions of any former Act:
+- (l) the operation of [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (which relates to discipline within the legal profession) or the corresponding provisions of any former Act:
+- (m) the operation of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (which relates to practitioners' costs) or the corresponding provisions of any former Act:
+- (n) the operation of [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 (which relates to the Solicitors' Fidelity Guarantee Fund).
 
-(2) Where any records of the kind referred to in subsection [(1)](#DLM367886) are the property of a District Law Society, those records become the property of the New Zealand Law Society as from—
+(2) Where any records of the kind referred to in subsection (1) are the property of a District Law Society, those records become the property of the New Zealand Law Society as from—
 
-- (a) the date on which they are transferred to the New Zealand Law Society pursuant to subsection [(1)](#DLM367886); or
-- (b) if they are not transferred to the New Zealand Law Society before the dissolution of the District Law Society, as from the close of the period of 6 months beginning with the date of the commencement of section [372](#DLM367879).
+- (a) the date on which they are transferred to the New Zealand Law Society pursuant to subsection (1); or
+- (b) if they are not transferred to the New Zealand Law Society before the dissolution of the District Law Society, as from the close of the period of 6 months beginning with the date of the commencement of [section 372](#DLM367879).
 
 (3) In this section, **document** means a document in any form, whether signed or initialled or otherwise authenticated by its maker or not, and includes—
 
@@ -6538,23 +6521,23 @@ Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmc
 - (b) any information recorded or stored by means of any tape-recorder, computer, or other device, and any material subsequently derived from information so recorded or stored:
 - (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 - (d) any book, map, plan, graph, or drawing:
-- (e) any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced.
+- (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced.
 
 <a id="DLM367888"></a>
 
 #### 380 Administration of solicitor's trust account
 
-(1) If a District Law Society to which section [372](#DLM367879) applies holds, on the commencement of that section, any money received by that Society as the result of the exercise of its powers under section [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), or receives, after the commencement of that section, any money paid to it as the result of the service, before or after the commencement of that section, of a notice under section [82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act, that District Law Society, before it is dissolved under section [372(b)](#DLM367879), must, subject to any order of the High Court, pay that money to the New Zealand Law Society.
+(1) If a District Law Society to which [section 372](#DLM367879) applies holds, on the commencement of that section, any money received by that Society as the result of the exercise of its powers under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982, or receives, after the commencement of that section, any money paid to it as the result of the service, before or after the commencement of that section, of a notice under section 82(1) of that Act, that District Law Society, before it is dissolved under section 372(b), must, subject to any order of the High Court, pay that money to the New Zealand Law Society.
 
-(2) Any money paid to the New Zealand Law Society under subsection [(1)](#DLM367888) is to be held by that Society on the same basis as it was held by the District Law Society, and sections [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) are to continue to apply, with all necessary modifications, to any such money.
+(2) Any money paid to the New Zealand Law Society under subsection (1) is to be held by that Society on the same basis as it was held by the District Law Society, and [sections 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 are to continue to apply, with all necessary modifications, to any such money.
 
 <a id="DLM367889"></a>
 
 #### 381 Solicitor's records and documents
 
-(1) If a District Law Society to which section [372](#DLM367879) applies has in its possession, on the commencement of that section, any records, documents, or postal articles that have come into its possession through the exercise of its powers under section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), or if a District Law Society, to which section [372](#DLM367879) applies, takes possession, after the commencement of that section, of any records, documents, or postal articles in the exercise of its powers under section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), that District Law Society, before it is dissolved under section [372(b)](#DLM367879), must, subject to subsections [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of section 83 of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and to any order of the High Court, transfer all of those records, documents, and postal articles to the New Zealand Law Society.
+(1) If a District Law Society to which [section 372](#DLM367879) applies has in its possession, on the commencement of that section, any records, documents, or postal articles that have come into its possession through the exercise of its powers under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982, or if a District Law Society, to which section 372 applies, takes possession, after the commencement of that section, of any records, documents, or postal articles in the exercise of its powers under section 83 of the Law Practitioners Act 1982, that District Law Society, before it is dissolved under section 372(b), must, subject to subsections (5) and (6) of section 83 of the Law Practitioners Act 1982 and to any order of the High Court, transfer all of those records, documents, and postal articles to the New Zealand Law Society.
 
-(2) Any records, documents, or postal articles transferred to the New Zealand Law Society under subsection [(1)](#DLM367889) are to be held by that Society on the same basis as they were held by the District Law Society, and sections [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) are to continue to apply with all necessary modifications to any such records, documents, or postal articles.
+(2) Any records, documents, or postal articles transferred to the New Zealand Law Society under subsection (1) are to be held by that Society on the same basis as they were held by the District Law Society, and [sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 are to continue to apply with all necessary modifications to any such records, documents, or postal articles.
 
 <a id="DLM367890"></a>
 
@@ -6572,20 +6555,20 @@ Nothing effected or authorised by this Act—
 
 #### 383 Employees
 
-Where, under section [373](#DLM367880), assets and liabilities of a District Law Society become assets and liabilities of an incorporated society or the New Zealand Law Society, then, despite any other provision of this Act,—
+Where, under [section 373](#DLM367880), assets and liabilities of a District Law Society become assets and liabilities of an incorporated society or the New Zealand Law Society, then, despite any other provision of this Act,—
 
-- (a) as from the close of the period of 6 months beginning with the date of the commencement of section [373](#DLM367880), each employee of the District Law Society ceases to be an employee of the District Law Society and becomes an employee of the incorporated society or the New Zealand Law Society, as the case may require, but, for the purposes of every enactment, law, determination, contract, and agreement relating to the employment of each such employee, his or her contract of employment is to be treated as unbroken and the period of his or her service with the District Law Society is to be treated as a period of service with the incorporated society or the New Zealand Law Society, as the case may require; and
+- (a) as from the close of the period of 6 months beginning with the date of the commencement of [section 373](#DLM367880), each employee of the District Law Society ceases to be an employee of the District Law Society and becomes an employee of the incorporated society or the New Zealand Law Society, as the case may require, but, for the purposes of every enactment, law, determination, contract, and agreement relating to the employment of each such employee, his or her contract of employment is to be treated as unbroken and the period of his or her service with the District Law Society is to be treated as a period of service with the incorporated society or the New Zealand Law Society, as the case may require; and
 - (b) the terms and conditions of the employment of each transferred employee with the incorporated society or the New Zealand Law Society, as the case may require—
-  - (i) are, as from the close of the period of 6 months beginning with the date of the commencement of section [373](#DLM367880) (and thereafter until varied), to be identical with the terms and conditions of his or her employment with the District Law Society immediately before the close of that period and to be capable of variation in the same manner; and
+  - (i) are, as from the close of the period of 6 months beginning with the date of the commencement of [section 373](#DLM367880) (and thereafter until varied), to be identical with the terms and conditions of his or her employment with the District Law Society immediately before the close of that period and to be capable of variation in the same manner; and
   - (ii) are, subject to any enactment, law, or determination relating to those terms and conditions, also to be capable of variation in the same manner as the general terms and conditions of employment of other persons employed by the incorporated society or the New Zealand Law Society, as the case may require, are capable of variation; and
 - (c) a transferred employee is not entitled to receive any payment or other benefit by reason only of his or her ceasing by virtue of this Act to be an employee of the District Law Society; and
-- (d) nothing in this Act, other than paragraph [(c)](#DLM367891), affects any rights or liabilities under any provident, benefit, superannuation, or retirement fund or scheme relating to employees of the District Law Society.
+- (d) nothing in this Act, other than paragraph (c), affects any rights or liabilities under any provident, benefit, superannuation, or retirement fund or scheme relating to employees of the District Law Society.
 
 <a id="DLM367892"></a>
 
 #### 384 Final accounts of District Law Societies
 
-(1) Where the assets and liabilities of a District Law Society become, by virtue of section [373](#DLM367880), assets and liabilities of another body, that body must, as soon as practicable, after the close of the period of 6 months beginning with the date of the commencement of section [373](#DLM367880), cause to be prepared final accounts of that District Law Society as at the close of that period.
+(1) Where the assets and liabilities of a District Law Society become, by virtue of [section 373](#DLM367880), assets and liabilities of another body, that body must, as soon as practicable, after the close of the period of 6 months beginning with the date of the commencement of section 373, cause to be prepared final accounts of that District Law Society as at the close of that period.
 
 (2) If that body is an incorporated society, it must send a copy of the final accounts, together with a copy of the report of the auditor on those accounts, to the Minister and the New Zealand Law Society.
 
@@ -6603,7 +6586,7 @@ Unless the context otherwise requires, and subject to the provisions of this Act
 
 #### 386 Members of New Zealand Law Society
 
-Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by this Act, every person who, by virtue of section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act, is, at the commencement of this section, a member of the New Zealand Law Society continues to be, subject to this Act and the constitution of that society, a member of that society.
+Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by this Act, every person who, by virtue of [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act, is, at the commencement of this section, a member of the New Zealand Law Society continues to be, subject to this Act and the constitution of that society, a member of that society.
 
 <a id="DLM367896"></a>
 
@@ -6617,45 +6600,45 @@ Every person who, at the commencement of this section, holds office as President
 
 #### 388 Rights of landbrokers
 
-(1) This section applies to every person who, immediately before the date on which this Act received the Royal assent, held a licence as a landbroker under section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) This section applies to every person who, immediately before the date on which this Act received the Royal assent, held a licence as a landbroker under [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
 
-(2) A person to whom this section applies is entitled to be registered as a conveyancer if, within the period of 12 months beginning with the date of the coming into force of the rules that, as required by section [82](#DLM366108), provide for the registration of conveyancers, he or she makes an application under those rules for registration as a conveyancer and satisfies the person or body charged under those rules with considering that application that the applicant is both—
+(2) A person to whom this section applies is entitled to be registered as a conveyancer if, within the period of 12 months beginning with the date of the coming into force of the rules that, as required by [section 82](#DLM366108), provide for the registration of conveyancers, he or she makes an application under those rules for registration as a conveyancer and satisfies the person or body charged under those rules with considering that application that the applicant is both—
 
 - (a) a person to whom this section applies; and
 - (b) a fit and proper person to be registered as a conveyancer.
 
-(3) Every licence as a landbroker that is held under section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by a person to whom this section applies is, unless sooner revoked under section [232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act, cancelled as from the earlier of—
+(3) Every licence as a landbroker that is held under [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by a person to whom this section applies is, unless sooner revoked under [section 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act, cancelled as from the earlier of—
 
 - (a) the registration of that person as a conveyancer; or
-- (b) the close of the period of 12 months referred to in subsection [(2)](#DLM367898) of this section.
+- (b) the close of the period of 12 months referred to in subsection (2).
 
 (4) Nothing in this Act prevents a person to whom this section applies from acting as a landbroker in the period beginning with the date on which this Act received the Royal assent and ending with the earlier of—
 
 - (a) the registration of that person as a conveyancer; or
-- (b) the close of the period of 12 months referred to in subsection [(2)](#DLM367898) of this section.
+- (b) the close of the period of 12 months referred to in subsection (2).
 
-(5) Nothing in sections [32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) prevents a person to whom this section applies from carrying out, in the period beginning with the date on which this Act received the Royal assent and ending with the close of the period of 12 months referred to in subsection [(2)](#DLM367898) of this section, any of the following actions:
+(5) Nothing in [sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) prevents a person to whom this section applies from carrying out, in the period beginning with the date on which this Act received the Royal assent and ending with the close of the period of 12 months referred to in subsection (2), any of the following actions:
 
 - (a) providing conveyancing services in New Zealand and describing himself or herself as a conveyancing practitioner, conveyancer, or landbroker:
 - (b) using, in connection with his or her business, employment, or profession, any words, initials, abbreviations of words, symbols, or representations intended or likely to cause any other person to believe that the person is qualified to undertake conveyancing:
 - (c) providing conveyancing services to any other person for gain or reward.
 
-(6) A person to whom this section applies ceases to be such a person if his or her licence as a landbroker is revoked under section [232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(6) A person to whom this section applies ceases to be such a person if his or her licence as a landbroker is revoked under [section 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
 
 <a id="DLM367899"></a>
 
 #### 389 Repeal
 
-(1) Section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is repealed as from the close of the period of 12 months referred to in section [388(2)](#DLM367898).
+(1) [Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 is repealed as from the close of the period of 12 months referred to in [section 388(2)](#DLM367898).
 
 Section 67 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 is repealed as from the close of the period of 12 months after the date of commencement of the rules providing for the registration of conveyancers.
 
 [Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-(2) Sections [229 to 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) cease to apply to a person to whom they were applied by section [67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) on the earlier of—
+(2) [Sections 229 to 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 cease to apply to a person to whom they were applied by [section 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Lodgement) Amendment Act 2002 on the earlier of—
 
 - (a) the registration of that person as a conveyancer under this Act; or
-- (b) the close of the period of 12 months referred to in section [388(2)](#DLM367898).
+- (b) the close of the period of 12 months referred to in [section 388(2)](#DLM367898).
 
 ### Transitional provision relating to New Zealand Society of Conveyancers
 
@@ -6663,16 +6646,16 @@ Section 67 of the Land Transfer (Computer Registers and Electronic Lodgement) Am
 
 #### 390 Exercise of regulatory functions of New Zealand Society of Conveyancers
 
-(1) The Governor-General may, in any Order in Council that appoints a date for the commencement of the provisions of sections [79](#DLM366104), [81](#DLM366107), and [82](#DLM366108), provide that, for such period as is specified in the order, the New Zealand Law Society must, as if it were the New Zealand Society of Conveyancers, carry out the functions conferred on the New Zealand Society of Conveyancers by or under section [79](#DLM366104).
+(1) The Governor-General may, in any Order in Council that appoints a date for the commencement of the provisions of [sections 79](#DLM366104), [81](#DLM366107), and [82](#DLM366108), provide that, for such period as is specified in the order, the New Zealand Law Society must, as if it were the New Zealand Society of Conveyancers, carry out the functions conferred on the New Zealand Society of Conveyancers by or under section 79.
 
-(2) For the purpose of performing the functions conferred on it by an order made under subsection [(1)](#DLM368101), the New Zealand Law Society may, at any time in the period specified in the order, exercise any of the regulatory powers conferred on the New Zealand Society of Conveyancers by this Act (including, in particular, the powers conferred on that society by sections [81](#DLM366107) and [82](#DLM366108)).
+(2) For the purpose of performing the functions conferred on it by an order made under subsection (1), the New Zealand Law Society may, at any time in the period specified in the order, exercise any of the regulatory powers conferred on the New Zealand Society of Conveyancers by this Act (including, in particular, the powers conferred on that society by [sections 81](#DLM366107) and [82](#DLM366108)).
 
-(3) The period specified in the order made under subsection [(1)](#DLM368101)—
+(3) The period specified in the order made under subsection (1)—
 
-- (a) is to begin on the date appointed by that order for the commencement of sections [79](#DLM366104), [81](#DLM366107), and [82](#DLM366108); and
-- (b) subject to subsection [(4)](#DLM368101), is to end on such date as is specified in that order as the date on which that period is to end.
+- (a) is to begin on the date appointed by that order for the commencement of [sections 79](#DLM366104), [81](#DLM366107), and [82](#DLM366108); and
+- (b) subject to subsection (4), is to end on such date as is specified in that order as the date on which that period is to end.
 
-(4) The Governor-General may, from time to time, alter any period specified in the Order in Council made under subsection [(1)](#DLM368101) by appointing an earlier date or a later date for the end of that period.
+(4) The Governor-General may, from time to time, alter any period specified in the Order in Council made under subsection (1) by appointing an earlier date or a later date for the end of that period.
 
 ### Transitional provisions relating to Disciplinary Tribunal
 
@@ -6680,47 +6663,47 @@ Section 67 of the Land Transfer (Computer Registers and Electronic Lodgement) Am
 
 #### 391 Appointment of members of Disciplinary Tribunal
 
-(1) In respect of the period specified in subsection [(2)](#DLM368103), section [233](#DLM366786) is to have effect as if, for section [233(3)](#DLM366786), there were substituted the following subsection:
+(1) In respect of the period specified in subsection (2), [section 233](#DLM366786) is to have effect as if, for section 233(3), there were substituted the following subsection:
 
 > (3) The members appointed under section 228(e) are to be appointed by the Council of the New Zealand Law Society.
 
-(2) The period specified for the purposes of subsection [(1)](#DLM368103) is the period—
+(2) The period specified for the purposes of subsection (1) is the period—
 
-- (a) beginning with the date appointed for the commencement of section [233](#DLM366786); and
-- (b) ending, subject to section [393](#DLM368105), with the close of the period of 12 months beginning with the date specified in paragraph [(a)](#DLM368103).
+- (a) beginning with the date appointed for the commencement of [section 233](#DLM366786); and
+- (b) ending, subject to [section 393](#DLM368105), with the close of the period of 12 months beginning with the date specified in paragraph (a).
 
-(3) The expiry of the period specified for the purposes of subsection [(1)](#DLM368103) does not affect the term for which any person who, at any time in that period, was appointed, under section [233(3)](#DLM366786) (as set out in subsection [(1)](#DLM368103)) as a member of the Disciplinary Tribunal.
+(3) The expiry of the period specified for the purposes of subsection (1) does not affect the term for which any person who, at any time in that period, was appointed, under [section 233(3)](#DLM366786) (as set out in subsection (1)) as a member of the Disciplinary Tribunal.
 
 <a id="DLM368104"></a>
 
 #### 392 Quorum
 
-(1) In respect of the period specified in subsection [(2)](#DLM368104), this Act is to have effect, in relation to any proceedings before the Disciplinary Tribunal or a division of the Disciplinary Tribunal that relate to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former conveyancing firm or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm, as if—
+(1) In respect of the period specified in subsection (2), this Act is to have effect, in relation to any proceedings before the Disciplinary Tribunal or a division of the Disciplinary Tribunal that relate to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former conveyancing firm or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm, as if—
 
-- (a) in section [234(2)](#DLM366787), there were substituted for the words “an even number that is not less than 4”, the figure “2” ; and
-- (b) in section [235(1)](#DLM366788), there were substituted for the figure “5”, the figure “3” ; and
-- (c) in section [244(2)](#DLM366799), there were substituted for the figure “5”, the figure “3”.
+- (a) in [section 234(2)](#DLM366787), there were substituted for the words “an even number that is not less than 4”, the figure “2”; and
+- (b) in [section 235(1)](#DLM366788), there were substituted for the figure “5”, the figure “3”; and
+- (c) in [section 244(2)](#DLM366799), there were substituted for the figure “5”, the figure “3”.
 
-(2) The period specified for the purposes of subsection [(1)](#DLM368104) is the period—
+(2) The period specified for the purposes of subsection (1) is the period—
 
-- (a) beginning with the date appointed for the commencement of sections [234](#DLM366787), [235](#DLM366788), and [244](#DLM366799); and
-- (b) ending, subject to section [393](#DLM368105), with the close of the period of 12 months beginning with the date specified in paragraph [(a)](#DLM368104).
+- (a) beginning with the date appointed for the commencement of [sections 234](#DLM366787), [235](#DLM366788), and [244](#DLM366799); and
+- (b) ending, subject to [section 393](#DLM368105), with the close of the period of 12 months beginning with the date specified in paragraph (a).
 
 <a id="DLM368105"></a>
 
 #### 393 Power to alter period
 
-The Governor-General may from time to time by Order in Council alter the period specified for the purposes of section [391(1)](#DLM368103) or the period specified for the purposes of section [392(1)](#DLM368104) or both by appointing an earlier date or a later date for the end of the period.
+The Governor-General may from time to time by Order in Council alter the period specified for the purposes of [section 391(1)](#DLM368103) or the period specified for the purposes of [section 392(1)](#DLM368104) or both by appointing an earlier date or a later date for the end of the period.
 
 <a id="DLM368106"></a>
 
 ## Schedule 1 Provisions requiring appointment of agent to conduct sole practice or act as board of incorporated firm
 
-s [44](#DLM365759)
+[s 44](#DLM365759)
 
 <a id="DLM368107"></a>
 
-###### Appointment of agent to conduct sole practice or act as board of incorporated firm
+##### *Appointment of agent to conduct sole practice or act as board of incorporated firm*
 
 <a id="DLM368108"></a>
 
@@ -6740,64 +6723,64 @@ In this schedule,—
 
 **donor** means, in relation to a power of attorney given by a practitioner, the practitioner by whom or on whose behalf the power of attorney is given
 
-**power of attorney** means, in clauses [19 to 25](#DLM368134), a power of attorney given under clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120).
+**power of attorney** means, in [clauses 19 to 25](#DLM368134), a power of attorney given under [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368117"></a>
 
 #### 2 Appointment of agent to conduct sole practice of lawyer
 
-(1) Every lawyer to whom this schedule applies by virtue of section [44(1)(a)](#DLM365759) must, within 3 months after the date of the commencement of this clause or, as the case may require, the date of his or her commencing to be in practice in the way described in section [44(1)(a)](#DLM365759), give to some other barrister and solicitor or barristers and solicitors entitled to practise on his or her or their own account a power of attorney, in a form approved by the Council of the New Zealand Law Society, authorising him or her or them jointly or severally to exercise and perform in the donor's name, during the periods specified in clause [7](#DLM368122), the powers and duties specified in clause [9](#DLM368124).
+(1) Every lawyer to whom this schedule applies by virtue of [section 44(1)(a)](#DLM365759) must, within 3 months after the date of the commencement of this clause or, as the case may require, the date of his or her commencing to be in practice in the way described in section 44(1)(a), give to some other barrister and solicitor or barristers and solicitors entitled to practise on his or her or their own account a power of attorney, in a form approved by the Council of the New Zealand Law Society, authorising him or her or them jointly or severally to exercise and perform in the donor's name, during the periods specified in [clause 7](#DLM368122), the powers and duties specified in [clause 9](#DLM368124).
 
-(2) Before a power of attorney is given under subclause [(1)](#DLM368117), the written consent of the intended donee must be obtained.
+(2) Before a power of attorney is given under subclause (1), the written consent of the intended donee must be obtained.
 
-(3) A power of attorney given before the date of the commencement of this clause under section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by a solicitor practising on his or her own account without partners must, if it is in force at that date and otherwise conforms to the provisions of this clause and of clauses [6 to 9](#DLM368121) (other than those of clause [7(c)](#DLM368122)), be deemed—
+(3) A power of attorney given before the date of the commencement of this clause under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 by a solicitor practising on his or her own account without partners must, if it is in force at that date and otherwise conforms to the provisions of this clause and of [clauses 6 to 9](#DLM368121) (other than those of [clause 7(c)](#DLM368122)), be deemed—
 
-- (a) to have been duly given under subclause [(1)](#DLM368117) of this clause; and
-- (b) to extend and apply in respect of the periods specified in clause [7](#DLM368122) and the powers and duties specified in clause [9](#DLM368124).
+- (a) to have been duly given under subclause (1) of this clause; and
+- (b) to extend and apply in respect of the periods specified in [clause 7](#DLM368122) and the powers and duties specified in [clause 9](#DLM368124).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(1), (5), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368118"></a>
 
 #### 3 Appointment of person or persons to act as board of incorporated law firm
 
-(1) Every lawyer to whom this schedule applies by virtue of section [44(1)(b)](#DLM365759) must, within 3 months after the date on which he or she becomes the only director of an incorporated law firm, give to some other barrister and solicitor or barristers and solicitors entitled to practise on his or her or their own account a power of attorney, in a form approved by the Council of the New Zealand Law Society, authorising him or her or them to exercise and perform, during the periods specified in clause [8](#DLM368123), the powers and duties specified in clause [10](#DLM368125).
+(1) Every lawyer to whom this schedule applies by virtue of [section 44(1)(b)](#DLM365759) must, within 3 months after the date on which he or she becomes the only director of an incorporated law firm, give to some other barrister and solicitor or barristers and solicitors entitled to practise on his or her or their own account a power of attorney, in a form approved by the Council of the New Zealand Law Society, authorising him or her or them to exercise and perform, during the periods specified in [clause 8](#DLM368123), the powers and duties specified in [clause 10](#DLM368125).
 
-(2) Before a power of attorney is given under subclause [(1)](#DLM368118), the written consent of the intended donee must be obtained.
+(2) Before a power of attorney is given under subclause (1), the written consent of the intended donee must be obtained.
 
 <a id="DLM368119"></a>
 
 #### 4 Appointment of agent to conduct sole practice of conveyancing practitioner
 
-(1) Every conveyancing practitioner to whom this schedule applies by virtue of section [44(1)(c)](#DLM365759) must, within 3 months after the date of the commencement of this clause or, as the case may require, the date of his or her commencing to be in practice in the way described in section [44(1)(c)](#DLM365759), give to some other conveyancing practitioner or conveyancing practitioners entitled to practise on his or her or their own account a power of attorney, in a form approved by the Council of the New Zealand Society of Conveyancers, authorising him or her or them jointly or severally to exercise and perform in the donor's name, during the periods specified in clause [7](#DLM368122), the powers and duties specified in clause [9](#DLM368124).
+(1) Every conveyancing practitioner to whom this schedule applies by virtue of [section 44(1)(c)](#DLM365759) must, within 3 months after the date of the commencement of this clause or, as the case may require, the date of his or her commencing to be in practice in the way described in section 44(1)(c), give to some other conveyancing practitioner or conveyancing practitioners entitled to practise on his or her or their own account a power of attorney, in a form approved by the Council of the New Zealand Society of Conveyancers, authorising him or her or them jointly or severally to exercise and perform in the donor's name, during the periods specified in [clause 7](#DLM368122), the powers and duties specified in [clause 9](#DLM368124).
 
-(2) Before a power of attorney is given under subclause [(1)](#DLM368119), the written consent of the intended donee must be obtained.
+(2) Before a power of attorney is given under subclause (1), the written consent of the intended donee must be obtained.
 
 <a id="DLM368120"></a>
 
 #### 5 Appointment of person or persons to act as board of incorporated conveyancing firm
 
-(1) Every conveyancing practitioner to whom this schedule applies by virtue of section [44(1)(d)](#DLM365759) must, within 3 months after the date on which he or she becomes the only director of an incorporated conveyancing firm, give to some other conveyancing practitioner or conveyancing practitioners entitled to practise on his or her or their own account a power of attorney, in a form approved by the Council of the New Zealand Society of Conveyancers, authorising him or her or them to exercise and perform, during the periods specified in clause [8](#DLM368123), the powers and duties specified in clause [10](#DLM368125).
+(1) Every conveyancing practitioner to whom this schedule applies by virtue of [section 44(1)(d)](#DLM365759) must, within 3 months after the date on which he or she becomes the only director of an incorporated conveyancing firm, give to some other conveyancing practitioner or conveyancing practitioners entitled to practise on his or her or their own account a power of attorney, in a form approved by the Council of the New Zealand Society of Conveyancers, authorising him or her or them to exercise and perform, during the periods specified in [clause 8](#DLM368123), the powers and duties specified in [clause 10](#DLM368125).
 
-(2) Before a power of attorney is given under subsection [(1)](#DLM368120), the written consent of the intended donee must be obtained.
+(2) Before a power of attorney is given under subsection (1), the written consent of the intended donee must be obtained.
 
 <a id="DLM368121"></a>
 
 #### 6 Appointment of alternates
 
-(1) A power of attorney given under clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) must also appoint a barrister and solicitor or barristers and solicitors entitled to practise on his, her, or their own account as an alternate or alternates, who must exercise the powers and duties of the donee in any case where the donee is for the time being unable or unwilling to act.
+(1) A power of attorney given under [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) must also appoint a barrister and solicitor or barristers and solicitors entitled to practise on his, her, or their own account as an alternate or alternates, who must exercise the powers and duties of the donee in any case where the donee is for the time being unable or unwilling to act.
 
-(2) A power of attorney given under clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120) must also appoint a conveyancing practitioner or conveyancing practitioners entitled to practise on his, her, or their own account as an alternate or alternates, who must exercise the powers and duties of the donee in any case where the donee is for the time being unable or unwilling to act.
+(2) A power of attorney given under [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120) must also appoint a conveyancing practitioner or conveyancing practitioners entitled to practise on his, her, or their own account as an alternate or alternates, who must exercise the powers and duties of the donee in any case where the donee is for the time being unable or unwilling to act.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368122"></a>
 
 #### 7 Periods for which power of attorney under clause 2(1) or clause 4(1) are given
 
-The periods for which the power of attorney (referred to in clause [2(1)](#DLM368117) or clause [4(1)](#DLM368119)) must be given are—
+The periods for which the power of attorney (referred to in [clause 2(1)](#DLM368117) or [clause 4(1)](#DLM368119)) must be given are—
 
 - (a) any current or future period or periods during which the donor is wholly or partially incapacitated and unable, by reason of his or her mental or physical condition, to conduct his or her practice; and
 - (b) any current or future period or periods during which the donor is absent from his or her practice; and
@@ -6808,13 +6791,13 @@ The periods for which the power of attorney (referred to in clause [2(1)](#DLM36
 - (g) if the donor, being a lawyer, has his or her name struck off the roll, then, subject to the consent of the Council of the New Zealand Law Society being obtained at that time to the operation of the power of attorney, the period from the date on which the name is so struck off until the practice is lawfully disposed of; and
 - (h) if the donor, being a conveyancing practitioner, has his or her registration cancelled, then, subject to the consent of the Council of the New Zealand Society of Conveyancers being obtained at that time to the operation of the power of attorney, the period from the date on which the registration is cancelled until the practice is lawfully disposed of.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368123"></a>
 
 #### 8 Periods for which power of attorney under clause 3(1) or clause 5(1) are given
 
-The periods for which the power of attorney (referred to in clause [3(1)](#DLM368118) or clause [5(1)](#DLM368120)) must be given are—
+The periods for which the power of attorney (referred to in [clause 3(1)](#DLM368118) or [clause 5(1)](#DLM368120)) must be given are—
 
 - (a) any current or future period or periods during which the donor is wholly or partially incapacitated and unable, by reason of his or her mental or physical condition, to be actively involved in the provision of regulated services by an incorporated firm of which the donor is the only director; and
 - (b) any current or future period or periods during which the donor is, by reason of his or her absence, unable to be actively involved in the provision of regulated services by an incorporated firm of which the donor is the only director; and
@@ -6829,92 +6812,92 @@ The periods for which the power of attorney (referred to in clause [3(1)](#DLM36
 
 #### 9 Powers and duties under power of attorney given by sole practitioner
 
-(1) The powers and duties authorised to be exercised and performed by the donee of a power of attorney referred to in clause [2(1)](#DLM368117) or clause [4(1)](#DLM368119) are—
+(1) The powers and duties authorised to be exercised and performed by the donee of a power of attorney referred to in [clause 2(1)](#DLM368117) or [clause 4(1)](#DLM368119) are—
 
 - (a) to conduct the donor's practice; and
 - (b) to operate the donor's trust account or accounts; and
-- (c) if the case is one to which clause [7(g)](#DLM368122) or clause [7(h)](#DLM368122) applies, to dispose of the donor's practice; and
+- (c) if the case is one to which [clause 7(g) or clause 7(h)](#DLM368122) applies, to dispose of the donor's practice; and
 - (d) to do all things necessary for, or incidental to, the exercise of those powers—
 
 in accordance with, and subject to, this Act and all rules and regulations made under this Act.
 
-(2) This clause is subject to clause [21](#DLM368136).
+(2) This clause is subject to [clause 21](#DLM368136).
 
-1983 No 123 s 70(4)
+1983 No 123 [s 70(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368125"></a>
 
 #### 10 Powers and duties under power of attorney given by only director of incorporated firm
 
-(1) The powers and duties authorised to be exercised and performed by the donee of a power of attorney referred to in clause [3(1)](#DLM368118) or clause [5(1)](#DLM368120) are—
+(1) The powers and duties authorised to be exercised and performed by the donee of a power of attorney referred to in [clause 3(1)](#DLM368118) or [clause 5(1)](#DLM368120) are—
 
 - (a) to act as the board of the incorporated firm; and
 - (b) to become actively involved in the provision by the incorporated firm of regulated services; and
 - (c) to perform the duties of the donor in respect of the incorporated firm's trust account or accounts; and
-- (d) if the case is one to which clause [8(g)](#DLM368123) or clause [8(h)](#DLM368123) applies, to dispose of the donor's shares in the incorporated firm; and
+- (d) if the case is one to which [clause 8(g) or clause 8(h)](#DLM368123) applies, to dispose of the donor's shares in the incorporated firm; and
 - (e) to do all things necessary for, or incidental to, the exercise of those powers—
 
 in accordance with, and subject to, this Act and all rules and regulations made under this Act.
 
-(2) This clause is subject to clause [21](#DLM368136).
+(2) This clause is subject to [clause 21](#DLM368136).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368126"></a>
 
 #### 11 Expenses and remuneration of donee
 
-All costs, charges, and expenses incurred by the donee of a power of attorney referred to in clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120), or an alternate of such a donee, in the exercise of the donee's powers under the power of attorney (including such reasonable remuneration as may be approved by the Council of the appropriate society) are payable, unless the High Court otherwise directs, out of the property of the practitioner or incorporated firm by whom or on whose behalf the power of attorney was given.
+All costs, charges, and expenses incurred by the donee of a power of attorney referred to in [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120), or an alternate of such a donee, in the exercise of the donee's powers under the power of attorney (including such reasonable remuneration as may be approved by the Council of the appropriate society) are payable, unless the High Court otherwise directs, out of the property of the practitioner or incorporated firm by whom or on whose behalf the power of attorney was given.
 
 <a id="DLM368127"></a>
 
 #### 12 Powers of New Zealand Law Society and New Zealand Society of Conveyancers
 
-If a practitioner to whom this schedule applies fails or refuses to give a power of attorney within the time and in the manner prescribed in respect of that practitioner by clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120), or if during any period specified in clause [7](#DLM368122) or clause [8](#DLM368123) (as the case may require) the donee of a power of attorney in force under clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120) is not exercising or performing his or her powers or duties under it to the satisfaction of the Council of the appropriate society, the President of that society may, of his or her own motion or pursuant to a resolution of the Council of that society, execute on behalf of the practitioner a power of attorney in accordance with clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119), or clause [5(1)](#DLM368120), as the case may require; and any such power of attorney has effect as if it had been given by the practitioner under clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120), as the case may require.
+If a practitioner to whom this schedule applies fails or refuses to give a power of attorney within the time and in the manner prescribed in respect of that practitioner by [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120), or if during any period specified in [clause 7](#DLM368122) or [clause 8](#DLM368123) (as the case may require) the donee of a power of attorney in force under clause 2(1) or clause 3(1) or clause 4(1) or clause 5(1) is not exercising or performing his or her powers or duties under it to the satisfaction of the Council of the appropriate society, the President of that society may, of his or her own motion or pursuant to a resolution of the Council of that society, execute on behalf of the practitioner a power of attorney in accordance with clause 2(1) or clause 3(1) or clause 4(1), or clause 5(1), as the case may require; and any such power of attorney has effect as if it had been given by the practitioner under clause 2(1) or clause 3(1) or clause 4(1) or clause 5(1), as the case may require.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368128"></a>
 
 #### 13 Power to revoke power of attorney
 
-(1) A power of attorney given under clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120) may, at any time, be revoked—
+(1) A power of attorney given under [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120) may, at any time, be revoked—
 
 - (a) by the donor; or
 - (b) by the President of the Council of the appropriate society.
 
-(2) A power of attorney may be revoked under subclause [(1)(b)](#DLM368128) only if, in relation to the donee under the power of attorney, incapacity, bankruptcy, neglect of duty, or misconduct, is proved to the satisfaction of the President of the Council of the appropriate society.
+(2) A power of attorney may be revoked under subclause (1)(b) only if, in relation to the donee under the power of attorney, incapacity, bankruptcy, neglect of duty, or misconduct, is proved to the satisfaction of the President of the Council of the appropriate society.
 
-(3) This clause is subject to clause [14](#DLM368129).
+(3) This clause is subject to [clause 14](#DLM368129).
 
 <a id="DLM368129"></a>
 
 #### 14 Restrictions on revocation of power of attorney
 
-While the donor continues to be a practitioner to whom this schedule applies, neither the donor nor the President of the appropriate society may revoke the power of attorney unless, at the time of revocation, the donor or the President gives a power of attorney to the same or any other practitioner or practitioners in accordance with clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120).
+While the donor continues to be a practitioner to whom this schedule applies, neither the donor nor the President of the appropriate society may revoke the power of attorney unless, at the time of revocation, the donor or the President gives a power of attorney to the same or any other practitioner or practitioners in accordance with [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368130"></a>
 
 #### 15 Termination of powers of donee
 
-The powers of the donee of any power of attorney given under clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120) terminate—
+The powers of the donee of any power of attorney given under [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120) terminate—
 
 - (a) if the power of attorney is revoked under this Act; or
-- (b) if the donee is released under clause [22(2)](#DLM368137),—
+- (b) if the donee is released under [clause 22(2)](#DLM368137),—
 
 but do not terminate by reason only of the death of the donor or the donor becoming of unsound mind.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368131"></a>
 
 #### 16 Restriction on exercise of powers of donee
 
-The powers of the donee of any power of attorney given under clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120) may not be exercised after the expiration of 1 year from the date of the grant in New Zealand of administration in the estate of the donor, except during such further period or periods as may be approved by the Council of the appropriate society.
+The powers of the donee of any power of attorney given under [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120) may not be exercised after the expiration of 1 year from the date of the grant in New Zealand of administration in the estate of the donor, except during such further period or periods as may be approved by the Council of the appropriate society.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368132"></a>
 
@@ -6928,13 +6911,13 @@ Nothing in this Act prevents—
   - (iii) the shares of the donor in the incorporated firm; or
 - (b) the grant by a lawyer or conveyancing practitioner of a power of attorney otherwise than under this Act.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368133"></a>
 
 #### 18 Property Law Act 2007 and Companies Act 1993 overridden
 
-[Clauses 2 to 17](#DLM368117) apply despite anything to the contrary in the Property Law Act 2007 or the Companies Act 1993 or any rule of law.
+[Clauses 2 to 17](#DLM368117) apply despite anything to the contrary in the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any rule of law.
 
 1982 No 123 [s 70(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
@@ -6953,11 +6936,11 @@ Nothing in this Act prevents—
 
 (2) Any such manager may, at any time, with the prior consent of the Council of the appropriate society, and subject to the provisions of this Act applicable to the donor, revoke any power of attorney and give to any other practitioner or practitioners entitled to practise on his, her, or their own account a power of attorney for the same purposes and for the same period as the donor was required to do.
 
-(3) The administrator (within the meaning of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629)) of the estate of a deceased donor may, with the prior consent of the Council of the appropriate society, and subject to the provisions of this Act applicable to the donor, revoke a power of attorney and give to any other practitioner or practitioners entitled to practise on his, her, or their own account a power of attorney for the same purposes as the donor was required to do and for the balance remaining of the period specified in clause [7(d)](#DLM368122) or clause [8(d)](#DLM368123), as the case may be.
+(3) The administrator (within the meaning of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629)) of the estate of a deceased donor may, with the prior consent of the Council of the appropriate society, and subject to the provisions of this Act applicable to the donor, revoke a power of attorney and give to any other practitioner or practitioners entitled to practise on his, her, or their own account a power of attorney for the same purposes as the donor was required to do and for the balance remaining of the period specified in [clause 7(d)](#DLM368122) or [clause 8(d)](#DLM368123), as the case may be.
 
-(4) Clauses [2 to 18](#DLM368117) and [20 to 25](#DLM368135), so far as they are applicable and with all necessary modifications, apply to a power of attorney given under this clause as if it were given by the practitioner to whose practice the power of attorney relates or by the practitioner who is the only director of the incorporated firm to which the power of attorney relates.
+(4) [Clauses 2 to 18](#DLM368117) and [20 to 25](#DLM368135), so far as they are applicable and with all necessary modifications, apply to a power of attorney given under this clause as if it were given by the practitioner to whose practice the power of attorney relates or by the practitioner who is the only director of the incorporated firm to which the power of attorney relates.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368135"></a>
 
@@ -6965,13 +6948,13 @@ Nothing in this Act prevents—
 
 Whenever a power of attorney is given in respect of the practice of any practitioner to whom this schedule applies or in respect of any incorporated firm of which a practitioner to whom this schedule applies is the only director, the person giving it must forthwith give notice of the fact that it has been given, the date of it, and the name and business address of the donee, to the chief executive of the appropriate society.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368136"></a>
 
 #### 21 Conditions affecting donee of power of attorney
 
-(1) This section applies whenever a power of attorney is given under clause [2(1)](#DLM368117) or clause [3(1)](#DLM368118) or clause [4(1)](#DLM368119) or clause [5(1)](#DLM368120) or clause [19](#DLM368134) in respect of the practice of any practitioner or in respect of any incorporated firm of which a practitioner to whom this schedule applies is the only director.
+(1) This section applies whenever a power of attorney is given under [clause 2(1)](#DLM368117) or [clause 3(1)](#DLM368118) or [clause 4(1)](#DLM368119) or [clause 5(1)](#DLM368120) or [clause 19](#DLM368134) in respect of the practice of any practitioner or in respect of any incorporated firm of which a practitioner to whom this schedule applies is the only director.
 
 (2) The donee must not begin to act under the power of attorney until he or she has—
 
@@ -7002,9 +6985,9 @@ Whenever a power of attorney is given in respect of the practice of any practiti
 
 (4) No such release may be given by the Council of the appropriate society until it is satisfied by such proof as it requires that it is proper in all the circumstances to do so.
 
-(5) A power of attorney given by a practitioner to whom this schedule applies by virtue of section [44(1)(a)](#DLM365759) or section [44(1)(c)](#DLM365759) is revoked by operation of law when the practitioner to whose practice it relates commences practice in partnership with any other practitioner or practitioners.
+(5) A power of attorney given by a practitioner to whom this schedule applies by virtue of [section 44(1)(a) or section 44(1)(c)](#DLM365759) is revoked by operation of law when the practitioner to whose practice it relates commences practice in partnership with any other practitioner or practitioners.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368138"></a>
 
@@ -7012,13 +6995,13 @@ Whenever a power of attorney is given in respect of the practice of any practiti
 
 Where—
 
-- (a) under clause [21(2)(c)](#DLM368136) the donee of a power of attorney has given notice of it to any bank in which a practitioner's or incorporated firm's trust account is kept; and
-- (b) that notice has not been followed by a notice under clause [22(3)(b)](#DLM368137) of the release of the donee; and
+- (a) under [clause 21(2)(c)](#DLM368136) the donee of a power of attorney has given notice of it to any bank in which a practitioner's or incorporated firm's trust account is kept; and
+- (b) that notice has not been followed by a notice under [clause 22(3)(b)](#DLM368137) of the release of the donee; and
 - (c) the bank is requested to close any such trust account, or any such account is closed,—
 
 the bank must forthwith notify the chief executive of the appropriate society of the request or closure.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368139"></a>
 
@@ -7026,9 +7009,9 @@ the bank must forthwith notify the chief executive of the appropriate society of
 
 (1) A power of attorney must include provision authorising the donee of the power of attorney to appoint a substitute.
 
-(2) Clauses [2 to 18](#DLM368117) and [21 to 23](#DLM368136) and [25](#DLM368140) apply to a substitute appointed under such a provision as if he or she had been appointed as donee by the original power of attorney.
+(2) [Clauses 2 to 18](#DLM368117) and [21 to 23](#DLM368136) and [25](#DLM368140) apply to a substitute appointed under such a provision as if he or she had been appointed as donee by the original power of attorney.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368140"></a>
 
@@ -7045,137 +7028,149 @@ the bank must forthwith notify the chief executive of the appropriate society of
 
 (4) No practising certificate may be issued in respect of a practitioner who has died; but, while the practising fees, contributions, levies, and amounts for which he or she would have been liable are being paid in respect of a practitioner who has died, this Act and all rules and regulations made under this Act apply in respect of that practitioner as if he or she were living and the holder of a current practising certificate.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368141"></a>
 
-#### 26 Part [7](#DLM366154) not affected
+#### 26 Part 7 not affected
 
-Nothing in clauses [2 to 25](#DLM368117) or in section [45](#DLM365760) in any way affects the operation of Part [7](#DLM366154).
+Nothing in [clauses 2 to 25](#DLM368117) or in [section 45](#DLM365760) in any way affects the operation of [Part 7](#DLM366154).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368142"></a>
 
-## Schedule 2 Provisions applying in relation to investigations under section [109](#DLM366138)
+## Schedule 2 Provisions applying in relation to investigations under section 109
 
-s [109(5)](#DLM366138)
+[s 109(5)](#DLM366138)
 
 <a id="DLM368143"></a>
 
 #### 1 Power to examine accounts
 
-Any person for the time being holding an appointment under section [109](#DLM366138) may, at any time and without further authority than this clause, examine,—
+Any person for the time being holding an appointment under [section 109](#DLM366138) may, at any time and without further authority than this clause, examine,—
 
-- (a) if he or she was appointed under section [109(1)](#DLM366138), the accounts of any lawyer or firm of lawyers or incorporated law firm; or
-- (b) if he or she was appointed under section [109(2)](#DLM366138), the accounts of any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm.
+- (a) if he or she was appointed under [section 109(1)](#DLM366138), the accounts of any lawyer or firm of lawyers or incorporated law firm; or
+- (b) if he or she was appointed under [section 109(2)](#DLM366138), the accounts of any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368144"></a>
 
 #### 2 Powers of societies to direct examination of accounts
 
-(1) Without limiting the generality of clause [1](#DLM368143), if the New Zealand Law Society has reasonable cause to believe—
+(1) Without limiting the generality of [clause 1](#DLM368143), if the New Zealand Law Society has reasonable cause to believe—
 
 - (a) that any money entrusted to a lawyer or an incorporated law firm has been stolen by that lawyer or by an employee or agent of that lawyer or firm; or
 - (b) that any trust account of a lawyer or firm of lawyers or incorporated law firm is not being kept or operated in accordance with any rules or regulations made under this Act and for the time being in force in relation to trust accounts and the audit of trust accounts; or
 - (c) that any lawyer is, owing to physical or mental disability, unable to administer properly his or her trust account,—
 
-any person for the time being holding an appointment under section [109(1)](#DLM366138) may, at any time, acting under the general or special directions of the society, examine the accounts of that lawyer or firm or incorporated law firm.
+any person for the time being holding an appointment under [section 109(1)](#DLM366138) may, at any time, acting under the general or special directions of the society, examine the accounts of that lawyer or firm or incorporated law firm.
 
-(2) Without limiting the generality of clause [1](#DLM368143), if the New Zealand Society of Conveyancers has reasonable cause to believe—
+(2) Without limiting the generality of [clause 1](#DLM368143), if the New Zealand Society of Conveyancers has reasonable cause to believe—
 
 - (a) that any money entrusted to a conveyancing practitioner or an incorporated conveyancing firm has been stolen by that conveyancing practitioner or by an employee or agent of that conveyancing practitioner or firm; or
 - (b) that any trust account of a conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm is not being kept or operated in accordance with any rules or regulations made under this Act and for the time being in force in relation to trust accounts and the audit of trust accounts; or
 - (c) that any conveyancing practitioner is, owing to physical or mental disability, unable to administer properly his or her trust account,—
 
-any person for the time being holding an appointment under section [109(2)](#DLM366138) may, at any time, acting under the general or special directions of the society, examine the accounts of that conveyancing practitioner or firm or incorporated conveyancing firm.
+any person for the time being holding an appointment under [section 109(2)](#DLM366138) may, at any time, acting under the general or special directions of the society, examine the accounts of that conveyancing practitioner or firm or incorporated conveyancing firm.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368145"></a>
 
 #### 3 Power to obtain records, documents, and information
 
-(1) On production by any person appointed under section [109(1)](#DLM366138) of the instrument of his or her appointment, that person may, at any time,—
+(1) On production by any person appointed under [section 109(1)](#DLM366138) of the instrument of his or her appointment, that person may, at any time,—
 
 - (a) require any lawyer or firm of lawyers or incorporated law firm, or any employee, agent, or banker of any lawyer or firm of lawyers or incorporated law firm, to produce to that person all records or documents relating to the business or accounts of any lawyer or firm of lawyers or incorporated law firm, and to give, in relation to those records or documents, all information that may be reasonably required by that person; and
 - (b) inspect all records and documents relating to any money received by any lawyer or firm of lawyers or incorporated law firm, or any employee, agent, or banker of any lawyer or firm of lawyers or incorporated law firm, whether the money has been paid into a private account or a trust account at a bank or has not been paid to any such account, and make copies of them or of any entries in them.
 
-(2) On production by any person appointed under section [109(2)](#DLM366138) of the instrument of his or her appointment, that person may, at any time,—
+(2) On production by any person appointed under [section 109(2)](#DLM366138) of the instrument of his or her appointment, that person may, at any time,—
 
 - (a) require any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm, or any employee, agent, or banker of any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm, to produce to that person all records or documents relating to the business or accounts of any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm, and to give, in relation to those records or documents, all information that may be reasonably required by that person; and
 - (b) inspect all records and documents relating to any money received by any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm, or any employee, agent, or banker of any conveyancing practitioner or firm of conveyancing practitioners or incorporated conveyancing firm, whether the money has been paid into a private account or a trust account at a bank or has not been paid to any such account, and make copies of them or of any entries in them.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368146"></a>
 
 #### 4 Restrictions on communication of certain matters
 
-A person appointed under section [109](#DLM366138) must not communicate any matter that may come to that person's knowledge in the exercise of any of that person's powers under this schedule, except—
+A person appointed under [section 109](#DLM366138) must not communicate any matter that may come to that person's knowledge in the exercise of any of that person's powers under this schedule, except—
 
 - (a) for the purposes of that person's investigation; or
 - (b) in the course of any report to the New Zealand Law Society or the New Zealand Society of Conveyancers; or
 - (c) to a Standards Committee; or
-- (d) to an investigator appointed under section [144](#DLM366182); or
+- (d) to an investigator appointed under [section 144](#DLM366182); or
 - (e) in evidence in proceedings before a Standards Committee or the Disciplinary Tribunal; or
 - (f) to the Legal Complaints Review Officer; or
-- (g) to a member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty; or
+- (g) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 - (h) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment; or
 - (i) in evidence in any court.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4(g): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM368147"></a>
 
 #### 5 Restrictions on publication by New Zealand Law Society and New Zealand Society of Conveyancers
 
-(1) Where the New Zealand Law Society or the New Zealand Society of Conveyancers receives a report from a person appointed under section [109](#DLM366138), the society must consider that report in private and not otherwise.
+(1) Where the New Zealand Law Society or the New Zealand Society of Conveyancers receives a report from a person appointed under [section 109](#DLM366138), the society must consider that report in private and not otherwise.
 
-(2) It is not lawful for any member of the Council of the New Zealand Law Society or of the Council of the New Zealand Society of Conveyancers or for any officer of either society to publish to any person any information disclosed in a report made to the society by a person appointed under section [109](#DLM366138) except pursuant to clause [4](#DLM368146) or clause [6](#DLM368148) or in the performance of the duty of that member or officer.
+(2) It is not lawful for any member of the Council of the New Zealand Law Society or of the Council of the New Zealand Society of Conveyancers or for any officer of either society to publish to any person any information disclosed in a report made to the society by a person appointed under [section 109](#DLM366138) except pursuant to [clause 4](#DLM368146) or [clause 6](#DLM368148) or in the performance of the duty of that member or officer.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368148"></a>
 
 #### 6 Power of society to communicate contents of report
 
-Where the New Zealand Law Society or the New Zealand Society of Conveyancers receives a report from a person appointed under section [109](#DLM366138), the society may, in its discretion, communicate the contents of the report, or any part of the contents of the report,—
+Where the New Zealand Law Society or the New Zealand Society of Conveyancers receives a report from a person appointed under [section 109](#DLM366138), the society may, in its discretion, communicate the contents of the report, or any part of the contents of the report,—
 
 - (a) to any lawyer or conveyancing practitioner to whom the report relates, or any lawyer representing that lawyer or conveyancing practitioner, or, if that lawyer or conveyancing practitioner is a partner in a firm of lawyers or conveyancing practitioners, to any partner in the firm:
 - (b) to any incorporated law firm or incorporated conveyancing firm to which the report relates, or to any lawyer representing that firm or practice:
 - (c) to any auditor of the trust account of the lawyer or conveyancing practitioner or firm or practice:
 - (d) to the Council of the Institute of Chartered Accountants of New Zealand:
-- (e) to a member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty:
+- (e) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty:
 - (f) to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM368149"></a>
 
 #### 7 Power to give information to client
 
-Nothing in this schedule prevents the New Zealand Law Society or the New Zealand Society of Conveyancers, in its discretion, from giving to any client of a lawyer or firm of lawyers or of an incorporated law firm or of a conveyancing practitioner or firm of conveyancing practitioners or of an incorporated conveyancing firm any information disclosed in a report made to the society by a person appointed under section [109](#DLM366138) so far as that report relates to the client's affairs and is required by that client.
+Nothing in this schedule prevents the New Zealand Law Society or the New Zealand Society of Conveyancers, in its discretion, from giving to any client of a lawyer or firm of lawyers or of an incorporated law firm or of a conveyancing practitioner or firm of conveyancing practitioners or of an incorporated conveyancing firm any information disclosed in a report made to the society by a person appointed under [section 109](#DLM366138) so far as that report relates to the client's affairs and is required by that client.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368150"></a>
 
 #### 8 Restrictions on publication by Council of Institute of Chartered Accountants
 
-(1) If the contents, or any part of the contents, of any report made by a person appointed under section [109](#DLM366138) are disclosed to the Council of the Institute of Chartered Accountants of New Zealand under clause [6](#DLM368148), that Council must consider the information given in private and not otherwise.
+(1) If the contents, or any part of the contents, of any report made by a person appointed under [section 109](#DLM366138) are disclosed to the Council of the Institute of Chartered Accountants of New Zealand under [clause 6](#DLM368148), that Council must consider the information given in private and not otherwise.
 
 (2) It is not lawful for any member of the Council of the Institute of Chartered Accountants of New Zealand or for any officer of the institute to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368151"></a>
 
 ## Schedule 3 Provisions applying in relation to Legal Complaints Review Officer
 
-s [225](#DLM366777)
+[s 225](#DLM366777)
 
 <a id="DLM368152"></a>
 
@@ -7183,7 +7178,7 @@ s [225](#DLM366777)
 
 (1) Every person appointed as the Legal Complaints Review Officer is to be appointed for a term of 3 years, and may be reappointed for one further term of 3 years.
 
-(2) Every person appointed as the Legal Complaints Review Officer, unless he or she sooner vacates office under clause [2](#DLM368153), is to continue to hold office, despite the expiry of that person's term of appointment, until—
+(2) Every person appointed as the Legal Complaints Review Officer, unless he or she sooner vacates office under [clause 2](#DLM368153), is to continue to hold office, despite the expiry of that person's term of appointment, until—
 
 - (a) the person's reappointment as the Legal Complaints Review Officer; or
 - (b) the appointment of a successor; or
@@ -7195,7 +7190,7 @@ s [225](#DLM366777)
 
 (1) The person appointed as the Legal Complaints Review Officer may, at any time, be removed from office by the Minister for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 
-(2) The person appointed as the Legal Complaints Review Officer is deemed to have vacated his or her office if he or she is, under the Insolvency Act 2006, adjudged bankrupt.
+(2) The person appointed as the Legal Complaints Review Officer is deemed to have vacated his or her office if he or she is, under the [Insolvency Act 2006](55-insolvency-act-2006.md#DLM385298), adjudged bankrupt.
 
 (3) The person appointed as the Legal Complaints Review Officer may, at any time, resign his or her office by giving notice in writing to that effect to the Minister.
 
@@ -7211,15 +7206,15 @@ s [225](#DLM366777)
 
 (1) There may, from time to time, be appointed a deputy to the person appointed as the Legal Complaints Review Officer.
 
-(2) Subject to the control of the Legal Complaints Review Officer, the Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer under this Act (including the power of delegation conferred by clause [6](#DLM368157)).
+(2) Subject to the control of the Legal Complaints Review Officer, the Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer under this Act (including the power of delegation conferred by [clause 6](#DLM368157)).
 
-(3) The Deputy Legal Complaints Review Officer is to be appointed in the same manner as the Legal Complaints Review Officer, and sections [190](#DLM366737) and [191](#DLM366738) and clauses [1](#DLM368152) and [2](#DLM368153) apply to the Deputy Legal Complaints Review Officer in the same manner as they apply to the Legal Complaints Review Officer.
+(3) The Deputy Legal Complaints Review Officer is to be appointed in the same manner as the Legal Complaints Review Officer, and [sections 190](#DLM366737) and [191](#DLM366738) and [clauses 1](#DLM368152) and [2](#DLM368153) apply to the Deputy Legal Complaints Review Officer in the same manner as they apply to the Legal Complaints Review Officer.
 
 (4) On the occurrence from any cause of a vacancy in the office of the Legal Complaints Review Officer, and in the case of the absence from duty of the person appointed as the Legal Complaints Review Officer (from whatever cause arising), and for so long as any such vacancy or absence continues, the Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer.
 
 (5) The fact that the Deputy Legal Complaints Review Officer exercises or performs any power, duty, or function of the Legal Complaints Review Officer is conclusive evidence of his or her authority to do so.
 
-[1988 No 2](../1988/2-police-complaints-authority-act-1988.md#DLM126221) s [8](../1988/2-police-complaints-authority-act-1988.md#DLM126251)
+1988 No 2 [s 8](../1988/2-police-complaints-authority-act-1988.md#DLM126251)
 
 <a id="DLM368155"></a>
 
@@ -7265,7 +7260,7 @@ There is to be paid to the Legal Complaints Review Officer and the Deputy Legal 
 
 #### 7 Revocation of delegations
 
-(1) Every delegation under clause [6](#DLM368157) is revocable in writing at will.
+(1) Every delegation under [clause 6](#DLM368157) is revocable in writing at will.
 
 (2) Any such delegation, until it is revoked, continues in force according to its tenor.
 
@@ -7283,9 +7278,9 @@ There is to be paid to the Legal Complaints Review Officer and the Deputy Legal 
 
 as witnesses have in a court of law.
 
-(2) In this section, Legal Complaints Review Officer includes an investigator and any other person acting on behalf of, or as the delegate of, the Legal Complaints Review Officer.
+(2) In this section, **Legal Complaints Review Officer** includes an investigator and any other person acting on behalf of, or as the delegate of, the Legal Complaints Review Officer.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368160"></a>
 
@@ -7293,7 +7288,7 @@ as witnesses have in a court of law.
 
 Every counsel appearing before the Legal Complaints Review Officer has the same privileges and immunities as counsel in a court of law.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368161"></a>
 
@@ -7312,11 +7307,17 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
   - (ii) the Legal Complaints Review Officer; or
   - (iii) the Disciplinary Tribunal; or
   - (iv) the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or
-- (c) to a member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty; or
+- (c) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 - (d) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment; or
 - (e) in evidence in any court.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 10(c): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM368162"></a>
 
@@ -7330,13 +7331,13 @@ A person who is the Legal Complaints Review Officer or the Deputy Legal Complain
 
 unless that person has acted in bad faith.
 
-1995 No 95 s 135(1); [1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [12(1)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391412)
+1995 No 95 s 135(1); 1996 No 39 [s 12(1)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391412)
 
 <a id="DLM368163"></a>
 
 ## Schedule 4 Provisions applying in relation to Disciplinary Tribunal
 
-s [260](#DLM367318)
+[s 260](#DLM367318)
 
 <a id="DLM368164"></a>
 
@@ -7352,23 +7353,23 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 
 (2) A member of the Disciplinary Tribunal is eligible for reappointment from time to time.
 
-(3) Where the term of office of a member of the Disciplinary Tribunal has expired, that member, unless he or she sooner dies or vacates office under clause [3](#DLM368166), continues to hold office, by virtue of the appointment for the term that has expired, until—
+(3) Where the term of office of a member of the Disciplinary Tribunal has expired, that member, unless he or she sooner dies or vacates office under [clause 3](#DLM368166), continues to hold office, by virtue of the appointment for the term that has expired, until—
 
 - (a) that member is reappointed; or
 - (b) a successor to that member is appointed; or
 - (c) that member is informed in writing by the Minister or the council that appointed that member that he or she is not to be reappointed and is not to hold office until a successor is appointed.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [120(1)-(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 120(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368166"></a>
 
 #### 3 Vacation of office
 
-(1) A member of the Disciplinary Tribunal who holds office under section [228(a)](#DLM366781) or [(b)](#DLM366781) or [(c)](#DLM366781) and who was, in accordance with section [230(2)](#DLM366783) or section [233(1)](#DLM366786) appointed by the Governor-General, may, at any time, be removed from office by the Governor-General for inability to perform the functions of the office, neglect of duty, or misconduct proved to the satisfaction of the Governor-General.
+(1) A member of the Disciplinary Tribunal who holds office under [section 228(a) or (b) or (c)](#DLM366781) and who was, in accordance with [section 230(2)](#DLM366783) or [section 233(1)](#DLM366786) appointed by the Governor-General, may, at any time, be removed from office by the Governor-General for inability to perform the functions of the office, neglect of duty, or misconduct proved to the satisfaction of the Governor-General.
 
-(2) A member of the Disciplinary Tribunal who holds office under section [228(d)](#DLM366781) or [(e)](#DLM366781) and who was, in accordance with section [233(2)](#DLM366786) or [(3)](#DLM366786) appointed by a council, may, at any time, be removed from office by that council for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of that council.
+(2) A member of the Disciplinary Tribunal who holds office under [section 228(d) or (e)](#DLM366781) and who was, in accordance with [section 233(2) or (3)](#DLM366786) appointed by a council, may, at any time, be removed from office by that council for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of that council.
 
-(3) A member of the Disciplinary Tribunal is deemed to have vacated his or her office if he or she is, under the Insolvency Act 2006, adjudged bankrupt.
+(3) A member of the Disciplinary Tribunal is deemed to have vacated his or her office if he or she is, under the [Insolvency Act 2006](55-insolvency-act-2006.md#DLM385298), adjudged bankrupt.
 
 (4) A member of the Disciplinary Tribunal may, at any time, resign his or her office by giving notice in writing to that effect—
 
@@ -7378,11 +7379,11 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 
 (5) If a member of the Disciplinary Tribunal dies or resigns or is removed from office, or is deemed to have vacated his or her office, the vacancy so created must be filled in the manner in which the appointment to the vacant office was originally made.
 
-(6) Despite subclause [(1)](#DLM368166), if at any time the chairperson or deputy chairperson of the Disciplinary Tribunal holds any other judicial office, he or she may not be removed from office as chairperson or deputy chairperson, except for inability to perform the functions of the office, unless he or she is removed or suspended from his or her other judicial office.
+(6) Despite subclause (1), if at any time the chairperson or deputy chairperson of the Disciplinary Tribunal holds any other judicial office, he or she may not be removed from office as chairperson or deputy chairperson, except for inability to perform the functions of the office, unless he or she is removed or suspended from his or her other judicial office.
 
 (7) The powers of the Disciplinary Tribunal are not affected by any vacancy in its membership.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [109(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [120(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 109(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [120(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <details><summary>Amendment history</summary>
 
@@ -7396,7 +7397,7 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 
 The chairperson of the Disciplinary Tribunal, the deputy chairperson of the Disciplinary Tribunal, and every lay member of the Disciplinary Tribunal are to be paid, out of public money, remuneration by way of fees, salary, or allowances and travelling allowances and travelling expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly as if the chairperson or deputy chairperson or member were a member of a statutory board within the meaning of that Act.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368168"></a>
 
@@ -7404,7 +7405,7 @@ The chairperson of the Disciplinary Tribunal, the deputy chairperson of the Disc
 
 No person holding office as the chairperson or deputy chairperson of the Disciplinary Tribunal or as a lay member of the Disciplinary Tribunal is deemed by reason of his or her holding of that office to be employed in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368169"></a>
 
@@ -7412,12 +7413,12 @@ No person holding office as the chairperson or deputy chairperson of the Discipl
 
 (1) A District Court Judge may, on the application of a party to proceedings before the Disciplinary Tribunal, give a certificate authorising the Disciplinary Tribunal to issue a summons under this section.
 
-(2) A District Court Judge may not give a certificate under subclause [(1)](#DLM368169) unless satisfied that—
+(2) A District Court Judge may not give a certificate under subclause (1) unless satisfied that—
 
 - (a) the evidence of the witness is or may be material to the hearing of the matter before the Disciplinary Tribunal; and
 - (b) it is necessary or desirable that the summons be issued to compel the attendance of the witness at the hearing.
 
-(3) The Disciplinary Tribunal must, on production of a certificate referred to in subclause [(1)](#DLM368169), issue a summons in writing, signed by a member of the Disciplinary Tribunal, requiring a person specified in the summons to attend a hearing of the Disciplinary Tribunal at the time and place specified in the summons and do all or any of the following at the hearing:
+(3) The Disciplinary Tribunal must, on production of a certificate referred to in subclause (1), issue a summons in writing, signed by a member of the Disciplinary Tribunal, requiring a person specified in the summons to attend a hearing of the Disciplinary Tribunal at the time and place specified in the summons and do all or any of the following at the hearing:
 
 - (a) give evidence:
 - (b) give evidence under oath:
@@ -7430,27 +7431,27 @@ No person holding office as the chairperson or deputy chairperson of the Discipl
 - (a) require that copies of any documents or information produced under this clause must also be provided to any person appearing at the hearing; and
 - (b) impose any terms and conditions in respect of the provision of copies of any documents or information to a person appearing at the hearing and the use that may be made of them.
 
-[1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [11(1)-(5)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391411)
+1996 No 39 [s 11(1)–(5)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391411)
 
 <a id="DLM368170"></a>
 
 #### 7 Service of summons
 
-(1) A summons issued under clause [6](#DLM368169) may be served—
+(1) A summons issued under [clause 6](#DLM368169) may be served—
 
 - (a) by delivering it to the person summoned; or
 - (b) by posting it to the person summoned at that person's usual place of residence.
 
 (2) A summons must,—
 
-- (a) if it is to be served under subclause [(1)(a)](#DLM368170), be served at least 24 hours before the attendance of the witness is required:
-- (b) if it is to be served under subclause [(1)(b)](#DLM368170), be served at least 10 days before the attendance of the witness is required.
+- (a) if it is to be served under subclause (1)(a), be served at least 24 hours before the attendance of the witness is required:
+- (b) if it is to be served under subclause (1)(b), be served at least 10 days before the attendance of the witness is required.
 
 (3) A summons that is posted is to be treated as having been served when it would have been served in the ordinary course of post.
 
 (4) The person requiring attendance of the witness must pay or tender to the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scale prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-[1996 No 39](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) s [11(6)-(9)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391411)
+1996 No 39 [s 11(6)–(9)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391411)
 
 <a id="DLM368171"></a>
 
@@ -7463,7 +7464,7 @@ No person holding office as the chairperson or deputy chairperson of the Discipl
 - (a) by the New Zealand Law Society (if the proceedings relate to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or an incorporated law firm); and
 - (b) by the New Zealand Society of Conveyancers (if the proceedings relate to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368172"></a>
 
@@ -7477,7 +7478,7 @@ Every person has the same privileges in relation to—
 
 as witnesses have in a court of law.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368173"></a>
 
@@ -7485,7 +7486,7 @@ as witnesses have in a court of law.
 
 Every counsel appearing before the Disciplinary Tribunal has the same privileges and immunities as counsel in a court of law.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368174"></a>
 
@@ -7505,7 +7506,7 @@ unless the Disciplinary Tribunal or person has acted in bad faith.
 
 ## Schedule 5 Provisions applying in relation to New Zealand Council of Legal Education
 
-s [287](#DLM367349)
+[s 287](#DLM367349)
 
 <a id="DLM368176"></a>
 
@@ -7531,7 +7532,7 @@ s [287](#DLM367349)
 
 (10) Except as expressly provided in this Act, the Council may determine its own procedure.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368177"></a>
 
@@ -7541,7 +7542,7 @@ s [287](#DLM367349)
 
 (2) Notice of the meeting must be posted to each member at his or her usual address at least 7 clear days before the date of the meeting.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368178"></a>
 
@@ -7575,7 +7576,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 The members of the Council, and the members of any committee appointed by the Council, are to be paid such fees, salaries, and allowances, and such travelling allowances and expenses, as are, from time to time, determined by the Attorney-General after consultation with the Council.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368181"></a>
 
@@ -7585,15 +7586,15 @@ The members of the Council, and the members of any committee appointed by the Co
 
 (2) Subject to the employee's terms and conditions of employment, the Council may, at any time, terminate or suspend the employment of any employee.
 
-(3) Subject to subclause [(4)](#DLM368181), employees appointed under subclause [(1)](#DLM368181) are to be employed on such terms and conditions of employment, and are to be paid such salaries and allowances, as the Council from time to time determines.
+(3) Subject to subclause (4), employees appointed under subclause (1) are to be employed on such terms and conditions of employment, and are to be paid such salaries and allowances, as the Council from time to time determines.
 
 (4) The terms and conditions of employment of the chief executive and the salary and allowances paid to the chief executive are to be determined by the Council after consultation with the State Services Commission.
 
-(5) Any determination under subclause [(3)](#DLM368181) or subclause [(4)](#DLM368181) takes effect on a day (whether the day it is made or any earlier or later day) specified in it.
+(5) Any determination under subclause (3) or subclause (4) takes effect on a day (whether the day it is made or any earlier or later day) specified in it.
 
 (6) If no day is specified, the determination takes effect on the date on which it is made.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368182"></a>
 
@@ -7607,15 +7608,15 @@ The members of the Council, and the members of any committee appointed by the Co
 - (b) an equal employment opportunities programme; and
 - (c) the impartial selection of suitably qualified people for appointment; and
 - (d) recognition of—
-  - (i) the aims and aspirations of Maori; and
-  - (ii) the employment requirements of Maori; and
-  - (iii) the need for involvement of Maori as employees of the employer operating the policy; and
+  - (i) the aims and aspirations of Māori; and
+  - (ii) the employment requirements of Māori; and
+  - (iii) the need for involvement of Māori as employees of the employer operating the policy; and
 - (e) opportunities for the enhancement of the abilities of individual employees; and
 - (f) recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
 - (g) recognition of the employment requirements of women; and
 - (h) recognition of the employment requirements of people with disabilities.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368184"></a>
 
@@ -7626,11 +7627,11 @@ The members of the Council, and the members of any committee appointed by the Co
 - (a) must, each year, develop and publish an equal employment opportunities programme:
 - (b) must, each year, ensure that the equal employment opportunities programme for that year is complied with.
 
-(2) For the purposes of this clause and clause [7](#DLM368182), an equal employment opportunities programme is a programme aimed at identifying and eliminating all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any people or group of people.
+(2) For the purposes of this clause and [clause 7](#DLM368182), an equal employment opportunities programme is a programme aimed at identifying and eliminating all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any people or group of people.
 
 (3) The Council must include in every annual report a statement of the extent to which its equal employment opportunities programme for the year to which the report relates was complied with.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368185"></a>
 
@@ -7638,21 +7639,21 @@ The members of the Council, and the members of any committee appointed by the Co
 
 (1) For the purpose of providing a superannuation fund or retiring allowance for any of the employees of the Council, sums by way of subsidy may, from time to time, be paid into a scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
-(2) Despite anything in this Act, any person who, immediately before becoming an employee of the Council, was a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is, for the purposes of that Act, to be treated as employed in the Government service so long as that person continues to be an employee of the Council; and that Act applies to that person in all respects as if that person's service as such an employee of the Council were Government service.
+(2) Despite anything in this Act, any person who, immediately before becoming an employee of the Council, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, to be treated as employed in the Government service so long as that person continues to be an employee of the Council; and that Act applies to that person in all respects as if that person's service as such an employee of the Council were Government service.
 
-(3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause [(2)](#DLM368185) entitles any person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) entitles any person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause [(2)](#DLM368185), to a person who is in the service of the Council as an employee and is a contributor to the Government Superannuation Fund, **controlling authority**, in relation to that person, means the Council.
+(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (2), to a person who is in the service of the Council as an employee and is a contributor to the Government Superannuation Fund, **controlling authority**, in relation to that person, means the Council.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368187"></a>
 
 #### 10 Application of certain Acts to members and employees
 
-No person is to be treated as being employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's membership of the Council or by reason only of that person's employment under clause [6](#DLM368181).
+No person is to be treated as being employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's membership of the Council or by reason only of that person's employment under [clause 6](#DLM368181).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368188"></a>
 
@@ -7660,7 +7661,7 @@ No person is to be treated as being employed in the service of the Crown for the
 
 The Crown, acting through any department of State, may, from time to time, at the request of the Council, execute any work or enter into any arrangements for the execution or provision by the department for the Council of any work or service, or for the supply to the Council of any goods, stores, or equipment, on and subject to any terms and conditions agreed between the Council and the department's chief executive.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368189"></a>
 
@@ -7672,7 +7673,7 @@ The Council's funds comprise—
 - (b) all other money lawfully received by the Council for the purposes of the Council:
 - (c) all accumulations of income derived from any such money.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368190"></a>
 
@@ -7684,15 +7685,15 @@ The Council's funds comprise—
 
 (3) The withdrawal or payment of money from any such account may be authorised in any manner the Council thinks fit.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368191"></a>
 
 #### 14 Investment of money
 
-Any money which belongs to the Council and which is not immediately required for expenditure by the Council may be invested subject to the restrictions in section [161](../2004/115-crown-entities-act-2004.md#DLM330566) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+Any money which belongs to the Council and which is not immediately required for expenditure by the Council may be invested subject to the restrictions in [section 161](../2004/115-crown-entities-act-2004.md#DLM330566) of the Crown Entities Act 2004.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368192"></a>
 
@@ -7707,9 +7708,9 @@ Any money which belongs to the Council and which is not immediately required for
 - (a) by the chairperson of the Council or the chief executive of the Council; and
 - (b) by 2 members of the Council.
 
-(4) The common seal of the Council must be judicially noticed in all Courts and for all purposes.
+(4) The common seal of the Council must be judicially noticed in all courts and for all purposes.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368193"></a>
 
@@ -7717,13 +7718,13 @@ Any money which belongs to the Council and which is not immediately required for
 
 The income of the Council is exempt from income tax.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [42J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 42J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368194"></a>
 
 #### 17 Council and members, etc, not personally liable
 
-Neither the Council, nor a committee appointed under section [280](#DLM367342), nor any member, officer, agent, or employee of either of those bodies, is under any criminal or civil liability in respect of—
+Neither the Council, nor a committee appointed under [section 280](#DLM367342), nor any member, officer, agent, or employee of either of those bodies, is under any criminal or civil liability in respect of—
 
 - (a) any act done or omitted to be done in the course of the performance or exercise or intended performance or exercise of any of their functions, duties, or powers under this Act or any regulations or rules made under this Act; or
 - (b) any words spoken or written at, or for the purposes of, the hearing of any inquiry or other proceedings under this Act or any regulations or rules made under this Act; or
@@ -7731,456 +7732,328 @@ Neither the Council, nor a committee appointed under section [280](#DLM367342), 
 
 unless the Council or the committee or person has acted in bad faith.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [31B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 31B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM368195"></a>
 
 ## Schedule 6 Enactments amended
 
-s [348](#DLM367849)
+[s 348](#DLM367849)
 
-<a id="DLM368196"></a>
+<a id="DLM1682404"></a>
 
-###### [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) (2004 No 90)
+#### Care of Children Act 2004 (2004 No 90)
 
-Repeal the definition of **lawyer** in section [8](../2004/90-care-of-children-act-2004.md#DLM317244) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../2004/90-care-of-children-act-2004.md#DLM317244)*.
 
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+<a id="DLM1682405"></a>
 
-.
+#### Companies Act 1993 (1993 No 105)
 
-<a id="DLM368199"></a>
+*Amendment(s) incorporated in the [Act(s)](../1993/105-companies-act-1993.md#DLM323278)*.
 
-###### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+<a id="DLM1682406"></a>
 
-Omit from section [393(4)](../1993/105-companies-act-1993.md#DLM323278) “section 2 of the Law Practitioners Act 1982” and substitute “section 6 of the Lawyers and Conveyancers Act 2006”.
+#### Copyright Act 1994 (1994 No 143)
 
-Repeal section [393(6)](../1993/105-companies-act-1993.md#DLM323278) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1994/143-copyright-act-1994.md#DLM345976)*.
 
-> (6) For the purposes of this section, the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or an incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which he or she is, or is held out to be, a partner, director, or shareholder.
+<a id="DLM1682407"></a>
 
-<a id="DLM368201"></a>
+#### Corrections Act 2004 (2004 No 50)
 
-###### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
+*Amendment(s) incorporated in the [Act(s)](../2004/50-corrections-act-2004.md#DLM294857)*.
 
-Repeal paragraph (c) of the definition of **prescribed library** in section [50(1)](../1994/143-copyright-act-1994.md#DLM345976), and substitute:
+<a id="DLM1682408"></a>
 
-> - (c) every law library provided and maintained under section 375(1) of the Lawyers and Conveyancers Act 2006; or
+#### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
-<a id="DLM368202"></a>
+*Amendment(s) incorporated in the Act(s)*.
 
-###### [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50)
+<a id="DLM1682409"></a>
 
-Repeal paragraph (a) of the definition of **legal adviser** in section [3(1)](../2004/50-corrections-act-2004.md#DLM294857) and substitute:
+#### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
-> - (a) means a lawyer (within the meaning of the Lawyers and Conveyancers Act 2006) who represents a prisoner; and
+*Amendment(s) incorporated in the [Act(s)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913)*.
 
-.
+<a id="DLM1682410"></a>
 
-<a id="DLM368203"></a>
+#### Customs and Excise Act 1996 (1996 No 27)
 
-###### [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (2003 No 52)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)*.
 
-Repeal the definition of **lawyer** in section 5 and substitute:
+<a id="DLM1682411"></a>
 
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+#### Domestic Violence Act 1995 (1995 No 86)
 
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)*.
 
-<a id="DLM368206"></a>
+<a id="DLM1682412"></a>
 
-###### [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55)
+#### Evidence Amendment Act (No 2) 1980 (1980 No 27)
 
-Repeal the definition of **lawyer** in section [2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) and substitute:
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md)*.
 
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+<a id="DLM1682413"></a>
 
-.
+#### Financial Transactions Reporting Act 1996 (1996 No 9)
 
-<a id="DLM368209"></a>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)*.
 
-###### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
+<a id="DLM1682414"></a>
 
-Omit from section [162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) “section 2 of the Law Practitioners Act 1982” and substitute “section 6 of the Lawyers and Conveyancers Act 2006”.
+#### Gambling Act 2003 (2003 No 51)
 
-Repeal section [162(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../2003/51-gambling-act-2003.md#DLM209713)*.
 
-> (5) For the purposes of this section, the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or an incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which he or she is, or is held out to be, a partner, director, or shareholder.
+<a id="DLM1682415"></a>
 
-<a id="DLM368211"></a>
+#### Housing Corporation Act 1974 (1974 No 19)
 
-###### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (1995 No 86)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)*.
 
-Repeal the definition of **lawyer** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and substitute:
+<a id="DLM1682416"></a>
 
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+#### Income Tax Act 2004 (2004 No 35)
 
-.
+*Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM368214"></a>
+<a id="DLM1682417"></a>
 
-###### Evidence Amendment Act (No 2) 1980 (1980 No 27)
+#### Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 (2003 No 116)
 
-Repeal section [35A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587)*.
 
-> (1) This section applies to books of account and accounting records kept—
->
-> - (a) by a practitioner (within the meaning of the Lawyers and Conveyancers Act 2006) or an incorporated firm (within the meaning of that Act) in relation to any trust account money, being money that is subject to section 112 of that Act; or
-> - (b) by a nominee company that—
->   - (i) is subject to practice rules made by the Council of the New Zealand Law Society pursuant to section 96 of the Lawyers and Conveyancers Act 2006; and
->   - (ii) is operated by a barrister and solicitor or an incorporated law firm as a nominee in respect of securities and documents of title held for clients.
+<a id="DLM1682418"></a>
 
-<a id="DLM368215"></a>
+#### Juries Act 1981 (1981 No 23)
 
-###### [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) (1996 No 9)
+*Amendment(s) incorporated in the [Act(s)](../1981/23-juries-act-1981.md#DLM44673)*.
 
-Insert in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), in their appropriate alphabetical order, the following definitions:
+<a id="DLM1682419"></a>
 
-> **conveyancing practitioner** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
->
-> **incorporated conveyancing firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
->
-> **incorporated law firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+#### Legal Services Act 2000 (2000 No 42)
 
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
 
-Repeal the definition of **lawyer** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) and substitute:
+<a id="DLM1682420"></a>
 
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+#### Patents Act 1953 (1953 No 64)
 
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)*.
 
-Repeal the definition of **real estate transaction** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) and substitute:
+<a id="DLM1682421"></a>
 
-> **real estate transaction** means any matter that involves any work that, by virtue of sections 35 and 36(2) of the Lawyers and Conveyancers Act 2006, may be done only—
->
-> - (a) by or under the supervision of a lawyer; or
-> - (b) by an incorporated law firm; or
-> - (c) by or under the supervision of a conveyancing practitioner; or
-> - (d) by an incorporated conveyancing firm; or
-> - (e) by a real estate agent who holds a licence in force under the Real Estate Agents Act 1976
+#### Police Act 1958 (1958 No 109)
 
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)*.
 
-Repeal section [3(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
+<a id="DLM1682422"></a>
 
-> - (l) a lawyer or an incorporated law firm, but only to the extent that the lawyer or incorporated law firm receives funds in the course of his, her, or its business—
->   - (i) for the purposes of deposit or investment; or
->   - (ii) for the purpose of settling real estate transactions:
-> - (la) a conveyancing practitioner or incorporated conveyancing firm, but only to the extent that the conveyancing practitioner or incorporated conveyancing firm receives funds in the course of his, her, or its business—
->   - (i) for the purposes of deposit or investment; or
->   - (ii) for the purpose of settling real estate transactions:
+#### Proceeds of Crime Act 1991 (1991 No 120)
 
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)*.
 
-<a id="DLM368226"></a>
+<a id="DLM1682423"></a>
 
-###### [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) (2003 No 51)
+#### Property (Relationships) Act 1976 (1976 No 166)
 
-Omit from section [222(2)](../2003/51-gambling-act-2003.md#DLM209713) “as defined in section 55(1) of the Law Practitioners Act 1982” and substitute “that meets the requirements of rules made, under the Lawyers and Conveyancers Act 2006, for the purposes of section 30 of that Act”.
+*Amendment(s) incorporated in the [Act(s)](../1976/166-matrimonial-property-act-1976.md#DLM441012)*.
 
-<a id="DLM368227"></a>
+<a id="DLM1682424"></a>
 
-###### [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) (1974 No 19)
+#### Retirement Villages Act 2003 (2003 No 112)
 
-Repeal the definition of **solicitor** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../2003/112-retirement-villages-act-2003.md#DLM220373)*.
 
-> **solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the Lawyers and Conveyancers Act 2006 and who holds a current practising certificate as a barrister and solicitor under that Act
+<a id="DLM1682425"></a>
 
-.
+#### Securities Transfer Act 1991 (1991 No 119)
 
-Omit from section [43A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) “section 64 of the Law Practitioners Act 1982” and substitute “sections 21, 22, or 24 of the Lawyers and Conveyancers Act 2006”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md).*
 
-Omit from section [43A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) “section 67 of the Law Practitioners Act 1982” and substitute “section 9 of the Lawyers and Conveyancers Act 2006”.
+<a id="DLM1682426"></a>
 
-<a id="DLM368230"></a>
+#### Serious Fraud Office Act 1990 (1990 No 51)
 
-###### [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (2004 No 35)
+*Amendment(s) incorporated in the [Act(s)](../1990/51-serious-fraud-office-act-1990.md#DLM211455)*.
 
-Repeal section [NF9(1)(e)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and substitute:
+<a id="DLM1682427"></a>
 
-> - (iii) a nominee company that is subject to practice rules made by the Council of the New Zealand Law Society pursuant to section 96 of the Lawyers and Conveyancers Act 2006 and is operated by a barrister and solicitor or an incorporated law firm; or
+#### Social Security Act 1964 (1964 No 136)
 
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)*.
 
-Repeal section [NF9(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and substitute:
+<a id="DLM1682428"></a>
 
-> - (f) any practitioner (within the meaning of the Lawyers and Conveyancers Act 2006) or incorporated firm (within the meaning of that Act) in relation to the operation of that practitioner's or incorporated firm's trust account, being a trust account maintained in accordance with section 112 of that Act:
+#### Summary Proceedings Act 1957 (1957 No 87)
 
-.
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314014)*.
 
-<a id="DLM368231"></a>
+<a id="DLM1682429"></a>
 
-###### [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577) (2003 No 116)
+#### Tax Administration Act 1994 (1994 No 166)
 
-Repeal the definition of **lawyer** in section [5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1994/166-tax-administration-act-1994.md#DLM350415)*.
 
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+<a id="DLM1682430"></a>
 
-.
+#### Terrorism Suppression Act 2002 (2002 No 34)
 
-<a id="DLM368234"></a>
+*Amendment(s) incorporated in the [Act(s)](../2002/34-terrorism-suppression-act-2002.md#DLM152785)*.
 
-###### [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) (1981 No 23)
+<a id="DLM1682431"></a>
 
-Repeal section [8(f)](../1981/23-juries-act-1981.md#DLM44673) and substitute:
+#### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
-> - (f) lawyers within the meaning of the Lawyers and Conveyancers Act 2006:
+*Amendment(s) incorporated in the [Act(s)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410798)*.
 
-.
+<a id="DLM1682432"></a>
 
-<a id="DLM368235"></a>
+#### Unclaimed Money Act 1971 (1971 No 28)
 
-###### [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) (2000 No 42)
+*Amendment(s) incorporated in the [Act(s)](../1971/28-unclaimed-money-act-1971.md#DLM398449)*.
 
-Repeal the definition of **lawyer** in section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) and substitute:
+<a id="DLM1682433"></a>
 
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+#### Victims' Rights Act 2002 (2002 No 39)
 
-.
-
-Repeal the definition of **Special Fund** in section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) and substitute:
-
-> **Special Fund** means the Lawyers and Conveyancers Special Fund continued by section 289(1) of the Lawyers and Conveyancers Act 2006
-
-<a id="DLM368240"></a>
-
-###### [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (1953 No 64)
-
-Repeal section [101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and substitute:
-
-> (3) A person who is registered under section 100 as a patent attorney is not guilty of an offence against section 32 or section 33 or section 35 of the Lawyers and Conveyancers Act 2006 by reason only of exercising any of the powers conferred on patent attorneys by this section.
-
-<a id="DLM368241"></a>
-
-###### [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) (1958 No 109)
-
-Omit from clause [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of Schedule 3 “Law Practitioners Act 1982” and substitute “Lawyers and Conveyancers Act 2006”.
-
-<a id="DLM368242"></a>
-
-###### [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (1991 No 120)
-
-Omit from section [74(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) “section 2 of the Law Practitioners Act 1982” and substitute “section 6 of the Lawyers and Conveyancers Act 2006”.
-
-Repeal section [74(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) and substitute:
-
-> (5) For the purposes of this section, the term **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or an incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which he or she is, or is held out to be, a partner, director, or shareholder.
-
-<a id="DLM368244"></a>
-
-###### [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) (1976 No 166)
-
-Repeal the definition of **lawyer** in section [2](../1976/166-matrimonial-property-act-1976.md#DLM441012) and substitute:
-
-> **lawyer,—**
->
-> - (a) other than in Part 6 and section 65, means a lawyer (as defined in section 6 of the Lawyers and Conveyancers Act 2006):
-> - (b) in Part 6 and section 65,—
->   - (i) in the case of a document signed in New Zealand, means a lawyer (as defined in section 6 of the Lawyers and Conveyancers Act 2006):
->   - (ii) in the case of a document signed in a Commonwealth country outside New Zealand, means a lawyer (as defined in section 6 of the Lawyers and Conveyancers Act 2006), or a solicitor entitled to practise in that country, or a notary public:
->   - (iii) in the case of a document signed in a country that is not a Commonwealth country, means a lawyer (as defined in section 6 of the Lawyers and Conveyancers Act 2006), or a notary public
-
-.
-
-<a id="DLM368247"></a>
-
-###### [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) (2003 No 112)
-
-Repeal the definition of **lawyer** in section [5](../2003/112-retirement-villages-act-2003.md#DLM220373) and substitute:
-
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006.
-
-<a id="DLM368250"></a>
-
-###### [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) (1991 No 119)
-
-Omit from paragraph (b) of the definition of **authorised transaction** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) “section 2 of the Law Practitioners Act 1982” and substitute “section 6 of the Lawyers and Conveyancers Act 2006”.
-
-<a id="DLM368251"></a>
-
-###### [Serious Fraud Office Act 1990](../1990/51-serious-fraud-office-act-1990.md#DLM210989) (1990 No 51)
-
-Omit from section [24(4)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) “section 2 of the Law Practitioners Act 1982” and substitute “section 6 of the Lawyers and Conveyancers Act 2006”.
-
-Repeal section [24(6)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) and substitute:
-
-> (6) For the purposes of this section, the term legal practitioner means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which he or she is, or is held out to be, a partner, director, or shareholder.
-
-<a id="DLM368252"></a>
-
-###### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
-
-Repeal section [11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
-
-> (8) In this section—
->
-> **law practitioner** means a barrister or solicitor of the High Court, and includes a firm or an incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which the law practitioner is, or is held out to be, a partner, director, or shareholder
->
-> **trust account,** in relation to a law practitioner, has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006.
-
-<a id="DLM368257"></a>
-
-###### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
-
-Repeal section [198A(1)](../1957/87-summary-proceedings-act-1957.md#DLM314014) and substitute:
-
-> (1) This section applies to books of account and accounting records kept—
->
-> - (a) by a practitioner (within the meaning of the Lawyers and Conveyancers Act 2006) or an incorporated firm (within the meaning of that Act) in relation to any trust account money, being money that is subject to section 112 of that Act; or
-> - (b) by a nominee company that—
->   - (i) is subject to practice rules made by the Council of the New Zealand Law Society pursuant to section 96 of the Lawyers and Conveyancers Act 2006; and
->   - (ii) is operated by a barrister and solicitor or an incorporated law firm as a nominee in respect of securities and documents of title held for clients.
-
-<a id="DLM368258"></a>
-
-###### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
-
-Omit from section [20(2)](../1994/166-tax-administration-act-1994.md#DLM350415) and [(3)](../1994/166-tax-administration-act-1994.md#DLM350415) “section 2 of the Law Practitioners Act 1982” and substitute in each case “section 6 of the Lawyers and Conveyancers Act 2006”.
-
-Repeal section [20(7)](../1994/166-tax-administration-act-1994.md#DLM350415) and substitute:
-
-> (7) In this section, **legal practitioner** means a barrister or solicitor of the High Court, and references to a legal practitioner include a firm or an incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which he or she is, or is held out to be, a partner, director, or shareholder.
-
-<a id="DLM368260"></a>
-
-###### [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) (2002 No 34)
-
-Omit from section [45(2)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) “section 2 of the Law Practitioners Act 1982” and substitute “section 6 of the Lawyers and Conveyancers Act 2006”.
-
-Repeal section [45(3)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) and substitute:
-
-> (3) For the purposes of this section, references to a lawyer include a firm or an incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which he or she is, or is held out to be, a partner, director, or shareholder.
-
-<a id="DLM368261"></a>
-
-###### [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) (1997 No 60)
-
-Repeal subparagraph (ii) of paragraph (b) of the definition of **local registration authority** in section 2(1) and substitute:
-
-> - (ii) in relation to the issue of a practising certificate, the New Zealand Law Society
-
-.
-
-<a id="DLM368262"></a>
-
-###### [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) (1971 No 28)
-
-Insert in section [5(1)](../1971/28-unclaimed-money-act-1971.md#DLM398449), after paragraph [(h)](../1971/28-unclaimed-money-act-1971.md#DLM398449):
-
-> - (ha) any conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006, in respect of money held in a trust account:
-
-.
-
-<a id="DLM368263"></a>
-
-###### [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812) (2002 No 39)
-
-Repeal the definition of lawyer in section [4](../2002/39-victims-rights-act-2002.md#DLM157820) and substitute:
-
-> **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
-
-.
+*Amendment(s) incorporated in the [Act(s)](../2002/39-victims-rights-act-2002.md#DLM157820)*.
 
 <a id="DLM368266"></a>
 
 ## Schedule 7 Enactments repealed
 
-s [349](#DLM367851)
+[s 349](#DLM367851)
 
 <a id="DLM368267"></a>
 
-###### [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) (1994 No 16)
+###### Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
 
-So much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)*.
 
 <a id="DLM368268"></a>
 
-###### [Criminal Investigations (Bodily Samples) Amendment Act 2003](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221438) (2003 No 113)
+###### Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113)
 
-Section [5(7)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447).
+*Amendment(s) incorporated in the [Act(s)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447)*.
 
 <a id="DLM368269"></a>
 
-###### [Department of Justice (Restructuring) Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) (1995 No 39)
+###### Department of Justice (Restructuring) Act 1995 (1995 No 39)
 
-So much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)*.
 
 <a id="DLM368270"></a>
 
-###### [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) (1990 No 60)
+###### Education Amendment Act 1990 (1990 No 60)
 
-So much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md)*.
 
 <a id="DLM368271"></a>
 
-###### [Estate Duty Repeal Act 1999](../1999/64-estate-duty-repeal-act-1999.md#DLM30070) (1999 No 64)
+###### Estate Duty Repeal Act 1999 (1999 No 64)
 
-So much of Part [1](../1999/64-estate-duty-repeal-act-1999.md#DLM30509) of the Schedule as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](../1999/64-estate-duty-repeal-act-1999.md#DLM30509)*.
 
 <a id="DLM368272"></a>
 
-###### [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) (1996 No 39)
+###### Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39)
 
-So much of Schedule [4](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391459) as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391459)*.
 
 <a id="DLM368273"></a>
 
-###### [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (1982 No 123)
+###### Law Practitioners Act 1982 (1982 No 123)
 
 <a id="DLM368274"></a>
 
-###### [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) (2000 No 42)
+###### Legal Services Act 2000 (2000 No 42)
 
-So much of Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
 
 <a id="DLM368275"></a>
 
-###### [New Zealand Council of Law Reporting Act 1938](../1938/2-new-zealand-council-of-law-reporting-act-1938.md#DLM223650) (1938 No 2)
+###### New Zealand Council of Law Reporting Act 1938 (1938 No 2)
 
-Section [14](../1938/2-new-zealand-council-of-law-reporting-act-1938.md#DLM224102).
+*Amendment(s) incorporated in the [Act(s)](../1938/2-new-zealand-council-of-law-reporting-act-1938.md#DLM224102)*.
 
 <a id="DLM368276"></a>
 
-###### [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) (1998 No 2)
+###### Postal Services Act 1998 (1998 No 2)
 
-So much of the Schedule as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](../1998/2-postal-services-act-1998.md#DLM423790)*.
 
 <a id="DLM368277"></a>
 
 ###### Private Savings Bank (Transfer of Undertakings) Act 1992 (1992 No 21)
 
-So much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md)*.
 
 <a id="DLM368278"></a>
 
-###### [Public Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888) (1992 No 142)
+###### Public Finance Amendment Act 1992 (1992 No 142)
 
-So much of Schedule [2](../1992/142-public-finance-amendment-act-1992.md#DLM289859) as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](../1992/142-public-finance-amendment-act-1992.md#DLM289859)*.
 
 <a id="DLM368279"></a>
 
-###### [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268) (2004 No 113)
+###### Public Finance Amendment Act 2004 (2004 No 113)
 
-So much of Part [1](../2004/113-public-finance-amendment-act-2004.md#DLM328872) of Schedule 2 as relates to the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
+*Amendment(s) incorporated in the [Act(s)](../2004/113-public-finance-amendment-act-2004.md#DLM328872)*.
 
 <a id="DLM368280"></a>
 
-###### [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) (1997 No 60)
+###### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
-Part [6](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379).
+*Amendment(s) incorporated in the [Act(s)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379)*.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 4 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (iii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Lawyers and Conveyancers Amendment Act 2008](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375400) (2008 No 54)
 
@@ -8190,4 +8063,8 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 
 [Lawyers and Conveyancers Amendment Act 2007](../2007/67-lawyers-and-conveyancers-amendment-act-2007.md#DLM968381) (2007 No 67)
 
+Evidence Act 2006 (2006 No 69): [section 216](69-evidence-act-2006.md#DLM394552)
+
 Insolvency Act 2006 (2006 No 55): [section 445](55-insolvency-act-2006.md#DLM387857)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
