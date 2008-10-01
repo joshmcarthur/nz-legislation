@@ -2,6 +2,7 @@
 title: "Fisheries (Central Area Amateur Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/223"
 number: "SR 1986/223"
+made: "1986-09-02"
 gazetted: "1986-09-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1986-09-04"
 
 # Fisheries (Central Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/223/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/223/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Fisheries.
 
@@ -325,10 +332,21 @@ No person shall use any set net within those waters defined by a line beginning 
 
 #### 5C Set netting prohibited from Tirua Point to Pariokariwa Point
 
-No person may use any set net in the waters lying within 4 nautical miles from the mean high-water mark that extends from Tirua Point (at approximately 38°23.22′S and 174°38.04′E); then following a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at approximately 38°39.88′S and 174°37.24′E); then in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.92′S and 174°37.22′E); then following a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at approximately 38°42.36′S and 174°37.03′E); then in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.40′S and 174°37.01′E); then following a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.88′S and 174°35.23′E); then in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.98′S and 174°35.23′E); then following a line along the mean high-water mark to Pariokariwa Point (at approximately 38°53.49′S and 174°30.35′E).
+(1) A person must not use a set net for fishing in the waters lying within an area bounded by a line that—
+
+- (a) extends from Tirua Point (at 38°23.22′S and 174°38.04′E), then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.88′S and 174°37.24′E); and
+- (b) then proceeds in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.92′S and 174°37.22′E), then follows a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.36′S and 174°37.03′E); and
+- (c) then proceeds in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.40′S and 174°37.01′E), then follows a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.88′S and 174°35.23′E); and
+- (d) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.98′S and 174°35.23′E), then follows a line along the mean high-water mark to Pariokariwa Point (at 38°53.49′S and 174°30.35′E); and
+- (e) then proceeds generally north-west 7 nautical miles to 38°49.23′S and 174°23.23′E; and
+- (f) then proceeds in a northerly direction to a point (at 38°21.80′S and 174°29.43′E); and
+- (g) then proceeds in a straight line along the Central Fishery Management Area boundary to Tirua Point (at 38°23.22′S and 174°38.04′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5C: substituted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/268-fisheries-central-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/268).
 - Regulation 5C was inserted, as from 21 September 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/279-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/279).
 - Regulation 5C was substituted, as from 1 October 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/193-fisheries-central-area-amateur-fishing-amendment-regulations-2005.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2005 (SR 2005/193).
 - Regulation 5C was substituted, as from 5 January 2006, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/314-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2005.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/314).
@@ -378,3 +396,17 @@ These regulations replace that part of the Fisheries (Maori Eel Fisheries) Notic
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Central Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Central Area Amateur Fishing) Regulations 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Central Area Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/268-fisheries-central-area-amateur-fishing-amendment-regulations-2008.md) (SR 2008/268)
