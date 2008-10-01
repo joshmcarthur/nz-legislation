@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -565,24 +565,24 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 (1) No person shall, during the period commencing 1 hour before sunset on any day and ending 1 hour after sunrise on the following day, use a set net in the following waters:
 
-- (a) *Motunau Island:* All those waters lying within 300m seaward of the mean high-water mark of the coast of Motunau Island (at 43° 03.80′S and 173° 04.50′E):
-- (b) *Banks Peninsula:* All those waters lying one-half nautical mile seaward in any direction from all points of the high-water mark, the east coast of the South Island lying between the mouth of the Rakaia River (at 43° 53.88′S and 172° 13.08′E) and Sumner Head (at 43° 34.14′S and 172° 46.60′E), except the following areas:
-  - (i) All those waters lying to the west of a line drawn from a point at 43° 38.25′S and 172° 42.68′E and a point (at 43° 36.92′S and 172° 40.22′E) in Lyttelton Harbour; and
-  - (ii) All those waters lying to the south of a line drawn from a point (at 43° 38.92′S and 172° 49.16′E) to a point (at 43° 38.92′S and 172° 50.20′E) in Port Levy; and
-  - (iii) All those waters lying to the south of a line drawn from Teopopaka Point (at 43° 40.18′S and 172° 54.34′E) and a point (at 43° 40.18′S and 172° 53.42′E) in Pigeon Bay; and
-  - (iv) All those waters lying to the north of a line drawn between Green Point (at 43° 49.0′S and 173° 56.90′E) and Ohae Point (at 43° 48.20′S and 173° 55.30′E) in Akaroa Harbour:
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
 
 (2) No person shall use a set net in the following waters:
 
 - (a) *Upper Otago Harbour:* All those waters of the upper harbour which lie to the north and west of a line from Burns Point (at 45° 53.20′S and 170° 31.60′E) to a point on the low tide training wall (at 45° 52.62′S and 170° 31.70′E); then generally in a northeasterly direction along the low tide training wall to a point (at 45° 50.18′S and 170° 36.08′E); then to Kilgour Point (at 45° 49.96′S and 170° 36.15′E):
 - (b) *Port Chalmers:* All those waters in the lower harbour in the vicinity of Port Chalmers which lie to the west of a line from Back Beach Point (at 45° 49.21′S and 170° 37.67′E), to a beacon (at 45° 49.26′S and 170° 37.92′E); then to the shore at Rocky Point (at 45° 48.35′S and 170° 37.70′E):
-- (c) *Taiaroa Head:* All those waters contained in an area commencing at Harrington Point (at 45° 47.20′S and 170° 43.35′E); then due west to a point (at 45° 47.20′S and 170° 43.20′E); then on a true bearing of 012° to a point (at 45° 46.53′S and 170° 43.20′E); then generally in a southerly direction at a distance of 200m from the high water mark to a point (at 45° 50.69′S and 174° 44.0′E); then 200m to the coast at Victory Beach (at 45° 50.69′S and 174° 43.85′E); then in a northerly direction along the high water mark to the point of commencement:
-- (d) *High Cliff:* All those waters enclosed in an area commencing at Maori Head (at 45° 54.65′S and 170° 33.80′E); then due south for 200m to a point (at 45° 54.75′S and 170° 33.80′E); then generally in a northeasterly direction at a distance of 200m from the high water mark to a point (at 45° 54.35′S and 170° 38.0′E); then due north for 200m to the coast at Seal Point (at 45° 54.25′S and 170° 38.0′E); then in a southeasterly direction along the high water mark to point of commencement:
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
 - (e) *Catlins Lake:* All those waters of the Catlins Lake and tributaries running into the Catlins Lake that lie up stream of the main road bridge commencing at a point (at 46° 28.50′S and 169° 45.60′E); then in a southerly direction to 46° 28.60′S and 169° 45.60′E.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 3A to 3D were inserted by regulation 3 Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/288).
+- Regulation 3D(1)(a): revoked, on 1 October 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
+- Regulation 3D(1)(b): revoked, on 1 October 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
+- Regulation 3D(2)(c): revoked, on 1 October 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
+- Regulation 3D(2)(d): revoked, on 1 October 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 
 </details>
 
@@ -592,11 +592,14 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 (1) A person using a set net in East Otago taiapure must, at all times, remain in the immediate vicinity of the set net.
 
+(1A) Subclause (1) does not authorise the use of a set net in any part of the East Otago taiapure that is within the area defined in [regulation 6E](#DLM115983).
+
 (2) In this regulation, **East Otago taiapure** means the area described in the [Schedule](../1999/210-fisheries-east-otago-taiapure-order-1999.md#DLM288988) to the Fisheries (East Otago Taiapure) Order 1999.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3E: inserted, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md)of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2007 (2007/248).
+- Regulation 3E(1A): inserted, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 
 </details>
 
@@ -615,18 +618,13 @@ No person shall use any net, other than a fyke net, for taking finfish in the fo
 
 #### 4A Set netting prohibited in Canterbury set net area
 
-(1) No person may use or set any set net within the Canterbury set net area during the period that begins on the date of commencement of the [Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/69-fisheries-south-east-area-amateur-fishing-amendment-regulations-2001.md) and ends with the close of 30 September 2001.
-
-(2) In this regulation, **Canterbury set net area** means—
-
-- (a) all fisheries waters on the east of the South Island lying within an area defined by a line commencing at a point north of the Waiau River at 42° 45'S and 173° 23.50'E; then proceeding east to the edge of the territorial sea at 173° 41.10'E; then proceeding south along the outer boundary of the territorial sea to the 45th parallel at 171° 25.0'E; then proceeding west to the land boundary of the 45th parallel south of the Waitaki River at 171° 06.30'E; but
-- (b) does not include Lake Ellesmere (being the quota management area ANG13—Ellesmere described in Part [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)) or any river or stream that flows into Lake Ellesmere or any tributary of any river or stream that flows into Lake Ellesmere.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4A was inserted, as from 13 April 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/69-fisheries-south-east-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/69).
+- Regulation 4A: revoked, on 1 October 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM115969"></a>
 
@@ -724,11 +722,85 @@ No person shall—
 
 #### 6E Set netting prohibited at southern end of Moeraki Peninsula
 
-No person shall use any set net in those waters lying within an area bounded by a line commencing at Tawhiroko Point at 45° 22.3′S and 170° 52.1′W, then proceeding on a bearing of 045° for 500 metres to a point at 45° 22.1′S and 170° 52.3′W, then in a southerly direction at a distance 500 metres from the mean high water mark to a point at 45° 23.8′S and 170° 51.6′W, then by a straight line to a point on the coast at 45° 23.6′S, 170° 51.5′W, then generally in a southerly direction, and then in a northerly direction along the mean high water mark to the point of commencement.
+(1) A person must not use a set net for fishing in the waters lying within 4 nautical miles to the seaward of a baseline that—
+
+- (1) commences from Clarence Point (at 42°10.00′S and 173°56.00′E); and
+- (2) then follows a line in a generally southerly direction by the mean high-water mark to a point to the north of the Waiau River mouth (at 42°45.81′S and 173°23.03′E); and
+- (3) then proceeds in a straight line to the south of the Waiau River mouth (at 42°47.08′S and 173°22.33′E); and
+- (4) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north of the Hurunui River mouth (at 42°54.07′S and 173°17.67′E); and
+- (5) then proceeds in a straight line to the south of the Hurunui River mouth (at 42°54.75′S and 173°16.82′E); and
+- (6) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Ashley River (at 43°14.68′S and 172°44.10′E); and
+- (7) then proceeds in a straight line to the south bank of the Ashley River (at 43°16.65′S and 172°43.41′E); and
+- (8) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north of the Waimakariri River mouth (at 43°23.29′S and 172°42.54′E); and
+- (9) then proceeds in a straight line to south of the Waimakariri River mouth (at 43°23.50′S and 172°42.54′E); and
+- (10) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north of the Waitaki River mouth (at 44°55.50′S and 171°09.00′E); and
+- (11) then proceeds in a straight line to the south of the Waitaki River mouth (at 44°57.60′S and 171°07.70′E); and
+- (12) then proceeds in a straight line to the north head of Shag River (at 45°28.72′S and 170°49.01′E); and
+- (13) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the south head of Shag River (at 45°28.83′S and 170°49.03′E); and
+- (14) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north head of Pleasant River (at 45°34.00′S and 170°43.67′E); and
+- (15) then proceeds in a straight line to the south head of Pleasant River (at 45°34.20′S and 170°43.67′E); and
+- (16) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north head of Waikouaiti River (at 45°38.39′S and 170°39.71′E); and
+- (17) then proceeds in a straight line to the south head of Waikouaiti River (at 45°38.48′S and 170°39.71′E); and
+- (18) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of Warrington Spit (at 45°43.73′S and 170°36.00′E); and
+- (19) then proceeds in a straight line to the south head of Blueskin Bay (at 45°44.00′S and 170°36.00′E); and
+- (20) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the west head of Purakaunui Inlet (at 45°44.06′S and 170°37.05′E); and
+- (21) then proceeds in a straight line to the east head of Purakaunui Inlet (at 45°44.06′S and 170°37.72′E); and
+- (22) then proceeds in a straight line to the north-eastern end of the mole at Otago Harbour (at 45°46.24′S and 170°43.20′E); and
+- (23) then proceeds in a straight line to a point (45°46.32′S and 170°43.54′E); and
+- (24) then proceeds in a south-westerly direction to a point (at 45°46.43′S and 170°43.21′E); and
+- (25) then proceeds due south to a point (at 45°47.10′S and 170°43.21′E); and
+- (26) then proceeds due east to Harrington Point (at 45°47.10′S and 170°43.82′E); and
+- (27) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the northern entrance of Papanui Inlet (at 45°50.60′S and 170°43.82′E); and
+- (28) then proceeds in a straight line to the southern entrance of Papanui Inlet (at 45°50.88′S and 170°43.82′E); and
+- (29) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of Hoopers Inlet west (at 45°52.87′S and 170°40.65′E); and
+- (30) then proceeds in a straight line to Hoopers Inlet east (at 45°52.78′S and 170°40.92′E); and
+- (31) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of Taieri River south (at 46°03.37′S and 170°11.92′E); and
+- (32) then proceeds in a straight line to Taieri River north (at 46°03.08′S and 170°11.92′E); and
+- (33) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of northern Catlins Lake (at 46°28.67′S and 169°43.13′E); and
+- (34) then proceeds in a straight line to southern Catlins Lake (at 46°29.18′S and 169°43.13′E); and
+- (35) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of northern Fleming River (at 46°35.88′S and 169°25.57′E); and
+- (36) then proceeds in a straight line to southern Fleming River (at 46°36.03′S and 169°25.82′E); and
+- (37) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of northern Waipati River mouth (at 46°37.13′S and 169°21.23′E); and
+- (38) then proceeds in a straight line to southern Waipati River mouth (at 46°37.29′S and 169°21.23′E); and
+- (39) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of east Waikawa Harbour (at 46°38.09′S and 169°09.05′E); and
+- (40) then proceeds in a straight line to the west head of Waikawa Harbour (at 46°38.41′S and 169°08.31′E); and
+- (41) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the eastern side of Haldane Estuary (at 46°39.52′S and 169°02.37′E); and
+- (42) then proceeds in a straight line to the western side of Haldane Estuary (at 46°39.78′S and 169°01.43′E); and
+- (43) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of Slope Point (at 46°40.50′S and 169°00.00′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6E: substituted, on 1 October 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 - Regulations 6C to 6F were inserted by regulation 4 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
+
+</details>
+
+<a id="DLM1650709"></a>
+
+#### 6EA Exemption from prohibition in regulation 6E
+
+(1) Despite [regulation 6E](#DLM115983), a person may, during the period commencing on 1 April in each year and ending on 30 September in that year, use a flatfish set net in the waters described in subclause (2).
+
+(2) The waters referred to in subclause (1) are—
+
+- (a) *inner Akaroa Harbour*: that part of Akaroa Harbour lying within a straight line drawn between Ohae (at 43°48.14′S and 172°55.31′E) and Green Point (at 43°48.91′S and 172°56.94′E); and
+- (b) *inner Lyttelton Harbour*: that part of inner Lyttelton Harbour lying within a straight line drawn between Rapaki South (at 43°36.81′S and 172°40.35′E) to Quail Island North (at 43°37.37′S and 172°41.51′E) then in a south-easterly direction to Quail Island jetty (at 43°37.83′S and 172°41.99′E) then in a straight line to the western point of Hays Bay (at 43°38.14′S and 172°42.63′E); and
+- (c) *inner Port Levy*: that part of Port Levy lying within a straight line drawn between Kaitara Wharf (at 43°38.84′S and 172°49.19′E) and Puari Jetty (at 43°38.87′S and 172°50.19′E); and
+- (d) *inner Pigeon Bay*: that part of Pigeon Bay lying within a straight line drawn between a westerly point (at 43°40.13′S and 172°53.39′E) and an easterly point (at 43°40.18′S and 172°54.33′E).
+
+(3) **Flatfish set net** means a net that—
+
+- (a) is equal to or less than 9 meshes deep; and
+- (b) has a monofilament diameter equal to or less than 0.35 mm; and
+- (c) has a mesh size equal to or greater than 100 mm; and
+- (d) is anchored at each end; and
+- (e) does not exceed a total length of 60 m.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6EA: inserted, on 1 October 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 
 </details>
 
@@ -824,9 +896,9 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 
 #### 8 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(6)](#DLM115950), [3B to 6B](#DLM115958), [6E to 7](#DLM115983), or [7B(1)(b)](#DLM115997) or [(2)](#DLM115997).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(6)](#DLM115950), [3B to 6B](#DLM115958), [6EA to 7](#DLM1650709), or [7B(1)(b)](#DLM115997) or [(2)](#DLM115997).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with regulation [3A(7)](#DLM115950) or regulation [7B(3)](#DLM115997).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with any of regulations [3A(7)](#DLM115950), [6E](#DLM115983), or [7B(3)](#DLM115997).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
@@ -835,7 +907,9 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 - Regulation 8 was substituted by regulation 5 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
 - Subclauses (5) and (6) of the previous regulation 8 were inserted, as from 15 July 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
 - Regulation 8 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
+- Regulation 8(1): amended, on 1 October 2008, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 - Subclause (1) was amended, as from 21 October 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/332-fisheries-south-east-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/332) by substituting the expression “7” for the expression “7A”.
+- Regulation 8(2): amended, on 1 October 2008, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 
 </details>
 
@@ -865,13 +939,15 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (South-East Area Amateur Fishing) Regulations 1986 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (South-East Area Amateur Fishing) Regulations 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) (SR 2008/276)
 
 [Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/29-fisheries-south-east-area-amateur-fishing-amendment-regulations-2008.md) (SR 2008/29)
 
