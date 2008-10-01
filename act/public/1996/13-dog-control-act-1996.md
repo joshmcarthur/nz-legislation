@@ -9,17 +9,25 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/1996-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
 
 **Assent:** 2 May 1996
 
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Internal Affairs.
+
 An Act—
 
-- (a) To make better provision for the control of dogs; and
-- (b) To make better provision in relation to damage caused by dogs; and
-- (c) To repeal the Dog Control and Hydatids Act 1982 and its amendments
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- (a) to make better provision for the control of dogs; and
+- (b) to make better provision in relation to damage caused by dogs; and
+- (c) to repeal the Dog Control and Hydatids Act 1982 and its amendments
 
 <a id="DLM374414"></a>
 
@@ -27,7 +35,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Dog Control Act 1996.
 
-(2) Except as provided in sections 10(9) and 37(9) of this Act, this Act shall come into force on the 1st day of July 1996.
+(2) Except as provided in [sections 10(9)](#DLM374494) and [37(9)](#DLM375163), this Act shall come into force on 1 July 1996.
 
 <a id="DLM374415"></a>
 
@@ -35,86 +43,135 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“District” means a territorial authority district as defined in section 2(1) of the Local Government Act 1974:
+**disability assist dog** means a dog certified by one of the following organisations as being a dog trained to assist (or as being a dog in training to assist) a person with a disability:
 
-“Companion dog” means a dog certified by the Top Dog Companion Trust as being a companion dog or a dog under training as a companion dog:
+- (a) Hearing Dogs for Deaf People New Zealand:
+- (b) Mobility Assistance Dogs Trust:
+- (c) New Zealand Epilepsy Assist Dogs Trust:
+- (d) Royal New Zealand Foundation of the Blind:
+- (e) Top Dog Companion Trust:
+- (f) an organisation specified in an Order in Council made under [section 78D](#DLM375482)
 
-“Dog control fee” means any fee prescribed under section 37 of this Act:
+**district** means the district of a territorial authority
 
-“Dog control officer” means a dog control officer appointed under section 11 of this Act; and includes a warranted officer exercising powers under section 17 of this Act:
+**dog control fee** means any fee prescribed under [section 37](#DLM375163)
 
-“Dog ranger” means a dog ranger appointed under section 12 of this Act; and includes an honorary dog ranger:
+**dog control officer** means a dog control officer appointed under [section 11](#DLM374808); and includes a warranted officer exercising powers under [section 17](#DLM374822)
 
-“Domestic animal” includes—
+**dog ranger** means a dog ranger appointed under [section 12](#DLM374809); and includes an honorary dog ranger
 
-- (a) Any animal (including a bird or reptile) kept as a domestic pet:
-- (b) Any working dog:
-- (c) Any other animal kept by any person for recreational purposes or for the purposes of that person’s occupation or employment:
+**domestic animal** includes—
 
-“Guide dog” means a dog certified by the Royal New Zealand Foundation for the Blind as being a guide dog or a dog under training as a guide dog:
+- (a) any animal (including a bird or reptile) kept as a domestic pet:
+- (b) any working dog:
+- (c) any other animal kept by any person for recreational purposes or for the purposes of that person's occupation or employment
 
-“Hearing ear dog” means a dog certified by the Hearing Association (Incorporated) as being a hearing ear dog or a dog under training as a hearing ear dog:
+**infringement offence** has the meaning given to it in [section 65(1)](#DLM375431)
 
-“Infringement offence” has the meaning given to it in section 65(1) of this Act:
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-“Neutered dog” means a dog that has been spayed or castrated; and does not include a dog that has been vasectomised:
+**neutered dog** means a dog that has been spayed or castrated; and does not include a dog that has been vasectomised
 
-“Owner”, in relation to any dog, means every person who—
+**owner**, in relation to any dog, means every person who—
 
-- (a) Owns the dog; or
-- (b) Has the dog in his or her possession, whether the dog is at large or in confinement, otherwise than for a period not exceeding 72 hours for the purpose of preventing the dog causing injury, damage, or distress, or for the sole purpose of restoring a lost dog to its owner; or
-- (c) The parent or guardian of a person under the age of 16 years who—
-  - (i) Is the owner of the dog pursuant to paragraph (a) or paragraph (b) of this definition; and
-  - (ii) Is a member of the parent or guardian’s household living with and dependent on the parent or guardian;—
+- (a) owns the dog; or
+- (b) has the dog in his or her possession, whether the dog is at large or in confinement, otherwise than for a period not exceeding 72 hours for the purpose of preventing the dog causing injury, damage, or distress, or for the sole purpose of restoring a lost dog to its owner; or
+- (c) the parent or guardian of a person under the age of 16 years who—
+  - (i) is the owner of the dog pursuant to paragraph (a) or paragraph (b); and
+  - (ii) is a member of the parent or guardian's household living with and dependent on the parent or guardian;—
 
-  but does not include any person who has seized or taken custody of the dog under this Act or the Animals Protection Act 1960 or the National Parks Act 1980 or the Conservation Act 1987 or any order made under this Act or the Animals Protection Act 1960:
+but does not include any person who has seized or taken custody of the dog under this Act or the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) or the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) or the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any order made under this Act or the Animal Welfare Act 1999
 
-“Poultry” means any live bird (including a domestic fowl, a duck, a goose, a turkey, a guinea-fowl, a pheasant, an emu, an ostrich, a quail, or a pigeon) that is kept or raised for the purpose of sale or of producing eggs, hatching eggs, or poultry products or for the purpose of rearing on behalf of another person:
+**poultry** means any live bird (including a domestic fowl, a duck, a goose, a turkey, a guinea-fowl, a pheasant, an emu, an ostrich, a quail, or a pigeon) that is kept or raised for the purpose of sale or of producing eggs, hatching eggs, or poultry products or for the purpose of rearing on behalf of another person
 
-“Private way” has the meaning given to it by section 815(1) of the Local Government Act 1974:
+**private way** has the meaning given to it by [section 315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974
 
-“Protected wildlife” means—
+**protected wildlife** means—
 
-- (a) Any animal for the time being absolutely protected pursuant to section 3 of the Wildlife Act 1958; and
-- (b) Any animal for the time being partially protected pursuant to section 5 of the Wildlife Act 1953, other than an animal in such circumstances that it may be hunted or killed under the authority of subsection (2) of that section; and
-- (c) Any animal that is a marine mammal within the meaning of the Marine Mammals Protection Act 1978:
+- (a) any animal for the time being absolutely protected pursuant to [section 3](../1953/31-wildlife-act-1953.md#DLM277090) of the Wildlife Act 1953; and
+- (b) any animal for the time being partially protected pursuant to [section 5](../1953/31-wildlife-act-1953.md#DLM277093) of the Wildlife Act 1953, other than an animal in such circumstances that it may be hunted or killed under the authority of subsection (2) of that section; and
+- (c) any animal that is a marine mammal within the meaning of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
-“Public place”—
+**public place**—
 
-- (a) Means a place that, at any material time, is open to or is being used by the public, whether free or on payment of a charge, and whether any owner or occupier of the place is lawfully entitled to exclude or eject any person from that place; and
-- (b) Includes any aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle carrying or available to carry passengers for reward:
+- (a) means a place that, at any material time, is open to or is being used by the public, whether free or on payment of a charge, and whether any owner or occupier of the place is lawfully entitled to exclude or eject any person from that place; and
+- (b) includes any aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle carrying or available to carry passengers for reward
 
-“Registration year” has the same meaning as that given to the term “financial year” by section 2 of the Local Government Act 1974:
+**register**, as a noun, means a dogs register kept by a territorial authority under [section 34](#DLM375130)
 
-“Stock” means—
+**registration year** has the same meaning as that given to the term financial year in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-- (a) Any live horse, cattle, sheep, swine, alpaca, llama, bison, donkey, hinny, mule, or water buffalo that is not in a wild state:
-- (b) Any deer, goat, thar, rabbit, possum, or other animal that is kept within a fence or enclosure for domestic or farming purposes:
+**specified agency**—
 
-“Territorial authority” has the same meaning as in the Local Government Act 1974; but, except for the purposes of section 7 of this Act, does not include any territorial authority that has united with any other territorial authority under section 114S of the Local Government Act 1974 for the purposes of this Act:
+- (a) means—
+  - (i) the Aviation Security Service established under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
+  - (ii) the Department of Conservation:
+  - (iii) the Department of Corrections:
+  - (iv) the Ministry of Agriculture and Forestry:
+  - (v) the Ministry of Defence:
+  - (vi) the Ministry of Fisheries:
+  - (vii) the New Zealand Customs Service:
+  - (viii) the New Zealand Defence Force:
+  - (ix) the New Zealand Police; and
+- (b) includes the Director of Civil Defence and Emergency Management
 
-“Warranted officer” means any person who is for the time being a warranted officer within the meaning of the Conservation Act 1987:
+**stock** means—
 
-“Working dog” means—
+- (a) any live horse, cattle, sheep, swine, alpaca, llama, bison, donkey, hinny, mule, or water buffalo that is not in a wild state:
+- (b) any deer, goat, thar, rabbit, possum, or other animal that is kept within a fence or enclosure for domestic or farming purposes
 
-- (a) Any guide dog, hearing ear dog, or companion dog:
-- (b) Any dog—
-  - (i) Kept by the Police or any constable, the Customs Department, the Ministry of Agriculture, the Ministry of Fisheries, or the Ministry of Defence, or any officer or employee of any such Department of State solely or principally for the purposes of carrying out the functions, powers, and duties of the Police or the Department of State or that constable, officer, or employee; or
-  - (ii) Kept solely or principally for the purposes of herding or driving stock; or
-  - (iii) Kept by the Department of Conservation or any officer or employee of that Department solely or principally for the purposes of carrying out the functions, duties, and powers of that Department; or
-  - (iv) Kept solely or principally for the purposes of destroying pests or pest agents under any pest management strategy under the Biosecurity Act 1993; or
-  - (v) Owned by a security guard as defined in section 4 of the Private Investigators and Security Guards Act 1974 and kept solely or principally for the purposes of carrying on the business of a security guard; or
-  - (vi) Declared by resolution of the territorial authority to be a working dog for the purposes of this Act, or any dog of a class so declared by the authority, being a dog owned by any class of persons specified in the resolution and kept solely or principally for the purposes specified in the resolution.
+**territorial authority** has the same meaning as in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); but, except for the purposes of [section 7](#DLM374489) of this Act, does not include any territorial authority that has united with any other territorial authority under [clause 30(1)(b)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002
 
-1982, No. 42, s. 2; 1990, No. 27, s. 42
+**veterinarian** has the meaning given to it in [section 4](../2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005
+
+**warranted officer** means any person who is for the time being a warranted officer within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+
+**working dog** means—
+
+- (a) any disability assist dog:
+- (b) any dog—
+  - (i) kept by the Police or any constable, the New Zealand Customs Service, the Ministry of Agriculture and Forestry, the Ministry of Fisheries, or the Ministry of Defence, or any officer or employee of any such department of State solely or principally for the purposes of carrying out the functions, powers, and duties of the Police or the department of State or that constable, officer, or employee; or
+  - (ii) kept solely or principally for the purposes of herding or driving stock; or
+  - (iii) kept by the Department of Conservation or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
+  - (iv) kept solely or principally for the purposes of destroying pests or pest agents under any pest management strategy under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
+  - (iva) kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
+  - (ivb) kept by the Aviation Security Service established under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
+  - (ivc) certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+  - (v) owned by a security guard as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974 and kept solely or principally for the purposes of carrying on the business of a security guard; or
+  - (vi) declared by resolution of the territorial authority to be a working dog for the purposes of this Act, or any dog of a class so declared by the authority, being a dog owned by any class of persons specified in the resolution and kept solely or principally for the purposes specified in the resolution.
+
+1982 No 42 s 2; 1990 No 27 s 42
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **companion dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **disability assist dog**: inserted, on 28 June 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **district**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **guide dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **hearing ear dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **Minister**: inserted, on 1 December 2003, by [section 3(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 **owner**: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 2 **register**: inserted, on 28 June 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **registration year**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **specified agency**: inserted, on 1 December 2003, by [section 3(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **veterinarian**: inserted, on 28 June 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **working dog** paragraph (a): substituted, on 28 June 2006, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **working dog** paragraph (b)(i): amended, on 1 March 1998, pursuant to [section 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 2 **working dog** paragraph (b)(i): amended, on 1 October 1996, pursuant to [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 **working dog** paragraph (b)(iva): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 **working dog** paragraph (b)(ivb): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 **working dog** paragraph (b)(ivc): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM374482"></a>
 
 #### 3 Act to bind the Crown
 
-Except as provided in sections 57(7) and 63(2) of this Act, this Act shall bind the Crown.
+Except as provided in [sections 57(7)](#DLM375410) and [63(2)](#DLM375424), this Act shall bind the Crown.
 
-1982, No. 42, s. 3
+1982 No 42 s 3
 
 ### Objects
 
@@ -124,12 +181,18 @@ Except as provided in sections 57(7) and 63(2) of this Act, this Act shall bind 
 
 The objects of this Act are—
 
-- (a) To make better provision for the care and control of dogs—
-  - (i) By requiring the registration of dogs; and
-  - (ii) By making special provision in relation to dangerous dogs; and
-  - (iii) By imposing on the owners of dogs, obligations designed to ensure that dogs do not cause a nuisance to any person and do not injure, endanger, or cause distress to any person; and
-  - (iv) By imposing on owners of dogs obligations designed to ensure that dogs do not injure, endanger, or cause distress to any stock, poultry, domestic animal, or protected wildlife; and
-- (b) To make provision in relation to damage caused by dogs.
+- (a) to make better provision for the care and control of dogs—
+  - (i) by requiring the registration of dogs; and
+  - (ii) by making special provision in relation to dangerous dogs and menacing dogs; and
+  - (iii) by imposing on the owners of dogs, obligations designed to ensure that dogs do not cause a nuisance to any person and do not injure, endanger, or cause distress to any person; and
+  - (iv) by imposing on owners of dogs obligations designed to ensure that dogs do not injure, endanger, or cause distress to any stock, poultry, domestic animal, or protected wildlife; and
+- (b) to make provision in relation to damage caused by dogs.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(a)(ii): amended, on 1 December 2003, by [section 4](../2003/119-dog-control-amendment-act-2003.md#DLM229334) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM374486"></a>
 
@@ -137,19 +200,19 @@ The objects of this Act are—
 
 (1) The obligations imposed on dog owners by this Act require every owner of a dog—
 
-- (a) To ensure that the dog is registered in accordance with this Act, and that all relevant territorial authorities are promptly notified of any change of address or ownership of the dog:
-- (b) To ensure that the dog is kept under control at all times:
-- (c) To ensure that the dog receives proper care and attention and is supplied with proper and sufficient food, water and shelter:
-- (d) To ensure that the dog receives adequate exercise:
-- (e) To take all reasonable steps to ensure that the dog does not cause a nuisance to any other person, whether by persistent and loud barking or howling or by any other means:
-- (f) To take all reasonable steps to ensure that the dog does not injure, endanger, intimidate, or otherwise cause distress to any person:
-- (g) To take all reasonable steps to ensure that the dog does not injure, endanger, or cause distress to any stock, poultry, domestic animal, or protected wildlife:
-- (h) To take all reasonable steps to ensure that the dog does not damage or endanger any property belonging to any other person:
-- (i) To comply with the requirements of this Act and of all regulations and bylaws made under this Act.
+- (a) to ensure that the dog is registered in accordance with this Act, and that all relevant territorial authorities are promptly notified of any change of address or ownership of the dog:
+- (b) to ensure that the dog is kept under control at all times:
+- (c) to ensure that the dog receives proper care and attention and is supplied with proper and sufficient food, water and shelter:
+- (d) to ensure that the dog receives adequate exercise:
+- (e) to take all reasonable steps to ensure that the dog does not cause a nuisance to any other person, whether by persistent and loud barking or howling or by any other means:
+- (f) to take all reasonable steps to ensure that the dog does not injure, endanger, intimidate, or otherwise cause distress to any person:
+- (g) to take all reasonable steps to ensure that the dog does not injure, endanger, or cause distress to any stock, poultry, domestic animal, or protected wildlife:
+- (h) to take all reasonable steps to ensure that the dog does not damage or endanger any property belonging to any other person:
+- (i) to comply with the requirements of this Act and of all regulations and bylaws made under this Act.
 
 (2) Nothing in this Act limits the obligations of any owner of a dog to comply with the requirements of any other Act or of any regulations or bylaws regulating the control, keeping, and treatment of dogs.
 
-### Functions, Duties, and Powers of Territorial Authorities
+### Functions, duties, and powers of territorial authorities
 
 <a id="DLM374488"></a>
 
@@ -159,35 +222,47 @@ The objects of this Act are—
 
 (2) In addition to any power conferred on a territorial authority by this Act, any territorial authority may,—
 
-- (a) Either singly or jointly with any other territorial authority or any other organisation or group or body of persons (whether incorporated or not) undertake, promote, and encourage the development of such services and programmes as it considers desirable to promote responsible dog ownership and the welfare of dogs:
-- (b) Make grants to any organisation or group or body of persons (whether incorporated or not) whose objects include the care, custody, training, or welfare of dogs or the instruction or education of persons concerning such care, custody, training, or welfare:
-- (c) Engage in publicity for the purposes of this Act.
+- (a) either singly or jointly with any other territorial authority or any other organisation or group or body of persons (whether incorporated or not) undertake, promote, and encourage the development of such services and programmes as it considers desirable to promote responsible dog ownership and the welfare of dogs:
+- (b) make grants to any organisation or group or body of persons (whether incorporated or not) whose objects include the care, custody, training, or welfare of dogs or the instruction or education of persons concerning such care, custody, training, or welfare:
+- (c) engage in publicity for the purposes of this Act.
 
-1982, No. 42, s. 5
+1982 No 42 s 5
 
 <a id="DLM374489"></a>
 
 #### 7 Power to appoint joint committees
 
-(1) Subject to this section, any territorial authority may unite with one or more other territorial authorities in appointing a joint standing or joint special committee under section 114S of the Local Government Act 1974 for the purposes of this Act.
+(1) Subject to this section, any territorial authority may unite with 1 or more territorial authorities in appointing a joint committee under [clause 30(1)(b)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 for the purposes of this Act.
 
-(2) No territorial authority shall unite under section 114S of the Local Government Act 1974 for the purposes of this Act with any local authority or public body that is not a territorial authority.
+(2) No territorial authority may unite under [clause 30(1)(b)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 for the purposes of this Act with any local authority or public body that is not a territorial authority.
 
-(3) Except as otherwise expressly provided in this Act, where any territorial authorities unite under section 114S of the Local Government Act 1974 for the purposes of this Act,—
+(3) Except as otherwise provided in this Act, where any territorial authorities unite under [clause 30(1)(b)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 for the purposes of this Act,—
 
-- (a) The joint standing or special committee constituted under that section shall, for the purposes of this Act, be deemed to be a territorial authority and shall have all the functions, duties, and powers conferred on a territorial authority by this Act; and
-- (b) The districts of each of the territorial authorities that so unite shall, for the purposes of this Act, be deemed to be the district of that territorial authority; and
-- (c) Except as provided in this section, the territorial authorities that so unite shall not perform any function or exercise any power under this Act.
+- (a) the joint committee appointed under that clause is, for the purposes of this Act, deemed to be a territorial authority and has all the functions, duties, and powers conferred on a territorial authority by this Act; and
+- (b) the district of each of the territorial authorities that so unite are, for the purposes of this Act, deemed to be the district of that territorial authority; and
+- (c) except as provided in this section, the territorial authorities that so unite may not perform any function or exercise any power under this Act.
 
-(4) Where any territorial authorities unite under section 114S of the Local Government Act 1974 for the purposes of this Act, the joint standing or joint special committee may delegate to any of the territorial authorities that so unite any of the functions, duties, and powers conferred upon that joint standing or special committee under this Act, other than the functions, duties, and powers conferred on it by sections 10, 11, 37, 38, and 39 of this Act.
+(4) Where any territorial authorities unite under [clause 30(1)(b)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 for the purposes of this Act, the joint committee may delegate to any of the territorial authorities that so unite any of the functions, duties, and powers conferred on that joint committee by this Act, other than the functions, duties, and powers conferred on it by [sections 10](#DLM374494), [11](#DLM374808), [37](#DLM375163), [38](#DLM375164), and [39](#DLM375166).
 
-(5) Every delegation made under subsection (4) of this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the joint standing or special committee.
+(5) Every delegation under subsection (4) is revocable at will, and no such delegation prevents the exercise of any power by the joint committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM374491"></a>
 
 #### 8 Performance of functions
 
-Except as otherwise expressly provided in this Act, section 247D of the Local Government Act 1974 shall apply to the performance by any territorial authority of any function under this Act.
+<details><summary>Amendment history</summary>
+
+- Section 8: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM374493"></a>
 
@@ -199,74 +274,161 @@ All money received and retained by a territorial authority under this Act shall 
 
 #### 10 Duty of territorial authorities to adopt policy on dogs
 
-(1) Every territorial authority shall, before the 31st day of March 1997, adopt, in accordance with the special consultative procedure prescribed by section 716A of the Local Government Act 1974, a policy in respect of dogs in the district of the territorial authority.
+(1) Every territorial authority must adopt, in accordance with the special consultative procedure set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002, a policy in respect of dogs in the district of the territorial authority.
 
-(2) For the purposes of subsection (1) of this section, the territorial authority shall, under section 716A(1)(b) of the Local Government Act 1974, give specific notice of the draft policy to the owner of every registered dog within the district of the territorial authority.
+(2) For the purposes of subsection (1), the territorial authority must, under [section 83(1)(e)](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002, give notice of the draft policy to every person who is, according to its register, the owner of a dog.
 
 (3) Every policy adopted under this section—
 
-- (a) Shall specify the nature and application of any bylaws made or to be made under section 20 of this Act; and
-- (b) Shall identify any public places in which dogs are to be prohibited, either generally or at specified times, pursuant to a bylaw made under section 20(1)(a) of this Act; and
-- (c) Shall identify—
-  - (i) Any particular public places; and
-  - (ii) Any areas or parts of the district,—
+- (a) shall specify the nature and application of any bylaws made or to be made under [section 20](#DLM374833); and
+- (b) shall identify any public places in which dogs are to be prohibited, either generally or at specified times, pursuant to a bylaw made under [section 20(1)(a)](#DLM374833); and
+- (c) shall identify—
+  - (i) any particular public places; and
+  - (ii) any areas or parts of the district,—
 
-  in which dogs (other than working dogs) in public places are to be required by a bylaw made under section 20(1)(b) of this Act to be controlled on a leash; and
+  in which dogs (other than working dogs) in public places are to be required by a bylaw made under [section 20(1)(b)](#DLM374833) to be controlled on a leash; and
 
-- (d) Shall identify those areas or parts of the district in respect of which no public places or areas are to be identified under paragraph (b) or paragraph (c) of this subsection; and
-- (e) Shall identify any places within areas or parts of the district specified in paragraph (c)(ii) of this subsection that are to be designated by a bylaw under section 20(1)(d) of this Act as dog exercise areas in which dogs may be exercised at large; and
-- (f) Shall include such other details of the policy as the territorial authority thinks fit including, but not limited to, details of the policy in relation to—
-  - (i) Fees or proposed fees; and
-  - (ii) Owner education programmes; and
-  - (iii) Dog obedience courses; and
-  - (iv) The classification of owners; and
-  - (v) The disqualification of owners; and
-  - (vi) The issuing of infringement notices.
+- (d) shall identify those areas or parts of the district in respect of which no public places or areas are to be identified under paragraph (b) or paragraph (c); and
+- (e) shall identify any places within areas or parts of the district specified in paragraph (c)(ii) of this subsection that are to be designated by a bylaw under [section 20(1)(d)](#DLM374833) as dog exercise areas in which dogs may be exercised at large; and
+- (ea) must state whether dogs classified by the territorial authority as menacing dogs under [section 33A](#DLM375100) or [33C](#DLM375107) are required to be neutered under [section 33E(1)(b)](#DLM375112) and,—
+  - (i) if so, whether the requirement applies to all such dogs; and
+  - (ii) if not, the matters taken into account by it in requiring any particular dog to be neutered; and
+- (eb) must state whether dogs classified by any other territorial authority as menacing dogs under [section 33A](#DLM375100) or [33C](#DLM375107) are required to be neutered under [section 33EB(2)](#DLM375119) if the dog is registered with the territorial authority and,—
+  - (i) if so, whether the requirement applies to all such dogs; and
+  - (ii) if not, the matters taken into account by it in requiring any particular dog to be neutered; and
+- (f) shall include such other details of the policy as the territorial authority thinks fit including, but not limited to, details of the policy in relation to—
+  - (i) fees or proposed fees; and
+  - (ii) owner education programmes; and
+  - (iii) dog obedience courses; and
+  - (iv) the classification of owners; and
+  - (v) the disqualification of owners; and
+  - (vi) the issuing of infringement notices.
 
-(4) In adopting a policy under this section, the territorial authority shall have regard to—
+(4) In adopting a policy under this section, the territorial authority must have regard to—
 
-- (a) The exercise and recreational needs of dogs and their owners; and
-- (b) The need to minimise danger, distress, and nuisance to the community generally.
+- (a) the need to minimise danger, distress, and nuisance to the community generally; and
+- (b) the need to avoid the inherent danger in allowing dogs to have uncontrolled access to public places that are frequented by children, whether or not the children are accompanied by adults; and
+- (c) the importance of enabling, to the extent that is practicable, the public (including families) to use streets and public amenities without fear of attack or intimidation by dogs; and
+- (d) the exercise and recreational needs of dogs and their owners.
 
 (5) Every statement or publication of a policy adopted under this section—
 
-- (a) Shall identify any land within the district that is included in—
-  - (i) A controlled dog area or open dog area under section 26ZS of the Conservation Act 1987; or
-  - (ii) A national park constituted under the National Parks Act 1980; and
-- (b) May contain such other information and advice in relation to dogs as the territorial authority thinks fit.
+- (a) shall identify any land within the district that is included in—
+  - (i) a controlled dog area or open dog area under [section 26ZS](../1987/65-conservation-act-1987.md#DLM106043) of the Conservation Act 1987; or
+  - (ii) a national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962); and
+- (b) may contain such other information and advice in relation to dogs as the territorial authority thinks fit.
 
-(6) The territorial authority shall give effect to the policy adopted under this section—
+(6) The territorial authority must give effect to a policy adopted under this section—
 
-- (a) By making the necessary bylaws, which shall come into force not later than the 1st day of July 1997; and
-- (b) By repealing, before the 1st day of July 1997, any bylaws that are inconsistent with the policy.
+- (a) by making the necessary bylaws under [section 20](#DLM374833), which must come into force not later than the 60th day after the adoption of the policy; and
+- (b) by repealing, before the 60th day after the adoption of the policy, any bylaws that are inconsistent with the policy.
 
 (7) No territorial authority shall make any bylaw that is inconsistent with the policy under this section that, at the time of the making of the bylaw, is in force in its district.
 
 (8) The territorial authority may, at any time, adopt, in accordance with the special consultative procedure, an amended policy under this section and this section shall apply, with the necessary modifications, to the adoption of that amended policy.
 
+(8A) The adoption of a policy or amended policy in accordance with this section satisfies the requirements of [sections 86](../2002/84-local-government-act-2002.md#DLM172334), [155](../2002/84-local-government-act-2002.md#DLM173401), and [156(1)](../2002/84-local-government-act-2002.md#DLM173404) of the Local Government Act 2002 in respect of any bylaw to which subsection (6) applies.
+
 (9) This section shall come into force on the day on which this Act receives the Royal assent.
 
-### Dog Control Officers and Dog Rangers
+(10) Subsection (8) applies subject to [section 10AA](#DLM374803).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 10(2): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 10(2): amended, on 28 June 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(3)(ea): inserted, on 28 June 2006, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(3)(eb): inserted, on 28 June 2006, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(4): substituted, on 1 December 2003, by [section 5(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 10(6): substituted, on 1 December 2003, by [section 5(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 10(6)(a): amended, on 28 June 2006, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(8A): inserted, on 1 December 2003, by [section 5(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229336) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 10(10): added, on 28 June 2006, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+<a id="DLM374803"></a>
+
+#### 10AA Local authority must review policy if bylaw implementing policy requires review
+
+(1) This section applies if a bylaw to which [section 10(6)(a)](#DLM374494) applies is required (by the operation of [section 20(4)](#DLM374833)) to be reviewed by a territorial authority under [section 158](../2002/84-local-government-act-2002.md#DLM173410) or [159](../2002/84-local-government-act-2002.md#DLM173412) of the Local Government Act 2002.
+
+(2) The territorial authority must review the bylaw by making the determinations required by [section 155](../2002/84-local-government-act-2002.md#DLM173401) of that Act in the context of a reconsideration of the matters in [section 10(4)](#DLM374494) of this Act.
+
+(3) If, after the review, the territorial authority considers that the bylaw should be amended, revoked, or revoked and replaced, it must—
+
+- (a) deal with the bylaw under [section 156](../2002/84-local-government-act-2002.md#DLM173404) of the Local Government Act 2002; and
+- (b) if appropriate, amend its policy under [section 10](#DLM374494) of this Act.
+
+(4) If, after the review, the territorial authority considers that the bylaw should continue without amendment, it must use the special consultative procedure set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002.
+
+(5) For the purposes of subsection (4), the statement of proposal referred to in [section 83(1)(a)](../2002/84-local-government-act-2002.md#DLM172328) of that Act must include—
+
+- (a) a draft of the bylaw to be continued; and
+- (b) the reasons for the proposal, including the determinations made by the territorial authority under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 10AA: inserted, on 28 June 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+<a id="DLM374805"></a>
+
+#### 10A Territorial authority must report on dog control policy and practices
+
+(1) A territorial authority must, in respect of each financial year, report on the administration of—
+
+- (a) its dog control policy adopted under [section 10](#DLM374494); and
+- (b) its dog control practices.
+
+(2) The report must include, in respect of each financial year, information relating to—
+
+- (a) the number of registered dogs in the territorial authority district:
+- (b) the number of probationary owners and disqualified owners in the territorial authority district:
+- (c) the number of dogs in the territorial authority district classified as dangerous under [section 31](#DLM374887) and the relevant provision under which the classification is made:
+- (d) the number of dogs in the territorial authority district classified as menacing under [section 33A](#DLM375100) or [section 33C](#DLM375107) and the relevant provision under which the classification is made:
+- (e) the number of infringement notices issued by the territorial authority:
+- (f) the number of dog related complaints received by the territorial authority in the previous year and the nature of those complaints:
+- (g) the number of prosecutions taken by the territorial authority under this Act.
+
+(3) The territorial authority must give public notice of the report—
+
+- (a) by means of a notice published in—
+  - (i) 1 or more daily newspapers circulating in the territorial authority district; or
+  - (ii) 1 or more other newspapers that have at least an equivalent circulation in that district to the daily newspapers circulating in that district; and
+- (b) by any means that the territorial authority thinks desirable in the circumstances.
+
+(4) The territorial authority must also, within 1 month after adopting the report, send a copy of it to the Secretary for Local Government.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 1 December 2003, by [section 6](../2003/119-dog-control-amendment-act-2003.md#DLM229337) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+### Dog control officers and dog rangers
 
 <a id="DLM374808"></a>
 
 #### 11 Dog control officers
 
-(1) Every territorial authority shall appoint one or more dog control officers or enter into an agreement under section 16(2) of this Act for the provision of the services of a dog control officer in its district, and may appoint such other staff as it considers necessary for the purposes of this Act.
+(1) Every territorial authority shall appoint 1 or more dog control officers or enter into an agreement under [section 16(2)](#DLM374821) for the provision of the services of a dog control officer in its district, and may appoint such other staff as it considers necessary for the purposes of this Act.
 
 (2) No person shall be appointed as a dog control officer unless the territorial authority or the person making the appointment on behalf of the territorial authority is satisfied, having regard to the education and experience of the person to be appointed, that that person is competent to perform the duties and exercise the powers of a dog control officer under this Act.
 
-1982, No. 42, s. 9; 1992, No. 9, s. 3(4)
+1982 No 42 s 9; 1992 No 9 s 3(4)
 
 <a id="DLM374809"></a>
 
 #### 12 Dog rangers
 
-(1) Any territorial authority may appoint one or more dog rangers.
+(1) Any territorial authority may appoint 1 or more dog rangers.
 
 (2) Any person may be appointed as a dog ranger in an honorary capacity.
 
-1982, No. 42, s. 13
+1982 No 42 s 13
 
 <a id="DLM374810"></a>
 
@@ -276,7 +438,7 @@ All money received and retained by a territorial authority under this Act shall 
 
 (2) Every dog control officer or dog ranger who exercises or purports to exercise any power conferred by this Act shall carry, and shall produce if required to do so, his or her warrant of appointment and evidence of his or her identity.
 
-1982, No. 42, s. 14(1), (3)
+1982 No 42 s 14(1), (3)
 
 <a id="DLM374811"></a>
 
@@ -284,59 +446,81 @@ All money received and retained by a territorial authority under this Act shall 
 
 (1) Where any dog control officer has good cause to suspect that an offence against this Act or against any bylaw made under this Act is being committed on any land or premises, the dog control officer, and all persons he or she calls to his or her assistance, may enter at any reasonable time onto the land or premises—
 
-- (a) To inspect any dog for the time being appearing to be kept on that land or premises or to inspect the conditions in which any such dog is kept; and
-- (b) If authorised under any other provision of this Act, to seize or take custody of any dog on the land or premises.
+- (a) to inspect any dog for the time being appearing to be kept on that land or premises or to inspect the conditions in which any such dog is kept; and
+- (b) if authorised under any other provision of this Act, to seize or take custody of any dog on the land or premises.
 
 (2) Where any dog control officer has good cause to suspect that an offence against this Act or against any bylaw made under this Act has, at any time in the preceding 6 months, been committed in respect of any dog for the time being appearing to be kept on any land or premises, the dog control officer, and all persons he or she calls to his or her assistance, may enter at any reasonable time onto the land or premises—
 
-- (a) To inspect any dog on the land or premises; and
-- (b) If authorised under any other provision of this Act, to seize or take custody of any dog on the land or premises.
+- (a) to inspect any dog on the land or premises; and
+- (b) if authorised under any other provision of this Act, to seize or take custody of any dog on the land or premises.
 
 (3) Nothing in this section shall authorise any dog control officer to enter any dwellinghouse unless—
 
-- (a) He or she is authorised in writing to do so by a Justice, who shall not grant such an authority unless the Justice is satisfied that the requirements of subsection (1) or subsection (2) of this section have been met; and
-- (b) He or she is accompanied by a constable.
+- (a) the entry is authorised by a warrant given by a District Court Judge on written application on oath; and
+- (b) he or she is accompanied by a constable.
+
+(4) This section is subject to any express provision to the contrary in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3)(a): substituted, on 28 June 2006, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 14(4): added, on 28 June 2006, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM374815"></a>
 
-#### 15 Power of dog control officer or dog ranger to feed dogs
+#### 15 Power of dog control officer or dog ranger to feed and shelter dogs
 
-(1) Any dog control officer or dog ranger who enters on any land or premises with the consent of the owner or occupier or in the exercise of any power of entry conferred by this Act, and is satisfied that any dog there is without access to proper and sufficient food or water or both, may do one or more of the following things:
+(1) A dog control officer or dog ranger who has reasonable grounds to suspect that a dog is without access to proper and sufficient food, water, or shelter may enter on any land or premises where the dog is present and do 1 or more of the following things:
 
-- (a) Supply the dog with food or water or both:
-- (b) Enter onto that land or premises from time to time to continue to supply the dog with food or water or both:
-- (c) Subject to subsection (2) of this section, seize the dog and remove it from the land or premises.
+- (a) supply the dog with food, water, or shelter:
+- (b) enter onto the land or premises from time to time to continue to supply the dog with food, water, or shelter:
+- (c) seize the dog and remove it from the land or premises.
 
-(2) A dog may be seized and removed under subsection (1)(c) of this section only where the dog control officer or dog ranger—
+(2) A dog may be seized and removed under subsection (1)(c) only if the dog control officer or dog ranger—
 
-- (a) Is satisfied that any dog is without access to proper and sufficient food or water or both; and
-- (b) Has reasonable cause to suspect that (but for the food or water supplied by the dog control officer or dog ranger) the dog will not be given access to proper and sufficient food or water or both within the ensuing 24 hours.
+- (a) is satisfied that the dog is without access to proper and sufficient food, water, or shelter; and
+- (b) has reasonable cause to suspect that (but for the food, water, or shelter supplied by the dog control officer or dog ranger) the dog will not be given access to proper and sufficient food, water, or shelter within the next 24 hours.
 
-(3) Where any dog is seized under subsection (1)(c) of this section, the dog control officer or dog ranger shall give written notice in the prescribed form to the owner of the dog or, if the owner is not present, the person for the time being appearing to be in charge of the land or premises and, if no person is present on the property, shall leave such notice in some conspicuous place on the land or premises.
+(3) If a dog is seized under subsection (1)(c), the dog control officer or dog ranger—
 
-(4) Where any dog is seized under subsection (1)(c) of this section, the dog control officer or dog ranger shall as soon as practicable return the dog to its owner, and until that time shall ensure that the dog is kept in custody and is given proper care and exercise.
+- (a) must give written notice in the prescribed form to the owner of the dog or, if the owner is not present, to the person for the time being appearing to be in charge of the land or premises; and
+- (b) may retain custody of the dog until—
+  - (i) the dog control officer or dog ranger is satisfied that the dog will be given access to sufficient food, water, and shelter from its owner; or
+  - (ii) the dog is disposed of under [section 71A](#DLM375455).
 
-(5) All reasonable costs incurred in the seizure, custody, sustenance, and transport of any dog under this section may be recovered as a debt from the owner of the dog.
+(4) For the purposes of subsection (3), if no person is present on the land or premises, the dog control officer or dog ranger must leave the notice in a conspicuous place on the land or premises.
 
-(6) Nothing in subsections (1) to (5) of this section authorises a dog control officer or a dog ranger to enter into any dwellinghouse without the consent of the owner or occupier of that dwellinghouse.
+(5) All reasonable costs incurred in the seizure, custody, sustenance, and transport of a dog under this section may be recovered as a debt from the owner of the dog.
 
-1982, No. 42, s. 16
+(6) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 15: substituted, on 1 December 2003, by [section 7](../2003/119-dog-control-amendment-act-2003.md#DLM229340) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 15(3)(a): amended, on 7 July 2004, by [section 3(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303120) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 15(3)(b): substituted, on 28 June 2006, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 15(4): amended, on 7 July 2004, by [section 3(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303120) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 15(6): repealed, on 28 June 2006, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM374821"></a>
 
 #### 16 Districts in which dog control officer or dog ranger may exercise powers
 
-(1) Except as provided in subsection (2) of this section, a dog control officer or dog ranger may exercise the powers conferred upon him or her by this Act only within the district of the territorial authority by which he or she is appointed.
+(1) Except as provided in subsection (2), a dog control officer or dog ranger may exercise the powers conferred upon him or her by this Act only within the district of the territorial authority by which he or she is appointed.
 
 (2) Any 2 or more territorial authorities may enter into a written agreement whereby the services of the dog control officer or officers or dog ranger or rangers employed by any of those authorities are made available to any other of those authorities; and in any such case the dog control officer or officers or dog ranger or rangers shall be entitled to exercise his or her or their powers in the districts of each such authority as if he or she or they were employed by that authority.
 
-1982, No. 42, s. 17
+1982 No 42 s 17
 
 <a id="DLM374822"></a>
 
 #### 17 Powers of warranted officers
 
-(1) Subject to this section, every warranted officer shall have, in relation to protected wildlife, the powers and functions conferred on dog control officers by sections 57 and 59 of this Act.
+(1) Subject to this section, every warranted officer shall have, in relation to protected wildlife, the powers and functions conferred on dog control officers by [sections 57](#DLM375410) and [59](#DLM375417).
 
 (2) Where under this Act any dog is seized by or given into the custody of a warranted officer, the warranted officer shall as soon as practicable return the dog to its owner or deliver the dog into the custody of a dog control officer or dog ranger, and until that time shall ensure that the dog is kept in custody and given proper care and exercise.
 
@@ -346,33 +530,62 @@ All money received and retained by a territorial authority under this Act shall 
 
 #### 18 Wilful obstruction of dog control officer or dog ranger
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who wilfully obstructs or hinders any dog control officer or dog ranger in the exercise of his or her powers.
+Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who wilfully obstructs or hinders any dog control officer or dog ranger in the exercise of his or her powers.
 
-1982, No. 42, s. 18(b)
+1982 No 42 s 18(b)
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 1 December 2003, by [section 8](../2003/119-dog-control-amendment-act-2003.md#DLM229342) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM374825"></a>
 
-#### 19 Power of constable, dog control officer, or dog ranger to request information
+#### 19 Power of constable, dog control officer, or dog ranger to request information about owner
 
-(1) Any constable, dog control officer, or dog ranger may, for the purposes of this Act, request—
+(1) A constable, dog control officer, or dog ranger may, for the purposes of this Act, request the following persons to state his or her full name, date of birth, address, telephone contact number, and place of work (if applicable):
 
-- (a) Any person appearing to be in charge of any dog; or
-- (b) Any person appearing to be the occupier of any land or premises on which any dog is for the time being kept,—
+- (a) any person appearing to be in charge of a dog; or
+- (b) any person appearing to be the occupier of any land or premises on which a dog for the time being is being kept.
 
-to state his or her own name, address, and date of birth, and where that person claims not to be the owner of the dog, to state the name and address of the owner of the dog.
+(1A) If a person referred to in subsection (1)(a) or (b) claims not to be the owner of the dog, the person must state the name, address, and place of work of the owner of the dog (if known).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, without reasonable excuse, fails or refuses to comply with any lawful request under subsection (1) of this section, or wilfully states a false name or address or date of birth in response to such a request.
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails or refuses to comply with a lawful request under subsection (1), or wilfully provides false information in response to a request to provide the information.
 
 (3) Any constable, dog control officer, or dog ranger who—
 
-- (a) Has reasonable grounds to believe that an offence against subsection (2) of this section has been committed by any person; and
-- (b) Has warned that person of the provisions of this subsection; and
-- (c) Has reasonable grounds to believe that a further offence against subsection (2) of this section has been committed by that person subsequent to the warning; and
-- (d) Has reasonable grounds for believing that an offence against any other section of this Act, or against any bylaw authorised by this Act, has been committed by the owner of the dog referred to in subsection (1) of this section,—
+- (a) has reasonable grounds to believe that an offence against subsection (2) has been committed by any person; and
+- (b) has warned that person of the provisions of this subsection; and
+- (c) has reasonable grounds to believe that a further offence against subsection (2) has been committed by that person subsequent to the warning; and
+- (d) has reasonable grounds for believing that an offence against any other section of this Act, or against any bylaw authorised by this Act, has been committed by the owner of the dog referred to in subsection (1),—
 
 may seize and impound the dog and, in the case of a constable, may arrest that person without a warrant.
 
-1982, No. 42, s. 18(a)
+1982 No 42 s 18(a)
+
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: amended, on 1 December 2003, by [section 9(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229343) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 19(1): substituted, on 1 December 2003, by [section 9(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229343) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 19(1A): inserted, on 1 December 2003, by [section 9(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229343) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 19(2): substituted, on 1 December 2003, by [section 9(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229343) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM374830"></a>
+
+#### 19A Power of constable, dog control officer, or dog ranger to request information about dog
+
+(1) A constable, dog control officer, or dog ranger may, for the purposes of this Act, request the owner of a dog to state the name, gender, and a description of the dog.
+
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails to comply with a lawful request under subsection (1), or wilfully provides false information in response to a request to provide the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 1 December 2003, by [section 10](../2003/119-dog-control-amendment-act-2003.md#DLM229344) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 ### Bylaws
 
@@ -380,71 +593,92 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 #### 20 Dog control bylaws
 
-(1) Any territorial authority may, in accordance with the Local Government Act 1974, make bylaws for all or any of the following purposes:
+(1) Any territorial authority may, in accordance with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), make bylaws for all or any of the following purposes:
 
-- (a) Prohibiting dogs, whether under control or not, from specified public places:
-- (b) Requiring dogs, other than working dogs, to be controlled on a leash in specified public places, or in public places in specified areas or parts of the district:
-- (c) Regulating and controlling dogs in any other public place:
-- (d) Designating specified areas as dog exercise areas:
-- (e) Prescribing minimum standards for the accommodation of dogs:
-- (f) Limiting the number of dogs that may be kept on any land or premises:
-- (g) Requiring dogs in its district to be tied up or otherwise confined during a specified period commencing not earlier than half an hour after sunset, and ending not later than half an hour before sunrise:
-- (h) Requiring the owner of any dog that defecates in a public place or on land or premises other than that occupied by the owner to immediately remove the faeces:
-- (i) Requiring any bitch to be confined but adequately exercised while in season:
-- (j) Providing for the impounding of dogs, whether or not they are wearing a collar having the proper label or disc attached, that are found at large in breach of any bylaw made by the territorial authority under this or any other Act:
-- (k) Requiring the owner of any dog (being a dog that, on a number of occasions, has not been kept under control) to cause that dog to be neutered (whether or not the owner of the dog has been convicted of an offence against section 53 of this Act):
-- (l) Any other purpose that from time to time is, in the opinion of the territorial authority, necessary or desirable to further the control of dogs.
+- (a) prohibiting dogs, whether under control or not, from specified public places:
+- (b) requiring dogs, other than working dogs, to be controlled on a leash in specified public places, or in public places in specified areas or parts of the district:
+- (c) regulating and controlling dogs in any other public place:
+- (d) designating specified areas as dog exercise areas:
+- (e) prescribing minimum standards for the accommodation of dogs:
+- (f) limiting the number of dogs that may be kept on any land or premises:
+- (g) requiring dogs in its district to be tied up or otherwise confined during a specified period commencing not earlier than half an hour after sunset, and ending not later than half an hour before sunrise:
+- (h) requiring the owner of any dog that defecates in a public place or on land or premises other than that occupied by the owner to immediately remove the faeces:
+- (i) requiring any bitch to be confined but adequately exercised while in season:
+- (j) providing for the impounding of dogs, whether or not they are wearing a collar having the proper label or disc attached, that are found at large in breach of any bylaw made by the territorial authority under this or any other Act:
+- (k) requiring the owner of any dog (being a dog that, on a number of occasions, has not been kept under control) to cause that dog to be neutered (whether or not the owner of the dog has been convicted of an offence against [section 53](#DLM375400)):
+- (l) any other purpose that from time to time is, in the opinion of the territorial authority, necessary or desirable to further the control of dogs.
 
 (2) Nothing in this section shall authorise the making of any bylaw conferring any power of entry onto any land or premises without the consent of the occupier.
 
-(3) No bylaw authorised by any of the provisions of paragraphs (a) to (d) of subsection (1) of this section shall have effect in respect of any land for the time being included in—
+(3) No bylaw authorised by any of the provisions of paragraphs (a) to (d) of subsection (1) shall have effect in respect of any land for the time being included in—
 
-- (a) A controlled dog area or open dog area under section 26ZS of the Conservation Act 1987; or
-- (b) A national park constituted under the National Parks Act 1980.
+- (a) a controlled dog area or open dog area under [section 26ZS](../1987/65-conservation-act-1987.md#DLM106043) of the Conservation Act 1987; or
+- (b) a national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
 
-(4) Bylaws authorised by this section shall be made in accordance with the Local Government Act 1974 and shall be deemed to have been made under that Act.
+(4) Bylaws authorised by this section shall be made in accordance with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and shall be deemed to have been made under that Act.
 
-(5) Every person who commits a breach of any bylaw authorised by this section commits an offence and is liable to the penalties prescribed by section 683 of the Local Government Act 1974, which section shall apply accordingly with all necessary modifications.
+(5) A person who commits a breach of any bylaw authorised by this section commits an offence and is liable on summary conviction to the penalty prescribed by [section 242(4)](../2002/84-local-government-act-2002.md#DLM174049) of the Local Government Act 2002.
 
-(6) Notwithstanding section 7 of this Act, no joint standing or special committee that has had conferred upon it the functions, duties, and powers of territorial authorities under this Act shall have the power to make any bylaw; and the territorial authorities that so conferred their functions, duties, and powers under this Act shall retain the power to make bylaws in accordance with this section.
+(5A) An injunction preventing a person from committing a breach of any bylaw authorised by this section may be granted in accordance with [section 162](../2002/84-local-government-act-2002.md#DLM173422) of the Local Government Act 2002, which section applies accordingly with all necessary modifications.
 
-1982, No. 42, s. 63
+(6) Notwithstanding [section 7](#DLM374489), no joint standing or special committee that has had conferred upon it the functions, duties, and powers of territorial authorities under this Act shall have the power to make any bylaw; and the territorial authorities that so conferred their functions, duties, and powers under this Act shall retain the power to make bylaws in accordance with this section.
 
-### Probationary Owners
+1982 No 42 s 63
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 20(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 20(5): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 20(5A): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
+
+### Probationary owners
 
 <a id="DLM374839"></a>
 
 #### 21 Classification of probationary owners
 
-(1) Where any person is convicted of any offence (not being an infringement offence) against this Act or any offence against section 3 or section 4 of the Animals Protection Act 1960 in respect of a dog or any offence against section 26ZZP of the Conservation Act 1987 or section 56I of the National Parks Act 1980, the territorial authority may classify that person as a probationary owner.
+(1) Where any person is convicted of any offence (not being an infringement offence) against this Act or any offence against [Part 1](../1999/142-animal-welfare-act-1999.md#DLM50295) or [Part 2](../1999/142-animal-welfare-act-1999.md#DLM50426) of the Animal Welfare Act 1999 in respect of a dog or any offence against [section 26ZZP](../1987/65-conservation-act-1987.md#DLM106092) of the Conservation Act 1987 or [section 56I](../1980/66-national-parks-act-1980.md#DLM38266) of the National Parks Act 1980, the territorial authority may classify that person as a probationary owner.
 
-(2) Where any person commits 3 or more infringement offences within a continuous period of 24 months, the territorial authority may classify that person as a probationary owner.
+(2) Where any person commits 3 or more infringement offences (not relating to a single incident or occasion) within a continuous period of 24 months, the territorial authority may classify that person as a probationary owner.
 
-(3) For the purposes of subsection (2) of this section, a person shall be deemed to have committed an infringement offence if—
+(3) For the purposes of subsection (2), a person shall be deemed to have committed an infringement offence if—
 
-- (a) That person has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under section 21(5) of that Act, in respect of that offence; or
-- (b) The infringement fee specified on an infringement notice in respect of that offence and issued to that person under section 66 of this Act has been paid.
+- (a) that person has been ordered to pay a fine and costs under [section 78A(1)](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, in respect of that offence; or
+- (b) the infringement fee specified on an infringement notice in respect of that offence and issued to that person under [section 66](#DLM375433) has been paid.
 
-(4) Where any person is classified as a probationary owner under subsection (1) of this section, the territorial authority shall as soon as practicable give written notice in the prescribed form to that person of that decision.
+(4) Where any person is classified as a probationary owner under subsection (1), the territorial authority shall as soon as practicable give written notice in the prescribed form to that person of that decision.
+
+(5) This section applies only if [section 25(1A)](#DLM374853) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 21(2): amended, on 1 December 2003, by [section 11](../2003/119-dog-control-amendment-act-2003.md#DLM229346) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 21(5): added, on 7 July 2004, by [section 4](../2004/61-dog-control-amendment-act-2004.md#DLM303121) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
 
 <a id="DLM374843"></a>
 
 #### 22 Objection to classification as probationary owner
 
-(1) Every person classified as a probationary owner under section 21 of this Act—
+(1) Every person classified as a probationary owner under [section 21](#DLM374839)—
 
-- (a) May object to the classification by lodging, with the territorial authority, a written objection to the classification; and
-- (b) Shall be entitled to be heard in support of the objection.
+- (a) may object to the classification by lodging, with the territorial authority, a written objection to the classification; and
+- (b) shall be entitled to be heard in support of the objection.
 
 (2) An objection under this section may be lodged at any time during the period of the classification, but no objection shall be lodged within 12 months of the hearing of any previous objection to the classification.
 
 (3) In considering any objection under this section, the territorial authority shall have regard to—
 
-- (a) The circumstances and nature of the offence or offences in respect of which the classification was made; and
-- (b) The competency of the person objecting in terms of responsible dog ownership; and
-- (c) Any steps taken by the owner to prevent further offences including, but not limited to, the disposal of any dog or dogs or the fencing of the property on which the dog is kept; and
-- (d) The matters advanced in support of the objection; and
-- (e) Any other relevant matters.
+- (a) the circumstances and nature of the offence or offences in respect of which the classification was made; and
+- (b) the competency of the person objecting in terms of responsible dog ownership; and
+- (c) any steps taken by the owner to prevent further offences including, but not limited to, the disposal of any dog or dogs or the fencing of the property on which the dog is kept; and
+- (d) the matters advanced in support of the objection; and
+- (e) any other relevant matters.
 
 (4) In determining any objection, the territorial authority may uphold or terminate the classification of any person as a probationary owner, and shall give written notice of its decision and the reasons for it to the objector.
 
@@ -456,104 +690,173 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 (2) No person who is for the time being classified as a probationary owner shall be capable of being the registered owner of any dog unless that person was the registered owner of that dog on the date of the offence or, as the case may be, the date of the third infringement offence, in respect of which the classification was made.
 
-(3) A surcharge of 50 percent shall be added to all dog control fees payable by a probationary owner in respect of the period of classification.
+(3) *\[Repealed\]*
 
-(4) Where the period of classification includes only part of a registration year, a surcharge of 5 percent of the annual dog control fees shall be payable for each entire month of that year during which the classification continues.
+(4) *\[Repealed\]*
 
-(5) Where classification as a probationary owner occurs after dog control fees for any year have been paid, the surcharge under this section shall be payable within 4 weeks after the date on which notice of that classification is, under section 21(4) of this Act, given to that probationary owner.
+(5) *\[Repealed\]*
 
-(6) Where any surcharge is not paid within the period of 4 weeks prescribed by subsection (5) of this section, the dog in respect of which the surcharge is payable shall, at the end of that period, cease to be registered under this Act.
+(6) *\[Repealed\]*
 
-(7) Where classification as a probationary owner is terminated by the territorial authority under section 22(4) of this Act, the territorial authority shall refund the amount of any surcharge paid in respect of the period after the date of that decision.
+(7) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 23(3): repealed, on 1 December 2003, by [section 12](../2003/119-dog-control-amendment-act-2003.md#DLM229347) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 23(4): repealed, on 1 December 2003, by [section 12](../2003/119-dog-control-amendment-act-2003.md#DLM229347) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 23(5): repealed, on 1 December 2003, by [section 12](../2003/119-dog-control-amendment-act-2003.md#DLM229347) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 23(6): repealed, on 1 December 2003, by [section 12](../2003/119-dog-control-amendment-act-2003.md#DLM229347) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 23(7): repealed, on 1 December 2003, by [section 12](../2003/119-dog-control-amendment-act-2003.md#DLM229347) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM374846"></a>
+
+#### 23A Territorial authority may require probationary owner to undertake training
+
+(1) If a person is classified as a probationary owner under [section 21](#DLM374839), the territorial authority may require the person to undertake, at his or her own expense, a dog owner education programme or a dog obedience course (or both) approved by the territorial authority.
+
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails to comply with a requirement under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 23A: inserted, on 1 December 2003, by [section 13](../2003/119-dog-control-amendment-act-2003.md#DLM229349) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 23A(1): amended, on 7 July 2004, by [section 5(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303122) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 23A(2): added, on 7 July 2004, by [section 5(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303122) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
 
 <a id="DLM374850"></a>
 
 #### 24 Obligation of probationary owners to dispose of unregistered dogs
 
-(1) Where any person is classified as a probationary owner, that person shall, within 14 days after the date on which the notice of classification is, under section 21(4) of this Act, given to that person, dispose of every unregistered dog owned by that person.
+(1) Where any person is classified as a probationary owner, that person shall, within 14 days after the date on which the notice of classification is, under [section 21(4)](#DLM374839), given to that person, dispose of every unregistered dog owned by that person.
 
 (2) Every dog disposed of under this Act shall be disposed of in a manner that does not constitute an offence against this or any other Act.
 
-(3) Where any person lodges, within 14 days after the date on which the notice under section 21(4) of this Act is given to that person, an objection under section 22 of this Act, subsection (1) of this section applies in relation to that person as if the period within which that person is required by that subsection to dispose of every unregistered dog owned by that person ends on the 14th day after the date on which the notice under section 22(4) of this Act is given to that person.
+(3) Where any person lodges, within 14 days after the date on which the notice under [section 21(4)](#DLM374839) is given to that person, an objection under [section 22](#DLM374843), subsection (1) applies in relation to that person as if the period within which that person is required by that subsection to dispose of every unregistered dog owned by that person ends on the 14th day after the date on which the notice under section 22(4) is given to that person.
 
-(4) Where any person is given a notice under section 21(4) of this Act at a time at which that person is keeping an unregistered dog in contravention of section 42(1) of this Act,—
+(4) Where any person is given a notice under [section 21(4)](#DLM374839) at a time at which that person is keeping an unregistered dog in contravention of [section 42(1)](#DLM375173),—
 
-- (a) It shall not be an offence against section 42(1) of this Act for that person to keep that unregistered dog until the expiration of any period allowed by this section for the disposal by that person of that unregistered dog; and
-- (b) Nothing in section 42(2) of this Act authorises the seizure and impounding of that unregistered dog at any time while that dog is still being kept by that person and any period allowed by this section for the disposal by that person of that unregistered dog has not expired.
+- (a) it shall not be an offence against [section 42(1)](#DLM375173) for that person to keep that unregistered dog until the expiration of any period allowed by this section for the disposal by that person of that unregistered dog; and
+- (b) nothing in [section 42(2)](#DLM375173) authorises the seizure and impounding of that unregistered dog at any time while that dog is still being kept by that person and any period allowed by this section for the disposal by that person of that unregistered dog has not expired.
 
-### Disqualification of Owners
+(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who—
+
+- (a) fails to comply with subsection (1); or
+- (b) fails, in disposing of a dog under subsection (1), to comply with subsection (2); or
+- (c) at any time while classified as a probationary owner becomes the registered owner of a dog (unless the person was the registered owner of the dog on the date of the offence or the date of the third infringement offence in respect of which the classification was made under [section 21](#DLM374839)); or
+- (d) disposes or gives custody or possession of any dog to any person, knowing that the person is disqualified under [section 25](#DLM374853).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(5): added, on 7 July 2004, by [section 6](../2004/61-dog-control-amendment-act-2004.md#DLM303123) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+### Disqualification of owners
 
 <a id="DLM374853"></a>
 
 #### 25 Disqualification of owners
 
-(1) Where any person is convicted of any offence (not being an infringement offence) against this Act or any offence against section 3 or section 4 of the Animals Protection Act 1960 in respect of a dog or any offence against section 26ZZP of the Conservation Act 1987 or section 56I of the National Parks Act 1980 and that person was, at the date on which that offence occurred, a probationary owner under this Act, the territorial authority may disqualify that person from being the owner of any dog.
+(1) A territorial authority must disqualify a person from being an owner of a dog if—
 
-(2) Where any person commits 2 infringement offences, and that person was, on the date or dates on which those offences occurred, a probationary owner under this Act, the territorial authority may disqualify that person from being the owner of any dog.
+- (a) the person commits 3 or more infringement offences (not relating to a single incident or occasion) within a continuous period of 24 months; or
+- (b) the person is convicted of an offence (not being an infringement offence) against this Act; or
+- (c) the person is convicted of an offence against [Part 1](../1999/142-animal-welfare-act-1999.md#DLM50295) or [Part 2](../1999/142-animal-welfare-act-1999.md#DLM50426) of the Animal Welfare Act 1999, [section 26ZZP](../1987/65-conservation-act-1987.md#DLM106092) of the Conservation Act 1987, or [section 56I](../1980/66-national-parks-act-1980.md#DLM38266) of the National Parks Act 1980.
 
-(3) For the purposes of subsection (2) of this section, a person shall be deemed to have committed an infringement offence
+(1A) Subsection (1) does not apply if the territorial authority is satisfied that the circumstances of the offence or offences are such that—
 
-- (a) That person has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under section 21(5) of that Act, in respect of that offence; or
-- (b) The infringement fee specified on an infringement notice in respect of that offence and issued to that person under section 66 of this Act has been paid.
+- (a) disqualification is not warranted; or
+- (b) the territorial authority will instead classify the person as a probationary owner under [section 21](#DLM374839).
 
-(4) Disqualification under this section shall continue until a date specified by the territorial authority, which date shall not be later than 5 years after the date of the offence or, as the case may be, the second infringement offence in respect of which the person is disqualified.
+(2) For the purposes of subsection (1)(a), a person must be treated as having committed an infringement offence if—
 
-(5) Where any person is disqualified under subsection (1) of this section, the territorial authority shall as soon as practicable give written notice in the prescribed form to that person of that decision.
+- (a) the person has been ordered to pay a fine and costs under [section 78A(1)](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957, or is deemed to have been ordered to do so under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, in respect of the offence; or
+- (b) the infringement fee specified on the infringement notice in respect of the offence issued to the person under [section 66](#DLM375433) has been paid.
+
+(3) A disqualification under subsection (1) continues in force for a period specified by the territorial authority not exceeding 5 years from the date of the third infringement offence or offences (as the case may be) in respect of which the person is disqualified.
+
+(4) If a person is disqualified under subsection (1), the territorial authority must, as soon as practicable, give written notice in the prescribed form to the person of that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: substituted, on 1 December 2003, by [section 14](../2003/119-dog-control-amendment-act-2003.md#DLM229351) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 25(1): amended, on 7 July 2004, by [section 7(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303124) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 25(1A): inserted, on 7 July 2004, by [section 7(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303124) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
 
 <a id="DLM374858"></a>
 
 #### 26 Objection to disqualification
 
-(1) Every person disqualified under section 25 of this Act—
+(1) Every person disqualified under [section 25](#DLM374853)—
 
-- (a) May object to the disqualification by lodging with the territorial authority a written objection to the disqualification; and
-- (b) Shall be entitled to be heard in support of the objection.
+- (a) may object to the disqualification by lodging with the territorial authority a written objection to the disqualification; and
+- (b) shall be entitled to be heard in support of the objection.
 
 (2) An objection under this section may be lodged at any time but no objection shall be lodged within 12 months of the hearing of any previous objection to the disqualification.
 
 (3) In considering any objection under this section, the territorial authority shall have regard to—
 
-- (a) The circumstances and nature of the offence or offences in respect of which the person was disqualified; and
-- (b) The competency of the person objecting in terms of responsible dog ownership; and
-- (c) Any steps taken by the owner to prevent further offences; and
-- (d) The matters advanced in support of the objection; and
-- (e) Any other relevant matters.
+- (a) the circumstances and nature of the offence or offences in respect of which the person was disqualified; and
+- (b) the competency of the person objecting in terms of responsible dog ownership; and
+- (c) any steps taken by the owner to prevent further offences; and
+- (d) the matters advanced in support of the objection; and
+- (e) any other relevant matters.
 
-(4) In determining any objection, the territorial authority may uphold, bring forward the date of termination, or immediately terminate the disqualification of any person and shall give written notice of its decision, the reasons for it, and the right of appeal under section 27 of this Act to the objector.
+(4) In determining any objection, the territorial authority may uphold, bring forward the date of termination, or immediately terminate the disqualification of any person and shall give written notice of its decision, the reasons for it, and the right of appeal under [section 27](#DLM374859) to the objector.
 
 <a id="DLM374859"></a>
 
 #### 27 Appeal to District Court
 
-(1) Any person who has lodged an objection under section 26 of this Act and is dissatisfied with the decision of the territorial authority may, within 14 days of the date on which notice of that decision is, under section 26(4) of this Act, given to that person, appeal to a District Court against that decision.
+(1) Any person who has lodged an objection under [section 26](#DLM374858) and is dissatisfied with the decision of the territorial authority may, within 14 days of the date on which notice of that decision is, under section 26(4), given to that person, appeal to a District Court against that decision.
 
-(2) The District Court, in hearing the appeal, shall consider the matters specified in section 26(3) of this Act and any submission by the territorial authority in support of its decision, and may uphold the determination, bring forward the date of termination, or immediately terminate the disqualification.
+(2) The District Court, in hearing the appeal, shall consider the matters specified in [section 26(3)](#DLM374858) and any submission by the territorial authority in support of its decision, and may uphold the determination, bring forward the date of termination, or immediately terminate the disqualification.
 
 <a id="DLM374860"></a>
 
 #### 28 Effect of disqualification
 
-(1) Subject to this section, where any person is disqualified from owning any dog under section 25 of this Act, that person shall, within 14 days after the date on which the notice under section 25(5) of this Act is given to that person, dispose of every dog owned by that person.
+(1) Subject to this section, if a person is disqualified from owning a dog under [section 25](#DLM374853) the person must,—
 
-(2) Every dog disposed of under subsection (1) of this section—
+- (a) within 14 days of the date on which notice of the decision is given to the person, dispose of every dog owned by the person; and
+- (b) not subsequently be in possession of a dog at any time, except for the purpose of—
+  - (i) preventing a dog from causing injury, damage, or distress; or
+  - (ii) returning, within 72 hours, a lost dog to the territorial authority for the purpose of restoring the dog to its owner.
 
-- (a) Shall be disposed of in a manner that does not constitute an offence against this or any other Act; and
-- (b) Shall not be disposed of to any person who resides at the same address as the person disqualified.
+(2) Every dog disposed of under subsection (1)(a)—
 
-(3) Where any person has, within 14 days after the date on which the notice of disqualification under section 25(5) of this Act is given to that person, lodged an objection under section 26 of this Act, subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to section 25(5) of this Act were a reference to section 26(4) of this Act.
+- (a) shall be disposed of in a manner that does not constitute an offence against this or any other Act; and
+- (b) shall not be disposed of to any person who resides at the same address as the person disqualified.
 
-(4) Where any person has, within 14 days after the date on which the notice under section 26(4) of this Act is given to that person in respect of an objection to which subsection (3) of this section refers, lodged an appeal under section 27 of this Act, subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to the date on which the notice under section 25(5) of this Act was given to that person were a reference to the date of the decision of a District Court on that appeal.
+(3) Where any person has, within 14 days after the date on which the notice of disqualification under [section 25(4)](#DLM374853) is given to that person, lodged an objection under [section 26](#DLM374858), subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to section 25(4) were a reference to section 26(4).
 
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who—
+(4) Where any person has, within 14 days after the date on which the notice under [section 26(4)](#DLM374858) is given to that person in respect of an objection to which subsection (3) of this section refers, lodged an appeal under [section 27](#DLM374859), subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to the date on which the notice under [section 25(4)](#DLM374853) was given to that person were a reference to the date of the decision of a District Court on that appeal.
 
-- (a) Fails to comply with subsection (1) of this section; or
-- (b) Fails, in disposing of a dog under subsection (1) of this section, to comply with subsection (2) of this section; or
-- (c) At any time while disqualified under section 25 of this Act, becomes the owner of any dog in terms of this Act; or
-- (d) Disposes or gives custody or possession of any dog to any person, knowing that person to be disqualified under section 25 of this Act.
+(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who—
 
-(6) Where any person is convicted of an offence against paragraph (a) or paragraph (c) of subsection (5) of this section, the territorial authority may extend the period of disqualification of that person until a date not later than 5 years after the date on which the offence occurred.
+- (a) fails to comply with subsection (1); or
+- (b) fails, in disposing of a dog under subsection (1), to comply with subsection (2); or
+- (c) at any time while disqualified under [section 25](#DLM374853), becomes the owner of any dog in terms of this Act; or
+- (d) disposes or gives custody or possession of any dog to any person, knowing that person to be disqualified under [section 25](#DLM374853).
 
-(7) Where any person fails to comply with subsection (1) of this section, any dog control officer may seize any dog owned by that person and, for that purpose, may, at any reasonable time, with all persons he or she calls to his or her assistance, enter onto the land or premises, including any dwellinghouse, of the owner of the dog.
+(6) Where any person is convicted of an offence against paragraph (a) or paragraph (c) of subsection (5), the territorial authority may extend the period of disqualification of that person until a date not later than 5 years after the date on which the offence occurred.
+
+(7) Where any person fails to comply with subsection (1), any dog control officer may seize any dog owned by that person and, for that purpose, may, at any reasonable time, with all persons he or she calls to his or her assistance, enter onto the land or premises, including any dwellinghouse, of the owner of the dog.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): substituted, on 1 December 2003, by [section 15(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 28(2): amended, on 1 December 2003, by [section 15(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 28(3): amended, on 1 December 2003, by [section 15(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 28(4): amended, on 1 December 2003, by [section 15(4)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 28(5): amended, on 1 December 2003, by [section 15(5)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM374866"></a>
 
@@ -565,39 +868,122 @@ Every classification as a probationary owner and every disqualification under th
 
 #### 30 Maintenance of records and provision of information
 
-(1) For the purposes of this section and of sections 21 to 29 of this Act, and only for those purposes, every territorial authority shall—
+(1) For the purposes of this section and of [sections 21](#DLM374839) to [29](#DLM374866), and only for those purposes, every territorial authority shall—
 
-- (a) Maintain a record of every order made under section 78A(1) of the Summary Proceedings Act 1957, and of every order deemed to have been made under section 21(5) of that Act, in respect of an infringement offence committed within the previous 30 months in respect of which—
-  - (i) An information was laid by the territorial authority pursuant to section 65(2)(a) of this Act; or
-  - (ii) An infringement notice was issued by the territorial authority.
-- (b) Maintain a record of every infringement notice issued by the territorial authority under this Act in respect of an offence committed within the previous 30 months in respect of which the infringement fee has been paid; and
-- (c) Maintain a full record of,—
-  - (i) Every decision of that territorial authority to classify a person as a probationary owner under subsection (1) or subsection (2) of section 21 of this Act; and
-  - (ii) Every decision of that territorial authority to uphold such classification under section 22(4) of this Act;—
+- (a) maintain a record of every order made under [section 78A(1)](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the Summary Proceedings Act 1957, and of every order deemed to have been made under [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, in respect of an infringement offence committed within the previous 30 months in respect of which—
+  - (i) an information was laid by the territorial authority pursuant to [section 65(2)(a)](#DLM375431); or
+  - (ii) an infringement notice was issued by the territorial authority:
+- (b) maintain a record of every infringement notice issued by the territorial authority under this Act in respect of an offence committed within the previous 30 months (whether or not the infringement fee has been paid); and
+- (c) maintain a full record of,—
+  - (i) every decision of that territorial authority to classify a person as a probationary owner under subsection (1) or subsection (2) of [section 21](#DLM374839); and
+  - (ii) every decision of that territorial authority to uphold such classification under [section 22(4)](#DLM374843);—
 
-for so long as that classification remains in force; and
+  for so long as that classification remains in force; and
 
-- (d) Maintain a full record of,—
-  - (i) Every decision of that territorial authority to disqualify any person under subsection (1) or subsection (2) of section 25 of this Act; and
-  - (ii) Every decision of that territorial authority to uphold disqualification under section 26(4) of this Act; and
-  - (iii) Every decision of that territorial authority to extend, under section 28(6) of this Act, a period of disqualification;—
+- (d) maintain a full record of,—
+  - (i) every decision of that territorial authority to disqualify any person under [section 25(1)](#DLM374853); and
+  - (ii) every decision of that territorial authority to uphold disqualification under [section 26(4)](#DLM374858); and
+  - (iii) every decision of that territorial authority to extend, under [section 28(6)](#DLM374860), a period of disqualification;—
 
-for so long as that disqualification remains in force.
+  for so long as that disqualification remains in force.
 
-(2) Every territorial authority—
+(2) Subject to subsection (6), every territorial authority—
 
-- (a) Shall, where any officer of any other territorial authority so requests for the purposes of this Act, inform that officer whether any person named in that request,—
-  - (i) Is shown, by any record kept by that territorial authority pursuant to paragraph (a) or paragraph (b) of subsection (1) of this section to have committed, within the meaning of section 21(3) or section 25(3) of this Act, any infringement offence and, if so, the date and nature of that offence; or
-  - (ii) Is for the time being classified as a probationary owner under section 21 of this Act by virtue of a decision of that territorial authority and, if so, the date on which that classification will terminate; or
-  - (iii) Is for the time being disqualified under section 25 of this Act by virtue of a decision of the territorial authority and, if so, the date on which that disqualification will terminate:
-- (b) Shall, where any person classified as a probationary owner by that territorial authority has objected to another territorial authority against that classification, forward to the other territorial authority such information held in the records kept under subsection (1)(c) of this section as is necessary for the purposes of section 22(3)(a) of this Act:
-- (c) Shall, where any person disqualified by that territorial authority has objected to another territorial authority against that disqualification, forward to the other territorial authority such information held in the records kept under subsection (1)(d) of this section as is necessary for the purpose of section 26(3)(a) of this Act.
+- (a) shall, where any officer of any other territorial authority so requests for the purposes of this Act, inform that officer whether any person named in that request,—
+  - (i) is shown, by any record kept by that territorial authority pursuant to paragraph (a) or paragraph (b) of subsection (1) to have committed, within the meaning of [section 21(3)](#DLM374839) or [section 25(2)](#DLM374853), any infringement offence and, if so, the date and nature of that offence; or
+  - (ii) is for the time being classified as a probationary owner under [section 21](#DLM374839) by virtue of a decision of that territorial authority and, if so, the date on which that classification will terminate; or
+  - (iii) is for the time being disqualified under [section 25](#DLM374853) by virtue of a decision of the territorial authority and, if so, the date on which that disqualification will terminate:
+- (b) shall, where any person classified as a probationary owner by that territorial authority has objected to another territorial authority against that classification, forward to the other territorial authority such information held in the records kept under subsection (1)(c) as is necessary for the purposes of [section 22(3)(a)](#DLM374843):
+- (c) shall, where any person disqualified by that territorial authority has objected to another territorial authority against that disqualification, forward to the other territorial authority such information held in the records kept under subsection (1)(d) as is necessary for the purpose of [section 26(3)(a)](#DLM374858).
 
-(3) Subsection (1) of this section shall apply to all information received by a territorial authority pursuant to subsection (2)(a) of this section as if that territorial authority had taken the actions referred to in that subsection.
+(3) Subsection (1) shall apply to all information received by a territorial authority pursuant to subsection (2)(a) as if that territorial authority had taken the actions referred to in that subsection.
 
 (4) At the expiration of any period during which any territorial authority is required by this section to maintain any records and information, those records and that information shall be destroyed by the territorial authority.
 
-### Dangerous Dogs
+(5) A territorial authority may comply with this section by entering the required information directly into the national dog control information database referred to in [section 35A](#DLM375144).
+
+(6) A territorial authority that complies with subsection (5) is not required to answer any request made under subsection (2). Instead the request must be treated as if it were a request made to the territorial authority referred to in [section 35A(2)](#DLM375144).
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(b): amended, on 28 June 2006, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 30(1)(d)(i): amended, on 1 December 2003, by [section 16(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229354) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 30(2): amended, on 7 July 2004, by [section 8(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303125) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 30(2)(a)(i): amended, on 1 December 2003, by [section 16(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229354) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 30(5): substituted, on 7 July 2004, by [section 8(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303125) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 30(6): added, on 7 July 2004, by [section 8(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303125) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+<a id="DLM374875"></a>
+
+#### 30AA Territorial authority may retain information about infringement notice until infringement fee paid
+
+(1) A territorial authority may retain any record in relation to an infringement notice issued by it until the infringement fee (or, as the case may be, the fine) has been paid in full.
+
+(2) Subsection (1) applies despite anything to the contrary in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 30AA: inserted, on 28 June 2006, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+### Prohibition on import of certain dogs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2003, by [section 17](../2003/119-dog-control-amendment-act-2003.md#DLM229356) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM374879"></a>
+
+#### 30A Prohibition on import of dogs listed in Schedule 4
+
+(1) No person may import into New Zealand any dog that belongs wholly or predominantly to 1 or more breed or type of dog listed in [Schedule 4](#DLM375498).
+
+(2) No person may import a dog into New Zealand unless the dog is accompanied by—
+
+- (a) evidence of registration in New Zealand; or
+- (b) an exempting statutory declaration.
+
+(3) The exempting statutory declaration required by subsection (2)(b) must also be accompanied by a veterinarian's certificate in relation to the dog that—
+
+- (a) is issued—
+  - (i) in the country from which the dog is imported or is to be imported; and
+  - (ii) by a veterinarian registered in that country; and
+  - (iii) before the arrival of the dog in New Zealand; and
+- (b) is to the effect that to the best of the veterinarian's knowledge and belief, the dog is not a dog listed in [Schedule 4](#DLM375498).
+
+(4) Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+
+(5) Subsection (1) does not apply in respect of—
+
+- (a) any dog—
+  - (i) performing the same function as a disability assist dog (if the dog has been certified as being trained to perform that function by a recognised organisation in the country where the person who the dog assists usually resides); and
+  - (ii) accompanying and assisting that person or accompanying a person genuinely engaged in the dog's training; or
+- (b) any dog—
+  - (i) that is kept, used, or certified for use by a specified agency; and
+  - (ii) is being used for the purpose of carrying out in a lawful manner any function, duty, or power of that agency.
+
+(6) In this section,—
+
+**dog** includes the embryo, ova, or semen of a dog that belongs wholly or predominantly to 1 or more breed or type of dog listed in [Schedule 4](#DLM375498)
+
+**exempting statutory declaration**, in relation to any dog, means a statutory declaration—
+
+- (a) that is made in New Zealand by or on behalf of the importer of the dog; and
+- (b) that is to the effect that, to the best of the knowledge and belief of the importer of the dog or of the importer's agent, the dog does not belong wholly or predominantly to 1 or more breed or type of dog listed in [Schedule 4](#DLM375498).
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 1 December 2003, by [section 17](../2003/119-dog-control-amendment-act-2003.md#DLM229356) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 30A(5)(a): substituted, on 28 June 2006, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+### Dangerous dogs
 
 <a id="DLM374887"></a>
 
@@ -605,58 +991,349 @@ for so long as that disqualification remains in force.
 
 (1) The territorial authority shall classify as a dangerous dog—
 
-- (a) Any dog in respect of which the owner has been convicted of an offence under section 57(6) of this Act; and
-- (b) Any dog which the territorial authority has, on the basis of sworn evidence attesting to aggressive behaviour by the dog on one or more occasions, reasonable grounds to believe constitutes a threat to the safety of any person, stock, poultry, domestic animal, or protected wildlife; and
-- (c) Any dog that the owner admits in writing constitutes a threat to the safety of any person, stock, poultry, domestic animal, or protected wildlife.
+- (a) any dog in respect of which the owner has been convicted of an offence under [section 57A(2)](#DLM375413); and
+- (b) any dog which the territorial authority has, on the basis of sworn evidence attesting to aggressive behaviour by the dog on 1 or more occasions, reasonable grounds to believe constitutes a threat to the safety of any person, stock, poultry, domestic animal, or protected wildlife; and
+- (c) any dog that the owner admits in writing constitutes a threat to the safety of any person, stock, poultry, domestic animal, or protected wildlife.
 
-(2) Where any dog is classified as a dangerous dog under subsection (1) of this section, the territorial authority shall immediately give notice in the prescribed form of that classification to the owner.
+(2) Where any dog is classified as a dangerous dog under subsection (1), the territorial authority shall immediately give notice in the prescribed form of that classification to the owner.
 
-(3) Where any dog is classified as a dangerous dog under subsection (1)(b) of this section, the owner may, within 14 days of the receipt of notice of that classification under subsection (2) of this section, object to the classification in writing to the territorial authority, and shall be entitled to be heard in support of his or her objection.
+(3) Where any dog is classified as a dangerous dog under subsection (1)(b), the owner may, within 14 days of the receipt of notice of that classification under subsection (2), object to the classification in writing to the territorial authority, and shall be entitled to be heard in support of his or her objection.
 
 (4) In considering any objection under this section, the territorial authority shall have regard to—
 
-- (a) The evidence which formed the basis for the original classification; and
-- (b) Any steps taken by the owner to prevent any threat to the safety of persons and animals; and
-- (c) The matters advanced in support of the objection; and
-- (d) Any other relevant matters—
+- (a) the evidence which formed the basis for the original classification; and
+- (b) any steps taken by the owner to prevent any threat to the safety of persons and animals; and
+- (c) the matters advanced in support of the objection; and
+- (d) any other relevant matters—
 
 and may uphold or rescind the classification.
 
 (5) The territorial authority shall give notice of its decision on any objection, and the reasons for its decision, to the owner as soon as practicable.
 
+<details><summary>Amendment history</summary>
+
+- Section 31(1)(a): amended, on 1 December 2003, by [section 18](../2003/119-dog-control-amendment-act-2003.md#DLM229363) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
 <a id="DLM374889"></a>
 
 #### 32 Effect of classification as dangerous dog
 
-(1) Where a dog is classified as a dangerous dog, the owner of that dog—
+(1) If a dog is classified as a dangerous dog under [section 31](#DLM374887), the owner of the dog—
 
-- (a) Shall ensure that, from a date not later than one month after the receipt of notice of classification under section 31(2) or section 31(5) of this Act, the dog is kept within a securely fenced portion of the owner’s property which it is not necessary to enter to obtain access to at least one door of any dwelling on the property; and
-- (b) Shall not allow the dog to be at large or in any public place or in any private way other than when confined completely within a vehicle or cage, without being muzzled in such a manner as to prevent the dog from biting but allow it to breathe and drink without obstruction; and
-- (c) Shall produce to the territorial authority, within one month after the receipt of notice of classification under section 31(2) or section 31(5) of this Act, a certificate issued by a registered veterinary surgeon and certifying—
-  - (i) That the dog is or has been neutered; or
-  - (ii) That for reasons that are specified in the certificate, the dog will not be in a fit condition to be neutered before a date specified in the certificate; and
-- (d) Shall, where a certificate under paragraph (c)(ii) of this subsection is produced to the territorial authority, produce to the territorial authority, within one month after the date specified in that certificate, a further certificate under paragraph (c) of this subsection:
-- (e) Shall, in respect of every registration year commencing after the date of receipt of the notice of classification under section 31(2) or section 31(5) of this Act, be liable for dog control fees for that dog at 150 percent of the level that would apply if the dog were not classified as a dangerous dog:
-- (f) Shall not, without the written consent of the territorial authority in whose district the dog is to be kept, dispose of the dog to any other person.
+- (a) must ensure that, from a date not later than 1 month after the receipt of notice of classification, the dog is kept within a securely fenced portion of the owner's property that it is not necessary to enter to obtain access to at least 1 door of any dwelling on the property; and
+- (b) must not allow the dog to be at large or in any public place or in any private way, except when confined completely within a vehicle or cage, without being—
+  - (i) muzzled in such a manner as to prevent the dog from biting but to allow it to breathe and drink without obstruction; and
+  - (ii) controlled on a leash (except when in a dog exercise area specified in a bylaw made under [section 20(1)(d)](#DLM374833)); and
+- (c) must produce to the territorial authority, within 1 month after the receipt of notice of classification, a certificate issued by a veterinarian and certifying—
+  - (i) that the dog is or has been neutered; or
+  - (ii) that for reasons that are specified in the certificate, the dog will not be in a fit condition to be neutered before a date specified in the certificate; and
+- (d) must, if a certificate under paragraph (c)(ii) is produced to the territorial authority, produce to the territorial authority, within 1 month after the date specified in that certificate, a further certificate under paragraph (c)(i); and
+- (e) must, in respect of every registration year commencing after the date of receipt of the notice of classification, be liable for dog control fees for that dog at 150% of the level that would apply if the dog were not classified as a dangerous dog; and
+- (f) must not, without the written consent of the territorial authority in whose district the dog is to be kept, dispose of the dog to any other person.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who fails to comply with subsection (1) of this section.
+(2) Every person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
 
-(3) Where a Court convicts a person of an offence against subsection (2) of this section, the Court shall, on convicting the owner, make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and do not justify the destruction of the dog.
+(3) If a court convicts a person of an offence against subsection (2), the court must also make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and do not warrant destruction of the dog.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $ 1,500 who sells or otherwise transfers, or offers to sell or transfer, to any other person any dog known by that person to be classified as a dangerous dog without disclosing the fact of that classification to that other person.
+(4) Every person who sells or otherwise transfers, or offers to sell or transfer, to any other person any dog known by that person to be classified as a dangerous dog without disclosing the fact of that classification to that other person commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+
+(5) If a person fails to comply with subsection (1), a dog control officer or dog ranger may—
+
+- (a) seize and remove the dog from the person's possession; and
+- (b) retain custody of the dog until the territorial authority has reasonable grounds to believe that the person has demonstrated a willingness to comply with subsection (1).
+
+(6) [Section 70](#DLM375450) applies to a dog removed under subsection (5) as if it were removed under [section 56](#DLM375408); and accordingly section 70 applies with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 32: substituted, on 1 December 2003, by [section 19](../2003/119-dog-control-amendment-act-2003.md#DLM229364) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 32(1)(c): amended, on 28 June 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 32(1)(d): amended, on 7 July 2004, by [section 9(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303126) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 32(1)(e): amended, on 7 July 2004, by [section 9(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303126) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+<a id="DLM374894"></a>
+
+#### 32A Dangerous dog classification to extend over New Zealand
+
+(1) Every classification as a dangerous dog under [section 31](#DLM374887) is in force throughout New Zealand.
+
+(2) This section is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 32A: inserted, on 28 June 2006, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM374896"></a>
 
-#### 33 Territorial authority’s consent to disposal of dangerous dog
+#### 33 Territorial authority's consent to disposal of dangerous dog
 
-No territorial authority shall give its consent under section 32(1)(f) of this Act to the disposal to any person of a dog that is classified as a dangerous dog unless the territorial authority is satisfied that the purchaser or transferee—
+No territorial authority shall give its consent under [section 32(1)(f)](#DLM374889) to the disposal to any person of a dog that is classified as a dangerous dog unless the territorial authority is satisfied that the purchaser or transferee—
 
-- (a) Is not a person classified under section 21 of this Act as a probationary owner; and
-- (b) Is not a person who is disqualified under section 25(1) of this Act; and
-- (c) Is aware that the dog is classified as a dangerous dog; and
-- (d) Is aware of the obligations imposed by section 32 of this Act on the owner of a dog that is classified as a dangerous dog.
+- (a) is not a person classified under [section 21](#DLM374839) as a probationary owner; and
+- (b) is not a person who is disqualified under [section 25(1)(b) and (c)](#DLM374853); and
+- (c) is aware that the dog is classified as a dangerous dog; and
+- (d) is aware of the obligations imposed by [section 32](#DLM374889) on the owner of a dog that is classified as a dangerous dog.
 
-### Registration and Registration Fees
+<details><summary>Amendment history</summary>
+
+- Section 33(b): amended, on 1 December 2003, by [section 20](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+### Menacing dogs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375100"></a>
+
+#### 33A Territorial authority may classify dog as menacing
+
+(1) This section applies to a dog that—
+
+- (a) has not been classified as a dangerous dog under [section 31](#DLM374887); but
+- (b) a territorial authority considers may pose a threat to any person, stock, poultry, domestic animal, or protected wildlife because of—
+  - (i) any observed or reported behaviour of the dog; or
+  - (ii) any characteristics typically associated with the dog's breed or type.
+
+(2) A territorial authority may, for the purposes of [section 33E(1)(a)](#DLM375112), classify a dog to which this section applies as a menacing dog.
+
+(3) If a dog is classified as a menacing dog under subsection (2), the territorial authority must immediately give written notice in the prescribed form to the owner of—
+
+- (a) the classification; and
+- (b) the provisions of [section 33E](#DLM375112) (which relates to the effect of classification as a menacing dog); and
+- (c) the right to object to the classification under [section 33B](#DLM375105); and
+- (d) if the territorial authority's policy is not to require the neutering of menacing dogs (or would not require the neutering of the dog concerned), the effect of [sections 33EA](#DLM375117) and [33EB](#DLM375119) if the owner does not object to the classification and the dog is moved to the district of another territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 33A: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 33A(3): amended, on 1 November 2004, by [section 10](../2004/61-dog-control-amendment-act-2004.md#DLM303127) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 33A(3)(c): amended, on 28 June 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33A(3)(d): added, on 28 June 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+<a id="DLM375105"></a>
+
+#### 33B Objection to classification of dog under section 33A
+
+(1) If a dog is classified under [section 33A](#DLM375100) as a menacing dog, the owner—
+
+- (a) may, within 14 days of receiving notice of the classification, object in writing to the territorial authority in regard to the classification; and
+- (b) has the right to be heard in support of the objection.
+
+(2) The territorial authority considering an objection under subsection (1) may uphold or rescind the classification, and in making its determination must have regard to—
+
+- (a) the evidence which formed the basis for the classification; and
+- (b) any steps taken by the owner to prevent any threat to the safety of persons or animals; and
+- (c) the matters relied on in support of the objection; and
+- (d) any other relevant matters.
+
+(3) The territorial authority must, as soon as practicable, give written notice to the owner of—
+
+- (a) its determination of the objection; and
+- (b) the reasons for its determination.
+
+<details><summary>Amendment history</summary>
+
+- Section 33B: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375107"></a>
+
+#### 33C Dogs belonging to breed or type listed in Schedule 4 to be classified as menacing
+
+(1) A territorial authority must, for the purposes of [section 33E(1)(a)](#DLM375112), classify as menacing any dog that the territorial authority has reasonable grounds to believe belongs wholly or predominantly to 1 or more breeds or types listed in [Schedule 4](#DLM375498).
+
+(2) If a dog is classified as menacing under subsection (1), the territorial authority must immediately give written notice in the prescribed form to the owner of—
+
+- (a) the classification; and
+- (b) the provisions of [section 33E](#DLM375112) (which relates to the effect of classification as a menacing dog); and
+- (c) the right to object to the classification under [section 33D](#DLM375110).
+
+<details><summary>Amendment history</summary>
+
+- Section 33C: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 33C(2): amended, on 1 November 2004, by [section 11](../2004/61-dog-control-amendment-act-2004.md#DLM303128) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+<a id="DLM375110"></a>
+
+#### 33D Objection to classification of dog under section 33C
+
+(1) If a dog is classified as a menacing dog under [section 33C](#DLM375107), the owner—
+
+- (a) may, within 14 days of receiving notice of the classification, object in writing to the territorial authority in regard to the classification; and
+- (b) has the right to be heard in support of the objection.
+
+(2) If an owner objects to the classification, he or she must provide evidence that the dog is not of a breed or type listed in [Schedule 4](#DLM375498).
+
+(3) The territorial authority considering an objection under subsection (1) may uphold or rescind the classification, and in making its determination must have regard to—
+
+- (a) the evidence which formed the basis for the classification; and
+- (b) the matters relied on in support of the objection; and
+- (c) any other relevant matters.
+
+(4) The territorial authority must, as soon as practicable, give written notice to the owner of—
+
+- (a) its determination of the objection; and
+- (b) the reasons for its determination.
+
+<details><summary>Amendment history</summary>
+
+- Section 33D: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375112"></a>
+
+#### 33E Effect of classification as menacing dog
+
+(1) If a dog is classified as a menacing dog under [section 33A](#DLM375100) or [section 33C](#DLM375107), the owner of the dog—
+
+- (a) must not allow the dog to be at large or in any public place or in any private way, except when confined completely within a vehicle or cage, without being muzzled in such a manner as to prevent the dog from biting but to allow it to breathe and drink without obstruction; and
+- (b) must, if required by the territorial authority, within 1 month after receipt of notice of the classification, produce to the territorial authority a certificate issued by a veterinarian certifying—
+  - (i) that the dog is or has been neutered; or
+  - (ii) that for reasons that are specified in the certificate, the dog will not be in a fit condition to be neutered before a date specified in the certificate; and
+- (c) must, if a certificate under paragraph (b)(ii) is produced to the territorial authority, produce to the territorial authority, within 1 month after the date specified in that certificate, a further certificate under paragraph (b)(i).
+
+(2) *\[Repealed\]*
+
+(3) *\[Repealed\]*
+
+(4) *\[Repealed\]*
+
+(5) Subsection (1)(a) does not apply in respect of any dog or class of dog that the territorial authority considers need not be muzzled in any specified circumstances (for example, at a dog show).
+
+<details><summary>Amendment history</summary>
+
+- Section 33E: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 33E(1)(b): amended, on 28 June 2006, by [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(2): repealed, on 28 June 2006, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(3): repealed, on 28 June 2006, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(4): repealed, on 28 June 2006, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(5): amended, on 7 July 2004, by [section 12](../2004/61-dog-control-amendment-act-2004.md#DLM303129) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+<a id="DLM375117"></a>
+
+#### 33EA Menacing dog classification to extend over New Zealand
+
+(1) Every classification as a menacing dog under [section 33A](#DLM375100) or [33C](#DLM375107) is in force throughout New Zealand.
+
+(2) This section is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 33EA: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+<a id="DLM375119"></a>
+
+#### 33EB Territorial authority (other than classifying authority) may require neutering of menacing dog
+
+(1) This section applies if—
+
+- (a) a dog is classified by a territorial authority as a menacing dog under [section 33A](#DLM375100) or [33C](#DLM375107); and
+- (b) the territorial authority does not require it to be neutered under [section 33E(1)(b)](#DLM375112); and
+- (c) the dog is later registered with any other territorial authority.
+
+(2) No later than 1 month after the dog is registered with the other territorial authority, that territorial authority may require, by written notice, the owner of the dog to produce to the territorial authority a certificate issued by a veterinarian certifying—
+
+- (a) that the dog has been neutered; or
+- (b) that for reasons that are specified in the certificate, it will not be in a fit condition to be neutered before a date specified in the certificate.
+
+(3) The owner must produce the certificate to the territorial authority no later than 1 month after receiving the notice.
+
+(4) If a certificate under subsection (2)(b) is produced to the territorial authority, the owner of the dog must produce to the territorial authority, no later than 1 month after the date specified in that certificate, a further certificate under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 33EB: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+<a id="DLM375121"></a>
+
+#### 33EC Offence to fail to comply with section 33E(1) or 33EB
+
+(1) Every person who fails to comply with [section 33E(1)](#DLM375112) or [33EB](#DLM375119) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+
+(2) If a person fails to comply with [section 33E(1)](#DLM375112) or [33EB](#DLM375119), a dog control officer or dog ranger may—
+
+- (a) seize and remove the dog concerned from the person's possession; and
+- (b) retain custody of the dog until—
+  - (i) the dog control officer or dog ranger is satisfied that the person has demonstrated a willingness to comply with [section 33E(1)](#DLM375112) or [33EB](#DLM375119) (as the case may be); or
+  - (ii) the dog is disposed of under [section 71A](#DLM375455).
+
+<details><summary>Amendment history</summary>
+
+- Section 33EC: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+### Dangerous and menacing dogs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+<a id="DLM375125"></a>
+
+#### 33ED Territorial authority to classify certain dogs as dangerous or menacing
+
+(1) A territorial authority must classify a dog as a dangerous dog under [section 31](#DLM374887) or a menacing dog under [section 33A](#DLM375100) if—
+
+- (a) the owner of the dog has been convicted of an offence against [section 57(2)](#DLM375410) or [57A(2)(a)](#DLM375413); and
+- (b) no destruction order for the dog has been made by the court concerned.
+
+(2) Subsection (1) applies unless the territorial authority is satisfied that the circumstances of the attack, rush, or startle by the dog (being the circumstances relating to the offence for which the owner was convicted)—
+
+- (a) were exceptional; and
+- (b) do not, in the territorial authority's opinion, justify classifying the dog as dangerous or menacing.
+
+<details><summary>Amendment history</summary>
+
+- Section 33ED: inserted, on 28 June 2006, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+<a id="DLM375127"></a>
+
+#### 33F Owner must advise person with possession of dangerous or menacing dog of requirement to muzzle and leash dog in public
+
+(1) This section applies to an owner whose dog has been classified as—
+
+- (a) dangerous under [section 31](#DLM374887); or
+- (b) menacing under [section 33A](#DLM375100) or [section 33C](#DLM375107).
+
+(2) If the dog is in the possession of another person for a period not exceeding 72 hours, the owner must advise the person of the requirement to comply with [section 32(1)(b)](#DLM374889) or [section 33E(1)(a)](#DLM375112), as the case may be (which relate to the requirement to muzzle and leash the dog in public).
+
+(3) Every person who fails to comply with subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Section 33F: inserted, on 1 December 2003, by [section 21](../2003/119-dog-control-amendment-act-2003.md#DLM229367) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+### Registration and registration fees
 
 <a id="DLM375130"></a>
 
@@ -666,121 +1343,316 @@ No territorial authority shall give its consent under section 32(1)(f) of this A
 
 (2) The register shall contain the following information in respect of each dog:
 
-- (a) The name, date of birth, and address of the owner of the dog:
-- (b) The address at which the dog is ordinarily kept:
-- (c) A description of the dog, which may include the breed, colour, and any distinguishing marks:
-- (d) The age of the dog:
-- (e) Whether the dog is classified as a dangerous dog under section 31 of this Act:
-- (f) The sex of the dog, including whether the dog is neutered or not:
-- (g) A description of any tattoo or other permanent identification on the dog:
-- (h) The registration number of the collar, label, or disc issued for that dog:
-- (i) Such other relevant information as the territorial authority considers necessary for the purposes of this Act.
+- (a) the full name, date of birth, and address of the owner of the dog:
+- (b) the address at which the dog is ordinarily kept:
+- (c) a description of the dog, which may include the breed, colour, and any distinguishing marks:
+- (d) the age of the dog:
+- (da) whether the dog is a working dog within the meaning of paragraph (b)(ii) of the definition of working dog in section 2:
+- (e) whether the dog is classified as a dangerous dog under [section 31](#DLM374887):
+- (ea) whether the dog is classified as a menacing dog under [section 33A](#DLM375100) or [section 33C](#DLM375107) and the relevant provision under which the classification is made:
+- (f) the sex of the dog, including whether the dog is neutered or not:
+- (g) a description of any tattoo, or the unique identifier of any microchip transponder, that provides permanent identification of the dog:
+- (h) the registration number of the collar, label, or disc issued for that dog:
+- (i) such other relevant information as the territorial authority considers necessary for the purposes of this Act.
+
+(2A) A territorial authority may include in the register any information referred to in subsection (2) in relation to any dog—
+
+- (a) that has previously been, but is not currently, registered with it; or
+- (b) that is known or believed to be kept in its district.
 
 (3) The territorial authority shall provide a sufficient number of places in its district, and, if necessary outside its district, at which dogs may be registered.
 
-(4) There shall be kept at every place of registration a supply of labels or discs numbered consecutively and marked with the name of the district and the year for which they are issued.
+(4) There must be kept at every place of registration—
+
+- (a) a supply of labels or discs numbered consecutively and marked with the name of the district and the year for which they are issued; and
+- (b) a supply of specially marked collars, labels, or discs identifying dogs exempt from microchip implantation under [section 36(1A)](#DLM375150).
 
 (5) There shall also be kept for sale at every place of registration a supply of dog collars.
 
-1982, No. 42, s. 35(1)–(3), (6), (7)
+(6) A territorial authority may comply with this section by entering the required information directly into the national dog control information database referred to in [section 35A](#DLM375144).
+
+1982 No 42 s 35(1)–(3), (6), (7)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2)(a): amended, on 28 June 2006, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(2)(da): inserted, on 28 June 2006, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(2)(ea): inserted, on 1 December 2003, by [section 22(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229375) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 34(2)(g): substituted, on 1 December 2003, by [section 22(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229375) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 34(2A): inserted, on 28 June 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(4): substituted, on 28 June 2006, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 34(6): substituted, on 7 July 2004, by [section 13](../2004/61-dog-control-amendment-act-2004.md#DLM303130) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
 
 <a id="DLM375139"></a>
 
 #### 35 Supply of register information
 
-(1) The territorial authority shall not disclose, otherwise than in accordance with this section, information which is recorded in the register established under section 34 of this Act or in any application for registration under section 36 of this Act and which—
+(1) The territorial authority shall not disclose, otherwise than in accordance with this section, information which is recorded in the register established under [section 34](#DLM375130) or in any application for registration under [section 36](#DLM375150) and which—
 
-- (a) Identifies, or will assist any person to identify, the name and address of the registered owner of any specified dog; or
-- (b) Identifies, or will assist any person to identify, the address at which any specified dog is ordinarily kept.
+- (a) identifies, or will assist any person to identify, the name and address of the registered owner of any specified dog; or
+- (b) identifies, or will assist any person to identify, the address at which any specified dog is ordinarily kept.
 
-(2) Where—
+(2) Subject to subsection (6), if—
 
-- (a) Any member of the Police; or
-- (b) Any officer of the Department of Conservation; or
-- (c) Any territorial authority; or
-- (d) Any society established for the prevention of cruelty to animals or for animal welfare purposes; or
-- (e) Any inspector under the Animals Protection Act 1960; or
-- (f) Any registered veterinary surgeon; or
-- (g) Any inspector under the Biosecurity Act 1993,—
+- (a) any constable; or
+- (b) any officer of the Department of Conservation; or
+- (c) any territorial authority; or
+- (d) any society established for the prevention of cruelty to animals or for animal welfare purposes; or
+- (e) any inspector under the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663); or
+- (f) any veterinarian; or
+- (g) any inspector under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622),—
 
 requests, for any lawful purpose, the name and address of the registered owner of any specified dog or the names and addresses of the registered owners of dogs of any specified description or any other information recorded in the register in respect of that dog or dogs of that description, the territorial authority shall comply with the request.
 
 (3) Any person may apply to the territorial authority, in the prescribed form, for the name and address of the registered owner of any specified dog.
 
-(4) Where any person applies under subsection (3) of this section, and the territorial authority is satisfied of that person’s identity and that the information is required for a purpose specified in any of the provisions of paragraphs (a) to (e) of subsection (5) of this section or referred to in paragraph (f) of that subsection, the territorial authority shall provide that information.
+(4) Where any person applies under subsection (3), and the territorial authority is satisfied of that person's identity and that the information is required for a purpose specified in any of the provisions of paragraphs (a) to (e) of subsection (5) or referred to in paragraph (f) of that subsection, the territorial authority shall provide that information.
 
-(5) For the purposes of subsection (4) of this section, the purposes for which any person shall be entitled to be informed of the name and address of the registered owner of any specified dog shall be,—
+(5) For the purposes of subsection (4), the purposes for which any person shall be entitled to be informed of the name and address of the registered owner of any specified dog shall be,—
 
-- (a) In relation to any information or complaint concerning an offence or alleged offence against the Animals Protection Act 1960 or this Act or any regulations or bylaws made under this Act:
-- (b) In relation to any request or claim for costs or compensation in respect of damage to property done or caused, or alleged to have been done or caused, by the dog:
-- (c) In order to return the dog to its owner under section 52(4) or section 59(2) or section 60(2) of this Act where, in the opinion of the territorial authority, it is not desirable or not practicable for the dog to be delivered into the custody of a dog control officer or dog ranger:
-- (d) In order to advise the owner of the destruction of the dog under section 59 or section 60 of this Act:
-- (e) In order to make a complaint under section 61(1) of this Act:
-- (f) Any other purpose specified in relation to the dogs register—
-  - (i) In a code of practice issued, in relation to that register, under section 63 of the Privacy Act 1993; or
-  - (ii) In regulations made under section 78 of this Act.
+- (a) in relation to any information or complaint concerning an offence or alleged offence against the Animal Welfare Act 1999 or this Act or any regulations or bylaws made under this Act:
+- (b) in relation to any request or claim for costs or compensation in respect of damage to property done or caused, or alleged to have been done or caused, by the dog:
+- (c) in order to return the dog to its owner under [section 52(4)](#DLM375194) or [section 59(2)](#DLM375417) or [section 60(2)](#DLM375418) where, in the opinion of the territorial authority, it is not desirable or not practicable for the dog to be delivered into the custody of a dog control officer or dog ranger:
+- (d) in order to advise the owner of the destruction of the dog under [section 59](#DLM375417) or [section 60](#DLM375418):
+- (e) in order to make a complaint under [section 61(1)](#DLM375419):
+- (f) any other purpose specified in relation to the dogs register—
+  - (i) in a code of practice issued, in relation to that register, under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+  - (ii) in regulations made under [section 78](#DLM375473).
+
+(6) A territorial authority that complies with [section 34(6)](#DLM375130) is not required to answer any request made under subsection (2)(c). Instead the request must be treated as a request made to the territorial authority referred to in [section 35A(2)](#DLM375144).
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2): amended, on 7 July 2004, by [section 14(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303131) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 35(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 35(2)(e): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 35(2)(f): amended, on 28 June 2006, by [section 29(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 35(5)(a): amended, on 1 January 2000, pursuant to [section 198](../1999/142-animal-welfare-act-1999.md#DLM51970) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 35(6): added, on 7 July 2004, by [section 14(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303131) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+<a id="DLM375144"></a>
+
+#### 35A National dog control information database
+
+(1) For the purposes of compiling and maintaining a national dog control information database, a territorial authority must provide to a person or organisation nominated by the Secretary for Local Government, in electronic form, the information that the territorial authority is required to keep under [sections 30(1)](#DLM374867) and [34(2)(a) to (h)](#DLM375130) (which relates to offences, infringement notices, probationary and disqualified dog owners, and dog registration).
+
+(2) For the purpose of [sections 30(2)](#DLM374867) and [35(2)(c)](#DLM375139),—
+
+- (a) the person or organisation responsible for the database must be treated as if the person or organisation were a territorial authority; and
+- (b) the information that the person or organisation holds under subsection (1) must be treated as if it were information that was collected for the purposes of [sections 30](#DLM374867) and [35](#DLM375139); and
+- (c) the person or organisation must be treated as if the person or organisation were permitted to disclose the information it holds only—
+  - (i) to any other territorial authority; and
+  - (ii) by either—
+    - (A) disclosing the information to the territorial authority in accordance with [sections 30(2)](#DLM374867) and [35(2)(c)](#DLM375139); or
+    - (B) allowing the territorial authority to access the information directly from the person's or organisation's database.
+
+(3) Despite subsection (2), the person or organisation may supply the information that it holds to the Secretary for Local Government for the purposes of evaluating dog control policy in New Zealand, as long as the information does not allow the identification of individual records of dog owners or dogs.
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 7 July 2004, by [section 15](../2004/61-dog-control-amendment-act-2004.md#DLM303132) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+<a id="DLM375146"></a>
+
+#### 35AB National dog control information database may contain additional information supplied by territorial authority
+
+(1) The person or organisation responsible for the national dog control information database under [section 35A](#DLM375144) may include in the database any information that a territorial authority—
+
+- (a) holds under [section 34(2)(i)](#DLM375130); and
+- (b) chooses to provide to the person or organisation.
+
+(2) Without limiting the information that the person or organisation reponsible for the database may include in the database under subsection (1), the person or organisation may include any information a territorial authority provides that relates to any of the following:
+
+- (a) any dog identifier used by the territorial authority:
+- (b) the year a dog is born:
+- (c) the year a dog dies:
+- (d) contact details of a dog owner.
+
+(3) Any information provided under this section to the person or organisation responsible for the database is subject to the same limits on disclosure by the person or organisation as the information provided to the person or organisation under [section 35A](#DLM375144).
+
+<details><summary>Amendment history</summary>
+
+- Section 35AB: inserted, on 7 July 2004, by [section 15](../2004/61-dog-control-amendment-act-2004.md#DLM303132) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+<a id="DLM375148"></a>
+
+#### 35B Levy to fund costs of national dog control information database
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, impose a levy on territorial authorities in each financial year to fund the costs of maintaining the national dog control information database.
+
+(2) Subsection (1) does not apply to the costs of establishing the national dog control information database.
+
+(3) The order—
+
+- (a) must specify the amount of the levy or the way that the levy must be calculated; and
+- (b) may authorise—
+  - (i) the deduction of over-recoveries in respect of a financial year from a levy payable in subsequent financial years; or
+  - (ii) the addition of under-recoveries in respect of a financial year to a levy payable in subsequent financial years; and
+- (c) may prescribe how and when the levy must be paid or collected.
+
+(4) A territorial authority must pay a levy required by regulations made under subsection (1).
+
+(5) The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
+
+(6) An order made under subsection (1) is a regulation under the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 35B: inserted, on 30 September 2006, by [section 23](../2003/119-dog-control-amendment-act-2003.md#DLM229376) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375150"></a>
 
 #### 36 Application for registration
 
-(1) Except as provided in subsections (2) and (3) of this section, every person who owns a dog shall make an application to the territorial authority in whose district the dog is ordinarily kept to register the dog not later than the first day of every registration year.
+(1) Except as provided in subsections (2) and (3), every person who owns a dog shall make an application to the territorial authority in whose district the dog is ordinarily kept to register the dog not later than the first day of every registration year.
+
+(1A) Every person who owns a dog classified as a working dog under paragraph (b)(ii) of the definition of working dog in section 2 must identify the dog accordingly in the application to register the dog.
 
 (2) Where a dog is of the age of 3 months or less, the application to register the dog shall be made before the dog attains the age of 3 months.
 
-(3) Except as provided in section 43 of this Act, where an unregistered dog is purchased or otherwise acquired, the application to register the dog shall be made forthwith or before the day on which the dog attains the age of 3 months, whichever is the later.
+(3) Where an unregistered dog is purchased or otherwise acquired, the application to register the dog shall be made forthwith or before the day on which the dog attains the age of 3 months, whichever is the later.
 
 (4) Every application to register a dog shall be made in the prescribed form and shall be signed by the owner of the dog.
 
 (5) The territorial authority shall supply every owner from whom it has received an application form with—
 
-- (a) A copy of the application form or a statement setting out—
-  - (i) The obligations of the owner under sections 52 and 54 of this Act; and
-  - (ii) Any other obligations imposed on the owner; and
-  - (iii) Such other information (if any) relating to the administration of this Act as the territorial authority considers desirable; and
-- (b) A copy of the policy for the time being in force under section 10 of this Act.
+- (a) a copy of the application form or a statement setting out—
+  - (i) the obligations of the owner under [sections 52](#DLM375194) and [54](#DLM375402); and
+  - (ii) any other obligations imposed on the owner; and
+  - (iii) such other information (if any) relating to the administration of this Act as the territorial authority considers desirable; and
+- (b) a copy of the policy for the time being in force under [section 10](#DLM374494).
 
-1982, No. 42, s. 36; 1990, No. 27, s. 43
+1982 No 42 s 36; 1990 No 27 s 43
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1A): inserted, on 28 June 2006, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36(3): amended, on 7 July 2004, by [section 16](../2004/61-dog-control-amendment-act-2004.md#DLM303135) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+<a id="DLM375153"></a>
+
+#### 36A Microchip transponder must be implanted in certain dogs
+
+(1) This section applies to a dog that—
+
+- (a) is classified as dangerous under [section 31](#DLM374887) on or after 1 December 2003; or
+- (b) is classified as menacing under [section 33A](#DLM375100) or [section 33C](#DLM375107) on or after 1 December 2003; or
+- (c) is registered for the first time on or after 1 July 2006.
+
+(2) The owner of the dog must, for the purpose of providing permanent identification of the dog, arrange for the dog to be implanted with a functioning microchip transponder of the prescribed type and in the prescribed manner.
+
+(2A) Subsection (2) does not apply to a dog as defined in paragraph (b)(ii) of the definition of working dog in [section 2](#DLM374415) registered as a working dog under [section 46(1)](#DLM375182) and wearing a collar, label, or disc as provided in [section 34(4)(b)](#DLM375130).
+
+(3) Subsection (2) is complied with by the owner,—
+
+- (a) for a dog that is classified as dangerous or menacing, by making the dog available, in accordance with the reasonable instructions of the territorial authority, for verification that it has been implanted with a functioning microchip transponder of the prescribed type and in the prescribed location:
+- (b) for a dog that is registered for the first time on or after 1 July 2006, by—
+  - (i) making the dog available, in accordance with the reasonable instructions of the territorial authority, for verification that it has been implanted with a functioning microchip transponder of the prescribed type and in the prescribed location; or
+  - (ii) providing to the territorial authority a certificate issued by a veterinarian certifying—
+    - (A) that the dog is or has been implanted with a functioning microchip transponder of the prescribed type and in the prescribed location; or
+    - (B) that, for the reasons that are specified in the certificate, the dog will not be in a fit condition to be implanted with a functioning microchip transponder of the prescribed type and in the prescribed location before a date specified in the certificate.
+
+(3A) A certificate issued by a veterinarian under subsection (3)(b)(ii) must include the following information:
+
+- (a) the unique identifier of the microchip transponder (if subsection (3)(b)(ii)(A) applies); and
+- (b) the name and sex of the dog; and
+- (c) a physical description of the dog, which may include the breed, the colour, and any distinguishing marks; and
+- (d) if the dog is registered, the registration number of the label or disc issued for the dog; and
+- (e) the name, date of birth, and address of the owner of the dog.
+
+(4) If a certificate under subsection (3)(b)(ii)(B) is produced to the territorial authority, the owner must produce to the territorial authority, within 1 month after the date specified in the certificate, a further certificate under subsection (3)(b)(ii).
+
+(5) The owner must comply with subsection (2)—
+
+- (a) within 2 months from 1 July 2006, if the dog is classified as dangerous or menacing on or after 1 December 2003 but before 1 July 2006; or
+- (b) within 2 months after the date on which the dog is classified as dangerous or menacing or is registered (as the case may be), in any other case.
+
+(5A) Subsection (2) does not apply if—
+
+- (a) as a requirement of this Act, the dog has been previously implanted with a functioning microchip transponder of the prescribed type and in the prescribed location; or
+- (b) in any other case, the territorial authority has verified that the dog has been implanted with a functioning microchip transponder of the prescribed type and in the prescribed location.
+
+(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who fails to comply with subsection (2) or subsection (5).
+
+(7) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 1 July 2006, by [section 24](../2003/119-dog-control-amendment-act-2003.md#DLM229379) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 36A(2A): inserted (with effect on 1 July 2006), on 28 June 2006, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(3): substituted (with effect on 1 July 2006), on 7 July 2004, by [section 17(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 36A(3A): inserted (with effect on 1 July 2006), on 7 July 2004, by [section 17(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by [section 18(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by [section 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(5): substituted (with effect on 1 July 2006), on 7 July 2004, by [section 17(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 36A(5A): inserted (with effect on 1 July 2006), on 7 July 2004, by [section 17(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303136) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 36A(7): repealed (without coming into force), on 28 June 2006, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375163"></a>
 
 #### 37 Territorial authority to set fees
 
-(1) The dog control fees payable to a territorial authority shall be those reasonable fees prescribed by resolution or that authority for the registration and control of dogs under this Act.
+(1) The dog control fees payable to a territorial authority shall be those reasonable fees prescribed by resolution of that authority for the registration and control of dogs under this Act.
 
-(2) Any resolution made under subsection (1) of this section may—
+(2) Any resolution made under subsection (1) may—
 
-- (a) Fix fees for neutered dogs that are lower than the fee for dogs that have not been neutered:
-- (b) Fix fees for working dogs that are lower than the fee for any other dog, and may limit the number of working dogs owned by any person which qualify for lower fees under this section:
-- (c) Fix different fees for the various classes of working dogs:
-- (d) Fix fees for dogs under a specified age (not exceeding 12 months) that are lower than the fee that would otherwise be payable for those dogs:
-- (e) Fix, for any dog that is registered by any person who demonstrates to the satisfaction of any dog control officer that that person has a specified level of competency in terms of responsible dog ownership, a fee that is lower than the fee that would otherwise be payable for that dog:
-- (f) Fix by way of penalty, subject to subsection (3) of this section, an additional fee, for the registration on or after the 1st day of the second month of the registration year or such later date as the authority may fix, of any dog that was required to be registered on the first day of that registration year:
-- (g) Fix a fee for the issue of a replacement registration label or disc for any dog.
+- (a) fix fees for neutered dogs that are lower than the fee for dogs that have not been neutered:
+- (b) fix fees for working dogs that are lower than the fee for any other dog, and may limit the number of working dogs owned by any person which qualify for lower fees under this section:
+- (c) fix different fees for the various classes of working dogs:
+- (d) fix fees for dogs under a specified age (not exceeding 12 months) that are lower than the fee that would otherwise be payable for those dogs:
+- (e) fix, for any dog that is registered by any person who demonstrates to the satisfaction of any dog control officer that that person has a specified level of competency in terms of responsible dog ownership, a fee that is lower than the fee that would otherwise be payable for that dog:
+- (f) fix by way of penalty, subject to subsection (3), an additional fee, for the registration on or after the first day of the second month of the registration year or such later date as the authority may fix, of any dog that was required to be registered on the first day of that registration year:
+- (g) fix a fee for the issue of a replacement registration label or disc for any dog.
 
-(3) Any additional fee by way of penalty fixed under subsection (2)(f) of this section shall not exceed 50 percent of the fee that would have been payable if the dog had been registered on the first day of the registration year.
+(3) Any additional fee by way of penalty fixed under subsection (2)(f) shall not exceed 50% of the fee that would have been payable if the dog had been registered on the first day of the registration year.
 
-(4) In prescribing fees under this section, the territorial authority shall have regard to the relative costs of the registration and control of dogs in the various categories described in paragraphs (a) to (e) of subsection (2) of this section, and such other matters as the territorial authority considers relevant.
+(4) In prescribing fees under this section, the territorial authority shall have regard to the relative costs of the registration and control of dogs in the various categories described in paragraphs (a) to (e) of subsection (2), and such other matters as the territorial authority considers relevant.
 
-(5) Where any 2 or more territorial authorities have formed a joint standing or joint special committee in accordance with section 7 of this Act, the resolution of that committee under subsection (1) of this section may fix different fees in respect of dogs kept in the different districts, having regard to the costs of registration and dog control in the districts concerned.
+(5) Where any 2 or more territorial authorities have formed a joint standing or joint special committee in accordance with [section 7](#DLM374489), the resolution of that committee under subsection (1) may fix different fees in respect of dogs kept in the different districts, having regard to the costs of registration and dog control in the districts concerned.
 
 (6) The territorial authority shall, at least once during the month preceding the start of every registration year, publicly notify in a newspaper circulating in its district the dog control fees fixed for the registration year.
 
-(7) Failure by the territorial authority to give the public notice required by subsection (6) of this section, or the occurrence of any error or misdescription in such public notice, shall not affect the liability of any person to comply with this Act or to pay any fee that is prescribed by the territorial authority under subsection (1) of this section.
+(7) Failure by the territorial authority to give the public notice required by subsection (6), or the occurrence of any error or misdescription in such public notice, shall not affect the liability of any person to comply with this Act or to pay any fee that is prescribed by the territorial authority under subsection (1).
 
 (8) No increase in the dog control fees for any year shall come into effect other than at the commencement of that year.
 
 (9) This section shall come into force on the day on which this Act receives the Royal assent.
 
-1982, No. 42, s. 49; 1990, No. 27, s. 44
+1982 No 42 s 49; 1990 No 27 s 44
 
 <a id="DLM375164"></a>
 
-#### 38 Fees for part of year
+#### 38 Registration fee for certain dogs registered on or after 2 August
 
-Where any dog to which subsection (2) or subsection (3) of section 36 of this Act applies is first required to be registered after the 1st day of the second month of any registration year, the fee payable shall be calculated on the basis of the number of complete months remaining in the registration year, as if the fee were payable in equal monthly instalments.
+(1) A territorial authority must reduce the registration fee for a dog, but only if, in a registration year,—
 
-1982, No. 42, s. 50; 1990, No. 27, s. 45
+- (a) the dog is less than 3 months old on or after 2 August; or
+- (b) the dog is imported into New Zealand for the first time on or after 2 August.
+
+(2) The fee payable for the dog under subsection (1) must be calculated by—
+
+- (a) dividing the registration fee payable for a full year by 12; and
+- (b) multiplying that amount by the number of complete months remaining in the registration year.
+
+<details><summary>Amendment history</summary>
+
+- Section 38: substituted, on 28 June 2006, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375166"></a>
 
@@ -788,11 +1660,11 @@ Where any dog to which subsection (2) or subsection (3) of section 36 of this Ac
 
 (1) Where the fee for the registration of any dog for any year is paid and the dog dies before the commencement of or during that year, the territorial authority shall refund, upon request, in the case of a dog that dies before the commencement of the year, the full fee paid, and, in the case of a dog that dies during the year, the appropriate part of that fee.
 
-(2) The part fee refundable under subsection (1) of this section shall be calculated on the basis of the number of complete months remaining in the registration year after the date of the request for the refund.
+(2) The part fee refundable under subsection (1) shall be calculated on the basis of the number of complete months remaining in the registration year after the date of the request for the refund.
 
 (3) Notwithstanding anything in this or any other provision of this Act, the territorial authority may remit, reduce, or refund the dog control fee or part of the fee in any particular case or class of cases by reason of the financial circumstances of the owner or where it is satisfied that there are special grounds for doing so.
 
-1982, No. 42, s. 51; 1990, No. 27, s. 46
+1982 No 42 s 51; 1990 No 27 s 46
 
 <a id="DLM375167"></a>
 
@@ -800,51 +1672,88 @@ Where any dog to which subsection (2) or subsection (3) of section 36 of this Ac
 
 (1) Where the territorial authority fixes a fee for the registration of a working dog that is lower than that fixed for a dog that is not a working dog, any person claiming to register any dog as a working dog shall, if so required by the territorial authority, make a written statement that the dog is a working dog of a specified class.
 
-(2) Where the territorial authority fixes a fee for the registration of a neutered dog that is lower than that fixed for a dog that has not been neutered, any person claiming to register a neutered dog shall, if so required by the territorial authority, produce to the territorial authority a certificate issued by a registered veterinary surgeon and certifying that the dog has been neutered.
+(2) Where the territorial authority fixes a fee for the registration of a neutered dog that is lower than that fixed for a dog that has not been neutered, any person claiming to register a neutered dog shall, if so required by the territorial authority, produce to the territorial authority a certificate issued by a veterinarian and certifying that the dog has been neutered.
 
-1982, No. 42, s. 87
+1982 No 42 s 37
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2): amended, on 28 June 2006, by [section 29(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375169"></a>
 
 #### 41 Penalty for false statement relating to application for registration
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, in making an application for the registration of a dog, makes any written statement knowing that statement to be false.
+Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, in making an application for the registration of a dog, makes any written statement knowing that statement to be false.
 
-1982, No. 42, s. 38
+1982 No 42 s 38
+
+<details><summary>Amendment history</summary>
+
+- Section 41: amended, on 1 December 2003, by [section 25](../2003/119-dog-control-amendment-act-2003.md#DLM229382) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375171"></a>
+
+#### 41A Dead dogs
+
+Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who makes any written statement to a territorial authority to the effect that a dog is dead knowing that statement to be false.
+
+<details><summary>Amendment history</summary>
+
+- Section 41A: inserted, on 28 June 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375173"></a>
 
 #### 42 Offence of failing to register dog
 
-(1) Except as provided in section 24 or section 43 of this Act, every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who keeps any dog of a greater age than 3 months unless the dog is for the time being registered under the provisions of this Act for the current registration year.
+(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who is the owner of a dog of a greater age than 3 months unless the dog is registered under this Act for the current registration year.
 
-(2) Subject to subsection (3) of this section, where a dog that is unregistered remains in the ownership of a person who, by reason of that dog having been unregistered,—
+(2) If a territorial authority has reasonable grounds to believe that a person has failed to comply with subsection (1), a dog control officer or dog ranger may—
 
-- (a) Has been convicted of an offence against subsection (1) of this section; or
-- (b) Has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under section 21(5) of that Act, in respect of an offence against subsection (1) of this section; or
-- (c) Has, under section 66 of this Act, been issued with an infringement notice in respect of an offence against subsection (1) of this section,—
+- (a) seize and impound the dog; and
+- (b) for the purposes of paragraph (a), enter, at any reasonable time, any land or premises (except a dwellinghouse) occupied by the owner of the dog.
 
-a dog control officer or dog ranger may seize and impound the dog, and for that purpose may at any reasonable time enter on to the land or premises, other than a dwellinghouse, of the owner of the dog.
+(3) This section does not apply to any person operating a pound or facility, or having custody of an unregistered dog for the purposes of—
 
-(3) The power conferred by subsection (2)(c) of this section may be exercised only if the infringement fee specified in the infringement notice in respect of the offence has been paid.
+- (a) impounding the dog under this Act; or
+- (b) confining the dog in a transitional facility or containment facility approved under [section 39](../1993/95-biosecurity-act-1993.md#DLM315329) of the Biosecurity Act 1993; or
+- (c) keeping the dog in the custody of a society established to prevent cruelty to animals pending the dog's—
+  - (i) recovery by its owner; or
+  - (ii) disposal to a new owner.
 
-1982, No. 42, s. 39
+(4) However,—
+
+- (a) a person to whom subsection (3)(a) applies must not dispose of a dog other than in accordance with [section 69A](#DLM375446); and
+- (b) a person to whom subsection (3)(b) or subsection (3)(c) applies must not dispose of a dog (other than by destroying it), unless the dog is first registered under this Act.
+
+1982 No 42 s 39
+
+<details><summary>Amendment history</summary>
+
+- Section 42: substituted, on 1 December 2003, by [section 26](../2003/119-dog-control-amendment-act-2003.md#DLM229383) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 42(1): amended, on 28 June 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 42(3): substituted, on 7 July 2004, by [section 18](../2004/61-dog-control-amendment-act-2004.md#DLM303137) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 42(4): added, on 7 July 2004, by [section 18](../2004/61-dog-control-amendment-act-2004.md#DLM303137) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
 
 <a id="DLM375178"></a>
 
 #### 43 Registration of impounded dog, dog in quarantine, or dog in custody of society established to prevent cruelty to animals
 
-(1) Where any dog that is not registered under this Act but ought to be so registered—
+<details><summary>Amendment history</summary>
 
-- (a) Is impounded under this Act; or
-- (b) Is confined in any quarantine facility registered under section 39 of the Biosecurity Act 1993; or
-- (c) Is in the custody of any society established to prevent cruelty to animals pending its recovery by its owner or its disposal to a new owner,—
+- Section 43: repealed, on 7 July 2004, by [section 19](../2004/61-dog-control-amendment-act-2004.md#DLM303138) of the Dog Control Amendment Act 2004 (2004 No 61).
 
-no offence against section 42 of this Act is committed by any person operating the pound or quarantine facility or having the custody of the dog.
+</details>
 
-(2) No such person shall dispose of any such dog in any manner other than by destroying it unless the dog has been registered in accordance with this Act.
-
-1982, No. 42, s. 40
+*\[Repealed\]*
 
 <a id="DLM375180"></a>
 
@@ -852,7 +1761,7 @@ no offence against section 42 of this Act is committed by any person operating t
 
 Any dog not wearing a collar having a current registration label or disc attached shall, until the contrary is proved, be deemed to be unregistered.
 
-1982, No. 42, s. 41
+1982 No 42 s 41
 
 <a id="DLM375181"></a>
 
@@ -860,21 +1769,27 @@ Any dog not wearing a collar having a current registration label or disc attache
 
 In any proceedings under this Act the proof that a dog was duly registered, or is not over the age of 3 months, shall be on the defendant.
 
-1982, No. 42, s. 42
+1982 No 42 s 42
 
 <a id="DLM375182"></a>
 
 #### 46 Issue of label or disc and completion of registration
 
-(1) On receipt of the properly completed application form and the applicable dog control fee, the territorial authority shall, unless the registration of that dog in the ownership of that person would be in breach of section 23 or section 28 of this Act, issue to the owner of the dog a receipt for the fee paid and a label or disc for the registration year, and, upon the issue of such label or disc, registration shall be deemed to have been duly made.
+(1) On receipt of the properly completed application form and the applicable dog control fee, the territorial authority shall, unless the registration of that dog in the ownership of that person would be in breach of [section 23](#DLM374844) or [section 28](#DLM374860), issue to the owner of the dog a receipt for the fee paid and a label or disc for the registration year, and, upon the issue of such label or disc, registration shall be deemed to have been duly made.
 
 (2) The owner of the dog shall ensure that the label or disc issued by the territorial authority is attached to a collar worn on the neck of the dog so registered.
 
 (3) If the authority is satisfied that a current label or disc for any dog has been lost, stolen, damaged, or destroyed, it shall, on receipt of the appropriate fee, issue a replacement label or disc.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who procures or attempts to procure a replacement label or disc for any dog knowing that a current label or disc for that dog has not been lost or stolen.
+(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who procures or attempts to procure a replacement label or disc for any dog knowing that a current label or disc for that dog has not been lost or stolen.
 
-1982, No. 42, s. 43
+1982 No 42 s 43
+
+<details><summary>Amendment history</summary>
+
+- Section 46(4): amended, on 1 December 2003, by [section 27](../2003/119-dog-control-amendment-act-2003.md#DLM229385) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375184"></a>
 
@@ -882,21 +1797,28 @@ In any proceedings under this Act the proof that a dog was duly registered, or i
 
 Every registration made under this Act shall be in force throughout New Zealand.
 
-1982, No. 42, s. 44
+1982 No 42 s 44
 
 <a id="DLM375185"></a>
 
-#### 48 Change of ownership of registered dog
+#### 48 Change of ownership of dog
 
 (1) Where the ownership of any dog is changed, any registration of the dog shall continue in force, but the previous owner and the new owner shall each within 14 days give written notice to the territorial authority or territorial authorities concerned of the change of ownership and of the residential address of the new owner and the address at which the dog will ordinarily be kept.
 
 (2) Where the dog is registered, the territorial authority or territorial authorities concerned shall, without fee, record the changes in their registers and the territorial authority in whose district the dog is ordinarily to be kept shall, without fee, issue a new label or disc for the dog.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $150 who fails to comply with the requirements of subsection (1) of this section.
+(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who fails to comply with the requirements of subsection (1).
 
-(4) It shall be a defence to a charge of failing to comply with the requirements of subsection (1) of this section if the defendant satisfies the Court that the previous owner or the new owner, as the case may be, complied with the requirements of that subsection.
+(4) It shall be a defence to a charge of failing to comply with the requirements of subsection (1) if the defendant satisfies the court that the previous owner or the new owner, as the case may be, complied with the requirements of that subsection.
 
-1982, No. 42, s. 45
+1982 No 42 s 45
+
+<details><summary>Amendment history</summary>
+
+- Section 48 heading: amended, on 28 June 2006, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 48(3): amended, on 1 December 2003, by [section 28](../2003/119-dog-control-amendment-act-2003.md#DLM229386) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375188"></a>
 
@@ -908,9 +1830,15 @@ Every registration made under this Act shall be in force throughout New Zealand.
 
 (3) Where the dog is registered, the territorial authority or territorial authorities concerned shall, without fee, record the changes in its register or their registers, and the territorial authority in whose district the dog is ordinarily to be kept shall, without fee, issue a new label or disc for the dog.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $150 who fails to comply with subsection (1) or subsection (2) of this section.
+(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who fails to comply with subsection (1) or subsection (2).
 
-1982, No. 42, s. 46
+1982 No 42 s 46
+
+<details><summary>Amendment history</summary>
+
+- Section 49(4): amended, on 1 December 2003, by [section 29](../2003/119-dog-control-amendment-act-2003.md#DLM229387) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375190"></a>
 
@@ -918,67 +1846,117 @@ Every registration made under this Act shall be in force throughout New Zealand.
 
 (1) Where any dog over the age of 3 months not wearing a collar having a current registration label or disc attached is found on any land or premises other than the land or premises of the owner of the dog, or any such dog is found in any public place,—
 
-- (a) Any dog control officer or dog ranger may seize and impound the dog; or
-- (b) The occupier or person in charge of the land, premises, or public place may seize the dog and deliver it to the custody of a dog control officer or dog ranger for impounding.
+- (a) any dog control officer or dog ranger may seize and impound the dog; or
+- (b) the occupier or person in charge of the land, premises, or public place may seize the dog and deliver it to the custody of a dog control officer or dog ranger for impounding.
 
 (2) Nothing in this section shall authorise any person to seize any dog that is under the control of any other person.
 
 (3) Nothing in this section shall authorise any dog control officer or dog ranger to enter on any land or premises other than a public place without the consent (express or implied) of the occupier or person in apparent charge of the land or premises.
 
-1982, No. 42, s. 47
+1982 No 42 s 47
 
 <a id="DLM375191"></a>
 
 #### 51 Offences relating to collars, labels, and discs
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, with intent to deceive,—
+(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, with intent to deceive,—
 
-- (a) Removes from a dog a collar bearing a label or disc issued under this Act; or
-- (b) Removes any such label or disc attached to any collar worn by any dog; or
-- (c) Attaches to any dog or has in that person’s keep any dog wearing any such label or disc issued in respect of another dog; or
-- (d) Makes or counterfeits or, knowing the same to be false or counterfeit, purchases, uses, or has in that person’s possession, any label or disc resembling or apparently intended to resemble or pass for a label or disc issued under this Act.
+- (a) removes from a dog a collar bearing a label or disc issued under this Act; or
+- (b) removes any such label or disc attached to any collar worn by any dog; or
+- (c) attaches to any dog or has in that person's keep any dog wearing any such label or disc issued in respect of another dog; or
+- (d) makes or counterfeits or, knowing the same to be false or counterfeit, purchases, uses, or has in that person's possession, any label or disc resembling or apparently intended to resemble or pass for a label or disc issued under this Act.
 
-(2) Where a person is convicted of an offence against paragraph (a) or paragraph (b) of subsection (1) of this section, and the dog has been impounded in consequence of the removal of that collar, label, or disc, the Court may order that person to pay to the owner any fees payable by the owner relating to the impounding of the dog and, if the dog has been sold or destroyed, the full value of that dog as determined by the Court.
+(2) Where a person is convicted of an offence against paragraph (a) or paragraph (b) of subsection (1), and the dog has been impounded in consequence of the removal of that collar, label, or disc, the court may order that person to pay to the owner any fees payable by the owner relating to the impounding of the dog and, if the dog has been sold or destroyed, the full value of that dog as determined by the court.
 
-1982, No. 42, s. 48
+1982 No 42 s 48
 
-### Obligations of Owner
+<details><summary>Amendment history</summary>
+
+- Section 51(1): amended, on 1 December 2003, by [section 30](../2003/119-dog-control-amendment-act-2003.md#DLM229388) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+### Obligations of owner
 
 <a id="DLM375194"></a>
 
-#### 52 Control of dogs
+#### 52 Control of dogs generally
 
 (1) The owner of any dog shall keep that dog under control at all times.
 
-(2) Without limiting the generality of subsection (1) of this section, a dog shall, for the purposes of this Act, be deemed to be not under control—
+(2) Without limiting the generality of subsection (1), a dog shall, for the purposes of this Act, be deemed to be not under control—
 
-- (a) If it is found at large on any land or premises other than a public place or a private way without the consent (express or implied) of the occupier or person in charge of that land or those premises; or
-- (b) If it is found at large in any public place or in any private way in contravention of any regulation or bylaw.
+- (a) if it is found at large on any land or premises other than a public place or a private way without the consent (express or implied) of the occupier or person in charge of that land or those premises; or
+- (b) if it is found at large in any public place or in any private way in contravention of any regulation or bylaw.
 
-(3) Where a dog is not under control in terms of subsection (2) of this section, the dog control officer or dog ranger may seize the dog and cause it to be returned to its owner or impounded.
+(3) Where a dog is not under control in terms of subsection (2), the dog control officer or dog ranger may seize the dog and cause it to be returned to its owner or impounded.
+
+(3A) A dog control officer or dog ranger in fresh pursuit of a dog that has been not under control in terms of subsection (2) may, at any reasonable time, enter on any land or premises (except a dwellinghouse) to seize and impound a dog if—
+
+- (a) the dog is identified by the dog control officer or dog ranger; and
+- (b) the dog is not under the control of any person or otherwise constrained; and
+- (c) no person, other than a person under the age of 16 years, is present.
 
 (4) Where, in the opinion of—
 
-- (a) The occupier of any land or premises, or of any other person acting with the authority of such occupier (whether express or implied); or
-- (b) Any person in any public place or in any private way,—
+- (a) the occupier of any land or premises, or of any other person acting with the authority of such occupier (whether express or implied); or
+- (b) any person in any public place or in any private way,—
 
 a dog is likely to cause annoyance or distress to any person or animal or damage to any property on the land or premises or in any public place or in any private way, the occupier or person may seize the dog and cause the dog to be returned to its owner, or to be delivered into the custody of a dog control officer or dog ranger.
 
-(5) Nothing in subsection (4) of this section authorises any person to seize any dog that is under the direct control of any other person.
+(5) Nothing in subsection (4) authorises any person to seize any dog that is under the direct control of any other person.
 
-(6) Where a dog is, under subsection (4) of this section, delivered into the custody of a dog control officer or dog ranger, the dog control officer or dog ranger may cause the dog to be returned to its owner or impounded.
+(6) Where a dog is, under subsection (4), delivered into the custody of a dog control officer or dog ranger, the dog control officer or dog ranger may cause the dog to be returned to its owner or impounded.
 
-(7) Nothing in this section shall authorise a dog control officer or dog ranger to enter upon any land or premises other than a public place or a private way for the purposes of this section without the consent (express or implied) of the occupier or person for the time being in apparent charge of that land or those premises.
+(7) Except as provided in subsection (3A), nothing in this section shall authorise a dog control officer or dog ranger to enter upon any land or premises other than a public place or a private way for the purposes of this section without the consent (express or implied) of the occupier or person for the time being in apparent charge of that land or those premises.
 
-1982, No. 42, s. 52
+1982 No 42 s 52
+
+<details><summary>Amendment history</summary>
+
+- Section 52 heading: amended, on 1 December 2003, by [section 31(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229389) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 52(3A): inserted, on 1 December 2003, by [section 31(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229389) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 52(7): amended, on 1 December 2003, by [section 31(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229389) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375198"></a>
+
+#### 52A Control of dog on owner's property
+
+(1) This section applies when a dog is on land or premises occupied by its owner.
+
+(2) The owner of a dog must, at all times, ensure that either—
+
+- (a) the dog is under the direct control of a person; or
+- (b) the dog is confined within the land or premises in such a manner that it cannot freely leave the land or premises.
+
+(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who fails to comply with subsection (2).
+
+(4) If a person fails to comply with subsection (2), a dog control officer or dog ranger may—
+
+- (a) seize and impound the dog; and
+- (b) for the purposes of paragraph (a), enter, at any reasonable time, the land or premises (except a dwellinghouse) owned or occupied by the owner of the dog.
+
+<details><summary>Amendment history</summary>
+
+- Section 52A: inserted, on 1 June 2004, by [section 32](../2003/119-dog-control-amendment-act-2003.md#DLM229390) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375400"></a>
 
 #### 53 Offence of failing to keep dog under control
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, being the owner of a dog, fails to keep that dog under control.
+(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, being the owner of a dog, fails to keep that dog under control.
 
-(2) Notwithstanding section 52(2)(b) of this Act, an owner of a dog does not commit an offence against subsection (1) of this section by reason only of the dog being found at large in a public place in contravention of any regulation or bylaw.
+(2) Notwithstanding [section 52(2)(b)](#DLM375194), an owner of a dog does not commit an offence against subsection (1) by reason only of the dog being found at large in a public place in contravention of any regulation or bylaw.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 1 December 2003, by [section 33](../2003/119-dog-control-amendment-act-2003.md#DLM229392) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375402"></a>
 
@@ -986,12 +1964,33 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 (1) The owner of any dog shall—
 
-- (a) Ensure that the dog receives proper care and attention and is supplied with proper and sufficient food, water, and shelter; and
-- (b) Ensure that the dog receives adequate exercise.
+- (a) ensure that the dog receives proper care and attention and is supplied with proper and sufficient food, water, and shelter; and
+- (b) ensure that the dog receives adequate exercise.
 
-(2) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 who, being the owner of any dog, fails to comply with subsection (1) of this section.
+(2) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 who, being the owner of any dog, fails to comply with subsection (1).
 
-1982, No. 42, s. 53
+1982 No 42 s 53
+
+<a id="DLM375403"></a>
+
+#### 54A Owner must use or carry leash in public
+
+(1) The owner of a dog must carry a leash when in a public place if—
+
+- (a) the dog is with the owner; and
+- (b) the dog is not otherwise required to be controlled on a leash by or under this Act or any other enactment.
+
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, being the owner of a dog, fails to comply with subsection (1).
+
+(3) This section does not apply to the owner of a working dog in relation to the working dog.
+
+<details><summary>Amendment history</summary>
+
+- Section 54A: inserted, on 1 December 2003, by [section 34](../2003/119-dog-control-amendment-act-2003.md#DLM229393) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 54A(1): substituted, on 7 July 2004, by [section 20(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303139) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 54A(3): amended, on 7 July 2004, by [section 20(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303139) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
 
 <a id="DLM375407"></a>
 
@@ -999,14 +1998,14 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 (1) Where a dog control officer or dog ranger has received a complaint and has reasonable grounds for believing that a nuisance is being created by the persistent and loud barking or howling of any dog, the dog control officer or dog ranger may—
 
-- (a) Enter at any reasonable time upon the land or premises, other than a dwellinghouse, on which the dog is kept, to inspect the conditions under which the dog is kept; and
-- (b) Whether or not the dog control officer or dog ranger makes such entry, give the owner of the dog a written notice requiring that person to make such reasonable provision on the property to abate the nuisance as shall be specified in the notice or, if considered necessary, to remove the dog from the land or premises.
+- (a) enter at any reasonable time upon the land or premises, other than a dwellinghouse, on which the dog is kept, to inspect the conditions under which the dog is kept; and
+- (b) whether or not the dog control officer or dog ranger makes such entry, give the owner of the dog a written notice requiring that person to make such reasonable provision on the property to abate the nuisance as shall be specified in the notice or, if considered necessary, to remove the dog from the land or premises.
 
-(2) Any person on whom notice is served under subsection (1) of this section may, within 7 days of the receipt of the notice, object in writing to the territorial authority against the requirements of that notice.
+(2) Any person on whom notice is served under subsection (1) may, within 7 days of the receipt of the notice, object in writing to the territorial authority against the requirements of that notice.
 
 (3) The territorial authority shall consider the objection and may confirm, modify, or cancel the notice.
 
-(4) No objection under this section shall be considered unless 7 days’ notice of the date and time when and the place at which it is to be considered have been given to the objector, who shall be entitled to be represented and to be heard and may submit evidence and call witnesses in support of his or her objection.
+(4) No objection under this section shall be considered unless 7 days' notice of the date and time when and the place at which it is to be considered have been given to the objector, who shall be entitled to be represented and to be heard and may submit evidence and call witnesses in support of his or her objection.
 
 (5) Upon the determination of the objection, the territorial authority shall give to the objector a further notice stating the decision of the authority, and, if the effect of the decision is to modify the requirements of the dog control officer or dog ranger, shall set out those requirements as so modified.
 
@@ -1014,60 +2013,102 @@ a dog is likely to cause annoyance or distress to any person or animal or damage
 
 (7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, having been served with a notice under this section,—
 
-- (a) Fails or neglects to comply with that notice (not being a notice that as been suspended under subsection (6) of this section) within 7 days of its receipt by that person:
-- (b) Fails or neglects to comply with any notice as modified or confirmed by a territorial authority under subsection (3) of this section within the time specified by the territorial authority.
+- (a) fails or neglects to comply with that notice (not being a notice that as been suspended under subsection (6)) within 7 days of its receipt by that person:
+- (b) fails or neglects to comply with any notice as modified or confirmed by a territorial authority under subsection (3) within the time specified by the territorial authority.
 
-1982, No. 42, s. 54
+1982 No 42 s 54
 
 <a id="DLM375408"></a>
 
 #### 56 Removal of barking dog causing distress
 
-(1) This section shall apply in any case where, at any time after a notice under section 55 of this Act has been issued,—
+(1) This section shall apply in any case where, at any time after a notice under [section 55](#DLM375407) has been issued,—
 
-- (a) The notice has not been cancelled under subsection (3) of that section; and
-- (b) The notice has not been complied with; and
-- (c) A dog control officer or dog ranger has received a further complaint and has reasonable grounds for believing that the nuisance in respect of which the notice is issued is continuing and is causing distress to any person.
+- (a) the notice has not been cancelled under subsection (3) of that section; and
+- (b) the notice has not been complied with; and
+- (c) a dog control officer or dog ranger has received a further complaint and has reasonable grounds for believing that the nuisance in respect of which the notice is issued is continuing and is causing distress to any person.
 
-(2) In any case to which subsection (1) of this section applies, the dog control officer or dog ranger may enter upon the land or premises on which the dog is kept and remove the dog and the dog shall be kept in custody under section 70 of this Act.
+(2) In any case to which subsection (1) applies, the dog control officer or dog ranger may enter upon the land or premises on which the dog is kept and remove the dog and the dog shall be kept in custody under [section 70](#DLM375450).
 
 (3) Nothing in this section shall authorise any dog control officer or dog ranger to enter any dwellinghouse unless—
 
-- (a) He or she is authorised in writing to do so by a Justice, who shall not grant such an authority unless the Justice is satisfied that the requirements of subsection (1) of this section have been met; and
-- (b) He or she is accompanied by a constable.
+- (a) he or she is authorised in writing to do so by a Justice or Community Magistrate, who shall not grant such an authority unless the Justice or Community Magistrate is satisfied that the requirements of subsection (1) have been met; and
+- (b) he or she is accompanied by a constable.
 
-(4) Where a dog is removed pursuant to subsection (2) of this section, the dog control officer or dog ranger shall give written notice in the prescribed form to the owner of the dog or, if the owner is not present, the person for the time being appearing to be in charge of the land or premises and, if no person is present on the property, shall leave such notice in some conspicuous place on the land or premises.
+(4) Where a dog is removed pursuant to subsection (2), the dog control officer or dog ranger shall give written notice in the prescribed form to the owner of the dog or, if the owner is not present, the person for the time being appearing to be in charge of the land or premises and, if no person is present on the property, shall leave such notice in some conspicuous place on the land or premises.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(3)(a): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+
+</details>
 
 <a id="DLM375410"></a>
 
-#### 57 Dogs attacking persons or animals or rushing at vehicles
+#### 57 Dogs attacking persons or animals
 
-(1) Any person who sees a dog attacking any person, stock, poultry, domestic animal, or protected wildlife or who is attacked by any such dog, may forthwith either seize or destroy the dog.
+(1) A person may, for the purpose of stopping an attack, seize or destroy a dog if—
 
-(2) Any dog control officer or dog ranger or constable who has reasonable grounds to believe that a dog has attacked any person, stock, poultry, domestic animal, or protected wildlife may,—
+- (a) the person is attacked by the dog; or
+- (b) the person witnesses the dog attacking any other person, or any stock, poultry, domestic animal, or protected wildlife.
 
-- (a) If that dog is at large, seize that dog or, if the seizure of the dog is not practicable and a witness to the attack identifies the dog, destroy the dog; or
-- (b) If satisfied on reasonable grounds that the dog would otherwise threaten the safety of any person, stock, poultry, domestic animal, or protected wildlife, seize or take custody of the dog and may enter upon any land or premises to do so.
+(2) The owner of a dog that makes an attack described in subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000 in addition to any liability that he or she may incur for any damage caused by the attack.
 
-(3) Nothing in subsection (2) of this section authorises any dog control officer or constable to enter any dwellinghouse unless—
+(3) If, in any proceedings under subsection (2), the court is satisfied that the dog has committed an attack described in subsection (1) and that the dog has not been destroyed, the court must make an order for the destruction of the dog unless it is satisfied that the circumstances of the offence were exceptional and do not warrant destruction of the dog.
 
-- (a) He or she is freshly pursuing a dog which has attacked any person, stock, poultry, domestic animal, or protected wildlife and which has been positively identified by a witness to the attack, and the dog control officer or constable is satisfied that the requirements of subsection (2)(b) of this section have been met; or
-- (b) He or she is authorised in writing to do so by a Justice, who shall not grant such an authority unless the Justice is satisfied that the requirements of subsection (2)(b) of this section have been met, and, in the case of a dog control officer, he or she is accompanied by a constable.
+(4) If a person seizes a dog under subsection (1), he or she must, as soon as practicable, deliver the dog into the custody of a dog ranger or dog control officer.
 
-(4) Where, under subsection (1) of this section, a dog is seized by any person other than a dog control officer or dog ranger, that person shall ensure that the dog is delivered into custody of a dog control officer or dog ranger.
+(5) If a dog control officer or dog ranger has reasonable grounds to believe that an offence has been committed under subsection (2), he or she may—
 
-(5) The owner of any dog that makes any such attack commits an offence and is liable on summary conviction to a fine not exceeding $ 1,500 in addition to any liability the owner may incur for any damage caused by the attack; and, where the dog has not been destroyed, the Court shall, on convicting the owner, make an order for the destruction of the dog unless satisfied that the circumstances of the attack were exceptional and do not justify destruction of the dog.
+- (a) seize and take custody of the dog; or
+- (b) if seizure of the dog is not practicable, destroy the dog.
 
-(6) Where any dog in any public place—
+(6) A dog control officer or dog ranger may enter land or premises for the purposes of subsection (5), but may enter any dwellinghouse on the land or premises only if—
 
-- (a) Rushes at or startles any person or animal in such a manner that any person is killed, injured, or endangered, or any property is damaged or endangered; or
-- (b) Rushes at any vehicle in such a manner as to cause or be likely to cause an accident,—
+- (a) he or she is in fresh pursuit of a dog that—
+  - (i) he or she has reasonable grounds to believe has committed an attack described in subsection (1); and
+  - (ii) has been identified by a witness to the attack; or
+- (b) he or she is authorised in writing to do so by a Justice, who must not grant an authority unless the Justice is satisfied that there are reasonable grounds to believe that an offence has been committed under subsection (2), and, in the case of a dog control officer, he or she is accompanied by a constable.
 
-the owner of the dog commits an offence and is liable on summary conviction to a fine not exceeding $1,500 in addition to any liability the owner may incur for any damage caused by the dog; and the Court may, on convicting the owner, make an order for the destruction of the dog.
+(7) To avoid doubt, a constable may exercise the powers conferred on a dog control officer or dog ranger by this section.
 
-(7) Nothing in this section or section 58 of this Act shall apply in respect of any dog kept by the Police or any constable, the Customs Department, the Department of Conservation, the Ministry of Agriculture, the Ministry of Fisheries, or the Ministry of Defence or any member of the Defence Force, or any officer or employee of the Customs Department, the Department of Conservation, the Ministry of Agriculture, the Ministry of Fisheries, or the Ministry of Defence while being used for the purpose of carrying out in a lawful manner any function, duty, or power of the Police or the Department or Ministry or that constable, member of the Defence Force, officer, or employee.
+(8) This section, [section 57A](#DLM375413), and [section 58](#DLM375415) do not apply in respect of a dog that—
 
-1982, No. 42, s. 56(1)–(5), (7); 1985, No. 172, s. 2(1)
+- (a) is kept, or is being used, or is certified for use by a specified agency; and
+- (b) is being used for the purpose of carrying out in a lawful manner any function, duty, or power of that agency.
+
+1982 No 42 s 56(1)–(5), (7)
+
+<details><summary>Amendment history</summary>
+
+- Section 57: substituted, on 1 December 2003, by [section 35](../2003/119-dog-control-amendment-act-2003.md#DLM229395) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 57(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+<a id="DLM375413"></a>
+
+#### 57A Dogs rushing at persons, animals, or vehicles
+
+(1) This section applies to a dog in a public place that—
+
+- (a) rushes at, or startles, any person or animal in a manner that causes—
+  - (i) any person to be killed, injured, or endangered; or
+  - (ii) any property to be damaged or endangered; or
+- (b) rushes at any vehicle in a manner that causes, or is likely to cause, an accident.
+
+(2) If this section applies,—
+
+- (a) the owner of the dog commits an offence and is liable on summary conviction to a fine not exceeding $3,000 in addition to any liability that he or she may incur for any damage caused by the dog; and
+- (b) the court may make an order for the destruction of the dog.
+
+(3) A dog control officer or dog ranger who has reasonable grounds to believe that an offence has been committed under subsection (2)(a) may, at any time before a decision of the court under that subsection, seize or take custody of the dog and may enter any land or premises (except a dwellinghouse) to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 57A: inserted, on 1 December 2003, by [section 36](../2003/119-dog-control-amendment-act-2003.md#DLM229397) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375415"></a>
 
@@ -1075,11 +2116,17 @@ the owner of the dog commits an offence and is liable on summary conviction to a
 
 The owner of any dog that attacks any person or any protected wildlife and causes—
 
-- (a) Serious injury to any person; or
-- (b) The death of any protected wildlife; or
-- (c) Such injury to any protected wildlife that it becomes necessary to destroy the animal to terminate its suffering,—
+- (a) serious injury to any person; or
+- (b) the death of any protected wildlife; or
+- (c) such injury to any protected wildlife that it becomes necessary to destroy the animal to terminate its suffering,—
 
-commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000, or both, and the Court shall, on convicting the owner, make an order for the destruction of the dog unless satisfied that the circumstances of the attack were exceptional and do not justify destruction.
+commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or a fine not exceeding $20,000, or both, and the court shall, on convicting the owner, make an order for the destruction of the dog unless satisfied that the circumstances of the attack were exceptional and do not justify destruction.
+
+<details><summary>Amendment history</summary>
+
+- Section 58: amended, on 1 December 2003, by [section 37](../2003/119-dog-control-amendment-act-2003.md#DLM229399) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375417"></a>
 
@@ -1087,129 +2134,189 @@ commits an offence and is liable on summary conviction to imprisonment for a ter
 
 (1) Where any dog is at large and is an immediate disturbance or threat to any protected wildlife,—
 
-- (a) The occupier or person having control of the land on which the dog is, for the time being, situated, or any agent or employee of that person; or
-- (b) Any constable, dog control officer, or dog ranger acting with the consent of any person specified in paragraph (a) of this subsection,—
+- (a) the occupier or person having control of the land on which the dog is, for the time being, situated, or any agent or employee of that person; or
+- (b) any constable, dog control officer, or dog ranger acting with the consent of any person specified in paragraph (a),—
 
 may forthwith either seize or destroy that dog.
 
-(2) Where, under subsection (1) of this section, a dog is seized by any person other than a dog control officer or dog ranger, that person shall ensure that the dog is returned to its owner or delivered into the custody of a dog control officer or dog ranger.
+(2) Where, under subsection (1), a dog is seized by any person other than a dog control officer or dog ranger, that person shall ensure that the dog is returned to its owner or delivered into the custody of a dog control officer or dog ranger.
 
 <a id="DLM375418"></a>
 
 #### 60 Seizure or destruction of dog running at large among stock or poultry
 
-(1) The owner of any stock or poultry or that owner’s agent or employee, or any constable, dog control officer, or dog ranger acting at the request of that owner, may forthwith either seize or destroy any dog running at large among that stock or poultry.
+(1) The owner of any stock or poultry or that owner's agent or employee, or any constable, dog control officer, or dog ranger acting at the request of that owner, may forthwith either seize or destroy any dog running at large among that stock or poultry.
 
-(2) Where, under subsection (1) of this section, a dog is seized by any person other than a dog control officer or dog ranger, that person shall ensure that the dog is returned to its owner or delivered into the custody of a dog control officer or dog ranger.
+(2) Where, under subsection (1), a dog is seized by any person other than a dog control officer or dog ranger, that person shall ensure that the dog is returned to its owner or delivered into the custody of a dog control officer or dog ranger.
 
-1982, No. 42, s. 59
+1982 No 42 s 59
 
 <a id="DLM375419"></a>
 
 #### 61 Orders relating to dog seen worrying stock
 
-(1) Where complaint is made to a District Court by the owner of any stock or poultry, or the occupier of any land on which there is stock or poultry, that any clog has been seen at large among that stock or poultry, the Court, if it is satisfied as to the grounds of the complaint, may order the owner to keep the dog under proper restraint or make an order for the destruction of the dog.
+(1) Where complaint is made to a District Court by the owner of any stock or poultry, or the occupier of any land on which there is stock or poultry, that any dog has been seen at large among that stock or poultry, the court, if it is satisfied as to the grounds of the complaint, may order the owner to keep the dog under proper restraint or make an order for the destruction of the dog.
 
-(2) Every person who fails to comply with an order made under subsection (1) of this section requiring that person to keep a dog under proper restraint commits an offence and is liable on summary conviction to a fine not exceeding $150 for every day during which the default has continued; and, in addition, the Court may make an order for the destruction of the dog.
+(2) Every person who fails to comply with an order made under subsection (1) requiring that person to keep a dog under proper restraint commits an offence and is liable on summary conviction to a fine not exceeding $150 for every day during which the default has continued; and, in addition, the court may make an order for the destruction of the dog.
 
-1982, No. 42, s. 60
+1982 No 42 s 60
 
 <a id="DLM375420"></a>
 
 #### 62 Allowing dogs known to be dangerous to be at large unmuzzled
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who permits any dog owned by that person and known by that person—
+(1) This section applies to a dog owned by a person and known by the person to—
 
-- (a) To be dangerous; or
-- (b) To have attacked any person or any stock or poultry or property of any kind,—
+- (a) be dangerous; or
+- (b) have attacked any person or any stock or poultry or property of any kind.
 
-to be at large or in any public place or private way, other than when confined completely within a vehicle or cage, without being muzzled in such a manner as to prevent the dog from biting but allow it to breathe and drink without obstruction.
+(2) The person must not allow the dog to be at large or in any public place or private way, except when confined completely within a vehicle or cage, without being—
 
-(2) Where any person is convicted of an offence against subsection (1) or this section, the Court may make an order for the destruction of the dog.
+- (a) muzzled in such a manner as to prevent the dog from biting but to allow it to breathe and drink without obstruction; and
+- (b) controlled on a leash (except when in a dog exercise area specified in a bylaw made under [section 20(1)(d)](#DLM374833)).
 
-(8) Nothing in this section shall apply in respect of any dog kept by the Police or any constable, the Customs Department, or the Ministry of Defence or any member of the Defence Force, or any officer or employee of the Customs Department or the Ministry of Defence while being used for the purpose of carrying out in a lawful manner any function, duty, or power of the Police or the Department or Ministry or that constable, member of the Defence Force, officer, or employee.
+(3) A person whose dog is in the possession of any other person for a period of less than 72 hours must advise that person of the requirement to comply with subsection (2).
 
-1982, No. 42, s. 57; 1985, No. 172, s. 2(2)
+(4) Every person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $3,000, and the court may, on convicting the person, make an order for the destruction of the dog.
+
+(5) Every person who contravenes subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $500.
+
+(6) This section does not apply in respect of a dog that—
+
+- (a) is kept, or used, or is certified for use by a specified agency; and
+- (b) is being used for the purpose of carrying out in a lawful manner any function, duty, or power of that agency.
+
+1982 No 42 s 57
+
+<details><summary>Amendment history</summary>
+
+- Section 62: substituted, on 1 December 2003, by [section 38](../2003/119-dog-control-amendment-act-2003.md#DLM230400) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 62(3): amended, on 7 July 2004, by [section 21(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303140) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 62(4): amended, on 7 July 2004, by [section 21(1)](../2004/61-dog-control-amendment-act-2004.md#DLM303140) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 62(5): amended, on 7 July 2004, by [section 21(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303140) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
 
 <a id="DLM375424"></a>
 
 #### 63 Owner liable for damage done by dog
 
-(1) The owner of a dog shall be liable in damages for damage done by the dog, and it shall not be necessary for the person seeking damages to show a previous mischievous propensity in the dog, or the owner’s knowledge of any such mischievous propensity, or that the damage was attributable to neglect on the part of the owner of the dog.
+(1) The owner of a dog shall be liable in damages for damage done by the dog, and it shall not be necessary for the person seeking damages to show a previous mischievous propensity in the dog, or the owner's knowledge of any such mischievous propensity, or that the damage was attributable to neglect on the part of the owner of the dog.
 
-(2) This section shall not apply in respect of any damage done by a dog kept by the Police or any constable, the Customs Department, the Department of Conservation, the Ministry of Agriculture, the Ministry of Fisheries, or the Ministry of Defence or any member of the Defence Force, or any officer or employee of the Customs Department, the Department of Conservation, the Ministry of Agriculture, the Ministry of Fisheries, or the Ministry of Defence while that dog is being used for the purpose of carrying out in a lawful manner any function, duty, or power of the Police or the Department or Ministry or that constable, member of the Defence Force, officer, or employee if, had this section not been enacted, there could be no claim for the damage against the Police, the Department, or the Ministry or the constable, member of the Defence Force, officer, or employee.
+(2) This section does not apply in respect of any damage done by a dog that—
 
-1982, No. 42, s. 61; 1985, No. 172, s. 3
+- (a) is kept, or is being used, or is certified for use by a specified agency; and
+- (b) is being used for the purpose of carrying out in a lawful manner any function, duty, or power of that agency; and
+- (c) if, had this section not been enacted, there could be no claim for the damage against the agency concerned or any of its officers or employees or the owner of the dog.
+
+1982 No 42 s 61; 1985 No 172 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2): substituted, on 1 December 2003, by [section 39](../2003/119-dog-control-amendment-act-2003.md#DLM230402) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
 
 <a id="DLM375426"></a>
 
 #### 64 Procedure where order made for destruction of dog
 
-(1) Where any District Court makes an order for the destruction of any dog, any person having custody or control of the dog shall cause the dog to be destroyed forthwith.
+(1) If a District Court makes an order for the destruction of any dog, any person having custody or control of the dog must—
+
+- (a) cause the dog to be destroyed immediately; and
+- (b) produce to the territorial authority within 1 month a certificate issued by a veterinarian, or a dog control officer or dog ranger, certifying that the dog has been destroyed.
 
 (2) Where any such person does not cause the dog to be destroyed forthwith, any constable, dog control officer, or dog ranger may seize and destroy the dog.
 
-(3) In the exercise of his or her powers under subsection (2) of this section, any constable, dog control officer, or dog ranger may, at any reasonable time, enter on any land or premises, including any dwellinghouse, and remove any dog that is the subject of an order for destruction.
+(3) In the exercise of his or her powers under subsection (2), any constable, dog control officer, or dog ranger may, at any reasonable time, enter on any land or premises, including any dwellinghouse, and remove any dog that is the subject of an order for destruction.
 
-(4) Nothing in subsection (3) of this section shall authorise any dog control officer or dog ranger to enter any dwellinghouse unless he or she is accompanied by a constable.
+(4) Nothing in subsection (3) shall authorise any dog control officer or dog ranger to enter any dwellinghouse unless he or she is accompanied by a constable.
 
 (5) Where any dog is destroyed by any dog control officer or dog ranger acting under the authority of this section, the reasonable costs of the collection, destruction, and disposal of the dog shall constitute a debt recoverable by the territorial authority from the owner of the dog.
 
-1982, No. 42, s. 62
+(6) A person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
 
-### Infringement Offences
+1982 No 42 s 62
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1): substituted, on 1 December 2003, by [section 40(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230403) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 64(1)(b): amended, on 28 June 2006, by [section 29(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 64(6): added, on 1 December 2003, by [section 40(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230403) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+### Infringement offences
 
 <a id="DLM375431"></a>
 
 #### 65 Infringement offences
 
-(1) In this Act, infringement offence means an offence specified in the First Schedule to this Act.
+(1) In this Act, **infringement offence** means an offence specified in [Schedule 1](#DLM375486).
 
 (2) Where any person is alleged to have committed an infringement offence, that person may either—
 
-- (a) Be proceeded against summarily for the offence; or
-- (b) Be served with an infringement notice as provided in section 66 of this Act.
+- (a) be proceeded against summarily for the offence; or
+- (b) be served with an infringement notice as provided in [section 66](#DLM375433).
+
+<details><summary>Amendment history</summary>
+
+- Section 65(1): amended, on 7 July 2004, by [section 22](../2004/61-dog-control-amendment-act-2004.md#DLM303141) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
 
 <a id="DLM375433"></a>
 
 #### 66 Infringement notices
 
-(1) Where a dog control officer has reasonable cause to believe that any person has committed an infringement offence under this Act, an infringement notice may be issued to that owner by the dog control officer or by any person so authorised by the territorial authority.
+(1) Where a dog control officer or dog ranger has reasonable cause to believe that any person has committed an infringement offence under this Act, an infringement notice may be issued to that owner by the dog control officer or dog ranger or by any person so authorised by the territorial authority.
 
 (2) An infringement notice may be served—
 
-- (a) By delivering it personally to the person who appears to have committed the infringement offence; or
-- (b) By sending it by post addressed to the person at the person’s last known place of residence or business; or
-- (c) Where the person is shown as the owner of a dog on a register for the time being in force under section 34 of this Act, by sending it by post to the person at the address recorded on that register.
+- (a) by delivering it personally to the person who appears to have committed the infringement offence; or
+- (b) by sending it by post addressed to the person at the person's last known place of residence or business; or
+- (c) where the person is shown as the owner of a dog on a register, by sending it by post to the person at the address recorded on that register.
 
-(3) For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post pursuant to paragraph (b) or paragraph (c) of subsection (2) of this section shall be deemed to have been served on the person when it was so posted.
+(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post pursuant to paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it was so posted.
 
 (4) Every infringement notice shall be in the prescribed form, and shall contain the following particulars:
 
-- (a) Such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
-- (b) The amount of the infringement fee specified in respect of that offence in the First Schedule to this Act; and
-- (c) The address or addresses at which the infringement fee may be paid; and
-- (d) The time within which the infringement fee may be paid; and
-- (e) A summary of the provisions of section 21(10) of the Summary Proceedings Act 1957; and
-- (f) A statement of the right of the person served with the notice to request a hearing; and
-- (g) A statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing; and
-- (h) A summary of the provisions of sections 21(2) and (3), 23, 25(1), (2), and (3), and 27(1) of this Act; and
-- (i) Such other particulars as are prescribed.
+- (a) such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee specified in respect of that offence in [Schedule 1](#DLM375486); and
+- (c) the address or addresses at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee may be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement of the right of the person served with the notice to request a hearing; and
+- (g) a statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing; and
+- (h) a summary of the provisions of [sections 21(2) and (3)](#DLM374839), [23](#DLM374844), [25(1) and (2)](#DLM374853), and [27(1)](#DLM374859); and
+- (i) such other particulars as are prescribed.
 
-(5) Where an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with section 21 of the Summary Proceedings Act 1957, and in that case the provisions of that section shall, with the necessary modifications, apply.
+(5) Where an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section shall, with the necessary modifications, apply.
 
-### Custody of Dogs
+(6) A territorial authority may retain the infringement fee received by it for an infringement offence if the infringement notice was issued by a dog control officer or dog ranger appointed by that territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 1 December 2003, by [section 41(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 66(2)(c): amended, on 28 June 2006, by [section 29(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 66(4)(b): amended, on 7 July 2004, by [section 23](../2004/61-dog-control-amendment-act-2004.md#DLM303142) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 66(4)(h): amended, on 1 December 2003, by [section 41(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 66(6): added, on 1 December 2003, by [section 41(3)](../2003/119-dog-control-amendment-act-2003.md#DLM230404) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+### Custody of dogs
 
 <a id="DLM375440"></a>
 
 #### 67 Provision of pound facilities
 
-Every territorial authority, either singly or jointly with any one or more other territorial authorities, shall make such provision as is necessary for the proper custody, care, and exercise of dogs impounded, seized, or committed to its custody or the custody of a dog control officer or dog ranger under this Act, and for that purpose may—
+Every territorial authority, either singly or jointly with any 1 or more other territorial authorities, shall make such provision as is necessary for the proper custody, care, and exercise of dogs impounded, seized, or committed to its custody or the custody of a dog control officer or dog ranger under this Act, and for that purpose may—
 
-- (a) Establish, maintain, and operate a dog pound either separately or in association with any pound established under any other Act:
-- (b) Enter into an agreement with any person, upon such terms and conditions as it thinks fit, for that person to provide proper custody, care, and exercise for such dogs.
+- (a) establish, maintain, and operate a dog pound either separately or in association with any pound established under any other Act:
+- (b) enter into an agreement with any person, upon such terms and conditions as it thinks fit, for that person to provide proper custody, care, and exercise for such dogs.
 
-1982, No. 42, s. 64
+1982 No 42 s 64
 
 <a id="DLM375441"></a>
 
@@ -1217,66 +2324,112 @@ Every territorial authority, either singly or jointly with any one or more other
 
 (1) Any territorial authority may from time to time set reasonable poundage fees and reasonable fees for the following matters:
 
-- (a) The seizure of dogs by dog control officers or dog rangers under this Act:
-- (b) The sustenance of any dog impounded under this Act:
-- (c) The destruction of any dog impounded under this Act.
+- (a) the seizure of dogs by dog control officers or dog rangers under this Act:
+- (b) the sustenance of any dog impounded under this Act:
+- (c) the destruction of any dog impounded under this Act.
 
-(2) The amount of any fee referred to in subsection (1) of this section shall be such as may from time to time be fixed by resolution of the territorial authority, which resolution shall be publicly notified, at least 14 days before the resolution comes into effect, in a newspaper circulating in the district of the territorial authority.
+(2) The amount of any fee referred to in subsection (1) shall be such as may from time to time be fixed by resolution of the territorial authority, which resolution shall be publicly notified, at least 14 days before the resolution comes into effect, in a newspaper circulating in the district of the territorial authority.
 
-(3) In setting poundage fees under subsection (1) of this section, the territorial authority may—
+(3) In setting poundage fees under subsection (1), the territorial authority may—
 
-- (a) Set different fees for registered and unregistered dogs:
-- (b) Set a graduated scale of fees for the repeated impounding of the same dog.
+- (a) set different fees for registered and unregistered dogs:
+- (b) set a graduated scale of fees for the repeated impounding of the same dog.
 
 (4) Any fee fixed under this section shall, if so required by the territorial authority, be paid before the dog is released from the pound.
 
-1982, No. 42, s. 65
+1982 No 42 s 65
 
 <a id="DLM375442"></a>
 
 #### 69 Impounding and subsequent disposal of dog
 
-(1) Except as provided in subsection (7) of this section and sections 70 and 71 of this Act, where any constable, dog control officer, or dog ranger seizes or is given custody of any dog under this Act, that dog shall, unless it is returned to its owner under subsection (8) or subsection (6) of section 52 of this Act, be impounded until it is disposed of in accordance with this Act.
+(1) Except as provided in subsection (7) and [sections 70](#DLM375450), [71](#DLM375452), and [71A](#DLM375455), where any constable, dog control officer, or dog ranger seizes or is given custody of any dog under this Act, that dog shall, unless it is returned to its owner under subsection (3) or subsection (6) of [section 52](#DLM375194), be impounded until it is disposed of in accordance with this section.
 
 (2) As soon as practicable after any dog has been impounded, the territorial authority shall, in the case of a dog wearing a current registration label or disc or where the owner of the dog is known through some other means, give written notice to the owner that the dog has been impounded and that unless the dog is claimed and any fee paid within 7 days of the receipt of that notice, it may be sold, destroyed, or otherwise disposed of in such manner as the territorial authority thinks fit; and after the expiry of that period the territorial authority may so dispose of the dog.
 
 (3) Where the owner of the dog is not known and cannot be identified from the dog registration label or disc, the territorial authority may, after the expiration of 7 days after the date of seizure of the dog, sell, destroy, or otherwise dispose of the dog in such manner as it thinks fit.
 
-(4) The proceeds of the sale of any dog under subsection (2) or subsection (8) of this section may be applied by the territorial authority towards any fees payable to it under this Act by the owner of the dog, and any surplus shall be paid into the dog control account of the territorial authority.
+(4) The proceeds of the sale of any dog under subsection (2) or subsection (3) may be applied by the territorial authority towards any fees payable to it under this Act by the owner of the dog, and any surplus shall be paid into the dog control account of the territorial authority.
 
 (5) The territorial authority shall maintain a record of each dog impounded by it and the method of disposal of that dog.
 
 (6) The sale, destruction, or other disposal of a dog under this section shall not relieve the former owner of the dog of the liability for the payment of any fees payable under this Act.
 
-(7) Nothing in subsections (1) to (3) of this section shall apply in any case where a constable, dog control officer, or dog ranger seizes or is given custody of a dog pursuant to an order of the District Court that the dog be destroyed.
+(7) Nothing in subsections (1) to (3) shall apply in any case where a constable, dog control officer, or dog ranger seizes or is given custody of a dog pursuant to an order of the District Court that the dog be destroyed.
 
-1982, No. 42, s. 66
+(8) This section does not limit or affect the power of the territorial authority to destroy a dog under [section 139](../1999/142-animal-welfare-act-1999.md#DLM51274) of the Animal Welfare Act 1999.
+
+1982 No 42 s 66
+
+<details><summary>Amendment history</summary>
+
+- Section 69(1): amended, on 28 June 2006, by [section 29(10)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 69(1): amended, on 28 June 2006, by [section 29(10)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 69(8): added, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
+
+</details>
+
+<a id="DLM375446"></a>
+
+#### 69A Impounded dog must be microchipped and registered before release
+
+(1) A registered dog that has been impounded by a territorial authority under this Act may not be released to any person (other than for the purposes of destroying it) without first being implanted with a functioning microchip transponder of the prescribed type and in the prescribed manner.
+
+(2) Subsection (1) does not apply to a registered dog that has been impounded by the territorial authority for the first time.
+
+(3) An unregistered dog that has been impounded by a territorial authority under this Act may not be released to any person (other than for the purposes of destroying it) without first being registered under this Act.
+
+(4) An unregistered dog that has been impounded by a territorial authority under this Act may not be released to any person (other than for the purposes of destroying it) without first being implanted with a functioning microchip transponder of the prescribed type and in the prescribed manner.
+
+(5) Subsections (1) and (4) do not apply if,—
+
+- (a) as a requirement of this Act, the dog has been previously implanted with a functioning microchip transponder of the prescribed type and in the prescribed location; or
+- (b) in any other case, the territorial authority has verified that the dog has been implanted with a functioning microchip transponder of the prescribed type and in the prescribed location.
+
+(6) A territorial authority that implants in a dog, or causes a dog to be implanted with, a microchip transponder under this section may recover all the costs in relation to the procedure from—
+
+- (a) the owner of the dog; or
+- (b) the person taking possession of the dog.
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: inserted, on 1 July 2006, by [section 24](../2004/61-dog-control-amendment-act-2004.md#DLM303143) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 69A(3): brought into force, on 7 July 2004, by[section 2(3)](../2004/61-dog-control-amendment-act-2004.md#DLM303119) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 69A(6): added (with effect on 1 July 2006), on 28 June 2006, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375450"></a>
 
 #### 70 Custody of dog removed for barking
 
-(1) Every dog removed under section 56 of this Act shall be kept in custody and given proper care and exercise, whether in the facilities provided under section 67 of this Act or otherwise but, except as provided in subsection (6) of this section, nothing in section 69 of this Act shall apply to the dog.
+(1) Every dog removed under [section 56](#DLM375408) shall be kept in custody and given proper care and exercise, whether in the facilities provided under [section 67](#DLM375440) or otherwise but, except as provided in subsection (7) of this section, nothing in [section 69](#DLM375442) shall apply to the dog.
 
-(2) The owner of any dog which is, for the time being, kept in custody under subsection (1) of this section may apply at any time to the territorial authority for the return of the dog.
+(2) The owner of any dog which is, for the time being, kept in custody under subsection (1) may apply at any time to the territorial authority for the return of the dog.
 
-(3) Where application is made under subsection (2) of this section and the territorial authority is satisfied the return of the dog will not result in a resumption of the nuisance, the territorial authority shall, subject to subsection (6) of this section, return the dog.
+(3) Where application is made under subsection (2) and the territorial authority is satisfied the return of the dog will not result in a resumption of the nuisance, the territorial authority shall, subject to subsection (6), return the dog.
 
-(4) Any person who has sought the return of a dog under subsection (2) of this section and is dissatisfied with the decision of the territorial authority may appeal to a District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (3) of this section and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
+(4) Any person who has sought the return of a dog under subsection (2) and is dissatisfied with the decision of the territorial authority may appeal to a District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (3) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
 
-(5) Subject to subsection (6) of this section, unless a dog is earlier returned pursuant to subsection (3) or subsection (4) of this section, the territorial authority shall keep the dog in custody until such time as it is satisfied—
+(5) Subject to subsection (6), unless a dog is earlier returned pursuant to subsection (3) or subsection (4), the territorial authority shall keep the dog in custody until such time as it is satisfied—
 
-- (a) That proper provision in relation to the dog has been made on the property specified in the notice issued under section 55 of this Act; or
-- (b) That the owner has made arrangements for the dog to be kept on a property other than the property from which it was removed.
+- (a) that proper provision in relation to the dog has been made on the property specified in the notice issued under [section 55](#DLM375407); or
+- (b) that the owner has made arrangements for the dog to be kept on a property other than the property from which it was removed.
 
-(6) Where the territorial authority has, under section 68(1)(b) of this Act, set fees for the sustenance of impounded dogs, the territorial authority may apply those fees to the sustenance of any dog kept in custody under this section and may require the payment of those fees before any dog is returned under subsection (3) or subsection (5) of this section or, unless the District Court orders otherwise, subsection (4) of this section.
+(6) Where the territorial authority has, under [section 68(1)(b)](#DLM375441), set fees for the sustenance of impounded dogs, the territorial authority may apply those fees to the sustenance of any dog kept in custody under this section and may require the payment of those fees before any dog is returned under subsection (3) or subsection (5) or, unless the District Court orders otherwise, subsection (4).
 
 (7) In any case where—
 
-- (a) The notice under section 55 of this Act has not been complied with within 7 days of a conviction under subsection (7) of that section; or
-- (b) The territorial authority requires fees under subsection (6) of this section to be paid before any dog is returned, and those fees have not been paid within 7 days of the receipt by the owner of written notice that the dog will be returned upon payment of those fees,—
+- (a) the notice under [section 55](#DLM375407) has not been complied with within 7 days of a conviction under subsection (7) of that section; or
+- (b) the territorial authority requires fees under subsection (6) to be paid before any dog is returned, and those fees have not been paid within 7 days of the receipt by the owner of written notice that the dog will be returned upon payment of those fees,—
 
-the territorial authority may dispose of the dog in the manner authorised by section 69 of this Act, and subsections (4) to (6) of that section shall apply as if the dog had been disposed of under that section.
+the territorial authority may dispose of the dog in the manner authorised by [section 69](#DLM375442), and subsections (4) to (6) of that section shall apply as if the dog had been disposed of under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1): amended, on 28 June 2006, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375452"></a>
 
@@ -1284,35 +2437,149 @@ the territorial authority may dispose of the dog in the manner authorised by sec
 
 (1) This section shall apply where—
 
-- (a) Any constable, dog control officer, or dog ranger has, under section 57 of this Act, seized any dog or been given custody of any dog or taken custody of any dog; and
-- (b) The owner of the dog is to be prosecuted for an offence under section 57 or section 58 of this Act; and
-- (c) The dog has been claimed by its owner and any fee payable under section 69(2) of this Act has been paid; and
-- (d) The territorial authority is satisfied on reasonable grounds that the release of the dog would threaten the safety of any person, stock, poultry, domestic pet, or protected wildlife.
+- (a) any constable, dog control officer, or dog ranger has, under [section 57](#DLM375410) or [section 57A](#DLM375413), seized any dog or been given custody of any dog or taken custody of any dog; and
+- (b) the owner of the dog is to be prosecuted for an offence under [section 57](#DLM375410), [section 57A](#DLM375413), or [section 58](#DLM375415); and
+- (c) the dog has been claimed by its owner and any fee payable under [section 69(2)](#DLM375442) has been paid; and
+- (d) the territorial authority is satisfied on reasonable grounds that the release of the dog would threaten the safety of any person, stock, poultry, domestic pet, or protected wildlife.
 
-(2) Except as otherwise provided in this section, every dog to which subsection (1) of this section applies shall be kept in custody and given proper care and exercise until the prosecution referred to in subsection (1)(b) of this section is determined by the Court.
+(2) Except as otherwise provided in this section, every dog to which subsection (1) applies shall be kept in custody and given proper care and exercise until the prosecution referred to in subsection (1)(b) is determined by the court.
 
-(3) In every case to which subsection (1) of this section applies, the territorial authority shall give written notice in the prescribed form to the person claiming the dog.
+(3) In every case to which subsection (1) applies, the territorial authority shall give written notice in the prescribed form to the person claiming the dog.
 
-(4) The owner of any dog which is, for the time being, kept in custody under subsection (2) of this section may apply at any time to the territorial authority for the release of the dog.
+(4) The owner of any dog which is, for the time being, kept in custody under subsection (2) may apply at any time to the territorial authority for the release of the dog.
 
-(5) Where application is made under subsection (4) of this section and the territorial authority is satisfied that the release of the dog will not threaten the safety of any person, stock, poultry, domestic pet, or protected wildlife, the territorial authority shall, subject to subsection (7) of this section, return the dog.
+(5) Where application is made under subsection (4) and the territorial authority is satisfied that the release of the dog will not threaten the safety of any person, stock, poultry, domestic pet, or protected wildlife, the territorial authority shall, subject to subsection (7), return the dog.
 
-(6) Any person who has sought the return of a dog under subsection (4) of this section and is dissatisfied with the decision of the territorial authority may appeal to a District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (5) of this section and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
+(6) Any person who has sought the return of a dog under subsection (4) and is dissatisfied with the decision of the territorial authority may appeal to a District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (5) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
 
-(7) Where the territorial authority has, under section 68(1)(b) of this Act, set fees for the sustenance of impounded dogs, the territorial authority may apply those fees to the sustenance of any dog kept in custody under this section and may require the payment of those fees before any dog is returned under subsection (5) of this section or, unless the District Court orders otherwise, subsection (2) or subsection (6) of this section.
+(7) Where the territorial authority has, under [section 68(1)(b)](#DLM375441), set fees for the sustenance of impounded dogs, the territorial authority may apply those fees to the sustenance of any dog kept in custody under this section and may require the payment of those fees before any dog is returned under subsection (5) or, unless the District Court orders otherwise, subsection (2) or subsection (6).
 
-(8) In any case where the territorial authority requires fees under subsection (7) of this section to be paid before any dog is returned, and those fees have not been paid within 7 days of the receipt by the owner of written notice that the dog will be returned upon payment of those fees, the territorial authority may dispose of the dog in the manner authorised by section 69(3) of this Act, and subsections (4) to (6) of that section shall apply as if the dog had been disposed of under that section.
+(8) In any case where the territorial authority requires fees under subsection (7) of this section to be paid before any dog is returned, and those fees have not been paid within 7 days of the receipt by the owner of written notice that the dog will be returned upon payment of those fees, the territorial authority may dispose of the dog in the manner authorised by [section 69(3)](#DLM375442), and subsections (4) to (6) of that section shall apply as if the dog had been disposed of under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1)(a): amended, on 1 December 2003, by [section 43(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230407) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 71(1)(b): amended, on 1 December 2003, by [section 43(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230407) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375455"></a>
+
+#### 71A Disposal of dog seized under section 15 or 33EC
+
+(1) A territorial authority may sell, destroy, or otherwise dispose of a dog seized by a dog control officer or dog ranger under [section 15(1)(c)](#DLM374815), in any manner it thinks fit,—
+
+- (a) if—
+  - (i) the territorial authority is not satisfied that the dog will be given access to proper and sufficient food, water, or shelter if the dog is returned to the land or premises from where it was removed; and
+  - (ii) the territorial authority has notified the owner of the dog in writing of its decision under subparagraph (i) and the right to appeal against it under [section 71B](#DLM375457); and
+  - (iii) either—
+    - (A) 7 days have elapsed and no appeal has been made; or
+    - (B) an appeal has been made under [section 71B](#DLM375457) and the District Court has not upheld it; or
+- (b) if—
+  - (i) the territorial authority has notified the owner of the dog in writing of the matters set out in subsection (3); and
+  - (ii) not less than 7 days have elapsed; and
+  - (iii) either the dog—
+    - (A) has not been claimed by its owner; or
+    - (B) has been claimed by its owner but any outstanding fees owed in relation to the dog under this Act have not been paid; or
+- (c) if, despite making reasonable efforts, the territorial authority has not identified the owner of the dog and the dog has been in its custody for not less than 7 days.
+
+(2) A territorial authority may sell, destroy, or otherwise dispose of a dog seized by a dog control officer or dog ranger under [section 33EC](#DLM375121), in any manner it thinks fit,—
+
+- (a) if—
+  - (i) the territorial authority is not satisfied that the dog owner has demonstrated a willingness to comply with [section 33E(1)](#DLM375112) or [33EB](#DLM375119) (as the case may be); and
+  - (ii) the territorial authority has notified the owner of the dog in writing of its decision under subparagraph (i) and the right to appeal against it under [section 71B](#DLM375457); and
+  - (iii) either—
+    - (A) 7 days have elapsed and no appeal has been made; or
+    - (B) an appeal has been made under [section 71B](#DLM375457) and the District Court has not upheld it; or
+- (b) if—
+  - (i) the territorial authority has notified the owner of the dog in writing of the matters set out in subsection (3); and
+  - (ii) not less than 7 days have elapsed; and
+  - (iii) either the dog—
+    - (A) has not been claimed by its owner; or
+    - (B) has been claimed by its owner but any outstanding fees owed in relation to the dog under this Act have not been paid; or
+- (c) if, despite making reasonable efforts, the territorial authority has not identified the owner of the dog and the dog has been in its custody for not less than 7 days.
+
+(3) A notice under subsection (1)(b)(i) or subsection (2)(b)(i) must state that—
+
+- (a) the owner's dog is in the custody of the territorial authority; and
+- (b) unless the dog is claimed and any outstanding fees paid no later than 7 days after the owner receives the notice, the territorial authority may sell, destroy, or otherwise dispose of the dog.
+
+(4) A territorial authority—
+
+- (a) may apply any proceeds from the disposal of a dog under this section towards any fees owing in relation to the dog under this Act; and
+- (b) must apply the surplus in accordance with [section 9](#DLM374493).
+
+(5) If the territorial authority has, under [section 68(1)(b)](#DLM375441), set fees for the sustenance of impounded dogs, it may—
+
+- (a) apply those fees to the sustenance of a dog kept in custody under this section; and
+- (b) require the fees to be paid before the dog is returned under this section.
+
+(6) Subsection (5) is subject to any order made by a court under [section 71B(4)(b)](#DLM375457).
+
+(7) The disposal of a dog under this section does not cancel the liability of the former owner of the dog to pay any fees owing in relation to the dog under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 71A: inserted, on 28 June 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+<a id="DLM375457"></a>
+
+#### 71B District Court to determine appeal
+
+(1) The owner of a dog to whom [section 71A(1)(a)(ii) or (2)(a)(ii)](#DLM375455) applies may appeal to the District Court against the territorial authority's decision.
+
+(2) An appeal must be lodged no later than 7 days after the owner receives a notice under [section 71A(1)(b)(i) or (2)(b)(i)](#DLM375455).
+
+(3) The court must consider the matters specified in [section 71A(1)(a)(i) or (2)(a)(i)](#DLM375455), as the case may be, and any submission by the territorial authority concerned.
+
+(4) The court may—
+
+- (a) uphold the territorial authority's decision or order the return of the dog:
+- (b) make an order in respect of any fees owing in relation to the dog under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 71B: inserted, on 28 June 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375459"></a>
 
 #### 72 Offence to release dog from custody
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, otherwise than in accordance with this Act, releases or uplifts a dog that is, under this Act, in the custody of—
+(1) Every person commits an offence who, except in accordance with this Act,—
 
-- (a) Any territorial authority or constable or dog control officer or dog ranger; or
-- (b) Any person who, under section 67(b) of this Act, has agreed with a territorial authority to provide proper custody, care, and exercise for dogs impounded, seized, or committed to the custody of the territorial authority.
+- (a) releases or uplifts, or attempts to release or uplift, a dog that is, under this Act, in the custody of—
+  - (i) a territorial authority, or constable, or dog control officer, or dog ranger; or
+  - (ii) any person who, under [section 67(b)](#DLM375440), has agreed with a territorial authority to provide proper custody, care, and exercise for dogs impounded, seized, or committed to the custody of the territorial authority; or
+- (b) is in possession of a dog that has been unlawfully released or uplifted from the custody of a person specified in paragraph (a).
 
-### Miscellaneous Provisions
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 72: substituted, on 1 December 2003, by [section 44](../2003/119-dog-control-amendment-act-2003.md#DLM230408) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375461"></a>
+
+#### 72A Power of dog control officer or dog ranger to seize released dog
+
+A dog control officer or dog ranger may—
+
+- (a) seize and impound a dog that has been released or uplifted in breach of [section 72](#DLM375459); and
+- (b) retain custody of the dog until the dog control officer, dog ranger, or territorial authority (as the case may be) is satisfied that the requirements under this Act in relation to the initial impounding of the dog have been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 72A: inserted, on 7 July 2004, by [section 25](../2004/61-dog-control-amendment-act-2004.md#DLM303145) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+### Miscellaneous provisions
 
 <a id="DLM375464"></a>
 
@@ -1320,9 +2587,9 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) No person who is entitled under this Act to destroy any dog, and who does so in a reasonable manner or who wounds or maims the dog in the course of attempting to so destroy it, shall be under any criminal or civil liability for the injury done to the dog or its death.
 
-(2) Nothing in subsection (1) of this section shall apply to any person who wounds or maims a dog in the course of attempting to destroy it and does not take all reasonable steps to terminate its suffering.
+(2) Nothing in subsection (1) shall apply to any person who wounds or maims a dog in the course of attempting to destroy it and does not take all reasonable steps to terminate its suffering.
 
-1982, No. 42, s. 81
+1982 No 42 s 81
 
 <a id="DLM375465"></a>
 
@@ -1330,20 +2597,26 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 No constable, dog control officer, dog ranger, territorial authority, or warranted officer shall be liable for any loss or damage caused to the owner of any dog or other property or land that is necessitated by the due administration of this Act.
 
-1982, No. 42, s. 82
+1982 No 42 s 82
 
 <a id="DLM375466"></a>
 
-#### 75 Guide dogs and companion dogs
+#### 75 Disability assist dogs
 
-Notwithstanding anything in any Act or regulations or bylaw prohibiting or regulating the entry or presence of dogs, any guide dog or companion dog accompanying a blind or partially sighted person or a person with any other disability or any person bona fide engaged in training the guide dog or companion dog may enter and remain—
+(1) Any disability assist dog accompanying and assisting a person with a disability, or accompanying a person genuinely engaged in the dog's training, may enter and remain—
 
-- (a) In any premises registered under regulations made pursuant to section 120 of the Health Act 1956; or
-- (b) In any public place,—
+- (a) in any premises registered under regulations made under [section 120](../1956/65-health-act-1956.md#DLM308411) of the Health Act 1956; or
+- (b) in any public place.
 
-subject to compliance with any reasonable condition imposed by the occupier or person having control of the premises or public place, as the case may be.
+(2) However, the person whom the dog is accompanying must comply with any reasonable conditions imposed by the occupier or person controlling the premises or place in relation to the entry or presence of the dog.
 
-1982, No. 42, s. 83
+(3) This section overrides any enactment or bylaw prohibiting or regulating the entry or presence of dogs in relation to the premises and places referred to in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 75: substituted, on 28 June 2006, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375471"></a>
 
@@ -1351,31 +2624,31 @@ subject to compliance with any reasonable condition imposed by the occupier or p
 
 (1) Any notice or direction under this Act that is to be given to any particular person shall be in writing and may be given—
 
-- (a) By delivering it personally to the person to whom it is to be given; or
-- (b) By leaving it, or sending it by post in a letter addressed to the person, at his or her usual or last known place of residence; or
-- (c) By sending it by post in a letter addressed to the person at the address given by the person in a current application to register a dog at his or her address as the owner of a dog.
+- (a) by delivering it personally to the person to whom it is to be given; or
+- (b) by leaving it, or sending it by post in a letter addressed to the person, at his or her usual or last known place of residence; or
+- (c) by sending it by post in a letter addressed to the person at the address given by the person in a current application to register a dog at his or her address as the owner of a dog.
 
-(2) If a notice or direction to which subsection (1) of this section applies is sent by post in a registered letter, that notice or direction shall be deemed for the purposes of this Act, in the absence of proof to the contrary, to be given at the time at which the letter would have been delivered in the ordinary course of post.
+(2) If a notice or direction to which subsection (1) applies is sent by post in a registered letter, that notice or direction shall be deemed for the purposes of this Act, in the absence of proof to the contrary, to be given at the time at which the letter would have been delivered in the ordinary course of post.
 
-(3) Every notice or direction to which subsection (1) of this section applies shall—
+(3) Every notice or direction to which subsection (1) applies shall—
 
-- (a) Specify—
-  - (i) The purpose of the notice; and
-  - (ii) The rights of objection (if any) to the matters referred to in the notice; and
-  - (iii) The name and address of the dog control officer or other officer of the territorial authority to whom inquires in respect of the notice may be made; and
-  - (iv) If entry on land or premises is intended, the statutory authority for the entry; and
-  - (v) In the case of notice that a dog has been impounded, a statement that the dog may be sold, destroyed, or otherwise disposed of unless the dog is claimed and all fees paid within 7 days after the receipt of the notice; and
-- (b) In the absence of proof to the contrary, be sufficiently authenticated if it bears the name of the person giving the notice or direction.
+- (a) specify—
+  - (i) the purpose of the notice; and
+  - (ii) the rights of objection (if any) to the matters referred to in the notice; and
+  - (iii) the name and address of the dog control officer or other officer of the territorial authority to whom inquires in respect of the notice may be made; and
+  - (iv) if entry on land or premises is intended, the statutory authority for the entry; and
+  - (v) in the case of notice that a dog has been impounded, a statement that the dog may be sold, destroyed, or otherwise disposed of unless the dog is claimed and all fees paid within 7 days after the receipt of the notice; and
+- (b) in the absence of proof to the contrary, be sufficiently authenticated if it bears the name of the person giving the notice or direction.
 
-1982, No. 42, s. 84; 1989, No. 44, s. 86
+1982 No 42 s 84; 1989 No 44 [s 86](../1989/44-public-finance-act-1989.md#DLM163175)
 
 <a id="DLM375472"></a>
 
 #### 77 Application of fines
 
-Notwithstanding anything in section 73 of the Public Finance Act 1989, the Court before which any person is convicted of an offence against this Act may direct that part (not exceeding one-half) of any fine imposed shall be paid to the informant or to any person giving information that led to the conviction.
+Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989, the court before which any person is convicted of an offence against this Act may direct that part (not exceeding one-half) of any fine imposed shall be paid to the informant or to any person giving information that led to the conviction.
 
-1982, No. 42, s. 85; 1989, No. 44, s. 86
+1982 No 42 s 85; 1989 No 44 [s 86](../1989/44-public-finance-act-1989.md#DLM163175)
 
 <a id="DLM375473"></a>
 
@@ -1383,101 +2656,419 @@ Notwithstanding anything in section 73 of the Public Finance Act 1989, the Court
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing the forms of applications, notices, and other documents for the purposes of this Act and requiring the use of such forms:
-- (b) Specifying, for the purposes of section 35(4) of this Act and in relation to the dogs register, purposes for which any person shall be entitled to be informed of the name and address of the owner of any dog:
-- (c) Subject to subsection (2) of this section, regulating or prohibiting the keeping or possession, either generally or within any specified district or within any specified part of New Zealand, of dogs of any specified type or breed or cross-breed:
-- (d) Providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+- (a) prescribing the forms of applications, notices, and other documents for the purposes of this Act and requiring the use of such forms:
+- (b) specifying, for the purposes of [section 35(4)](#DLM375139) and in relation to the dogs register, purposes for which any person shall be entitled to be informed of the name and address of the owner of any dog:
+- (ba) prescribing conditions, standards, or procedures for the implantation of a microchip transponder in a dog in accordance with this Act:
+- (bb) prescribing the types of microchip transponders that may be used for the purposes of this Act, and the standards to which they must conform:
+- (c) subject to subsection (2), regulating or prohibiting the keeping or possession, either generally or within any specified district or within any specified part of New Zealand, of dogs of any specified type or breed or cross-breed:
+- (d) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-(2) Regulations made under paragraph (c) of subsection (1) of this section that relate to a particular breed or cross-breed of dog shall specify, with due particularity, the criteria that are to be used for the purpose of determining whether a dog is of a particular breed or cross-breed.
+(2) Regulations made under paragraph (c) of subsection (1) that relate to a particular breed or cross-breed of dog shall specify, with due particularity, the criteria that are to be used for the purpose of determining whether a dog is of a particular breed or cross-breed.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who keeps or has possession of any dog in contravention of any regulations made under paragraph (c) of subsection (1) of this section; and the Court shall, on convicting any person of that offence, make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and are unlikely to be repeated.
+(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who keeps or has possession of any dog in contravention of any regulations made under paragraph (c) of subsection (1); and the court shall, on convicting any person of that offence, make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and are unlikely to be repeated.
 
-(4) Nothing in subsection (3) of this section makes it an offence for any person—
+(4) Nothing in subsection (3) makes it an offence for any person—
 
-- (a) To keep a dog, or to have a dog in that person’s possession,—
-  - (i) Pursuant to a power of seizure conferred by this Act or any other Act; or
-  - (ii) In accordance with an order made under this Act for the destruction of that dog:
-- (b) To impound a dog under this Act:
-- (c) To confine a dog in any quarantine facility registered under section 39 of the Biosecurity Act 1993:
-- (d) To hold a dog in the custody of any society established to prevent cruelty to animals.
+- (a) to keep a dog, or to have a dog in that person's possession,—
+  - (i) pursuant to a power of seizure conferred by this Act or any other Act; or
+  - (ii) in accordance with an order made under this Act for the destruction of that dog:
+- (b) to impound a dog under this Act:
+- (c) to confine a dog in any quarantine facility registered under [section 39](../1993/95-biosecurity-act-1993.md#DLM315329) of the Biosecurity Act 1993:
+- (d) to hold a dog in the custody of any society established to prevent cruelty to animals.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1)(ba): inserted, on 1 December 2003, by [section 45(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 78(1)(bb): inserted, on 1 December 2003, by [section 45(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 78(3): amended, on 1 December 2003, by [section 45(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230410) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375476"></a>
+
+#### 78A Regulations adding further breed or type to Schedule 4
+
+(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend [Schedule 4](#DLM375498) by doing 1 or more of the following to the schedule:
+
+- (a) adding a further breed or type of dog to the schedule; or
+- (b) moving the name or description of any dog from part of the schedule to another part of the schedule.
+
+(2) An Order in Council made under subsection (1) may not come into force except in accordance with a commencement order made under [section 78B](#DLM375478).
+
+(3) [Sections 5 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 do not apply to any Order in Council made under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 1 December 2003, by [section 46](../2003/119-dog-control-amendment-act-2003.md#DLM230411) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375478"></a>
+
+#### 78B Procedure for bringing Order in Council made under section 78A into force
+
+(1) The Governor-General may, by Order in Council, make a commencement order bringing any Order in Council made under [section 78A](#DLM375476) into force.
+
+(2) The commencement order may be made only after the Order in Council made under [section 78A](#DLM375476) has been approved by resolution of the House of Representatives.
+
+(3) A resolution of the House of Representatives approving the Order in Council may be made at any time after—
+
+- (a) the date that is 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette*; or
+- (b) if the *Gazette* notice is given during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
+
+(4) An Order in Council made under [section 78A](#DLM375476) lapses if—
+
+- (a) a motion to approve the Order in Council is defeated; or
+- (b) no motion to approve the Order in Council is agreed to within 1 year of its date of making.
+
+<details><summary>Amendment history</summary>
+
+- Section 78B: inserted, on 1 December 2003, by [section 46](../2003/119-dog-control-amendment-act-2003.md#DLM230411) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375480"></a>
+
+#### 78C Matters to which Minister must have regard before recommending Order in Council under section 78A
+
+(1) Before recommending to the Governor-General that an Order in Council be made under [section 78A](#DLM375476), the Minister must, in respect of each breed or type of dog referred to in the proposed Order in Council,—
+
+- (a) consult with, and consider any advice given by such representatives from local government, animal welfare organisations, dog clubs, and veterinary practices as the Minister considers appropriate; and
+- (b) have regard to the matters set out in subsection (2).
+
+(2) The matters that the Minister must have regard to and seek advice, are—
+
+- (a) the tendency of the breed or type to exhibit aggressive behaviour; and
+- (b) the tendency of the breed or type to attack; and
+- (c) the risks to public safety if the breed or type is not listed in [Schedule 4](#DLM375498) (if any); and
+- (d) the companion value of the breed or type (if any); and
+- (e) the classification and experience of the breed or type in any other country; and
+- (f) any other matters that the Minister considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 78C: inserted, on 1 December 2003, by [section 46](../2003/119-dog-control-amendment-act-2003.md#DLM230411) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375482"></a>
+
+#### 78D Regulations authorising organisation to certify dogs as disability assist dogs
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify an organisation as an organisation that may certify dogs as disability assist dogs.
+
+(2) The Minister must not make a recommendation under subsection (1) unless he or she has consulted the Minister for Disability Issues.
+
+<details><summary>Amendment history</summary>
+
+- Section 78D: inserted, on 28 June 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
 
 <a id="DLM375484"></a>
 
 #### 79 Consequential amendments
 
-The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 2](#DLM375491) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM375485"></a>
 
 #### 80 Repeals
 
-The enactments specified in the Third Schedule to this Act are hereby repealed.
+The enactments specified in [Schedule 3](#DLM375497) are hereby repealed.
 
-**SCHEDULES**
+<a id="DLM375486"></a>
 
-<a id="LMS1214023"></a>
+## Schedule 1 Infringement offences and fees
 
-## FIRST SCHEDULE Infringement Offences and Fees
+[s 65(1)](#DLM375431)
 
-Section 65(1)
+<details><summary>Amendment history</summary>
 
-| Section | Brief description of Offence | Infringement Fee |
+- Schedule 1: substituted, on 28 June 2006, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+
+</details>
+
+| **Section** | **Brief description of offence** | **Infringement fee** <br>**($)** |
 | --- | --- | --- |
-| 18 | Wilful obstruction of dog control officer or dog ranger | $400 |
-| 19(2) | Failure or refusal to supply information or wilfully stating false particulars | $400 |
-| 20(5) | Failure to comply with any bylaw authorised by section 20 of this Act | $200 |
-| 32(4) | Fraudulent sale or transfer of dangerous dog | $400 |
-| 41 | False statement relating to registration | $400 |
-| 42 | Keeping unregistered dog | $200 |
-| 46(4) | Fraudulent attempt to procure replacement label or disc | $400 |
-| 48(3) | Failure to advise change of ownership | $100 |
-| 49(4) | Failure to advise change of address | $100 |
-| 51(1) | Removal or swapping of labels or discs | $400 |
-| 58(1) | Failure to keep dog under control | $200 |
-| 62(1) | Allowing dogs known to be dangerous to be at large unmuzzled | $400 |
+| [18](#DLM374823) | Wilful obstruction of dog control officer or ranger | 750 |
+| [19(2)](#DLM374825) | Failure or refusal to supply information or wilfully providing false particulars | 750 |
+| [19A(2)](#DLM374830) | Failure to supply information or wilfully providing false particulars about dog | 750 |
+| [20(5)](#DLM374833) | Failure to comply with any bylaw authorised by the section | 300 |
+| [23A(2)](#DLM374846) | Failure to undertake dog owner education programme or dog obedience course (or both) | 300 |
+| [24](#DLM374850) | Failure to comply with obligations of probationary owner | 750 |
+| [28(5)](#DLM374860) | Failure to comply with effects of disqualification | 750 |
+| [32(2)](#DLM374889) | Failure to comply with effects of classification of dog as dangerous dog | 300 |
+| [32(4)](#DLM374889) | Fraudulent sale or transfer of dangerous dog | 500 |
+| [33EC(1)](#DLM375121) | Failure to comply with effects of classification of dog as menacing dog | 300 |
+| [33F(3)](#DLM375127) | Failure to advise person of muzzle and leashing requirements | 100 |
+| [36A(6)](#DLM375153) | Failure to implant microchip transponder in dog | 300 |
+| [41](#DLM375169) | False statement relating to dog registration | 750 |
+| [41A](#DLM375171) | Falsely notifying death of dog | 750 |
+| [42](#DLM375173) | Failure to register dog | 300 |
+| [46(4)](#DLM375182) | Fraudulent procurement or attempt to procure replacement dog registration label or disc | 500 |
+| [48(3)](#DLM375185) | Failure to advise change of dog ownership | 100 |
+| [49(4)](#DLM375188) | Failure to advise change of address | 100 |
+| [51(1)](#DLM375191) | Removal, swapping, or counterfeiting of registration label or disc | 500 |
+| [52A](#DLM375198) | Failure to keep dog controlled or confined | 200 |
+| [53(1)](#DLM375400) | Failure to keep dog under control | 200 |
+| [54(2)](#DLM375402) | Failure to provide proper care and attention, to supply proper and sufficient food, water, and shelter, and to provide adequate exercise | 300 |
+| [54A](#DLM375403) | Failure to carry leash in public | 100 |
+| [55(7)](#DLM375407) | Failure to comply with barking dog abatement notice | 200 |
+| [62(4)](#DLM375420) | Allowing dog known to be dangerous to be at large unmuzzled or unleashed | 300 |
+| [62(5)](#DLM375420) | Failure to advise of muzzle and leashing requirements | 100 |
+| [72(2)](#DLM375459) | Releasing dog from custody | 750 |
 
-<a id="LMS1214026"></a>
+<a id="DLM375491"></a>
 
-## SECOND SCHEDULE Enactments Amended
+## Schedule 2 Enactments amended
 
-Section 79
+[s 79](#DLM375484)
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1957, No. 87—The Summary Proceedings Act 1957 (R.S. Vol. 9, p. 583) | By repealing the definition of the term “infringement notice” in section 2(1) (as inserted by section 2(3) of the Summary Proceedings Amendment Act 1987 and as amended by section 21 of the Weights and Measures Amendment Act 1991 and section 2 of the Summary Proceedings Amendment Act 1993), and substituting the following definition:<br>“‘Infringement notice’ means a notice issued under—<br>- (“(a) Section 42A of the Transport Act 1962; or<br>- (“(b) Section 14 of the Litter Act 1979; or<br>- (“(c) Section 32A of the Weights and Measures Act 1987; or<br>- (“(d) Section 58 of the Civil Aviation Act 1990; or<br>- (“(e) Section 159 of the Biosecurity Act 1993; or<br>- (“(f) Section 66 of the Dog Control Act 1996; or<br>- (“(g) Any provision of any other Act providing for the use of the infringement notice procedure under section 21 of this Act:”. |
-| 1960, No. 30—The Animals Protection Act 1960 (R.S. Vol. 6, p. 1) | By repealing section 8A (as inserted by section 88 of the Dog Control and Hydatids Act 1982), and substituting the following section:<br>#### “8A Certain offences against Dog Control Act 1996 deemed to be offences against this Act<br>For the purposes of sections 10, 11, 12, 15, 15A, 16, and 16A of this Act, an offence against section 54 of the Dog Control Act 1996 shall be deemed to be an offence against this Act.” |
-| 1974, No. 66—The Local Government Act 1974 (R.S. Vol. 25, p. 1) | By repealing subsection (5) of section 710 (as inserted by section 89(1) of the Dog Control and Hydatids Act 1982 and amended by section 362 of the Resource Management Act 1991), and substituting the following subsection:<br>(“(5) Nothing in this section shall apply to—<br>- (“(a) Any dog control officer or dog ranger acting under any power of entry conferred by the Dog Control Act 1996; or<br>- (“(b) Any enforcement officer acting under any power conferred by the Resource Management Act 1991.” |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By omitting from Part III of the First Schedule the item relating to Approved organisations under the Dog Control and Hydatids Act 1982. |
-| 1993, No. 28—The Privacy Act 1993 | By omitting from Part I of the Second Schedule the item relating to the Dog Control and Hydatids Act 1982, and substituting the following item:<br>“Dog Control Act 1996 Section 34”. |
+<a id="DLM3032005"></a>
 
-<a id="LMS1214027"></a>
+#### Animals Protection Act 1960 (1960 No 30) (RS Vol 6, p 1)
 
-## THIRD SCHEDULE Enactments Repeated
+*Amendment(s) incorporated in the Act(s).*
 
-Section 80
+<a id="DLM2178217"></a>
 
-1959, No. 98—The Public Bodies Contracts Act 1959: So much of Part II of the First Schedule as relates to the National Hydatids Council. (R.S. Vol. 27, p. 795.)
+#### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
 
-1982, No. 42—The Dog Control and Hydatids Act 1982.
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531).*
 
-1983, No. 68—The Dog Control and Hydatids Amendment Act 1983.
+<a id="DLM2178218"></a>
 
-1985, No. 172—The Dog Control and Hydatids Amendment Act 1985.
+#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
 
-1988, No. 184—The Dog Control and Hydatids Amendment Act 1988.
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431685).*
 
-1989, No. 44—The Public Finance Act 1989: So much of the First Schedule as relates to the Dog Control and Hydatids Act 1982. (R.S. Vol. 33, p. 419.)
+<a id="DLM2178219"></a>
 
-1990, No. 27—The Local Government Reform (Transitional Provisions) Act 1990: Sections 42 to 47.
+#### Privacy Act 1993 (1993 No 28)
 
-1991, No. 9—The Weights and Measures Amendment Act 1991: So much of the Second Schedule as relates to the definition of the term “infringement notice” in section 2(1) of the Summary Proceedings Act 1957.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
-1992, No. 9—The Dog Control and Hydatids Amendment Act 1992.
+<a id="DLM2178220"></a>
 
-1992, No. 42—The Local Government Amendment Act 1992: Section 58(6)(c).
+#### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
 
-1993, No. 47—The Summary Proceedings Amendment Act 1993: Section 2.
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310749).*
 
-1993, No. 95—The Biosecurity Act 1993: So much of the Fourth Schedule as relates to the Summary Proceedings Act 1957 and to the Dog Control and Hydatids Act 1982.
+<a id="DLM375497"></a>
 
-This Act is administered in the Department of Internal Affairs.
+## Schedule 3 Enactments repealed
+
+[s 80](#DLM375485)
+
+<a id="DLM2178222"></a>
+
+#### Biosecurity Act 1993 (1993 No 95)
+
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314550).*
+
+<a id="DLM2178223"></a>
+
+#### Dog Control and Hydatids Act 1982 (1982 No 42)
+
+<a id="DLM2178224"></a>
+
+#### Dog Control and Hydatids Amendment Act 1983 (1983 No 68)
+
+<a id="DLM2178225"></a>
+
+#### Dog Control and Hydatids Amendment Act 1985 (1985 No 172)
+
+<a id="DLM2178226"></a>
+
+#### Dog Control and Hydatids Amendment Act 1988 (1988 No 184)
+
+<a id="DLM2178227"></a>
+
+#### Dog Control and Hydatids Amendment Act 1992 (1992 No 9)
+
+<a id="DLM2178228"></a>
+
+#### Local Government Amendment Act 1992 (1992 No 42)
+
+*Amendment(s) incorporated in the [Act(s)](../1992/42-local-government-amendment-act-1992.md#DLM261821).*
+
+<a id="DLM2178229"></a>
+
+#### Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27)
+
+*Amendment(s) incorporated in the [Act(s)](../1992/42-local-government-amendment-act-1992.md#DLM261695).*
+
+<a id="DLM2178230"></a>
+
+#### Public Bodies Contracts Act 1959 (1959 No 98) (RS Vol 27, p 795)
+
+*Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324284).*
+
+<a id="DLM2178231"></a>
+
+#### Public Finance Act 1989 (1989 No 44) (RS Vol 33, p 419)
+
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163182).*
+
+<a id="DLM2178232"></a>
+
+#### Summary Proceedings Amendment Act 1993 (1993 No 47)
+
+*Amendment(s) incorporated in the [Act(s)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302282).*
+
+<a id="DLM2178233"></a>
+
+#### Weights and Measures Amendment Act 1991 (1991 No 9)
+
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310749).*
+
+<a id="DLM375498"></a>
+
+## Schedule 4 Breed and type of dog subject to ban on importation and muzzling
+
+[ss 30A](#DLM374879), [33A](#DLM375100), [33C](#DLM375107), [78A–78C](#DLM375476)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: added, on 1 December 2003, by [section 50](../2003/119-dog-control-amendment-act-2003.md#DLM230418) of the Dog Control Amendment Act 2003 (2003 No 119).
+
+</details>
+
+<a id="DLM375800"></a>
+
+### Part 1 Breed of dog
+
+Brazilian Fila
+
+Dogo Argentino
+
+Japanese Tosa
+
+<a id="DLM375801"></a>
+
+### Part 2 Type of dog
+
+American Pit Bull Terrier
+
+**Dog Control Amendment Act 2003**
+
+2003-11-17
+
+see section 2
+
+#### 1 Title
+
+(1) This Act is the [Dog Control Amendment Act 2003](../2003/119-dog-control-amendment-act-2003.md#DLM229322).
+
+(2) In this Act, the Dog Control Act 1996 is called “the principal Act”.
+
+#### 2 Commencement
+
+(1) Section 32 comes into force on 1 June 2004.
+
+(2) Section 24 comes into force on 1 July 2006.
+
+(3) Section 23 comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions and for different purposes.
+
+(4) The rest of this Act comes into force on 1 December 2003.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): amended, on 7 July 2004, by [section 27(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303148) of the Dog Control Amendment Act 2004 (2004 No 61).
+
+</details>
+
+## Part 5 Other related amendments
+
+#### 47 Transitional provision
+
+A territorial authority must, before 1 September 2004, review its policy on dogs to ensure that it complies with section 10(4) on and from that date.
+
+**Dog Control Amendment Act 2006**
+
+2006-06-27
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Dog Control Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 5 Duty of territorial authorities to adopt policy on dogs
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Section 10(3)(ea) and (eb) (as inserted by subsection (1))—
+
+- (a) do not apply to a dog policy adopted before the commencement of this Act; but
+- (b) do apply to a dog policy adopted before the commencement of this Act that is amended under section 10(8) of the principal Act or reviewed under section 10AA of the principal Act (as inserted by section 6 of this Act).
+
+(3) *Amendment(s) incorporated in the Act(s).*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
+
+[Dog Control Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) (2006 No 23)
+
+[Dog Control Amendment Act 2004](../2004/61-dog-control-amendment-act-2004.md#DLM303114) (2004 No 61)
+
+[Dog Control Amendment Act 2003](../2003/119-dog-control-amendment-act-2003.md#DLM229322) (2003 No 119)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Animal Welfare Act 1999 (1999 No 142): [sections 194](../1999/142-animal-welfare-act-1999.md#DLM51965), [198](../1999/142-animal-welfare-act-1999.md#DLM51970)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
+
+Customs and Excise Act 1996 (1996 No 27): [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
