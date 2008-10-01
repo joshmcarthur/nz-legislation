@@ -9,17 +9,19 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 20 April 2005
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-The Parliament of New Zealand enacts as follows:
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Transport
 
 <a id="DLM341571"></a>
 
@@ -65,24 +67,24 @@ The purpose of this Act is to—
 
 **Agency** means the New Zealand Transport Agency established under [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
-**approved safety case** means a safety case that the Agency has approved under section [32](#DLM342606); and includes any variation approved or confirmed under section [35](#DLM342609)
+**approved safety case** means a safety case that the Agency has approved under [section 32](#DLM342606); and includes any variation approved or confirmed under [section 35](#DLM342609)
 
-**Commission** means the Transport Accident Investigation Commission established under section [3](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219779) of the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710)
+**Commission** means the Transport Accident Investigation Commission established under [section 3](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219779) of the Transport Accident Investigation Commission Act 1990
 
 **director**,—
 
-- (a) in relation to a company, has the same meaning as in section [126](../1993/105-companies-act-1993.md#DLM320630) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) as if—
-  - (i) this Act were referred to in subsections [(1)(b) to (d)](../1993/105-companies-act-1993.md#DLM320630), [(2)](../1993/105-companies-act-1993.md#DLM320630), and [(3)](../1993/105-companies-act-1993.md#DLM320630) of that section; and
-  - (ii) subsection [(1A)](../1993/105-companies-act-1993.md#DLM320630) of that section were omitted:
+- (a) in relation to a company, has the same meaning as in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993 as if—
+  - (i) this Act were referred to in subsections (1)(b) to (d), (2), and (3) of that section; and
+  - (ii) subsection (1A) of that section were omitted:
 - (b) in relation to any other body corporate, means a person occupying a position in, or in relation to, the body corporate that is comparable with that of a person who is a director of a company within the meaning of paragraph (a)
 
-**enforcement officer** —
+**enforcement officer**—
 
 - (a) means any of the following:
-  - (i) a sworn member of the police:
-  - (ii) a non-sworn member of the police who is authorised by the Commissioner to be an enforcement officer for the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
-  - (iii) a person who is appointed as an enforcement officer or a dangerous goods enforcement officer for the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) by warrant under section [208](../1998/110-land-transport-act-1998.md#DLM435637) of that Act or who holds that office by virtue of that Act:
-  - (iv) a person who is appointed as an enforcement officer by warrant under section [102](#DLM342699) or who holds that office by virtue of this Act; but
+  - (i) a constable:
+  - (ii) a Police employee who is not a constable who is authorised by the Commissioner to be an enforcement officer for the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
+  - (iii) a person who is appointed as an enforcement officer or a dangerous goods enforcement officer for the purposes of the Land Transport Act 1998 by warrant under [section 208](../1998/110-land-transport-act-1998.md#DLM435637) of that Act or who holds that office by virtue of that Act:
+  - (iv) a person who is appointed as an enforcement officer by warrant under [section 102](#DLM342699) or who holds that office by virtue of this Act; but
 - (b) does not include a safety assessor
 
 **equipment** includes software
@@ -94,7 +96,7 @@ The purpose of this Act is to—
 
 **infrastructure owner** means a person who owns, or leases for a period of 7 years or more, any railway infrastructure, whether or not that person engages rail personnel to exercise or assist in exercising the rights and duties of ownership on its behalf; but does not include those rail personnel
 
-**level crossing** —
+**level crossing**—
 
 - (a) means any place where—
   - (i) a railway line crosses a road on the same level; or
@@ -102,14 +104,14 @@ The purpose of this Act is to—
 - (b) includes a bridge used for both rail vehicles and road traffic on the same level; but
 - (c) does not include a railway line on a road that is intended solely for the use of light rail vehicles
 
-**licence** means a licence granted under section [17](#DLM342280) that is in force
+**licence** means a licence granted under [section 17](#DLM342280) that is in force
 
 **licence holder** means a person who—
 
-- (a) is required to hold a licence under section [15](#DLM342278); and
-- (b) was granted a licence under section [17](#DLM342280)
+- (a) is required to hold a licence under [section 15](#DLM342278); and
+- (b) was granted a licence under [section 17](#DLM342280)
 
-**light rail vehicle** —
+**light rail vehicle**—
 
 - (a) means a rail vehicle that is designed to run on or along a road with other road vehicles and users; and
 - (b) includes a tram; but
@@ -128,13 +130,13 @@ The purpose of this Act is to—
 - (a) to gain appropriate assurances that those rail activities will continue to be conducted safely; or
 - (b) to determine the action that must be taken by the rail participant so that those assurances may be gained
 
-**rail activities** has the meaning specified in subsection [(2)](#DLM341575)
+**rail activities** has the meaning specified in subsection (2)
 
 **rail document** means a document that a rail participant or any rail personnel is required to hold under this Act; and includes a licence
 
 **rail operator** means a person who provides or operates a rail vehicle, whether or not that person engages rail personnel to do so or to assist in doing so on its behalf; but does not include those rail personnel
 
-**rail participant** means any of the following
+**rail participant** means any of the following:
 
 - (a) an infrastructure owner:
 - (b) a rail vehicle owner:
@@ -150,7 +152,7 @@ The purpose of this Act is to—
 
 **rail traffic control equipment** means train control and signal equipment and systems
 
-**rail vehicle** —
+**rail vehicle**—
 
 - (a) means any vehicle that runs on, or uses, a railway line; and
 - (b) includes—
@@ -159,11 +161,11 @@ The purpose of this Act is to—
 
 **rail vehicle owner** means a person who owns, or leases for a period of 7 years or more, a rail vehicle, whether or not that person engages rail personnel to exercise or to assist in exercising the rights and duties of ownership on its behalf; but does not include those rail personnel
 
-**railway** means the railway infrastructure, rail vehicles, and other property (other than railway premises), including property specified by regulations made under section [59(j)](#DLM342639) and vehicles prescribed under section [59(k)](#DLM342639), that together are being used for the purpose of transporting people or goods by rail; but excludes—
+**railway** means the railway infrastructure, rail vehicles, and other property (other than railway premises), including property specified by regulations made under [section 59(j)](#DLM342639) and vehicles prescribed under [section 59(k)](#DLM342639), that together are being used for the purpose of transporting people or goods by rail; but excludes—
 
-- (a) a railway used as an amusement device as defined in section [21A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) of the [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md):
-- (b) a railway that operates on a set of rails with a gauge of less than 550 mm between them, unless that set of rails is designated as a railway line under section [59(l)](#DLM342639):
-- (c) a railway that operates on a railway line excluded by regulations made under section [59(m)](#DLM342639):
+- (a) a railway used as an amusement device as defined in [section 21A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) of the Machinery Act 1950:
+- (b) a railway that operates on a set of rails with a gauge of less than 550 mm between them, unless that set of rails is designated as a railway line under [section 59(l)](#DLM342639):
+- (c) a railway that operates on a railway line excluded by regulations made under [section 59(m)](#DLM342639):
 - (d) a private cable car
 
 **railway infrastructure** means—
@@ -174,7 +176,7 @@ The purpose of this Act is to—
 - (d) electrical traction equipment:
 - (e) any other property specified as railway infrastructure in regulations
 
-**railway line** —
+**railway line**—
 
 - (a) means a single rail or set of rails, having a gauge of 550 mm or greater between them, laid for the purposes of transporting people or goods by rail; and
 - (b) includes—
@@ -182,11 +184,11 @@ The purpose of this Act is to—
   - (ii) in relation to a single rail or set of rails that are laid on a road for the purposes of 1 or more light rail vehicles,—
     - (A) any area between the rails; and
     - (B) the area that extends 500 mm outside the extremity of any light rail vehicle being used on that single rail or set of rails; and
-  - (iii) a set of rails, having a gauge of less than 550 mm between them, that is designated as a railway line in regulations made under section [59(l)](#DLM342639); and
+  - (iii) a set of rails, having a gauge of less than 550 mm between them, that is designated as a railway line in regulations made under [section 59(l)](#DLM342639); and
   - (iv) except as provided in subparagraph (ii), any area within 5 m of a single rail or within 5 m of a line drawn midway between a set of rails; but
 - (c) excludes—
-  - (i) a railway line that is part of a railway used as an amusement device as defined in section [21A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) of the [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md):
-  - (ii) a railway line excluded by regulations made under section [59(m)](#DLM342639):
+  - (i) a railway line that is part of a railway used as an amusement device as defined in [section 21A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) of the Machinery Act 1950:
+  - (ii) a railway line excluded by regulations made under [section 59(m)](#DLM342639):
   - (iii) a railway line that exclusively serves private cable cars
 
 **railway premises** means the land, buildings, or structures that are—
@@ -200,14 +202,14 @@ The purpose of this Act is to—
 
 **regulations** means regulations made under this Act
 
-**road** has the same meaning as in section [315](../1974/66-local-government-act-1974.md#DLM420326) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and—
+**road** has the same meaning as in [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974; and—
 
 - (a) includes—
   - (i) a road under the jurisdiction of a local authority; and
-  - (ii) a State highway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; but
+  - (ii) a State highway within the meaning of [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; but
 - (b) does not include—
-  - (i) a footpath or private road within the meaning of section [315](../1974/66-local-government-act-1974.md#DLM420326) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); or
-  - (ii) a motorway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; or
+  - (i) a footpath or private road within the meaning of [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974; or
+  - (ii) a motorway within the meaning of [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; or
   - (iii) a roadway laid out by order of the Maori Land Court under Part 27 of the Maori Affairs Act 1953 (repealed) or any former Act, unless—
     - (A) that order has been cancelled; or
     - (B) the roadway has been declared to be a road under section 421 of the Maori Affairs Act 1953 (repealed); or
@@ -219,11 +221,11 @@ The purpose of this Act is to—
 
 **safety assessment** means an ordinary safety assessment or a special safety assessment
 
-**safety assessor** means a person appointed as a safety assessor under section [45](#DLM342622)
+**safety assessor** means a person appointed as a safety assessor under [section 45](#DLM342622)
 
-**safety case** means a document that contains the information specified in section [30](#DLM342604)
+**safety case** means a document that contains the information specified in [section 30](#DLM342604)
 
-**safety improvement plan** means a plan required to be prepared under section [36](#DLM342610)
+**safety improvement plan** means a plan required to be prepared under [section 36](#DLM342610)
 
 **safety system**, in relation to a rail participant, means a written record of all the rail participant's management and operational policies and practices that relate to the safe conduct of its rail activities; and includes the rail participant's operational and training manuals
 
@@ -252,6 +254,8 @@ The purpose of this Act is to—
 - Section 4(1) **approved safety case**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **enforcement officer** paragraph (a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 4(1) **enforcement officer** paragraph (a)(ii): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 4(1) **ordinary safety assessment**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **road** paragraph (a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **road** paragraph (b)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -298,13 +302,13 @@ This Act binds the Crown.
 
 <a id="DLM342269"></a>
 
-#### 8 Relationship of Act with [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+#### 8 Relationship of Act with Health and Safety in Employment Act 1992
 
 (1) Nothing in this Act limits the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
 
-(2) Despite subsection [(1)](#DLM342269), the Agency and the Department must enter into a memorandum of understanding with respect to investigations conducted and prosecutions taken under this Act or the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(2) Despite subsection (1), the Agency and the department must enter into a memorandum of understanding with respect to investigations conducted and prosecutions taken under this Act or the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
 
-(3) For the purposes of this section, **Department** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(3) For the purposes of this section, **department** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992.
 
 <details><summary>Amendment history</summary>
 
@@ -325,14 +329,14 @@ This Act binds the Crown.
 - (c) causes or uses or attempts to use, or interferes with or attempts to interfere with, any braking appliances provided in any rail vehicle; or
 - (d) interferes with any railway line, structure, formation, tunnel, bridge, or other part of a railway; or
 - (e) interferes with any telecommunications or radio facility or signal, or gives any false or misleading information by means of any message, signal, or radio that will affect the operation of any rail vehicle; or
-- (f) enters upon any part of a railway line or rail vehicle with the intention of doing any of the acts mentioned in paragraphs [(a) to (e)](#DLM342271).
+- (f) enters upon any part of a railway line or rail vehicle with the intention of doing any of the acts mentioned in paragraphs (a) to (e).
 
-(3) Every person commits an offence who, not having lawful authority to do so, knowingly causes or caused any of the acts mentioned in subsection [(2)](#DLM342271).
+(3) Every person commits an offence who, not having lawful authority to do so, knowingly causes or caused any of the acts mentioned in subsection (2).
 
 (4) This section does not apply to—
 
 - (a) rail participants; or
-- (b) any person to whom section [7(2)](#DLM342268) applies.
+- (b) any person to whom [section 7(2)](#DLM342268) applies.
 
 1992 No 111 s 24
 
@@ -371,7 +375,7 @@ A licence holder must—
 
 (1) A rail operator, its rail personnel, and any person authorised to access a railway line must comply with instructions given by the network controller with respect to the entry onto, occupancy of, or movement of rail vehicles on, a railway line.
 
-(2) Despite subsection [(1)](#DLM342274), a person may refuse to comply with an instruction if that person believes on reasonable grounds that complying with the instruction would imminently cause an accident or incident.
+(2) Despite subsection (1), a person may refuse to comply with an instruction if that person believes on reasonable grounds that complying with the instruction would imminently cause an accident or incident.
 
 (3) If a person refuses to comply with an instruction given by a network controller, that person must immediately notify that network controller of the refusal.
 
@@ -390,7 +394,7 @@ A licence holder must—
   - (i) the relevant rail operator:
   - (ii) the relevant access provider:
   - (iii) the relevant network controller; and
-- (b) the rail participant that engages that rail personnel (if not done so under paragraph [(a)](#DLM342275)).
+- (b) the rail participant that engages that rail personnel (if not done so under paragraph (a)).
 
 (3) The rail operator or access provider concerned must ensure, as soon as practicable, that the Agency, or any other person that the Agency has designated for this purpose,—
 
@@ -414,9 +418,9 @@ A licence holder must—
 
 <a id="DLM342276"></a>
 
-#### 14 Duty of rail participants to comply with dangerous goods provisions of [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+#### 14 Duty of rail participants to comply with dangerous goods provisions of Land Transport Act 1998
 
-A rail participant must comply with the provisions of sections [129 to 132](../1998/110-land-transport-act-1998.md#DLM435132) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) that apply to that rail participant.
+A rail participant must comply with the provisions of [sections 129 to 132](../1998/110-land-transport-act-1998.md#DLM435132) of the Land Transport Act 1998 that apply to that rail participant.
 
 <a id="DLM342277"></a>
 
@@ -432,9 +436,9 @@ A rail participant must comply with the provisions of sections [129 to 132](../1
 - (b) an access provider:
 - (c) a rail participant who is required by regulations to hold a licence.
 
-(2) If a person is a member of more than 1 class of rail participant to which subsection [(1)](#DLM342278) applies, a single licence covering each of the classes of rail participant concerned may be issued to the person, and that licence may have different conditions for the different classes covered by it.
+(2) If a person is a member of more than 1 class of rail participant to which subsection (1) applies, a single licence covering each of the classes of rail participant concerned may be issued to the person, and that licence may have different conditions for the different classes covered by it.
 
-(3) Despite subsection [(1)](#DLM342278), the Agency may, on the conditions that the Agency considers appropriate, exempt a person from holding a licence if all of the rail activities of that person are covered under—
+(3) Despite subsection (1), the Agency may, on the conditions that the Agency considers appropriate, exempt a person from holding a licence if all of the rail activities of that person are covered under—
 
 - (a) the licence of another licence holder; and
 - (b) the approved safety case of that other licence holder.
@@ -455,9 +459,9 @@ A rail participant must comply with the provisions of sections [129 to 132](../1
 - (b) contain the information, and comply with any other requirements, prescribed by regulations or rules or reasonably required by the Agency; and
 - (c) be accompanied by the fee required by regulations.
 
-(2) If a person is a member of more than 1 class of rail participant to which section [15(1)](#DLM342278) applies, a single application covering each of the classes of rail participant concerned may be made under subsection [(1)](#DLM342279).
+(2) If a person is a member of more than 1 class of rail participant to which [section 15(1)](#DLM342278) applies, a single application covering each of the classes of rail participant concerned may be made under subsection (1).
 
-1989 No 74 s [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -473,7 +477,7 @@ A rail participant must comply with the provisions of sections [129 to 132](../1
 (1) After considering an application for a licence, the Agency may grant the licence only if the Agency has determined that—
 
 - (a) all relevant requirements of this Act, the regulations, and the rules have been complied with; and
-- (b) the proposed safety case has been approved under section [32](#DLM342606); and
+- (b) the proposed safety case has been approved under [section 32](#DLM342606); and
 - (c) it is not contrary to the interests of rail safety for the licence to be granted.
 
 (2) The Agency may grant an interim licence to an applicant if that applicant—
@@ -483,7 +487,7 @@ A rail participant must comply with the provisions of sections [129 to 132](../1
   - (i) safety case approved; or
   - (ii) application determined.
 
-(3) Section [27](#DLM342293) applies to a decision not to grant a licence.
+(3) [Section 27](#DLM342293) applies to a decision not to grant a licence.
 
 <details><summary>Amendment history</summary>
 
@@ -498,7 +502,7 @@ A rail participant must comply with the provisions of sections [129 to 132](../1
 
 A licence may not be transferred or assigned to any person without the prior written consent of the Agency, and any purported transfer or assignment is void.
 
-1989 No 74 s [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -512,13 +516,13 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (1) A licence takes effect on the day it is granted and continues in force until it is—
 
-- (a) surrendered under subsection [(2)](#DLM342282); or
-- (b) suspended under section [23](#DLM342288); or
-- (c) revoked under section [24](#DLM342289) or section [26](#DLM342291).
+- (a) surrendered under subsection (2); or
+- (b) suspended under [section 23](#DLM342288); or
+- (c) revoked under [section 24](#DLM342289) or [section 26](#DLM342291).
 
 (2) A holder of a licence may surrender the licence at any time by written notice to the Agency.
 
-1989 No 74 ss [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [ss 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -543,9 +547,9 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (g) the dates of any amendments to the licence:
 - (h) whether any safety case and variations to the safety case have been approved by the Agency.
 
-(3) A person who applies to the Agency and pays the prescribed fee (if any) is entitled to the information specified in subsection [(2)](#DLM342283) that relates to the licence holder named in the application.
+(3) A person who applies to the Agency and pays the prescribed fee (if any) is entitled to the information specified in subsection (2) that relates to the licence holder named in the application.
 
-1989 No 74 s [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -566,27 +570,27 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (a) the Agency, on reasonable grounds, considers appropriate in the interest of safety; or
 - (b) are prescribed by the rules.
 
-(2) Without limiting subsection [(1)](#DLM342285), every licence has the following conditions:
+(2) Without limiting subsection (1), every licence has the following conditions:
 
 - (a) the licence holder has a safety liaison officer who is authorised to act as the licence holder's primary contact with the Agency in relation to the licence; and
 - (b) the fees with respect to the licence are paid to the Agency; and
 - (c) the licence holder must report to the Agency those matters that are specified in the licence holder's safety case and any other matters that the Agency reasonably considers necessary in the interests of safety.
 
-(3) Without limiting subsection [(1)](#DLM342285), every licence held by a rail operator has the following conditions:
+(3) Without limiting subsection (1), every licence held by a rail operator has the following conditions:
 
 - (a) every rail vehicle used by the rail operator must be maintained as provided for in the approved safety case:
 - (b) the rail operator must, whenever required to do so by the Agency, present for inspection any rail vehicle that is used by the rail operator:
 - (c) a rail vehicle that has suffered serious damage may not be used until it has been approved in accordance with the rail operator's safety system and approved safety case:
 - (d) the rail operator must, on being requested to do so by the Agency or an enforcement officer, immediately supply the full name and address of any rail personnel of the rail operator who has committed or allegedly committed an offence (being an offence of which the rail operator is aware and that may be relevant to the safe operation of a rail vehicle).
 
-(4) Without limiting subsection [(1)](#DLM342285), every licence held by an access provider has the following conditions:
+(4) Without limiting subsection (1), every licence held by an access provider has the following conditions:
 
 - (a) all railway infrastructure used by the access provider must be maintained as provided for in the approved safety case:
 - (b) the access provider must, whenever required to do so by the Agency, present for inspection any railway infrastructure controlled by the access provider:
 - (c) any railway infrastructure that has suffered serious damage may not be used until it has been approved in accordance with the access provider's safety system and approved safety case:
 - (d) the access provider must, on being requested to do so by the Agency or an enforcement officer, immediately supply the full name and address of any rail personnel of the access provider who has committed or allegedly committed an offence (being an offence of which the access provider is aware and that may be relevant to the safe operation of any railway infrastructure).
 
-(5) Without limiting subsection [(1)](#DLM342285), every licence has the condition that the licence holder must provide the Agency with—
+(5) Without limiting subsection (1), every licence has the condition that the licence holder must provide the Agency with—
 
 - (a) the licence holder's current—
   - (i) place of business; and
@@ -594,7 +598,7 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (iii) electronic address (if any); and
 - (b) the safety liaison officer's contact details (including, but not limited to, current phone number and current electronic address (if any)).
 
-1989 No 74 ss [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [ss 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -643,19 +647,19 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (i) the death of, or serious injury to, individuals; or
   - (ii) significant damage to property; and
 - (b) is satisfied that—
-  - (i) the action is necessary to ensure compliance with sections [7](#DLM342268) and [10 to 13](#DLM342272) or the rules; or
-  - (ii) the licence holder has contravened, or failed to comply with, any of sections [7](#DLM342268) and [10 to 13](#DLM342272) or the rules; or
+  - (i) the action is necessary to ensure compliance with [sections 7](#DLM342268) and [10 to 13](#DLM342272) or the rules; or
+  - (ii) the licence holder has contravened, or failed to comply with, any of [sections 7](#DLM342268) and [10 to 13](#DLM342272) or the rules; or
   - (iii) the licence holder gave false or misleading information for the purpose of obtaining the licence; or
   - (iv) the licence holder failed to comply with any conditions of the licence; or
   - (v) the circumstances of the licence holder have changed significantly and the licence holder's approved safety case does not adequately provide for those changed circumstances; or
-  - (vi) the licence has purportedly been transferred or assigned in contravention of section [18](#DLM342281); and
+  - (vi) the licence has purportedly been transferred or assigned in contravention of [section 18](#DLM342281); and
 - (c) in the case of suspension, has had regard to whether an action other than suspension is appropriate in the circumstances.
 
-(2) A notice given under subsection [(1)](#DLM342288) must inform the licence holder of—
+(2) A notice given under subsection (1) must inform the licence holder of—
 
 - (a) the decision to suspend a licence issued under this Act or impose temporary conditions on that licence; and
 - (b) the reasons for the decision and the information upon which the decision is based; and
-- (c) the licence holder's right to appeal under section [68](#DLM342650).
+- (c) the licence holder's right to appeal under [section 68](#DLM342650).
 
 (3) The duration of a temporary condition or a suspension may not exceed 10 working days unless, before the expiry of that 10-working-day period, the Agency extends the temporary conditions or the suspension for a further specified period.
 
@@ -663,9 +667,9 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (5) Either a licence or a part of a licence may be suspended under this section.
 
-(6) Section [27](#DLM342293) applies in respect of a decision under subsection [(1)](#DLM342288).
+(6) [Section 27](#DLM342293) applies in respect of a decision under subsection (1).
 
-1990 No 98 s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+1990 No 98 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
@@ -688,9 +692,9 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (2) Either a licence or a part of a licence may be revoked, or encumbered with permanent conditions, under this section.
 
-(3) Section [27](#DLM342293) applies in respect of a decision under subsection [(1)](#DLM342289).
+(3) [Section 27](#DLM342293) applies in respect of a decision under subsection (1).
 
-1990 No 98 s [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+1990 No 98 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
@@ -701,12 +705,12 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 <a id="DLM342290"></a>
 
-#### 25 Matters relating to action taken under section [23](#DLM342288) or section [24](#DLM342289)
+#### 25 Matters relating to action taken under section 23 or section 24
 
 (1) This section applies if the Agency is to determine whether a licence should be—
 
-- (a) suspended or subjected to temporary conditions under section [23](#DLM342288); or
-- (b) revoked or subjected to permanent conditions under section [24](#DLM342289).
+- (a) suspended or subjected to temporary conditions under [section 23](#DLM342288); or
+- (b) revoked or subjected to permanent conditions under [section 24](#DLM342289).
 
 (2) If this section applies, the Agency, as the Agency considers appropriate, may take into account and give weight to the following matters:
 
@@ -714,9 +718,9 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (b) any conviction of the licence holder, or any of the licence holder's officers, for a transport safety offence:
 - (c) evidence that the licence holder has committed a transport safety offence or has contravened or failed to comply with this Act, the rules, or any conditions of the licence holder's licence.
 
-(3) The Agency is not confined to consideration of the matters specified in subsection [(2)](#DLM342290), and may take into account other matters and evidence from any source that the Agency considers relevant.
+(3) The Agency is not confined to consideration of the matters specified in subsection (2), and may take into account other matters and evidence from any source that the Agency considers relevant.
 
-1990 No 98 s [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+1990 No 98 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
@@ -738,9 +742,9 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (b) revoke a licence if none of the rail activities for which the licence has been granted is being carried out by the licence holder:
 - (c) amend a licence to correct any clerical error or obvious mistake on the face of the licence.
 
-(3) Section [27](#DLM342293) applies in respect of a decision under subsection [(2)(a)](#DLM342291) or [(b)](#DLM342291).
+(3) [Section 27](#DLM342293) applies in respect of a decision under subsection (2)(a) or (b).
 
-1990 No 98 s [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+1990 No 98 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
@@ -759,13 +763,13 @@ A licence may not be transferred or assigned to any person without the prior wri
 (1) If the Agency proposes to make an adverse decision under this Act in respect of a person, the Agency must give written notice to the person directly affected of—
 
 - (a) the proposed decision; and
-- (b) subject to subsection [(3)](#DLM342293), the reasons for the proposed decision and the information upon which the decision is based; and
+- (b) subject to subsection (3), the reasons for the proposed decision and the information upon which the decision is based; and
 - (c) the date by which submissions may be made to the Agency in respect of the proposed decision (which date must not be less than 15 working days after the date on which the notice is given); and
 - (d) if appropriate, the date on which the proposed decision takes effect, being a date not less than 20 working days after the date on which the notice is given; and
-- (e) the person's right to appeal under section [68](#DLM342650) if the Agency proceeds with the proposed decision; and
+- (e) the person's right to appeal under [section 68](#DLM342650) if the Agency proceeds with the proposed decision; and
 - (f) any other matters that, in any particular case, may be required under this Act or any other Act.
 
-(2) If the Agency gives a notice under subsection [(1)](#DLM342293), the Agency—
+(2) If the Agency gives a notice under subsection (1), the Agency—
 
 - (a) must also supply a copy of the notice to any affected licence holder if the Agency considers that the proposed adverse decision is likely to have a significant effect on the rail activities of that affected licence holder; and
 - (b) may supply a copy of the notice to any other affected rail participant.
@@ -777,34 +781,34 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (4) If a notice, or copy of a notice, is given to a person under this section,—
 
-- (a) that person has the responsibility to ensure that all information that the person wishes to have considered by the Agency in relation to the proposed adverse decision is received by the Agency within the period specified in the notice, or copy, under subsection [(1)(c)](#DLM342293), or within any further period that the Agency may allow; and
-- (b) the Agency may, but is not obliged to, consider information (other than information requested by the Agency) supplied by the person after the expiry of the period referred to in paragraph [(a)](#DLM342293); and
-- (c) the Agency must consider submissions made in accordance with paragraph [(a)](#DLM342293) and information supplied to the Agency by request of the Agency, but is not obliged to hear any person on the matter.
+- (a) that person has the responsibility to ensure that all information that the person wishes to have considered by the Agency in relation to the proposed adverse decision is received by the Agency within the period specified in the notice, or copy, under subsection (1)(c), or within any further period that the Agency may allow; and
+- (b) the Agency may, but is not obliged to, consider information (other than information requested by the Agency) supplied by the person after the expiry of the period referred to in paragraph (a); and
+- (c) the Agency must consider submissions made in accordance with paragraph (a) and information supplied to the Agency by request of the Agency, but is not obliged to hear any person on the matter.
 
-(5) After considering the matters referred to in subsection [(4)(c)](#DLM342293), the Agency must—
+(5) After considering the matters referred to in subsection (4)(c), the Agency must—
 
 - (a) decide whether or not to make the proposed adverse decision; and
-- (b) as soon as practicable after making the decision, give written notice to the person directly affected, and any other person of a kind referred to in subsection [(2)(a)](#DLM342293), of—
-  - (i) the reasons for the decision if those reasons differ from those notified under subsection [(1)(b)](#DLM342293); and
+- (b) as soon as practicable after making the decision, give written notice to the person directly affected, and any other person of a kind referred to in subsection (2)(a), of—
+  - (i) the reasons for the decision if those reasons differ from those notified under subsection (1)(b); and
   - (ii) if appropriate, the date on which the decision takes effect; and
-  - (iii) if appropriate, the right of appeal under section [68](#DLM342650).
+  - (iii) if appropriate, the right of appeal under [section 68](#DLM342650).
 
 (6) In this section, unless the context otherwise requires,—
 
 **adverse decision** means a decision of the Agency—
 
-- (a) to refuse to grant a licence under section [17](#DLM342280); or
-- (b) to suspend a licence or to impose temporary conditions on a licence under section [23](#DLM342288); or
-- (c) to revoke a licence or to impose permanent conditions on a licence under section [24](#DLM342289); or
-- (d) to amend a licence under section [26(2)(a)](#DLM342291); or
-- (e) to revoke a licence under section [26(2)(b)](#DLM342291); or
-- (f) to give notice of the requirement for remedial action under section [42(1)](#DLM342618)
+- (a) to refuse to grant a licence under [section 17](#DLM342280); or
+- (b) to suspend a licence or to impose temporary conditions on a licence under [section 23](#DLM342288); or
+- (c) to revoke a licence or to impose permanent conditions on a licence under [section 24](#DLM342289); or
+- (d) to amend a licence under [section 26(2)(a)](#DLM342291); or
+- (e) to revoke a licence under [section 26(2)(b)](#DLM342291); or
+- (f) to give notice of the requirement for remedial action under [section 42(1)](#DLM342618)
 
 **affected licence holder**, in relation to a person directly affected by an adverse decision, means the holder of, or the applicant for, the licence
 
-**person directly affected**, in relation to any adverse decision, means the person who would be entitled to appeal against that adverse decision under section [68](#DLM342650).
+**person directly affected**, in relation to any adverse decision, means the person who would be entitled to appeal against that adverse decision under [section 68](#DLM342650).
 
-1989 No 74 s [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -838,18 +842,18 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (a) prohibit, or impose conditions on, the operation or use of the rail vehicle or rail vehicles of that class or railway infrastructure; or
 - (b) detain or immobilise the rail vehicle or any rail vehicle of that class or railway infrastructure, if the Agency considers it necessary to prevent its operation or use.
 
-(2) If a power is exercised under subsection [(1)](#DLM342601), the Agency must, by written notice to each rail operator and access provider concerned, inform the rail operator or access provider (as the case requires) of—
+(2) If a power is exercised under subsection (1), the Agency must, by written notice to each rail operator and access provider concerned, inform the rail operator or access provider (as the case requires) of—
 
 - (a) the reasons for the action taken; and
-- (b) the right of appeal under section [68](#DLM342650).
+- (b) the right of appeal under [section 68](#DLM342650).
 
-(3) If a rail vehicle or class of rail vehicle or any railway infrastructure is detained or immobilised under subsection [(1)](#DLM342601), the following provisions apply:
+(3) If a rail vehicle or class of rail vehicle or any railway infrastructure is detained or immobilised under subsection (1), the following provisions apply:
 
 - (a) the detention or immobilisation may be effected in the manner and imposed for the duration that will cause only as much disruption to the rail activities as is reasonably necessary to avoid endangering persons or property:
 - (b) if a rail vehicle or any railway infrastructure, or any parts of the vehicle or infrastructure, is required for the purpose of a prosecution or safety assessment under this Act or any other Act, the Agency may detain the rail vehicle or railway infrastructure, or parts of the vehicle or infrastructure, for the period that the Agency considers necessary for that purpose:
 - (c) the rail operator or access provider concerned may have access to the rail vehicle or railway infrastructure for the purpose of obtaining evidence for a prosecution or safety assessment.
 
-1989 No 74 s [39E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 39E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -869,14 +873,14 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 #### 29 Proposed safety case to accompany application for licence
 
-(1) An application by a rail participant for a licence must be accompanied by a proposed safety case that contains the matters specified in section [30](#DLM342604).
+(1) An application by a rail participant for a licence must be accompanied by a proposed safety case that contains the matters specified in [section 30](#DLM342604).
 
 (2) A licence may not be granted to a rail participant unless—
 
-- (a) the form and content of the rail participant's proposed safety case is approved under section [32](#DLM342606); and
+- (a) the form and content of the rail participant's proposed safety case is approved under [section 32](#DLM342606); and
 - (b) the safety case is derived from, and consistent with, the rail participant's safety system.
 
-1989 No 74 s [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <a id="DLM342604"></a>
 
@@ -898,12 +902,12 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (iii) rail personnel carrying out safety-critical tasks and activities have received appropriate training and instruction; and
   - (iv) the competence of rail personnel carrying out safety-critical tasks and activities has been appropriately tested; and
   - (v) working practices and procedures are fit for their purpose:
-- (h) the arrangements for procuring and maintaining evidence to ensure that the measures and processes necessary for safety are working as intended, including (but not limited to)
+- (h) the arrangements for procuring and maintaining evidence to ensure that the measures and processes necessary for safety are working as intended, including (but not limited to)—
   - (i) the identification of the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
   - (ii) the monitoring and recording of, and reporting on (both internally and to the Agency), the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
   - (iii) the regular supervision, inspection, monitoring, and audit of the rail participant's safety case, safety system, and licence conditions; and
-  - (iv) when required, the provision of evidence to the Agency substantiating the matters in subparagraphs [(i) to (iii)](#DLM342604):
-- (i) the process by which, in consultation with the Agency, the frequency of ordinary safety assessments under section [37](#DLM342613) may be agreed:
+  - (iv) when required, the provision of evidence to the Agency substantiating the matters in subparagraphs (i) to (iii):
+- (i) the process by which, in consultation with the Agency, the frequency of ordinary safety assessments under [section 37](#DLM342613) may be agreed:
 - (j) the arrangements for the rail participant to report to other relevant rail participants concerns about the state or performance of any rail vehicle, rail infrastructure, or railway premises that it considers has implications for the safe operation of the railway:
 - (k) the policies in place to ensure that the rail participant's rail personnel—
   - (i) are fit for duty; and
@@ -922,7 +926,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (a) the rule prevails; and
 - (b) the rail participant must amend the provision so that it is consistent with the rule.
 
-1989 No 74 s [6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -951,12 +955,12 @@ A licence may not be transferred or assigned to any person without the prior wri
 (2) The Agency must not approve a proposed safety case unless satisfied that—
 
 - (a) the form and content of the proposed safety case are clearly defined; and
-- (b) the proposed safety case complies with section [30](#DLM342604); and
+- (b) the proposed safety case complies with [section 30](#DLM342604); and
 - (c) the rail participant is capable of establishing, implementing, maintaining, regularly reviewing, and improving its safety case and safety system; and
 - (d) the proposed safety case provides a programme of training and supervision that ensures that all rail personnel of the rail participant are capable of safely carrying out their responsibilities; and
 - (e) any provisions of the safety case that the Agency considers should be in a standard form applicable to more than 1 rail participant are in a common form approved by the Agency.
 
-1989 No 74 s [6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -974,21 +978,21 @@ A licence may not be transferred or assigned to any person without the prior wri
 (1) The Agency must consider each proposed safety case and, after consulting with the chief executive of the Department of Labour, either—
 
 - (a) approve the form and content of the proposed safety case; or
-- (b) refuse to do so until the Agency is satisfied under section [31(2)](#DLM342605).
+- (b) refuse to do so until the Agency is satisfied under [section 31(2)](#DLM342605).
 
-(2) The Agency must make reasonable efforts to make a decision under subsection [(1)](#DLM342606) not later than 60 working days after receipt of the proposed safety case.
+(2) The Agency must make reasonable efforts to make a decision under subsection (1) not later than 60 working days after receipt of the proposed safety case.
 
-(3) The Agency must give written notice to the applicant of the Agency's decision under subsection [(1)](#DLM342606).
+(3) The Agency must give written notice to the applicant of the Agency's decision under subsection (1).
 
-(4) If the Agency refuses to approve a proposed safety case, the notice under subsection [(3)](#DLM342606) must state the reasons for the refusal and indicate the changes that need to be made to the proposed safety case for approval to be given.
+(4) If the Agency refuses to approve a proposed safety case, the notice under subsection (3) must state the reasons for the refusal and indicate the changes that need to be made to the proposed safety case for approval to be given.
 
 (5) An approved safety case may not be replaced or varied unless the Agency has approved the replacement or variation.
 
 (6) An approved safety case must be made available for public inspection in a manner that the Agency considers appropriate.
 
-(7) Despite anything in this section, a rail participant may submit its safety system instead of its safety case to the Agency if it considers that its safety system meets the requirements set out in section [30](#DLM342604).
+(7) Despite anything in this section, a rail participant may submit its safety system instead of its safety case to the Agency if it considers that its safety system meets the requirements set out in [section 30](#DLM342604).
 
-1989 No 74 s [6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1009,11 +1013,11 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (1) A licence holder may, at any time, apply to the Agency for approval of any replacement or variation of the licence holder's approved safety case.
 
-(2) An application under subsection [(1)](#DLM342607) must be made in writing and must include the reasons why the licence holder is requesting the replacement or variation.
+(2) An application under subsection (1) must be made in writing and must include the reasons why the licence holder is requesting the replacement or variation.
 
-(3) The proposed variation must be considered by the Agency as if the licence holder were proposing a new safety case, and section [31](#DLM342605) applies as if it were a fresh application for approval.
+(3) The proposed variation must be considered by the Agency as if the licence holder were proposing a new safety case, and [section 31](#DLM342605) applies as if it were a fresh application for approval.
 
-1989 No 74 s [6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1036,14 +1040,14 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (iv) the licence holder failed to comply with any conditions of the licence; or
   - (v) circumstances have changed significantly and the licence holder's approved safety case does not adequately provide for those changed circumstances.
 
-(2) If a replacement or variation is required under subsection [(1)](#DLM342608), the Agency must, by written notice, inform the licence holder—
+(2) If a replacement or variation is required under subsection (1), the Agency must, by written notice, inform the licence holder—
 
 - (a) of the reasons for the requirement; and
 - (b) that the licence holder may, within a reasonable time specified in the notice, make written submissions regarding the replacement or variation that the Agency requires.
 
 (3) Nothing in this section affects a power of the Agency under this Act, or any other Act, to take any other action in respect of a rail document or person.
 
-1989 No 74 s [6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1059,7 +1063,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 #### 35 Procedure for replacement or variation of approved safety case
 
-(1) If an application for a replacement or variation is made under section [33](#DLM342607), or the Agency requires a replacement or variation under section [34](#DLM342608), the Agency must, as soon as practicable but not later than 20 working days after receipt of the application, consider any submission made on the matter by the licence holder.
+(1) If an application for a replacement or variation is made under [section 33](#DLM342607), or the Agency requires a replacement or variation under [section 34](#DLM342608), the Agency must, as soon as practicable but not later than 20 working days after receipt of the application, consider any submission made on the matter by the licence holder.
 
 (2) After considering the submission (if any), the Agency must, as soon as practicable but not later than 20 working days after considering any submission made by the licence holder,—
 
@@ -1068,14 +1072,14 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (3) The Agency may approve an application, or confirm a requirement, in whole or in part and subject to any conditions that the Agency considers appropriate.
 
-(4) If the Agency has refused to approve an application, or has confirmed a requirement, the Agency must, in the written notice given under subsection [(2)(b)](#DLM342609), inform the licence holder of—
+(4) If the Agency has refused to approve an application, or has confirmed a requirement, the Agency must, in the written notice given under subsection (2)(b), inform the licence holder of—
 
 - (a) the reasons for the refusal or confirmation; and
-- (b) the right to appeal under section [68](#DLM342650).
+- (b) the right to appeal under [section 68](#DLM342650).
 
-(5) A replacement or variation applied for under section [33](#DLM342607) or required under section [34](#DLM342608) does not have effect unless its approval or confirmation is notified under subsection [(2)](#DLM342609).
+(5) A replacement or variation applied for under [section 33](#DLM342607) or required under [section 34](#DLM342608) does not have effect unless its approval or confirmation is notified under subsection (2).
 
-1989 No 74 ss [6G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [6I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [ss 6G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [6I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1091,14 +1095,14 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 #### 36 Safety improvement plans
 
-(1) The Agency may, by written notice, require a rail participant to prepare a safety improvement plan in respect of the rail activities specified in the notice if the Agency has reason to believe that the rail participant has failed to take appropriate remedial action under sections [42 to 44](#DLM342618).
+(1) The Agency may, by written notice, require a rail participant to prepare a safety improvement plan in respect of the rail activities specified in the notice if the Agency has reason to believe that the rail participant has failed to take appropriate remedial action under [sections 42 to 44](#DLM342618).
 
-(2) As soon as practicable but not later than 20 working days after receiving a plan under subsection [(1)](#DLM342610), the Agency must advise the rail participant by written notice—
+(2) As soon as practicable but not later than 20 working days after receiving a plan under subsection (1), the Agency must advise the rail participant by written notice—
 
 - (a) whether the Agency has approved the plan; and
 - (b) if the Agency has not approved the plan, of the changes that the Agency requires to be made to the plan.
 
-(3) A rail participant who is advised under subsection [(2)(b)](#DLM342610) of changes to be made to a plan must make those changes as soon as practicable but not later than 20 working days after being advised and must submit the amended plan to the Agency for the Agency’s approval, and subsection [(2)](#DLM342610) applies in respect of the amended plan with all necessary modifications.
+(3) A rail participant who is advised under subsection (2)(b) of changes to be made to a plan must make those changes as soon as practicable but not later than 20 working days after being advised and must submit the amended plan to the Agency for the Agency’s approval, and subsection (2) applies in respect of the amended plan with all necessary modifications.
 
 (4) If a plan has been approved by the Agency, the rail participant must—
 
@@ -1131,23 +1135,23 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (1) The Agency may, at any time or times, by written notice given to the person or persons concerned, require a rail participant or any rail personnel of a rail participant to undergo either—
 
-- (a) an ordinary safety assessment at a time determined in accordance with section [30(1)(i)](#DLM342604) and specified in the notice; or
+- (a) an ordinary safety assessment at a time determined in accordance with [section 30(1)(i)](#DLM342604) and specified in the notice; or
 - (b) a special safety assessment at a time specified in the notice.
 
 (2) Before giving notice of the requirement for a special safety assessment, the Agency must determine on reasonable grounds that the rail participant's rail activities could cause the death of, or serious injury to, individuals, or significant damage to property, by having regard to—
 
 - (a) the nature and extent of the rail activities of the rail participant concerned:
-- (b) the extent to which the Agency considers that the duties specified in sections [7](#DLM342268) and [10 to 13](#DLM342272), and any rules and regulations, are being complied with:
+- (b) the extent to which the Agency considers that the duties specified in [sections 7](#DLM342268) and [10 to 13](#DLM342272), and any rules and regulations, are being complied with:
 - (c) with regard to a licence holder, the time when the Agency last considered the licence holder's safety case:
 - (d) the findings of recent safety assessments:
 - (e) the information on the safety of the rail participant's rail activities obtained from the safety monitoring and reporting:
 - (f) the nature and scope of—
-  - (i) any safety improvement plan required to be prepared by the licence holder and approved under section [36](#DLM342610); and
-  - (ii) any notice issued to the licence holder under subsection [(1)](#DLM342613):
+  - (i) any safety improvement plan required to be prepared by the licence holder and approved under [section 36](#DLM342610); and
+  - (ii) any notice issued to the licence holder under subsection (1):
 - (g) the extent of the improvements in rail safety produced by—
   - (i) those safety improvement plans and notices; and
   - (ii) any other safety improvements:
-- (h) the nature and extent of any recent accidents or incidents that the licence holder has reported to the Agency under section [13(3)](#DLM342275):
+- (h) the nature and extent of any recent accidents or incidents that the licence holder has reported to the Agency under [section 13(3)](#DLM342275):
 - (i) any other recent reports or information that the Agency has received on—
   - (i) the overall safety of the rail participant's rail activities; or
   - (ii) the safety of particular aspects of the rail participant's rail activities:
@@ -1173,17 +1177,17 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 (1) A safety assessor must, before completing a safety assessment, consult the rail participant and any representatives of rail personnel (including, but not limited to, unions) of that rail participant on the safety matters being assessed.
 
-(2) Before making a report in relation to a safety assessment carried out under this Part, a safety assessor must give the rail participant and any representatives of rail personnel consulted under subsection [(1)](#DLM342614) an opportunity to comment on the safety assessor's proposed report.
+(2) Before making a report in relation to a safety assessment carried out under this Part, a safety assessor must give the rail participant and any representatives of rail personnel consulted under subsection (1) an opportunity to comment on the safety assessor's proposed report.
 
 <a id="DLM342615"></a>
 
 #### 39 Safety assessment report
 
-A safety assessor must, after making a safety assessment under section [37](#DLM342613), submit a written report that covers the matters set out in section [40](#DLM342616) to—
+A safety assessor must, after making a safety assessment under [section 37](#DLM342613), submit a written report that covers the matters set out in [section 40](#DLM342616) to—
 
 - (a) the Agency; and
 - (b) the rail participant; and
-- (c) any representatives of rail personnel consulted under section [38(1)](#DLM342614).
+- (c) any representatives of rail personnel consulted under [section 38(1)](#DLM342614).
 
 <details><summary>Amendment history</summary>
 
@@ -1197,9 +1201,9 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 
 (1) In a safety assessment report, the safety assessor must consider and comment on—
 
-- (a) the matters that are required to be considered or assessed by that assessor under the terms of his or her appointment under section [45](#DLM342622); and
-- (b) the nature and extent of any non-compliance by the rail participant concerned or any of its rail personnel with the duties under sections [7](#DLM342268) and [10 to 13](#DLM342272), or any rules or regulations; and
-- (c) the comments with respect to safety matters (if any) made by representatives of rail personnel as a result of consultation under section [38](#DLM342614).
+- (a) the matters that are required to be considered or assessed by that assessor under the terms of his or her appointment under [section 45](#DLM342622); and
+- (b) the nature and extent of any non-compliance by the rail participant concerned or any of its rail personnel with the duties under [sections 7](#DLM342268) and [10 to 13](#DLM342272), or any rules or regulations; and
+- (c) the comments with respect to safety matters (if any) made by representatives of rail personnel as a result of consultation under [section 38](#DLM342614).
 
 (2) A safety assessor may, if he or she considers it necessary, make recommendations or suggestions to improve the safety of the rail activities of the rail participant.
 
@@ -1233,18 +1237,18 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 
 - (a) the safety area or areas in which remedial action is required; and
 - (b) the time limit within which the remedial action must be effected; and
-- (c) any interim requirements imposed on the rail participant's rail activities under subsection [(3)](#DLM342618) until the remedial action is completed; and
-- (d) the right of appeal under section [68](#DLM342650).
+- (c) any interim requirements imposed on the rail participant's rail activities under subsection (3) until the remedial action is completed; and
+- (d) the right of appeal under [section 68](#DLM342650).
 
-(3) If a notice under subsection [(2)](#DLM342618) refers to any non-compliance of the kind referred to in section [40(1)(b)](#DLM342616), the Agency may specify, in that notice, interim requirements that the rail participant must comply with until the non-compliance ceases.
+(3) If a notice under subsection (2) refers to any non-compliance of the kind referred to in [section 40(1)(b)](#DLM342616), the Agency may specify, in that notice, interim requirements that the rail participant must comply with until the non-compliance ceases.
 
-(4) If a variation to the rail participant's approved safety case is required by the Agency, the Agency must proceed under section [34](#DLM342608).
+(4) If a variation to the rail participant's approved safety case is required by the Agency, the Agency must proceed under [section 34](#DLM342608).
 
-(5) Section [27](#DLM342293) applies in respect of a decision under subsection [(1)](#DLM342618).
+(5) [Section 27](#DLM342293) applies in respect of a decision under subsection (1).
 
 (6) Nothing in this section prevents the Agency from taking further action that the Agency considers appropriate in the interests of preventing the death of, or serious injury to, individuals, or significant damage to property, including, without limitation, the suspension or revocation of a licence.
 
-1989 No 74 s [39K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 39K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1260,13 +1264,13 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 
 #### 43 Report on remedial action
 
-(1) At the expiry of a time limit imposed under section [42](#DLM342618), or sooner if requested by the Agency, the safety assessor must provide the Agency with a report on whether the remedial action required has been satisfactorily completed.
+(1) At the expiry of a time limit imposed under [section 42](#DLM342618), or sooner if requested by the Agency, the safety assessor must provide the Agency with a report on whether the remedial action required has been satisfactorily completed.
 
-(2) If the required remedial action has not been completed to the Agency’s satisfaction, those rail activities of the rail participant that are specified by the Agency for the purposes of this subsection may not lawfully continue unless the Agency gives a further extension of time under section [44](#DLM342620).
+(2) If the required remedial action has not been completed to the Agency’s satisfaction, those rail activities of the rail participant that are specified by the Agency for the purposes of this subsection may not lawfully continue unless the Agency gives a further extension of time under [section 44](#DLM342620).
 
-(3) The Agency must make a decision under subsection [(2)](#DLM342619) within 20 working days after receiving a report under subsection [(1)](#DLM342619).
+(3) The Agency must make a decision under subsection (2) within 20 working days after receiving a report under subsection (1).
 
-1989 No 74 s [39L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 39L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1280,14 +1284,14 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 
 #### 44 Extension of time to complete remedial action
 
-(1) If the Agency is satisfied that reasonable progress is being made towards completing the remedial action required under section [42](#DLM342618), and that adequate interim action has been taken to prevent the death of, or serious injury to, individuals, or significant damage to property, the Agency may, by written notice, grant an extension of time to enable that remedial action to be completed.
+(1) If the Agency is satisfied that reasonable progress is being made towards completing the remedial action required under [section 42](#DLM342618), and that adequate interim action has been taken to prevent the death of, or serious injury to, individuals, or significant damage to property, the Agency may, by written notice, grant an extension of time to enable that remedial action to be completed.
 
 (2) An extension of time under this section may be granted subject to any conditions or restrictions that the Agency considers reasonably necessary to prevent—
 
 - (a) the death of, or serious injury to, individuals; or
 - (b) significant damage to property.
 
-1989 No 74 s [39M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 39M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1313,7 +1317,7 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 
 (4) Before appointing a person as a safety assessor, the Agency must be satisfied that the person has the training, knowledge, expertise, and experience to carry out any safety assessment to which that person's appointment relates.
 
-1989 No 74 s [39G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 39G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1329,11 +1333,11 @@ A safety assessor must, after making a safety assessment under section [37](#DLM
 Unless the Agency otherwise directs, the functions and duties of safety assessors are to—
 
 - (a) carry out safety assessments as required by the Agency:
-- (b) prepare reports in accordance with sections [39](#DLM342615) and [43](#DLM342619):
-- (c) identify and report non-compliance with the duties specified in sections [7](#DLM342268) and [10 to 13](#DLM342272), or any rules or regulations:
+- (b) prepare reports in accordance with [sections 39](#DLM342615) and [43](#DLM342619):
+- (c) identify and report non-compliance with the duties specified in [sections 7](#DLM342268) and [10 to 13](#DLM342272), or any rules or regulations:
 - (d) perform any other functions and duties that may be prescribed by regulations or rules made under this Act.
 
-1989 No 74 s [39H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 39H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1375,9 +1379,9 @@ Unless the Agency otherwise directs, the functions and duties of safety assessor
 
 - (a) any vehicle, building, or place belonging to, or used by, a rail participant in that rail participant's rail activities:
 - (b) any document or record that is in the possession, or under the control, of a rail participant that is used for the purposes of that rail participant's rail activities:
-- (c) rail personnel for the purposes of subsection [(7)](#DLM342625).
+- (c) rail personnel for the purposes of subsection (7).
 
-(2) Without limiting the power conferred by subsection [(1)](#DLM342625), a safety assessor may, at any reasonable time, enter and inspect any vehicle, building, or place belonging to, or used by, a rail participant to determine whether a matter referred to in paragraphs [(a) to (c)](#DLM342625) exists, if that safety assessor has reasonable grounds to believe that—
+(2) Without limiting the power conferred by subsection (1), a safety assessor may, at any reasonable time, enter and inspect any vehicle, building, or place belonging to, or used by, a rail participant to determine whether a matter referred to in paragraphs (a) to (c) exists, if that safety assessor has reasonable grounds to believe that—
 
 - (a) a breach of any regulations or rules made under this Act is being, or is about to be, committed; or
 - (b) the conditions of a licence or an approved safety case are not being complied with; or
@@ -1385,21 +1389,21 @@ Unless the Agency otherwise directs, the functions and duties of safety assessor
   - (i) the death of, or serious injury to, individuals; or
   - (ii) significant damage to property.
 
-(3) Nothing in subsection [(1)](#DLM342625) or subsection [(2)](#DLM342625) confers on a safety assessor the power to enter a dwellinghouse or marae or building associated with a marae, unless the entry is authorised by a warrant given by a judicial officer on written application on oath, which must not be granted unless the judicial officer believes, on reasonable grounds, that the entry is essential in the interests of the safety of the rail activities of a rail participant.
+(3) Nothing in subsection (1) or subsection (2) confers on a safety assessor the power to enter a dwellinghouse or marae or building associated with a marae, unless the entry is authorised by a warrant given by a judicial officer on written application on oath, which must not be granted unless the judicial officer believes, on reasonable grounds, that the entry is essential in the interests of the safety of the rail activities of a rail participant.
 
-(4) A warrant issued under subsection [(3)](#DLM342625)—
+(4) A warrant issued under subsection (3)—
 
 - (a) must be directed to a named person; and
 - (b) is valid for a period of 1 month from the date of its issue or for a lesser period that the judicial officer considers appropriate; and
 - (c) must specify its period of validity; and
 - (d) must state the location of the dwellinghouse or marae or building associated with a marae.
 
-(5) A safety assessor exercising the right of access under subsection [(1)](#DLM342625) or the power of entry under subsection [(2)](#DLM342625) must carry a warrant of authority issued by the Agency specifying—
+(5) A safety assessor exercising the right of access under subsection (1) or the power of entry under subsection (2) must carry a warrant of authority issued by the Agency specifying—
 
 - (a) the name of that safety assessor and the office or offices held by that safety assessor; and
-- (b) that the safety assessor is authorised by the Agency to exercise the power under subsection [(1)](#DLM342625) or subsection [(2)](#DLM342625) to enter vehicles, buildings, and places belonging to, or used by, a rail participant to carry out a safety assessment.
+- (b) that the safety assessor is authorised by the Agency to exercise the power under subsection (1) or subsection (2) to enter vehicles, buildings, and places belonging to, or used by, a rail participant to carry out a safety assessment.
 
-(6) A safety assessor exercising the right of access under subsection [(1)](#DLM342625) or the power of entry under subsection [(2)](#DLM342625) must—
+(6) A safety assessor exercising the right of access under subsection (1) or the power of entry under subsection (2) must—
 
 - (a) give reasonable notice of the intended entry (unless the giving of that notice is likely to defeat the purpose of the entry); and
 - (b) produce the warrant of authority and evidence of identity—
@@ -1410,7 +1414,7 @@ Unless the Agency otherwise directs, the functions and duties of safety assessor
 
 (8) Nothing in this section limits or affects the privilege against self-incrimination.
 
-1989 No 74 s [39P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 39P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1429,25 +1433,25 @@ Unless the Agency otherwise directs, the functions and duties of safety assessor
 
 #### 49 Minister's power to make ordinary rules
 
-In addition to the matters specified in section [152(a) to (g)](../1998/110-land-transport-act-1998.md#DLM435179) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), the Minister may make ordinary rules for the purposes of, or concerning,—
+In addition to the matters specified in [section 152(a) to (g)](../1998/110-land-transport-act-1998.md#DLM435179) of the Land Transport Act 1998, the Minister may make ordinary rules for the purposes of, or concerning,—
 
 - (a) safety and licensing, including, without limitation, the authorisation of rail participants and rail personnel, and technical requirements and standards for, or in relation to, all or any rail vehicles, railway premises, or railway infrastructure:
 - (b) the prevention of interference with all or any railways or railway premises:
 - (c) any other matter contemplated by a provision of this Act.
 
-1998 No 110 s [152](../1998/110-land-transport-act-1998.md#DLM435179)
+1998 No 110 [s 152](../1998/110-land-transport-act-1998.md#DLM435179)
 
 <a id="DLM342629"></a>
 
 #### 50 Rules concerning behaviour on railways or railway premises
 
-Without limiting the power to make ordinary rules under section [49](#DLM342628), ordinary rules may—
+Without limiting the power to make ordinary rules under [section 49](#DLM342628), ordinary rules may—
 
 - (a) set out standards and requirements relating to the behaviour of individuals on railways or railway premises, including, without limitation, standards and requirements concerning the conduct of rail personnel, passengers, or other individuals working on or using railways or railway premises:
 - (b) regulate all traffic and all classes of traffic, and prohibit traffic or a class of traffic, either absolutely or conditionally, on railways:
 - (c) set out standards and requirements concerning the use of safety equipment by rail personnel, passengers, or other individuals working on or using railways or railway premises.
 
-1998 No 110 s [153](../1998/110-land-transport-act-1998.md#DLM435182)
+1998 No 110 [s 153](../1998/110-land-transport-act-1998.md#DLM435182)
 
 <a id="DLM342630"></a>
 
@@ -1455,13 +1459,13 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 
 The rules made under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to the packing, loading, consignment, and carriage of dangerous goods apply to dangerous goods carried by a rail vehicle.
 
-1998 No 110 s [156](../1998/110-land-transport-act-1998.md#DLM435186)
+1998 No 110 [s 156](../1998/110-land-transport-act-1998.md#DLM435186)
 
 <a id="DLM342631"></a>
 
 #### 52 Rules concerning rail vehicles, railway premises, and railway infrastructure
 
-Without limiting the power to make ordinary rules under section [49](#DLM342628), ordinary rules may—
+Without limiting the power to make ordinary rules under [section 49](#DLM342628), ordinary rules may—
 
 - (a) regulate the use of railway lines, and empower access providers to control, restrict, and prohibit the use of a railway line, and to close railway lines in specified circumstances or on specified occasions:
 - (b) set out standards, specifications, or codes of practice for the safety performance, design, construction, inspection, alteration, maintenance, or use of railway infrastructure or railway premises:
@@ -1473,13 +1477,13 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 - (h) set out procedures to verify compliance with standards and requirements of the rules:
 - (i) provide for the recording of, and making available of, information about rail vehicles (including, without limitation, their systems, components, devices, fittings, and equipment).
 
-1998 No 110 ss [155](../1998/110-land-transport-act-1998.md#DLM435184), [157](../1998/110-land-transport-act-1998.md#DLM435187)
+1998 No 110 [ss 155](../1998/110-land-transport-act-1998.md#DLM435184), [157](../1998/110-land-transport-act-1998.md#DLM435187)
 
 <a id="DLM342632"></a>
 
 #### 53 Rules concerning authorisation, standard-setting, etc
 
-(1) Without limiting the power to make ordinary rules under section [49](#DLM342628), ordinary rules may—
+(1) Without limiting the power to make ordinary rules under [section 49](#DLM342628), ordinary rules may—
 
 - (a) provide for the identification, classification, registration, authorisation (including, without limitation, licensing), examination, or testing of all or any of the following:
   - (i) any rail participants:
@@ -1502,10 +1506,10 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 - (g) specify the medical standards that any or all rail personnel must meet:
 - (h) specify the requirements with respect to fitness for duty, including (but not limited to) the requirements designed to prohibit impairment or incapacity as a result of fatigue, illness, medication, drugs, alcohol, or any other factor:
 - (i) provide for—
-  - (i) the theoretical, practical, and medical examination and testing of the persons referred to in paragraph [(a)](#DLM342632), and the standards for the theoretical, practical, and medical examinations and tests:
-  - (ii) the approval of persons who have functions under the rules, including persons who are to conduct the theoretical, practical, or medical examination and testing of the persons referred to in paragraph [(a)](#DLM342632).
+  - (i) the theoretical, practical, and medical examination and testing of the persons referred to in paragraph (a), and the standards for the theoretical, practical, and medical examinations and tests:
+  - (ii) the approval of persons who have functions under the rules, including persons who are to conduct the theoretical, practical, or medical examination and testing of the persons referred to in paragraph (a).
 
-(2) The rules may provide for the setting of standards, specifications, restrictions, registration, and authorisation requirements in respect of all or any of the persons specified in subsection [(1)](#DLM342632), including, without limitation, provisions that—
+(2) The rules may provide for the setting of standards, specifications, restrictions, registration, and authorisation requirements in respect of all or any of the persons specified in subsection (1), including, without limitation, provisions that—
 
 - (a) set standards for training systems and techniques, including, without limitation, recurrent training requirements:
 - (b) specify the information to be given by persons applying for rail documents and specify the persons by and to whom the information must be given:
@@ -1518,13 +1522,13 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 
 - (a) provide for the appointment or approval of persons or organisations who are to carry out safety assessments or examinations or tests, certify things, issue rail documents, and provide other services under this Act:
 - (b) require a person who applies for or holds a rail document to satisfy the Agency that the person (or individual) is a fit and proper person, and—
-  - (i) specify which of the criteria set out in the rules made under section [159(3)](../1998/110-land-transport-act-1998.md#DLM435192) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), and any other criteria, are to be applied in determining whether a person is a fit and proper person:
+  - (i) specify which of the criteria set out in the rules made under [section 159(3)](../1998/110-land-transport-act-1998.md#DLM435192) of the Land Transport Act 1998, and any other criteria, are to be applied in determining whether a person is a fit and proper person:
   - (ii) set out different fit and proper person assessments for different classes of rail documents, applicants, or licence holders:
 - (c) provide for the issue, endorsement, alteration, replacement, surrender, expiry, suspension, and revocation of rail documents.
 
 (4) Subject to the rules, a rail document may be issued, or a document may be recognised as a rail document, by the Agency for a period, and subject to the conditions, that the Agency considers appropriate in each particular case.
 
-1998 No 110 ss [158](../1998/110-land-transport-act-1998.md#DLM435188), [159](../1998/110-land-transport-act-1998.md#DLM435192)
+1998 No 110 [ss 158](../1998/110-land-transport-act-1998.md#DLM435188), [159](../1998/110-land-transport-act-1998.md#DLM435192)
 
 <details><summary>Amendment history</summary>
 
@@ -1548,9 +1552,6 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 (4) An ordinary rule may—
 
 - (a) require or provide for a matter to be determined, undertaken, or approved by the Agency, Agency, or any other person, and empower the Agency, Agency, or any other person to impose requirements or conditions on the performance of activities:
-
-  noted in Queries Database (SH)
-
 - (b) specify standards, procedures, and requirements for the purposes of the rules:
 - (c) impose conditions, restrictions, and prohibitions:
 - (d) specify the definitions, abbreviations, and units of measurement to apply within any or all railways or railway premises:
@@ -1561,9 +1562,9 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 
 (6) If a bylaw of a local authority is inconsistent with any ordinary rules in force in the same locality, the rules override the bylaws.
 
-(7) Despite section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the Minister may not delegate his or her power to make ordinary rules under this Act.
+(7) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate his or her power to make ordinary rules under this Act.
 
-1998 No 110 s [160](../1998/110-land-transport-act-1998.md#DLM435194)
+1998 No 110 [s 160](../1998/110-land-transport-act-1998.md#DLM435194)
 
 <details><summary>Amendment history</summary>
 
@@ -1575,21 +1576,21 @@ Without limiting the power to make ordinary rules under section [49](#DLM342628)
 
 #### 55 Procedure concerning ordinary rules
 
-The procedure for making ordinary rules in section [161](../1998/110-land-transport-act-1998.md#DLM435195) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) applies with any necessary modifications to all ordinary rules made by the Minister under sections [49 to 53](#DLM342628).
+The procedure for making ordinary rules in [section 161](../1998/110-land-transport-act-1998.md#DLM435195) of the Land Transport Act 1998 applies with any necessary modifications to all ordinary rules made by the Minister under [sections 49 to 53](#DLM342628).
 
 <a id="DLM342635"></a>
 
 #### 56 Agency may make emergency rules
 
-(1) The Agency may, in accordance with section [163](../1998/110-land-transport-act-1998.md#DLM435198) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (which applies with any necessary modifications), make any emergency rules that the Agency considers necessary to alleviate or minimise the risk of the death of, or serious injury to, individuals, or significant damage to property, caused by the operation of a railway or the use of railway premises.
+(1) The Agency may, in accordance with [section 163](../1998/110-land-transport-act-1998.md#DLM435198) of the Land Transport Act 1998 (which applies with any necessary modifications), make any emergency rules that the Agency considers necessary to alleviate or minimise the risk of the death of, or serious injury to, individuals, or significant damage to property, caused by the operation of a railway or the use of railway premises.
 
 (2) The Agency may not make emergency rules unless it is impractical in the circumstances of the particular case for the Minister to make ordinary rules to effectively alleviate or minimise the risk concerned.
 
-(3) The Minister may revoke any emergency rule made under subsection [(1)](#DLM342635), and the revocation must be notified as if it were an emergency rule.
+(3) The Minister may revoke any emergency rule made under subsection (1), and the revocation must be notified as if it were an emergency rule.
 
 (4) An emergency rule is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-1998 No 110 s [162](../1998/110-land-transport-act-1998.md#DLM435197)
+1998 No 110 [s 162](../1998/110-land-transport-act-1998.md#DLM435197)
 
 <details><summary>Amendment history</summary>
 
@@ -1603,7 +1604,7 @@ The procedure for making ordinary rules in section [161](../1998/110-land-transp
 
 #### 57 General provisions concerning making of rules
 
-The provisions of sections [164 to 166](../1998/110-land-transport-act-1998.md#DLM435400) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) apply with any necessary modifications to all ordinary rules and all emergency rules made under this Act.
+The provisions of [sections 164 to 166](../1998/110-land-transport-act-1998.md#DLM435400) of the Land Transport Act 1998 apply with any necessary modifications to all ordinary rules and all emergency rules made under this Act.
 
 <a id="DLM342637"></a>
 
@@ -1611,8 +1612,8 @@ The provisions of sections [164 to 166](../1998/110-land-transport-act-1998.md#D
 
 Without limiting any other method of proof, the production in proceedings of a copy of the following rules is, in the absence of evidence to the contrary, sufficient evidence of the rules and of the fact that they have been made in accordance with this Act:
 
-- (a) an ordinary rule purporting to have been made by the Minister under sections [49 to 53](#DLM342628); or
-- (b) an emergency rule purporting to have been made by the Agency under section [56](#DLM342635).
+- (a) an ordinary rule purporting to have been made by the Minister under [sections 49 to 53](#DLM342628); or
+- (b) an emergency rule purporting to have been made by the Agency under [section 56](#DLM342635).
 
 <details><summary>Amendment history</summary>
 
@@ -1630,9 +1631,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - (a) specifying breaches of the rules that constitute offences against this Act:
 - (b) specifying infringement offences for the purposes of this Act:
-- (c) setting out defences to offences referred to in paragraph [(a)](#DLM342639) or paragraph [(b)](#DLM342639):
-- (d) setting out the maximum penalty for each offence prescribed under paragraph [(a)](#DLM342639), which may be a fine not exceeding $50,000:
-- (e) setting the infringement fee for each offence prescribed under paragraph [(b)](#DLM342639), which,—
+- (c) setting out defences to offences referred to in paragraph (a) or paragraph (b):
+- (d) setting out the maximum penalty for each offence prescribed under paragraph (a), which may be a fine not exceeding $50,000:
+- (e) setting the infringement fee for each offence prescribed under paragraph (b), which,—
   - (i) in the case of an individual, may not exceed $2,000; or
   - (ii) in the case of a body corporate, may not exceed $10,000:
 - (f) specifying the matters for which fees or charges or costs must be paid under this Act or any other enactment concerning rail transport, and providing for the collection of those fees or charges or costs:
@@ -1645,13 +1646,13 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (m) specifying excluded railway lines:
 - (n) providing for any other matters that are contemplated by, or necessary for giving full effect to, the provisions of this Act or for its due administration.
 
-1998 No 110 s [167(1)](../1998/110-land-transport-act-1998.md#DLM435407)
+1998 No 110 [s 167(1)](../1998/110-land-transport-act-1998.md#DLM435407)
 
 <a id="DLM342640"></a>
 
 #### 60 Regulations relating to fees and charges for rail transport
 
-(1) Without limiting section [59](#DLM342639), regulations may be made under that section prescribing, or providing for the fixing of, fees and charges payable for the purposes of meeting, or assisting in meeting, the costs and expenses incurred by the Agency or the Crown in the performance or exercise of functions or powers, or in the performance of duties, or in the provision of services, under this Act or any other enactment relating to rail transport, including, without limitation, costs and expenses relating to any of the following:
+(1) Without limiting [section 59](#DLM342639), regulations may be made under that section prescribing, or providing for the fixing of, fees and charges payable for the purposes of meeting, or assisting in meeting, the costs and expenses incurred by the Agency or the Crown in the performance or exercise of functions or powers, or in the performance of duties, or in the provision of services, under this Act or any other enactment relating to rail transport, including, without limitation, costs and expenses relating to any of the following:
 
 - (a) safety assessments (whether or not undertaken by an employee, agent, or contractor of the Agency):
 - (b) the maintenance of records and registers:
@@ -1659,9 +1660,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (2) Different rates of fees or charges, or both, may be prescribed or fixed in respect of different classes of persons, rail vehicles, railway infrastructure, or railway premises, or on the basis of different times of use, or on any other differential basis.
 
-(3) Regulations made under section [59(f)](#DLM342639) may authorise persons carrying out statutory functions, powers, or duties concerning rail transport to charge a reasonable fee or rate of fee for the service or work performed.
+(3) Regulations made under [section 59(f)](#DLM342639) may authorise persons carrying out statutory functions, powers, or duties concerning rail transport to charge a reasonable fee or rate of fee for the service or work performed.
 
-(4) Any regulation made under section [59(f)](#DLM342639) may—
+(4) Any regulation made under [section 59(f)](#DLM342639) may—
 
 - (a) specify the persons by whom, and to whom, any fees or charges, or both, are payable:
 - (b) prescribe, or provide for the fixing of, additional fees or charges, or both, for services or work carried out outside normal working hours, at weekends, or on statutory holidays:
@@ -1671,9 +1672,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (f) fix, or enable the fixing of, discounts for early payment of any fee, charge, or penalties for late payment:
 - (g) prescribe any returns, and the conditions relating to those returns, to be made by persons by whom any fees, charges, or penalties are payable.
 
-(5) Regulations under this section may fix or provide for the fixing of the costs referred to in section [41](#DLM342617), but nothing in this section requires those charges to be fixed by or under regulations made under this section, and, in the absence of those regulations, those costs are payable under that section without further authority.
+(5) Regulations under this section may fix or provide for the fixing of the costs referred to in [section 41](#DLM342617), but nothing in this section requires those charges to be fixed by or under regulations made under this section, and, in the absence of those regulations, those costs are payable under that section without further authority.
 
-1998 No 110 s [168](../1998/110-land-transport-act-1998.md#DLM435411)
+1998 No 110 [s 168](../1998/110-land-transport-act-1998.md#DLM435411)
 
 <details><summary>Amendment history</summary>
 
@@ -1690,7 +1691,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 61 Failure to comply with safety duties
 
-(1) A person who contravenes or fails to comply with section [7](#DLM342268) or section [11](#DLM342273) or section [12](#DLM342274) commits an offence and is liable on summary conviction to,—
+(1) A person who contravenes or fails to comply with [section 7](#DLM342268) or [section 11](#DLM342273) or [section 12](#DLM342274) commits an offence and is liable on summary conviction to,—
 
 - (a) in the case of an individual,—
   - (i) imprisonment for a term not exceeding 6 months; or
@@ -1698,7 +1699,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
   - (iii) both:
 - (b) in the case of a body corporate, a fine not exceeding $500,000.
 
-(2) A person who contravenes or fails to comply with section [9](#DLM342271) commits an offence and is liable on summary conviction to—
+(2) A person who contravenes or fails to comply with [section 9](#DLM342271) commits an offence and is liable on summary conviction to—
 
 - (a) imprisonment for a term not exceeding 6 months; or
 - (b) a fine not exceeding $50,000; or
@@ -1708,12 +1709,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 62 Failure to hold licence
 
-(1) A person who carries out any rail activities for which a licence is required by section [15](#DLM342278) and who does not hold a licence to carry on those rail activities commits an offence and is liable on summary conviction to,—
+(1) A person who carries out any rail activities for which a licence is required by [section 15](#DLM342278) and who does not hold a licence to carry on those rail activities commits an offence and is liable on summary conviction to,—
 
 - (a) in the case of an individual, a fine not exceeding $50,000:
 - (b) in the case of a body corporate, a fine not exceeding $500,000.
 
-(2) A person who contravenes or fails to comply with section [10](#DLM342272) commits an offence and is liable on summary conviction to,—
+(2) A person who contravenes or fails to comply with [section 10](#DLM342272) commits an offence and is liable on summary conviction to,—
 
 - (a) in the case of an individual, a fine not exceeding $50,000:
 - (b) in the case of a body corporate, a fine not exceeding $500,000.
@@ -1722,12 +1723,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 63 Failure to report accident or incident
 
-(1) A rail operator, access provider, or railway premises owner who contravenes or fails to comply with section [13](#DLM342275) commits an offence and is liable on summary conviction to,—
+(1) A rail operator, access provider, or railway premises owner who contravenes or fails to comply with [section 13](#DLM342275) commits an offence and is liable on summary conviction to,—
 
 - (a) in the case of an individual, a fine not exceeding $5,000:
 - (b) in the case of a body corporate, a fine not exceeding $30,000.
 
-(2) Any rail personnel who contravenes or fails to comply with section [13(1)](#DLM342275) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) Any rail personnel who contravenes or fails to comply with [section 13(1)](#DLM342275) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
 <a id="DLM342645"></a>
 
@@ -1791,7 +1792,7 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 (1) A person who is dissatisfied with a decision relating to that person made by the Agency may appeal to a District Court against that decision.
 
-(2) For the purposes of subsection [(1)](#DLM342650), the exercise of a power conferred on the Agency by a provision of this Act, or a regulation or rule made under this Act, is a decision.
+(2) For the purposes of subsection (1), the exercise of a power conferred on the Agency by a provision of this Act, or a regulation or rule made under this Act, is a decision.
 
 <details><summary>Amendment history</summary>
 
@@ -1804,17 +1805,17 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 #### 69 Procedure
 
-(1) An appeal under section [68](#DLM342650) must be brought, by way of an originating application, no later than 28 days after the date on which the appellant was notified under this Act of the decision appealed against, or within any further period that the District Court may allow.
+(1) An appeal under [section 68](#DLM342650) must be brought, by way of an originating application, no later than 28 days after the date on which the appellant was notified under this Act of the decision appealed against, or within any further period that the District Court may allow.
 
-(2) When considering an appeal under section [68](#DLM342650),—
+(2) When considering an appeal under [section 68](#DLM342650),—
 
-- (a) a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
-- (b) the Court may—
-  - (i) confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Agency that may be necessary to give effect to the Court's decision; or
+- (a) a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the court; and
+- (b) the court may—
+  - (i) confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Agency that may be necessary to give effect to the court's decision; or
   - (ii) refer the matter back to the Agency with directions to reconsider the whole or any part of the matter; and
 - (c) subject to this section, an appeal must be made and determined in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of the District Court made under that Act.
 
-(3) Subject to sections [71](#DLM342653) and [72](#DLM342654), the decision of the District Court on an appeal under section [68](#DLM342650) is final.
+(3) Subject to [sections 71](#DLM342653) and [72](#DLM342654), the decision of the District Court on an appeal under [section 68](#DLM342650) is final.
 
 <details><summary>Amendment history</summary>
 
@@ -1827,7 +1828,7 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 #### 70 Decision of Agency to continue in force pending appeal, etc
 
-A decision of the Agency appealed against under section [68](#DLM342650) or section [71](#DLM342653) or section [72](#DLM342654) continues in force pending the determination of the appeal, and no person is excused from complying with a provision of this Act on the grounds that an appeal is pending.
+A decision of the Agency appealed against under [section 68](#DLM342650) or [section 71](#DLM342653) or [section 72](#DLM342654) continues in force pending the determination of the appeal, and no person is excused from complying with a provision of this Act on the grounds that an appeal is pending.
 
 <details><summary>Amendment history</summary>
 
@@ -1840,21 +1841,21 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 #### 71 Appeal to High Court on question of law
 
-(1) A party to an appeal under section [68](#DLM342650) who is dissatisfied with the decision of the District Court on the grounds that it is erroneous in law may appeal to the High Court on that question of law.
+(1) A party to an appeal under [section 68](#DLM342650) who is dissatisfied with the decision of the District Court on the grounds that it is erroneous in law may appeal to the High Court on that question of law.
 
-(2) The High Court Rules and sections [74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), with all necessary modifications, apply to an appeal under subsection [(1)](#DLM342653) as if it were an appeal under section [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
 <a id="DLM342654"></a>
 
 #### 72 Further appeal to Court of Appeal
 
-(1) A party to an appeal under section [71](#DLM342653) who is dissatisfied with the decision of the High Court in respect of the appeal as being erroneous in law may, with the leave of the High Court or (if that leave is declined) with special leave of the Court of Appeal, appeal to the Court of Appeal on that question of law.
+(1) A party to an appeal under [section 71](#DLM342653) who is dissatisfied with the decision of the High Court in respect of the appeal as being erroneous in law may, with the leave of the High Court or (if that leave is declined) with special leave of the Court of Appeal, appeal to the Court of Appeal on that question of law.
 
 (2) The Court of Appeal may make any order or determination that it thinks fit in relation to the appeal.
 
 (3) The decision of the Court of Appeal on an appeal or any application for leave to appeal is final.
 
-(4) Except as provided in this section, the procedures in respect of an appeal under this section must be in accordance with the applicable provisions of the High Court Rules and the Court of Appeal Rules, as the case may be.
+(4) Except as provided in this section, the procedures in respect of an appeal under this section must be in accordance with the applicable provisions of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and the Court of Appeal Rules, as the case may be.
 
 <a id="DLM342655"></a>
 
@@ -1879,8 +1880,8 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 - (e) interfere with or divert a ditch, drain, or watercourse in a manner that damages any railway infrastructure or railway premises; or
 - (f) fell or remove a tree, shrub, or timber growing on any railway infrastructure or railway premises; or
 - (g) interfere with or damage a rail vehicle or container or other property carried on a railway; or
-- (h) interfere with, change, or move a building, structure, or property in a manner that causes damage to railway infrastructure or railway premises; or—
-- (i) cause or procure to be done any of the acts specified in paragraphs [(a) to (h)](#DLM342657).
+- (h) interfere with, change, or move a building, structure, or property in a manner that causes damage to railway infrastructure or railway premises; or
+- (i) cause or procure to be done any of the acts specified in paragraphs (a) to (h).
 
 (2) A person must not enter any railway infrastructure or railway premises,—
 
@@ -1889,10 +1890,10 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 (3) The owner of stock, or a person in charge of stock, must prevent the stock from trespassing on a railway or on any part of a railway.
 
-(4) If stock is found trespassing on a railway.—
+(4) If stock is found trespassing on a railway,—
 
 - (a) rail personnel may impound that stock:
-- (b) the relevant rail participant, or its rail personnel, may, in respect of that stock, exercise any of the functions or powers conferred on an occupier of land by the [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863) (and the provisions of that Act, except section [26(1)](#DLM342291), apply accordingly).
+- (b) the relevant rail participant, or its rail personnel, may, in respect of that stock, exercise any of the functions or powers conferred on an occupier of land by the [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863) (and the provisions of that Act, except [section 26(1)](#DLM342291), apply accordingly).
 
 (5) The provisions of this section are in addition to, and not in substitution for, the provisions of the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926).
 
@@ -1909,7 +1910,7 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 (2) Nothing in this section confers on a road controlling authority or local authority the right to enter any railway infrastructure or railway premises for the purposes of maintaining a drain without the prior consent of the licensed access provider or railway premises owner, which may be granted on the terms and conditions that the licensed access provider or railway premises owner thinks fit.
 
-(3) For the purposes of subsection [(2)](#DLM342658), a licensed access provider or railway premises owner may not withhold consent in an emergency if doing so would be unreasonable.
+(3) For the purposes of subsection (2), a licensed access provider or railway premises owner may not withhold consent in an emergency if doing so would be unreasonable.
 
 1992 No 111 s 11
 
@@ -1921,16 +1922,16 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 (2) The licensed access provider or railway premises owner may require the person to execute a deed or agreement setting out the conditions subject to which the permission is granted.
 
-(3) Permission given under subsection [(1)](#DLM342659) is not negated by a change in the licensed access provider or railway premises owner.
+(3) Permission given under subsection (1) is not negated by a change in the licensed access provider or railway premises owner.
 
-(4) If a condition in a deed or agreement executed under subsection [(2)](#DLM342659) constitutes a charge, that charge must be reasonable.
+(4) If a condition in a deed or agreement executed under subsection (2) constitutes a charge, that charge must be reasonable.
 
 (5) Before granting a permission, the licensed access provider or railway premises owner must consult with any other rail participants who may be affected by the easement or work.
 
 (6) A licensed access provider or railway premises owner—
 
-- (a) may refuse to grant a permission sought under subsection [(1)](#DLM342659) only if the licensed access provider or railway premises owner has reasonable grounds to do so that relate to the carrying out or safety of rail activities; and
-- (b) may not charge any amount for considering or deciding on a permission sought under subsection [(1)](#DLM342659).
+- (a) may refuse to grant a permission sought under subsection (1) only if the licensed access provider or railway premises owner has reasonable grounds to do so that relate to the carrying out or safety of rail activities; and
+- (b) may not charge any amount for considering or deciding on a permission sought under subsection (1).
 
 (7) The rental (if any) from an easement granted to a public body on, over, or under a railway at a level crossing may be no more than nominal.
 
@@ -1947,19 +1948,19 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
   - (ii) make it difficult for a person engaged in the operation of a rail vehicle to distinguish a railway signal; or
 - (b) an electrical or radio or telecommunication signal or radiation may interfere with, or be mistaken for, a railway signal or communication.
 
-(2) If this section applies, a licensed access provider, or a person authorised by a licensed access provider for this purpose, may give written notice (in accordance with section [78](#DLM342663)) to the occupier or, if there is no occupier, the owner of the place where the fire, light, or structure is located, or from which the signal or radiation emanates, or to the person in charge of the fire, light, structure, signal, or radiation, directing that owner or person to, within 10 working days,—
+(2) If this section applies, a licensed access provider, or a person authorised by a licensed access provider for this purpose, may give written notice (in accordance with [section 78](#DLM342663)) to the occupier or, if there is no occupier, the owner of the place where the fire, light, or structure is located, or from which the signal or radiation emanates, or to the person in charge of the fire, light, structure, signal, or radiation, directing that owner or person to, within 10 working days,—
 
 - (a) take effective measures to extinguish, remove, or screen the fire, light, structure, signal, or radiation; and
 - (b) prevent from appearing in that place any similar fire, light, structure, signal, or radiation in the future.
 
-(3) Despite subsection [(2)](#DLM342660), notice is not required to be given in the case of an emergency.
+(3) Despite subsection (2), notice is not required to be given in the case of an emergency.
 
 (4) For the purposes of this section, **emergency** means—
 
 - (a) an actual or imminent danger to human health or safety; or
 - (b) a danger to the environment or chattels so significant that immediate action is required to remove the danger.
 
-1992 No 111 s 13; 1996 No 30 s [135](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384993)
+1992 No 111 s 13; 1996 No 30 [s 135](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384993)
 
 <a id="DLM342662"></a>
 
@@ -1971,13 +1972,13 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 - (b) divert, dam, or take away any part of the whole of the water of a river or stream, or alter the course of a river or stream; or
 - (c) discontinue or abandon the work when the licensed access provider or railway premises owner thinks fit.
 
-(2) If a person enters a place on behalf of a licensed access provider or railway premises owner under subsection [(1)](#DLM342662), the person must, as soon as practicable after entering the place,—
+(2) If a person enters a place on behalf of a licensed access provider or railway premises owner under subsection (1), the person must, as soon as practicable after entering the place,—
 
 - (a) identify himself or herself; and
 - (b) inform the occupier of the place of the entry; and
 - (c) specify the reasons for the entry.
 
-(3) A licensed access provider or railway premises owner may give written notice (in accordance with section [78](#DLM342663)) to the occupier or, if there is no occupier, to the owner of land abutting any railway infrastructure or railway premises that requires that person to do any of the following acts:
+(3) A licensed access provider or railway premises owner may give written notice (in accordance with [section 78](#DLM342663)) to the occupier or, if there is no occupier, to the owner of land abutting any railway infrastructure or railway premises that requires that person to do any of the following acts:
 
 - (a) to remove, lower, or trim, to the satisfaction of the licensed access provider or railway premises owner, any tree or hedge if, in the opinion of the licensed access provider or railway premises owner, the removal, lowering, or trimming is necessary to prevent damage to the railway infrastructure or railway premises or obstruction to the traffic on the railway concerned or to a channel, ditch, or drain associated with that railway:
 - (b) if, in the opinion of the licensed access provider or railway premises owner, a tree, hedge, fence, or wall is likely, by reason of its obstructing the view, to cause danger to traffic on the railway concerned,—
@@ -1991,23 +1992,23 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 #### 78 Notice requirements
 
-(1) A notice given under section [76(2)](#DLM342660) or section [77(3)](#DLM342662)—
+(1) A notice given under [section 76(2)](#DLM342660) or [section 77(3)](#DLM342662)—
 
-- (a) must inform the person concerned of the right to apply to a District Court for an order under subsection [(2)](#DLM342663); and
-- (b) may be given to that person in accordance with section [94(1)](#DLM342690), or by affixing it in some conspicuous place near the fire, light, structure, source of the signal or radiation, or land to which the notice relates.
+- (a) must inform the person concerned of the right to apply to a District Court for an order under subsection (2); and
+- (b) may be given to that person in accordance with [section 94(1)](#DLM342690), or by affixing it in some conspicuous place near the fire, light, structure, source of the signal or radiation, or land to which the notice relates.
 
-(2) Within 10 working days after a notice is given to a person under section [76(2)](#DLM342660) or section [77(3)](#DLM342662), the person may apply to a District Court for an order setting the notice aside.
+(2) Within 10 working days after a notice is given to a person under [section 76(2)](#DLM342660) or [section 77(3)](#DLM342662), the person may apply to a District Court for an order setting the notice aside.
 
 (3) On the hearing of the application, the District Court, whose decision is final, must determine whether the notice should be set aside.
 
 (4) If a District Court sets a notice aside, the notice is void.
 
-(5) If a notice given under section [76(2)](#DLM342660) is not set aside and the person concerned neglects, for a period of 10 working days, to extinguish, remove, or screen effectively the fire, light, structure, signal, or radiation specified in the notice, the licensed access provider may, after giving reasonable notice to that person,—
+(5) If a notice given under [section 76(2)](#DLM342660) is not set aside and the person concerned neglects, for a period of 10 working days, to extinguish, remove, or screen effectively the fire, light, structure, signal, or radiation specified in the notice, the licensed access provider may, after giving reasonable notice to that person,—
 
 - (a) enter the place where the fire, light, structure, or source of the signal or radiation is located and extinguish, remove, or screen it in a manner that does not cause unnecessary damage; and
 - (b) recover the expenses incurred in doing this as a debt due to the licensed access provider from that person.
 
-(6) If a notice given under section [77(3)](#DLM342662) is not set aside, and the person concerned neglects, for a period of 20 working days after the notice is given or, if an application has been made under subsection [(2)](#DLM342663), within 20 working days after the District Court makes its decision, to comply with the notice, the licensed access provider or railway premises owner or person entering on their behalf may, if reasonable notice is given to that person,—
+(6) If a notice given under [section 77(3)](#DLM342662) is not set aside, and the person concerned neglects, for a period of 20 working days after the notice is given or, if an application has been made under subsection (2), within 20 working days after the District Court makes its decision, to comply with the notice, the licensed access provider or railway premises owner or person entering on their behalf may, if reasonable notice is given to that person,—
 
 - (a) enter on the land and, without causing any unnecessary damage, carry out those acts necessary to comply with the notice; and
 - (b) recover the cost of doing so as a charge upon the land.
@@ -2018,12 +2019,12 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 #### 79 Compensation for damage
 
-(1) An owner of land is entitled to full compensation from a licensed access provider or railway premises owner who exercises a power under section [76](#DLM342660) or section [77](#DLM342662) (whether the exercise of the power is proper or improper, or normal or excessive) if—
+(1) An owner of land is entitled to full compensation from a licensed access provider or railway premises owner who exercises a power under [section 76](#DLM342660) or [section 77](#DLM342662) (whether the exercise of the power is proper or improper, or normal or excessive) if—
 
 - (a) no other provision for compensation is made under this Act or any other Act; and
 - (b) the land suffers damage as a result of the exercise of that power.
 
-(2) All claims for compensation under subsection [(1)](#DLM342664) must, unless settled by agreement, be determined in the manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and the provisions of that Act relating to compensation apply accordingly.
+(2) All claims for compensation under subsection (1) must, unless settled by agreement, be determined in the manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and the provisions of that Act relating to compensation apply accordingly.
 
 <a id="DLM342665"></a>
 
@@ -2033,7 +2034,7 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 #### 80 Rail vehicles have right of way
 
-(1) Except as provided in subsection [(2)](#DLM342666),—
+(1) Except as provided in subsection (2),—
 
 - (a) any rail operator (and any person responsible for the driving or control of a rail vehicle) is entitled to assume, for the purposes of determining the speed at which it is reasonable for a rail vehicle to travel past a station, level crossing, or elsewhere on a railway line, that all persons, animals, and vehicles not using the railway line will keep clear of the railway line; and
 - (b) neither a rail operator nor any other person is to be regarded as negligent merely because that rail operator or person acts on that assumption for that purpose.
@@ -2054,13 +2055,13 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 (2) When considering what is necessary for the protection of persons using the level crossing, the licensed access provider must consult with any other persons directly involved with the operation or management of the level crossing, including (but not limited to) a road controlling authority or adjacent landowner, with the objective of agreeing on the notices and warning devices to be erected.
 
-(3) Any agreement reached under subsection [(2)](#DLM342671) must be recorded in writing and specify—
+(3) Any agreement reached under subsection (2) must be recorded in writing and specify—
 
 - (a) the notices and warning devices required; and
 - (b) the parties who are to fund the installation and maintenance of the notices and warning devices; and
 - (c) the amount of each party's contribution.
 
-(4) For the purposes of subsection [(1)](#DLM342671), a warning device must be located within 5 m of the centre of the railway line unless the access provider and other persons directly involved with the operation or management of the level crossing agree otherwise.
+(4) For the purposes of subsection (1), a warning device must be located within 5 m of the centre of the railway line unless the access provider and other persons directly involved with the operation or management of the level crossing agree otherwise.
 
 (5) Despite any rule of law to the contrary, no access provider may be deemed negligent if that access provider fails to provide a warning device or notice at a level crossing for the purposes of—
 
@@ -2069,7 +2070,7 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 (6) No rail operator is liable in respect of any accident that may occur by reason of any failure of a warning device.
 
-(7) Nothing in subsection [(1)](#DLM342671) limits the general safety duties set out in section [7](#DLM342268).
+(7) Nothing in subsection (1) limits the general safety duties set out in [section 7](#DLM342268).
 
 1992 No 111 s 5
 
@@ -2079,16 +2080,16 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 (1) Despite anything in the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), this Act, or any other Act relating to the erection of gates across roads, the following provisions apply with respect to a railway line:
 
-- (a) except as provided in paragraph [(b)](#DLM342672), no person may erect or maintain a gate across the road at a level crossing within 100 m of the centre line of the railway line:
+- (a) except as provided in paragraph (b), no person may erect or maintain a gate across the road at a level crossing within 100 m of the centre line of the railway line:
 - (b) if there is no cattle stop at a level crossing, the licensed access provider for the railway line may, if the licensed access provider considers it appropriate, agree with the road controlling authority that has control of the road to allow a gate to be erected or maintained under the conditions that the licensed access provider thinks fit to impose in the interests of public safety:
 - (c) if there is a cattle stop at a level crossing,—
   - (i) no person may erect gates that enclose the railway line; and
   - (ii) that cattle stop may not be between the gate and the railway line if there are gates connected with the fencing that encloses the railway line:
 - (d) if a gate is erected in contravention of this Act, the licensed access provider for the railway line, or a person authorised for this purpose by the licensed access provider,—
-- (i) may remove the gate; and
-- (ii) may, by giving notice in accordance with section [78](#DLM342663), recover the cost of removing the gate from the person who erected it.
+  - (i) may remove the gate; and
+  - (ii) may, by giving notice in accordance with [section 78](#DLM342663), recover the cost of removing the gate from the person who erected it.
 
-(2) Despite section [4(1)](#DLM341575), for the purposes of subsection [(1)(c)](#DLM342672), **level crossing** includes private roads.
+(2) Despite [section 4(1)](#DLM341575), for the purposes of subsection (1)(c), **level crossing** includes private roads.
 
 1992 No 111 s 6
 
@@ -2118,7 +2119,7 @@ A decision of the Agency appealed against under section [68](#DLM342650) or sect
 
 (3) If a licensed access provider proposes to install or relocate a signal or sign used for rail traffic control that may confuse road users, the licensed access provider must consult the relevant road controlling authority before installing or relocating the signal or sign.
 
-(4) Nothing in subsection [(1)](#DLM342675) or subsection [(2)](#DLM342675) applies to a railway line operated solely for the use of light rail vehicles.
+(4) Nothing in subsection (1) or subsection (2) applies to a railway line operated solely for the use of light rail vehicles.
 
 1992 No 111 s 9
 
@@ -2152,7 +2153,7 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 - (a) his or her identity; and
 - (b) his or her authorisation to act on behalf of the licensed access provider.
 
-(3) In this section, **ordinary hours** of business means the hours of 8 am to 6 pm from Monday to Friday.
+(3) In this section, **ordinary hours of business**means the hours of 8 am to 6 pm from Monday to Friday.
 
 1992 No 111 s 16
 
@@ -2174,7 +2175,7 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 - (a) the local authority or other body or person that has jurisdiction over the road; and
 - (b) the owner of the pipe, telecommunications line, or electric line.
 
-(3) When prescribing any reasonable conditions under subsection [(2)](#DLM342680), the local authority or other body or person that has jurisdiction over the road, or the owner of the pipe, telecommunications line, or electric line must have regard to the following matters:
+(3) When prescribing any reasonable conditions under subsection (2), the local authority or other body or person that has jurisdiction over the road, or the owner of the pipe, telecommunications line, or electric line must have regard to the following matters:
 
 - (a) the safe and efficient flow of traffic (whether pedestrian or vehicular):
 - (b) the health and safety of any person who is, or class of persons who are, likely to be directly affected by the work on the road:
@@ -2184,32 +2185,32 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 - (f) the co-ordination of installation of other networks:
 - (g) the co-ordination with road construction work by the local authority or other person who has jurisdiction over that road.
 
-1992 No 111 s 17: 2001 No 103 s [119](../2001/103-telecommunications-act-2001.md#DLM127423)
+1992 No 111 s 17; 2001 No 103 [s 119](../2001/103-telecommunications-act-2001.md#DLM127423)
 
 <a id="DLM342681"></a>
 
 #### 88 Notice of alteration to railway lines or works on roads
 
-(1) Except as provided in subsection [(5)](#DLM342681), before a licensed access provider undertakes any work under the powers contained in section [87(1)](#DLM342680), the licensed access provider must give written notice of its intention to undertake the work to—
+(1) Except as provided in subsection (5), before a licensed access provider undertakes any work under the powers contained in [section 87(1)](#DLM342680), the licensed access provider must give written notice of its intention to undertake the work to—
 
 - (a) the local authority or other body or person that has jurisdiction over the road to which the work relates; and
 - (b) the owner of a pipe, telecommunications line, or electric line that is constructed in, on, along, over, across, or under that road and that is affected, or is likely to be affected, by the work.
 
-(2) A notice under subsection [(1)](#DLM342681) must specify—
+(2) A notice under subsection (1) must specify—
 
 - (a) the location of the proposed work; and
 - (b) the nature of the work to be undertaken; and
 - (c) the reasons for the work; and
 - (d) the timing and duration of the work.
 
-(3) Within 10 working days after the receipt of a notice given under subsection [(1)](#DLM342681), the person who is given the notice must give written notice to the licensed access provider of any conditions imposed under section [87(2)](#DLM342680).
+(3) Within 10 working days after the receipt of a notice given under subsection (1), the person who is given the notice must give written notice to the licensed access provider of any conditions imposed under [section 87(2)](#DLM342680).
 
-(4) If a person who is given a notice under subsection [(1)](#DLM342681) fails to give written notice to the licensed access provider of any conditions imposed under section [87(2)](#DLM342680) within the period referred to in subsection [(3)](#DLM342681),—
+(4) If a person who is given a notice under subsection (1) fails to give written notice to the licensed access provider of any conditions imposed under [section 87(2)](#DLM342680) within the period referred to in subsection (3),—
 
 - (a) no conditions may be imposed; and
 - (b) the licensed access provider may commence work.
 
-(5) If work is rendered urgent and necessary by defective equipment, or other emergency, an infrastructure owner or licensed access provider is excused from complying with the requirements of subsection [(1)](#DLM342681) before the commencement of the work, but must give the notice required by that subsection as soon as practicable after the commencement of the work.
+(5) If work is rendered urgent and necessary by defective equipment, or other emergency, an infrastructure owner or licensed access provider is excused from complying with the requirements of subsection (1) before the commencement of the work, but must give the notice required by that subsection as soon as practicable after the commencement of the work.
 
 1992 No 111 s 18
 
@@ -2217,13 +2218,13 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 #### 89 Appeals in relation to conditions imposed
 
-(1) An infrastructure owner or licensed access provider has a right to appeal to a District Court against all or any of the conditions imposed under section [87(2)](#DLM342680).
+(1) An infrastructure owner or licensed access provider has a right to appeal to a District Court against all or any of the conditions imposed under [section 87(2)](#DLM342680).
 
 (2) An appeal must be made by giving notice of an appeal within 40 working days after the date of notification of the conditions imposed.
 
 (3) In its determination of an appeal under this section, a District Court may confirm or modify or cancel all or any of the conditions imposed.
 
-(4) Subject to section [90](#DLM342683), the decision of a District Court on an appeal under this section is final.
+(4) Subject to [section 90](#DLM342683), the decision of a District Court on an appeal under this section is final.
 
 1992 No 111 ss 20, 21
 
@@ -2231,11 +2232,11 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 #### 90 Appeals on questions of law
 
-(1) If a party to an appeal under section [89](#DLM342682) is dissatisfied with the decision of the District Court as being erroneous in point of law, that party may appeal to the High Court by way of case stated for the opinion of the High Court on the question of law only.
+(1) If a party to an appeal under [section 89](#DLM342682) is dissatisfied with the decision of the District Court as being erroneous in point of law, that party may appeal to the High Court by way of case stated for the opinion of the High Court on the question of law only.
 
-(2) The High Court Rules and sections [74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), with all necessary modifications, apply to an appeal under subsection [(1)](#DLM342683) as if it were an appeal under section [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
-(3) The provisions of Part [4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (including the other provisions of that Act that are applied in that Part), so far as they refer to appeals by way of case stated on questions of law only, apply, so far as they are applicable and with all necessary modifications, to an appeal under this section.
+(3) The provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), so far as they refer to appeals by way of case stated on questions of law only, apply, so far as they are applicable and with all necessary modifications, to an appeal under this section.
 
 1992 No 111 s 22
 
@@ -2245,12 +2246,12 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 (1) Despite anything in this Act or in any other enactment, no local authority or other body or person that has jurisdiction over a road may require the payment by, or on behalf of, an infrastructure owner or licensed access provider or rail premises owner of any amount of, or in the nature of, rent in respect of any railway infrastructure or railway premises constructed or placed in, on, along, over, across, or under that road.
 
-(2) Nothing in subsection [(1)](#DLM342684) applies in respect of—
+(2) Nothing in subsection (1) applies in respect of—
 
 - (a) a rate or charge levied under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393); or
 - (b) any shops in, on, over, or under any railway premises.
 
-(3) In this section, **road** includes a motorway within the meaning of section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989.
+(3) In this section, **road** includes a motorway within the meaning of [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989.
 
 1992 No 111 s 23
 
@@ -2270,10 +2271,10 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 (1) A person who—
 
-- (a) fails to comply with section [73](#DLM342657) commits an offence and is liable on summary conviction to a fine not exceeding $10,000:
-- (b) fails to comply with any of sections [82](#DLM342672), [83](#DLM342674), [84](#DLM342675), [87](#DLM342680), or [88](#DLM342681) commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+- (a) fails to comply with [section 73](#DLM342657) commits an offence and is liable on summary conviction to a fine not exceeding $10,000:
+- (b) fails to comply with any of [sections 82](#DLM342672), [83](#DLM342674), [84](#DLM342675), [87](#DLM342680), or [88](#DLM342681) commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
 
-(2) In addition to a fine imposed under subsection [(1)](#DLM342687), the court may make any order relating to compensation that it thinks fit.
+(2) In addition to a fine imposed under subsection (1), the court may make any order relating to compensation that it thinks fit.
 
 <a id="DLM342688"></a>
 
@@ -2307,7 +2308,7 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 (3) To avoid doubt, a notice may be in electronic form.
 
-1989 No 74 s [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <a id="DLM342691"></a>
 
@@ -2315,7 +2316,7 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 An information for an offence against this Act may be laid only by the Agency or an enforcement officer.
 
-1989 No 74 s [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2330,11 +2331,11 @@ An information for an offence against this Act may be laid only by the Agency or
 In any proceedings for an offence against this Act,—
 
 - (a) any licence or other rail document issued under this Act or rules may be proved by the production of a copy of the licence or rail document certified to be correct and signed by an officer of the Agency authorised in that capacity by the Agency:
-- (b) evidence of the contents of the register maintained under section [20](#DLM342283) may be given by a certificate signed by an officer of the Agency authorised in that capacity by the Agency, and every certificate is sufficient evidence of the matters stated in it unless the contrary is proved:
+- (b) evidence of the contents of the register maintained under [section 20](#DLM342283) may be given by a certificate signed by an officer of the Agency authorised in that capacity by the Agency, and every certificate is sufficient evidence of the matters stated in it unless the contrary is proved:
 - (c) the production of a certificate signed by an officer of the Agency authorised in that capacity by the Agency to the effect that on a specified date a person was or was not the holder of a licence or other rail document is sufficient evidence of the matter certified unless the contrary is proved:
 - (d) until the contrary is proved, it is presumed that a document purporting to have been certified or a certificate purporting to have been given under this section has been certified or given by an officer of the Agency authorised in that capacity by the Agency to certify documents or give certificates under this section.
 
-1989 No 74 s [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2351,7 +2352,7 @@ In any proceedings for an offence against this Act,—
 
 All fees and other money (not being fines, infringement fees, or other penalties) received or recovered for the purposes of this Act must be paid or credited to the Authority.
 
-1989 No 74 s [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+1989 No 74 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 ### Infringement offences
 
@@ -2362,9 +2363,9 @@ All fees and other money (not being fines, infringement fees, or other penalties
 (1) If a person is alleged to have committed an infringement offence, that person may either—
 
 - (a) be proceeded against summarily for the alleged offence; or
-- (b) be served with an infringement notice as provided in section [99](#DLM342696).
+- (b) be served with an infringement notice as provided in [section 99](#DLM342696).
 
-(2) Despite anything in section [21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), leave of a District Court Judge or Registrar to lay an information is not necessary if the enforcement authority proceeds with an infringement offence summarily.
+(2) Despite anything in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary if the enforcement authority proceeds with an infringement offence summarily.
 
 <a id="DLM342696"></a>
 
@@ -2378,7 +2379,7 @@ All fees and other money (not being fines, infringement fees, or other penalties
 - (b) by sending it, or a copy of it, by post addressed to that person at that person's last known place of residence or business or postal address; or
 - (c) if that person is a holder of a rail document, by serving it, or a copy of it, by post on that person at that person's last address for service provided with respect to that rail document.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under subsection [(2)(b)](#DLM342696) or [(c)](#DLM342696) is to be treated as having been served on the person 7 days after the date on which it was posted.
+(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under subsection (2)(b) or (c) is to be treated as having been served on the person 7 days after the date on which it was posted.
 
 (4) An infringement notice must be in the prescribed form and must inform the person to whom it is issued that—
 
@@ -2391,7 +2392,7 @@ All fees and other money (not being fines, infringement fees, or other penalties
 
 (5) Different forms of infringement notices may be prescribed for different kinds of infringement notices.
 
-1998 No 110 s [139](../1998/110-land-transport-act-1998.md#DLM435155)
+1998 No 110 [s 139](../1998/110-land-transport-act-1998.md#DLM435155)
 
 <a id="DLM342697"></a>
 
@@ -2406,7 +2407,7 @@ All fees and other money (not being fines, infringement fees, or other penalties
 - (c) the amount of the infringement fee specified for the alleged infringement offence; and
 - (d) the address of the place where the infringement fee may be paid; and
 - (e) the time within which the infringement fee may be paid; and
-- (f) a summary of the provisions of section [21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and
+- (f) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
 - (g) a statement of the right of the person served with the reminder notice to request a hearing; and
 - (h) a statement of the consequences if the person served with the notice—
   - (i) does not pay the infringement fee; or
@@ -2420,21 +2421,21 @@ All fees and other money (not being fines, infringement fees, or other penalties
 
 (1) The infringement fee payable in respect of an infringement offence is the appropriate infringement fee prescribed in respect of that infringement offence under this Act.
 
-(2) If an infringement fee is paid to an enforcement authority other than the police, the enforcement authority must give the Commissioner of Police the particulars of the payment and the relevant infringement offence as the Commissioner of Police requires.
+(2) If an infringement fee is paid to an enforcement authority other than the Police, the enforcement authority must give the Commissioner of Police the particulars of the payment and the relevant infringement offence as the Commissioner of Police requires.
 
 (3) All infringement fees received under this Act by an enforcement authority, or recovered under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of an infringement offence under this Act, must be paid into the Crown Bank Account.
 
-(4) Despite subsection [(3)](#DLM342698), the enforcement authority may retain the portion of the infringement fees so received that the Minister of Finance approves as being the expenses incidental to their collection.
+(4) Despite subsection (3), the enforcement authority may retain the portion of the infringement fees so received that the Minister of Finance approves as being the expenses incidental to their collection.
 
-(5) For the purposes of subsection [(4)](#DLM342698), the Minister of Finance may approve the retention of different portions of different infringement fees.
+(5) For the purposes of subsection (4), the Minister of Finance may approve the retention of different portions of different infringement fees.
 
-1998 No 110 s [141](../1998/110-land-transport-act-1998.md#DLM435158)
+1998 No 110 [s 141](../1998/110-land-transport-act-1998.md#DLM435158)
 
 <a id="DLM342699"></a>
 
 #### 102 Appointment of enforcement officers
 
-For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant, appoint an employee of the Agency to be an enforcement officer.
+For the purposes of [sections 98 to 101](#DLM342695), the Agency may, by warrant, appoint an employee of the Agency to be an enforcement officer.
 
 <details><summary>Amendment history</summary>
 
@@ -2452,9 +2453,9 @@ For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant
 
 (2) The Railway Safety and Corridor Management Act Commencement Order 1996 is revoked.
 
-(3) The Acts specified in Schedule [1](#DLM343110) are consequentially amended in the manner specified in that schedule.
+(3) The Acts specified in [Schedule 1](#DLM343110) are consequentially amended in the manner specified in that schedule.
 
-(4) The regulations specified in Schedule [2](#DLM343151) are consequentially amended in the manner indicated in that schedule.
+(4) The regulations specified in [Schedule 2](#DLM343151) are consequentially amended in the manner indicated in that schedule.
 
 <a id="DLM343102"></a>
 
@@ -2462,16 +2463,20 @@ For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant
 
 (1) The following enactments are hereby repealed:
 
-- (a) Part [14](../1981/35-public-works-act-1981.md#DLM47767) (comprising sections [175 to 183](../1981/35-public-works-act-1981.md#DLM47770)) of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426):
+- (a) [Part 14](../1981/35-public-works-act-1981.md#DLM47767) (comprising [sections 175 to 183](../1981/35-public-works-act-1981.md#DLM47770)) of the Public Works Act 1981:
 - (b) sections 44 and 45 of the Public Works Amendment Act 1988, and the heading above section 44 of that Act.
 
-(2) Subsection [(1)](#DLM343102) comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different paragraphs of that subsection into force on different dates.
+(2) Subsection (1) comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different paragraphs of that subsection into force on different dates.
 
 1992 No 111 s 28
 
+OIC
+
+[Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
+
 <a id="DLM343103"></a>
 
-#### 105 Issue of licences to persons holding rail service licences under [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+#### 105 Issue of licences to persons holding rail service licences under Transport Services Licensing Act 1989
 
 (1) This section applies to a person who, immediately before the commencement of this Act,—
 
@@ -2485,11 +2490,11 @@ For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant
   - (ii) if the person is an access provider, the location, length, and gauge of the track used by that person, and the location and extent of that person's train control activities; and
 - (b) not later than 11 months after the commencement of this Act, apply for a licence under this Act.
 
-(3) However, if section [109(2)](#DLM343107) applies, that person must comply with the requirements of subsection [(2)](#DLM343103) no later than 1 month after a licence is granted under section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
+(3) However, if [section 109(2)](#DLM343107) applies, that person must comply with the requirements of subsection (2) no later than 1 month after a licence is granted under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989.
 
-(4) The Agency must issue an interim licence to a person who has provided a written statement specified in subsection [(2)(a)](#DLM343103) not later than 10 working days after receipt of that statement.
+(4) The Agency must issue an interim licence to a person who has provided a written statement specified in subsection (2)(a) not later than 10 working days after receipt of that statement.
 
-(5) The interim licence specified in subsection [(4)](#DLM343103)—
+(5) The interim licence specified in subsection (4)—
 
 - (a) may apply to a rail participant's activities as—
   - (i) a rail operator; or
@@ -2497,16 +2502,16 @@ For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant
   - (iii) both; and
 - (b) must include the same conditions as the person's rail service licence granted under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); and
 - (c) expires 24 months after the commencement of this Act or when an application for a licence under this Act is granted (whichever is the sooner); and
-- (d) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under section [17](#DLM342280).
+- (d) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under [section 17](#DLM342280).
 
-(6) Despite subsection [(5)(c)](#DLM343103), the Agency may extend the expiration date of an interim licence if the Agency considers it appropriate.
+(6) Despite subsection (5)(c), the Agency may extend the expiration date of an interim licence if the Agency considers it appropriate.
 
-(7) If a person has been issued an interim licence under subsection [(4)](#DLM343103), the person's approved safety system under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) is deemed to be that person's approved safety case for the purposes of this Act until the expiry of the interim licence under subsection [(5)(c)](#DLM343103).
+(7) If a person has been issued an interim licence under subsection (4), the person's approved safety system under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) is deemed to be that person's approved safety case for the purposes of this Act until the expiry of the interim licence under subsection (5)(c).
 
 (8) A rail service licence granted under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)—
 
-- (a) continues in effect for a period of 2 months after the commencement of this Act or until the Agency issues an interim licence under subsection [(4)](#DLM343103) (whichever is the sooner); and
-- (b) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under section [17](#DLM342280).
+- (a) continues in effect for a period of 2 months after the commencement of this Act or until the Agency issues an interim licence under subsection (4) (whichever is the sooner); and
+- (b) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under [section 17](#DLM342280).
 
 <details><summary>Amendment history</summary>
 
@@ -2519,7 +2524,7 @@ For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant
 
 <a id="DLM343104"></a>
 
-#### 106 Provisions relating to persons requiring licences who do not hold rail service licences under [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+#### 106 Provisions relating to persons requiring licences who do not hold rail service licences under Transport Services Licensing Act 1989
 
 (1) This section applies to a person who, at the date of commencement of this Act,—
 
@@ -2535,12 +2540,12 @@ For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant
   - (iii) any details that may be required by the regulations by which that person was prescribed to be a rail participant; and
 - (b) not later than 8 months after the commencement of this Act, apply for a licence under this Act.
 
-(3) The Agency must issue an interim licence to a person who has provided the written statement specified in subsection [(2)(a)](#DLM343104) not later than 10 working days after receipt of that statement.
+(3) The Agency must issue an interim licence to a person who has provided the written statement specified in subsection (2)(a) not later than 10 working days after receipt of that statement.
 
-(4) An interim licence issued under subsection [(3)](#DLM343104)—
+(4) An interim licence issued under subsection (3)—
 
 - (a) expires 18 months after the commencement of this Act or when an application for a licence under this Act is granted (whichever is the sooner); and
-- (b) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under section [17](#DLM342280).
+- (b) may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under [section 17](#DLM342280).
 
 <details><summary>Amendment history</summary>
 
@@ -2551,25 +2556,25 @@ For the purposes of sections [98 to 101](#DLM342695), the Agency may, by warrant
 
 <a id="DLM343105"></a>
 
-#### 107 Safety audits under [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+#### 107 Safety audits under Transport Services Licensing Act 1989
 
 A safety audit report must be completed as if the relevant provisions of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) had not been repealed if, on the date of commencement of this Act, a safety auditor has commenced, but not completed,—
 
-- (a) a regular safety audit report under section [39F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); or
-- (b) a special safety audit under section [39N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
+- (a) a regular safety audit report under [section 39F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989; or
+- (b) a special safety audit under [section 39N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989.
 
 <a id="DLM343106"></a>
 
-#### 108 Decisions of Agency under [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+#### 108 Decisions of Agency under Transport Services Licensing Act 1989
 
 (1) If the Agency made a decision in respect of a rail participant under a provision of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) that has been repealed by this Act, that decision continues to have effect as if the provisions under which it was made had not been repealed.
 
 (2) A decision-making process commenced under the provisions of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) must continue under that Act if—
 
 - (a) the Agency has notified a rail participant of a proposed decision to—
-  - (i) require a variation of an approved safety system under section [6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); or
-  - (ii) revoke a rail service licence under section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); or
-  - (iii) impose conditions on or suspend a rail service licence under section [39D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); and
+  - (i) require a variation of an approved safety system under [section 6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989; or
+  - (ii) revoke a rail service licence under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989; or
+  - (iii) impose conditions on or suspend a rail service licence under [section 39D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989; and
 - (b) the final determination of that decision is still pending at the date of commencement of this Act.
 
 <details><summary>Amendment history</summary>
@@ -2582,390 +2587,208 @@ A safety audit report must be completed as if the relevant provisions of the [Tr
 
 <a id="DLM343107"></a>
 
-#### 109 Applications under [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+#### 109 Applications under Transport Services Licensing Act 1989
 
-(1) If a person has made an application for a rail service licence under section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) that is pending at the date of commencement of this Act, that application must be treated as an application under that Act.
+(1) If a person has made an application for a rail service licence under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 that is pending at the date of commencement of this Act, that application must be treated as an application under that Act.
 
-(2) A licence granted under section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) in accordance with this provision must, for the purpose of section [105](#DLM343103), be treated as a licence that was held immediately before the commencement of this Act.
+(2) A licence granted under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 in accordance with this provision must, for the purpose of [section 105](#DLM343103), be treated as a licence that was held immediately before the commencement of this Act.
 
-(3) If subsection [(2)](#DLM343107) applies, despite anything in section [105(2)](#DLM343103), the person must comply with the requirements of section [105(2)](#DLM343103) not later than 1 month after a licence is granted under section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
+(3) If subsection (2) applies, despite anything in [section 105(2)](#DLM343103), the person must comply with the requirements of section 105(2) not later than 1 month after a licence is granted under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989.
 
 <a id="DLM343108"></a>
 
-#### 110 Court proceedings under [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+#### 110 Court proceedings under Transport Services Licensing Act 1989
 
 A proceeding commenced under a provision of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) that is pending or in progress immediately before the repeal of that provision by this Act may be continued, completed, or enforced (as the case may require) as if that provision had not been repealed.
 
 <a id="DLM343109"></a>
 
-#### 111 Application of [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) to licences issued under this Act
+#### 111 Application of Transport Services Licensing Act 1989 to licences issued under this Act
 
 (1) The [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) apply, with all necessary modifications, to licences issued under this Act, except that—
 
-- (a) regulations [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if every reference to a transport service licence issued under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) were a reference to a licence to carry out rail activities issued under this Act:
-- (b) regulation [7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if the reference to a rail service licence were a reference to a licence to carry out activities as an access provider or rail operator under this Act:
-- (c) item 2 in column 2 of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if the reference to a rail service licence were a reference to a licence to carry out rail service activities under this Act:
-- (d) in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), every reference to—
+- (a) [regulations 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if every reference to a transport service licence issued under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) were a reference to a licence to carry out rail activities issued under this Act:
+- (b) [regulation 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if the reference to a rail service licence were a reference to a licence to carry out activities as an access provider or rail operator under this Act:
+- (c) item 2 in column 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if the reference to a rail service licence were a reference to a licence to carry out rail service activities under this Act:
+- (d) in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), every reference to—
   - (i) a rail service licence must be read as if it were a reference to a licence to carry out activities as a rail operator under this Act:
   - (ii) a rail service vehicle or rail service vehicles must be read as if it were a reference to a rail vehicle or rail vehicles, as the case may be.
 
-(2) Regulation [9(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) of the [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) has effect as if it were a regulation made under section [59](#DLM342639) exempting the rail participant referred to in that regulation from complying with Parts [1](#DLM341573) and [2](#DLM342266).
+(2) [Regulation 9(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) of the Transport Services Licensing Regulations 1989 has effect as if it were a regulation made under [section 59](#DLM342639) exempting the rail participant referred to in that regulation from complying with [Parts 1](#DLM341573) and [2](#DLM342266).
 
 (3) This section expires on a date specified by Order in Council.
+
+OIC
+
+[Railways Act 2005](#DLM341567)
+
+Expiry — section 111
 
 <a id="DLM343110"></a>
 
 ## Schedule 1 Acts consequentially amended
 
-s [103(3)](#DLM343101)
+[s 103(3)](#DLM343101)
 
-<a id="DLM343111"></a>
+<a id="DLM1926105"></a>
 
-###### [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122)
+#### Electricity Act 1992 (1992 No 122)
 
-Repeal the definition of **level crossing** in section [2(1)](../1992/122-electricity-act-1992.md#DLM281866) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1992/122-electricity-act-1992.md#DLM281857).*
 
-> **level crossing** has the same meaning as in section 4(1) of the Railways Act 2005
+<a id="DLM1926106"></a>
 
-.
+#### Gas Act 1992 (1992 No 124)
 
-<a id="DLM343114"></a>
+*Amendment(s) incorporated in the [Act(s)](../1992/124-gas-act-1992.md#DLM285411).*
 
-###### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
+<a id="DLM1926107"></a>
 
-Repeal the definition of **level crossing** in section [2(1)](../1992/124-gas-act-1992.md#DLM285420) and substitute:
+#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
-> **level crossing** has the same meaning as in section 4(1) of the Railways Act 2005
+*Amendment(s) incorporated in the [Act(s)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).*
 
-.
+<a id="DLM1926108"></a>
 
-<a id="DLM343117"></a>
+#### Land Transport Act 1998 (1998 No 110)
 
-###### [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (1996 No 30)
+*Amendment(s) incorporated in the [Act(s)](../1998/110-land-transport-act-1998.md#DLM433612).*
 
-Insert, after the definition of **lifecycle** in section [2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228):
+<a id="DLM1926109"></a>
 
-> **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
+#### Land Transport Management Act 2003 (2003 No 118)
 
-.
+*Amendment(s) incorporated in the [Act(s)](../2003/118-land-transport-management-act-2003.md#DLM226229).*
 
-Repeal the definitions of **rail service vehicle** and **light service vehicle** in section [2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) and substitute:
+<a id="DLM1926110"></a>
 
-> **rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
+#### Local Government Act 1974 (1974 No 66)
 
-.
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531).*
 
-Omit from the definition of **railway line** in section [2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) the words “section 2(1) of the Transport Services Licensing Act 1989” and substitute the words “section 4(1) of the Railways Act 2005”.
+<a id="DLM1926111"></a>
 
-Omit from section [97(c)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) and [(d)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) the words “rail service vehicle” and substitute in each case the words “rail vehicle”.
+#### Local Government (Rating) Act 2002 (2002 No 6)
 
-<a id="DLM343122"></a>
+*Amendment(s) incorporated in the [Act(s)](../2002/6-local-government-rating-act-2002.md#DLM131393).*
 
-###### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
+<a id="DLM1926112"></a>
 
-Insert in paragraph (a) of the definition of **Land Transport Register** in section 2(1), after the words “this Act”, the words “, the Railways Act 2005,”.
+#### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
-Insert, after the definition of **licensed** in section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619):
+*Amendment(s) incorporated in the [Act(s)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005).*
 
-> **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
+<a id="DLM1926113"></a>
 
-.
+#### Privacy Act 1993 (1993 No 28)
 
-Insert in the definition of **premises** in section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619), after the word “vehicle,”, the words “rail vehicle,”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
-Repeal the definitions of **rail service operator** and **rail service vehicle** in section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) and substitute:
+<a id="DLM1926114"></a>
 
-> **rail operator** has the same meaning as in section 4(1) of the Railways Act 2005
->
-> **rail participant** has the same meaning as in section 4(1) of the Railways Act 2005
->
-> **rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
-.
+*Amendment(s) incorporated in the [Act(s)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).*
 
-Add to paragraph (c) of the definition of **vehicle** in section 2(1):
+<a id="DLM1926115"></a>
 
-> - (x) any rail vehicle:
+#### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
-.
+*Amendment(s) incorporated in the [Act(s)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710).*
 
-Insert in section [4(3)](../1998/110-land-transport-act-1998.md#DLM434507), after the words “A participant”, the words “, other than a rail participant,”.
+<a id="DLM1926116"></a>
 
-Add to section [22](../1998/110-land-transport-act-1998.md#DLM434540):
+#### Transport Act 1962 (1962 No 135)
 
-> (8) This section does not apply to a rail vehicle unless that vehicle is a light rail vehicle.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).*
 
-Omit from section [113(1)(a)](../1998/110-land-transport-act-1998.md#DLM435099) the expression “Railway Safety and Corridor Management Act 1992” and substitute the expression “Railways Act 2005”.
+<a id="DLM1926117"></a>
 
-Omit from section [129(1)](../1998/110-land-transport-act-1998.md#DLM435132) the words “(other than a rail service vehicle)”.
+#### Transport Services Licensing Act 1989 (1989 No 74)
 
-Omit from the heading to section [130](../1998/110-land-transport-act-1998.md#DLM435134) the words “rail service vehicles and”.
-
-Omit from section [130(1)(a)](../1998/110-land-transport-act-1998.md#DLM435134) and [(2)](../1998/110-land-transport-act-1998.md#DLM435134) the words “rail service vehicle” wherever they appear and substitute in each case the words “rail vehicle”.
-
-Omit from section [130(2)(b)](../1998/110-land-transport-act-1998.md#DLM435134) the words “rail service operator” and substitute the words “rail operator”.
-
-Omit from section [130(3)(a)](../1998/110-land-transport-act-1998.md#DLM435134) the word “train” and substitute the words “rail vehicle”.
-
-Insert in section [131(1)(a)(i)](../1998/110-land-transport-act-1998.md#DLM435139), after the words “unloads the vehicle”, the words “or a rail operator loads or unloads a rail vehicle”.
-
-Insert in section [131(1)(a)(ii)](../1998/110-land-transport-act-1998.md#DLM435139), after the words “transport service vehicle” in both places where they appear, the words “or a rail vehicle”.
-
-Insert in section [131(2)](../1998/110-land-transport-act-1998.md#DLM435139), after the word “vehicle”, the words “or rail vehicle”.
-
-Insert in section [148(3)](../1998/110-land-transport-act-1998.md#DLM435172), after the word “vehicle” wherever it appears, the words “or rail vehicle”.
-
-Add to section [148](../1998/110-land-transport-act-1998.md#DLM435172):
-
-> (4) With respect to subsection (3), the definition of **load** in section 2(1) must be read as if the references to a vehicle or vehicles in that definition were references to a rail vehicle or rail vehicles, as the case may be.
-
-Insert in section [158(a)(ix)](../1998/110-land-transport-act-1998.md#DLM435188), after the words “land transport system” wherever they appear, the words “(other than the rail transport system)”.
-
-Insert in section [159(1)(i)](../1998/110-land-transport-act-1998.md#DLM435192), after the words “land transport system” wherever they appear, the words “(other than the rail transport system)”.
-
-Insert in section [166(1)](../1998/110-land-transport-act-1998.md#DLM435404), after the word “vehicle,”, the words “rail vehicle,”.
-
-Insert in section [168(1)(a)](../1998/110-land-transport-act-1998.md#DLM435411), after the expression “Transport Services Licensing Act 1989,”, the expression “the Railways Act 2005,”.
-
-Repeal section [168(5)](../1998/110-land-transport-act-1998.md#DLM435411).
-
-Add to section [197](../1998/110-land-transport-act-1998.md#DLM435495):
-
-> (5) In this section, **land transport document** includes a rail document as defined in section 4(1) of the Railways Act 2005.
-
-Insert, after section [213](../1998/110-land-transport-act-1998.md#DLM435649):
-
-> #### 213A Public right of way at level crossings
->
-> (1) At a level crossing, the public right of way at the crossing—
->
-> - (a) ceases whenever a rail vehicle on the railway line is approaching and is within a distance of 800 m from the crossing; and
-> - (b) at all other times, extends only to the right of crossing the railway line with all convenient speed, but not to stopping or remaining on it.
->
-> (2) In this section, **level crossing** has the same meaning as in section 4(1) of the Railways Act 2005.
-
-<a id="DLM343134"></a>
-
-###### [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (2003 No 118)
-
-Add to the definition of **public transport service** in section [5](../2003/118-land-transport-management-act-2003.md#DLM226238) the word “; or” and also add:
-
-> - (c) rail vehicles as defined in section 4(1) of the Railways Act 2005.
-
-<a id="DLM343135"></a>
-
-###### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
-
-Insert, after section [341](../1974/66-local-government-act-1974.md#DLM420499):
-
-> #### 341A Contribution to cost of railway, subway, or bridge
->
-> (1) A controlling authority or local authority, or any 2 or more of those authorities, may agree with an infrastructure owner to—
->
-> - (a) the construction and maintenance by the infrastructure owner of a subway under, or a bridge over, a railway, or a railway bridge over a road, that is within the district of the controlling authority or local authority; and
-> - (b) the payment by the controlling authority or local authority of the whole or part of the cost of that construction and maintenance.
->
-> (2) An agreement may be entered into with respect to any existing or proposed subway or bridge.
->
-> (3) A controlling authority or local authority that is authorised by this section to pay in whole or in part the cost of the construction of a subway, bridge, or railway bridge may agree with an infrastructure owner (and is deemed to always have had the power to agree) that—
->
-> - (a) the payment must be made by instalments extending over a period of not more than 10 years; and
-> - (b) interest at a rate agreed on (if any) must be paid on any unpaid balance of that cost.
->
-> (4) Every controlling authority and local authority has all the powers that are reasonably necessary or expedient to enable them to carry out functions or duties conferred or imposed under section 83 of the Railways Act 2005 or this section, including (without limitation) the power to enter into agreements with an infrastructure owner to provide for the maintenance of any footbridge or pedestrian subway.
->
-> (5) In this section, **infrastructure owner** has the same meaning as in section 4(1) of the Railways Act 2005.
->
-> 1992 No 111 s 10
-
-<a id="DLM343138"></a>
-
-###### [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) (2002 No 6)
-
-Repeal the definition of **railway line** in clause 1 of the Notes to Schedule [1](../2002/6-local-government-rating-act-2002.md#DLM133512) and substitute:
-
-> **railway line** has the same meaning as in section 4(1) of the Railways Act 2005
-
-.
-
-<a id="DLM343141"></a>
-
-###### [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) (1981 No 119)
-
-Omit from the heading to section [119A](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58271) the word “road”.
-
-Insert in section [119A](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58271), after the expression “Transport Services Licensing Act 1989,”, the expression “the Railways Act 2005,”.
-
-<a id="DLM343142"></a>
-
-###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
-
-Add to the item in Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) relating to the “Land Transport Safety Authority Records”:
-
-Rail licensing register A national register of all licences under the Railways Act 2005 Police
-
-<a id="DLM343143"></a>
-
-###### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
-
-Repeal the definition of **rail service operator** in section [326A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292826) and substitute:
-
-> **rail operator** has the same meaning as in section 4(1) of the Railways Act 2005
-
-.
-
-Repeal the definition of **railway line** in section [326A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292826) and substitute:
-
-> **railway line** has the same meaning as in section 4(1) of the Railways Act 2005
-
-.
-
-Omit from section [326B(4)(f)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292851) the words “rail service operator” and substitute the words “rail operator”.
-
-Omit from section [326B(5)(b)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292851) the words “section 12 of the Railway Safety and Corridor Management Act 1992” and substitute the words “section 75 of the Railways Act 2005”.
-
-<a id="DLM343148"></a>
-
-###### [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710) (1990 No 99)
-
-Repeal paragraph (b) of the definition of **accident** in section 2 and substitute:
-
-> - (b) in relation to rail transport, has the same meaning as in section 4(1) of the Railways Act 2005; and
-
-.
-
-Repeal paragraph (b) of the definition of **incident** in section 2 and substitute:
-
-> - (b) in relation to rail transport, has the same meaning as in section 4(1) of the Railways Act 2005; and
-
-.
-
-Repeal the definition of **rail service vehicle** in section 2.
-
-Omit from the definition of **transport related thing** in section 2 the words “rail service vehicle” and substitute the words “rail vehicle”.
-
-Omit from section [8(2)(f)(ii)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219795) the words “section 39C of the Transport Services Licensing Act 1989” and substitute the words “section 13(4) of the Railways Act 2005”.
-
-Omit from section [9(1)(b)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221802) the word “service”.
-
-Omit from section [13(1)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221830), [(4)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221830), [(5)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221830), and [(6)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221830) the words “section 39C of the Transport Services Licensing Act 1989” and substitute in each case the words “section 13(4) of the Railways Act 2005”.
-
-Omit from section [13(3)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221830) the word “service”.
-
-<a id="DLM343149"></a>
-
-###### [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (1962 No 135)
-
-Repeal the definitions of **railway line** and **rail service vehicle** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).
-
-Repeal section [30(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).
-
-Omit from section [70B(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “any rail service vehicle, or in respect of”.
-
-<a id="DLM343150"></a>
-
-###### [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) (1989 No 74)
-
-Repeal the definitions of **accident**, **approved safety system**, **incident**, **light rail vehicle**, **proposed safety system**, **railway line**, **rail service**, **rail service operator**, and **rail service vehicle** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Omit from paragraph (a) of the definition of **transport service** in section 2(1) the words “rail service,”.
-
-Repeal paragraph (c) of the definition of **transport service licence** in section 2(1).
-
-Omit from the definition of **transport service vehicle** in section 2(1) the words “rail service vehicle,”.
-
-Repeal section [3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Repeal section [4(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Repeal section [5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) and substitute:
-
-> (6) A person who is convicted of a second or subsequent offence against this section is liable on summary conviction to a fine not exceeding $25,000 and, unless in the circumstances of the case the court considers there are special reasons relating to either offence why it should not do so, the court must order every vehicle used under the transport service to be surrendered to the Director and held by the Director, at the expense of the convicted person, for a period specified by the court that does not exceed 90 days.
-
-Repeal sections [6A to 6I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Omit from section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) the words “, a vehicle recovery service licence, or a rail service licence” and substitute the words “or a vehicle recovery service licence”.
-
-Repeal section [8(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Repeal section [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Repeal section [10(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Repeal section [18(2)(ac)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Repeal the heading above section [39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Repeal sections [39A to 39P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
-
-Omit from section [63(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) the words “or rail service vehicle” in both places where they appear.
-
-Repeal section [66(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [(cb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), and [(cc)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).*
 
 <a id="DLM343151"></a>
 
 ## Schedule 2 Regulations consequentially amended
 
-s [103(4)](#DLM343101)
+[s 103(4)](#DLM343101)
 
-<a id="DLM343152"></a>
+<a id="DLM1926118"></a>
 
-###### Explosives Regulations 1959 (SR 1959/126)
+#### Explosives Regulations 1959 (SR 1959/126)
 
-Omit from regulation 57(1)(b) the words “section 4 of the Railway Safety and Corridor Management Act 1992” and substitute the words “Part 9 of the Land Transport (Road User) Rule 2004”.
+*Amendment(s) incorporated in the regulations.*
 
-<a id="DLM343153"></a>
+<a id="DLM1926119"></a>
 
-###### [Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) (SR 2001/116)
+#### Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 (SR 2001/116)
 
-Revoke the definition of **rail service vehicle** in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md).
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md).*
 
-Insert in regulation [59(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md), after the expression “Transport Services Licensing Act 1989”, the words “or the Railways Act 2005 or rules made under the Land Transport Act 1998”.
+<a id="DLM1926120"></a>
 
-<a id="DLM343154"></a>
+#### Land Transport (Offences and Penalties) Regulations 1999 (SR 1999/99)
 
-###### [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280109) (SR 1999/99)
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280109).*
 
-Omit from regulation [5(1)(a)(i)](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280148) and [(ii)](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280148) the words “rail service vehicle” and substitute in each case the words “rail vehicle”.
+<a id="DLM1926121"></a>
 
-Omit from Schedule [1](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280158) the words “rail service vehicle” wherever they appear and substitute in each case the words “rail vehicle”.
+#### Land Transport (Road User) Rule 2004 (SR 2004/427)
 
-<a id="DLM343155"></a>
+*Amendment(s) incorporated in the [rule(s)](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187).*
 
-###### [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) (SR 2004/427)
+<a id="DLM1926122"></a>
 
-Omit clause 9.1(5).
+#### Traffic Regulations 1976 (SR 1976/227)
 
-<a id="DLM343156"></a>
-
-###### [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037) (SR 1976/227)
-
-Revoke the definitions of **level crossing** and **light rail vehicle** in regulation [2](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50043) and substitute:
-
-> **level crossing** has the same meaning as in section 4(1) of the Railways Act 2005
->
-> **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
-
-.
-
-Revoke the definition of **rail service** in regulation [2](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50043).
-
-Insert in regulation [2](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50043), before the definition of **rear axis**:
-
-> **rail vehicle** has the same meaning as in the Railways Act 2005
-
-.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037).*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Railways Act 2005. It incorporates all the amendments to the Railways Act 2005 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Railways Act 2005. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(vii), (d)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
