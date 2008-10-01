@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 1 April 1996
 
@@ -585,15 +585,17 @@ the financial institution shall, as soon as practicable after forming that suspi
   - (i) By way of facsimile transmission; or
   - (ii) By such other means (including, without limitation, electronic mail or other similar means of communication) as may be agreed from time to time between the Commissioner and the financial institution concerned.
 
-(3) Notwithstanding paragraph [(a)](#DLM373899) or paragraph [(ca)](#DLM373899) or paragraph [(d)](#DLM373899) of subsection (2) of this section, where the urgency of the situation requires, a suspicious transaction report may be made orally to any member of the Police authorised for the purpose by the Commissioner, but in any such case the financial institution shall, as soon as practicable, forward to the Commissioner a suspicious transaction report that complies with the requirements of subsection [(2)](#DLM373899) of this section.
+(3) Notwithstanding paragraph [(a)](#DLM373899) or paragraph [(ca)](#DLM373899) or paragraph [(d)](#DLM373899) of subsection (2) of this section, where the urgency of the situation requires, a suspicious transaction report may be made orally to any Police employee authorised for the purpose by the Commissioner, but in any such case the financial institution shall, as soon as practicable, forward to the Commissioner a suspicious transaction report that complies with the requirements of subsection [(2)](#DLM373899) of this section.
 
-(4) The Commissioner may confer the authority to receive a suspicious transaction report under subsection [(3)](#DLM373899) of this section on any specified member of the Police or on members of the Police of any specified rank or class, or on any member or members of the Police for the time being holding any specified office or specified class of offices.
+(4) The Commissioner may confer the authority to receive a suspicious transaction report under subsection (3) on any specified Police employee or on Police employees of any level of position, or on any Police employees for the time being holding any specified office or specified class of offices.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 18 October 2002, by section [77](../2002/34-terrorism-suppression-act-2002.md#DLM153370) Terrorism Suppression Act 2002 (2002 No 34) by inserting the words “and to section 44(4) of the Terrorism Suppression Act 2002” after the words “section 19 of this Act”.
 - Subsection (2)(ca) was inserted, as from 3 June 1998, by section [2(1)](../1998/46-financial-transactions-reporting-amendment-act-1998.md#DLM426614) Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 15(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (3) was amended, as from 3 June 1998, by section [2(2)](../1998/46-financial-transactions-reporting-amendment-act-1998.md#DLM426614) Financial Transactions Reporting Amendment Act 1998 (1998 No 46) by inserting the words “or paragraph (ca)”.
+- Section 15(4): substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -606,7 +608,13 @@ Notwithstanding any other enactment or any rule of law, any person who, in the c
 - (a) That the transaction is or may be relevant to the investigation or prosecution of any person for a money laundering offence; or
 - (b) That the transaction is or may be relevant to the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md),—
 
-may report that transaction to any member of the Police.
+may report that transaction to any Police employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM374104"></a>
 
@@ -694,7 +702,7 @@ then, notwithstanding that the disclosure would otherwise constitute a breach of
 
 (1) A financial institution that has made, or is contemplating making, a suspicious transaction report shall not disclose the existence of that report or, as the case requires, that the making of such a report is contemplated to any person except—
 
-- (a) The Commissioner or a member of the Police who is authorised by the Commissioner to receive the information; or
+- (a) The Commissioner or a Police employee who is authorised by the Commissioner to receive the information; or
 - (b) An officer or employee or agent of the financial institution, for any purpose connected with the performance of that person's duties; or
 - (c) A barrister or solicitor, for the purpose of obtaining legal advice or representation in relation to the matter; or
 - (d) The Reserve Bank of New Zealand, for the purpose of assisting the Reserve Bank of New Zealand to carry out its functions under Part [5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
@@ -710,6 +718,12 @@ then, notwithstanding that the disclosure would otherwise constitute a breach of
 
 [1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 20(1)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM374114"></a>
 
 #### 21 Protection of identity of persons making suspicious transaction reports
@@ -723,7 +737,7 @@ then, notwithstanding that the disclosure would otherwise constitute a breach of
   - (iii) As a person who has made a suspicious transaction report.
 - (c) Any information that discloses or is reasonably likely to disclose the existence of a suspicious transaction report.
 
-(2) No member of the Police shall disclose any information to which this section applies except for one or more of the following purposes:
+(2) No Police employee shall disclose any information to which this section applies except for one or more of the following purposes:
 
 - (a) The detection, investigation, and prosecution of—
   - (i) Money laundering offences; and
@@ -739,6 +753,7 @@ then, notwithstanding that the disclosure would otherwise constitute a breach of
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(c) was inserted, as from 3 June 1998, by section [4(1)](../1998/46-financial-transactions-reporting-amendment-act-1998.md#DLM426616) Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 21(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (2)(a)(ii) was amended, as from 1 October 2003, by section [34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the expression “section 243” for the expression “section 257A”.
 - Subsection (3) was amended, as from 3 June 1998, by section [4(2)](../1998/46-financial-transactions-reporting-amendment-act-1998.md#DLM426616) Financial Transactions Reporting Amendment Act 1998 (1998 No 46) by substituting the word “may” for the words “shall be required to”.
 
@@ -1526,12 +1541,14 @@ If applicable, the branch name, address, and telephone number of the financial i
 
 ### 1 General
 
-This is an eprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Financial Transactions Reporting Act 1996 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
