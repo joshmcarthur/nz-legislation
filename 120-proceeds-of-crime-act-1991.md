@@ -9,9 +9,9 @@ assent: "1991-12-09"
 
 # Proceeds of Crime Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 9 December 1991
 
@@ -1994,8 +1994,8 @@ Proceeds of Crime Act 1987 (Aust), s 66(1)
 
 (1) Where an application is made under section [68](#DLM251683) of this Act to a Judge of the High Court for a production order against a person, the Judge may, subject to subsection [(4)](#DLM251686) of this section and to sections [73](#DLM251691) and [74](#DLM251693) of this Act, make an order that the person—
 
-- (a) Produce to a member of the Police any specified document or class of documents of the kind referred to in section [68(1)(b)](#DLM251683) of this Act that are in the person's possession or control; or
-- (b) Make available to a member of the Police, for inspection, any specified document or class of documents of that kind that are in the person's possession or control—
+- (a) Produce to a Police employee any specified document or class of documents of the kind referred to in section [68(1)(b)](#DLM251683) of this Act that are in the person's possession or control; or
+- (b) Make available to a Police employee, for inspection, any specified document or class of documents of that kind that are in the person's possession or control—
 
 if the Judge is satisfied that there are reasonable grounds for making the order.
 
@@ -2014,6 +2014,8 @@ Proceeds of Crime Act 1987 (Aust), s 66(2)-(6)
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 69(1)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (1)(a) was amended, as from 26 September 1992, by section 10 Proceeds of Crime Amendment Act 1992 (1992 No 87) by substituting the expression “section 68(1)(b)” for the expression “section 69(1)(b)”.
 
 </details>
@@ -2022,32 +2024,48 @@ Proceeds of Crime Act 1987 (Aust), s 66(2)-(6)
 
 #### 70 Time and place of production
 
-A production order requiring a person to produce or make available any document to a member of the Police—
+A production order requiring a person to produce or make available any document to a Police employee—
 
 - (a) Shall specify when the document is to be produced or made available:
 - (b) May specify—
   - (i) The place where the document is to be produced or made available:
-  - (ii) The member of the Police to whom the document is to be produced or made available.
+  - (ii) The Police employee to whom the document is to be produced or made available.
 
 Proceeds of Crime Act 1987 (Aust), s 66(7), (8)
 
+<details><summary>Amendment history</summary>
+
+- Section 70: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 70(b)(ii): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM251689"></a>
 
-#### 71 Powers and duties of police officers under production order
+#### 71 Powers and duties of Police employees under production order
 
-(1) A member of the Police to whom a document is produced or made available for inspection in accordance with a production order under section [69](#DLM251686) of this Act may do one or more of the following:
+(1) A Police employee to whom a document is produced or made available for inspection in accordance with a production order under section [69](#DLM251686) of this Act may do one or more of the following:
 
 - (a) Inspect the document:
 - (b) Take extracts from the document:
 - (c) Make copies of the document:
 - (d) In the case of an order under subsection [(1)(a)](#DLM251686) of that section, retain the document for as long as is reasonably necessary for the purposes of this Act.
 
-(2) Where a member of the Police retains a document pursuant to a production order, the member of the Police shall, on request by the person to whom the order was addressed,—
+(2) Where a Police employee retains a document pursuant to a production order, the Police employee shall, on request by the person to whom the order was addressed,—
 
-- (a) Give the person a copy of the document certified by the member of the Police, in writing, to be a true copy of the document; or
+- (a) Give the person a copy of the document certified by the Police employee, in writing, to be a true copy of the document; or
 - (b) Permit the person to inspect, take extracts from, and make copies of, the document.
 
 Proceeds of Crime Act 1987 (Aust), s 66(9)-(11)
+
+<details><summary>Amendment history</summary>
+
+- Section 71 heading: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 71(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 71(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 71(2)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM251690"></a>
 
@@ -2397,13 +2415,15 @@ Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 to 
 
 ### 1 General
 
-This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Proceeds of Crime Act 1991 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Proceeds of Crime Act 1991 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
