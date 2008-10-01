@@ -9,26 +9,26 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2007-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2007
+**Version as at:** 1 October 2008
 
 **Assent:** 21 November 1997
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-The Agricultural Compounds and Veterinary Medicines Act 1997 is administered by the New Zealand Food Safety Authority.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the New Zealand Food Safety Authority.
 
 An Act to reform and restate the law relating to agricultural compounds, and to repeal—
 
-- (a) The Stock Foods Act 1946; and
-- (b) The Fertilisers Act 1960; and
-- (c) The Animal Remedies Act 1967; and
-- (d) The Fertilisers Act 1982
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- (a) the Stock Foods Act 1946; and
+- (b) the Fertilisers Act 1960; and
+- (c) the Animal Remedies Act 1967; and
+- (d) the Fertilisers Act 1982
 
 <a id="DLM414581"></a>
 
@@ -37,6 +37,12 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 (1) This Act may be cited as the Agricultural Compounds and Veterinary Medicines Act 1997.
 
 (2) This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): Agricultural Compounds and Veterinary Medicines Act 1997 brought into force, on 2 July 2001, by the [Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27741) (SR 2001/100).
+
+</details>
 
 <a id="DLM414582"></a>
 
@@ -50,7 +56,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **ACVM officer** means a person for the time being appointed as an ACVM officer under [section 60](#DLM415136)
 
-**Advertisement** means any publication to the community or to any section of the community of any words, whether written, printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote the sale of any agricultural compound; and **to advertise** has a corresponding meaning
+**advertisement** means any publication to the community or to any section of the community of any words, whether written, printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote the sale of any agricultural compound; and **to advertise** has a corresponding meaning
 
 **agricultural compound** means—
 
@@ -68,63 +74,63 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (ii) anything used or intended to be used as feed for animals; and
   - (iii) any substance, mixture of substances, or biological compound declared to be an agricultural compound for the purposes of this Act by Order in Council made under subsection (2)
 
-**Agricultural security** means the exclusion, eradication, and effective management of—
+**agricultural security** means the exclusion, eradication, and effective management of—
 
-- (a) Pests:
-- (b) Unwanted organisms under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
+- (a) pests:
+- (b) unwanted organisms under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
 
-**Animal** means any living stage of any member of the animal kingdom except human beings
+**animal** means any living stage of any member of the animal kingdom except human beings
 
-**Authorised place** means any place where an ACVM officer has authorised an imported agricultural compound to be held; and includes any transitional facility under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
+**authorised place** means any place where an ACVM officer has authorised an imported agricultural compound to be held; and includes any transitional facility under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
 
-**Biological compound** means any agricultural compound that is—
+**biological compound** means any agricultural compound that is—
 
-- (a) A preparation of animal origin; or
-- (b) A bacterial or viral vaccine, whether living or not; or
-- (c) A virus, mycoplasma, or other micro-organism, whether living or not; or
-- (d) A product of a virus, mycoplasma, or other micro-organism, or any substance manufactured for the purpose of having the same action as a product of a virus, mycoplasma, or other micro-organism:
+- (a) a preparation of animal origin; or
+- (b) a bacterial or viral vaccine, whether living or not; or
+- (c) a virus, mycoplasma, or other micro-organism, whether living or not; or
+- (d) a product of a virus, mycoplasma, or other micro-organism, or any substance manufactured for the purpose of having the same action as a product of a virus, mycoplasma, or other micro-organism
 
-**Container** includes anything in or by which an agricultural compound may be cased, covered, enclosed, contained, or packed; and, in the case of any agricultural compound sold or carried or intended for sale in more than one container, includes every such container
+**container** includes anything in or by which an agricultural compound may be cased, covered, enclosed, contained, or packed; and, in the case of any agricultural compound sold or carried or intended for sale in more than 1 container, includes every such container
 
-**Craft** means any form of aircraft, ship, or other vehicle or vessel capable of being used to transport any agricultural compound to or from New Zealand or from or to any country outside New Zealand
+**craft** means any form of aircraft, ship, or other vehicle or vessel capable of being used to transport any agricultural compound to or from New Zealand or from or to any country outside New Zealand
 
 **Director-General** means the chief executive of the Ministry
 
-**Hazardous substance** has the same meaning as in the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
+**hazardous substance** has the same meaning as in the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
-**Import** means bring or cause to be brought into New Zealand territory from outside that territory; and **imported** has a corresponding meaning
+**import** means bring or cause to be brought into New Zealand territory from outside that territory; and **imported** has a corresponding meaning
 
-**Label**, in relation to any agricultural compound or any container used to contain an agricultural compound, means any written, pictorial, or other descriptive matter under which the compound is sold or to be sold and which purports to give some information about the compound
+**label**, in relation to any agricultural compound or any container used to contain an agricultural compound, means any written, pictorial, or other descriptive matter under which the compound is sold or to be sold and which purports to give some information about the compound
 
-**Manufacture**, in relation to any agricultural compound, means to make up, prepare, produce, or process the agricultural compound; and includes the packing of an agricultural compound in a container for the purposes of sale
+**manufacture**, in relation to any agricultural compound, means to make up, prepare, produce, or process the agricultural compound; and includes the packing of an agricultural compound in a container for the purposes of sale
 
-**Marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
+**marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
 
 **Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Ministry** means the Ministry that, with the authority of the Prime Minister, has for the time being assumed responsibility for the administration of this Act
 
-**New organism** has the same meaning as in the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
+**new organism** has the same meaning as in the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
 **operating plan** means a plan approved under [section 28(2)](#DLM415097), and includes a code of practice deemed by [section 21(2)](#DLM970114) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 to be an operating plan approved under section 28(2)
 
-**Person** includes the Crown, a corporation, and a body of persons (whether corporate or unincorporated)
+**person** includes the Crown, a corporation, and a body of persons (whether corporate or unincorporated)
 
-**Pest**—
+**pest**—
 
-- (a) Includes any unwanted living organism including micro-organisms, pest agents, and any genetic structure that is capable of replicating itself (whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity) that may affect plants, animals, or raw primary produce; and
-- (b) Includes any entity declared to be a pest for the purposes of this Act by Order in Council made under subsection [(2)](#DLM414583):
-- (c) Does not include—
-  - (i) Any human being or living organism which affects only human beings; and
-  - (ii) Any living organism declared not to be a pest for the purposes of this Act by Order in Council made under subsection [(2)](#DLM414583):
+- (a) includes any unwanted living organism including micro-organisms, pest agents, and any genetic structure that is capable of replicating itself (whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity) that may affect plants, animals, or raw primary produce; and
+- (b) includes any entity declared to be a pest for the purposes of this Act by Order in Council made under subsection (2):
+- (c) does not include—
+  - (i) any human being or living organism which affects only human beings; and
+  - (ii) any living organism declared not to be a pest for the purposes of this Act by Order in Council made under subsection (2)
 
-**Pest agent** has the same meaning as in section [2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
+**pest agent** has the same meaning as in [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993
 
-**Place** includes any building, conveyance, craft, land, or structure
+**place** includes any building, conveyance, craft, land, or structure
 
-**Prescribed** means prescribed by regulations made under this Act
+**prescribed** means prescribed by regulations made under this Act
 
-**Primary produce** includes any plant or animal, or any derivative of any plant or animal, intended for sale
+**primary produce** includes any plant or animal, or any derivative of any plant or animal, intended for sale
 
 **public health** means the health of all of—
 
@@ -133,47 +139,41 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **recognised person** means a person for the time being appointed as a recognised person under [section 62](#DLM415141)
 
-**Registered** means registered under section [21](#DLM415087) or section [27](#DLM415094)
+**registered** means registered under [section 21](#DLM415087) or [section 27](#DLM415094)
 
-**Registrant** means, in relation to a registered trade name product, the person who applied to register that product or the person to whom a registration is transferred
+**registrant** means, in relation to a registered trade name product, the person who applied to register that product or the person to whom a registration is transferred
 
-**Regulations** means regulations in force under this Act
+**regulations** means regulations in force under this Act
 
-**Risk** includes any costs or potential costs
+**risk** includes any costs or potential costs
 
-**Sale** includes barter, and also includes offering, exposing, or attempting to sell, or having in possession for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and also includes—
+**sale** includes barter, and also includes offering, exposing, or attempting to sell, or having in possession for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and also includes—
 
-- (a) Delivering or disposing of by way of gift, loan, or otherwise; and
-- (b) Giving or distributing, in the course of business, as a sample or otherwise, without charge:
+- (a) delivering or disposing of by way of gift, loan, or otherwise; and
+- (b) giving or distributing, in the course of business, as a sample or otherwise, without charge
 
-**Trade name product** means an agricultural compound identified and packaged under a trade name for a specified use or uses
+**trade name product** means an agricultural compound identified and packaged under a trade name for a specified use or uses
 
-**Use**, in relation to any agricultural compound, includes its use in such a way that animals, plants, or raw primary produce are exposed to it
+**use**, in relation to any agricultural compound, includes its use in such a way that animals, plants, or raw primary produce are exposed to it
 
-**Veterinarian** means a person for the time being registered as a veterinarian or a specialist within the meaning of section [4](../2005/126-veterinarians-act-2005.md#DLM363866) of the [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858)
+**veterinarian** means a person for the time being registered as a veterinarian or a specialist within the meaning of [section 4](../2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005
 
-<details><summary>Amendment history</summary>
+**veterinary medicine** means any substance, mixture of substances, or biological compound used or intended for use in the direct management of an animal
 
-- Veterinarian: this definition was amended, as from 22 December 2005, by section [105](../2005/126-veterinarians-act-2005.md#DLM364675) Veterinarians Act 2005 (2005 No 126) by substituting the words “veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005” for the words “veterinary surgeon under the Veterinarians Act 1994”.
+**working day** means any day except—
 
-</details>
-
-**Veterinary medicine** means any substance, mixture of substances, or biological compound used or intended for use in the direct management of an animal
-
-**Working day** means any day except—
-
-- (a) A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's Birthday, and Waitangi Day; and
-- (b) A day in the period commencing on 20 December in any year and ending with 15 January in the following year.
+- (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (b) a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 (2) The Governor-General may from time to time, by Order in Council, declare—
 
-- (a) Any substance to be an agricultural compound; or
-- (b) Any entity to be a pest; or
-- (c) Any entity not to be a pest—
+- (a) any substance to be an agricultural compound; or
+- (b) any entity to be a pest; or
+- (c) any entity not to be a pest—
 
 for the purposes of this Act.
 
-(3) Every Order in Council made under subsection [(2)](#DLM414583) is deemed to be a regulation for the purpose of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(3) Every Order in Council made under subsection (2) is deemed to be a regulation for the purpose of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
@@ -189,6 +189,7 @@ for the purposes of this Act.
 - Section 2(1) **operating plan**: inserted, on 18 October 2007, by [section 4(6)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **public health**: inserted, on 18 October 2007, by [section 4(7)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **recognised person**: inserted, on 18 October 2007, by [section 4(7)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) **veterinarian**: amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 
 </details>
 
@@ -204,13 +205,13 @@ This Act binds the Crown.
 
 The purpose of this Act is to—
 
-- (a) Prevent or manage risks associated with the use of agricultural compounds, being—
+- (a) prevent or manage risks associated with the use of agricultural compounds, being—
   - (ai) risks to public health; and
-  - (i) Risks to trade in primary produce; and
-  - (ii) Risks to animal welfare; and
-  - (iii) Risks to agricultural security:
-- (b) Ensure that the use of agricultural compounds does not result in breaches of domestic food residue standards:
-- (c) Ensure the provision of sufficient consumer information about agricultural compounds.
+  - (i) risks to trade in primary produce; and
+  - (ii) risks to animal welfare; and
+  - (iii) risks to agricultural security:
+- (b) ensure that the use of agricultural compounds does not result in breaches of domestic food residue standards:
+- (c) ensure the provision of sufficient consumer information about agricultural compounds.
 
 <details><summary>Amendment history</summary>
 
@@ -229,16 +230,16 @@ The purpose of this Act is to—
 - (a) an assessment of the compound, and its registration for use subject to specifically imposed conditions:
 - (b) an exemption from the requirement to register the compound, so long as any specified conditions for exemption are met.
 
-(3) A range of conditions may be imposed to manage the risks associated with agricultural compounds. These conditions may relate to substances, products, systems, or people's behaviour, and may be imposed—
+(3) A range of conditions may be imposed to manage the risks associated with agricultural compounds. These conditions may relate to substances, products, systems, or people’s behaviour, and may be imposed—
 
 - (a) directly by the Director-General when an agricultural compound is registered or exempted from the requirement to be registered; or
 - (b) generally, by regulations.
 
 (4) The Director-General may also issue notices that set out the technical detail of how compliance with conditions imposed by regulations can be achieved.
 
-(5) This Act, by its subject-matter, has a relationship with other Acts such as the Animal Products Act 1999, the Food Act 1981, the Wine Act 2003, the Animal Welfare Act 1999, the Biosecurity Act 1993, the Medicines Act 1981, and the Hazardous Substances and New Organisms Act 1986. Generally, the outcomes for which this Act regulates are those set under the other related Acts. For example:
+(5) This Act, by its subject matter, has a relationship with other Acts such as the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), and the [Hazardous Substances and New Organisms Act 1986](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221). Generally, the outcomes for which this Act regulates are those set under the other related Acts. For example:
 
-- (a) maximum residue limits for food products are set under the Food Act 1981; while
+- (a) maximum residue limits for food products are set under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md); while
 - (b) this Act assesses and controls agricultural compounds to ensure the Food Act residue limit is not breached.
 
 <details><summary>Amendment history</summary>
@@ -259,9 +260,9 @@ The purpose of this Act is to—
 
 No person may cause or permit any agricultural compound which is imported into New Zealand or any substance, mixture of substances, or biological compound which is used or intended to be used as an agricultural compound and which is imported into New Zealand to leave any craft or authorised place except—
 
-- (a) To proceed, with the authority of an ACVM officer, to another craft or authorised place; or
-- (b) With the authority of an ACVM officer, to be exported from New Zealand; or
-- (c) To enter into New Zealand after being cleared for entry by an ACVM officer in accordance with section [6](#DLM415064).
+- (a) to proceed, with the authority of an ACVM officer, to another craft or authorised place; or
+- (b) with the authority of an ACVM officer, to be exported from New Zealand; or
+- (c) to enter into New Zealand after being cleared for entry by an ACVM officer in accordance with [section 6](#DLM415064).
 
 <details><summary>Amendment history</summary>
 
@@ -282,13 +283,13 @@ No person may cause or permit any agricultural compound which is imported into N
 - (c) a mixture of substances:
 - (d) a biological compound.
 
-(2) An ACVM officer may give a clearance for entry into New Zealand for any goods if the circumstances described in subsection [(3)](#DLM415064) exist.
+(2) An ACVM officer may give a clearance for entry into New Zealand for any goods if the circumstances described in subsection (3) exist.
 
 (3) The circumstances are—
 
 - (a) that—
-  - (i) the goods are goods that the importer has declared, under section [7](#DLM415067), that the importer will not sell or use as an agricultural compound; or
-  - (ii) the goods are a registered trade name product, and the product complies with the conditions imposed on its registration under section [23](#DLM415089) or its provisional registration under section [27](#DLM415094); or
+  - (i) the goods are goods that the importer has declared, under [section 7](#DLM415067), that the importer will not sell or use as an agricultural compound; or
+  - (ii) the goods are a registered trade name product, and the product complies with the conditions imposed on its registration under [section 23](#DLM415089) or its provisional registration under [section 27](#DLM415094); or
   - (iii) the goods are an agricultural compound and are exempt from registration as a trade name product under [section 8A](#DLM1100239); and
   - (iv) *\[Repealed\]*
 - (b) that there are no discrepancies that suggest that it may be unwise to rely on the documentation accompanying the goods, either—
@@ -299,7 +300,7 @@ No person may cause or permit any agricultural compound which is imported into N
 
 <details><summary>Amendment history</summary>
 
-- Sections 6 and 7 were substituted, as from 15 November 2000, by section [3](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75700) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 6: substituted, on 15 November 2000, by [section 3](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75700) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Section 6(1): amended, on 18 October 2007, by [section 8(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970096) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 6(2): amended, on 18 October 2007, by [section 8(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970096) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 6(3)(iii): substituted, on 18 October 2007, by [section 8(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970096) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -311,11 +312,11 @@ No person may cause or permit any agricultural compound which is imported into N
 
 #### 7 Declaration
 
-The importer of any goods may, for the purposes of section [6(3)(a)(i)](#DLM415064), make a a declaration in a manner determined by the Director-General to the effect that the importer will not sell or use the goods as an agricultural compound.
+The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM415064), make a declaration in a manner determined by the Director-General to the effect that the importer will not sell or use the goods as an agricultural compound.
 
 <details><summary>Amendment history</summary>
 
-- Sections 6 and 7 were substituted, as from 15 November 2000, by section [3](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75700) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 7: substituted, on 15 November 2000, by [section 3](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75700) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Section 7: amended, on 18 October 2007, by [section 9](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970097) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
@@ -324,7 +325,7 @@ The importer of any goods may, for the purposes of section [6(3)(a)(i)](#DLM4150
 
 #### 7A Uncleared or unauthorised goods
 
-(1) The powers provided for in this section apply in respect of goods that are in a transitional facility or biosecurity control area (within the meaning of the Biosecurity Act 1993) that have not been cleared in accordance with [sections 5](#DLM415063) and [6](#DLM415064) of this Act.
+(1) The powers provided for in this section apply in respect of goods that are in a transitional facility or biosecurity control area (within the meaning of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)) that have not been cleared in accordance with [sections 5](#DLM415063) and [6](#DLM415064) of this Act.
 
 (2) An ACVM officer may seize any such goods that he or she has reasonable grounds to suspect—
 
@@ -428,7 +429,7 @@ The importer of any goods may, for the purposes of section [6(3)(a)(i)](#DLM4150
 
 (2) [Sections 9 to 12](#DLM415071), with any necessary or appropriate modifications, apply to applications for approval under this section.
 
-(3) [Sections 19 to 23](#DLM415085) and [section 25](#DLM415092), with any necessary or appropriate modifications, apply to the Director-General's consideration of an application for approval under this section, and the terms and conditions of any approval.
+(3) [Sections 19 to 23](#DLM415085) and [section 25](#DLM415092), with any necessary or appropriate modifications, apply to the Director-General’s consideration of an application for approval under this section, and the terms and conditions of any approval.
 
 (4) In addition,—
 
@@ -459,8 +460,8 @@ The importer of any goods may, for the purposes of section [6(3)(a)(i)](#DLM4150
 
 (1) Any person may apply to the Director-General to register a trade name product unless that product contains an agricultural compound that is—
 
-- (a) A substance, mixture of substances, or biological compound prohibited from use as an agricultural compound or prohibited from use as an ingredient in an agricultural compound in accordance with regulations made under section [75](#DLM415171); or
-- (b) A substance, mixture of substances, or biological compound which is exempt from registration as an agricultural compound under [section 8A](#DLM1100239).
+- (a) a substance, mixture of substances, or biological compound prohibited from use as an agricultural compound or prohibited from use as an ingredient in an agricultural compound in accordance with regulations made under [section 75](#DLM415171); or
+- (b) a substance, mixture of substances, or biological compound which is exempt from registration as an agricultural compound under [section 8A](#DLM1100239).
 
 (2) The registrant may apply to the Director-General to vary 1 or more of the conditions on a registered trade name product.
 
@@ -482,39 +483,39 @@ The importer of any goods may, for the purposes of section [6(3)(a)(i)](#DLM4150
 
 #### 11 Additional information
 
-(1) If, in the opinion of the Director-General, information additional to that provided under section [10](#DLM415072) is required to assess the application, the Director-General may—
+(1) If, in the opinion of the Director-General, information additional to that provided under [section 10](#DLM415072) is required to assess the application, the Director-General may—
 
-- (a) Request the applicant to provide such additional information as the Director-General may specify in writing; and
-- (b) With the permission of the applicant, request any other person to supply such additional information as the Director-General may specify in writing.
+- (a) request the applicant to provide such additional information as the Director-General may specify in writing; and
+- (b) with the permission of the applicant, request any other person to supply such additional information as the Director-General may specify in writing.
 
-(2) The Director-General may request any person to provide additional information other than information protected by sections [73](#DLM415168), [109](#DLM415443), and [121](#DLM415456) for the purpose of verifying any information supplied to the Director-General, by any person for the purpose of assessing the application.
+(2) The Director-General may request any person to provide additional information other than information protected by [sections 73](#DLM415168), [109](#DLM415443), and [121](#DLM415456) for the purpose of verifying any information supplied to the Director-General, by any person for the purpose of assessing the application.
 
 <a id="DLM415074"></a>
 
 #### 12 Director-General to withhold information
 
-(1) If, in the Director-General's opinion, any information which has been supplied to the Director-General in respect of any application may be able to be withheld under section [9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), that information must not be released to any person when an application is publicly notified.
+(1) If, in the Director-General’s opinion, any information which has been supplied to the Director-General in respect of any application may be able to be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982, that information must not be released to any person when an application is publicly notified.
 
 (2) Where—
 
-- (a) The Director-General receives a request to release any information received in respect of an application, other than information to which Part [6](#DLM415152) applies held by the Director-General under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
-- (b) The information to which the request relates,—
-  - (i) In the Director-General's opinion, may be able to be withheld under section [9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of that Act; or
-  - (ii) Has been classified as commercially sensitive by the person who gave the information to the Director-General,—
+- (a) the Director-General receives a request to release any information received in respect of an application, other than information to which [Part 6](#DLM415152) applies held by the Director-General under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
+- (b) the information to which the request relates,—
+  - (i) in the Director-General’s opinion, may be able to be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of that Act; or
+  - (ii) has been classified as commercially sensitive by the person who gave the information to the Director-General,—
 
 the Director-General must make all reasonable efforts to contact and notify immediately the person who gave the information to the Director-General that a request to release the information has been received.
 
-(3) Where a person receives notice from the Director-General under subsection [(2)](#DLM415074), that person must, within 10 working days of receipt of the notice, respond to the Director-General stating whether that person believes that the information should be withheld under section [9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and give reasons for that person's belief.
+(3) Where a person receives notice from the Director-General under subsection (2), that person must, within 10 working days of receipt of the notice, respond to the Director-General stating whether that person believes that the information should be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 and give reasons for that person’s belief.
 
 (4) The Director-General may release the information or withhold the information in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) if—
 
-- (a) the Director-General has complied with subsection [(2)](#DLM415074); and
-- (b) the time limit specified in subsection [(3)](#DLM415074) has expired.
+- (a) the Director-General has complied with subsection (2); and
+- (b) the time limit specified in subsection (3) has expired.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 30 October 2003, by section [3(1)](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215838) Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55) by substituting the words “make all reasonable efforts to contact and notify immediately” for the words “immediately notify”.
-- Subsection (4) was substituted, as from 30 October 2003, by section [3(2)](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215838) Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 12(2): amended, on 30 October 2003, by [section 3(1)](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215838) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 12(4): substituted, on 30 October 2003, by [section 3(2)](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215838) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
 
 </details>
 
@@ -524,11 +525,11 @@ the Director-General must make all reasonable efforts to contact and notify imme
 
 (1) The Director-General must, upon receipt of an application, notify the nature and proposed use of the trade name product or the proposed variation of conditions to—
 
-- (a) The Minister; and
-- (b) The Environmental Risk Management Authority; and
-- (c) Those Departments listed in Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) that have notified the Director-General that they have an interest in applications made under this Act.
+- (a) the Minister; and
+- (b) the Environmental Risk Management Authority; and
+- (c) those departments listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 that have notified the Director-General that they have an interest in applications made under this Act.
 
-(2) The Director-General must supply further information to any person notified under this section, if requested to do so by that person, unless that information is protected in accordance with sections [73](#DLM415168), [109](#DLM415443), or [121](#DLM415456).
+(2) The Director-General must supply further information to any person notified under this section, if requested to do so by that person, unless that information is protected in accordance with [sections 73](#DLM415168), [109](#DLM415443), or [121](#DLM415456).
 
 <a id="DLM415078"></a>
 
@@ -538,28 +539,28 @@ the Director-General must make all reasonable efforts to contact and notify imme
 
 (2) The notice must include—
 
-- (a) A statement that an application has been made to register a trade name product or to vary a condition on a registered trade name product; and
-- (b) A brief summary of the relevant information on the trade name product; and
-- (c) Information on the proposed use of the trade name product or the variation proposed to a condition on a registered trade name product; and
-- (d) A statement that any person may make a written submission; and
-- (e) A closing date for receipt of the submissions by the Director-General, being no later than 30 working days after the date of public notification; and
-- (f) The place where the application and the accompanying information, other than information protected in accordance with sections [73](#DLM415168), [109](#DLM415443), or [121](#DLM415456), may be viewed and the address for service of the Director-General and the applicant.
+- (a) a statement that an application has been made to register a trade name product or to vary a condition on a registered trade name product; and
+- (b) a brief summary of the relevant information on the trade name product; and
+- (c) information on the proposed use of the trade name product or the variation proposed to a condition on a registered trade name product; and
+- (d) a statement that any person may make a written submission; and
+- (e) a closing date for receipt of the submissions by the Director-General, being no later than 30 working days after the date of public notification; and
+- (f) the place where the application and the accompanying information, other than information protected in accordance with [sections 73](#DLM415168), [109](#DLM415443), or [121](#DLM415456), may be viewed and the address for service of the Director-General and the applicant.
 
 <a id="DLM415079"></a>
 
 #### 15 Waiver of notification
 
-(1) The Director-General may waive the requirement to notify an application under sections [13](#DLM415077) and [14](#DLM415078) if—
+(1) The Director-General may waive the requirement to notify an application under [sections 13](#DLM415077) and [14](#DLM415078) if—
 
-- (a) The application is made under section [9(1)](#DLM415071) and there is a registered trade name product with the same active ingredients and an equivalent formulation as the trade name product that is the subject of the application; or
+- (a) the application is made under [section 9(1)](#DLM415071) and there is a registered trade name product with the same active ingredients and an equivalent formulation as the trade name product that is the subject of the application; or
 - (b) the application is made under [section 9(2)](#DLM415071) and the proposed variation of conditions does not affect the evaluation of the risks relevant to the trade name product under [section 21](#DLM415087), when compared to the original evaluation under that section.
 
-(2) The Director-General may waive the requirement to notify an application in accordance with section [14](#DLM415078) if, in the Director-General's opinion, a trade name product is likely to be required for use in—
+(2) The Director-General may waive the requirement to notify an application in accordance with [section 14](#DLM415078) if, in the Director-General’s opinion, a trade name product is likely to be required for use in—
 
-- (a) a biosecurity emergency declared under section [144](../1993/95-biosecurity-act-1993.md#DLM316395) of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
-- (b) a special emergency declared under section [49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+- (a) a biosecurity emergency declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the Biosecurity Act 1993; or
+- (b) a special emergency declared under [section 49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) of the Hazardous Substances and New Organisms Act 1996.
 
-(3) The Director-General may waive the requirement to notify an application in accordance with section [14](#DLM415078) if—
+(3) The Director-General may waive the requirement to notify an application in accordance with [section 14](#DLM415078) if—
 
 - (a) the trade name product is not, and does not contain, a hazardous substance or new organism (within the meaning of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)); and
 - (b) the Minister has advised the Director-General in writing that—
@@ -570,8 +571,8 @@ the Director-General must make all reasonable efforts to contact and notify imme
 <details><summary>Amendment history</summary>
 
 - Section 15(1)(b): substituted, on 18 October 2007, by [section 13](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970106) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (2) was substituted, as from 30 October 2003, by section [4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
-- Subsection (3) was inserted, as from 30 October 2003, by section [4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(2): substituted, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(3): added, on 30 October 2003, by [section 4](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
 
 </details>
 
@@ -581,33 +582,33 @@ the Director-General must make all reasonable efforts to contact and notify imme
 
 (1) The Director-General must,—
 
-- (a) Where section [14](#DLM415078) applies to an application, allow 30 working days from the date of public notification for the receipt of submissions:
-- (b) Fix a date for consideration of the application being,—
-  - (i) Where sections [15](#DLM415079) and [26(2)](#DLM415093) apply to the application, not more than 25 working days after the receipt of the application; or
-  - (ii) Where the application is publicly notified, not more than 25 working days after the closing date for submissions.
+- (a) where [section 14](#DLM415078) applies to an application, allow 30 working days from the date of public notification for the receipt of submissions:
+- (b) fix a date for consideration of the application being,—
+  - (i) where [sections 15](#DLM415079) and [26(2)](#DLM415093) apply to the application, not more than 25 working days after the receipt of the application; or
+  - (ii) where the application is publicly notified, not more than 25 working days after the closing date for submissions.
 
 (2) The Director-General must, unless the agricultural compound is also a hazardous substance or new organism, publicly notify his or her decision not later than 15 working days after the consideration of the application.
 
-(3) If the trade name product contains an agricultural compound that is also a hazardous substance or new organism and the time limits under subsections [(1)](#DLM415082) and [(2)](#DLM415082) have expired, the Director-General must publicly notify his or her decision not later than 5 working days after the decision under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+(3) If the trade name product contains an agricultural compound that is also a hazardous substance or new organism and the time limits under subsections (1) and (2) have expired, the Director-General must publicly notify his or her decision not later than 5 working days after the decision under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
 (4) A person may apply to the Director-General to—
 
-- (a) Waive a requirement of this Act concerning—
-  - (i) The time within which any action must be carried out; or
-  - (ii) The information that must be supplied; or
-- (b) Give a direction concerning—
-  - (i) The time within which any action must be carried out; or
-  - (ii) The terms on which any information must be supplied.
+- (a) waive a requirement of this Act concerning—
+  - (i) the time within which any action must be carried out; or
+  - (ii) the information that must be supplied; or
+- (b) give a direction concerning—
+  - (i) the time within which any action must be carried out; or
+  - (ii) the terms on which any information must be supplied.
 
 (5) The Director-General must not extend any time period or grant an application under this section to waive a requirement as to the time within which any action must be carried out unless he or she is satisfied that—
 
-- (a) The applicant and the persons making submissions consent to that waiver; or
-- (b) Any of those parties who have not so consented will not be unduly prejudiced.
+- (a) the applicant and the persons making submissions consent to that waiver; or
+- (b) any of those parties who have not so consented will not be unduly prejudiced.
 
 (6) The Minister may at any time extend any time limit under this Act, whether or not an application has been made under this section or that time limit has expired, if he or she is satisfied that—
 
-- (a) The applicant and the persons making submissions consent to the extension; or
-- (b) Any of those parties who have not so consented will not be unduly prejudiced,—
+- (a) the applicant and the persons making submissions consent to the extension; or
+- (b) any of those parties who have not so consented will not be unduly prejudiced,—
 
 but in all cases must ensure the matter is carried out as promptly as is reasonable in the circumstances.
 
@@ -615,12 +616,12 @@ but in all cases must ensure the matter is carried out as promptly as is reasona
 
 #### 17 Submissions on applications
 
-(1) Any person may make a written submission to the Director-General on any application notified in accordance with sections [13](#DLM415077) and [14](#DLM415078).
+(1) Any person may make a written submission to the Director-General on any application notified in accordance with [sections 13](#DLM415077) and [14](#DLM415078).
 
 (2) The submission—
 
-- (a) Must state in full the reasons for making the submission; and
-- (b) May state any decision sought.
+- (a) must state in full the reasons for making the submission; and
+- (b) may state any decision sought.
 
 <a id="DLM415084"></a>
 
@@ -632,14 +633,14 @@ The Director-General must forward a copy of every submission to the applicant as
 
 #### 19 Relevant risks and benefits
 
-The only risks and benefits relevant to a decision under section [21](#DLM415087) are—
+The only risks and benefits relevant to a decision under [section 21](#DLM415087) are—
 
 - (a) risks to public health:
 - (ab) risks to trade and market access for primary produce arising from the use of the trade name product:
-- (b) Risks to agricultural security:
-- (c) Risks to the welfare of animals which result from treatment with or exposure to any substance, mixture of substances, or biological compound that forms a part of the trade name product:
-- (d) Risks to domestic food residue standards:
-- (e) The benefits of the trade name product and the likely consequences of the public not having access, or having restricted access, to the trade name product.
+- (b) risks to agricultural security:
+- (c) risks to the welfare of animals which result from treatment with or exposure to any substance, mixture of substances, or biological compound that forms a part of the trade name product:
+- (d) risks to domestic food residue standards:
+- (e) the benefits of the trade name product and the likely consequences of the public not having access, or having restricted access, to the trade name product.
 
 <details><summary>Amendment history</summary>
 
@@ -653,35 +654,35 @@ The only risks and benefits relevant to a decision under section [21](#DLM415087
 
 #### 20 Evaluation of risks and benefits
 
-The Director-General must, when evaluating the risks and benefits under section [21](#DLM415087), have regard to—
+The Director-General must, when evaluating the risks and benefits under [section 21](#DLM415087), have regard to—
 
-- (a) All relevant scientific and technical information held by the Director-General other than information protected in accordance with section [73](#DLM415168), section [109](#DLM415443), or section [121](#DLM415456); and
-- (b) New Zealand's international obligations, assurances, and reputation; and
-- (c) Any submissions received under section [17](#DLM415083).
+- (a) all relevant scientific and technical information held by the Director-General other than information protected in accordance with [section 73](#DLM415168), [section 109](#DLM415443), or [section 121](#DLM415456); and
+- (b) New Zealand’s international obligations, assurances, and reputation; and
+- (c) any submissions received under [section 17](#DLM415083).
 
 <a id="DLM415087"></a>
 
 #### 21 Decision on application
 
-(1) The Director-General must consider any application made under section [9](#DLM415071) and must—
+(1) The Director-General must consider any application made under [section 9](#DLM415071) and must—
 
-- (a) Identify the risks and benefits likely to result from the manufacture and use of the trade name product, and any known practicable alternative methods of managing those risks; and
-- (b) Evaluate the likely risks and benefits of each alternative method identified in accordance with paragraph [(a)](#DLM415087); and
-- (c) Decline the application if, in the opinion of the Director-General,—
-  - (i) The risks likely to result from the use of that product cannot be sufficiently reduced by imposing conditions on the registration of the trade name product; or
-  - (ii) Insufficient information is available to assess the risks likely to result from the use of the trade name product; or
-- (d) In every other case, register the trade name product without conditions, or with the conditions imposed in accordance with section [23](#DLM415089) that the Director-General, after taking into account the costs of those conditions, considers will—
-  - (i) Manage the risks from the use of the product; and
-  - (ii) Impose the least cost on the public.
+- (a) identify the risks and benefits likely to result from the manufacture and use of the trade name product, and any known practicable alternative methods of managing those risks; and
+- (b) evaluate the likely risks and benefits of each alternative method identified in accordance with paragraph (a); and
+- (c) decline the application if, in the opinion of the Director-General,—
+  - (i) the risks likely to result from the use of that product cannot be sufficiently reduced by imposing conditions on the registration of the trade name product; or
+  - (ii) insufficient information is available to assess the risks likely to result from the use of the trade name product; or
+- (d) in every other case, register the trade name product without conditions, or with the conditions imposed in accordance with [section 23](#DLM415089) that the Director-General, after taking into account the costs of those conditions, considers will—
+  - (i) manage the risks from the use of the product; and
+  - (ii) impose the least cost on the public.
 
 (2) The decision to register a trade name product may provide—
 
-- (a) That the registration expires upon a fixed date; or
-- (b) That the registration expires when the purpose of the registration has been achieved.
+- (a) that the registration expires upon a fixed date; or
+- (b) that the registration expires when the purpose of the registration has been achieved.
 
-(3) Subject to the provisions of Part [6](#DLM415152), the Director-General must give the decision in writing, with reasons, to the applicant and to every person who made a submission.
+(3) Subject to the provisions of [Part 6](#DLM415152), the Director-General must give the decision in writing, with reasons, to the applicant and to every person who made a submission.
 
-(4) The Director-General must not register a trade name product under this section without the consent of the Director-General of Health if that product is a prescription medicine within the meaning of section [3](../1981/118-medicines-act-1981.md#DLM54687) of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789).
+(4) The Director-General must not register a trade name product under this section without the consent of the Director-General of Health if that product is a prescription medicine within the meaning of [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981.
 
 (5) Where a trade name product contains an agricultural compound that is also a hazardous substance or new organism, the Director-General must not register that product under this section, unless an approval for that substance or organism has been issued under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
@@ -691,16 +692,16 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 (1) The registration of a trade name product remains in force until—
 
-- (a) The registration expires in accordance with section [21(2)](#DLM415087) or section [27(3)](#DLM415094); or
-- (b) The registration is cancelled in accordance with section [27(6)](#DLM415094); or
-- (c) The trade name product is reassessed in accordance with section [29](#DLM415098) or section [30](#DLM415099), and declined; or
-- (d) The registration is surrendered by the registrant in accordance with section [34(1)](#DLM415105); or
-- (e) The registration is revoked in accordance with section [57](#DLM415133).
+- (a) the registration expires in accordance with [section 21(2)](#DLM415087) or [section 27(3)](#DLM415094); or
+- (b) the registration is cancelled in accordance with [section 27(6)](#DLM415094); or
+- (c) the trade name product is reassessed in accordance with [section 29](#DLM415098) or [section 30](#DLM415099), and declined; or
+- (d) the registration is surrendered by the registrant in accordance with [section 34(1)](#DLM415105); or
+- (e) the registration is revoked in accordance with [section 57](#DLM415133).
 
-(2) Where registration of a trade name product has ceased in accordance with a provision listed in subsection [(1)](#DLM415088), no person may—
+(2) Where registration of a trade name product has ceased in accordance with a provision listed in subsection (1), no person may—
 
-- (a) Import that trade name product; or
-- (b) Sell or manufacture within New Zealand or use that trade name product except in accordance with a notice under subsection [(3)](#DLM415088).
+- (a) import that trade name product; or
+- (b) sell or manufacture within New Zealand or use that trade name product except in accordance with a notice under subsection (3).
 
 (3) Where registration of a trade name product, other than a provisional registration under [section 27](#DLM415094), has ceased in accordance with a provision in subsection (1) of this section, the Director-General—
 
@@ -711,7 +712,7 @@ The Director-General must, when evaluating the risks and benefits under section 
   - (i) to surrender that product to the Director-General; or
   - (ii) to dispose of that product in the manner determined by the Director-General at the expense of the person holding the product.
 
-(4) Where a trade name product was registered in accordance with section [27](#DLM415094), the trade name product must be disposed of in accordance with the conditions on the registration of the product.
+(4) Where a trade name product was registered in accordance with [section 27](#DLM415094), the trade name product must be disposed of in accordance with the conditions on the registration of the product.
 
 <details><summary>Amendment history</summary>
 
@@ -724,23 +725,23 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 #### 23 Conditions on trade name products
 
-(1) The Director-General may register a trade name product in accordance with section [21](#DLM415087), subject to all or any of the following conditions:
+(1) The Director-General may register a trade name product in accordance with [section 21](#DLM415087), subject to all or any of the following conditions:
 
-- (a) A condition on the use of the trade name product:
-- (b) A condition requiring the trade name product to originate from specified sources:
-- (c) A condition restricting the importation to certain classes of persons:
-- (d) A condition specifying the labelling, advertising, or other information requirements for the trade name product:
-- (e) A condition specifying standards of competence for manufacturers, sellers, purchasers, or users of the trade name product:
+- (a) a condition on the use of the trade name product:
+- (b) a condition requiring the trade name product to originate from specified sources:
+- (c) a condition restricting the importation to certain classes of persons:
+- (d) a condition specifying the labelling, advertising, or other information requirements for the trade name product:
+- (e) a condition specifying standards of competence for manufacturers, sellers, purchasers, or users of the trade name product:
 - (f) a condition requiring an operating plan approved by the Director-General under [section 28](#DLM415097) to be followed when importing, manufacturing, selling, distributing, storing, transporting, or using the trade name product:
-- (g) A condition on the packaging or storage of the trade name product:
-- (h) A condition specifying standards of quality, purity, and potency for the trade name product:
-- (i) A condition specifying procedures for testing the trade name product for quality, purity, or potency:
-- (j) A condition requiring systems to be approved to ensure that the trade name product meets specified standards of quality, purity, and potency, and procedures for auditing those systems:
+- (g) a condition on the packaging or storage of the trade name product:
+- (h) a condition specifying standards of quality, purity, and potency for the trade name product:
+- (i) a condition specifying procedures for testing the trade name product for quality, purity, or potency:
+- (j) a condition requiring systems to be approved to ensure that the trade name product meets specified standards of quality, purity, and potency, and procedures for auditing those systems:
 - (ja) a condition requiring that persons who import, manufacture, sell, or use a trade name product must do so under the authority of, and in compliance with any requirements of, a recognised person or any class or description of recognised persons:
 - (jb) a condition requiring that persons who authorise the use of a trade name product must do so in compliance with any requirements specified by the Director-General:
-- (k) A condition requiring information and records to be kept and to be reported, or made available on request, to the Director-General, or an ACVM officer:
-- (l) A condition requiring samples of the trade name product to be taken and tested and the test results to be made available on request to the Director-General, or an ACVM officer:
-- (m) Such other conditions as the Director-General considers necessary to achieve the purposes of this Act.
+- (k) a condition requiring information and records to be kept and to be reported, or made available on request, to the Director-General, or an ACVM officer:
+- (l) a condition requiring samples of the trade name product to be taken and tested and the test results to be made available on request to the Director-General, or an ACVM officer:
+- (m) such other conditions as the Director-General considers necessary to achieve the purposes of this Act.
 
 (2) A condition imposed in accordance with this section may apply to any specified class of person or to every person who imports, manufactures, sells, or uses a trade name product; and every person to whom a condition applies must comply with that condition.
 
@@ -772,18 +773,18 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 (2) The register must specify—
 
-- (a) One trade name for the trade name product; and
-- (b) The name and principal business address of each registrant and his or her New Zealand agent; and
-- (c) Those particulars of the registered trade name product that are consistent with [section 73](#DLM415168); and
-- (d) The application number and the date on which the application was granted; and
+- (a) 1 trade name for the trade name product; and
+- (b) the name and principal business address of each registrant and his or her New Zealand agent; and
+- (c) those particulars of the registered trade name product that are consistent with [section 73](#DLM415168); and
+- (d) the application number and the date on which the application was granted; and
 - (e) *\[Repealed\]*
-- (f) The conditions placed on the registration under [section 23](#DLM415089) ; and
+- (f) the conditions placed on the registration under [section 23](#DLM415089); and
 - (fa) the date and period of any suspension of registration under [section 30A](#DLM1101343), and a brief indication of the reason for the suspension; and
-- (g) The termination of any registration by any of the provisions listed in section [22](#DLM415088); and
-- (h) A summary of the reasons for the decision; and
-- (i) The expiry date, if any, of a registration; and
+- (g) the termination of any registration by any of the provisions listed in [section 22](#DLM415088); and
+- (h) a summary of the reasons for the decision; and
+- (i) the expiry date, if any, of a registration; and
 - (j) the name and contact details of the persons who are or will be manufacturing the trade name product; and
-- (k) Such other matters as the Director-General thinks fit.
+- (k) such other matters as the Director-General thinks fit.
 
 (3) *\[Repealed\]*
 
@@ -791,7 +792,7 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 (5) Every person has the right to inspect the register during the ordinary office hours of the office where the register is held.
 
-(6) The registrant must notify the Director-General of any change to the matters in subsections [(2)(b)](#DLM415090) and [(j)](#DLM415090) within 20 working days of the change taking place.
+(6) The registrant must notify the Director-General of any change to the matters in subsections (2)(b) and (j) within 20 working days of the change taking place.
 
 <details><summary>Amendment history</summary>
 
@@ -804,7 +805,7 @@ The Director-General must, when evaluating the risks and benefits under section 
 - Section 24(2)(j): substituted, on 18 October 2007, by [section 17(5)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970110) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(3): repealed, on 18 October 2007, by [section 17(6)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970110) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(4): amended, on 18 October 2007, by [section 17(7)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970110) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (6) was amended, as from 7 May 1999, by section [2](../1999/26-agricultural-compounds-and-veterinary-medicines-amendment-act-1999.md#DLM23907) Agricultural Compounds and Veterinary Medicines Amendment Act 1999 (1999 No 26) by substituting the expression “subsections (2)(b) and (j)” for the expression “subsections (1)(b) and (j)”.
+- Section 24(6): amended, on 7 May 1999, by [section 2](../1999/26-agricultural-compounds-and-veterinary-medicines-amendment-act-1999.md#DLM23907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 1999 (1999 No 26).
 
 </details>
 
@@ -812,7 +813,7 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 #### 25 Certificate of registration
 
-(1) The Director-General, when registering any trade name product in accordance with section [21](#DLM415087) or section [27](#DLM415094), must issue to the applicant a certificate of registration which must specify the matters in section [24(2)(a)](#DLM415090), [(b)](#DLM415090), [(d)](#DLM415090), [(f)](#DLM415090), and [(i)](#DLM415090), and may specify the matters in section [24(2)(k)](#DLM415090).
+(1) The Director-General, when registering any trade name product in accordance with [section 21](#DLM415087) or [section 27](#DLM415094), must issue to the applicant a certificate of registration which must specify the matters in [section 24(2)(a), (b), (d), (f), and (i)](#DLM415090), and may specify the matters in section 24(2)(k).
 
 (2) Where the Director-General is satisfied that a certificate of registration has been lost, destroyed, or cannot be produced, the Director-General may at any time, on application made to him or her by the registrant on a form approved by the Director-General for the purpose, issue a further certificate of registration to the registrant.
 
@@ -824,7 +825,7 @@ The Director-General must, when evaluating the risks and benefits under section 
 <details><summary>Amendment history</summary>
 
 - Section 25(1): amended, on 18 October 2007, by [section 18(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 25(3): amended, on 18 October 2007, by [section 18(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 25(3): added, on 18 October 2007, by [section 18(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
@@ -834,9 +835,9 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 (1) Any person may apply to the Director-General to provisionally register a trade name product of an agricultural compound.
 
-(2) An application made under subsection [(1)](#DLM415093) must be notified in accordance with section [13](#DLM415077) but is not notified in accordance with section [14](#DLM415078).
+(2) An application made under subsection (1) must be notified in accordance with [section 13](#DLM415077) but is not notified in accordance with [section 14](#DLM415078).
 
-(3) Sections [10](#DLM415072), [11](#DLM415073), [12](#DLM415074), [15](#DLM415079), and [19(a)](#DLM415085), [(ab)](#DLM415085), [(b)](#DLM415085), [(c)](#DLM415085), and [(d)](#DLM415085), with the necessary modifications, apply to any application for provisional registration under subsection [(1)](#DLM415093).
+(3) [Sections 10](#DLM415072), [11](#DLM415073), [12](#DLM415074), [15](#DLM415079), and [19(a), (ab), (b), (c), and (d)](#DLM415085), with the necessary modifications, apply to any application for provisional registration under subsection (1).
 
 <details><summary>Amendment history</summary>
 
@@ -848,14 +849,14 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 #### 27 Decision on application for provisional registration
 
-(1) The Director-General must consider any application made under section [26](#DLM415093) and must identify, in accordance with section [19(a)](#DLM415085), [(ab)](#DLM415085), [(b)](#DLM415085), [(c)](#DLM415085), and [(d)](#DLM415085), the risks likely to be caused by provisionally registering the trade name product.
+(1) The Director-General must consider any application made under [section 26](#DLM415093) and must identify, in accordance with [section 19(a), (ab), (b), (c), and (d)](#DLM415085), the risks likely to be caused by provisionally registering the trade name product.
 
 (2) The Director-General must provisionally register the trade name product if—
 
-- (a) the provisional registration will enable the product's use—
-  - (i) for the purpose of obtaining further information on it in order to determine whether it should be registered under section [21](#DLM415087); or
+- (a) the provisional registration will enable the product’s use—
+  - (i) for the purpose of obtaining further information on it in order to determine whether it should be registered under [section 21](#DLM415087); or
   - (ii) in research that does not have as a purpose the registration of the product in New Zealand; and
-- (b) in the Director-General's opinion, the risks of using the product can be adequately managed by imposing conditions on the provisional registration that—
+- (b) in the Director-General’s opinion, the risks of using the product can be adequately managed by imposing conditions on the provisional registration that—
   - (i) ensure that neither the product nor any animals, plants, or primary produce to which it has been applied or exposed are sold, released, or used in any way for purposes other than those for which the provisional registration is granted; and
   - (ii) ensure that the product and any animals, plants, or primary produce to which it has been applied or exposed are disposed of in a way that minimises the risks from it.
 
@@ -865,15 +866,15 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 (5) Every trade name product provisionally registered under this section must be registered with the conditions necessary to achieve the purposes of the provisional registration.
 
-(6) The Director-General may cancel the provisional registration if, in the Director-General's opinion, the risks are not being adequately managed by the conditions imposed.
+(6) The Director-General may cancel the provisional registration if, in the Director-General’s opinion, the risks are not being adequately managed by the conditions imposed.
 
 (7) Where a trade name product contains an agricultural compound that is also a hazardous substance or new organism, the Director-General must not provisionally register that trade name product under this section unless an approval for that substance or organism has been issued under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 18 October 2007, by [section 20](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970113) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (2) was substituted, as from 15 November 2000, by section [4(1)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
-- Subsection (5) was amended, as from 15 November 2000, by section [4(2)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50) by substituting the words “the provisional registration” for the expression “subsection 2(a) and (b)”.
+- Section 27(2): substituted, on 15 November 2000, by [section 4(1)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 27(5): amended, on 15 November 2000, by [section 4(2)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 
 </details>
 
@@ -903,24 +904,24 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 #### 29 Reassessment of trade name products
 
-(1) The Director-General may, after consultation with the registrant, decide to reassess a trade name product registered under section [21](#DLM415087) or a group of trade name products registered under section [21](#DLM415087) with the same active ingredient and similar formulations if, in the opinion of the Director-General,—
+(1) The Director-General may, after consultation with the registrant, decide to reassess a trade name product registered under [section 21](#DLM415087) or a group of trade name products registered under section 21 with the same active ingredient and similar formulations if, in the opinion of the Director-General,—
 
-- (a) Significant new information on a matter related to the use of the registered trade name product has become available; or
-- (b) There has been a significant change in the use of any or all of the registered trade name products.
+- (a) significant new information on a matter related to the use of the registered trade name product has become available; or
+- (b) there has been a significant change in the use of any or all of the registered trade name products.
 
-(2) A decision under subsection [(1)](#DLM415098) must be notified to the registrant or registrants and notified in accordance with sections [13](#DLM415077) and [14](#DLM415078).
+(2) A decision under subsection (1) must be notified to the registrant or registrants and notified in accordance with [sections 13](#DLM415077) and [14](#DLM415078).
 
-(3) A decision under subsection [(1)](#DLM415098) is deemed to be a new application for the trade name product and the provisions of sections [11](#DLM415073), [12](#DLM415074), and [17 to 25](#DLM415083) apply to the application with any necessary modifications.
+(3) A decision under subsection (1) is deemed to be a new application for the trade name product and the provisions of [sections 11](#DLM415073), [12](#DLM415074), and [17 to 25](#DLM415083) apply to the application with any necessary modifications.
 
 <a id="DLM415099"></a>
 
 #### 30 Reassessment of provisional registration
 
-(1) The Director-General may, after consultation with the registrant, decide to reassess a trade name product registered under section [27](#DLM415094) or a group of trade name products registered under section [27](#DLM415094) with the same active ingredient and similar formulations if, in the opinion of the Director-General, significant new information on the provisionally registered trade name product has become available.
+(1) The Director-General may, after consultation with the registrant, decide to reassess a trade name product registered under [section 27](#DLM415094) or a group of trade name products registered under section 27 with the same active ingredient and similar formulations if, in the opinion of the Director-General, significant new information on the provisionally registered trade name product has become available.
 
-(2) A decision under subsection [(1)](#DLM415099) must be notified to the registrant.
+(2) A decision under subsection (1) must be notified to the registrant.
 
-(3) A decision under subsection [(1)](#DLM415099) is deemed to be a new application for provisional registration for the trade name product and the provisions of sections [26](#DLM415093) and [27](#DLM415094) apply to the application with any necessary modifications.
+(3) A decision under subsection (1) is deemed to be a new application for provisional registration for the trade name product and the provisions of [sections 26](#DLM415093) and [27](#DLM415094) apply to the application with any necessary modifications.
 
 <a id="DLM1101343"></a>
 
@@ -959,13 +960,13 @@ The Director-General must, when evaluating the risks and benefits under section 
 
 #### 31 Director-General may prohibit or restrict product
 
-Where a decision has been made in accordance with section [29](#DLM415098) or section [30](#DLM415099) to reassess a registered trade name product, the Director-General may, if he or she thinks fit, prohibit or restrict the importation, manufacture, sale, or use of that trade name product until a decision is made under section [21](#DLM415087) or section [27](#DLM415094).
+Where a decision has been made in accordance with [section 29](#DLM415098) or [section 30](#DLM415099) to reassess a registered trade name product, the Director-General may, if he or she thinks fit, prohibit or restrict the importation, manufacture, sale, or use of that trade name product until a decision is made under [section 21](#DLM415087) or [section 27](#DLM415094).
 
 <a id="DLM415101"></a>
 
-#### 32 Meaning of **new information**
+#### 32 Meaning of new information
 
-For the purposes of sections [29](#DLM415098) and [30](#DLM415099), **new information** includes, but is not limited to, information not previously considered by the Director-General during an assessment of the registered trade name product and information indicating that conditions placed on the registered trade name product in accordance with section [23](#DLM415089) or section [27](#DLM415094) do not adequately manage the risks associated with that trade name product.
+For the purposes of [sections 29](#DLM415098) and [30](#DLM415099), **new information** includes, but is not limited to, information not previously considered by the Director-General during an assessment of the registered trade name product and information indicating that conditions placed on the registered trade name product in accordance with [section 23](#DLM415089) or [section 27](#DLM415094) do not adequately manage the risks associated with that trade name product.
 
 <a id="DLM415104"></a>
 
@@ -987,12 +988,12 @@ For the purposes of sections [29](#DLM415098) and [30](#DLM415099), **new inform
 
 (1) The registration of a trade name product—
 
-- (a) May, if the registration is granted under section [21](#DLM415087), be transferred by the registrant to any other person; or
-- (b) May, if the registration is granted under section [21](#DLM415087) or section [27](#DLM415094), be surrendered by a registrant.
+- (a) may, if the registration is granted under [section 21](#DLM415087), be transferred by the registrant to any other person; or
+- (b) may, if the registration is granted under [section 21](#DLM415087) or [section 27](#DLM415094), be surrendered by a registrant.
 
 (1A) A registrant who intends to transfer the registration to another person or to surrender the registration must notify the Director-General of that intention in the form and manner specified by the Director-General.
 
-(2) Where the registration is transferred under subsection [(1)(a)](#DLM415105), the transfer is not valid until the Director-General has entered the name of the transferee on the register as the registrant.
+(2) Where the registration is transferred under subsection (1)(a), the transfer is not valid until the Director-General has entered the name of the transferee on the register as the registrant.
 
 <details><summary>Amendment history</summary>
 
@@ -1005,9 +1006,9 @@ For the purposes of sections [29](#DLM415098) and [30](#DLM415099), **new inform
 
 #### 35 Rights of registrant
 
-(1) The provisions of this Act do not give the registrant of a trade name product registered under section [21](#DLM415087) the sole right to import, manufacture, sell, or use that trade name product.
+(1) The provisions of this Act do not give the registrant of a trade name product registered under [section 21](#DLM415087) the sole right to import, manufacture, sell, or use that trade name product.
 
-(2) The provisions of this Act do give the registrant of a trade name product registered under section [27](#DLM415094) the sole right to import, manufacture, sell, or use that trade name product.
+(2) The provisions of this Act do give the registrant of a trade name product registered under [section 27](#DLM415094) the sole right to import, manufacture, sell, or use that trade name product.
 
 ### Certificates of compliance for agricultural compounds
 
@@ -1048,11 +1049,11 @@ For the purposes of sections [29](#DLM415098) and [30](#DLM415099), **new inform
 
 (2) A certificate of compliance may relate to—
 
-- (a) one or more consignments of agricultural compound; or
-- (b) one or more export destinations; or
+- (a) 1 or more consignments of agricultural compound; or
+- (b) 1 or more export destinations; or
 - (c) any combination of the above.
 
-(3) A certificate of compliance may be communicated to its appropriate destination by writing, fax, electronic means, or any other faint of communication that is accurate, clear, and verifiable.
+(3) A certificate of compliance may be communicated to its appropriate destination by writing, fax, electronic means, or any other form of communication that is accurate, clear, and verifiable.
 
 <details><summary>Amendment history</summary>
 
@@ -1130,7 +1131,7 @@ The Crown, the Director-General, and employees of the Ministry are not liable, b
 (1) The Director-General may, by notice in writing, direct the recall of any agricultural compound for the purpose of rectification, disposal, or destruction if, in the opinion of the Director-General,—
 
 - (a) the compound does not comply with any requirements of this Act or of regulations made under this Act; and
-- (b) the non-compliance could result in serious or significant risk to the matters referred to in section 4.
+- (b) the non-compliance could result in serious or significant risk to the matters referred to in [section 4](#DLM415060).
 
 (2) A notice under this section (a **recall notice**) may require any person holding the agricultural compound to rectify the non-compliance under subsection (1), or dispose of or destroy the compound in the manner determined by the Director-General at the expense of the person holding the compound.
 
@@ -1162,8 +1163,8 @@ The Crown, the Director-General, and employees of the Ministry are not liable, b
 
 In addition to any powers and functions given to the Director-General under this Act, the Director-General may—
 
-- (a) Encourage and facilitate the reporting by any person of any adverse effects from the use of agricultural compounds:
-- (b) Disseminate information and advice on agricultural compounds.
+- (a) encourage and facilitate the reporting by any person of any adverse effects from the use of agricultural compounds:
+- (b) disseminate information and advice on agricultural compounds.
 
 <a id="DLM415109"></a>
 
@@ -1183,21 +1184,21 @@ In addition to any powers and functions given to the Director-General under this
 
 (1) In the exercise and performance of his or her functions, powers, and duties under this Act, the Director-General must have regard to those policies of government that are applicable to agricultural compounds, and must comply with any general directions relating to that policy given to the Director-General from time to time by notice in writing signed by the Minister.
 
-(2) Where a notice is given to the Director-General under subsection [(1)](#DLM415110), the Minister must, as soon as practicable after the giving of the notice, publish in the *Gazette* and present to the House of Representatives a copy of the notice.
+(2) Where a notice is given to the Director-General under subsection (1), the Minister must, as soon as practicable after the giving of the notice, publish in the *Gazette* and present to the House of Representatives a copy of the notice.
 
 <a id="DLM415111"></a>
 
-#### 39 Minister's power to call in applications with significant effects
+#### 39 Minister’s power to call in applications with significant effects
 
 (1) Where the Minister considers that the decision on any application under this Act (other than an application for an approval under [section 8C](#DLM1100249) or for a certificate of compliance under [section 35C](#DLM1101358)) is likely to have—
 
-- (a) Significant economic effects; or
-- (b) Significant effects on New Zealand's international interests or obligations; or
-- (c) Significant effects in areas where the Director-General lacks expertise,—
+- (a) significant economic effects; or
+- (b) significant effects on New Zealand’s international interests or obligations; or
+- (c) significant effects in areas where the Director-General lacks expertise,—
 
 the Minister may direct that the Minister will decide the application.
 
-(2) The direction must include the Minister's reasons for giving it.
+(2) The direction must include the Minister’s reasons for giving it.
 
 <details><summary>Amendment history</summary>
 
@@ -1207,9 +1208,9 @@ the Minister may direct that the Minister will decide the application.
 
 <a id="DLM415112"></a>
 
-#### 40 Notification of Minister's direction
+#### 40 Notification of Minister’s direction
 
-(1) A direction by the Minister under section [39](#DLM415111) is not effective in respect of any application unless the Minister's direction is presented to the House of Representatives not more than 24 working days after receipt of the application.
+(1) A direction by the Minister under [section 39](#DLM415111) is not effective in respect of any application unless the Minister’s direction is presented to the House of Representatives not more than 24 working days after receipt of the application.
 
 (2) The Minister must forward a copy of his or her direction to the Board of Inquiry and the applicant.
 
@@ -1221,13 +1222,13 @@ the Minister may direct that the Minister will decide the application.
 
 (2) A board of inquiry must—
 
-- (a) Comprise no fewer than 3, and no more than 5, members who, in the Minister's opinion, include a balanced mix of knowledge and experience in matters likely to arise out of the application concerned; and
-- (b) Have a chairperson appointed either by the Minister or, if the Minister declines to do so, by the members.
+- (a) comprise no fewer than 3, and no more than 5, members who, in the Minister’s opinion, include a balanced mix of knowledge and experience in matters likely to arise out of the application concerned; and
+- (b) have a chairperson appointed either by the Minister or, if the Minister declines to do so, by the members.
 
 (3) Every board of inquiry is a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) and there may, if the Minister so directs, be paid to any member of a board of inquiry, out of money appropriated by Parliament for the purpose,—
 
-- (a) Remuneration by way of fees, salary, or allowances in accordance with that Act; and
-- (b) Travelling allowances and travelling expenses in accordance with that Act in respect of time spent travelling in the service of such board—
+- (a) remuneration by way of fees, salary, or allowances in accordance with that Act; and
+- (b) travelling allowances and travelling expenses in accordance with that Act in respect of time spent travelling in the service of such board—
 
 and the provisions of that Act apply accordingly.
 
@@ -1235,16 +1236,16 @@ and the provisions of that Act apply accordingly.
 
 #### 42 Investigation by Board of Inquiry
 
-(1) On receipt of a direction under section [40](#DLM415112) in relation to an application, the Board of Inquiry—
+(1) On receipt of a direction under [section 40](#DLM415112) in relation to an application, the Board of Inquiry—
 
-- (a) Must notify the application in accordance with sections [13](#DLM415077) and [14](#DLM415078), unless the application has been notified in accordance with those sections; and
-- (b) May require additional information under section [11](#DLM415073) in relation to the application; and
-- (c) Must investigate an application made under section [9](#DLM415071) having regard to all relevant matters, including matters under sections [19 to 21](#DLM415085) and the Minister's reasons for giving the direction under section [39](#DLM415111);
-- (d) Must investigate an application made under section [26](#DLM415093) having regard to all relevant matters, including matters under section [27](#DLM415094) and the Minister's reasons for giving the direction under section [39](#DLM415111).
+- (a) must notify the application in accordance with [sections 13](#DLM415077) and [14](#DLM415078), unless the application has been notified in accordance with those sections; and
+- (b) may require additional information under [section 11](#DLM415073) in relation to the application; and
+- (c) must investigate an application made under [section 9](#DLM415071) having regard to all relevant matters, including matters under [sections 19 to 21](#DLM415085) and the Minister’s reasons for giving the direction under [section 39](#DLM415111);
+- (d) must investigate an application made under [section 26](#DLM415093) having regard to all relevant matters, including matters under [section 27](#DLM415094) and the Minister’s reasons for giving the direction under [section 39](#DLM415111).
 
-(2) The provisions of sections [17 to 23](#DLM415083) apply with all necessary modifications to an inquiry into an application made under section [9](#DLM415071) as if the conduct of the inquiry were the consideration of that application.
+(2) The provisions of [sections 17 to 23](#DLM415083) apply with all necessary modifications to an inquiry into an application made under [section 9](#DLM415071) as if the conduct of the inquiry were the consideration of that application.
 
-(3) The provisions of sections [17](#DLM415083), [18](#DLM415084), [19(a)](#DLM415085), (ab), [(b)](#DLM415085), and [(c)](#DLM415085), and [27](#DLM415094) apply with all necessary modifications to an inquiry into an application made under section [26](#DLM415093) as if the conduct of the inquiry were the consideration of that application.
+(3) The provisions of [sections 17](#DLM415083), [18](#DLM415084), [19(a), (ab), (b), and (c)](#DLM415085), and [27](#DLM415094) apply with all necessary modifications to an inquiry into an application made under [section 26](#DLM415093) as if the conduct of the inquiry were the consideration of that application.
 
 <details><summary>Amendment history</summary>
 
@@ -1256,12 +1257,12 @@ and the provisions of that Act apply accordingly.
 
 #### 43 Board of Inquiry to report to Minister
 
-(1) On completion of an investigation under section [41](#DLM415113), the Board of Inquiry must, as soon as practicable, submit to the Minister a written report (including recommendations and reasons) on the application referred to it by the Minister.
+(1) On completion of an investigation under [section 41](#DLM415113), the Board of Inquiry must, as soon as practicable, submit to the Minister a written report (including recommendations and reasons) on the application referred to it by the Minister.
 
 (2) After receiving a report from the Board of Inquiry, the Minister must ensure that—
 
-- (a) A copy of the report is sent to the applicant; and
-- (b) A copy of the report is sent to every person who made a submission.
+- (a) a copy of the report is sent to the applicant; and
+- (b) a copy of the report is sent to every person who made a submission.
 
 <a id="DLM415116"></a>
 
@@ -1269,12 +1270,12 @@ and the provisions of that Act apply accordingly.
 
 (1) When considering his or her decision on the application, the Minister must have regard to—
 
-- (a) The report and recommendations of the Board of Inquiry; and
-- (b) The reasons for calling in the application.
+- (a) the report and recommendations of the Board of Inquiry; and
+- (b) the reasons for calling in the application.
 
 (2) The Minister must give his or her decision in writing, including reasons for the decision, and give written notice of the decision to the applicant and every person who made a submission, and give notice of the decision in the *Gazette*.
 
-(3) Every decision made by the Minister under this section may include conditions recommended by the Board of Inquiry under section [23](#DLM415089) or section [27](#DLM415094), as the case may be, and may include any additional conditions as the Minister thinks fit, and is deemed to be a decision by the Director-General.
+(3) Every decision made by the Minister under this section may include conditions recommended by the Board of Inquiry under [section 23](#DLM415089) or [section 27](#DLM415094), as the case may be, and may include any additional conditions as the Minister thinks fit, and is deemed to be a decision by the Director-General.
 
 <a id="DLM415117"></a>
 
@@ -1286,7 +1287,7 @@ and the provisions of that Act apply accordingly.
 
 (1) In any case where the Director-General imposes any charge on any person to recover costs where that charge is calculated by the Director-General in the prescribed manner, any person directly affected may appeal against that decision to the District Court.
 
-(2) Subject to subsection [(3)](#DLM415118), the decision of the Court on any appeal under this section is final.
+(2) Subject to subsection (3), the decision of the court on any appeal under this section is final.
 
 (3) Any party to an appeal under this section may further appeal to the High Court on a question of law.
 
@@ -1296,13 +1297,13 @@ and the provisions of that Act apply accordingly.
 
 (1) Any—
 
-- (a) Party to an application for registration under sections [9](#DLM415071) and [26](#DLM415093); or
+- (a) party to an application for registration under [sections 9](#DLM415071) and [26](#DLM415093); or
 - (ab) party to an application for an approval under [section 8C](#DLM1100249); or
-- (b) Person who made a submission to the Director-General on any application for registration under section [16](#DLM415082)—
+- (b) person who made a submission to the Director-General on any application for registration under [section 16](#DLM415082)—
 
 may appeal against the decision of the Director-General to the High Court on a question of law.
 
-(2) Any report and recommendation of the Director-General is deemed to be a decision for the purposes of Part [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), except to the extent that those rules are inconsistent with sections [47 to 53](#DLM415120).
+(2) Any report and recommendation of the Director-General is deemed to be a decision for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules, except to the extent that those rules are inconsistent with [sections 47 to 53](#DLM415120).
 
 <details><summary>Amendment history</summary>
 
@@ -1316,9 +1317,9 @@ may appeal against the decision of the Director-General to the High Court on a q
 
 Before or immediately after the filing and service of a notice of appeal, the appellant must serve a copy of the notice on—
 
-- (a) The Director-General; and
-- (b) Every other party to the proceedings; and
-- (c) Every other person who made a submission to the Director-General.
+- (a) the Director-General; and
+- (b) every other party to the proceedings; and
+- (c) every other person who made a submission to the Director-General.
 
 <a id="DLM415121"></a>
 
@@ -1326,22 +1327,22 @@ Before or immediately after the filing and service of a notice of appeal, the ap
 
 (1) A party to any proceedings, or any person who made submissions to the Director-General, and who wishes to appear and be heard on an appeal to the High Court, must give notice of his or her intention to appear to—
 
-- (a) The appellant; and
-- (b) The Registrar of the High Court; and
-- (c) The Director-General.
+- (a) the appellant; and
+- (b) the Registrar of the High Court; and
+- (c) the Director-General.
 
-(2) The notice to appear under subsection [(1)](#DLM415121) must be served within 10 working days after the party or person who made submissions was served with the notice of appeal.
+(2) The notice to appear under subsection (1) must be served within 10 working days after the party or person who made submissions was served with the notice of appeal.
 
 <a id="DLM415122"></a>
 
 #### 49 Parties to appeal
 
-(1) The parties to an appeal before the High Court are the appellant, and any person who gives notice of intention to appear under section [48](#DLM415121).
+(1) The parties to an appeal before the High Court are the appellant, and any person who gives notice of intention to appear under [section 48](#DLM415121).
 
 (2) The Registrar of the High Court must ensure that the parties to an appeal before the High Court and the Director-General are served with—
 
-- (a) A copy of every document which is filed or lodged with the Registrar of the High Court relating to the appeal; and
-- (b) Notice of the time and date set down for hearing the appeal.
+- (a) a copy of every document which is filed or lodged with the Registrar of the High Court relating to the appeal; and
+- (b) notice of the time and date set down for hearing the appeal.
 
 <a id="DLM415123"></a>
 
@@ -1349,16 +1350,16 @@ Before or immediately after the filing and service of a notice of appeal, the ap
 
 (1) The High Court may, on application to it or on its own motion, make an order directing the Director-General to lodge with the Registrar of the High Court all or any of the following things:
 
-- (a) Anything in the possession of the Director-General relating to the appeal; and
-- (b) A report recording, in respect of any matter or issue the Court may specify, any of the findings of fact of the Director-General which are not set out in his or her decision or report and recommendation; and
-- (c) A report setting out, so far as is reasonably practicable and in respect of any issue or matter the order may specify, any reasons or considerations to which the Director-General had regard but which are not set out in his or her decision or report and recommendation.
+- (a) anything in the possession of the Director-General relating to the appeal; and
+- (b) a report recording, in respect of any matter or issue the court may specify, any of the findings of fact of the Director-General which are not set out in his or her decision or report and recommendation; and
+- (c) a report setting out, so far as is reasonably practicable and in respect of any issue or matter the order may specify, any reasons or considerations to which the Director-General had regard but which are not set out in his or her decision or report and recommendation.
 
-(2) An application under subsection [(1)](#DLM415123) must be made,—
+(2) An application under subsection (1) must be made,—
 
-- (a) In the case of the appellant, within 20 working days after the date on which the notice of appeal is lodged; or
-- (b) In the case of any other party to the appeal, within 20 working days after the date of the service on him or her of a copy of the notice of appeal.
+- (a) in the case of the appellant, within 20 working days after the date on which the notice of appeal is lodged; or
+- (b) in the case of any other party to the appeal, within 20 working days after the date of the service on him or her of a copy of the notice of appeal.
 
-(3) The High Court may make an order under subsection [(1)](#DLM415123) only if it is satisfied that a proper determination of a point of law so requires; and the order may be made subject to such conditions as the High Court thinks fit.
+(3) The High Court may make an order under subsection (1) only if it is satisfied that a proper determination of a point of law so requires; and the order may be made subject to such conditions as the High Court thinks fit.
 
 <a id="DLM415124"></a>
 
@@ -1366,15 +1367,15 @@ Before or immediately after the filing and service of a notice of appeal, the ap
 
 (1) When a party to an appeal, other than the appellant, wishes to contend that the decision or report and recommendation of the Director-General is in error on other points of law, that party may lodge a notice to that effect with the Registrar of the High Court.
 
-(2) The notice under subsection [(1)](#DLM415124) must be lodged within 20 working days after the date on which that respondent is served with a copy of the notice of appeal.
+(2) The notice under subsection (1) must be lodged within 20 working days after the date on which that respondent is served with a copy of the notice of appeal.
 
-(3) Sections [47 to 49](#DLM415120) apply to a notice lodged under subsection [(1)](#DLM415124), with all necessary modifications.
+(3) [Sections 47 to 49](#DLM415120) apply to a notice lodged under subsection (1), with all necessary modifications.
 
 <a id="DLM415125"></a>
 
 #### 52 Extension of time
 
-On the application of a party to an appeal, the High Court may extend any periods of time stated in sections [48](#DLM415121) and [51](#DLM415124).
+On the application of a party to an appeal, the High Court may extend any periods of time stated in [sections 48](#DLM415121) and [51](#DLM415124).
 
 <a id="DLM415126"></a>
 
@@ -1382,10 +1383,10 @@ On the application of a party to an appeal, the High Court may extend any period
 
 When a party to an appeal notifies the Registrar of the High Court—
 
-- (a) That the notice of appeal has been served on the Director-General and all parties to the proceedings; and
-- (b) Either—
-  - (i) That no application has been lodged under section [50](#DLM415123); or
-  - (ii) That any application lodged under section [50](#DLM415123) has been complied with,—
+- (a) that the notice of appeal has been served on the Director-General and all parties to the proceedings; and
+- (b) either—
+  - (i) that no application has been lodged under [section 50](#DLM415123); or
+  - (ii) that any application lodged under [section 50](#DLM415123) has been complied with,—
 
 the appeal is ready for hearing and the Registrar must arrange a hearing date as soon as practicable.
 
@@ -1393,7 +1394,7 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 
 #### 54 Appeals to Court of Appeal
 
-Section [144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) applies in respect of a decision of the High Court under section [46](#DLM415119) of this Act as if the decision had been made under section [107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+[Section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the Summary Proceedings Act 1957 applies in respect of a decision of the High Court under [section 46](#DLM415119) of this Act as if the decision had been made under [section 107](../1957/87-summary-proceedings-act-1957.md#DLM312658) of the Summary Proceedings Act 1957.
 
 <a id="DLM415128"></a>
 
@@ -1405,42 +1406,42 @@ Section [144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the [Summ
 
 (1) Every person commits an offence against this Act who—
 
-- (a) Knowingly uses any agricultural compound in contravention of this Act; or
-- (b) Knowingly sells any agricultural compound in contravention of this Act; or
+- (a) knowingly uses any agricultural compound in contravention of this Act; or
+- (b) knowingly sells any agricultural compound in contravention of this Act; or
 - (ba) knowingly manufactures any agricultural compound in contravention of this Act; or
 - (bb) knowingly imports any agricultural compound in contravention of this Act; or
-- (c) Knowingly contravenes any conditions which apply to any trade name product registered under section [21](#DLM415087) or section [27](#DLM415094); or
-- (d) Knowingly contravenes any conditions which apply to any agricultural compound exempt from registration by regulations made under section [75](#DLM415171); or
+- (c) knowingly contravenes any conditions which apply to any trade name product registered under [section 21](#DLM415087) or [section 27](#DLM415094); or
+- (d) knowingly contravenes any conditions which apply to any agricultural compound exempt from registration by regulations made under [section 75](#DLM415171); or
 - (da) knowingly contravenes any conditions of an approval given under [section 8B](#DLM1100247) or [8C](#DLM1100249); or
-- (db) knowingly imports, manufactures, sells, or uses a product while that product's registration is suspended under [section 30A](#DLM1101343), unless allowed to do so by a condition or requirement imposed under [section 30A(2)](#DLM1101343); or
+- (db) knowingly imports, manufactures, sells, or uses a product while that product’s registration is suspended under [section 30A](#DLM1101343), unless allowed to do so by a condition or requirement imposed under section 30A(2); or
 - (dc) knowingly contravenes or fails to comply with a condition or requirement imposed under [section 30A(2)](#DLM1101343); or
 - (dd) knowingly fails to comply with a direction given under [section 30A(7)](#DLM1101343); or
 - (de) knowingly contravenes the requirements of any recall notice issued under [section 35G](#DLM1101363); or
-- (e) Knowingly sells any animal, plant, or primary produce that has been treated with, or exposed to, any agricultural compound that is not imported, manufactured, sold, or used in accordance with the provisions of this Act; or
-- (f) Knowingly makes a false representation that any agricultural compound is registered as a trade name product in accordance with section [21](#DLM415087) or section [27](#DLM415094) or is an agricultural compound and is exempt from registration in accordance with regulations made under section [75](#DLM415171); or
-- (g) Knowingly possesses any agricultural compound which has not been cleared for entry into New Zealand in accordance with section [6](#DLM415064); or
-- (h) Knowingly contravenes or knowingly permits a contravention of a prohibition notice issued in accordance with section [65](#DLM415145); or
-- (i) Knowingly contravenes an order given in accordance with section [64(2)(d)](#DLM415144); or
+- (e) knowingly sells any animal, plant, or primary produce that has been treated with, or exposed to, any agricultural compound that is not imported, manufactured, sold, or used in accordance with the provisions of this Act; or
+- (f) knowingly makes a false representation that any agricultural compound is registered as a trade name product in accordance with [section 21](#DLM415087) or [section 27](#DLM415094) or is an agricultural compound and is exempt from registration in accordance with regulations made under [section 75](#DLM415171); or
+- (g) knowingly possesses any agricultural compound which has not been cleared for entry into New Zealand in accordance with [section 6](#DLM415064); or
+- (h) knowingly contravenes or knowingly permits a contravention of a prohibition notice issued in accordance with [section 65](#DLM415145); or
+- (i) knowingly contravenes an order given in accordance with [section 64(2)(d)](#DLM415144); or
 - (j) knowingly supplies false or misleading information to the Director-General or an ACVM officer under this Act; or
 - (k) knowingly supplies false or misleading information in support of an application under this Act; or
 - (l) knowingly withholds relevant information from an ACVM officer or person assisting an ACVM officer.
 
-(1A) Every person commits an offence against this Act who, in contravention of an order made under [section 57A(2)](#DLM1102911), or in contravention of such an order as varied under [section 57A(4)](#DLM1102911), imports, manufactures, sells, or uses any trade name product or agricultural compound.
+(1A) Every person commits an offence against this Act who, in contravention of an order made under [section 57A(2)](#DLM1102911), or in contravention of such an order as varied under section 57A(4), imports, manufactures, sells, or uses any trade name product or agricultural compound.
 
 (2) Every person commits an offence against this Act who—
 
 - (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
-- (c) Personates or falsely represents himself or herself to be an ACVM officer or recognised person; or
-- (d) Without reasonable excuse obstructs or hinders an ACVM officer or recognised person in the execution of any powers conferred on that person by or under this Act; or
-- (e) Interferes with any samples taken or tests carried out for the purposes of this Act.
+- (c) personates or falsely represents himself or herself to be an ACVM officer or recognised person; or
+- (d) without reasonable excuse obstructs or hinders an ACVM officer or recognised person in the execution of any powers conferred on that person by or under this Act; or
+- (e) interferes with any samples taken or tests carried out for the purposes of this Act.
 
 (3) Every veterinarian commits an offence who knowingly fails to provide any client with information to prevent the occurrence, in any primary produce from any animal treated with an agricultural compound, of residues of that compound which contravene any requirements of the Dairy Industry Act 1952, the Meat Act 1981, the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), or the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) or any regulations or notices in force under those Acts.
 
 (4) Every person commits an offence against this Act who—
 
-- (a) Contravenes any provision of any regulations made under this Act:
-- (b) Contravenes any provision of sections [98](#DLM415431), [99](#DLM415433), [100](#DLM415434), [102](#DLM415436), [114](#DLM415449), [116](#DLM415451), and [117](#DLM415452).
+- (a) contravenes any provision of any regulations made under this Act:
+- (b) contravenes any provision of [sections 98](#DLM415431), [99](#DLM415433), [100](#DLM415434), [102](#DLM415436), [114](#DLM415449), [116](#DLM415451), and [117](#DLM415452).
 
 (5) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against this section may be laid by any person at any time within 4 years after the time when the matter of the information arose.
 
@@ -1454,16 +1455,15 @@ Section [144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the [Summ
 - Section 55(1)(dd): inserted, on 18 October 2007, by [section 30(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(1)(de): inserted, on 18 October 2007, by [section 30(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(1)(i): amended, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(j): inserted, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(k): inserted, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(l): inserted, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)(j): added, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)(k): added, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)(l): added, on 18 October 2007, by [section 30(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(1A): inserted, on 18 October 2007, by [section 30(4)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(2)(a): repealed, on 18 October 2007, by [section 30(5)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (2)(a) was amended, as from 15 November 2000, by section [5](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75705) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50) by substituting the words “the Director-General or an inspector or an authorised person” for the words “an inspector or authorised person”.
 - Section 55(2)(b): repealed, on 18 October 2007, by [section 30(5)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(2)(c): amended, on 18 October 2007, by [section 30(5)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(2)(d): amended, on 18 October 2007, by [section 30(5)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (3) was amended, as from 1 November 1999, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94) by inserting the words “the Animal Products Act 1999,”.
+- Section 55(3): amended, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 55(5): amended, on 18 October 2007, by [section 30(6)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
@@ -1472,23 +1472,23 @@ Section [144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the [Summ
 
 #### 56 Penalties
 
-(1) Every person who commits an offence against subsection [(1)](#DLM415129) of section 55 is liable on summary conviction,—
+(1) Every person who commits an offence against subsection (1) of [section 55](#DLM415129) is liable on summary conviction,—
 
 - (a) in the case of a natural person, to a term of imprisonment not exceeding 2 years or a fine not exceeding $30,000, or both:
-- (b) In the case of a corporation, to a fine not exceeding $150,000.
+- (b) in the case of a corporation, to a fine not exceeding $150,000.
 
 (1A) Every person who commits an offence against [section 55(1A)](#DLM415129) is liable on summary conviction to a term of imprisonment not exceeding 2 years or a fine not exceeding $60,000, or both.
 
-(2) Every person who commits an offence against any provision of subsections [(2)](#DLM415129) and [(3)](#DLM415129) of section 55 is liable on summary conviction,—
+(2) Every person who commits an offence against any provision of subsections (2) and (3) of [section 55](#DLM415129) is liable on summary conviction,—
 
-- (a) In the case of a natural person, to a fine not exceeding $15,000:
-- (b) In the case of a corporation, to a fine not exceeding $75,000.
+- (a) in the case of a natural person, to a fine not exceeding $15,000:
+- (b) in the case of a corporation, to a fine not exceeding $75,000.
 
-(3) Subject to subsection [(4)](#DLM415132), every person who commits an offence against subsection [(4)](#DLM415129) of section 55 is liable on summary conviction to a fine not exceeding $5,000.
+(3) Subject to subsection (4), every person who commits an offence against subsection (4) of [section 55](#DLM415129) is liable on summary conviction to a fine not exceeding $5,000.
 
-(4) Where a fine is prescribed by any regulations continued in force by section [110](#DLM415444) or section [122](#DLM415457) as the penalty that may be imposed for any offence, the fine so prescribed and not the fine prescribed by subsection [(3)](#DLM415132) is the penalty that may be imposed for the offence.
+(4) Where a fine is prescribed by any regulations continued in force by [section 110](#DLM415444) or [section 122](#DLM415457) as the penalty that may be imposed for any offence, the fine so prescribed and not the fine prescribed by subsection (3) is the penalty that may be imposed for the offence.
 
-(5) Where any person is convicted of an offence against this Act, the Court may, instead of or in addition to any fine, order the forfeiture of any trade name product, any agricultural compound, or any substance, mixture of substances, or biological compound used or intended for use as an agricultural compound, in the possession of that person.
+(5) Where any person is convicted of an offence against this Act, the court may, instead of or in addition to any fine, order the forfeiture of any trade name product, any agricultural compound, or any substance, mixture of substances, or biological compound used or intended for use as an agricultural compound, in the possession of that person.
 
 <details><summary>Amendment history</summary>
 
@@ -1501,9 +1501,9 @@ Section [144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the [Summ
 
 #### 57 Revocation of registration or approval
 
-(1) When a registrant or an agent of a registrant is convicted of an offence against this Act, the Court may, instead of or in addition to a fine or imprisonment, revoke any registration held by that registrant of any trade name product.
+(1) When a registrant or an agent of a registrant is convicted of an offence against this Act, the court may, instead of or in addition to a fine or imprisonment, revoke any registration held by that registrant of any trade name product.
 
-(2) When a holder of an approval under [section 8C](#DLM1100249), or any agent of such a holder, is convicted of an offence against this Act, the Court may, instead of or in addition to a fine or imprisonment, revoke the approval.
+(2) When a holder of an approval under [section 8C](#DLM1100249), or any agent of such a holder, is convicted of an offence against this Act, the court may, instead of or in addition to a fine or imprisonment, revoke the approval.
 
 <details><summary>Amendment history</summary>
 
@@ -1519,23 +1519,23 @@ Section [144](../1957/87-summary-proceedings-act-1957.md#DLM313122) of the [Summ
 
 - (a) a person is convicted of an offence under [section 55(1)](#DLM415129) and either—
   - (i) the person has been convicted of a previous offence against [section 55(1)](#DLM415129); or
-  - (ii) the Court is of the opinion that by reason of the serious nature of the offence the person's activities relating to agricultural compounds should be restricted; or
+  - (ii) the court is of the opinion that by reason of the serious nature of the offence the person’s activities relating to agricultural compounds should be restricted; or
 - (b) a person is convicted of breaching a restriction order issued under this section.
 
-(2) The Court may, in addition to or substitution for any other penalty imposed on a person convicted of an offence to which this section applies, issue an order prohibiting the person from importing, manufacturing, selling, or using any trade name product or agricultural compound.
+(2) The court may, in addition to or substitution for any other penalty imposed on a person convicted of an offence to which this section applies, issue an order prohibiting the person from importing, manufacturing, selling, or using any trade name product or agricultural compound.
 
-(3) A person who is the subject of an order under subsection (2) may, at any time after the expiration of 12 months from the date of the order, apply to the Court for the cancellation of the order.
+(3) A person who is the subject of an order under subsection (2) may, at any time after the expiration of 12 months from the date of the order, apply to the court for the cancellation of the order.
 
-(4) At the hearing of the application the Court may, if it thinks fit, having regard to—
+(4) At the hearing of the application the court may, if it thinks fit, having regard to—
 
 - (a) the character of the applicant; and
-- (b) the applicant's conduct since the order was made; and
+- (b) the applicant’s conduct since the order was made; and
 - (c) the nature of the offence of which the applicant was convicted; and
 - (d) any other circumstances of the case,—
 
 order that, as from a date to be specified in the order, the prohibition be removed or the order be varied, or refuse the application.
 
-(5) If the Court has, under subsection (4), ordered that the order be varied or has refused the application, the person may not make a further application under subsection (3) within 12 months after the date of the order of variation or the refusal.
+(5) If the court has, under subsection (4), ordered that the order be varied or has refused the application, the person may not make a further application under subsection (3) within 12 months after the date of the order of variation or the refusal.
 
 <details><summary>Amendment history</summary>
 
@@ -1547,21 +1547,21 @@ order that, as from a date to be specified in the order, the prohibition be remo
 
 #### 58 Liability of employers and principals
 
-(1) Subject to subsection [(3)](#DLM415134), where any offence is committed against this Act by a person as the employee of another person, that offence must, for the purposes of this Act, be treated as committed by that other person as well as by the first-mentioned person, whether or not it was done with that other person's knowledge or approval.
+(1) Subject to subsection (3), where any offence is committed against this Act by a person as the employee of another person, that offence must, for the purposes of this Act, be treated as committed by that other person as well as by the first-mentioned person, whether or not it was done with that other person’s knowledge or approval.
 
-(2) Where an offence is committed against this Act by a person acting as the agent of another person, that offence must, for the purposes of this Act, be treated as committed by the principal unless it is done without the principal's express or implied authority.
+(2) Where an offence is committed against this Act by a person acting as the agent of another person, that offence must, for the purposes of this Act, be treated as committed by the principal unless it is done without the principal’s express or implied authority.
 
 (3) In any proceedings for an offence against this Act against any person in respect of any offence alleged to have been committed against this Act by an employee of that person, it is a defence for that person to prove,—
 
-- (a) In the case of a natural person, that—
-  - (i) He or she did not know nor could reasonably be expected to have known that the offence was to be or was being committed; or
-  - (ii) He or she took such steps as were reasonably practicable to prevent the commission of the offence—
+- (a) in the case of a natural person, that—
+  - (i) he or she did not know nor could reasonably be expected to have known that the offence was to be or was being committed; or
+  - (ii) he or she took such steps as were reasonably practicable to prevent the commission of the offence—
 
   and that he or she took such steps as were reasonable in all the circumstances to mitigate or remedy the effects of the action or event after it occurred:
 
-- (b) In the case of a body corporate, that—
-  - (i) Neither the directors nor any person involved in the management of the body corporate knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
-  - (ii) The body corporate took such steps as were reasonable in all the circumstances to mitigate or remedy the effects of the action or event after it occurred.
+- (b) in the case of a body corporate, that—
+  - (i) neither the directors nor any person involved in the management of the body corporate knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
+  - (ii) the body corporate took such steps as were reasonable in all the circumstances to mitigate or remedy the effects of the action or event after it occurred.
 
 <a id="DLM415135"></a>
 
@@ -1569,8 +1569,8 @@ order that, as from a date to be specified in the order, the prohibition be remo
 
 Where any body corporate is convicted of an offence against this Act, every director and every person concerned in the management of the body corporate is guilty of the like offence if it is proved—
 
-- (a) That the act that constituted the offence took place with his or her authority, permission, or consent; and
-- (b) That he or she could reasonably have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
+- (a) that the act that constituted the offence took place with his or her authority, permission, or consent; and
+- (b) that he or she could reasonably have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
 <a id="DLM415136"></a>
 
@@ -1591,7 +1591,7 @@ Where any body corporate is convicted of an offence against this Act, every dire
 - Section 60 heading: amended, on 18 October 2007, by [section 34(1)(a)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 60(1): amended, on 18 October 2007, by [section 34(1)(b)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 60(2): amended, on 18 October 2007, by [section 34(1)(c)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (2) was amended, as from 15 November 2000, by section [6](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75706) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50) by substituting the word “instrument” for the word “certificate”.
+- Section 60(2): amended, on 15 November 2000, by [section 6](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75706) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Section 60(3): amended, on 18 October 2007, by [section 34(1)(d)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 60(4): amended, on 18 October 2007, by [section 34(1)(e)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
@@ -1619,20 +1619,18 @@ Where any body corporate is convicted of an offence against this Act, every dire
 
 (3) Every person recognised under this section must comply with any lawful direction or instruction given by the Director-General in relation to the exercise and performance of the functions, powers, and duties conferred or imposed on recognised persons by the Director-General under subsection (1).
 
-(4) Persons recognised under this section may, but need not, be persons who are employed under the State Sector Act 1988.
+(4) Persons recognised under this section may, but need not, be persons who are employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
 (5) The Director-General may from time to time establish performance standards and technical standards for recognised persons; and every recognised person, when performing his or her functions, powers, or duties under this Act, must use his or her best endeavours to comply with and give effect to the relevant performance standards or technical standards.
 
 (6) The Director-General may suspend or revoke any recognition given under this section at any time.
-
-subsection numbering error in the amendment act, check printed version
 
 <details><summary>Amendment history</summary>
 
 - Section 62 heading: amended, on 18 October 2007, by [section 36(1)(a)](#DLM970145) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 62(1): amended, on 18 October 2007, by [section 36(1)(b)](#DLM970145) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 62(2): amended, on 18 October 2007, by [section 36(1)(c)](#DLM970145) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (2) was amended, as from 15 November 2000, by section [8](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75708) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50) by substituting the words “instrument of accreditation” for the words “certificate of appointment”.
+- Section 62(2): amended, on 15 November 2000, by [section 8](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75708) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Section 62(3): amended, on 18 October 2007, by [section 36(1)(d)](#DLM970145) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 62(4): amended, on 18 October 2007, by [section 36(1)(d)](#DLM970145) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 62(5): amended, on 18 October 2007, by [section 36(1)(d)](#DLM970145) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -1644,7 +1642,7 @@ subsection numbering error in the amendment act, check printed version
 
 #### 63 Protection of ACVM officers and recognised persons
 
-No action or proceedings may be brought against any ACVM officer or recognised person in respect of any actions taken by any such officer or person under this Act unless he or she has acted in bad faith or without reasonable cause
+No action or proceedings may be brought against any ACVM officer or recognised person in respect of any actions taken by any such officer or person under this Act unless he or she has acted in bad faith or without reasonable cause.
 
 <details><summary>Amendment history</summary>
 
@@ -1656,25 +1654,25 @@ No action or proceedings may be brought against any ACVM officer or recognised p
 
 #### 64 Powers of entry for inspection
 
-(1) Any ACVM officer may enter or go on, into, under, or over any place (including, to avoid doubt, any transitional facility or biosecurity control area within the meaning of the Biosecurity Act 1993) for the purpose of inspection to determine whether or not any person is complying with this Act.
+(1) Any ACVM officer may enter or go on, into, under, or over any place (including, to avoid doubt, any transitional facility or biosecurity control area within the meaning of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)) for the purpose of inspection to determine whether or not any person is complying with this Act.
 
 (1A) Subsection (1) does not apply to a place that is a dwellinghouse or a marae.
 
-(2) For the purposes of subsection [(1)](#DLM415144), an ACVM officer may—
+(2) For the purposes of subsection (1), an ACVM officer may—
 
-- (a) Open containers and packages and inspect the contents:
-- (b) Request, gather, or secure evidence, take samples of agricultural compounds, water, air, soil, or any substance, take samples from any animals, plants, and primary produce, and test or analyse or arrange for the testing and analysis of such samples:
-- (c) Inspect, inquire about, or copy any documents or other records including records in an electronic form relating to the obligations imposed under this Act, and remove any documents or other records including records in an electronic form from the place for the purposes of copying such documents or records:
-- (d) Order the person in charge of the place to identify and hold any agricultural compound for up to 5 working days.
+- (a) open containers and packages and inspect the contents:
+- (b) request, gather, or secure evidence, take samples of agricultural compounds, water, air, soil, or any substance, take samples from any animals, plants, and primary produce, and test or analyse or arrange for the testing and analysis of such samples:
+- (c) inspect, inquire about, or copy any documents or other records including records in an electronic form relating to the obligations imposed under this Act, and remove any documents or other records including records in an electronic form from the place for the purposes of copying such documents or records:
+- (d) order the person in charge of the place to identify and hold any agricultural compound for up to 5 working days.
 
 (3) Every ACVM officer exercising any of the powers conferred by this section must, at the time of exercising that power and thereafter on request, produce—
 
-- (a) Evidence of that person's appointment as an ACVM officer; and
-- (b) Evidence of that person's identity.
+- (a) evidence of that person’s appointment as an ACVM officer; and
+- (b) evidence of that person’s identity.
 
 (4) An ACVM officer may take any person on to the place to assist him or her with the inspection.
 
-(5) Nothing in this section limits or affects the privilege against self incrimination.
+(5) Nothing in this section limits or affects the privilege against self-incrimination.
 
 <details><summary>Amendment history</summary>
 
@@ -1713,12 +1711,12 @@ Every person to whom a prohibition notice is given must ensure that no action is
 
 #### 67 Matters may be completed by different ACVM officers
 
-If an ACVM officer has issued a prohibition notice under section [65](#DLM415145), any ACVM officer may—
+If an ACVM officer has issued a prohibition notice under [section 65](#DLM415145), any ACVM officer may—
 
-- (a) Take further steps on or in relation to it; or
-- (b) Revoke or withdraw it; or
-- (c) From time to time vary it; or
-- (d) Revoke, or from time to time vary, any condition to which it is subject.
+- (a) take further steps on or in relation to it; or
+- (b) revoke or withdraw it; or
+- (c) from time to time vary it; or
+- (d) revoke, or from time to time vary, any condition to which it is subject.
 
 <details><summary>Amendment history</summary>
 
@@ -1731,9 +1729,9 @@ If an ACVM officer has issued a prohibition notice under section [65](#DLM415145
 
 #### 68 Appeals against prohibition notices
 
-(1) Any person affected by a prohibition notice issued under section [65](#DLM415145), or any variation of that notice, may, within 14 days after the notice being issued or the variation being given, appeal against it to a District Court on the grounds that it is unreasonable.
+(1) Any person affected by a prohibition notice issued under [section 65](#DLM415145), or any variation of that notice, may, within 14 days after the notice being issued or the variation being given, appeal against it to a District Court on the grounds that it is unreasonable.
 
-(2) The Court must inquire into the circumstances of the prohibition notice or variation, and may vary, rescind, or confirm it.
+(2) The court must inquire into the circumstances of the prohibition notice or variation, and may vary, rescind, or confirm it.
 
 (3) An appeal against a prohibition notice, or variation of that notice, does not operate as a stay of the notice or variation.
 
@@ -1743,22 +1741,24 @@ If an ACVM officer has issued a prohibition notice under section [65](#DLM415145
 
 (1) Any District Court Judge or Justice of the Peace or any Registrar who is satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is in, on, under, or over any place (including any dwellinghouse or marae)—
 
-- (a) Any agricultural compound, substance, mixture of substances, or biological compound that is evidence of an offence committed against [section 55(1)](#DLM415129)or [section 55(1A)](#DLM415129):
-- (b) Any agricultural compound, substance, mixture of substances, or biological compound used or intended to be used as an agricultural compound that has been abandoned:
-- (c) Any documents or other records or things which there are reasonable grounds to believe may be evidence of the commission of any offence under this Act to which paragraph [(a)](#DLM415149) or paragraph [(b)](#DLM415149) applies,—
+- (a) any agricultural compound, substance, mixture of substances, or biological compound that is evidence of an offence committed against [section 55(1)](#DLM415129) or section 55(1A):
+- (b) any agricultural compound, substance, mixture of substances, or biological compound used or intended to be used as an agricultural compound that has been abandoned:
+- (c) any documents or other records or things which there are reasonable grounds to believe may be evidence of the commission of any offence under this Act to which paragraph (a) or paragraph (b) applies,—
 
-may issue a search warrant in the form set out in Schedule [1](#DLM415458).
+may issue a search warrant in the form set out in [Schedule 1](#DLM415458).
 
-(2) Every search warrant must be directed either to a member of the Police by name or to every member of the Police or to any  by name, but in any of those cases, the warrant may be executed by any member of the Police.
+(2) Every search warrant must be directed either to a constable by name or to every constable or to any ACVM officer by name, but in any of those cases, the warrant may be executed by any constable.
 
 (3) On issuing a warrant, the Judge, Justice of the Peace, or Registrar may impose such reasonable conditions on its execution as he or she thinks fit.
 
-(4) Any member of the Police or any  may call any person to assist him or her in the execution of a search warrant.
+(4) Any constable or any ACVM officer may call any person to assist him or her in the execution of a search warrant.
 
 <details><summary>Amendment history</summary>
 
 - Section 69(1)(a): amended, on 18 October 2007, by [section 41(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970152) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 69(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 69(2): amended, on 18 October 2007, by [section 41(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970152) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 69(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 69(4): amended, on 18 October 2007, by [section 41(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970152) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
@@ -1767,40 +1767,45 @@ may issue a search warrant in the form set out in Schedule [1](#DLM415458).
 
 #### 70 Powers of entry with warrant
 
-(1) Every warrant, subject to any conditions imposed under subsection (3), authorises the member of the Police or the ACVM officer who is executing it and any person called on by that member or ACVM officer to assist—
+(1) Every warrant, subject to any conditions imposed under subsection (3), authorises the constable or the ACVM officer who is executing it and any person called on by that constable or ACVM officer to assist—
 
-- (a) To enter the place, dwellinghouse, or marae on one occasion within 14 days after the date of the issue of the warrant at any time that is reasonable in the circumstances; and
-- (b) To use such force, both for making entry (either by breaking open doors or otherwise) and for breaking open anything on the place, dwellinghouse, or marae, as is reasonable in the circumstances; and
-- (c) To search for and seize—
-  - (i) Any agricultural compound, any trade name product, or substance, mixture of substances, or biological compound used or intended to be used as an agricultural compound found on the place, dwellinghouse, or marae where it is suspected on reasonable grounds to be evidence of an offence committed against section [55(1)](#DLM415129) or [section 55(1A)](#DLM415129):
-  - (ii) Any documents or other records or things which there are reasonable grounds to believe may be evidence of the commission of any offence against this Act; and
-- (d) To take any photographs, and make any drawings, of any structure, container, packaging, or label, or any other thing where there are reasonable grounds to believe that the structure, container, packaging, or label or other thing is in breach of the provisions of this Act or regulations; and
-- (e) To seize and detain any trade name product or any agricultural compound manufactured or imported in breach of the provisions of this Act; and
-- (f) To seize and detain any trade name product or any agricultural compound that—
+- (a) to enter the place, dwellinghouse, or marae on 1 occasion within 14 days after the date of the issue of the warrant at any time that is reasonable in the circumstances; and
+- (b) to use such force, both for making entry (either by breaking open doors or otherwise) and for breaking open anything on the place, dwellinghouse, or marae, as is reasonable in the circumstances; and
+- (c) to search for and seize—
+  - (i) any agricultural compound, any trade name product, or substance, mixture of substances, or biological compound used or intended to be used as an agricultural compound found on the place, dwellinghouse, or marae where it is suspected on reasonable grounds to be evidence of an offence committed against [section 55(1)](#DLM415129) or section 55(1A):
+  - (ii) any documents or other records or things which there are reasonable grounds to believe may be evidence of the commission of any offence against this Act; and
+- (d) to take any photographs, and make any drawings, of any structure, container, packaging, or label, or any other thing where there are reasonable grounds to believe that the structure, container, packaging, or label or other thing is in breach of the provisions of this Act or regulations; and
+- (e) to seize and detain any trade name product or any agricultural compound manufactured or imported in breach of the provisions of this Act; and
+- (f) to seize and detain any trade name product or any agricultural compound that—
   - (i) is a risk to public health, agricultural security, trade in or market access for primary produce, the welfare of animals, or may breach domestic food residue standards; and
-  - (ii) Appears to an ACVM officer, who has made such inquiries as appear reasonable in the circumstances, to have been abandoned or have no apparent or readily identifiable owner.
+  - (ii) appears to an ACVM officer, who has made such inquiries as appear reasonable in the circumstances, to have been abandoned or have no apparent or readily identifiable owner.
 
-(2) Any member of the Police or ACVM officer who executes a search warrant must carry the warrant with him or her, and produce it for inspection—
+(2) Any constable or ACVM officer who executes a search warrant must carry the warrant with him or her, and produce it for inspection—
 
-- (a) On first entering the place, dwellinghouse, or marae, to the person appearing to be in charge of the place, dwellinghouse, or marae; and
-- (b) Whenever subsequently required to do so, on the place, dwellinghouse, or marae, by any other person appearing to be in charge of the place, dwellinghouse, or marae or any part of the place, dwellinghouse, or marae.
+- (a) on first entering the place, dwellinghouse, or marae, to the person appearing to be in charge of the place, dwellinghouse, or marae; and
+- (b) whenever subsequently required to do so, on the place, dwellinghouse, or marae, by any other person appearing to be in charge of the place, dwellinghouse, or marae or any part of the place, dwellinghouse, or marae.
 
-(3) Where the occupier of the place, dwellinghouse, or marae is not present at the time the search warrant is executed, the member of the Police or ACVM officer must leave in a prominent place on the place, dwellinghouse, or marae a written statement of the time and date of the search, and the name of the member of the Police or ACVM officer, and the address of the police station or other office to which enquiries should be made.
+(3) Where the occupier of the place, dwellinghouse, or marae is not present at the time the search warrant is executed, the constable or ACVM officer must leave in a prominent place on the place, dwellinghouse, or marae a written statement of the time and date of the search, and the name of the constable or ACVM officer, and the address of the Police station or other office to which enquiries should be made.
 
-(4) Where any trade name product, any agricultural compound, trade name products, substance, mixture of substances, or biological compound, or books, documents, or other records or things is, or are, seized in execution of a search warrant, the member of the Police or ACVM officer executing the warrant must leave in a prominent place on the place, dwellinghouse, or marae or send to the occupier, within 10 working days after the search, a written inventory of all things so seized.
+(4) Where any trade name product, any agricultural compound, trade name products, substance, mixture of substances, or biological compound, or books, documents, or other records or things is, or are, seized in execution of a search warrant, the constable or ACVM officer executing the warrant must leave in a prominent place on the place, dwellinghouse, or marae or send to the occupier, within 10 working days after the search, a written inventory of all things so seized.
 
-(5) Where any action is taken under a warrant in, on, under or over a dwellinghouse, or marae, that action must be taken in the presence of a member of the Police.
+(5) Where any action is taken under a warrant in, on, under or over a dwellinghouse, or marae, that action must be taken in the presence of a constable.
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 70(1): amended, on 18 October 2007, by [section 42(1)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 70(1)(c)(i): amended, on 18 October 2007, by [section 42(1)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 70(1)(e): amended, on 18 October 2007, by [section 42(1)(c)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 70(1)(f)(i): substituted, on 18 October 2007, by [section 42(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 70(1)(f)(ii): amended, on 18 October 2007, by [section 42(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 70(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 70(2): amended, on 18 October 2007, by [section 42(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 70(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 70(3): amended, on 18 October 2007, by [section 42(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 70(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 70(4): amended, on 18 October 2007, by [section 42(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 70(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1808,14 +1813,15 @@ may issue a search warrant in the form set out in Schedule [1](#DLM415458).
 
 #### 71 Disposal of property seized
 
-(1) Except as provided in subsection (2) of this section, [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies to any property seized by any member of the Police under a search warrant issued under [section 69](#DLM415149) and, with the necessary modifications, to any property seized by any ACVM officer under such a warrant.
+(1) Except as provided in subsection (2) of this section, [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies to any property seized by any constable under a search warrant issued under [section 69](#DLM415149) and, with the necessary modifications, to any property seized by any ACVM officer under such a warrant.
 
-(2) If proceedings for an offence relating to the property seized are not brought within a period of 6 months after the date of seizure, any person claiming to be entitled to the thing may, after the expiration of that period, apply to a District Court Judge for an order that it be delivered to him or her; and on any such application the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for the proceedings to be brought, or may make any order that a Court may make under section [199(3)(a)](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(2) If proceedings for an offence relating to the property seized are not brought within a period of 6 months after the date of seizure, any person claiming to be entitled to the thing may, after the expiration of that period, apply to a District Court Judge for an order that it be delivered to him or her; and on any such application the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for the proceedings to be brought, or may make any order that a court may make under [section 199(3)(a)](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957.
 
-(3) Where any agricultural compound or trade name product is seized under section [70(1)(f)(ii)](#DLM415150), and no person is charged with an offence under this Act or applies to have the agricultural compound or trade name product returned, the agricultural compound or trade name product must be disposed of as directed by the Director-General.
+(3) Where any agricultural compound or trade name product is seized under [section 70(1)(f)(ii)](#DLM415150), and no person is charged with an offence under this Act or applies to have the agricultural compound or trade name product returned, the agricultural compound or trade name product must be disposed of as directed by the Director-General.
 
 <details><summary>Amendment history</summary>
 
+- Section 71(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 71(1): amended, on 18 October 2007, by [section 43(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970154) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 71(1): amended, on 18 October 2007, by [section 43(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970154) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
@@ -1831,37 +1837,37 @@ may issue a search warrant in the form set out in Schedule [1](#DLM415458).
 
 In this Part, unless the context otherwise requires,—
 
-**Application** means an application for registration of an agricultural compound under section [9](#DLM415071) or for provisional registration of an agricultural compound under section [26](#DLM415093)
+**application** means an application for registration of an agricultural compound under [section 9](#DLM415071) or for provisional registration of an agricultural compound under [section 26](#DLM415093)
 
-**Confidential information** includes—
+**confidential information** includes—
 
-- (a) Trade secrets; and
-- (b) Information that has commercial value that would be, or would be likely to be, diminished by disclosure:
+- (a) trade secrets; and
+- (b) information that has commercial value that would be, or would be likely to be, diminished by disclosure
 
-**Confidential supporting information** means confidential information given—
+**confidential supporting information** means confidential information given—
 
-- (a) In, or in relation to, an innovative agricultural compound application; and
-- (b) About the agricultural compound that is or was, as the case may be, the subject of that application:
+- (a) in, or in relation to, an innovative agricultural compound application; and
+- (b) about the agricultural compound that is or was, as the case may be, the subject of that application
 
-**Ingredient** includes a chemical or biological entity
+**ingredient** includes a chemical or biological entity
 
-**Innovative agricultural compound application** means an application that refers to an active ingredient—
+**innovative agricultural compound application** means an application that refers to an active ingredient—
 
-- (a) That is an active ingredient of the trade name product to which the application relates; and
-- (b) That has not, before that application is received by the Director-General, been referred to in any other application (except an application by the applicant for provisional registration under section [26](#DLM415093) or an application by the applicant for an experimental use permit under the Pesticides Act 1979) as an active ingredient of—
-  - (i) A trade name product; or
-  - (ii) A pesticide under the Pesticides Act 1979; or
-  - (iii) An animal remedy under the Animal Remedies Act 1967:
+- (a) that is an active ingredient of the trade name product to which the application relates; and
+- (b) that has not, before that application is received by the Director-General, been referred to in any other application (except an application by the applicant for provisional registration under [section 26](#DLM415093) or an application by the applicant for an experimental use permit under the Pesticides Act 1979) as an active ingredient of—
+  - (i) a trade name product; or
+  - (ii) a pesticide under the Pesticides Act 1979; or
+  - (iii) an animal remedy under the Animal Remedies Act 1967
 
-**Protected period** means, in relation to confidential supporting information relating to an innovative agricultural compound application, a period commencing on the date that information is received by the Director-General and ending,—
+**protected period** means, in relation to confidential supporting information relating to an innovative agricultural compound application, a period commencing on the date that information is received by the Director-General and ending,—
 
-- (a) Where—
-  - (i) The Director-General has either registered the agricultural compound under section [21](#DLM415087), or refused to grant such registration, in relation to the agricultural compound that is the subject of the innovative agricultural compound application; and
-  - (ii) The date of that issue or refusal is not more than 5 years after the Director-General received an application in relation to that agricultural compound,—
+- (a) where—
+  - (i) the Director-General has either registered the agricultural compound under [section 21](#DLM415087), or refused to grant such registration, in relation to the agricultural compound that is the subject of the innovative agricultural compound application; and
+  - (ii) the date of that issue or refusal is not more than 5 years after the Director-General received an application in relation to that agricultural compound,—
 
   on the date 5 years after the date of that registration or refusal; or
 
-- (b) In any other case, on the date 5 years after the innovative agricultural compound application to which that information relates is or was, as the case may be, received by the Director-General:
+- (b) in any other case, on the date 5 years after the innovative agricultural compound application to which that information relates is or was, as the case may be, received by the Director-General
 
 **WTO country** means a country that is a party to the Agreement establishing the World Trade Organisation adopted at Marrakesh on the 15th day of April 1994.
 
@@ -1871,39 +1877,39 @@ In this Part, unless the context otherwise requires,—
 
 Where the Director-General receives an innovative agricultural compound application and confidential supporting information, the Director-General, during the protected period in relation to that confidential supporting information,—
 
-- (a) Must take reasonable steps to ensure that that confidential supporting information is kept confidential to the Director-General; and
-- (b) Must not use that confidential supporting information for the purposes of determining whether to grant any other application.
+- (a) must take reasonable steps to ensure that that confidential supporting information is kept confidential to the Director-General; and
+- (b) must not use that confidential supporting information for the purposes of determining whether to grant any other application.
 
 <a id="DLM415169"></a>
 
 #### 74 Circumstances where protection under section 73 does not apply
 
-(1) Notwithstanding section [73](#DLM415168), the Director-General may, during the protected period in relation to confidential supporting information,—
+(1) Notwithstanding [section 73](#DLM415168), the Director-General may, during the protected period in relation to confidential supporting information,—
 
-- (a) Disclose that confidential supporting information, or use that confidential supporting information for the purposes of determining whether to grant any application other than the application to which it relates or related, as the case may be,—
-  - (i) With the consent of the applicant who made the application to which the confidential supporting information relates or related; or
-  - (ii) If that disclosure or use is, in the opinion of the Director-General, necessary to protect the health or safety of members of the public; or
-- (b) Disclose that confidential supporting information to—
-  - (i) A government department or statutory body for the purposes of that government department or statutory body; or
-  - (ii) An advisor for the purposes of obtaining advice about the agricultural compound to which the information relates,—
+- (a) disclose that confidential supporting information, or use that confidential supporting information for the purposes of determining whether to grant any application other than the application to which it relates or related, as the case may be,—
+  - (i) with the consent of the applicant who made the application to which the confidential supporting information relates or related; or
+  - (ii) if that disclosure or use is, in the opinion of the Director-General, necessary to protect the health or safety of members of the public; or
+- (b) disclose that confidential supporting information to—
+  - (i) a government department or statutory body for the purposes of that government department or statutory body; or
+  - (ii) an advisor for the purposes of obtaining advice about the agricultural compound to which the information relates,—
 
   if, in the opinion of the Director-General, the government department, statutory body, or advisor, as the case may be, will take reasonable steps to ensure that information is kept confidential; or
 
-- (c) Disclose that confidential supporting information to—
-  - (i) The World Health Organisation:
-  - (ii) The Office International des Epizooties:
-  - (iii) The Food and Agriculture Organisation:
-  - (iv) A regulatory agency of a WTO country:
-  - (v) A person or organisation, or a person or organisation within a class or classes of persons or organisations specified in regulations,—
+- (c) disclose that confidential supporting information to—
+  - (i) the World Health Organisation:
+  - (ii) the Office International des Epizooties:
+  - (iii) the Food and Agriculture Organisation:
+  - (iv) a regulatory agency of a WTO country:
+  - (v) a person or organisation, or a person or organisation within a class or classes of persons or organisations specified in regulations,—
 
   if in the opinion of the Director-General, those persons, agencies, or organisations, as the case may be, will take reasonable steps to ensure that information is kept confidential.
 
-(2) The power to grant consent under subparagraph [(i)](#DLM415169) of subsection (1)(a) may be exercised by a person other than the applicant referred to in that subparagraph if—
+(2) The power to grant consent under subparagraph (i) of subsection (1)(a) may be exercised by a person other than the applicant referred to in that subparagraph if—
 
-- (a) That applicant—
-  - (i) Has notified the Director-General in writing that that other person may grant that consent; and
-  - (ii) Has not notified the Director-General in writing that that person's authority to grant that consent has been withdrawn; or
-- (b) That applicant's rights in respect of the relevant confidential supporting information have been transferred to that person and the applicant or that person has notified the Director-General in writing of the transfer.
+- (a) that applicant—
+  - (i) has notified the Director-General in writing that that other person may grant that consent; and
+  - (ii) has not notified the Director-General in writing that that person’s authority to grant that consent has been withdrawn; or
+- (b) that applicant’s rights in respect of the relevant confidential supporting information have been transferred to that person and the applicant or that person has notified the Director-General in writing of the transfer.
 
 <a id="DLM415170"></a>
 
@@ -1913,11 +1919,11 @@ Where the Director-General receives an innovative agricultural compound applicat
 
 #### 75 Regulations
 
-(1) Subject to section [78](#DLM415174), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) Subject to [section 78](#DLM415174), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing substances, mixtures of substances, biological compounds, or any class or group of substances, mixtures of substances, or biological compounds which may, subject to any prescribed conditions (including, but not limited to, conditions that an importer, manufacturer, seller, or user must comply with an operating plan approved in accordance with [section 28](#DLM415097)) be imported, manufactured, sold, or used as an agricultural compound without registration under [section 21](#DLM415087) or [section 27](#DLM415094):
-- (b) Prescribing substances or classes or group of substances which must be notified to the Director-General before importation, manufacture, sale, or use as an agricultural compound:
-- (c) Prescribing records, returns, or information which any person or class of persons may be required to keep or to report to the Director-General on agricultural compounds exempt from registration under section [21](#DLM415087) or section [27](#DLM415094) by regulations made under this section:
+- (a) prescribing substances, mixtures of substances, biological compounds, or any class or group of substances, mixtures of substances, or biological compounds which may, subject to any prescribed conditions (including, but not limited to, conditions that an importer, manufacturer, seller, or user must comply with an operating plan approved in accordance with [section 28](#DLM415097)) be imported, manufactured, sold, or used as an agricultural compound without registration under [section 21](#DLM415087) or [section 27](#DLM415094):
+- (b) prescribing substances or classes or group of substances which must be notified to the Director-General before importation, manufacture, sale, or use as an agricultural compound:
+- (c) prescribing records, returns, or information which any person or class of persons may be required to keep or to report to the Director-General on agricultural compounds exempt from registration under [section 21](#DLM415087) or [section 27](#DLM415094) by regulations made under this section:
 - (ca) prescribing procedures, processes, and requirements relating to conditions imposed at the time of registration of trade name products under [section 21](#DLM415087) or [27](#DLM415094):
 - (cb) prescribing procedures, processes, and requirements relating to conditions on those substances exempt from registration as an agricultural compound under [section 8B](#DLM1100247):
 - (cc) prescribing procedures, processes, and requirements for applying for registration of a trade name product:
@@ -1929,29 +1935,29 @@ Where the Director-General receives an innovative agricultural compound applicat
   - (v) identification and labelling:
   - (vi) separating off portions of products into smaller quantities:
   - (vii) any other matter relevant to the management of products, activities, or behaviour to minimise the risks specified in [section 4](#DLM415060):
-- (d) Prescribing consumer information requirements for agricultural compounds and procedures for the Director-General to certify any consumer information requirements provided by suppliers of the compounds, as providing adequate information:
-- (e) Prescribing requirements for testing of products and auditing of quality assurance systems:
-- (f) Prescribing substances which are prohibited from use as agricultural compounds or as ingredients in agricultural compounds:
-- (g) Prescribing standards of quality, purity, and potency for any agricultural compound, systems to ensure the quality, purity, and potency of agricultural compounds, and requirements for testing agricultural compounds to ensure that they comply with prescribed standards and requirements:
-- (h) Prescribing countries for the purposes of section [23](#DLM415089) and subsection [(3)](#DLM415171):
-- (i) Prescribing persons, organisations, or classes of persons or organisations for the purposes of section [74(1)(c)](#DLM415169):
-- (j) Providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+- (d) prescribing consumer information requirements for agricultural compounds and procedures for the Director-General to certify any consumer information requirements provided by suppliers of the compounds, as providing adequate information:
+- (e) prescribing requirements for testing of products and auditing of quality assurance systems:
+- (f) prescribing substances which are prohibited from use as agricultural compounds or as ingredients in agricultural compounds:
+- (g) prescribing standards of quality, purity, and potency for any agricultural compound, systems to ensure the quality, purity, and potency of agricultural compounds, and requirements for testing agricultural compounds to ensure that they comply with prescribed standards and requirements:
+- (h) prescribing countries for the purposes of [section 23](#DLM415089) and subsection (3):
+- (i) prescribing persons, organisations, or classes of persons or organisations for the purposes of [section 74(1)(c)](#DLM415169):
+- (j) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (1A) Regulations made under this section—
 
 - (a) may apply to all agricultural compounds or substances, any class or description of agricultural compounds or substances, or any particular agricultural compound or substance:
 - (b) may authorise the Director-General to issue or impose any specifications or other detailed requirements that are necessary or desirable to amplify the manner in which the requirements of the regulations may or must be achieved.
 
-(2) Where the importer, manufacturer, seller, or user of any agricultural compound being imported into, manufactured in, sold, or used in New Zealand is required to notify the Director-General of that compound by regulations made under subsection [(1)](#DLM415171), the importer, manufacturer, seller, or user must supply the prescribed information within 20 working days after the date on which the regulations come into force.
+(2) Where the importer, manufacturer, seller, or user of any agricultural compound being imported into, manufactured in, sold, or used in New Zealand is required to notify the Director-General of that compound by regulations made under subsection (1), the importer, manufacturer, seller, or user must supply the prescribed information within 20 working days after the date on which the regulations come into force.
 
 (3) The Minister must, when recommending conditions in accordance with this section, take into account conditions imposed in any prescribed countries on the same substances, mixtures of substances, biological compounds, or class or group of substances.
 
 (3A) When recommending the making of regulations under this section, the Minister must have regard to the desirability of maintaining consistency between those regulations and any relevant international standards, requirements, or recommended practices.
 
-(4) Before recommending the making of an Order in Council under subsection [(1)(d)](#DLM415171), the Minister must be satisfied that there is likely to be an adverse economic result and the agricultural compound is being sold—
+(4) Before recommending the making of an Order in Council under subsection (1)(d), the Minister must be satisfied that there is likely to be an adverse economic result and the agricultural compound is being sold—
 
-- (a) Without an adequate description of the contents; or
-- (b) Consistently and significantly below the contents described in consumer information.
+- (a) without an adequate description of the contents; or
+- (b) consistently and significantly below the contents described in consumer information.
 
 <details><summary>Amendment history</summary>
 
@@ -2008,16 +2014,16 @@ Where the Director-General receives an innovative agricultural compound applicat
 
 #### 76 Recommendation of Order in Council
 
-The Minister must recommend the making of an Order in Council under section [75(1)(a)](#DLM415171) if the Minister considers—
+The Minister must recommend the making of an Order in Council under [section 75(1)(a)](#DLM415171) if the Minister considers—
 
-- (a) That the likely cost of assessing and registering an agricultural compound as a trade name product is greater than the likely risks from the use of that agricultural compound without registration; or
-- (b) The likely risks of that substance, mixture of substances, or biological compound if used as an agricultural compound are already adequately managed by restrictions placed on that substance, mixture of substances, or biological compound under any other Act.
+- (a) that the likely cost of assessing and registering an agricultural compound as a trade name product is greater than the likely risks from the use of that agricultural compound without registration; or
+- (b) the likely risks of that substance, mixture of substances, or biological compound if used as an agricultural compound are already adequately managed by restrictions placed on that substance, mixture of substances, or biological compound under any other Act.
 
 <a id="DLM415173"></a>
 
 #### 77 Warranties
 
-The registration of any trade name product under [section 21](#DLM415087) or [section 27](#DLM415094), or the exemption of any agricultural compound from registration by regulations made under [section 75](#DLM415171), does not imply a warranty by the Crown or the Director-General that the trade name product or agricultural compound is reasonably fit for the purpose for which it is sold, or that the agricultural compound complies with any labelling or other consumer information relating to that compound.
+The registration of any trade name product under [section 21](#DLM415087) or [section 27](#DLM415094), or the exemption of any agricultural compound from registration under [section 8A](#DLM1100239), does not imply a warranty by the Crown or the Director-General that the trade name product or agricultural compound is reasonably fit for the purpose for which it is sold, or that the agricultural compound complies with any labelling or other consumer information relating to that compound.
 
 <details><summary>Amendment history</summary>
 
@@ -2061,14 +2067,14 @@ The registration of any trade name product under [section 21](#DLM415087) or [se
 
 (1) Before making any recommendation for the purpose of making any Order in Council under [section 75](#DLM415171) [section 81D](#DLM1102999), or [section 81E](#DLM1103801), the Director-General must—
 
-- (a) Do everything reasonably practicable on his or her part to consult with the organisations for the time being recognised by the Director-General as representing the interests of persons involved in the importation, manufacture, sale, or use of the agricultural compound or compounds who will or may be affected by any Order in Council made in accordance with the recommendation, of the proposed terms of the Order in Council; and
-- (b) Advise the Minister of the results of any such consultation,—
+- (a) do everything reasonably practicable on his or her part to consult with the organisations for the time being recognised by the Director-General as representing the interests of persons involved in the importation, manufacture, sale, or use of the agricultural compound or compounds who will or may be affected by any Order in Council made in accordance with the recommendation, of the proposed terms of the Order in Council; and
+- (b) advise the Minister of the results of any such consultation,—
 
 and the Minister must take into account the results of that consultation.
 
-(2) Subsection [(1)](#DLM415174) does not apply in respect of any Order in Council if the Minister considers it desirable in the public interest that the Order in Council be made urgently.
+(2) Subsection (1) does not apply in respect of any Order in Council if the Minister considers it desirable in the public interest that the Order in Council be made urgently.
 
-(3) A failure to comply with subsection [(1)](#DLM415174) does not affect the validity of any Order in Council made under this Act.
+(3) A failure to comply with subsection (1) does not affect the validity of any Order in Council made under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -2080,13 +2086,15 @@ and the Minister must take into account the results of that consultation.
 
 #### 79 Relationship to other Acts
 
-Nothing in this Act affects the requirements of the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the Wine Act 2003, the Health Act 1956 (despite [section 138](../1956/65-health-act-1956.md#DLM308724) of that Act),the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) in relation to any substance, mixture of substances, or biological compound.
+Nothing in this Act affects the requirements of the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (despite [section 138](../1956/65-health-act-1956.md#DLM308724) of that Act), the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) in relation to any substance, mixture of substances, or biological compound.
 
 <details><summary>Amendment history</summary>
 
-- Section 79: amended, on 18 October 2007, by [section 49](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970162) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 79 was amended, as from 1 November 1999, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94) by omitting the word “or” and inserting the words “, or the Animal Products Act 1999”..
-- Section 79 was further amended, as from 1 January 2000, by section [194](../1999/142-animal-welfare-act-1999.md#DLM51965) Animal Welfare Act 1999 (1999 No 142) by substituting the words “Animal Products Act 1999” for the words “Animals Protection Act 1960”.
+- Section 79: amended, on 18 October 2007, by [section 49(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970162) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 79: amended, on 18 October 2007, by [section 49(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970162) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 79: amended, on 18 October 2007, by [section 49(c)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970162) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 79: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 79: amended, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 
 </details>
 
@@ -2125,7 +2133,7 @@ Where any mistake exists in the register or in any other document made or issued
 
 (3) Costs should not be recovered under the cost recovery sections unless there has been appropriate consultation with affected parties and relevant industry organisations in accordance with [section 78](#DLM415174), and the parties involved have been given sufficient time and information to make an informed contribution.
 
-(4) Nothing in subsection (3) or [section 78](#DLM415174) or [81C](#DLM1102997) requires consultation in relation to specific fees or charges, or the specific levels of fees or charges, so long as the fees or charges set are reasonably within the purview of any general consultation or any consultation carried out for the purposes of [section 78](#DLM415174), and a failure to comply with subsection (3) does not affect the validity of any regulations made for the purposes of these cost recovery sections.
+(4) Nothing in subsection (3) or [section 78](#DLM415174) or [81C](#DLM1102997) requires consultation in relation to specific fees or charges, or the specific levels of fees or charges, so long as the fees or charges set are reasonably within the purview of any general consultation or any consultation carried out for the purposes of section 78, and a failure to comply with subsection (3) does not affect the validity of any regulations made for the purposes of these cost recovery sections.
 
 (5) Nothing in this section requires a strict apportionment of the costs to be recovered for a particular function or service based on usage; and, without limiting the way in which fees or charges may be set, a fee or charge may be set at a level or in a way that—
 
@@ -2337,7 +2345,7 @@ Any fee, levy, or charge that has become payable is a debt due to the Director-G
 - (b) [section 15](100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418632) of that Act applies to allow the Director-General, in appropriate cases, to waive the payment of all or any of the amount of any such increase; and
 - (c) [section 16](100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418633) of that Act applies to allow the Director-General to withdraw, or refuse to provide the person in default with, any service of the kind to which the debt relates.
 
-(2) For the purposes of subsection (1)(c) of this section and [section 16](100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418633) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, and without limiting the generality of that [section 16](100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418633), the references in those provisions to the withdrawal or refusal to provide any service are to be treated as also authorising the Director-General, in an appropriate case, to—
+(2) For the purposes of subsection (1)(c) of this section and [section 16](100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418633) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, and without limiting the generality of that section 16, the references in those provisions to the withdrawal or refusal to provide any service are to be treated as also authorising the Director-General, in an appropriate case, to—
 
 - (a) withhold or suspend any registration or approval under this Act, or refuse to perform any function under this Act in relation to the person in default:
 - (b) withhold any certificate of compliance.
@@ -2356,7 +2364,7 @@ Any fee, levy, or charge that has become payable is a debt due to the Director-G
 
 #### 81K Obligation to pay fee, levy, or charge not suspended by dispute
 
-The obligation of a person to pay any fee, levy, or charge under this Act (including any penalty referred to in [section 81J](#DLM1103811)), and the right of the Director-General to receive and recover the fee, levy, charge, or penalty, are not suspended by any dispute between the person and the Director-General regarding the person's liability to pay the fee, levy, or charge, or the amount of the fee, levy, or charge.
+The obligation of a person to pay any fee, levy, or charge under this Act (including any penalty referred to in [section 81J](#DLM1103811)), and the right of the Director-General to receive and recover the fee, levy, charge, or penalty, are not suspended by any dispute between the person and the Director-General regarding the person’s liability to pay the fee, levy, or charge, or the amount of the fee, levy, or charge.
 
 <details><summary>Amendment history</summary>
 
@@ -2371,14 +2379,14 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 (1) Where regulations imposing a levy have been made under the cost recovery sections on or after 1 January in any year and before 1 July in that year, and—
 
 - (a) have not been revoked with effect on or before 1 July in the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of the Regulations (Disallowance) Act 1989,—
+- (b) have not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 they are to be treated as having been revoked with the close of 30 June in that next year unless confirmed by an Act of Parliament passed on or before that day.
 
 (2) Where any regulations imposing a levy have been made under the cost recovery sections after 30 June in any year and on or before 31 December in that year, and—
 
 - (a) have not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of the Regulations (Disallowance) Act 1989,—
+- (b) have not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 they are to be treated as having been revoked with the close of 31 December in the year after the year in which they were made, unless confirmed by an Act of Parliament passed on or before that day.
 
@@ -2424,21 +2432,21 @@ they are to be treated as having been revoked with the close of 31 December in t
 
 #### 84 Amendment of Schedule 1
 
-The Governor-General may from time to time, by Order in Council, amend the form set out in Schedule [1](#DLM415458) or revoke that form and substitute a new form.
+The Governor-General may from time to time, by Order in Council, amend the form set out in [Schedule 1](#DLM415458) or revoke that form and substitute a new form.
 
 <a id="DLM415183"></a>
 
 #### 85 Amendments to other Acts
 
-The enactments specified in Schedule [2](#DLM415460) are amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 2](#DLM415460) are amended in the manner indicated in that schedule.
 
 <a id="DLM415184"></a>
 
 #### 86 Repeals and revocations
 
-(1) The enactments specified in Schedule [3](#DLM415467) are repealed.
+(1) The enactments specified in [Schedule 3](#DLM415467) are repealed.
 
-(2) The regulations and orders specified in Schedule [4](#DLM415468) are revoked.
+(2) The regulations and orders specified in [Schedule 4](#DLM415468) are revoked.
 
 <a id="DLM415185"></a>
 
@@ -2908,50 +2916,43 @@ The enactments specified in Schedule [2](#DLM415460) are amended in the manner i
 
 <a id="DLM415458"></a>
 
-## Schedule 1
+## Schedule 1 Search warrant
 
-Section [69](#DLM415149)
+[s 69](#DLM415149)
 
-<a id="DLM415459"></a>
+[Section 69](#DLM415149) Agricultural Compounds and Veterinary Medicines Act 1997
 
-### Search warrant
+**To** every constable
 
-###### Section [69](#DLM415149) Agricultural Compounds and Veterinary Medicines Act 1997
+*or* \[*full name*\], an ACVM officer or \[*full name*\] constable
 
-To every member of the Police
+I am satisfied on an application in writing made on oath by \[*full name*\], an ACVM officer under the [Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576) that there is reasonable ground for believing that there is (or are) on, in, under or over
 
-*or* \[*Full name*\], an ACVM officer or \[*Full name*\] member of the Police
-
-I am satisfied on an application in writing made on oath by \[*Full name*\], an ACVM officer under the Agricultural Compounds and Veterinary Medicines Act 1997 that there is reasonable ground for believing that there is (or are) on, in, under or over
-
-\[*Description of place, dwellinghouse, or marae*\]
+\[*description of place, dwellinghouse, or marae*\]
 
 the following thing (or things) which or each of which is a thing
 
-|  |
-| --- |
-| - • in respect of which an offence against the Agricultural Compounds and Veterinary Medicines Act 1997 has been or may have been committed; or<br>- • that is or may be evidence of the commission of an offence against the Agricultural Compounds and Veterinary Medicines Act 1997; or<br>- • that is intended to be used for the commission of an offence against the Agricultural Compounds and Veterinary Medicines Act 1997. |
+- in respect of which an offence against the [Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576) has been or may have been committed; or
+- that is or may be evidence of the commission of an offence against the [Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576); or
+- that is intended to be used for the commission of an offence against the [Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576).
 
 \[*Description of thing or things and, in respect of each, reference to offence concerned*\]
 
-I AUTHORISE YOU to enter and search that place on one occasion at any reasonable time within 14 days of the date of this warrant.
+**I authorise you** to enter and search that place on 1 occasion at any reasonable time within 14 days of the date of this warrant.
 
-THIS WARRANT IS ISSUED SUBJECT TO THE CONDITIONS SPECIFIED BELOW
+###### This warrant is issued subject to the conditions specified below
 
-If issued to a named ACVM officer in respect of a dwellinghouse or marae, this warrant may not be executed unless the ACVM officer executing it is accompanied by a member of the Police.
+If issued to a named ACVM officer in respect of a dwellinghouse or marae, this warrant may not be executed unless the ACVM officer executing it is accompanied by a constable.
 
 \[*Other conditions (if any)*\]
 
-ISSUED at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  19 \_\_\_\_ .
+Issued at: \[*place, date*\]
 
-District Court Judge
-
-(*or* Justice of the Peace)
-
-(*or* Registrar (not being a member of the Police)).
+District Court Judge<br>(*or* Justice of the Peace)<br>(*or* Registrar (not being a constable)).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule 1: amended, on 18 October 2007, by [section 54](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970182) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
@@ -2960,96 +2961,249 @@ District Court Judge
 
 ## Schedule 2 Enactments amended
 
-Section [85](#DLM415183)
+[s 85](#DLM415183)
 
-| Enactment | Amendment |
-| --- | --- |
-| 1956, No 18—The Co-operative Companies Act 1956 (RS Vol 1, p 545) | By repealing the definition of the term **fertiliser** in section 2(1). |
-| 1981, No 118—The [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) | By repealing the definition of the term **Animal remedy** in section [2(1)](../1981/118-medicines-act-1981.md#DLM53795), and substituting the following definition:<br>**Animal remedy** or **remedy** means any drug, remedy, or therapeutic preparation, or any biochemical substance, which is manufactured, imported, or advertised for sale or is sold for any of the following purposes<br>- (a) Curing, diagnosing, treating, controlling, or preventing any disease in animals; or<br>- (b) Destroying or preventing parasites on or in animals, or<br>- (c) Maintaining or improving the health, condition, productivity, or appearance of any animal; or<br>- (d) Capturing or immobilising any animal;—<br>but does not include any preparation, substance, or product which is used primarily as a food for animals<br>. |
-| 1994, No 164—The Income Tax Act 1994 |  |
-| 1996, No 30—The [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) | By repealing section [55(5)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384069) and [(6)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384069) and substituting the following subsections:<br>(4A) Where—<br>- (a) Any information is held by the Authority relating to any application made under section 28 or section 31 or section 47 in respect of a hazardous substance; and<br>- (b) That substance is also the subject of an innovative agricultural compound application as defined in Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997; and<br>- (c) That information includes trade secrets or information that has commercial value that would be, or would be likely to be, diminished by disclosure,—<br>the provisions of Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997, with the necessary modifications, apply to that information as if the information were confidential supporting information as defined in that Part of that Act.<br>(4B) The provisions of Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997, with the necessary modifications, apply to the Authority in respect of the information referred to in subsection (4A) as if the Authority were the Director-General, and as if references in those sections to applications were references to applications in respect of hazardous substances; but—<br>- (a) The protected period (as defined in Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997) is the same period for which the information is protected under the Agricultural Compounds and Veterinary Medicines Act 1997; and<br>- (b) The Authority may disclose the information to any prescribed person or organisation or prescribed class of persons or organisations; and<br>- (c) The Authority must provide a summary of the effects of any substance in respect of which subsection (4A) applies where an application for approval is required to be publicly notified in accordance with section 53 of this Act.<br>By omitting from section [55(7)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384069) the expression “6(b)”, and substituting the expression “(4A)(b)”. |
+<a id="DLM2158019"></a>
 
-<details><summary>Amendment history</summary>
+#### Co-operative Companies Act 1956 (1956 No 18) (RS Vol 1, p 545)
 
-- The item relating to the Hazardous Substances and New Organisms Act 1996 was amended, as from 3 June 1998, by section [2](../1998/25-agricultural-compounds-and-veterinary-medicines-amendment-act-1998.md#DLM426222) Agricultural Compounds and Veterinary Medicines Amendment Act 1998 (1998 No 25) by substituting the expression “Part 6” for the expression “Part 4”.
-- The item relating to the Income Tax Act 1994 was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+*Amendment(s) incorporated in the Act(s)*.
 
-</details>
+<a id="DLM2158020"></a>
+
+#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
+
+*Amendment(s) incorporated in the [Act(s)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384069)*.
+
+<a id="DLM2978411"></a>
+
+#### Income Tax Act 1994 (1994 No 164)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2158021"></a>
+
+#### Medicines Act 1981 (1981 No 118)
+
+*Amendment(s) incorporated in the [Act(s)](../1981/118-medicines-act-1981.md#DLM53795)*.
 
 <a id="DLM415467"></a>
 
 ## Schedule 3 Enactments repealed
 
-Section [86(1)](#DLM415184)
+[s 86(1)](#DLM415184)
 
-- 1946, No 6—The Stock Foods Act 1946. (RS Vol 11, p 413.)
-- 1960, No 33—The Fertilisers Act 1960. (RS Vol 19, p 335.)
-- 1962, No 66—The Fertilisers Amendment Act 1962. (RS Vol 19, p 355.)
-- 1966, No 48—The Stock Foods Amendment Act 1966. (RS Vol 11, p 429.)
-- 1967, No 51—The Animal Remedies Act 1967. (RS Vol 21, p 11.)
-- 1968, No 67—The Animal Remedies Amendment Act 1968. (RS Vol 21, p 68.)
-- 1969, No 51—The Animal Remedies Amendment Act 1969. (RS Vol 21, p 69.)
-- 1971, No 81—The Animal Remedies Amendment Act 1971. (RS Vol 21, p 70.)
-- 1972, No 47—The Animal Remedies Amendment Act 1972. (RS Vol 21, p 70.)
-- 1972, No 58—The Fertilisers Amendment Act 1972. (RS Vol 19, p 355.)
-- 1976, No 73—The Animal Remedies Amendment Act 1976. (RS Vol 21, p 70.)
-- 1980, No 144—The Stock Foods Amendment Act 1980. (RS Vol 11, p 430.)
-- 1981, No 59—The Animal Remedies Amendment Act 1981. (RS Vol 21, p 71.)
-- 1981, No 95—The Stock Foods Amendment Act 1981. (RS Vol 21, p 72.)
-- 1981, No 118—The [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789): Section [111](../1981/118-medicines-act-1981.md#DLM56590).
-- 1982, No 59—The Animal Remedies Amendment Act 1982. (RS Vol 21, p 72.)
-- 1982, No 134—The Fertilisers Act 1982.
-- 1986, No 121—The [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438): So much of Part [A](../1986/121-fair-trading-act-1986.md#DLM97355) of Schedule 2 as relates to the Fertilisers Act 1982.
-- 1987, No 8—The [Official Information Amendment Act 1987](../1987/8-official-information-amendment-act-1987.md#DLM101320): So much of Schedule [3](../1987/8-official-information-amendment-act-1987.md#DLM101358) as relates to the Animal Remedies Act 1967.
-- 1988, No 121—The Animal Remedies Amendment Act 1988.
-- 1989, No 143—The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md): So much of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) as relates to the Stock Foods Act 1946.
-- 1990, No 53—The Ministry of Agriculture and Fisheries Amendment Act 1990: Section 2(4)(i).
-- 1991, No 60—The [Judicature Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md): So much of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) as relates to the Animal Remedies Act 1967.
-- 1991, No 150—The Building Act 1991: So much of Schedule 4 as relates to the Animal Remedies Act 1967.
-- 1992, No 47—The [Crown Research Institute Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291): Section [49(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265670) and so much of Schedule [1](../1992/47-crown-research-institutes-act-1992.md#DLM265672) as relates to the Fertilisers Act 1960 and the Animal Remedies Act 1967.
-- 1993, No 95—The [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622): So much of Schedule [4](../1993/95-biosecurity-act-1993.md#DLM317130) as relates to the Animal Remedies Act 1967.
-- 1994, No 126—The Animal Remedies Amendment Act 1994.
+<a id="DLM2158022"></a>
+
+#### Animal Remedies Act 1967 (1967 No 51) (RS Vol 21, p 11)
+
+<a id="DLM2158023"></a>
+
+#### Animal Remedies Amendment Act 1968 (1968 No 67) (RS Vol 21, p 68)
+
+<a id="DLM2158024"></a>
+
+#### Animal Remedies Amendment Act 1969 (1969 No 51) (RS Vol 21, p 69)
+
+<a id="DLM2158025"></a>
+
+#### Animal Remedies Amendment Act 1971 (1971 No 81) (RS Vol 21, p 70)
+
+<a id="DLM2158026"></a>
+
+#### Animal Remedies Amendment Act 1972 (1972 No 47) (RS Vol 21, p 70)
+
+<a id="DLM2158027"></a>
+
+#### Animal Remedies Amendment Act 1976 (1976 No 73) (RS Vol 21, p 70)
+
+<a id="DLM2158028"></a>
+
+#### Animal Remedies Amendment Act 1981 (1981 No 59) (RS Vol 21, p 71)
+
+<a id="DLM2158029"></a>
+
+#### Animal Remedies Amendment Act 1982 (1982 No 59) (RS Vol 21, p 72)
+
+<a id="DLM2158030"></a>
+
+#### Animal Remedies Amendment Act 1988 (1988 No 121)
+
+<a id="DLM2158031"></a>
+
+#### Animal Remedies Amendment Act 1994 (1994 No 126)
+
+<a id="DLM2158032"></a>
+
+#### Biosecurity Act 1993 (1993 No 95)
+
+*Amendment(s) incorporated in the [Act(s)](../1993/95-biosecurity-act-1993.md#DLM317130)*.
+
+<a id="DLM2158033"></a>
+
+#### Building Act 1991 (1991 No 150)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2158034"></a>
+
+#### Crown Research Institute Act 1992 (1992 No 47)
+
+*Amendment(s) incorporated in the [Act(s)](../1992/47-crown-research-institutes-act-1992.md#DLM265670)*.
+
+<a id="DLM2158035"></a>
+
+#### Fair Trading Act 1986 (1986 No 121)
+
+*Amendment(s) incorporated in the [Act(s)](../1986/121-fair-trading-act-1986.md#DLM97355)*.
+
+<a id="DLM2158036"></a>
+
+#### Fertilisers Act 1960 (1960 No 33) (RS Vol 19, p 335)
+
+<a id="DLM2158038"></a>
+
+#### Fertilisers Amendment Act 1962 (1962 No 66) (RS Vol 19, p 355)
+
+<a id="DLM2158039"></a>
+
+#### Fertilisers Amendment Act 1972 (1972 No 58) (RS Vol 19, p 355)
+
+<a id="DLM2158037"></a>
+
+#### Fertilisers Act 1982 (1982 No 134)
+
+<a id="DLM2158040"></a>
+
+#### Judicature Amendment Act 1991 (1991 No 60)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)*.
+
+<a id="DLM2158041"></a>
+
+#### Medicines Act 1981 (1981 No 118)
+
+*Amendment(s) incorporated in the [Act(s)](../1981/118-medicines-act-1981.md#DLM56590)*.
+
+<a id="DLM2158042"></a>
+
+#### Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2158043"></a>
+
+#### Official Information Amendment Act 1987 (1987 No 8)
+
+*Amendment(s) incorporated in the [Act(s)](../1987/8-official-information-amendment-act-1987.md#DLM101358)*.
+
+<a id="DLM2158044"></a>
+
+#### Regulations (Disallowance) Act 1989 (1989 No 143)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)*.
+
+<a id="DLM2158045"></a>
+
+#### Stock Foods Act 1946 (1946 No 6) (RS Vol 11, p 413)
+
+<a id="DLM2158046"></a>
+
+#### Stock Foods Amendment Act 1966 (1966 No 48) (RS Vol 11, p 429)
+
+<a id="DLM2158047"></a>
+
+#### Stock Foods Amendment Act 1980 (1980 No 144) (RS Vol 11, p 430)
+
+<a id="DLM2158048"></a>
+
+#### Stock Foods Amendment Act 1981 (1981 No 95) (RS Vol 21, p 72)
 
 <a id="DLM415468"></a>
 
 ## Schedule 4 Regulations and orders revoked
 
-Section [86(2)](#DLM415184)
+[s 86(2)](#DLM415184)
 
-| Title | *Gazette* Reference or Statutory Regulations Serial Number |
-| --- | --- |
-| The Stock Food Regulations 1948 \_\_\_\_ | 1948/145 |
-| The Fertilizer Control Regulations 1948 \_\_\_\_ | 1948/198 |
-| The Fertilisers (Fees) Regulations 1961 \_\_\_\_ | 1961/62 |
-| The Fertilisers Regulations 1969 \_\_\_\_ | 1969/88 |
-| The Fertilisers Regulations 1969, Amendment No 1 \_\_\_\_ | 1975/96 |
-| The Fertilisers Regulations 1969, Amendment No 2 \_\_\_\_ | 1981/155 |
-| The Fertilisers Regulations 1969, Amendment No 3 \_\_\_\_ | 1981/298 |
-| The Pesticides Regulations 1983: Regulation 10 \_\_\_\_ | 1983/14 |
-| The Pesticides (Organochlorine) Notice 1984 \_\_\_\_ | *Gazette* 1984, Vol III, p 3104 |
-| The Pesticides Regulations 1983, Amendment No 2 \_\_\_\_ | 1985/196 |
-| The Animal Remedies Regulations 1980, Amendment No 3 \_\_\_\_ | 1988/233 |
-| The Pesticides (Antifouling Paints) Order 1989 \_\_\_\_ | 1989/166 |
-| The Animal Remedies (Fees) Regulations 1993 \_\_\_\_ | 1993/171 |
-| The Pesticides (Fees) Regulations 1993 \_\_\_\_ | 1993/172 |
-| The [Pesticides (Organotin Antifouling Paints) Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/326-pesticides-organotin-antifouling-paints-regulations-1993.md) \_\_\_\_ | 1993/326 |
-| The Animal Remedies Amendment Act Commencement Order 1994 \_\_\_\_ | 1994/307 |
-| The Pesticides (Fees) Regulations 1993, Amendment No 1 \_\_\_\_ | 1995/102 |
-| The Animal Remedies (Fees) Regulations 1993, Amendment No 1 \_\_\_\_ | 1995/103 |
+<a id="DLM2158049"></a>
+
+#### Animal Remedies Amendment Act Commencement Order 1994 (SR 1994/307)
+
+<a id="DLM2158050"></a>
+
+#### Animal Remedies (Fees) Regulations 1993 (SR 1993/171)
+
+<a id="DLM2158051"></a>
+
+#### Animal Remedies (Fees) Regulations 1993, Amendment No 1 (SR 1995/103)
+
+<a id="DLM2158052"></a>
+
+#### Animal Remedies Regulations 1980, Amendment No 3 (SR 1988/233)
+
+<a id="DLM2158053"></a>
+
+#### Fertilizer Control Regulations 1948 (SR 1948/198)
+
+<a id="DLM2158054"></a>
+
+#### Fertilisers (Fees) Regulations 1961 (SR 1961/62)
+
+<a id="DLM2158055"></a>
+
+#### Fertilisers Regulations 1969 (SR 1969/88)
+
+<a id="DLM2158056"></a>
+
+#### Fertilisers Regulations 1969, Amendment No 1 (SR 1975/96)
+
+<a id="DLM2158057"></a>
+
+#### Fertilisers Regulations 1969, Amendment No 2 (SR 1981/155)
+
+<a id="DLM2158058"></a>
+
+#### Fertilisers Regulations 1969, Amendment No 3 (SR 1981/298)
+
+<a id="DLM2158059"></a>
+
+#### Pesticides (Antifouling Paints) Order 1989 (SR 1989/166)
+
+<a id="DLM2158060"></a>
+
+#### Pesticides (Fees) Regulations 1993 (SR 1993/172)
+
+<a id="DLM2158061"></a>
+
+#### Pesticides (Fees) Regulations 1993, Amendment No 1 (SR 1995/102)
+
+<a id="DLM2158062"></a>
+
+#### Pesticides (Organochlorine) Notice 1984 (*Gazette* 1984, Vol III, p 3104)
+
+<a id="DLM2158063"></a>
+
+#### Pesticides (Organotin Antifouling Paints) Regulations 1993 (SR 1993/326)
+
+<a id="DLM2158064"></a>
+
+#### Pesticides Regulations 1983 (SR 1983/14)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM2158065"></a>
+
+#### Pesticides Regulations 1983, Amendment No 2 (SR 1985/196)
+
+<a id="DLM2158066"></a>
+
+#### Stock Food Regulations 1948 (SR 1948/145)
 
 <a id="DLM415470"></a>
 
 ## Schedule 5 Regulations and orders continued in force
 
-Section [110](#DLM415444)
-
-2007-10-18
-
-[Animals Remedies Regulations 1980](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1980/145-animal-remedies-regulations-1980.md)
-
-2007-10-18
-
-[Animals Remedies (Develvetting) Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/161-animal-remedies-develvetting-regulations-1994.md)
+[s 110](#DLM415444)
 
 <details><summary>Amendment history</summary>
 
@@ -3067,7 +3221,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Agricultural Compounds and Veterinary Medicines Amendment Act 2007.
+This Act is the [Agricultural Compounds and Veterinary Medicines Amendment Act 2007](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970071).
 
 <a id="DLM970076"></a>
 
@@ -3081,42 +3235,36 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 16 Conditions on trade name products
 
-(1) *Amendment incorporated in the principal Act.*
+(1)–(4) *Amendment(s) incorporated in the Act(s).*
 
-(2) *Amendment incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) Where any condition of registration imposed under [section 23](#DLM415089) of the principal Act before the commencement of this Act requires compliance with a code of practice, the condition is to be treated as requiring compliance with an applicable operating plan.
+(5) Where any condition of registration imposed under section 23 of the principal Act before the commencement of this Act requires compliance with a code of practice, the condition is to be treated as requiring compliance with an applicable operating plan.
 
 <a id="DLM970114"></a>
 
 #### 21 New section 28 substituted
 
-(1) *Amendment incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s).*
 
-(2) Any code of practice approved under [section 28](#DLM415097) of the principal Act before its repeal and replacement by subsection (1) of this section, being a code requiring compliance by virtue of a condition imposed under [section 23(1)(f)](#DLM415089) or any requirement of regulations made under [section 75](#DLM415171), is deemed to be an operating plan approved under [section 28(2)](#DLM415097)of the principal Act until the earlier of—
+(2) Any code of practice approved under section 28 of the principal Act before its repeal and replacement by subsection (1) of this section, being a code requiring compliance by virtue of a condition imposed under section 23(1)(f) or any requirement of regulations made under section 75, is deemed to be an operating plan approved under section 28(2) of the principal Act until the earlier of—
 
 - (a) the expiry of 3 years from the commencement of this Act; or
-- (b) the code's replacement by an operating plan or other relevant requirement imposed by or under regulations made under the principal Act.
+- (b) the code’s replacement by an operating plan or other relevant requirement imposed by or under regulations made under the principal Act.
 
 <a id="DLM970132"></a>
 
 #### 26 Section 37 repealed
 
-(1) *Amendment incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) Despite subsection (1), any delegations by the Director-General that were in existence immediately before the commencement of this Act are valid and continue in force until their expiry in their own terms, or until revoked by the Director-General.
 
-## Part 2 Amendments to Parts 4 to 8 and Schedules of principal Act
+## Part 2 Amendments to Parts 4 to 8 and schedules of principal Act
 
 <a id="DLM970143"></a>
 
 #### 34 Appointment of inspectors
 
-(1) *Amendments incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) A person appointed under section 60 of the principal Act who, immediately before the commencement of this Act, held office as an inspector is deemed to have been appointed as an ACVM officer under that section, and any such appointment or any authority evidencing such an appointment is valid as an appointment or authorisation to act as an ACVM officer until it expires or is suspended or revoked.
 
@@ -3124,20 +3272,69 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 36 Appointment of accredited persons
 
-(1) *Amendments incorporated in the principal Act.*
+(1) *Amendment(s) incorporated in the Act(s)*.
 
-(2) A person accredited to carry out any specified functions under [section 62](#DLM415141) of the principal Act before the commencement of this Act is deemed to have been recognised to carry out those specified functions under that section, and any such accreditation or any authority evidencing such an accreditation is valid as a recognition under [section 62](#DLM415141) of the principal Act until it expires or is suspended or revoked.
+(2) A person accredited to carry out any specified functions under section 62 of the principal Act before the commencement of this Act is deemed to have been recognised to carry out those specified functions under that section, and any such accreditation or any authority evidencing such an accreditation is valid as a recognition under section 62 of the principal Act until it expires or is suspended or revoked.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Agricultural Compounds and Veterinary Medicines Act 1997. It incorporates all the amendments to the Agricultural Compounds and Veterinary Medicines Act 1997 as at 18 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93)
+
+Veterinarians Act 2005 (2005 No 126): [section 105](../2005/126-veterinarians-act-2005.md#DLM364675)
+
+[Agricultural Compounds and Veterinary Medicines Amendment Act 2003](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215832) (2003 No 55)
+
+[Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27741) (SR 2001/100)
+
+[Agricultural Compounds and Veterinary Medicines Amendment Act 2000](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75094) (2000 No 50)
+
+Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
+
+Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
+
+[Agricultural Compounds and Veterinary Medicines Amendment Act 1999](../1999/26-agricultural-compounds-and-veterinary-medicines-amendment-act-1999.md#DLM23901) (1999 No 26)
