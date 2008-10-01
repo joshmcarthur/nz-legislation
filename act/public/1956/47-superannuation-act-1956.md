@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 25 October 1956
 
@@ -7284,8 +7284,9 @@ and who retires or dies on or after attaining the age of 55 years.
 
 (1) The retiring allowance of every contributor to the Fund under this Part of this Act—
 
-- (a) Who elects or is required to retire from the Police under section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) or section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md); or
-- (b) Who elects or is required to retire from the Police under section [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) or section [28D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) on or after attaining the age of 50 years—
+- (a) who elected or was required to retire from the police under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) or [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958; or
+- (b) who elected or was required to retire from the police under [section 28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) or [28D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958 on or after attaining the age of 50 years; or
+- (c) who elects or is required to leave the police under [section 74](../2008/72-policing-act-2008.md#DLM1102291) or [76](../2008/72-policing-act-2008.md#DLM1102293) of the Policing Act 2008 on or after attaining the age of 50 years—
 
 shall be an amount equal to the pension percentage of the contributor's final average earnings.
 
@@ -7334,8 +7335,14 @@ where—
 <details><summary>Amendment history</summary>
 
 - Part 6A, comprising sections 88A to 88M, was inserted, as from 29 March 1985, by section [2](../1985/63-government-superannuation-fund-amendment-act-no-2-1985.md#DLM75912) Government Superannuation Fund Amendment Act (No 2) 1985 (1985 No 63).
+- Subsection (1) was substituted, as from 1 April 1990, by section [27](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207571) Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 88F(1)(a): substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 88F(1)(b): substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 88F(1)(c): added, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Subsection (2) was substituted, as from 1 April 1990, by section [27](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207571) Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - The original subsection (2) was amended, as from 25 December 1986, by substituting a proviso for the words “less, in respect of every month or part of a month after the date of retirement and during which the contributor is under the age of 55 years, 0.004 percent of the contributor's final average earnings”.
-- Subsections (1) and (2) were substituted, and subsections (2A) and (2B) were inserted, as from 1 April 1990, by section [27](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207571) Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Subsection (2A) was inserted, as from 1 April 1990, by section [27](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207571) Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Subsection (2B) was inserted, as from 1 April 1990, by section [27](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207571) Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Subsections (3), (5) and (6) were amended, as from 1 October 1995, by section [30](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366270) Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word “Superintendent” for the word “Board”.
 - Subsections (3) and (5) were amended, as from 2 October 2001, by section [21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word “Authority” for the word “Superintendent”.
 - Subsection (5) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
@@ -7348,7 +7355,9 @@ where—
 
 #### 88G Increases to benefits where contributor leaves Police under certain provisions due to lack of fitness
 
-(1) Where any contributor under this Part of this Act leaves the Police under section [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) or section [28D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) before attaining the age of 50 years, the contributor shall be entitled to exercise any of the options conferred by paragraphs [(b)](#DLM446976), [(c)](#DLM446976), and [(d)](#DLM446976) of section 61S(1) of this Act (as applied by section [88H](#DLM447763) of this Act) or to receive a refund of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund) increased by 0.25 percent for every month during which the contributor was a contributor under this Part or Part [2A](#DLM446842) of this Act, or as a member of the Police under Part [2](../1962/130-superannuation-amendment-act-1962.md#DLM340793) of the [Government Superannuation Fund Amendment Act 1962](../1962/130-superannuation-amendment-act-1962.md#DLM340765) or any earlier scheme administered under any other Act.
+(1) Where any contributor under this Part of this Act left the police under [section 28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) or [28D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958, or leaves the police under [section 74](../2008/72-policing-act-2008.md#DLM1102291) or [76](../2008/72-policing-act-2008.md#DLM1102293) of the Policing Act 2008 before attaining the age of 50 years, the contributor shall be entitled to exercise any of the options conferred by paragraphs [(b)](#DLM446976), [(c)](#DLM446976), and [(d)](#DLM446976) of section 61S(1) of this Act (as applied by section [88H](#DLM447763) of this Act) or to receive a refund of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund) increased by 0.25 percent for every month during which the contributor was a contributor under this Part or Part [2A](#DLM446842) of this Act, or as a member of the Police under Part [2](../1962/130-superannuation-amendment-act-1962.md#DLM340793) of the [Government Superannuation Fund Amendment Act 1962](../1962/130-superannuation-amendment-act-1962.md#DLM340765) or any earlier scheme administered under any other Act.
+
+The amendment in Sched 4 of the Policing Act ended the substitution instruction with *after “Police Act 1958”* which doesn't seem to make sense (I suspect the drafter intended to insert the reference to police leaving under the 2008 Act and then realised there was a need to substitute the 1958 bit as well due to tense). I've decided to ignore the extra instruction and have put it in the Queries Database. (CB)
 
 (2) The refund payable under subsection [(1)](#DLM447757) of this section to any person who has 5 or more years' service in the Police and who was a contributor to the Fund under Part [2](../1962/130-superannuation-amendment-act-1962.md#DLM340793) of the [Government Superannuation Fund Amendment Act 1962](../1962/130-superannuation-amendment-act-1962.md#DLM340765) shall be further increased in accordance with the following formula:
 
@@ -7391,6 +7400,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Part 6A, comprising sections 88A to 88M, was inserted, as from 29 March 1985, by section [2](../1985/63-government-superannuation-fund-amendment-act-no-2-1985.md#DLM75912) Government Superannuation Fund Amendment Act (No 2) 1985 (1985 No 63).
+- Section 88G(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -9737,7 +9747,7 @@ The board may delegate any of the functions or powers of the board or the Author
 
 ### 1 General
 
-This is an eprint of the Government Superannuation Fund Act 1956. It incorporates all the amendments to the Government Superannuation Fund Act 1956 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Government Superannuation Fund Act 1956. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -9745,4 +9755,6 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
