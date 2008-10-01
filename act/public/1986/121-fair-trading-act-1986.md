@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 17 December 1986
 
@@ -174,7 +174,15 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 
 #### 3 Application of Act to conduct outside New Zealand
 
-This Act extends to the engaging in conduct outside New Zealand by any person resident or carrying on business in New Zealand to the extent that such conduct relates to the supply of goods or services, or the granting of interests in land, within New Zealand.
+(1) This Act extends to the engaging in conduct outside New Zealand by any person resident or carrying on business in New Zealand to the extent that such conduct relates to the supply of goods or services, or the granting of interests in land, within New Zealand.
+
+(2) *See* [section 51](#DLM1657501) for the application of this Act in relation to an international trade instrument.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): added, on 1 October 2008, by [section 5](../2008/52-fair-trading-amendment-act-2008.md#DLM1448008) of the Fair Trading Amendment Act 2008 (2008 No 52).
+
+</details>
 
 <a id="DLM96492"></a>
 
@@ -1454,6 +1462,24 @@ Every person who resists, obstructs, or delays any authorised person acting purs
 
 [1978 No 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) s [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); Trade Practices Act 1974 (Aust), s 75
 
+<a id="DLM1657501"></a>
+
+#### 51 Application of Act to goods that are, or may be, exported to China
+
+(1) This Act applies to conduct or representations relating to goods that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement in the same way as this Act applies to goods supplied within New Zealand as follows:
+
+- (a) [section 10](#DLM96904) applies to conduct relating to goods that are, or may be, exported from New Zealand for supply to China:
+- (b) [section 13](#DLM96908) applies to representations relating to goods that are, or may be, exported from New Zealand for supply to China:
+- (c) a contravention of [section 10](#DLM96904) or [13](#DLM96908) is an offence under [section 40](#DLM96990) and may authorise a warrant being issued in New Zealand under [section 47(2)](#DLM97320) to search a place in New Zealand if the contravention relates to goods that are, or may be, exported from New Zealand for supply to China.
+
+(2) In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 51: added, on 1 October 2008, by [section 6](../2008/52-fair-trading-amendment-act-2008.md#DLM1448009) of the Fair Trading Amendment Act 2008 (2008 No 52).
+
+</details>
+
 <a id="DLM97352"></a>
 
 ## Schedule 1
@@ -1518,12 +1544,14 @@ Section [49(4)](#DLM97350)
 
 ### 1 General
 
-This is an eprint of the Fair Trading Act 1986. It incorporates all the amendments to the Fair Trading Act 1986 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fair Trading Act 1986. It incorporates all the amendments to the Fair Trading Act 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fair Trading Amendment Act 2008](../2008/52-fair-trading-amendment-act-2008.md#DLM1448000) (2008 No 52)
 
 [Fair Trading Amendment Act 2006](../2006/49-fair-trading-amendment-act-2006.md#DLM384850) (2006 No 49)
