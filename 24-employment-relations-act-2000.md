@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 19 August 2000
 
@@ -3933,6 +3933,50 @@ The Authority or the Court may, in determining any matter within its jurisdictio
 
 </details>
 
+<a id="DLM1671900"></a>
+
+#### 100F Code of good faith for employment relationships in relation to provision of services by New Zealand Police
+
+(1) [Schedule 1C](#DLM1671913) contains a code of good faith for employment relationships in relation to the provision of services by the New Zealand Police.
+
+(2) The code—
+
+- (a) applies subject to the other provisions of this Act and any other enactment; and
+- (b) in particular, does not limit the application of the duty of good faith in [section 4](#DLM58328) in relation to the New Zealand Police.
+
+(3) Compliance with the code does not, of itself, necessarily mean that the duty of good faith in [section 4](#DLM58328) has been complied with.
+
+(4) It is a breach of the duty of good faith in [section 4](#DLM58328) for a person to whom the code applies to fail to comply with the code.
+
+(5) This section does not prevent a code of good faith approved under [section 35](#DLM58669) or a code of employment practice approved under [section 100A](#DLM60305) applying to employment relationships in relation to the provision of services by the New Zealand Police.
+
+(6) However, in the case of any inconsistency, the code set out in [Schedule 1C](#DLM1671913) prevails over a code approved under [section 35](#DLM58669) or [100A](#DLM60305).
+
+<details><summary>Amendment history</summary>
+
+- Section 100F: inserted, on 1 October 2008, by [section 120](../2008/72-policing-act-2008.md#DLM1102354) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+<a id="DLM1671901"></a>
+
+#### 100G Amendments to or replacement of code of good faith for employment relationships in relation to provision of services by New Zealand Police
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend or replace the code of good faith for employment relationships in relation to the provision of services by the New Zealand Police set out in [Schedule 1C](#DLM1671913).
+
+(2) The Minister must not make a recommendation under subsection (1) unless—
+
+- (a) requested to do so by the Commissioner of Police and service organisations representing not less than three-quarters of service organisation members employed by the Police; and
+- (b) the Minister has consulted the Minister of Police and any other persons and organisations that he or she considers appropriate.
+
+(3) In this section, **service organisation** has the same meaning as in [section 55](../2008/72-policing-act-2008.md#DLM1102258) of the Policing Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 100G: inserted, on 1 October 2008, by [section 120](../2008/72-policing-act-2008.md#DLM1102354) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM60316"></a>
 
 ## Part 9 Personal grievances, disputes, and enforcement
@@ -6845,7 +6889,7 @@ ss [5](#DLM58337), [90](#DLM59985), [91](#DLM59986)
 
 <a id="DLM61703"></a>
 
-### A
+### Part A
 
 <a id="DLM61704"></a>
 
@@ -6958,9 +7002,21 @@ The operation of a residential welfare institution or prison.
 
 The production of butter or cheese or of any other product of milk or cream and the processing, distribution, or sale of milk, cream, butter, or cheese or of any other product of milk or cream.
 
+<a id="DLM1671911"></a>
+
+#### 16
+
+The provision of Police emergency response services as defined in [clause 3](#DLM1671918) of Schedule 1C.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 16: added, on 1 October 2008, by [section 121](../2008/72-policing-act-2008.md#DLM1102357) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM61721"></a>
 
-### B
+### Part B
 
 <a id="DLM61722"></a>
 
@@ -7344,6 +7400,236 @@ A party in breach must—
 - (b) bargaining for a collective agreement that began before the commencement of the code.
 
 (4) Clause [20](#DLM61765) applies even though the agreement or arrangement referred to in clause [20(1)(b)](#DLM61765) was entered into before the commencement of the code.
+
+<a id="DLM1671913"></a>
+
+## Schedule 1C Code of good faith for employment relationships in relation to provision of services by Police
+
+[ss 100F](#DLM1671900), [100G](#DLM1671901)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1C: inserted, on 1 October 2008, by [section 122](../2008/72-policing-act-2008.md#DLM1102359) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+<a id="DLM1671914"></a>
+
+#### 1 Application
+
+(1) This code applies to the following parties:
+
+- (a) the New Zealand Police (the **Police**):
+- (b) Police employees:
+- (c) service organisations:
+- (d) other employers to the extent that they provide services to the Police:
+- (e) employees of the employers referred to in paragraph (d) to the extent that they are engaged in providing services to the Police:
+- (f) unions whose members are employees referred to in paragraph (e) (**other unions**).
+
+(2) However, to avoid doubt, subclause (1)(d) and (e) applies in relation to the provision of services only if the services are provided to the Police in its role as a provider of Police emergency response services.
+
+(3) Before the Police enters into an agreement or arrangement with another employer for the provision of services to the Police, it must notify the employer that this code will apply to the employer in relation to the provision of those services.
+
+(4) However, failure to comply with subclause (3) does not affect the validity of an agreement or arrangement referred to in that subclause.
+
+<a id="DLM1671917"></a>
+
+#### 2 Purpose
+
+The purpose of this code is—
+
+- (a) to promote productive employment relationships in relation to the provision of services by the Police:
+- (b) to require the parties to make or continue a commitment—
+  - (i) to the safety of the public and Police employees; and
+  - (ii) to develop, maintain, and provide high quality policing services; and
+  - (iii) to engage constructively and participate fully and effectively in all aspects of their employment relationships:
+- (c) to recognise the importance of—
+  - (i) collective arrangements; and
+  - (ii) the role of service organisations and other unions.
+
+<a id="DLM1671918"></a>
+
+#### 3 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**industrial action** means a strike by, or a lockout of, Police employees
+
+**Police emergency response services** means services provided by the Police that directly or indirectly enable maintenance of the Police’s effective response to calls for service where—
+
+- (a) people are injured or in danger; or
+- (b) there is a serious, immediate, or imminent risk to life or property; or
+- (c) a crime is being or has just been committed and the offenders are still at the scene or have just left
+
+**service organisation** has the same meaning as in [section 55](../2008/72-policing-act-2008.md#DLM1102258) of the Policing Act 2008.
+
+### General
+
+<a id="DLM1671926"></a>
+
+#### 4 General requirements
+
+(1) In all aspects of their employment relationship, the parties must—
+
+- (a) engage constructively; and
+- (b) participate fully and effectively.
+
+(2) In their employment relationship, the parties must—
+
+- (a) behave openly and with courtesy and respect towards each other; and
+- (b) create and maintain open, effective, and clear lines of communication, including providing information in a timely manner; and
+- (c) recognise the role of Police employees as advocates for public safety; and
+- (d) make time to meet as and when required—
+  - (i) to address not only the industrial issues between the parties but also issues facing the Police, the other employers, and the employees; and
+  - (ii) to search for solutions that will result in productive employment relationships and the enhanced delivery of services; and
+  - (iii) to ensure that any change is managed effectively; and
+- (e) recognise the time and resource constraints that may affect their ability to participate fully, and make allowances for those constraints.
+
+(3) To enable employees, service organisations, and other unions to comply with subclause (1), employers must ensure that appropriate steps are taken in their workplaces to encourage, enable, and facilitate employee, service organisation, and other union involvement.
+
+(4) The parties must use their best endeavours to resolve, in a constructive manner, any differences between them.
+
+(5) Subclauses (2) to (4) do not limit subclause (1).
+
+### Collective bargaining
+
+<a id="DLM1671928"></a>
+
+#### 5 Agreement on suitable person
+
+As part of the arrangement required under [section 32(1)(a)](#DLM58662), the parties must make every endeavour to agree on a suitable person for the purposes of [clause 11(1)](#DLM1671935).
+
+<a id="DLM1671929"></a>
+
+#### 6 Collective bargaining and collective agreements
+
+(1) The parties must support collective bargaining where it is practical and reasonable to do so.
+
+(2) The parties must, as far as practical and reasonable, support the definition of coverage that best recognises the parties’ commitment to collective employment arrangements.
+
+<a id="DLM1671930"></a>
+
+#### 7 Specific things employers must not do during collective bargaining
+
+During collective bargaining employers must not—
+
+- (a) communicate directly with service organisation or other union members in relation to the collective bargaining; or
+- (b) negotiate with employees who are not service organisation or other union members with a view to undermining or influencing the collective bargaining; or
+- (c) attempt to discourage employees from joining or remaining with the service organisation or other union; or
+- (d) contract out services with a view to undermining or influencing the collective bargaining.
+
+<a id="DLM1671931"></a>
+
+#### 8 Mutual obligations
+
+(1) During collective bargaining each party must—
+
+- (a) give thorough and reasonable consideration to the other’s proposals; and
+- (b) not act in a manner that undermines the other or the authority of the other; and
+- (c) not deliberately attempt to provoke a breakdown in the bargaining.
+
+(2) If agreement cannot be reached or the collective bargaining is in difficulty, the parties must give favourable consideration to attending mediation without delay, and must consider third party decision-making.
+
+(3) The parties must recognise that collective bargaining and collective agreements need to—
+
+- (a) provide for the opportunity for participation of service organisation, and other union, officials, delegates, and members in decision-making where those decisions may have an impact on the work or working environment of those members; and
+- (b) provide for the release of employees to participate in decision-making where appropriate, acknowledging the key role of service organisation, and other union, delegates in the collective representation of their members; and
+- (c) provide for service organisation, and other union, delegates to carry out their roles, including the time needed for communication and consultation with members, and for delegate education.
+
+### Public safety
+
+<a id="DLM1671933"></a>
+
+#### 9 Obligation for Police to provide for public safety during industrial action
+
+During industrial action, the Police must provide for public safety by ensuring that emergency response services are available.
+
+<a id="DLM1671934"></a>
+
+#### 10 Contingency plans
+
+(1) As soon as notice of industrial action is received or given, the Police must develop (if it has not already done so) a contingency plan and take all reasonable and practicable steps to ensure that it can provide Police emergency response services if industrial action occurs.
+
+(2) If the Police believes it cannot arrange to deliver Police emergency response services during industrial action without the assistance of members of a service organisation or organisations, or other union or unions, the Police must make a request to the relevant service organisation or other union seeking the service organisation’s, or other union’s, and its members’ agreement to maintain or to assist in maintaining Police emergency response services.
+
+(3) The request must include specific details about—
+
+- (a) the Police emergency response service the Police seeks assistance to maintain; and
+- (b) the Police’s contingency plan relating to that Police emergency response service; and
+- (c) the support it requires from service organisation, or other union, members.
+
+(4) A request must be made by the close of the day after the date of the notice of industrial action.
+
+(5) As soon as practicable after the Police has made a request, but not later than 4 days after the date of the notice of industrial action, the parties must meet and negotiate in good faith and make every reasonable effort to agree on—
+
+- (a) the extent of the Police emergency response service necessary to provide for public safety during the industrial action; and
+- (b) the number of employees necessary to enable the Police to provide that Police emergency response service; and
+- (c) a protocol for the management of emergencies that require additional emergency response services.
+
+(6) An agreement reached between the parties must be recorded in writing.
+
+<a id="DLM1671935"></a>
+
+#### 11 Adjudication
+
+(1) If the parties cannot reach agreement under [clause 10(5)](#DLM1671934) they must, within 5 days after the date of the notice of industrial action, refer the matter for adjudication by a suitable person as agreed by the parties under [clause 5](#DLM1671928).
+
+(2) The adjudicator must conduct the adjudication in a manner he or she considers appropriate and must—
+
+- (a) receive and consider representations from the parties; and
+- (b) in consultation with the parties, seek expert advice if the adjudicator considers that it is necessary to do so; and
+- (c) attempt to resolve any differences between the parties to enable them to reach agreement and, if that is not possible, make a determination binding on the parties; and
+- (d) provide a determination to the parties as soon as possible but not later than 7 days after the date of notice of industrial action.
+
+(3) The parties must use their best endeavours to give effect to the determination.
+
+(4) The parties must bear their own costs in relation to any adjudication.
+
+### Public comments during collective bargaining
+
+<a id="DLM1671937"></a>
+
+#### 12 Recognition of service organisation members’ right to make public comments during collective bargaining
+
+(1) The Police must respect and recognise the right of service organisation members to comment publicly and engage in public debate during collective bargaining on matters relevant to the collective bargaining.
+
+(2) This clause applies subject to [clauses 13 to 15](#DLM1671938).
+
+<a id="DLM1671938"></a>
+
+#### 13 Employee must first raise matter with employer
+
+Before a service organisation member exercises the right specified in [clause 12(1)](#DLM1671937) in relation to the operations of the Police, the employee must first—
+
+- (a) raise the matter with the Police; and
+- (b) provide a reasonable time for the Police to respond.
+
+<a id="DLM1671939"></a>
+
+#### 14 When service organisation member may make public comments
+
+If the service organisation member is dissatisfied with the Police’s response or there is no response from the Police, the service organisation member may exercise the right specified in [clause 12(1)](#DLM1671937) if the service organisation member makes it clear that he or she is—
+
+- (a) speaking in a personal capacity; or
+- (b) speaking on behalf of the service organisation with its authority to do so.
+
+<a id="DLM1671940"></a>
+
+#### 15 Confidentiality
+
+When exercising the right specified in [clause 12(1)](#DLM1671937), a service organisation member employee must not breach legal or operational requirements of confidentiality in respect of individual cases, operations, or investigations.
+
+<a id="DLM1671941"></a>
+
+#### 16 Rights of service organisation not affected
+
+To avoid doubt, [clauses 12 to 15](#DLM1671937) do not prevent a service organisation, or other union, or its representatives from making public comments or engaging in public debate on any matter relating to the Police.
+
+<a id="DLM1671942"></a>
+
+#### 17 Transitional provision
+
+This code applies to bargaining for any collective agreement which began before the commencement of the code.
 
 <a id="DLM61772"></a>
 
@@ -9272,13 +9558,15 @@ This Act is the Employment Relations (Breaks, Infant Feeding, and Other Matters)
 
 ### 1 General
 
-This is an eprint of the Employment Relations Act 2000. It incorporates all the amendments to the Employment Relations Act 2000 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Employment Relations Act 2000. It incorporates all the amendments to the Employment Relations Act 2000 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [sections 120 to 122](../2008/72-policing-act-2008.md#DLM1102354)
 
 [Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229700) (2008 No 58)
 
