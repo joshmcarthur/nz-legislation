@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, and Marriages Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 31 March 1995
 
@@ -312,11 +312,17 @@ Except as provided in sections [7(2)](#DLM364099) and [8](#DLM364100) and Part [
 - (a) Believes that a child in the person's charge is recently born and was found abandoned in New Zealand; and
 - (b) Is not satisfied that a Registrar has been notified of the child's birth—
 
-shall as soon as is practicable tell a member of the Police, who shall notify the Registrar-General.
+shall as soon as is practicable tell a Police employee, who shall notify the Registrar-General.
 
 (2) As far as it is practicable to do so, the Registrar-General shall register the birth of all children of whose finding the Registrar-General is notified under subsection [(1)](#DLM364099) of this section.
 
 1951 No 22 s 16
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM364100"></a>
 
@@ -1006,7 +1012,7 @@ Subject to any enactment to the contrary, a person having charge of a body shall
 
 - (a) Any person having charge of a body who is not a funeral director may transfer charge of it to a funeral director; and
 - (b) Any person having charge of a body may transfer charge of it to—
-  - (i) A member of the Police; or
+  - (i) A Police employee; or
   - (ii) A doctor who has been directed by a coroner to perform a post-mortem examination of the body; or
   - (iii) The occupier of a hospital,—
 
@@ -1020,6 +1026,7 @@ without complying with subsection [(1)](#DLM364172) of this section.
 
 <details><summary>Amendment history</summary>
 
+- Section 40(2)(b)(i): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 40(2)(b)(ii): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b)(iii) was substituted, as from 28 July 1997, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 
@@ -1176,14 +1183,14 @@ the death may be notified at any time; but (without limiting the generality of s
 - (a) A naval, military, or air force raised in New Zealand, or in—
   - (i) Any other state that was a Commonwealth country when the force was raised; or
   - (ii) Any state for whose international relations New Zealand or another state that was a Commonwealth country when the force was raised was then responsible; or
-- (b) A unit of the Police of New Zealand forming part of a United Nations force,—
+- (b) A United Nations activity within the meaning of [sections 91 to 95](../2008/72-policing-act-2008.md#DLM1102322) of the Policing Act 2008,—
 
 all the information (so far as it is known) described in subsection [(2)](#DLM364185) of this section.
 
 (2) The information to be recorded is:
 
 - (a) Name and sex:
-- (b) Force or unit served in, and rank, at the time of death, and official number:
+- (b) Force or unit served in, and rank or level of position, at the time of death, and official number:
 - (c) Last occupation and usual place of abode before departure from New Zealand:
 - (d) Birthplace and parentage:
 - (e) Date of birth, or age at date of death:
@@ -1207,6 +1214,8 @@ all the information (so far as it is known) described in subsection [(2)](#DLM36
 
 <details><summary>Amendment history</summary>
 
+- Section 50(1)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 50(2)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (2)(f) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -2362,12 +2371,14 @@ Section [96](#DLM364791)
 
 ### 1 General
 
-This is an eprint of the Births, Deaths, and Marriages Registration Act 1995. It incorporates all the amendments to the Births, Deaths, and Marriages Registration Act 1995 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Births, Deaths, and Marriages Registration Act 1995. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
