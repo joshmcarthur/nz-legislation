@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 4 June 1996
 
@@ -207,13 +207,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (c) A duty imposed pursuant to sections [14](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138348), [16](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138364), [17](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138371), [17A](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138384), or [17B](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138386) of the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947), including a duty resulting from the application of section [18](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138388) or section [19](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138392) of that Act; and
 - (d) A duty or tax imposed by section [12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
 - (e) levies imposed by section [213(2)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
-
-<details><summary>Amendment history</summary>
-
-- duty: paragraph (c) of this definition was amended, as from 22 November 2006, by section [6(2)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63) by substituting “17, 17A, or 17B” for “or 17”.
-- duty: paragraph (e) of this definition was inserted, as from 1 July 2003, by section [13(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
-
-</details>
+- (f) levies imposed by the [Energy (Fuels, Levies, and References) Act 1989](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753)
 
 **electronic publication** means a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words
 
@@ -407,8 +401,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (a) The term **alcoholic strength** means alcoholic strength by volume at a temperature of 20ºC:
 - (b) The alcoholic strength by volume of a mixture of water and ethyl alcohol is the ratio of the volume of alcohol present in the mixture at 20ºC to the total volume of the mixture at the same temperature:
 - (c) The expressions **percent volume** and **% vol** are used to express alcoholic strength in parts of alcohol per 100 parts of the mixture:
-- (d) The term **per litre**, in respect of the levying of excise duty, in the case of petroleum products of excise items 99.75.15C, 99.75.18H, and 99.75.65K in Part A of Schedule [3](#DLM380251) to this Act, means the quantity of product expressed in litres at a temperature of 15ºC:
-- (e) The term **per litre**, in respect of the levying of excise-equivalent duty, in the case of petroleum products of excise items 2710.00.18, 2710.00.28, and 2905.11.09 in Part B of Schedule [3](#DLM380251) to this Act, means the quantity of product expressed in litres at a temperature of 15ºC.
+- (d) the term ‘per litre’, in respect of the levying of excise duty, for all Excise items under the heading **Fuels** in [Part A](#DLM380251) of Schedule 3, means the quantity of product expressed in litres at a temperature of 15°C:
+- (e) the term ‘per litre’, in respect of the levying of excise-equivalent duty, for all Tariff items under the heading **Fuels** in [Part B](#DLM380251) of Schedule 3, means the quantity of product expressed in litres at a temperature of 15°C.
 
 (3) For the purposes of paragraph (c)(ii) of the definition of **manufacture** in subsection [(1)](#DLM377342), the term **ancillary process**, in relation to the manufacture of goods specified in Schedule [3](#DLM380251) that are neither tobacco nor a fuel, means any 1 or more of the following processes:
 
@@ -418,6 +412,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
+- duty: paragraph (c) of this definition was amended, as from 22 November 2006, by section [6(2)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63) by substituting “17, 17A, or 17B” for “or 17”.
+- duty: paragraph (e) of this definition was inserted, as from 1 July 2003, by section [13(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 2(1) **duty** paragraph (f): added, on 1 October 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Section 2(2)(d): substituted, on 1 October 2008, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Section 2(2)(e): substituted, on 1 October 2008, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Subsection (3) was inserted, as from 9 October 2002, by section [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 
 </details>
@@ -564,7 +563,7 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 #### 10 Customs controlled areas
 
-Subject to such exemptions as may be prescribed and to section [12(4)](#DLM378164) of this Act, no area shall be used for—
+Subject to such exemptions as may be prescribed and to [sections 12(4)](#DLM378164) and [68A](#DLM1658263) of this Act, no area shall be used for—
 
 - (a) The manufacture of goods specified in Part A of Schedule [3](#DLM380251) to this Act; or
 - (b) The deposit, keeping, or securing of imported or excisable goods, without payment of duty on the goods, pending the export of those goods; or
@@ -574,6 +573,12 @@ Subject to such exemptions as may be prescribed and to section [12(4)](#DLM37816
 - (f) Any other prescribed purpose,—
 
 unless that area is licensed as a Customs controlled area.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 1 October 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+
+</details>
 
 <a id="DLM378163"></a>
 
@@ -2660,6 +2665,27 @@ Subject to such exceptions as may be provided for under this Act, no person shal
 
 1966 No 19 s 108; 1986 No 44 s 11
 
+<a id="DLM1658263"></a>
+
+#### 68A Exemption for tobacco manufactured for personal use
+
+(1) [Section 68](#DLM378608) does not apply to the manufacture of tobacco in a private house or dwelling place, but only if and as long as the conditions specified in subsection (2) are met.
+
+(2) The conditions are as follows:
+
+- (a) the tobacco must be manufactured by an individual (the **individual**) who is 18 years or older:
+- (b) the individual must manufacture the tobacco in the individual’s private house or dwelling place, for the individual’s personal use and not for sale to any other person:
+- (c) the leaves or plants used in the manufacture of the tobacco must have been grown—
+  - (i) on the land on which the individual's private house or dwelling place is located; and
+  - (ii) for the individual’s personal use and not for sale or other disposition to any other person:
+- (d) the amount of manufactured tobacco that is manufactured in the individual’s private house or dwelling place, in any year ending with 30 June, must not exceed 15 kilograms.
+
+<details><summary>Amendment history</summary>
+
+- Section 68A: inserted, on 1 October 2008, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+
+</details>
+
 <a id="DLM378609"></a>
 
 #### 69 Goods deemed to have been manufactured
@@ -2780,7 +2806,15 @@ For the purposes of this Part of this Act, goods are deemed to be removed for ho
 (2) Subsection [(1)](#DLM378622) of this section does not apply in respect of goods—
 
 - (a) That are manufactured in an area that pursuant to a direction of the Chief Executive under section [12(4)](#DLM378164) of this Act is not required to be licensed; or
-- (b) That are covered by an exemption prescribed under section [10](#DLM378162) of this Act.
+- (b) That are covered by an exemption prescribed under section [10](#DLM378162) of this Act; or
+- (c) that are manufactured in accordance with the conditions specified by [section 68A](#DLM1658263).
+
+<details><summary>Amendment history</summary>
+
+- Section 74(2)(b): amended, on 1 October 2008, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 74(2)(c): added, on 1 October 2008, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+
+</details>
 
 <a id="DLM378623"></a>
 
@@ -2911,11 +2945,14 @@ where—
 
 **financial year** means the 12 months ending on the close of 30 June or any other date determined for the entity by the Minister of Finance
 
-**motor spirits** means motor spirit and fuels containing motor spirit specified in Excise item numbers 99.75.05F, 99.75.23D, 99.75.29C, 99.75.37D, 99.75.51K, 99.75.59E, 99.75.73L, 99.75.81A, and 99.75.93E and Tariff items 2710.19.13, 2710.19.25, 2710.19.21, 2710.19.39, 2710.19.15, 2710.19.27, 2710.19.21, 2710.19.39, 2710.19.64, 2710.19.70, 2207.20.23, 2207.20.35, 3824.90.87, 3824.90.93, and 38.90.97 set out in [Schedule 3](#DLM380251).
+**motor spirits** means motor spirit and fuels containing motor spirit specified in Excise item numbers 99.75.05F, 99.75.23D, 99.75.29C, 99.75.37D, 99.75.51K, 99.75.59E, 99.75.73L, 99.75.81A, and 99.75.93E and Tariff items 2207.20.23, 2207.20.35, 2710.19.13, 2710.19.15, 2710.19.21, 2710.19.25, 2710.19.27, 2710.19.39, 2710.19.64, 2710.19.70, 3824.90.87, 3824.90.93, and 3824.90.97 set out in [Schedule 3](#DLM380251).
+
+Amendment made by 2008 No 61 to “motor spirits” in s 79A(2) (even though the amending legislation accidentally referred to s 79A(4), which doesn't exist) (CB)
 
 <details><summary>Amendment history</summary>
 
 - Section 79A: substituted, on 1 August 2008, by [section 49(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79A(2) **motor spirits**: substituted, on 1 October 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Section 79A was inserted, as from 1 January 2006, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) Customs and Excise (Motor Spirits) Amendment Act 2005 (2005 No 1).
 
 </details>
@@ -8039,7 +8076,9 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing purposes in respect of which areas used for those purposes are required to be licensed as Customs controlled areas; and prescribing areas that are exempted from the requirement in section [10](#DLM378162) of this Act to be licensed as a Customs controlled area:
+- (a) prescribing purposes in respect of which areas used for those purposes are or are not required to be licensed as Customs controlled areas; and prescribing circumstances in respect of which areas used in any or all of those circumstances are—
+  - (i) exempted from the requirement to be licensed as a Customs controlled area (whether or not the exemption is on terms and conditions set by the Chief Executive):
+  - (ii) required to be licensed as a Customs controlled area:
 - (b) Prescribing the form and content of, and the procedure to be followed in making, an application for an area to be licensed as a Customs controlled area:
 - (ba) prescribing the form and content of, and the procedure to be followed in making, an application for an area to be licensed as a CASE:
 - (c) Prescribing the circumstances in which and the period or periods of time for which no charges shall be made by the licensee of a Customs controlled area for the reception or storage of imported goods:
@@ -8087,6 +8126,7 @@ Without limiting any other obligation imposed on the Chief Executive to give not
 
 <details><summary>Amendment history</summary>
 
+- Section 286(1)(a): substituted, on 1 October 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Subsection (1)(ba) was inserted, as from 2 July 2004, by section [44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsection (1)(ga) was inserted, as from 2 July 2004, by section [44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsection (1)(gb) and (gc) was inserted, as from 1 October 2004, by section [44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) Customs and Excise Amendment Act 2004 (2004 No 55).
@@ -8788,8 +8828,21 @@ Sections [68](#DLM378608), [70](#DLM378610), [73](#DLM378618), [75](#DLM378623)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 note 2: amended, on 1 October 2008, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Schedule 3: amended, on 1 July 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) of the Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124).
 - Schedule 3: amended, on 1 January 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345).
+- Schedule 3 Part A: amended, on 1 October 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part A: amended, on 1 October 2008, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part A: amended, on 1 October 2008, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part A: amended, on 1 October 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/260-excise-and-excise-equivalent-duties-other-spirits-restructure-amendment-order.md) of the Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008 (SR 2008/260).
+- Schedule 3 Part B: amended, on 1 October 2008, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part B: amended, on 1 October 2008, by [section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part B: amended, on 1 October 2008, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part B: amended, on 1 October 2008, by [section 7(8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part B: amended, on 1 October 2008, by [section 7(8)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part B: amended, on 1 October 2008, by [section 7(8)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part B: amended, on 1 October 2008, by [section 7(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Schedule 3 Part B: amended, on 1 October 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/260-excise-and-excise-equivalent-duties-other-spirits-restructure-amendment-order.md) of the Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008 (SR 2008/260).
 - Schedule 3 was amended, as from 15 May 1998, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/18-customs-and-excise-amendment-act-1998.md) Customs and Excise Amendment Act 1998 (1998 No 18).
 - Schedule 3 was amended, as from 1 June 1998, by clause 2 Excise and Excise-Equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 1997, by revoking so much of the schedule that relates to Excise item numbers 99.10.25F, 99.10.50G, 99.20.10C, 99.20.20L, 99.25.10E, 99.25.20B, 99.30.21D, 99.30.26E, 99.30.32K, 99.30.47H, 99.30.58C, 99.30.62A, 99.35.20H, 99.35.40B, 99.35.50K, 99.42.02F, 99.42.03D, 99.42.05L, 99.42.06J, 99.42.08E, 99.42.09C, 99.43.02B, 99.43.03L, 99.43.05G, 99.43.06E, 99.43.08A, 99.43.09K, 99.45.10F, 99.45.15G, 99.45.20C, 99.45.25D, 99.45.30L, 99.45.35A, 99.45.40H, 99.45.45J, 99.45.72F, 99.45.76J, 99.45.78E, 99.45.80G, 99.45.85H, 99.45.90D, 99.50.11H 99.50.14B, 99.50.40A, 99.50.50J, 99.50.60F, 99.50.65G, 99.50.75D, and 99.50.85A, and Tariff items 2106.90.39, 2106.90.49, 2106.90.59, 2106.90.69, 2106.90.79, 2106.90.89, 2203.00.12, 2203.00.22, 2203.00.31, 2203.00.39, 2204.21.12, 2204.29.12, 2204.10.01, 2204.10.18, 2204.21.18, 2204.29.18, 2205.10.11, 2205.10.32, 2205.90.11, 2205.90.32, 2205.10.19, 2205.10.38, 2205.90 19, 2205.90.38, 2206.00.08, 2206.00.18, 2206.00.28, 2206.00.37, 2206.00.47, 2206.00.57, 2206.00.68, 2206.00.79, 2206.00.89, 2207.10.19, 2207.10.29, 2207.20.39, 2208.20.04, 2208.20.08, 2208.30.04, 2208.30.08, 2208.40.04, 2208.40.08, 2208.50.04, 2208.50.08, 2208.60.19, 2208.60.29, 2208.20.19, 2208.90.48, 2208.90.56, 2208.90.60, 2208.90.67, 2208.90.79, 2208.90.89, 2208.20.29, 2208.30.19, 2208.40.19, 2208.50.19, 2208.60.99, 2208.90.99, 2208.70.30, 2208.70.40, 2208.70.50, 2208.70.60, 2208.70.70, 2208.70.80, 2208.90.05, 2208.90.08, 3302.10.39, 3302.10.49, 3302.10.59, 3302.10.69, 3302.10.79, and 3302.10.89, and inserted the Excise item numbers and Tariff items and rates of duty specified in the Schedule of that order.
 - Schedule 3 was amended, as from 1 December 1998, by clause 2 Excise and Excise-Equivalent Duties (Tobacco Products Indexation) Amendment Order 1998 (SR 1998/337).
@@ -9229,11 +9282,41 @@ Section [308](#DLM380210)
 
 Section [308](#DLM380210)
 
+**Customs and Excise Amendment Act (No 3) 2008**
+
+2008-09-16
+
+see section 2
+
+#### 1 Title
+
+This Act is the Customs and Excise Amendment Act (No 3) 2008.
+
+<a id="DLM1658272"></a>
+
+#### 2 Commencement
+
+(1) [Sections 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) [Sections 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md), and [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) come into force on 1 October 2008.
+
+(3) The rest of this Act comes into force on a day to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+## Part 2 Consequential amendments and transitional provisions
+
+### Transitional provisions
+
+<a id="DLM1658282"></a>
+
+#### 23 Transitional provision relating to exemption for tobacco manufactured for personal use
+
+Until the close of 30 June 2009, [section 68A(2)(d)](#DLM1658263) of the principal Act, as inserted by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of this Act, must be read as if for “any year ending with 30 June” there were substituted “the period commencing on 1 October 2008 and ending with the close of 30 June 2009”.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -9242,6 +9325,10 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Customs and Excise Amendment Act (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) (2008 No 68)
+
+[Customs and Excise Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) (2008 No 61)
+
+[Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/260-excise-and-excise-equivalent-duties-other-spirits-restructure-amendment-order.md) (SR 2008/260)
 
 [Customs and Excise Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/50-customs-and-excise-amendment-act-2008.md) (2008 No 50)
 
