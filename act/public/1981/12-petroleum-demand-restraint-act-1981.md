@@ -9,9 +9,15 @@ assent: "1981-07-23"
 
 # Petroleum Demand Restraint Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
 
 **Assent:** 23 July 1981
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Energy.
 
@@ -47,6 +53,8 @@ In this Act, unless the context otherwise requires,—
 - Administrative regulations: paragraph (c) of this definition was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
 </details>
+
+**engine fuel** has the meaning given by [section 1B](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM1660100) of the Energy (Fuels, Levies, and References) Act 1989
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -94,6 +102,12 @@ In this Act, unless the context otherwise requires,—
 
 **Undertaking** includes a business, and also any activity carried on by a body of persons, whether corporate or unincorporate.
 
+<details><summary>Amendment history</summary>
+
+- Section 2 **engine fuel**: inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+
+</details>
+
 <a id="DLM44026"></a>
 
 #### 3 Act to bind the Crown
@@ -112,15 +126,15 @@ This Act shall bind the Crown.
 
 (2) Regulations made under this section may—
 
-- (a) Control, regulate, prohibit, or otherwise make provision as to the acquisition, distribution, supply, storage, sale, or use of petroleum products in New Zealand:
+- (a) Control, regulate, prohibit, or otherwise make provision as to the acquisition, distribution, supply, storage, sale, or use of petroleum products or engine fuel in New Zealand:
 - (b) Restrict, regulate, or prohibit the use of motor vehicles or of any class of motor vehicles:
-- (c) Prescribe a scheme for the rationing of petroleum products or of any class of petroleum products:
+- (c) Prescribe a scheme for the rationing of petroleum products or engine fuel or of any class of petroleum products or engine fuel:
 - (d) Authorise the Governor-General, by Order in Council, to determine or alter the value of any coupons issued under any rationing scheme or to cancel any such coupons:
 - (e) Enable coupons issued under any rationing scheme to be transferred, with or without consideration:
 - (f) Authorise the Secretary ... to buy and sell coupons issued under any rationing scheme:
 - (g) Provide for appeals against decisions made under the regulations:
 - (h) Provide for exemptions from the regulations:
-- (i) Provide for the setting aside of reserve supplies of crude petroleum, condensate, or petroleum products or of any class of crude petroleum, condensate, or petroleum products:
+- (i) Provide for the setting aside of reserve supplies of crude petroleum, condensate, or petroleum products or engine fuel or of any class of crude petroleum, condensate, or petroleum products:
 - (j) Provide for the appointment of officers and committees and other bodies (including tribunals), and define their functions and powers:
 - (k) Deem any tribunal established by the regulations to be a commission of inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); and apply that Act to any such tribunal with such modifications, if any, as are specified in the regulations:
 - (ka) *\[Repealed\]*
@@ -133,17 +147,22 @@ This Act shall bind the Crown.
 
 (4) Any regulations made under this section—
 
-- (a) May relate to petroleum products or classes of petroleum products generally; or
-- (b) May relate to particular petroleum products or particular classes of petroleum products; or
+- (a) May relate to petroleum products or engine fuel or classes of petroleum products or engine fuel generally; or
+- (b) May relate to particular petroleum products or engine fuel or particular classes of petroleum products or engine fuel; or
 - (c) May make different provision in respect of different classes of persons.
 
 (5) All regulations made under this section shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which they are made.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(2)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(2)(c): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (2)(f) was amended, as from 2 January 1990, by section [5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) Ministry of Energy (Abolition) Act 1989 (1989 No 140) by omitting the words “of Energy”. The amending provision referred to subsection (1)(f), apparently in error, and an editorial amendment has been made to subsection (2)(f).
+- Section 4(2)(i): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (2)(ka) was inserted, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132). Note: United councils were abolished pursuant to section [2(17)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Subsection (2)(ka) was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 4(4)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(4)(b): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (5) was substituted, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114).
 
 </details>
@@ -164,7 +183,13 @@ This Act shall bind the Crown.
 
 (2) No Order in Council shall be made under any provision to which subsection [(1)(b)](#DLM44033) of this section applies unless the Governor-General in Council is satisfied, in respect of the regulations to which the order relates, as to the matters specified in subparagraph [(i)](#DLM44033) or subparagraph [(ii)](#DLM44033) of subsection (1)(a) of this section, and so recites in the Order in Council.
 
-(3) Section 24 of the Acts Interpretation Act 1924 shall have effect subject to subsections [(1)](#DLM44033) and [(2)](#DLM44033) of this section.
+(3) [Section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 has effect subject to subsections [(1)](#DLM44033) and [(2)](#DLM44033) of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(3): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+
+</details>
 
 <a id="DLM44034"></a>
 
@@ -188,23 +213,29 @@ This Act shall bind the Crown.
 
 (1) Petroleum demand restraint regulations may authorise the Minister, after he has held appropriate consultations, to give, or revoke or vary, for the purposes of those regulations, directions—
 
-- (a) To any person carrying on an undertaking in the course of which he acquires, supplies, or distributes petroleum products, as to the acquisition, supply, or distribution thereof by him in New Zealand:
-- (b) To any person carrying on an undertaking which involves the use of petroleum products, as to the use thereof by him, whether for purposes specified by the Minister or during periods specified by him or otherwise.
+- (a) To any person carrying on an undertaking in the course of which he acquires, supplies, or distributes petroleum products or engine fuel, as to the acquisition, supply, or distribution thereof by him in New Zealand:
+- (b) To any person carrying on an undertaking which involves the use of petroleum products or engine fuel, as to the use thereof by him, whether for purposes specified by the Minister or during periods specified by him or otherwise.
 
 (2) Without restricting the generality of subsection [(1)(b)](#DLM44036) of this section, petroleum demand restraint regulations may authorise the giving, for the purposes of those regulations, of a direction which—
 
-- (a) Prohibits or restricts the acquisition, supply, or distribution of petroleum products by or to persons specified by the Minister:
-- (b) Requires the supply or distribution of petroleum products to persons specified by the Minister in accordance with requirements specified by him.
+- (a) Prohibits or restricts the acquisition, supply, or distribution of petroleum products or engine fuel by or to persons specified by the Minister:
+- (b) Requires the supply or distribution of petroleum products or engine fuel to persons specified by the Minister in accordance with requirements specified by him.
 
 (3) For the purpose of subsection [(1)](#DLM44036) of this section, **appropriate consultations** means such consultations as the Minister thinks practicable and appropriate—
 
-- (a) With persons who appear to him to be representative of those suppliers of petroleum products who are likely, in his opinion, to be affected by the directions or with representatives of those persons; and
-- (b) With persons who appear to him to be representative of those users of petroleum products who are likely, in his opinion, to be affected by the directions or with representatives of those persons.
+- (a) With persons who appear to him to be representative of those suppliers of petroleum products or engine fuel who are likely, in his opinion, to be affected by the directions or with representatives of those persons; and
+- (b) With persons who appear to him to be representative of those users of petroleum products or engine fuel who are likely, in his opinion, to be affected by the directions or with representatives of those persons.
 
 (4) Where the Minister gives, under any petroleum demand restraint regulations, a direction to which this section applies, he shall, as soon as practicable after the giving of that direction, publish in the *Gazette* and lay before the House of Representatives a copy of the direction.
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 7(1)(b): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 7(2)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 7(2)(b): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 7(3)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 7(3)(b): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7(4) was amended, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament”.
 
 </details>
@@ -222,7 +253,7 @@ This Act shall bind the Crown.
 
 (2) Petroleum demand restraint regulations may—
 
-- (a) Provide that a person acting in compliance with any such regulations, or with any direction or other instrument made thereunder, shall not be liable or held to account for contravening or failing to satisfy, whether in whole or in part, the requirements of any other enactment or of any contractual obligation relating to, or involving, the acquisition, distribution, supply, or use of petroleum products:
+- (a) Provide that a person acting in compliance with any such regulations, or with any direction or other instrument made thereunder, shall not be liable or held to account for contravening or failing to satisfy, whether in whole or in part, the requirements of any other enactment or of any contractual obligation relating to, or involving, the acquisition, distribution, supply, or use of petroleum products or engine fuel:
 - (b) Make any incidental, supplementary, or transitional provision which is necessary or expedient for carrying out the purposes of this Act.
 
 (3) Nothing in section [7](#DLM44036) of this Act shall limit the power in section [4](#DLM44028) of this Act to make regulations as to any matter mentioned in the said section 7 applicable to all, or any class of, persons to whom, or in respect of whom, directions could be given under, or by virtue of, the said section [7](#DLM44036).
@@ -231,6 +262,7 @@ This Act shall bind the Crown.
 
 - Subsection (1)(a) and (b) was repealed, as from 5 May 1988, by section [5(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/95-petroleum-sector-reform-act-1988.md) Petroleum Sector Reform Act 1988 (1988 No 95).
 - Subsection (1) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by inserting the expression “; or”, and subsection (1)(d) was inserted.
+- Section 8(2)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 
 </details>
 
@@ -315,7 +347,7 @@ The publication in the *Gazette* or in accordance with the Regulations Act 1936,
 
 (5) The delegation by the Minister or by any other person of any powers conferred on him by or under this Act or by or under any petroleum demand restraint regulations shall not prevent the personal exercise of those powers by the Minister or by that other person.
 
-(6) Subject to section 25(e) of the Acts Interpretation Act 1924 and to sections [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) and [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md), the Minister shall not delegate the powers conferred on him by section [7](#DLM44036) or section [10](#DLM44043) of this Act.
+(6) Subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 and to sections [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) and [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md), the Minister shall not delegate the powers conferred on him by section [7](#DLM44036) or section [10](#DLM44043) of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -323,6 +355,7 @@ The publication in the *Gazette* or in accordance with the Regulations Act 1936,
 - Subsection (1) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “or any local authority within the meaning of the Local Government Act 2002” for the words “or any regional or united council or territorial authority within the meaning of the Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Section 14(2) was amended, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132) by substituting the words “under subsection (1) of this section” for the words “(being a person in the service of the Crown)”.
 - Note: the term united council was repealed, as from 1 November 1989, by section [2(17)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 14(6): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 
 </details>
 
@@ -350,7 +383,7 @@ Any written notice, direction, approval, requisition, or other instrument, given
 
 #### 17 Power of entry
 
-(1) Subject to subsection [(2)](#DLM44057) of this section, a person authorised in writing by the Minister may enter any premises or vehicle of a retailer of petroleum products for the purpose of—
+(1) Subject to subsection [(2)](#DLM44057) of this section, a person authorised in writing by the Minister may enter any premises or vehicle of a retailer of petroleum products or engine fuel for the purpose of—
 
 - (a) Securing compliance with any petroleum demand restraint regulations or with any direction, requisition, or condition given or imposed under them; or
 - (b) Making enquiries and inspections under the regulations; or
@@ -368,6 +401,12 @@ Any written notice, direction, approval, requisition, or other instrument, given
 - (b) His authorisation.
 
 (4) Petroleum demand restraint regulations may provide for the application of sections [198](../1957/87-summary-proceedings-act-1957.md#DLM314010) and [199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) where an offence created by, or pursuant to, this Act or any regulations made under this Act has been or is suspected of having been committed, notwithstanding that the offence is not punishable by imprisonment.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+
+</details>
 
 <a id="DLM44058"></a>
 
@@ -549,3 +588,17 @@ Section [11](#DLM44045)
 - The Schedule was repealed, as from 23 October 1981, by section [5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981 (1981 No 116).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Petroleum Demand Restraint Act 1981. It incorporates all the amendments to the Petroleum Demand Restraint Act 1981 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
