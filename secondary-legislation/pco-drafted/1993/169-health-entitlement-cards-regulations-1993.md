@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -505,11 +505,11 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (6) For the purposes of this regulation, the appropriate amount of family credit income is—
 
-- (a) For a 2-person family, $42,507 per annum:
-- (b) For a 3-person family, $50,934 per annum:
-- (c) For a 4-person family, $57,880 per annum:
-- (d) For a 5-person family, $64,678 per annum:
-- (e) For a family with 6 or more persons, $72,302 for the first 6 people, plus a further $6,689 per annum for each additional person.
+- (a) For a 2-person family, $42,765 per annum:
+- (b) For a 3-person family, $51,788 per annum:
+- (c) For a 4-person family, $58,965 per annum:
+- (d) For a 5-person family, $65,994 per annum:
+- (e) For a family with 6 or more persons, $73,849 for the first 6 people, plus a further $6,920 per annum for each additional person.
 
 (7) For the purposes of subclause [(6)](#DLM176710) of this regulation, **family** means a group of persons who live together in the same household, being a group that comprises not less than 1 adult or more than 2 adults who care for one or more dependent children who are part of the group, and the dependent children who are part of the group.
 
@@ -580,6 +580,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (5)(c) was amended, as from 1 April 2007, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$34,328” for “$33,083”.
 - Subclause (6) was substituted, as from 1 February 1994, as from 1 February 1994, by regulation 6(5) Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
 - Subclause (6) was substituted, as from 1 July 1996, by regulation 3(3) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
+- Regulation 8(6)(a): amended, on 1 October 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/325-health-entitlement-cards-amendment-regulations-no-2-2008.md) of the Health Entitlement Cards Amendment Regulations (No 2) 2008 (SR 2008/325).
 - Regulation 8(6)(a): amended, on 1 April 2008, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(a) was amended, as from 1 July 1997, by regulation 4(2)(a) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$28,000” for “$27,000”.
 - Subclause (6)(a) was amended, as from 1 April 2000, by regulation [3(3)(a)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$29,938” for “$28,000”.
@@ -590,6 +591,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (6)(a) was amended, as from 1 April 2005, by regulation 3(4) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$33,369” for “$31,225”.
 - Subclause (6)(a) was amended, as from 1 April 2006, by regulation 3(4) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$39,633” for “$33,369”.
 - Subclause (6)(a) was amended, as from 1 April 2007, by regulation [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$41,196” for “$39,633”.
+- Regulation 8(6)(b): amended, on 1 October 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/325-health-entitlement-cards-amendment-regulations-no-2-2008.md) of the Health Entitlement Cards Amendment Regulations (No 2) 2008 (SR 2008/325).
 - Regulation 8(6)(b): amended, on 1 April 2008, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(b) was amended, as from 1 July 1997, by regulation 4(2)(b) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$32,846” for “$31,673”.
 - Subclause (6)(b) was amended, as from 1 April 2000, by regulation [3(3)(b)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$34,243” for “$32,846”.
@@ -599,6 +601,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (6)(b) was amended, as from 1 April 2005, by regulation 3(5) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$39,434” for “$36,371”.
 - Subclause (6)(b) was amended, as from 1 April 2006, by regulation 3(5) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$47,085” for “$39,434”.
 - Subclause (6)(b) was amended, as from 1 April 2007, by regulation [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$49,364” for “$47,085”.
+- Regulation 8(6)(c): amended, on 1 October 2008, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/325-health-entitlement-cards-amendment-regulations-no-2-2008.md) of the Health Entitlement Cards Amendment Regulations (No 2) 2008 (SR 2008/325).
 - Regulation 8(6)(c): amended, on 1 April 2008, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(c) was amended, as from 1 July 1997, by regulation 4(2)(c) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$37,692” for “$36,346”.
 - Subclause (6)(c) was amended, as from 1 April 2000, by regulation [3(3)(c)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$39,089” for “$37,692”.
@@ -608,6 +611,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (6)(c) was amended, as from 1 April 2005, by regulation 3(6) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$45,498” for “$41,517”.
 - Subclause (6)(c) was amended, as from 1 April 2006, by regulation 3(6) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$53,138” for “$45,498”.
 - Subclause (6)(c) was amended, as from 1 April 2007, by regulation [4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$56,096” for “$53,138”.
+- Regulation 8(6)(d): amended, on 1 October 2008, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/325-health-entitlement-cards-amendment-regulations-no-2-2008.md) of the Health Entitlement Cards Amendment Regulations (No 2) 2008 (SR 2008/325).
 - Regulation 8(6)(d): amended, on 1 April 2008, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(d) was amended, as from 1 July 1997, by regulation 4(2)(d) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$42,538” for “$41,019”.
 - Subclause (6)(d) was amended, as from 1 April 2000, by regulation [3(3)(d)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43) by substituting “$43,935” for “$42,538”.
@@ -617,6 +621,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Subclause (6)(d) was amended, as from 1 April 2005, by regulation 3(7) Health Entitlement Cards Amendment Regulations 2005 (SR 2005/48) by substituting “$51,565” for “$46,665”.
 - Subclause (6)(d) was amended, as from 1 April 2006, by regulation 3(7) Health Entitlement Cards Amendment Regulations 2006 (SR 2006/39) by substituting “$59,050” for “$51,565”.
 - Subclause (6)(d) was amended, as from 1 April 2007, by regulation [4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) Health Entitlement Cards Amendment Regulations 2007 (SR 2007/51) by substituting “$62,684” for “$59,050”.
+- Regulation 8(6)(e): amended, on 1 October 2008, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/325-health-entitlement-cards-amendment-regulations-no-2-2008.md) of the Health Entitlement Cards Amendment Regulations (No 2) 2008 (SR 2008/325).
 - Regulation 8(6)(e): amended, on 1 April 2008, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) of the Health Entitlement Cards Amendment Regulations 2008 (SR 2008/49).
 - Subclause (6)(e) was amended, as from 1 July 1997, by regulation 4(2)(e) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110) by substituting “$47,385” for “$45,692”.
 - Subclause (6)(e) was substituted, as from 1 February 1999, by regulation [6(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
@@ -1195,16 +1200,18 @@ Date of notification in *Gazette*: 17 June 1993.
 
 ### 1 General
 
-This is an eprint of the Health Entitlement Cards Regulations 1993. It incorporates all the amendments to the Health Entitlement Cards Regulations 1993 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health Entitlement Cards Regulations 1993. It incorporates all the amendments to the regulations as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Health Entitlement Cards Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/325-health-entitlement-cards-amendment-regulations-no-2-2008.md) (SR 2008/325)
 
 [Health Entitlement Cards Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/49-health-entitlement-cards-amendment-regulations-2008.md) (SR 2008/49)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 302](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
