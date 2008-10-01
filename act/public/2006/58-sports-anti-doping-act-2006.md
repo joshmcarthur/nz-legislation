@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Sports Anti-Doping Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2008-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 July 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 7 November 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Sports Anti-Doping Act 2006 is administered by Sport and Recreation New Zealand.
+This Act is administered by Sport and Recreation New Zealand.
 
 <a id="DLM390110"></a>
 
@@ -355,7 +355,13 @@ In the performance of its functions and the exercise of its powers, Drug Free Sp
 
 #### 28 Sharing of evidence and information by Customs, police, and others
 
-A member of the police, a Customs officer, or any other person may provide evidence or information to Drug Free Sport NZ if that person believes that that evidence or information may assist Drug Free Sport NZ in complying with or implementing the rules.
+A Police employee, a Customs officer, or any other person may provide evidence or information to Drug Free Sport NZ if that person believes that that evidence or information may assist Drug Free Sport NZ in complying with or implementing the rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 28: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM390161"></a>
 
@@ -772,7 +778,7 @@ The Acts specified in [Schedule 2](#DLM390406) are amended in the manner indicat
 
 ### 1 General
 
-This is a reprint of the Sports Anti-Doping Act 2006. The reprint incorporates all the amendments to the Sports Anti-Doping Act 2006 as at 30 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sports Anti-Doping Act 2006. The reprint incorporates all the amendments to the Sports Anti-Doping Act 2006 as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -812,3 +818,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
