@@ -10,15 +10,21 @@ gazetted: "2007-08-23"
 
 # Sports Fish Licences, Fees, and Forms Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/227-sports-fish-licences-fees-and-forms-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/227-sports-fish-licences-fees-and-forms-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/227-sports-fish-licences-fees-and-forms-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/227/en/2008-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/227-sports-fish-licences-fees-and-forms-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/227-sports-fish-licences-fees-and-forms-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/227-sports-fish-licences-fees-and-forms-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/227/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 May 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Sports Fish Licences, Fees, and Forms Notice 2007 is administered by the Department of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Sports Fish Licences, Fees, and Forms Notice 2007: revoked, on 1 October 2008, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/295-sports-fish-licences-fees-and-forms-notice-2008.md) of the Sports Fish Licences, Fees, and Forms Notice 2008 (SR 2008/295).
+
+</details>
 
 Pursuant to [section 48A(2A)](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the Conservation Act 1987, the Minister of Conservation gives the following notice.
 
@@ -56,32 +62,32 @@ In this notice, unless the context otherwise requires,—
 
 **child** means a person aged under 12 years on 1 October 2007
 
-**controlled area** means the Greenstone River (and its tributary streams) between the river's source and its confluence with the Sly Burn Stream
+**controlled area** means the Greenstone River (and its tributary streams) between the river’s source and its confluence with the Sly Burn Stream
 
 **controlled period** means the period beginning on 1 February 2008 and ending on 31 March 2008
 
 **controlled-period licence** means a licence that entitles the following persons to fish for sports fish in the controlled area during the controlled period, but only during the day, and on the reach, specified in the licence:
 
 - (a) the holder of the controlled-period licence; and
-- (b) if the holder also holds a backcountry licence that is endorsed on a family licence, the holder's spouse or partner and, if accompanied by the holder or the holder's spouse or partner, any member of the holder's family; and
+- (b) if the holder also holds a backcountry licence that is endorsed on a family licence, the holder’s spouse or partner and, if accompanied by the holder or the holder’s spouse or partner, any member of the holder’s family; and
 - (c) any 1 or more companion anglers named in the controlled-period licence who hold backcountry licences
 
 **family** means—
 
-- (a) 1 person, or 1 person and that person's spouse or partner; and
+- (a) 1 person, or 1 person and that person’s spouse or partner; and
 - (b) the dependants of that person or those persons who—
   - (i) ordinarily or periodically reside with that person or those persons; and
   - (ii) are aged under 18 years on 1 October 2007; and
 - (c) the grandchildren of that person or those persons who are aged under 18 years on 1 October 2007
 
-**family licence** means a licence that entitles the holder and the holder's spouse or partner and, if accompanied by the holder or the holder's spouse or partner, any member of the holder's family, to fish for sports fish in the period beginning on 1 October 2007 and ending on 30 September 2008 in—
+**family licence** means a licence that entitles the holder and the holder’s spouse or partner and, if accompanied by the holder or the holder’s spouse or partner, any member of the holder’s family, to fish for sports fish in the period beginning on 1 October 2007 and ending on 30 September 2008 in—
 
 - (a) the region for which the licence is issued; and
 - (b) all other regions (excluding the Taupo District)
 
 **Greenstone backcountry fishery** means the Greenstone River catchment, namely,—
 
-- (a) the Greenstone River upstream of the swing bridge at the river's mouth where the river enters Lake Wakatipu; and
+- (a) the Greenstone River upstream of the swing bridge at the river’s mouth where the river enters Lake Wakatipu; and
 - (b) all tributary streams flowing into the Greenstone River; and
 - (c) the Caples River
 
@@ -160,7 +166,7 @@ If a fish and game council issues winter licences, an adult or a junior may obta
 - (b) the holder of a family licence:
 - (c) the spouse or partner of the holder of a family licence.
 
-(2) Any person entitled to fish under a backcountry licence must, when requested by either of those fish and game councils, provide to the requesting council information on that person's and any companion angler's use of either the Greenstone backcountry fishery or the Upper Oreti backcountry fishery, or both (as the case may be).
+(2) Any person entitled to fish under a backcountry licence must, when requested by either of those fish and game councils, provide to the requesting council information on that person’s and any companion angler’s use of either the Greenstone backcountry fishery or the Upper Oreti backcountry fishery, or both (as the case may be).
 
 (3) No fee is payable for a backcountry licence, as indicated in Part 5 of the [Schedule](#DLM445422).
 
@@ -195,13 +201,13 @@ The fees specified in the [Schedule](#DLM445422) are inclusive of goods and serv
 
 (1) Every licence must be in writing and must specify—
 
-- (a) the holder's full name, postal address, telephone number (if any), and date of birth:
+- (a) the holder’s full name, postal address, telephone number (if any), and date of birth:
 - (b) the effect of the licence:
 - (c) the time and date of issue:
 - (d) the period during which the licence is valid:
 - (e) whether the holder is an adult, a junior, or a child.
 
-(2) The following licences must also specify the full names of the holder's family:
+(2) The following licences must also specify the full names of the holder’s family:
 
 - (a) a family licence:
 - (b) a controlled-period licence, if its holder also holds a backcountry licence that is endorsed on a family licence.
@@ -279,7 +285,7 @@ Date of notification in *Gazette*: 23 August 2007.
 
 ### 1 General
 
-This is a reprint of the Sports Fish Licences, Fees, and Forms Notice 2007. The reprint incorporates all the amendments to the Sports Fish Licences, Fees, and Forms Notice 2007 as at 5 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sports Fish Licences, Fees, and Forms Notice 2007. The reprint incorporates all the amendments to the Sports Fish Licences, Fees, and Forms Notice 2007 as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -319,3 +325,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Sports Fish Licences, Fees, and Forms Notice 2008 (SR 2008/295): [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/295-sports-fish-licences-fees-and-forms-notice-2008.md)
