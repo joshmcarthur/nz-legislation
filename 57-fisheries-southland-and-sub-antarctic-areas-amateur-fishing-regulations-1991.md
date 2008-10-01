@@ -10,9 +10,9 @@ gazetted: "1991-04-11"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -672,6 +672,36 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM1659700"></a>
+
+#### 4AAC Set net fishing prohibited in defined area from Slope Point to Sand Hill Point
+
+(1) A person must not use a set net for fishing in the waters lying within an area bounded by a line that—
+
+- (a) extends from Slope Point (at 46°40.50°′S and 169°00.00′E); and
+- (b) then proceeds west along the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.94′S and 168°47.94′E); and
+- (c) then proceeds in a straight line to the western entrance of Toetoes Harbour (at 46°34.87′S and 168°47.73′E); and
+- (d) then proceeds in a generally westerly direction along the mean high-water mark to Tiwai Point (at 46°36.13′S and 168°22.23′E); and
+- (e) then proceeds in a straight line to Stirling Point (at 46°36.73′S and 168°21.56′E); and
+- (f) then proceeds in a generally westerly direction along the mean high-water mark to the southern side of New River Estuary mouth (at 46°31.00′S and 168°16.24′E); and
+- (g) then proceeds in a straight line to the northern side of New River Estuary mouth (at 46°29.49′S and 168°16.24′E); and
+- (h) then proceeds in a generally westerly direction along the mean high-water mark to the northern entrance to Jacobs River Estuary (at 46°21.46′S and 168°01.34′E); and
+- (i) then proceeds in a straight line to Talls Point (at 46°21.60′S and 168°01.34′E); and
+- (j) then proceeds in a generally westerly direction along the mean high-water mark to Sand Hill Point (at 46°15.20′S and 167°19.05′E); and
+- (k) then proceeds in a straight line 4 nautical miles south-east from Sand Hill Point (at 46°19.29′S and 167°19.89′E); and
+- (l) then proceeds from the mean high-water mark at a distance of 4 nautical miles to a point (at 46°17.13′S and 167°25.38′E); and
+- (m) then proceeds in a straight line to a point (at 46°20.15′S and 167°35.97′E); and
+- (n) then proceeds in a generally easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point on the Southland and Sub-Antarctic Fishery Management Area boundary (at 46°44.36′S and 169°03.57′E); and
+- (o) then proceeds in a straight line to Slope Point (at 46°40.50′S and 169°00.00′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAC: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/278-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/278).
+
+</details>
+
 <a id="DLM146195"></a>
 
 #### 4A Minimum set net mesh size
@@ -809,7 +839,7 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 (1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(4)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193), [4A](#DLM146195), [5(1A)](#DLM146198) or [(3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a)](#DLM146305) or [(2)](#DLM146305), [5B(2)](#DLM146310), [5C](#DLM1089619), or [6](#DLM146313).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [4(8)](#DLM146180), [4AA(6)](#DLM146190), [5(1B)](#DLM146198) or [(4)](#DLM146198), [5AA(3)](#DLM146305), or [5B(3)](#DLM146310).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [4(8)](#DLM146180), [4AA(6)](#DLM146190), [4AAC(1)](#DLM1659700), [5(1B)](#DLM146198) or [(4)](#DLM146198), [5AA(3)](#DLM146305), or [5B(3)](#DLM146310).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
@@ -834,11 +864,12 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
 - Regulation 7(1): amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/246-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2007 (SR 2007/246).
+- Regulation 7(2): amended, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/278-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/278).
 - Subclause (1) was amended by regulation 5 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289) by substituting the words “any provision of these regulations other than regulation 6 of these regulations” for the words “regulation 4 or regulation 5 of these regulations”.
 - Subclause (1A) was inserted, as from 15 July 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
 - Subclause (3) was substituted, as from 1 October 1994, by regulation 6 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
-- Regulation 7 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
 - Subclause (1) was amended, as from 30 June 2005, by regulation [7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141) by inserting the expression “3A(4),” after the word “regulations”.
 - Subclause (1) was amended, as from 30 June 2005, by regulation [7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141) by inserting the expression “4AA(5), 4AAB(3),” after expression “4(7),”.
 - Subclause (2) was amended, as from 30 June 2005, by regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141) by inserting the expression “4AA(6),” after the expression “4(8),”.
@@ -904,13 +935,15 @@ Date of notification in *Gazette*: 11 April 1991.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/278-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2008/278)
 
 [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/31-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2008/31)
 
