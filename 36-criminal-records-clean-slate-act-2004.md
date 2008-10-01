@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 October 2008
 
 **Assent:** 16 May 2004
 
@@ -443,14 +443,21 @@ This Act binds the Crown.
   - (ii) the administration of sentences or the management of remand inmates by a law enforcement agency; or
   - (iii) the exercise of security-related functions of the New Zealand Security Intelligence Service; or
 - (b) the eligible individual's criminal record or information about the eligible individual's criminal record is relevant to any criminal or civil proceedings before a court or tribunal (including sentencing) or proceedings before the New Zealand Parole Board; or
-- (c) the eligible individual has made an application of any kind under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and a member of the police is considering whether the individual is a fit and proper person for the purposes of that application; or
+- (c) the eligible individual has made an application of any kind under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and a Police employee is considering whether the individual is a fit and proper person for the purposes of that application; or
 - (d) the eligible individual has made an application for employment—
   - (i) in a position that involves the national security of New Zealand; or
   - (ii) as a Judge, Justice of the Peace, or Community Magistrate; or
-  - (iii) as a member of the police, prison officer, probation officer, or security officer; or
+  - (iii) as a Police employee, prison officer, probation officer, or security officer; or
 - (e) the eligible individual has made an application to act in a role predominantly involving the care and protection of, but not predominantly involving the delivery of education to, a child or young person (for example, a foster parent or a caregiver of children or young persons); or
 - (f) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to an investigation under section [17](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149470) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) of a report of ill-treatment or neglect of a child or young person or in relation to any procedure under Part [2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act arising from an investigation of that kind (including, without limitation, holding a family group conference or a Family Court's consideration of an application for a declaration that a child or young person is in need of care or protection); or
 - (g) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to the undertaking of research that requires access to criminal history information to be given to any employee or person contracted to a government department or law enforcement agency or to any person undertaking research approved by a government department or law enforcement agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)(d)(iii): amended, on 1 October 2008, by [section 123(2)](../2008/72-policing-act-2008.md#DLM1102361) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 ### Limits on use of criminal records
 
@@ -520,12 +527,14 @@ The clean slate scheme applies—
 
 ### 1 General
 
-This is an eprint of the Criminal Records (Clean Slate) Act 2004. It incorporates all the amendments to the Criminal Records (Clean Slate) Act 2004 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Criminal Records (Clean Slate) Act 2004. It incorporates all the amendments to the Criminal Records (Clean Slate) Act 2004 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [sections 123](../2008/72-policing-act-2008.md#DLM1102361) and [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
