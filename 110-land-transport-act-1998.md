@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 8 December 1998
 
@@ -947,12 +947,18 @@ This Act binds the Crown.
   - (i) The emergency requires the licensed driver to perform other duties and it is impracticable for him or her to drive the ambulance, or the licensed driver is injured or otherwise unable to drive; and
   - (ii) Unless the licensed driver was unable to do so, the licensed driver has requested that person to drive in place of the licensed driver; or
 - (b) Is a member of a fire brigade and drives a motor vehicle used by a fire brigade for attendance at emergencies, so long as the vehicle being used at the time is used on urgent fire brigade service and it is impracticable for an appropriately licensed person to drive the vehicle; or
-- (c) Is a member of the Police and drives a motor vehicle in an emergency requiring Police attendance, and—
+- (c) Is a Police employee and drives a motor vehicle in an emergency requiring Police attendance, and—
   - (i) The emergency is not reasonably foreseeable; and
   - (ii) The driving is necessary in the interests of safety or public order; and
   - (iii) An appropriately licensed person is not readily available.
 
 [1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(5)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM434510"></a>
 
@@ -1099,9 +1105,15 @@ A person who is required by or under this Act to give any specified information,
 
 (1) A person (other than an enforcement officer or a dangerous goods enforcement officer) may not by words, conduct, or demeanour pretend to be an enforcement officer or dangerous goods enforcement officer, or put on or assume the dress, name, designation, or description of an enforcement officer or dangerous goods enforcement officer.
 
-(2) This section does not affect section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md).
+(2) This section does not affect [section 48](../2008/72-policing-act-2008.md#DLM1102251) of the Policing Act 2008.
 
 [1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [192A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM434532"></a>
 
@@ -1232,7 +1244,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - (b) The name and address of the owner of the vehicle; and
 - (c) If the vehicle concerned is a motor vehicle, the number or letters or other expression on the registration plates assigned to the vehicle.
 
-(3) If the accident involves an injury to or the death of a person, the driver or rider must report the accident in person at the nearest police station or to an enforcement officer as soon as reasonably practicable, and in any case not later than 24 hours after the time of the accident, unless the driver or rider is incapable of doing so by reason of injuries sustained by him or her in the accident.
+(3) If the accident involves an injury to or the death of a person, the driver or rider must report the accident to an enforcement officer as soon as reasonably practicable, and in any case not later than 24 hours after the time of the accident, unless the driver or rider is incapable of doing so by reason of injuries sustained by him or her in the accident.
 
 (4) If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, the driver or rider must (unless he or she is incapable of doing so by reason of injuries sustained by him or her in the accident), not later than 48 hours after the time of the accident, report to the owner—
 
@@ -1240,7 +1252,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - (b) The number on the registration plates assigned to the motor vehicle; and
 - (c) The location of the accident.
 
-(5) If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, but the owner cannot readily be contacted or identified, the driver or rider must report the accident to the nearest police station or to an enforcement officer as soon as practicable and in any case within 60 hours after the time of the accident.
+(5) If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, but the owner cannot readily be contacted or identified, the driver or rider must report the accident to an enforcement officer as soon as practicable and in any case within 60 hours after the time of the accident.
 
 (6) If the motor vehicle involved in the accident is a fire engine or an ambulance travelling to an emergency, the driver complies with subsection [(1)](#DLM434540) if he or she stops the vehicle and sets down a member of the crew who is equipped with a first-aid kit and discharges all the other duties imposed on a driver by that subsection.
 
@@ -1252,6 +1264,8 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 <details><summary>Amendment history</summary>
 
+- Section 22(3): amended, on 1 October 2008, by [section 124(2)](../2008/72-policing-act-2008.md#DLM1102363) of the Policing Act 2008 (2008 No 72).
+- Section 22(5): amended, on 1 October 2008, by [section 124(3)](../2008/72-policing-act-2008.md#DLM1102363) of the Policing Act 2008 (2008 No 72).
 - Subsection (8) was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 
 </details>
@@ -3084,9 +3098,15 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434688) is a fine not exceeding $10,000.
 
-(3) Subsection [(1)](#DLM434688) does not affect section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md).
+(3) Subsection [(1)](#DLM434688) does not affect [section 48](../2008/72-policing-act-2008.md#DLM1102251) of the Policing Act 2008.
 
 [1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [192A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM434689"></a>
 
@@ -8034,9 +8054,15 @@ The functions of the Minister under this Act are—
 
 (3) The fee referred to in subsection [(1)](#DLM435645) is, despite section [24(1)](../1982/156-official-information-act-1982.md#DLM65637) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and section [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), payable by every person (including a natural person to whom the report relates) applying for a copy of a traffic accident report.
 
-(4) In this section, **traffic accident report** means a written report prepared by an enforcement officer who is a sworn or non-sworn member of the Police that relates to an investigation of a traffic accident.
+(4) In this section, **traffic accident report** means a written report prepared by an enforcement officer who is a Police employee that relates to an investigation of a traffic accident.
 
 [1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [199A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 211(4): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM435647"></a>
 
@@ -9511,13 +9537,15 @@ Skeleton
 
 ### 1 General
 
-This is an eprint of the Land Transport Act 1998. It incorporates all the amendments to the Land Transport Act 1998 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport Act 1998. It incorporates all the amendments to the Land Transport Act 1998 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [sections 124](../2008/72-policing-act-2008.md#DLM1102363) and [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
