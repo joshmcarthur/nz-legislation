@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 8 November 1974
 
@@ -9372,11 +9372,12 @@ Nothing in this Part of this Act shall be construed to affect the validity or in
 
 <a id="DLM419245"></a>
 
-## Part 11 Local authorities petroleum tax
+## Part 11 Local authorities fuel tax
 
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Part 11 heading: amended, on 1 October 2008, by [section 4](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583105) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9384,7 +9385,7 @@ Nothing in this Part of this Act shall be construed to affect the validity or in
 
 #### 181 Interpretation
 
-In this Part of this Act—
+(1) In this Part of this Act—
 
 **Component authority** means a territorial authority
 
@@ -9411,28 +9412,42 @@ In this Part of this Act—
 
 </details>
 
-**Petroleum** means—
+**engine fuel** has the meaning given by [section 1B](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM1660100) of the Energy (Fuels, Levies, and References) Act 1989
 
-- (a) Motor spirits within the meaning of the Motor Spirits Duty Act 1961; and
-- (b) Diesel fuel, being a refined petroleum distillate with a distillation range normally within the limits of 180º Celsius and 370º Celsius, suitable for use as a fuel for high-speed diesel engines or for domestic and industrial heating, and being of such a nature that, when submitted to distillation in standard apparatus, not less than 90 percent by volume distils at 350º Celsius; and includes any blend of diesel fuel and kerosene;
+**specified engine fuel**—
 
-but does not include—
-
-- (c) Petroleum supplied for use in the generation of electricity, or the manufacture of gas, for public use at any electric-power station or gas works; or
-- (d) Diesel fuel supplied for use as fuel for any ship, being a foreign-going ship or a home-trade ship or a New Zealand fishing boat, within the meaning of the Shipping and Seamen Act 1952, but not being a pleasure yacht within the meaning of that Act; or
-- (e) Aviation fuel, being petroleum supplied for use in aircraft; or
-- (f) Petroleum used in the manufacture of petroleum at any refinery; or
-- (g) Kerosene, being a refined petroleum distillate intermediate in volatility between motor spirits and diesel fuel, with a distillation range normally within the limits of 150º Celsius and 300º Celsius, suitable for use in lighting and heating or as a fuel for certain types of combustion engines:
+- (a) means,—
+  - (i) if no Order in Council is in force under subparagraph (ii), engine fuel specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 as a type of—
+    - (A) motor spirit; or
+    - (B) diesel (including blends of diesel and kerosene); or
+    - (C) biodiesel; or
+    - (D) ethyl alcohol specified under the heading **Fuels** in Part A or B of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
+  - (ii) that part of engine fuel specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and prescribed by an Order in Council made under [section 199A](#DLM1667947); but
+- (b) excludes—
+  - (i) engine fuel supplied for use in the generation of electricity, or the manufacture of gas, for public use at any electric-power station or gas works; or
+  - (ii) engine fuel supplied for use as fuel for any commercial ship within the meaning of [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994; or
+  - (iii) engine fuel used in the manufacture of refined petroleum products at any refinery.
 
 **Tax area** means a tax area under this Part of this Act
 
-**Wholesale distributor** has the same meaning as in the Motor Spirits Duty Act 1961; and also includes a wholesale distributor of any petroleum other than motor spirits.
+**wholesale distributor** means a person who, whether exclusively or not,—
+
+- (a) engages in the sale of engine fuel by wholesale; or
+- (b) sells engine fuel to a retailer; or
+- (c) manufactures or produces engine fuel within New Zealand.
+
+(2) For the purposes of this section, the part of engine fuel that is motor spirit, diesel, biodiesel, or ethyl alcohol remains so whether or not it is blended with anything else.
 
 1970 No 134 s 2; 1973 No 71 s 2; 1974 No 66 s [138](#DLM418915)
 
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 181(1) **engine fuel**: inserted, on 1 October 2008, by [section 5(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) **petroleum**: repealed, on 1 October 2008, by [section 5(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) **specified engine fuel**: inserted, on 1 October 2008, by [section 5(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) **wholesale distributor**: substituted, on 1 October 2008, by [section 5(3)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(2): added, on 1 October 2008, by [section 5(4)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9440,15 +9455,17 @@ but does not include—
 
 #### 182 Application of this Part
 
-(1) Unless the Governor-General by Order in Council determines otherwise, a local authorities petroleum tax in accordance with this Part of this Act may be levied and collected, and shall be payable, on any petroleum purchased in New Zealand by the Crown.
+(1) Unless the Governor-General by Order in Council determines otherwise, a local authorities fuel tax in accordance with this Part may be levied and collected by the Crown, and is payable on any specified engine fuel purchased in New Zealand.
 
-(2) This Part of this Act shall not apply in the Chatham Islands, or to petroleum sold, or agreed to be sold, or disposed of, for delivery within the Chatham Islands or used there by any wholesale distributor.
+(2) This Part of this Act shall not apply in the Chatham Islands, or to specified engine fuel sold, or agreed to be sold, or disposed of, for delivery within the Chatham Islands or used there by any wholesale distributor.
 
 1970 No 134 s 3
 
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 182(1): substituted, on 1 October 2008, by [section 6(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583115) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 182(2): substituted, on 1 October 2008, by [section 6(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583115) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9485,9 +9502,9 @@ Where pursuant to this Part of this Act the functions of a distribution authorit
 
 <a id="DLM419273"></a>
 
-#### 185 Powers of component authorities to levy petroleum tax
+#### 185 Powers of component authorities to levy fuel tax
 
-(1) There may from time to time, on behalf of the component authorities of any tax area, be levied in accordance with this Part of this Act a tax, to be called the local authorities petroleum tax, on all petroleum that, on or after the date on which the tax becomes effective, is—
+(1) There may from time to time, on behalf of the component authorities of any tax area, be levied in accordance with this Part of this Act a tax, to be called the local authorities fuel tax, on all specified engine fuel that, on or after the date on which the tax becomes effective, is—
 
 - (a) Delivered within the tax area by or on behalf of any wholesale distributor pursuant to any sale, agreement to sell, or disposition made by the wholesale distributor before or after the commencement of this Part of this Act, irrespective of where the sale, agreement to sell, or disposition was made; or
 - (b) Used by any wholesale distributor within the tax area.
@@ -9495,20 +9512,33 @@ Where pursuant to this Part of this Act the functions of a distribution authorit
 (2) Any tax so levied shall be—
 
 - (a) At the rates specified in Scale A or in Scale B or in Scale C in Schedule [6](#DLM425578) to this Act; and
-- (b) In respect of each class of petroleum specified in that Schedule, at the rate specified for that class in the scale under which the tax is levied.
+- (b) In respect of each class of specified engine fuel specified in that Schedule, at the rate specified for that class in the scale under which the tax is levied.
 
-(3) Notwithstanding anything in subsection [(1)](#DLM419273) of this section, no local authorities petroleum tax shall be levied or payable in respect of any transaction whereby—
+(3) Notwithstanding anything in subsection [(1)](#DLM419273) of this section, no local authorities fuel tax shall be levied or payable in respect of any transaction whereby—
 
-- (a) Any petroleum is sold or agreed to be sold or disposed of by a wholesale distributor to another wholesale distributor; or
-- (b) Any petroleum is exported by a wholesale distributor, or is sold or agreed to be sold or disposed of by him for exportation, and is loaded upon the exporting ship or aircraft.
+- (a) Any specified engine fuel is sold or agreed to be sold or disposed of by a wholesale distributor to another wholesale distributor; or
+- (b) Any specified engine fuel is exported by a wholesale distributor, or is sold or agreed to be sold or disposed of by him for exportation, and is loaded upon the exporting ship or aircraft.
+
+(3A) If any type of diesel is a specified engine fuel, the local authorities fuel tax applies to blends of kerosene and diesel as if they were entirely diesel.
 
 (4) Subject to this Part of this Act, the local authorities petroleum tax being levied immediately before the commencement of this Part of this Act pursuant to the Local Authorities (Petroleum Tax) Act 1970 shall continue to be levied under this Part of this Act, as if the decision to levy the tax had been made under this Part of this Act, until the scale of tax is altered pursuant to section [186](#DLM419275) of this Act, and every notice in the form set out in Schedule 3 to the Local Authorities (Petroleum Tax) Act 1970 given by a local authority under section 10(a) of that Act shall continue in force after the commencement of this Part of this Act as if it were a notice given under this Act in the form set out in Schedule [8](#DLM425586) to this Act.
+
+(5) Every reference in an enactment or document to the local authorities petroleum tax must, unless the context otherwise requires, be read as a reference to the local authorities fuel tax.
 
 1970 No 134 s 4
 
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 185 heading: amended, on 1 October 2008, by [section 7(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(1): amended, on 1 October 2008, by [section 7(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(1): amended, on 1 October 2008, by [section 7(3)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(2)(b): amended, on 1 October 2008, by [section 7(3)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(3): amended, on 1 October 2008, by [section 7(4)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(3)(a): amended, on 1 October 2008, by [section 7(5)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(3)(b): amended, on 1 October 2008, by [section 7(5)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(3A): inserted, on 1 October 2008, by [section 7(6)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(5): added, on 1 October 2008, by [section 7(7)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583116) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9593,10 +9623,10 @@ The functions of a distribution authority shall be—
 
 #### 189 Returns by wholesale distributors
 
-(1) Within 28 days after the end of each accounting month within the meaning of the Motor Spirits Duty Act 1961, every wholesale distributor shall send to the principal administrative officer of the distribution authority of every tax area in which a local authorities petroleum tax is for the time being in force a return (hereafter referred to as the monthly return) in the prescribed form setting forth—
+(1) Within 28 days after the end of each accounting month within the meaning of the Motor Spirits Duty Act 1961, every wholesale distributor shall send to the principal administrative officer of the distribution authority of every tax area in which a local authorities fuel tax is for the time being in force a return (hereafter referred to as the monthly return) in the prescribed form setting forth—
 
-- (a) The quantity of each class of petroleum delivered within the tax area by him or on his behalf pursuant to any sale, agreement to sell, or disposition to which section [185](#DLM419273) of this Act applies, or used by him within the tax area, during that accounting month; and
-- (b) The amount of local authorities petroleum tax payable on each such quantity; and
+- (a) The quantity of each class of specified engine fuel delivered within the tax area by him or on his behalf pursuant to any sale, agreement to sell, or disposition to which section [185](#DLM419273) of this Act applies, or used by him within the tax area, during that accounting month; and
+- (b) The amount of local authorities fuel tax payable on each such quantity; and
 - (c) Such other particulars (if any) as may be prescribed.
 
 (2) Every wholesale distributor who fails to send to any such principal administrative officer as aforesaid any monthly return required by this section commits an offence against this Act.
@@ -9606,6 +9636,9 @@ The functions of a distribution authority shall be—
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 189(1): amended, on 1 October 2008, by [section 8(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583117) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 189(1)(a): amended, on 1 October 2008, by [section 8(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583117) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 189(1)(b): amended, on 1 October 2008, by [section 8(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583117) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9613,18 +9646,21 @@ The functions of a distribution authority shall be—
 
 #### 190 Assessment of tax
 
-(1) The monthly return under section [189](#DLM419287) of this Act may be accepted by the principal administrative officer as sufficient proof of the matters set forth in them, and the local authorities petroleum tax may be assessed by the principal administrative officer accordingly.
+(1) The monthly return under section [189](#DLM419287) of this Act may be accepted by the principal administrative officer as sufficient proof of the matters set forth in them, and the local authorities fuel tax may be assessed by the principal administrative officer accordingly.
 
-(2) For the purposes of this Part of this Act, the Auditor-General has, in respect of the records of wholesale distributors relating to petroleum sold, agreed to be sold, disposed of, delivered, or used by the local authority, the same powers as it has under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540).
+(2) For the purposes of this Part of this Act, the Auditor-General has, in respect of the records of wholesale distributors relating to specified engine fuel sold, agreed to be sold, disposed of, delivered, or used by the local authority, the same powers as it has under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540).
 
-(3) After any such inspection or examination as aforesaid, the Audit Office may require the principal administrative officer of the distribution authority of any tax area in which a local authorities petroleum tax is in force to make any assessment or amended assessment for the purpose of this Part, and it shall be the duty of the principal administrative officer to comply with that requirement.
+(3) After any such inspection or examination as aforesaid, the Audit Office may require the principal administrative officer of the distribution authority of any tax area in which a local authorities fuel tax is in force to make any assessment or amended assessment for the purpose of this Part, and it shall be the duty of the principal administrative officer to comply with that requirement.
 
 1970 No 134 s 21
 
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 190(1): amended, on 1 October 2008, by [section 9(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583118) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Subsection (2) was substituted, as from 1 July 2001, by section [46](../2001/10-public-audit-act-2001.md#DLM88944) Public Audit Act 2001 (2001 No 10).
+- Section 190(2): amended, on 1 October 2008, by [section 9(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583118) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 190(3): amended, on 1 October 2008, by [section 9(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583118) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9632,13 +9668,14 @@ The functions of a distribution authority shall be—
 
 #### 191 Assessment presumed to be correct
 
-Every assessment made by the principal administrative officer under this Part of this Act shall be taken to be correct, and the tax shall be payable accordingly, unless, on an appeal under section [192](#DLM419294) of this Act or in proceedings taken under this Act in a Court of competent jurisdiction, a different amount is proved to be the tax payable on the petroleum, or it is proved that no tax is payable, as the case may be.
+Every assessment made by the principal administrative officer under this Part of this Act shall be taken to be correct, and the tax shall be payable accordingly, unless, on an appeal under section [192](#DLM419294) of this Act or in proceedings taken under this Act in a Court of competent jurisdiction, a different amount is proved to be the tax payable on the specified engine fuel, or it is proved that no tax is payable, as the case may be.
 
 1970 No 134 s 22
 
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 191: amended, on 1 October 2008, by [section 10](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583119) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9663,9 +9700,9 @@ Every assessment made by the principal administrative officer under this Part of
 
 #### 193 Tax recoverable as a debt
 
-(1) Any local authorities petroleum tax payable on any petroleum shall, immediately on the delivery of the petroleum within the tax area, or on its use in the tax area by the wholesale distributor, constitute a debt owing to the distribution authority of the tax area by the wholesale distributor, and be recoverable accordingly.
+(1) Any local authorities fuel tax payable on any specified engine fuel shall, immediately on the delivery of the specified engine fuel within the tax area, or on its use in the tax area by the wholesale distributor, constitute a debt owing to the distribution authority of the tax area by the wholesale distributor, and be recoverable accordingly.
 
-(2) Subject to this Part of this Act, any such debt in respect of any local authorities petroleum tax for any accounting month shall become payable by the wholesale distributor on the 20th day of the calendar month following that in which the monthly return for the accounting month is required by section [189](#DLM419287) of this Act to be sent to the principal administrative officer, whether or not the return is so sent.
+(2) Subject to this Part of this Act, any such debt in respect of any local authorities fuel tax for any accounting month shall become payable by the wholesale distributor on the 20th day of the calendar month following that in which the monthly return for the accounting month is required by section [189](#DLM419287) of this Act to be sent to the principal administrative officer, whether or not the return is so sent.
 
 (3) The right to recover any tax as a debt under this section shall not be affected by the fact that no proper assessment of the tax has been made in due course under this Part of this Act, or that a deficient assessment of the tax has been made.
 
@@ -9674,6 +9711,9 @@ Every assessment made by the principal administrative officer under this Part of
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 193(1): amended, on 1 October 2008, by [section 11(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583120) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 193(1): amended, on 1 October 2008, by [section 11(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583120) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 193(2): amended, on 1 October 2008, by [section 11(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583120) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9681,7 +9721,7 @@ Every assessment made by the principal administrative officer under this Part of
 
 #### 194 Penalty for late payment of tax
 
-Notwithstanding the provisions of this Part of this Act, if any local authorities petroleum tax that has become payable remains unpaid after the date on which it became payable under section [193](#DLM419297) of this Act, 10 percent of the amount of the tax unpaid shall be added to it by way of additional tax, and shall be payable accordingly:
+Notwithstanding the provisions of this Part of this Act, if any local authorities fuel tax that has become payable remains unpaid after the date on which it became payable under section [193](#DLM419297) of this Act, 10 percent of the amount of the tax unpaid shall be added to it by way of additional tax, and shall be payable accordingly:
 
 Provided that a meeting of representatives of the component authorities, held in accordance with section [186](#DLM419275) of this Act, may in any particular case, for reasons which in its discretion it thinks sufficient, remit the whole or any part of the additional tax payable.
 
@@ -9690,6 +9730,7 @@ Provided that a meeting of representatives of the component authorities, held in
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 194: amended, on 1 October 2008, by [section 12](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583121) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9699,7 +9740,7 @@ Provided that a meeting of representatives of the component authorities, held in
 
 #### 195 Separate bank account to be kept by distribution authority
 
-(1) All money received by the distribution authority of any tax area pursuant to this Part of this Act shall be paid into the bank at which the distribution authority keeps its general funds, to the credit of a separate account to be called “The \[*Name of tax area*\] Local Authorities Petroleum Tax Account”.
+(1) All money received by the distribution authority of any tax area pursuant to this Part of this Act shall be paid into the bank at which the distribution authority keeps its general funds, to the credit of a separate account to be called “The \[*Name of tax area*\] Local Authorities Fuel Tax Account”.
 
 (2) The provisions of this Act as to the manner in which money may be paid from its bank accounts shall apply with respect to payments made from the said account.
 
@@ -9708,6 +9749,7 @@ Provided that a meeting of representatives of the component authorities, held in
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 195(1): amended, on 1 October 2008, by [section 13](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583122) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9715,7 +9757,7 @@ Provided that a meeting of representatives of the component authorities, held in
 
 #### 196 Accounts to be kept in accordance with requirements of Audit Office
 
-(1) The distribution authority of every tax area shall keep such accounts, and keep them in such manner, as may be directed by the Audit Office in respect of the collection, application, or distribution of the proceeds of any local authorities petroleum tax levied in the tax area.
+(1) The distribution authority of every tax area shall keep such accounts, and keep them in such manner, as may be directed by the Audit Office in respect of the collection, application, or distribution of the proceeds of any local authorities fuel tax levied in the tax area.
 
 (2) The decision of the Audit Office as to whether or not any expenditure is properly chargeable against any such account shall be final.
 
@@ -9724,6 +9766,7 @@ Provided that a meeting of representatives of the component authorities, held in
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 196(1): amended, on 1 October 2008, by [section 14](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583123) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9731,16 +9774,19 @@ Provided that a meeting of representatives of the component authorities, held in
 
 #### 197 Transfer by distribution authority of authorised cost of services
 
-(1) The distribution authority of any tax area may from time to time transfer to its general revenues from the Local Authorities Petroleum Tax Account all reasonable costs and expenses incurred by it in or about the levying, collection, recovery, application, and distribution of any local authorities petroleum tax in the tax area, and a reasonable remuneration for clerical and other work done in the administration of this Part of this Act within the tax area.
+(1) The distribution authority of any tax area may from time to time transfer to its general revenues from the Local Authorities Fuel Tax Account all reasonable costs and expenses incurred by it in or about the levying, collection, recovery, application, and distribution of any local authorities fuel tax in the tax area, and a reasonable remuneration for clerical and other work done in the administration of this Part of this Act within the tax area.
 
 (2) If any dispute arises as to any amount transferred under subsection [(1)](#DLM419406) of this section, or to be transferred or otherwise in relation thereto, it shall be decided by the Audit Office, whose decision shall be final.
 
-(3) Except as provided in this Part of this Act, it shall not be lawful for the distribution authority to transfer any money from the Local Authorities Petroleum Tax Account to any other account.
+(3) Except as provided in this Part of this Act, it shall not be lawful for the distribution authority to transfer any money from the Local Authorities Fuel Tax Account to any other account.
 
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 197 was substituted, as from 1 July 1992, by section [22](../1992/42-local-government-amendment-act-1992.md#DLM261664) Local Government Amendment Act 1992 (1992 No 42).
+- Section 197(1): amended, on 1 October 2008, by [section 15(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583124) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 197(1): amended, on 1 October 2008, by [section 15(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583124) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 197(3): amended, on 1 October 2008, by [section 15(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583124) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
@@ -9771,19 +9817,43 @@ Provided that a meeting of representatives of the component authorities, held in
 
 #### 199 Effect on agreements of imposition or alteration of tax
 
-For the purposes of this Act, section 159 of the Customs Act 1966, so far as it is applicable and with all necessary modifications, shall apply to agreements for the sale of petroleum as if the local authorities petroleum tax were duty within the meaning of that Act, and as if the imposition or alteration of the tax were an alteration to which that section applies.
+For the purposes of this Act, section 159 of the Customs Act 1966, so far as it is applicable and with all necessary modifications, shall apply to agreements for the sale of specified engine fuel as if the local authorities fuel tax were duty within the meaning of that Act, and as if the imposition or alteration of the tax were an alteration to which that section applies.
 
 1970 No 134 s 33
 
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 199: amended, on 1 October 2008, by [section 16(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583125) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 199: amended, on 1 October 2008, by [section 16(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583125) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+
+</details>
+
+<a id="DLM1667947"></a>
+
+#### 199A Order in Council prescribing local authorities fuel tax
+
+(1) The Governor-General may, by Order in Council,—
+
+- (a) specify the engine fuels set out in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 to be specified engine fuel for the purposes of this Act; and
+- (b) prescribe the scale rates for specified engine fuel.
+
+(2) The scale rates of the local authorities fuel tax prescribed by an Order in Council under subsection (1)(b) may not exceed the rate of the local authorities fuel tax scale rates set out in [Schedule 6](#DLM425578) for any class of engine fuel—
+
+- (a) for which the specified engine fuel is a functional substitute; or
+- (b) with which the specified engine fuel is commonly blended.
+
+(3) Subsection (2) overrides subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 199A: inserted, on 1 October 2008, by [section 17](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583126) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
 <a id="DLM419419"></a>
 
-#### 200 Regulations in respect of local authorities petroleum tax
+#### 200 Regulations in respect of local authorities fuel tax
 
 Without limiting the power to make regulations conferred by section [723](#DLM425404) of this Act, regulations may be made under that section for all or any of the following purposes:
 
@@ -9796,6 +9866,7 @@ Without limiting the power to make regulations conferred by section [723](#DLM42
 <details><summary>Amendment history</summary>
 
 - Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section [2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 200 heading: amended, on 1 October 2008, by [section 18](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583128) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - This section was amended, as from 1 April 1980, by section [8(1)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “section 723 of this Act, regulations may be made under that section” for the words “section 639 of this Act or by section 410 of the Municipal Corporations Act 1954 or section 449 of the Countries Act 1956, regulations may be made under the said section 639”.
 
 </details>
@@ -13991,9 +14062,9 @@ The council may, by notice in writing, require the owner of any pipe, drain, or 
 
 <a id="DLM420489"></a>
 
-#### 338 Council may grant right to lay petroleum conduit pipes along or under road
+#### 338 Council may grant right to lay conduit pipes along or under road
 
-(1) Subject to section [357](#DLM420720) of this Act, the council may grant to any person an easement or other right for such period not exceeding 50 years and on such terms and conditions as the council thinks fit, authorising that person to lay conduit pipes for petroleum or for any other purpose in the district under or along any road or (with the consent of the owners) under or along any private road or private way; but no such grant shall be to the exclusion of like grants to any other person.
+(1) Subject to section [357](#DLM420720) of this Act, the council may grant to any person an easement or other right for such period not exceeding 50 years and on such terms and conditions as the council thinks fit, authorising that person to lay conduit pipes for petroleum or biofuel or for any other purpose in the district under or along any road or (with the consent of the owners) under or along any private road or private way; but no such grant shall be to the exclusion of like grants to any other person.
 
 (2) The grant of any such right or easement shall be subject to the payment of such rent, and to the observance of such conditions as to size, construction, repair, and maintenance of the conduit pipes, and as to repair of any road or private road or private way under or along which they are laid, as the council thinks fit.
 
@@ -14002,6 +14073,8 @@ The council may, by notice in writing, require the owner of any pipe, drain, or 
 <details><summary>Amendment history</summary>
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section [2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
+- Section 338 heading: amended, on 1 October 2008, by [section 19(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583129) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 338(1): amended, on 1 October 2008, by [section 19(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583129) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Subsection (1) was amended, as from 7 July 2004, by section [10](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303996) Local Government Act 1974 Amendment Act 2004 (2004 No 64) by omitting the words “, pursuant to a special order,”.
 
 </details>
@@ -14146,24 +14219,13 @@ Provided also that, in exercising the powers conferred by this subsection in rel
 
 #### 342A Temporary closing of roads by Police
 
-(1) Where the senior member of the Police for the time being in charge at any place has reasonable cause to believe that—
-
-- (a) Public disorder exists or is imminent at or adjacent to that place; or
-- (b) Danger to any member of the public exists or may reasonably be expected at or adjacent to that place; or
-- (c) An indictable offence not triable summarily under section [6](../1957/87-summary-proceedings-act-1957.md#DLM311147) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) has been committed or discovered at or adjacent to that place,—
-
-he may temporarily close, for such period as is reasonably necessary, any road at or leading to or from or in the vicinity of that place, or any part of that road, to all traffic or to any specified type of traffic (including pedestrian traffic).
-
-(2) In this section the term **road** includes a motorway, within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), a private road, and a private way.
-
 <details><summary>Amendment history</summary>
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section [2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
-- Section 342 was inserted, as from 12 December 1979, by section [7(1)](../1979/59-local-government-amendment-act-1979.md#DLM34671) Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (1) was amended, as from 14 August 1986, by section [9(3)](../1986/50-local-government-amendment-act-no-3-1986.md#DLM93860) Local Government Amendment Act (No 3) 1986 (1986 No 50) by inserting the words “(including pedestrian traffic”).
-- Subsection (1) was amended, as from 1 February 1982, by section [248](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35) by substituting the expression “Public Works Act 1981” for the expression “Public Works Act 1928”.
+- Section 342A: repealed, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM420617"></a>
 
@@ -29582,21 +29644,29 @@ Section [101ZZE](#DLM417974)
 
 <a id="DLM425578"></a>
 
-## Schedule 6 Scales of local authorities petroleum tax
+## Schedule 6 Scales of local authorities fuel tax
 
 Sections [185(2)](#DLM419273), [187](#DLM419281)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 was inserted, as from 1 April 1978, by section [7(1)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Schedule 6 heading: amended, on 1 October 2008, by [section 20(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583130) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
-| Scale | Motor Spirits Per Litre | Diesel Fuel Per Litre |
+| Scale | Specified engine fuel that is motor spirit or ethyl alcohol Per Litre | Specified engine fuel that is diesel or biodiesel Per Litre |
 | --- | --- | --- |
 | A \_\_\_\_ | 0.66 cent | 0.33 cent |
 | B \_\_\_\_ | 0.44 cent | 0.22 cent |
 | C \_\_\_\_ | 0.22 cent | 0.11 cent |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table column 2 heading: amended, on 1 October 2008, by [section 20(2)(a)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583130) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Schedule 6 table column 3 heading: amended, on 1 October 2008, by [section 20(2)(b)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583130) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+
+</details>
 
 <a id="DLM425581"></a>
 
@@ -29692,17 +29762,19 @@ Sections [181](#DLM419247), [183](#DLM419267)
 
 <a id="DLM425586"></a>
 
-## Schedule 8 Notice of imposition or alteration of local authorities petroleum tax
+## Schedule 8 Notice of imposition or alteration of local authorities fuel tax
 
 Sections [185](#DLM419273), [187](#DLM419281)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 was inserted, as from 1 April 1978, by section [7(1)(b)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Schedule 8 heading: amended, on 1 October 2008, by [section 21(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583131) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Schedule 8: amended, on 1 October 2008, by [section 21(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583131) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 </details>
 
-In accordance with a decision made under section [185](#DLM419273) (*or* section [187](#DLM419281)) of the Local Government Act 1974, a local authorities petroleum tax will be levied on the following scale with effect on and after \[*State effective date*\] and within the tax area consisting of \[*State name of component districts within the tax area*\].
+In accordance with a decision made under section [185](#DLM419273) (*or* section [187](#DLM419281)) of the Local Government Act 1974, a local authorities fuel tax will be levied on the following scale with effect on and after \[*State effective date*\] and within the tax area consisting of \[*State name of component districts within the tax area*\].
 
 | Scale | Motor Spirits Per Litre | Diesel Fuel Per Litre |
 | --- | --- | --- |
@@ -30375,7 +30447,7 @@ Section [726(1)](#DLM425415)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 1974. It incorporates all the amendments to the Local Government Act 1974 as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 1974. It incorporates all the amendments to the Local Government Act 1974 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -30384,6 +30456,10 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Waste Minimisation Act 2008 (2008 No 89): [section 61](../2008/89-waste-minimisation-act-2008.md#DLM1154640)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+[Local Government Act 1974 Amendment Act 2008](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583100) (2008 No 63)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
