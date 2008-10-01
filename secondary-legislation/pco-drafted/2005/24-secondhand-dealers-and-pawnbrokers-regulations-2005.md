@@ -10,7 +10,21 @@ gazetted: "2005-02-24"
 
 # Secondhand Dealers and Pawnbrokers Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
+
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 21st day of February 2005
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -42,7 +56,7 @@ In these regulations,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 was substituted, as from 1 December 2006, by [regulation 4](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413386) Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
+- Regulation 3: substituted, on 1 December 2006, by [regulation 4](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413386) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
 
 </details>
 
@@ -50,7 +64,7 @@ In these regulations,—
 
 <details><summary>Amendment history</summary>
 
-- This heading was substituted, as from 1 December 2006, by [regulation 5](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413393) Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323). The previous heading read “Local authorities not secondhand dealers”
+- Heading: substituted, on 1 December 2006, by [regulation 5](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413393) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
 
 </details>
 
@@ -60,7 +74,7 @@ In these regulations,—
 
 (1) For the purposes of the Act, a local authority is not engaged in business as a secondhand dealer when selling secondhand articles or scrap metal.
 
-(2) In this regulation, local authority has the same meaning as in the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872).
+(2) In this regulation, **local authority** has the same meaning as in the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872).
 
 <a id="DLM313201"></a>
 
@@ -70,7 +84,7 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 
 <details><summary>Amendment history</summary>
 
-- Regulations 4A and 4B were inserted, as from 1 December 2006, by [regulation 6](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413394) Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
+- Regulation 4A: inserted, on 1 December 2006, by [regulation 6](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413394) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
 
 </details>
 
@@ -84,7 +98,7 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 
 <details><summary>Amendment history</summary>
 
-- Regulations 4A and 4B were inserted, as from 1 December 2006, by [regulation 6](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413394) Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
+- Regulation 4B: inserted, on 1 December 2006, by [regulation 6](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413394) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
 
 </details>
 
@@ -111,7 +125,7 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 (1) The 2 photographs required under [section 8(3)](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act (accompanying a licence application by an individual) and [section 21(1)(b)](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305187) of the Act (accompanying a certificate application) must be standard passport photographs, that is,—
 
 - (a) identical, recent photographs of the applicant; and
-- (b) a full-front view of the applicant's face, head, and shoulders only; and
+- (b) a full-front view of the applicant’s face, head, and shoulders only; and
 - (c) taken without hats, head coverings, or head bands; and
 - (d) 40 mm wide and 50 mm high.
 
@@ -126,7 +140,7 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 - (a) a barrister or solicitor of the High Court of New Zealand; or
 - (b) a Registrar or Deputy Registrar of a District Court; or
 - (c) a Justice of the Peace; or
-- (d) a member of the police; or
+- (d) a constable; or
 - (e) a registered medical professional; or
 - (f) any other person authorised by law to take statutory declarations in New Zealand.
 
@@ -140,10 +154,16 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 
 (3) The person authenticating the 2 photographs referred to in [regulation 6](#DLM313207) must—
 
-- (a) write on the application form “These photographs are a true likeness of \[full name of applicant\]” (or words to that effect), and sign and date that statement; and
-- (b) write on the back of one of the photographs “Certified true likeness of \[full name of applicant\]” (or words to that effect), and sign and date that certificate.
+- (a) write on the application form “These photographs are a true likeness of \[*full name of applicant*\]” (or words to that effect), and sign and date that statement; and
+- (b) write on the back of one of the photographs “Certified true likeness of \[*full name of applicant*\]” (or words to that effect), and sign and date that certificate.
 
 (4) The person authenticating the photographs must fill out in ink and in his or her own handwriting the part of the application form that relates to the authentication being given by that person, including his or her name written legibly, and the category of person in subclause (1)(a) to (f) to which he or she belongs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM313209"></a>
 
@@ -191,7 +211,7 @@ An application for a certificate must contain, in addition to the information re
 - (d) contact telephone number, if any:
 - (e) contact email address, if any.
 
-### Obligations of licence holders and internet auction providers
+### Obligations of licence holders and Internet auction providers
 
 <a id="DLM313213"></a>
 
@@ -207,7 +227,7 @@ The requirements of [section 42(2)](../../../act/public/2004/70-secondhand-deale
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11A was inserted, as from 1 December 2006, by [regulation 7](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413397) Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
+- Regulation 11A: inserted, on 1 December 2006, by [regulation 7](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413397) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
 
 </details>
 
@@ -219,7 +239,7 @@ The requirements of [section 42(2)](../../../act/public/2004/70-secondhand-deale
 
 (2) The dealers record must show the auction name, address of the auction, and item lot number (if any) for any goods that the licensed secondhand dealer acquires in the situation set out in [section 43(3)(a)](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305617) of the Act (which relates to some public auctions).
 
-(3) The dealers record must show the website address, on-line trading identity, and email address of the seller from whom a licensed secondhand dealer acquires goods in the situation set out in [section 43(3)(b)](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305617) of the Act (which relates to some internet auctions).
+(3) The dealers record must show the website address, on-line trading identity, and email address of the seller from whom a licensed secondhand dealer acquires goods in the situation set out in [section 43(3)(b)](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305617) of the Act (which relates to some Internet auctions).
 
 (4) The dealers record must show the address at which a licensed secondhand dealer acquires goods in the situation set out in [section 43(3)(c)](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305617) of the Act (which relates to some garage sales).
 
@@ -231,11 +251,11 @@ The dealers record of a dealer who, in the course of business as a secondhand de
 
 - (a) the name and position of the person acting in the transaction on behalf of the retailer; and
 - (b) the address of the retail outlet; and
-- (c) the licence number and licence holder's name, if a licence is displayed at the retail outlet.
+- (c) the licence number and licence holder’s name, if a licence is displayed at the retail outlet.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12C were inserted, as from 1 December 2006, by [regulation 8](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413399) Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
+- Regulation 12A: inserted, on 1 December 2006, by [regulation 8](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413399) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
 
 </details>
 
@@ -247,7 +267,7 @@ A dealer who acquires an article free of charge need not obtain evidence of the 
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12C were inserted, as from 1 December 2006, by [regulation 8](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413399) Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
+- Regulation 12B: inserted, on 1 December 2006, by [regulation 8](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413399) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
 
 </details>
 
@@ -259,7 +279,7 @@ A dealer who, in the course of business as a secondhand dealer, acquires a secon
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12A to 12C were inserted, as from 1 December 2006, by [regulation 8](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413399) Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
+- Regulation 12C: inserted, on 1 December 2006, by [regulation 8](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413399) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2006 (SR 2006/323).
 
 </details>
 
@@ -279,10 +299,10 @@ The label required to be affixed to pawned goods must be in the form set out in 
 
 #### 15 Internet auction website requirements
 
-An internet auction website on which a pawnbroker offers pawned goods for sale under [section 63](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305641) of the Act must be a website run by a person who is not—
+An Internet auction website on which a pawnbroker offers pawned goods for sale under [section 63](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305641) of the Act must be a website run by a person who is not—
 
 - (a) the pawnbroker; or
-- (b) the pawnbroker's spouse, civil union partner, de facto partner, parent, child, or sibling; or
+- (b) the pawnbroker’s spouse, civil union partner, de facto partner, parent, child, or sibling; or
 - (c) an employee of the pawnbroker; or
 - (d) in the case of a pawnbroker that is a company, a person concerned in the management of the company.
 
@@ -290,7 +310,7 @@ An internet auction website on which a pawnbroker offers pawned goods for sale u
 
 #### 16 Internet auction providers record
 
-An internet auction providers record must show, in addition to the information required under [section 69(2)(a)](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305650) of the Act, the on-line trading identity and IP address (that is, the internet protocol address) of every person offering secondhand articles or scrap metal for sale on the internet auction provider's website.
+An Internet auction providers record must show, in addition to the information required under [section 69(2)(a)](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305650) of the Act, the on-line trading identity and IP address (that is, the Internet Protocol address) of every person offering secondhand articles or scrap metal for sale on the Internet auction provider’s website.
 
 ### Licensing Authority and transitional licences
 
@@ -309,10 +329,10 @@ The annual report of the Licensing Authority must include the following matters:
 - (g) the number of, and reasons for, licence cancellations under [section 16](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305180) of the Act; and
 - (h) the number of applications for certificates received under [section 21](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305187) of the Act; and
 - (i) the number of waivers of disqualification under [section 23](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305189) of the Act; and
-- (j) the number of police objections under [section 25](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305191) of the Act; and
-- (k) the number of hearings conducted into police objections under [section 27](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305193) of the Act; and
-- (l) the number of police objections upheld under [section 27](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305193) of the Act; and
-- (m) the number of police objections dismissed under [section 27](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305193) of the Act; and
+- (j) the number of Police objections under [section 25](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305191) of the Act; and
+- (k) the number of hearings conducted into Police objections under [section 27](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305193) of the Act; and
+- (l) the number of Police objections upheld under [section 27](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305193) of the Act; and
+- (m) the number of Police objections dismissed under [section 27](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305193) of the Act; and
 - (n) the number of complaints by the Commissioner of Police under [section 29](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305195) of the Act; and
 - (o) the number of complaints upheld by the Licensing Authority under [section 29](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305195) of the Act; and
 - (p) the number of, and reasons for, certificate cancellations under [section 31](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305197) of the Act; and
@@ -322,9 +342,9 @@ The annual report of the Licensing Authority must include the following matters:
 
 <a id="DLM313229"></a>
 
-#### 18 Auctioneers' transitional licences
+#### 18 Auctioneers’ transitional licences
 
-(1) In this regulation, transitional licence has the same meaning as it has in [section 85](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305672) of the Act.
+(1) In this regulation, **transitional licence** has the same meaning as it has in [section 85](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305672) of the Act.
 
 (2) An auctioneer who holds a transitional licence under the Act is not engaged in business as a secondhand dealer solely because he or she sells secondhand articles or scrap metal at a public auction conducted by him or her.
 
@@ -344,22 +364,55 @@ The annual report of the Licensing Authority must include the following matters:
 
 Rebecca Kitteridge,<br>Acting for Clerk of the Executive Council.
 
-<a id="DLM313234"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2005, prescribe certain matters under the [Secondhand Dealers and Pawnbrokers Act 2004](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111), including—
-
-- application fees for licences and certificates:
-- authentication of photographs:
-- additional information required for licence and certificate applications:
-- information in dealers and internet auction providers records:
-- labels:
-- requirements for internet auction websites used to sell unredeemed pawned goods:
-- matters to be contained in the Licensing Authority's annual report.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 February 2005.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Secondhand Dealers and Pawnbrokers Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+
+[Secondhand Dealers and Pawnbrokers Amendment Regulations 2006](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413377) (SR 2006/323)
