@@ -2,6 +2,7 @@
 title: "National Civil Defence Emergency Management Plan Order 2005"
 work: "secondary-legislation/pco-drafted/2005/295"
 number: "SR 2005/295"
+made: "2005-11-14"
 gazetted: "2005-11-17"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2005-11-17"
 
 # National Civil Defence Emergency Management Plan Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/295/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/295/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Department of Internal Affairs.
+**Version as at:** 1 October 2008
 
-Pursuant to sections [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [45(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), Her Excellency the Governor-General, acting on the recommendation of the Minister of Civil Defence and on the advice and with the consent of the Executive Council, makes the following order.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 14th day of November 2005
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This order is administered by the Ministry of Civil Defence and Emergency Management.
+
+Pursuant to [sections 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [45(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, Her Excellency the Governor-General, acting on the recommendation of the Minister of Civil Defence and on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
 
 <a id="DLM356572"></a>
 
@@ -31,7 +48,7 @@ This order comes into force on 1 July 2006.
 
 #### 3 National civil defence emergency management plan
 
-(1) The national civil defence emergency management plan (including its appendices) set out in the Schedule is made.
+(1) The national civil defence emergency management plan (including its appendices) set out in the [Schedule](#DLM356576) is made.
 
 (2) The period for which the national civil defence emergency management plan remains operative begins on 1 July 2006 and ends on the close of 30 June 2011.
 
@@ -49,19 +66,15 @@ To avoid doubt, nothing in this order prohibits the publication of the national 
 
 ## Schedule National civil defence emergency management plan
 
-cl [3](#DLM356574)
-
-<a id="DLM356579"></a>
-
-## Preamble
+[cl 3](#DLM356574)
 
 <a id="DLM356582"></a>
 
-### 1 Introduction
+### Part 1 Introduction
 
-<a id="DLM356583"></a>
+<a id="DLM1835600"></a>
 
-###### General
+##### *General*
 
 <a id="DLM356584"></a>
 
@@ -80,15 +93,15 @@ In this plan, unless the context otherwise requires,—
 
 **agencies** means—
 
-- (a) government agencies, including public service departments, non-public service departments, Crown entities, and Offices of Parliament; and
+- (a) government agencies, including Public Service departments, non-public service departments, Crown entities, and Offices of Parliament; and
 - (b) non-governmental organisations; and
 - (c) lifeline utilities
 
-**CDEM Group or Civil Defence Emergency Management Group** means a group established under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**CDEM Group** or **Civil Defence Emergency Management Group** means a group established under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **CIMS** means the co-ordinated incident management system
 
-**civil defence emergency management** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**civil defence emergency management** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **cluster** means a group of agencies that interact to achieve common civil defence emergency management outcomes
 
@@ -98,31 +111,31 @@ In this plan, unless the context otherwise requires,—
 
 **DHB** means district health board, and includes hospital and health services (including ambulance services)
 
-**Director** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**Director** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **DPMC** means the Department of the Prime Minister and Cabinet
 
 **ECC** means Emergency Co-ordination Centre
 
-**emergency** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**emergency** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**emergency services** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**emergency services** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **EOC** means Emergency Operations Centre and encompasses ECC
 
-**fire service** includes the fire service units maintained by the New Zealand Fire Service, National Rural Fire Authority, rural fire authorities, airport rescue fire services, New Zealand Defence Force, industrial fire brigades registered under section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), and other fire service resources owned by private organisations
+**fire service** includes the fire service units maintained by the New Zealand Fire Service, National Rural Fire Authority, rural fire authorities, airport rescue fire services, New Zealand Defence Force, industrial fire brigades registered under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975, and other fire service resources owned by private organisations
 
-**hazard** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**hazard** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**lifeline utility** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**lifeline utility** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **MCDEM** means the Ministry of Civil Defence and Emergency Management, which is the agency in central government that co-ordinates the civil defence emergency management necessary during states of national emergency or civil defence emergencies of national significance
 
-**Minister** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**Minister** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**National Controller** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**National Controller** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**national significance** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**national significance** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **NCMC** means the National Crisis Management Centre
 
@@ -132,21 +145,21 @@ In this plan, unless the context otherwise requires,—
 
 **ODESC** means the Committee of Officials for Domestic and External Security Co-ordination
 
-**Recovery Co-ordinator** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**Recovery Co-ordinator** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**risk** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**risk** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**state of emergency** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**state of emergency** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**state of local emergency** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**state of local emergency** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**state of national emergency** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**state of national emergency** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **supporting documentation** includes detailed explanations, standard operating procedures, the Director's guidelines, codes, and technical standards
 
-**The Guide** means The Guide to the National Civil Defence Emergency Management Plan that is issued by the Director under section [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+*The Guide* means *The Guide to the National Civil Defence Emergency Management Plan* that is issued by the Director under [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
-**the strategy** means the national civil defence emergency management strategy completed under section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
+**the strategy** means the national civil defence emergency management strategy completed under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
 
 **this plan** means the national civil defence emergency management plan.
 
@@ -156,7 +169,7 @@ In this plan, unless the context otherwise requires,—
 
 This plan—
 
-- (a) is made under sections [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [45(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act; and
+- (a) is made under [sections 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [45(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act; and
 - (b) replaces the national civil defence plan; and
 - (c) has no transitional provisions; and
 - (d) becomes operational on 1 July 2006; and
@@ -169,13 +182,13 @@ This plan—
 
 #### 3 Incorporation by reference
 
-(1) Section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act allows incorporation by reference of material that is too large or otherwise impractical to be printed as part of this plan.
+(1) [Section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act allows incorporation by reference of material that is too large or otherwise impractical to be printed as part of this plan.
 
 (2) No documents are incorporated by reference under this plan; however other materials are mentioned.
 
 <a id="DLM357059"></a>
 
-### 2 Purpose, objectives, and scope of plan
+### Part 2 Purpose, objectives, and scope of plan
 
 <a id="DLM357060"></a>
 
@@ -200,7 +213,7 @@ The purpose of this plan is to—
 
 #### 6 Relationship of objectives to national civil defence emergency management strategy
 
-(1) Section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act requires the Minister to complete a national civil defence emergency management strategy.
+(1) [Section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act requires the Minister to complete a national civil defence emergency management strategy.
 
 (2) The strategy was completed in March 2004.
 
@@ -228,18 +241,18 @@ The purpose of this plan is to—
 
 #### 7 Scope of plan
 
-(1) This plan, the Act, the strategy, the CDEM Group plans, the sector plans, the agency plans, and The Guide collectively describe the civil defence emergency management necessary at the national level.
+(1) This plan, the Act, the strategy, the CDEM Group plans, the sector plans, the agency plans, and *The Guide* collectively describe the civil defence emergency management necessary at the national level.
 
 (2) This plan—
 
 - (a) is a statement of—
   - (i) the national civil defence emergency management arrangements that are in place or being developed on the date that this plan is made; and
-  - (ii) the principles, arrangements, commitments, and frameworks that apply to the management of states of national emergencies and civil defence emergencies of national significance (the detail of how this is to be delivered is set out in The Guide); and
-- (b) addresses emergencies where communities' and agencies are overwhelmed and demand on resources may exceed those available at the local, regional, or national level; and
+  - (ii) the principles, arrangements, commitments, and frameworks that apply to the management of states of national emergencies and civil defence emergencies of national significance (the detail of how this is to be delivered is set out in *The Guide*); and
+- (b) addresses emergencies where communities and agencies are overwhelmed and demand on resources may exceed those available at the local, regional, or national level; and
 - (c) is written for agencies that have a role to play during either a state of national emergency or a civil defence emergency of national significance and will inform their planning, response, and co-ordination during such an emergency; and
 - (d) explains how central government may support CDEM Groups in their management of states of local civil defence emergencies; and
 - (e) becomes operative on 1 July 2006; and
-- (f) is supported by The Guide, which—
+- (f) is supported by *The Guide*, which—
   - (i) augments this plan; and
   - (ii) includes additional material; and
   - (iii) is approved by the Government; and
@@ -272,7 +285,7 @@ The purpose of this plan is to—
 
 <a id="DLM357065"></a>
 
-### 3 Hazards and risks
+### Part 3 Hazards and risks
 
 <a id="DLM357066"></a>
 
@@ -284,14 +297,14 @@ The purpose of this plan is to—
 
 (3) Examples of emergencies include—
 
-- (a) natural disasters such as flood, storm, cyclone, snow-storm, earthquake, volcanic, geothermal incident, tsunami, landslide, and lahar; and
+- (a) natural disasters such as flood, storm, cyclone, snowstorm, earthquake, volcanic, geothermal incident, tsunami, landslide, and lahar; and
 - (b) non-natural events such as lifeline utility failure.
 
 (4) An emergency may be local or national in its effect. National civil defence emergency management may be necessary to manage the consequences of hazards and risks if these result in either a state of national emergency or a civil defence emergency of national significance. The latter includes, without limitation, any case where the Minister considers that—
 
 - (a) there is widespread public concern or interest; or
 - (b) there is likely to be significant use of resources; or
-- (c) it is likely that the area of more than one CDEM Group will be affected; or
+- (c) it is likely that the area of more than 1 CDEM Group will be affected; or
 - (d) it affects or is likely to affect or is relevant to New Zealand's international obligations; or
 - (e) it involves or is likely to involve technology, processes, or methods that are new to New Zealand; or
 - (f) it results or is likely to result in or contribute to significant or irreversible changes to the environment (including the global environment).
@@ -304,13 +317,13 @@ The purpose of this plan is to—
 
 <a id="DLM357067"></a>
 
-### 4 Statutory basis for managing national emergencies
+### Part 4 Statutory basis for managing national emergencies
 
 <a id="DLM357068"></a>
 
 #### 10 Minister's power
 
-(1) Under section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the Minister has the power to declare that a state of national emergency exists over the whole of New Zealand or any areas or districts.
+(1) Under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, the Minister has the power to declare that a state of national emergency exists over the whole of New Zealand or any areas or districts.
 
 (2) The Minister can make the declaration only if it appears that the emergency is, or is likely to be, so severe that it is beyond the resources of the CDEM Group or CDEM Groups affected or likely to be affected.
 
@@ -324,9 +337,9 @@ The purpose of this plan is to—
 
 (3) If the impacts on the community cannot be dealt with by emergency services, or otherwise require a significant or co-ordinated response, while other arrangements are in effect, a declaration may be made under the Act to formally invoke the powers of the Act and the provisions of this plan.
 
-<a id="DLM357070"></a>
+<a id="DLM1879708"></a>
 
-###### Government crisis management arrangements
+##### *Government crisis management arrangements*
 
 <a id="DLM357071"></a>
 
@@ -336,9 +349,9 @@ The purpose of this plan is to—
 
 (2) DESC operates at a strategic level to co-ordinate whole-of-government planning and prioritising.
 
-(3) DESC brings together information for ministers, co-ordinates analysis and development of options, and assists decision making in Cabinet.
+(3) DESC brings together information for Ministers, co-ordinates analysis and development of options, and assists decision making in Cabinet.
 
-(4) DESC is collective without affecting the existing responsibilities of ministers or departments.
+(4) DESC is collective without affecting the existing responsibilities of Ministers or departments.
 
 (5) At the strategic level ODESC exercises policy oversight and advises the Prime Minister, Cabinet, and, when activated, the Cabinet Committee on Domestic and External Security Co-ordination chaired by the Prime Minister.
 
@@ -348,7 +361,7 @@ The purpose of this plan is to—
 
 - (a) is a group of senior officials; and
 - (b) is chaired by the DESC co-ordinator, normally the chief executive of DPMC; and
-- (c) supports ministers in developing high-level strategic direction, policy, and priorities, and in authorising additional resources to deal with crises; and
+- (c) supports Ministers in developing high-level strategic direction, policy, and priorities, and in authorising additional resources to deal with crises; and
 - (d) is the strategic mechanism for co-ordinating a whole-of-government response to events.
 
 (8) ODESC is supported by government public service departments, non-public service departments, and groups of officials drawn from those departments to provide a whole-of-government overview, to address particular issues, and to co-ordinate strategic level public communications.
@@ -383,9 +396,9 @@ The purpose of this plan is to—
 
 (3) Particular agencies may be requested to be represented at the level of ODESC and report to ODESC on their respective area of responsibility and respond to strategic direction from ODESC.
 
-<a id="DLM357074"></a>
+<a id="DLM1879709"></a>
 
-###### Statutory officers
+##### *Statutory officers*
 
 <a id="DLM357075"></a>
 
@@ -401,7 +414,7 @@ The purpose of this plan is to—
 - (d) inform the Minister and ODESC of assistance likely to be required for response and recovery operations; and
 - (e) establish processes under this plan that will allow response and recovery to be effected for the emergency; and
 - (f) recommend to Cabinet any special policies for implementation of civil defence emergency management support; and
-- (g) exercise the powers under sections [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+- (g) exercise the powers under [sections 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
 
 (2) The Director is a member of ODESC.
 
@@ -412,7 +425,7 @@ The purpose of this plan is to—
 (1) A National Controller can be—
 
 - (a) appointed by the Director; and
-- (b) delegated the Director's functions and powers under sections [8(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+- (b) delegated the Director's functions and powers under [sections 8(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
 
 (2) If appointed,—
 
@@ -421,19 +434,19 @@ The purpose of this plan is to—
   - (ii) during a civil defence emergency of national significance, co-ordinates national resources to support the local response; and
 - (b) a National Controller co-ordinates international operational support with the Ministry of Foreign Affairs and Trade.
 
-(3) If a National Controller is not appointed the Director retains the powers under sections [8(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+(3) If a National Controller is not appointed the Director retains the powers under [sections 8(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
 
 <a id="DLM357077"></a>
 
-### 5 Roles and responsibilities of various organisations
+### Part 5 Roles and responsibilities of various organisations
 
-<a id="DLM357078"></a>
+<a id="DLM1879710"></a>
 
-###### General
+##### *General*
 
 <a id="DLM357079"></a>
 
-#### 17 Maintaining government
+#### 17 Maintaining Government
 
 The machinery of government must continue to run, even at a reduced level.
 
@@ -451,15 +464,15 @@ The machinery of government must continue to run, even at a reduced level.
 - (a) plan for functioning during and after an emergency; and
 - (b) be capable of continuing to function to the fullest extent possible (albeit at a reduced level).
 
-(3) All agencies are expected to develop, review, and improve their emergency plans. Respective emergency-related roles may be detailed in The Guide.
+(3) All agencies are expected to develop, review, and improve their emergency plans. Respective emergency-related roles may be detailed in *The Guide*.
 
 (4) Agencies may have obligations under their own legislation to deal with hazards and consequences. The Act and this plan do not affect these obligations.
 
 (5) Non-governmental organisations do not have specific responsibilities under the Act but this plan acknowledges their importance in a civil defence emergency. The principal mechanism for the national co-ordination of non-governmental organisations with other agencies in response and recovery is via the NWRCG or through other relevant clusters.
 
-<a id="DLM357081"></a>
+<a id="DLM1879711"></a>
 
-###### CDEM Groups
+##### *CDEM Groups*
 
 <a id="DLM357082"></a>
 
@@ -486,17 +499,17 @@ The machinery of government must continue to run, even at a reduced level.
 - (b) another area; or
 - (c) a national-level civil defence emergency, whether or not a declaration of a state of emergency has been made and irrespective of the type of emergency.
 
-<a id="DLM357083"></a>
+<a id="DLM1879712"></a>
 
-###### Emergency services generally
+##### *Emergency services generally*
 
 <a id="DLM357084"></a>
 
 #### 20 Background
 
-(1) This part of this plan identifies the roles of emergency services in civil defence emergencies. Agencies responding to emergencies include the police, fire service, and DHBs.
+(1) This part of this plan identifies the roles of emergency services in civil defence emergencies. Agencies responding to emergencies include the Police, fire service, and DHBs.
 
-(2) The New Zealand Police have developed the police operations part of this plan.
+(2) The New Zealand Police have developed the Police operations part of this plan.
 
 (3) The New Zealand Fire Service has co-ordinated and led the participation of fire organisations in the development of this plan and is referred to in this plan in that capacity.
 
@@ -526,96 +539,115 @@ The machinery of government must continue to run, even at a reduced level.
 
 (8) Emergency services are to plan for providing, and provide, welfare to their own staff who are affected by the emergency, including those operating during it.
 
-<a id="DLM357086"></a>
+<a id="DLM1879713"></a>
 
-###### Police
+##### *Police*
 
 <a id="DLM357087"></a>
 
-#### 22 Principles of police involvement
+#### 22 Principles of Police involvement
 
-(1) A civil defence emergency can create complex problems for the maintenance of law and order and the performance of standard police roles.
+(1) A civil defence emergency can create complex problems for the maintenance of law and order and the performance of standard Police roles.
 
-(2) By virtue of their day-to-day role as co-ordinators of emergency situations and their 24-hour availability, the police will frequently be required to accept the initial responsibility for co-ordination of an emergency.
+(2) By virtue of their day-to-day role as co-ordinators of emergency situations and their 24-hour availability, the Police will frequently be required to accept the initial responsibility for co-ordination of an emergency.
 
 (3) Police emergency plans provide for the smooth transfer of this responsibility to the appropriate lead agency once the agency is ready.
 
-(4) The following principles apply to police involvement:
+(4) The following principles apply to Police involvement:
 
-- (a) the use of ordinary police powers and special powers created by the declaration of a state of emergency is at the discretion of the police member in charge, subject to any direction given by the operation commander; and
-- (b) any measures taken by anyone other than a police officer for the maintenance of law and order are to conform to any directions given by the police; and
-- (c) when a state of emergency is imminent or in force the Commissioner of Police through the police national manager operations may arrange for reinforcements to be deployed from districts not directly affected (the police national manager operations will co-ordinate inter-district movement of police personnel in consultation with the National Controller); and
-- (d) police—
+- (a) the use of ordinary Police powers and special powers created by the declaration of a state of emergency is at the discretion of the Police member in charge, subject to any direction given by the operation commander; and
+- (b) any measures taken by anyone other than a constable for the maintenance of law and order are to conform to any directions given by the Police; and
+- (c) when a state of emergency is imminent or in force the Commissioner of Police through the Police national manager operations may arrange for reinforcements to be deployed from districts not directly affected (the Police national manager operations will co-ordinate inter-district movement of Police personnel in consultation with the National Controller); and
+- (d) Police—
   - (i) have powers of compulsion under the Act when a state of emergency is in force; and
   - (ii) may also authorise someone else to exercise any of these powers.
 
-(5) The powers of the police, including those in the Act, are summarised in The Guide.
+(5) The powers of the Police, including those in the Act, are summarised in *The Guide*.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 22(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM357088"></a>
 
-#### 23 Role of police
+#### 23 Role of Police
 
 (1) Police roles related to civil defence emergency management are—
 
 - (a) maintaining law and order; and
 - (b) taking all measures within their power and authority to protect life and property and to assist the movement of rescue, medical, fire, and other essential services; and
-- (c) assisting the coroner as required by the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md); and
+- (c) assisting the coroner as required by the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056); and
 - (d) co-ordinating movement control over land, including communications and traffic control; and
 - (e) conducting inland search and rescue.
 
-(2) To fulfil these roles, police may do the following:
+(2) To fulfil these roles, Police may do the following:
 
-- (a) represent, as required, the police at NCMC, and at CDEM Group EOCs, and (where resources permit) at other local civil defence organisations; and
+- (a) represent, as required, the Police at NCMC, and at CDEM Group EOCs, and (where resources permit) at other local civil defence organisations; and
 - (b) assist with the dissemination of warning messages; and
 - (c) control access to and within an affected area so as to assist rescue, medical, fire, and other essential services; and
 - (d) protect property and provide security of evacuated areas, including the establishment of cordons; and
 - (e) conduct any initial evacuations to ensure protection of life; and
 - (f) prevent and suppress disorder; and
 - (g) trace missing persons and notify their next of kin; and
-- (h) support the coroner as required by the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md), in close liaison with the Ministry of Justice and health authorities.
+- (h) support the coroner as required by the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056), in close liaison with the Ministry of Justice and health authorities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 23(1)(c): amended, on 1 July 2007, pursuant to [section 143](../../../act/public/2006/38-coroners-act-2006.md#DLM378300) of the Coroners Act 2006 (2006 No 38).
+- Schedule clause 23(2)(h): amended, on 1 July 2007, pursuant to [section 143](../../../act/public/2006/38-coroners-act-2006.md#DLM378300) of the Coroners Act 2006 (2006 No 38).
+
+</details>
 
 <a id="DLM357089"></a>
 
 #### 24 Police operations
 
-(1) District commanders in each New Zealand Police district maintain business continuity plans to ensure police functions can continue to be delivered during an emergency.
+(1) District commanders in each New Zealand Police district maintain business continuity plans to ensure Police functions can continue to be delivered during an emergency.
 
-(2) District commanders in each district maintain emergency plans that provide for police action to cope with any emergency where an extensive co-ordinated response is necessary.
+(2) District commanders in each district maintain emergency plans that provide for Police action to cope with any emergency where an extensive co-ordinated response is necessary.
 
 (3) These plans—
 
-- (a) form the basis for police action in a state of emergency; and
+- (a) form the basis for Police action in a state of emergency; and
 - (b) refer to and integrate with CDEM Group plans and may also recognise local plans.
 
 (4) Police emergency plans also provide for—
 
 - (a) the achievement of early control of the scene, the co-ordination of the activities of essential services, and the facilitation of the preservation of life and the protection of property; and
 - (b) the establishment of a New Zealand Police operations headquarters; and
-- (c) the callout of sufficient personnel to meet police requirements; and
+- (c) the callout of sufficient personnel to meet Police requirements; and
 - (d) basic procedures for dealing with the event, including alerting and liaising with other emergency services; and
 - (e) liaison at the appropriate level with other elements of the response and co-ordination team.
 
-(5) To provide for inter-agency co-ordination, police ensure that—
+(5) To provide for inter-agency co-ordination, Police ensure that—
 
-- (a) the police national manager operations provides national co-ordination through police channels on behalf of the Commissioner of Police and arranges for resource support when required; and
-- (b) the police district commander or nominee will be the adviser to the CDEM Group controller under CDEM Group arrangements; and
-- (c) police district commanders appoint advisers to local and group civil defence controllers as required; and
-- (d) when appropriate, a police liaison officer is appointed to attend EOCs on a continuous basis; and
-- (e) police communication centres exchange situation reports with EOCs.
+- (a) the Police national manager operations provides national co-ordination through Police channels on behalf of the Commissioner of Police and arranges for resource support when required; and
+- (b) the Police district commander or nominee will be the adviser to the CDEM Group controller under CDEM Group arrangements; and
+- (c) Police district commanders appoint advisers to local and group civil defence controllers as required; and
+- (d) when appropriate, a Police liaison officer is appointed to attend EOCs on a continuous basis; and
+- (e) Police communication centres exchange situation reports with EOCs.
 
-(6) Additionally, police liaise with CDEM Groups through arrangements made in group plans.
+(6) Additionally, Police liaise with CDEM Groups through arrangements made in group plans.
 
-(7) For the purpose of tracing casualties, evacuees, and missing persons, the police will record details of the person inquiring and the person inquired about on an emergency reconciliation form and promptly forward a copy of the completed form to the nearest public inquiry centre. In a large-scale civil defence emergency, the New Zealand Red Cross may establish a national inquiry centre to help with the processing of inquiries.
+(7) For the purpose of tracing casualties, evacuees, and missing persons, the Police will record details of the person inquiring and the person inquired about on an emergency reconciliation form and promptly forward a copy of the completed form to the nearest public inquiry centre. In a large-scale civil defence emergency, the New Zealand Red Cross may establish a national inquiry centre to help with the processing of inquiries.
 
-(8) Under the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) police are obliged to notify the coroner of any violent or unnatural death that has occurred. The coroner's role is to determine the identity of the dead person and the time, place, cause, and circumstances of death. The coroner may also make recommendations or comments that may help to reduce the occurrence of other deaths in similar circumstances. In the course of this role, the coroner may authorise a post mortem. The coroner is also required to authorise the disposal of the body.
+(8) Under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) Police are obliged to notify the coroner of any violent or unnatural death that has occurred. The coroner's role is to determine the identity of the dead person and the time, place, cause, and circumstances of death. The coroner may also make recommendations or comments that may help to reduce the occurrence of other deaths in similar circumstances. In the course of this role, the coroner may authorise a post mortem. The coroner is also required to authorise the disposal of the body.
 
-(9) As a general rule the police will accept overall responsibility for the recovery and identification of human remains in a state of emergency. Emergency mortuary facilities will be arranged as required. Police will liaise closely with the agencies and individuals involved because of the legal, moral, cultural, and health implications that can arise in the disposal of human remains. These agencies and individuals include the coroner, iwi authorities, health authorities, funeral directors, and the regional councils and territorial authorities that have power to undertake the emergency disposal of the dead under section [85(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+(9) As a general rule the Police will accept overall responsibility for the recovery and identification of human remains in a state of emergency. Emergency mortuary facilities will be arranged as required. Police will liaise closely with the agencies and individuals involved because of the legal, moral, cultural, and health implications that can arise in the disposal of human remains. These agencies and individuals include the coroner, iwi authorities, health authorities, funeral directors, and the regional councils and territorial authorities that have power to undertake the emergency disposal of the dead under [section 85(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
 
-(10) Police civil defence emergency management operations are summarised in The Guide.
+(10) Police civil defence emergency management operations are summarised in *The Guide*.
 
-<a id="DLM357090"></a>
+<details><summary>Amendment history</summary>
 
-###### Fire service
+- Schedule clause 24(8): amended, on 1 July 2007, pursuant to [section 143](../../../act/public/2006/38-coroners-act-2006.md#DLM378300) of the Coroners Act 2006 (2006 No 38).
+
+</details>
+
+<a id="DLM1879717"></a>
+
+##### *Fire service*
 
 <a id="DLM357091"></a>
 
@@ -630,7 +662,7 @@ The machinery of government must continue to run, even at a reduced level.
 
 (3) The command of any brigade or brigades in a particular urban locality is vested in the chief fire officer of the fire district (including any protected area). Chief fire officers in charge of New Zealand Fire Service brigades will request reinforcements through their normal operational channels.
 
-(4) On the declaration of a civil defence emergency, no additional powers or authority are conferred on the fire services. Rather, they continue to operate under the relevant sections of their respective Acts. Section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) confers authority on the chief fire officer of the fire district, or, if absent, the deputy chief fire officer, or, in the absence of both, the person for the time being who is in charge of a fire incident or other emergency, to direct those under that officer's control to do whatever is necessary, within reason, for the protection of life and property. Under section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), principal fire officers of the rural fire authorities have power to control fires occurring in forest and vegetation within their districts. If a regional fire emergency exists under section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), the national rural fire officer may in the public interest take charge or appoint a principal rural fire officer or other appropriate fire officer to take charge for the duration of the emergency.
+(4) On the declaration of a civil defence emergency, no additional powers or authority are conferred on the fire services. Rather, they continue to operate under the relevant sections of their respective Acts. [Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 confers authority on the chief fire officer of the fire district, or, if absent, the deputy chief fire officer, or, in the absence of both, the person for the time being who is in charge of a fire incident or other emergency, to direct those under that officer's control to do whatever is necessary, within reason, for the protection of life and property. Under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977, principal fire officers of the rural fire authorities have power to control fires occurring in forest and vegetation within their districts. If a regional fire emergency exists under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977, the national rural fire officer may in the public interest take charge or appoint a principal rural fire officer or other appropriate fire officer to take charge for the duration of the emergency.
 
 (5) In a state of national emergency, the national commander of the New Zealand Fire Service, or the national commander's designated representative, is responsible (subject to memorandums of understanding between the fire service parties) to the Director for the mobilisation, co-ordination, and control of fire services. The national commander, or the national commander's designated representative, must be located, if required, in NCMC. He or she should maintain communications with the national fire control centre, inform the Director of significant events, advise on subsequent actions taken or to be taken, and liaise with the national rural fire officer.
 
@@ -666,9 +698,9 @@ The machinery of government must continue to run, even at a reduced level.
 
 (2) Fire service personnel have instructions to co-operate with media inquiries, but also to restrict their comments to the scope of their own roles and responsibilities. To this end fire service liaison officers will closely monitor media coverage of fire service field operations to verify the accuracy and appropriateness of reports.
 
-<a id="DLM357094"></a>
+<a id="DLM1879718"></a>
 
-###### Health services
+##### *Health services*
 
 <a id="DLM357095"></a>
 
@@ -682,7 +714,7 @@ The machinery of government must continue to run, even at a reduced level.
 
 - (a) co-ordinating a national, regional, and local health service response to emergencies; and
 - (b) disseminating health warning messages; and
-- (c) supporting police in their obligations relating to the dead; and
+- (c) supporting Police in their obligations relating to the dead; and
 - (d) supporting welfare activity; and
 - (e) supporting CDEM Groups.
 
@@ -695,7 +727,7 @@ The machinery of government must continue to run, even at a reduced level.
 - (e) ensure that in an emergency there is access to essential supplies; and
 - (f) participate in co-ordinated planning, training, exercising, and response arrangements with complementary or neighbouring providers and other lead agencies; and
 - (g) participate in an alternative communications network that links principal healthcare facilities with civil defence organisations; and
-- (h) liaise with the appropriate controllers and co-ordinators in an emergency; and—
+- (h) liaise with the appropriate controllers and co-ordinators in an emergency; and
 - (i) report to their funders on request about readiness for or response to an emergency; and
 - (j) maintain current business continuity plans.
 
@@ -752,7 +784,7 @@ The machinery of government must continue to run, even at a reduced level.
 - (a) ensure that all their plans provide adequately for—
   - (i) public, primary, secondary, tertiary, mental, and disability health services; and
   - (ii) an integrated regional and national response; and
-  - (iii) co-ordination with plans of other agencies (for example, ambulance, civil defence, fire services, and police); and
+  - (iii) co-ordination with plans of other agencies (for example, ambulance, civil defence, fire services, and Police); and
   - (iv) use of the CIMS; and
 - (b) contribute to the development, implementation, and revision of regional plans for health emergencies; and
 - (c) contribute to the development, implementation, and revision of Ministry of Health national plans; and
@@ -788,15 +820,15 @@ Ambulance providers are required to—
 - (c) be represented on DHB regional groups and CDEM Groups as required; and
 - (d) contribute to emergency planning led by the Director-General of Health.
 
-<a id="DLM357600"></a>
+<a id="DLM1879719"></a>
 
-###### Lifeline utilities
+##### *Lifeline utilities*
 
 <a id="DLM357601"></a>
 
 #### 33 Duties of lifeline utilities
 
-Lifeline utilities represent significant aspects of the national infrastructure and have obligations under section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+Lifeline utilities represent significant aspects of the national infrastructure and have obligations under [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
 
 <a id="DLM357602"></a>
 
@@ -825,9 +857,9 @@ Lifeline utilities represent significant aspects of the national infrastructure 
 
 (3) This pool of co-ordinators may comprise the designated life-line utility co-ordinators from the main centres and others who have undertaken the required training.
 
-<a id="DLM357604"></a>
+<a id="DLM1879720"></a>
 
-###### Clusters
+##### *Clusters*
 
 <a id="DLM357605"></a>
 
@@ -862,7 +894,7 @@ Lifeline utilities represent significant aspects of the national infrastructure 
 
 (1) Some clusters—
 
-- (a) are already formed and are active (see The Guide); or
+- (a) are already formed and are active (see *The Guide*); or
 - (b) are proposed.
 
 (2) Examples of formed or proposed clusters include—
@@ -874,7 +906,7 @@ Lifeline utilities represent significant aspects of the national infrastructure 
 - (e) transport providers; and
 - (f) public information and education providers; and
 - (g) agricultural and rural services; and
-- (h) research and science providers; and—
+- (h) research and science providers; and
 - (i) socio-economic development agencies; and
 - (j) business communities; and
 - (k) international and cross-border service providers.
@@ -893,7 +925,7 @@ Lifeline utilities represent significant aspects of the national infrastructure 
 
 <a id="DLM357609"></a>
 
-### 6 Welfare
+### Part 6 Welfare
 
 <a id="DLM357610"></a>
 
@@ -930,7 +962,7 @@ The following are the principles for providing welfare:
 (1) In readiness for a civil defence emergency, welfare services aim to—
 
 - (a) clarify roles and responsibilities at the national and local levels; and
-- (b) identify a lead agency co-ordinator, a secretariat, any support agencies, and their responsibilities for under-taking functions at the national level.
+- (b) identify a lead agency co-ordinator, a secretariat, any support agencies, and their responsibilities for undertaking functions at the national level.
 
 (2) In the response and recovery phase of an emergency, relevant agencies may combine in a centralised and publicly accessible recovery centre (one-stop shop).
 
@@ -960,7 +992,7 @@ The following are the principles for providing welfare:
   - (viii) the Ministry of Education; and
   - (ix) the Ministry of Agriculture and Forestry; and
   - (x) the Ministry of Health; and
-  - (xi) Te Puni Kokiri; and
+  - (xi) Te Puni Kōkiri; and
   - (xii) the Department of Internal Affairs; and
   - (xiii) the Salvation Army; and
   - (xiv) the New Zealand Red Cross; and
@@ -1021,8 +1053,8 @@ The following are the principles for providing welfare:
 - (d) the Department of Internal Affairs; and
 - (e) the Insurance Council of New Zealand; and
 - (f) the Earthquake Commission; and
-- (g) Te Puni Kokiri; and
-- (h) the Ministry of Agriculture and Forestry; and—
+- (g) Te Puni Kōkiri; and
+- (h) the Ministry of Agriculture and Forestry; and
 - (i) Housing New Zealand Corporation; and
 - (j) St John.
 
@@ -1032,7 +1064,7 @@ The following are the principles for providing welfare:
 - (b) payments to meet the immediate and continuing needs of people in an affected area through benefits, pensions, and supplementary assistance; and
 - (c) non-means-tested payments to meet the immediate needs of evacuees from an area affected by a civil defence emergency (temporary accommodation, food, and clothing); and
 - (d) reimbursement of costs for accommodation and food incurred by people hosting evacuees in private homes, marae, or community centres; and
-- (e) other financial assistance approved by Cabinet or ministers to cover specific situations; and
+- (e) other financial assistance approved by Cabinet or Ministers to cover specific situations; and
 - (f) co-ordination of information relating to financial questions, tax, insurance, Accident Compensation Corporation payments, and banking; and
 - (g) staffing welfare or reception centres or other services, for—
   - (i) taking applications; and
@@ -1052,7 +1084,7 @@ The following are the principles for providing welfare:
 - (c) the Ministry of Education; and
 - (d) the Department of Building and Housing; and
 - (e) the Insurance Council of New Zealand; and
-- (f) Te Puni Kokiri.
+- (f) Te Puni Kōkiri.
 
 (3) Immediate emergency accommodation is the prime responsibility of CDEM Groups with Housing New Zealand Corporation support.
 
@@ -1092,7 +1124,7 @@ The following are the principles for providing welfare:
 
 #### 48 Domestic animal welfare
 
-(1) While the Ministry of Agriculture and Forestry maintains the government's reporting capability on adverse events and natural disasters affecting agriculture, forestry, and horticulture, and for administering any approved government programmes, it is recognised that territorial authorities provide this function locally, and that this may also extend to domesticated animals in urban environments.
+(1) While the Ministry of Agriculture and Forestry maintains the Government's reporting capability on adverse events and natural disasters affecting agriculture, forestry, and horticulture, and for administering any approved government programmes, it is recognised that territorial authorities provide this function locally, and that this may also extend to domesticated animals in urban environments.
 
 (2) Local authorities may be assisted by the Royal New Zealand Society for the Prevention of Cruelty to Animals and from the Ministry of Agriculture and Forestry in both urban and rural environments.
 
@@ -1111,7 +1143,7 @@ The following are the principles for providing welfare:
 - (a) DHBs; and
 - (b) CYF; and
 - (c) Victim Support; and
-- (d) iwi and Maori providers; and
+- (d) iwi and Māori providers; and
 - (e) voluntary service organisations; and
 - (f) church groups.
 
@@ -1127,7 +1159,7 @@ The following agencies work in a co-ordinated way within the welfare sector to d
 - (b) the Inland Revenue Department, which—
   - (i) has responsibility for the provision of advice and the payment of family support and child support payments to the public (the Inland Revenue Department's responsibilities include staffing welfare or reception centres where appropriate to help in matters relating to taxation, and in the collection and distribution of family and child support payments); and
   - (ii) will, during large-scale emergencies, maintain services for the forecasting and collection of Crown revenue and provide an assessment of the effect of the event on Crown revenue collection; and
-- (c) the Accident Compensation Corporation (ACC), which may defer its levy collection following a civil defence emergency, and will, to the extent possible, ensure that—
+- (c) the Accident Compensation Corporation (**ACC**), which may defer its levy collection following a civil defence emergency, and will, to the extent possible, ensure that—
   - (i) people can continue to lodge claims (either directly with ACC or through a centralised emergency registration centre); and
   - (ii) claimants receive quality health and rehabilitation services in a timely manner; and
   - (iii) claimants who are unable to work because of their injury receive, or continue to receive, weekly compensation payments (in lieu of their salary); and
@@ -1136,12 +1168,12 @@ The following agencies work in a co-ordinated way within the welfare sector to d
 - (d) the Ministry of Education, which supplies information to NWRCG about affected education facilities, and works with—
   - (i) CYF to look after children in school during an emergency who are separated from their caregivers; and
   - (ii) Housing New Zealand Corporation to identify any available houses that could be used for short-term accommodation); and
-- (e) Te Puni Kokiri, which will—
+- (e) Te Puni Kōkiri, which will—
   - (i) provide staff for recovery centres; and
   - (ii) work with local iwi to assess the need for mobile welfare services; and
   - (iii) link to iwi providers who can give welfare support; and
 - (f) the Salvation Army, which—
-  - (i) offers a variety of welfare support services across New Zealand, including
+  - (i) offers a variety of welfare support services across New Zealand, including—
     - (A) stand-alone catering units:
     - (B) pastoral welfare support units:
     - (C) welfare needs assessments (clothing and furnishings):
@@ -1156,7 +1188,7 @@ The following agencies work in a co-ordinated way within the welfare sector to d
   - (iv) registration forms to support the inquiry system; and
   - (v) a national inquiry centre to handle calls related to people in an affected area in support of MCDEM; and
   - (vi) statistics and reports derived from information received by the national inquiry system; and
-- (h) Victim Support, which provides ongoing emotional and practical support, information, and personal advocacy to ensure that the needs, rights, and entitlements of those affected are met; and—
+- (h) Victim Support, which provides ongoing emotional and practical support, information, and personal advocacy to ensure that the needs, rights, and entitlements of those affected are met; and
 - (i) St John, which offers welfare support services across New Zealand including—
   - (i) first aid; and
   - (ii) meet, greet, and advocacy for patients at hospitals and welfare centres; and
@@ -1167,7 +1199,7 @@ The following agencies work in a co-ordinated way within the welfare sector to d
 
 <a id="DLM357621"></a>
 
-### 7 Readiness
+### Part 7 Readiness
 
 <a id="DLM357622"></a>
 
@@ -1195,7 +1227,7 @@ Agencies should plan, train, exercise, and equip themselves in co-ordination wit
 
 #### 53 Nationwide levels of civil defence emergency management operation
 
-(1) The following are the five indicative levels of civil defence emergency management operation and the co-ordination or support (or both) required for each:
+(1) The following are the 5 indicative levels of civil defence emergency management operation and the co-ordination or support (or both) required for each:
 
 - (a) level 1: single-agency incidents with on-site co-ordination:
 - (b) level 2: multi-agency incidents with on-site, local co-ordination; these are managed by the incident controller of the relevant lead agency:
@@ -1230,20 +1262,20 @@ Core readiness arrangements are—
 
 (3) CIMS is about teamwork in emergency management through sharing common terminology, using a modular organisational structure, integrating communications, using common incident action plans, ensuring manageable spans of control, and sharing resources.
 
-(4) Co-ordination is based on four core elements—
+(4) Co-ordination is based on 4 core elements—
 
 - (a) control; and
 - (b) planning and intelligence; and
 - (c) operations; and
 - (d) logistics.
 
-(5) Multi-agency incident control (horizontally across agencies) is exercised by the senior first responder but is transferred on the basis of which agency has primacy for the incident type (for example, police for law and order situations).
+(5) Multi-agency incident control (horizontally across agencies) is exercised by the senior first responder but is transferred on the basis of which agency has primacy for the incident type (for example, Police for law and order situations).
 
 <a id="DLM357627"></a>
 
 #### 56 Public education
 
-The National Public Education Strategy 2003--2008 (the details of which are set out in The Guide)—
+The National Public Education Strategy 2003–2008 (the details of which are set out in *The Guide*)—
 
 - (a) seeks increased individual and community awareness and acknowledgement of all hazards, and improved preparedness to cope in a civil defence emergency; and
 - (b) aims to increase community awareness, understanding, and participation in civil defence emergency management.
@@ -1252,7 +1284,7 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 #### 57 Professional development
 
-(1) The capability and capacity of the civil defence emergency management sector to perform appropriately in a civil defence emergency relies on an integrated, broad network of under-standings, skills, and relationships. In the civil defence emergency management context, professional development is the process of developing people to perform appropriately together under potentially high levels of stress. It encompasses recruitment, selection, learning, support, and performance review functions appropriate for the civil defence emergency management setting.
+(1) The capability and capacity of the civil defence emergency management sector to perform appropriately in a civil defence emergency relies on an integrated, broad network of understandings, skills, and relationships. In the civil defence emergency management context, professional development is the process of developing people to perform appropriately together under potentially high levels of stress. It encompasses recruitment, selection, learning, support, and performance review functions appropriate for the civil defence emergency management setting.
 
 (2) Co-ordinated civil defence emergency management professional development opportunities should be an integral part of key civil defence emergency management roles, including (but not limited to)—
 
@@ -1263,7 +1295,7 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 - (e) EOC and NCMC co-ordination, operations, intelligence, planning, logistics, welfare, and liaison staff; and
 - (f) governance, executive, and senior management staff of local authorities; and
 - (g) other staff or contractors associated with local authorities who fulfil roles required in civil defence emergencies; and
-- (h) regional office staff of central government agencies, as part of their civil defence emergency management responsibilities; and—
+- (h) regional office staff of central government agencies, as part of their civil defence emergency management responsibilities; and
 - (i) management, staff, and volunteers from emergency services; and
 - (j) management, staff, and volunteers from community service and welfare agencies who have a role to play in civil defence emergencies.
 
@@ -1271,7 +1303,7 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 #### 58 Exercise programmes
 
-(1) A national civil defence emergency management exercise programme is a means by which the operational capability of agencies, and CDEM Groups and their partners, such as life-line utilities, may be tested in relation to civil defence emergency management (details of the programme are set out in The Guide).
+(1) A national civil defence emergency management exercise programme is a means by which the operational capability of agencies, and CDEM Groups and their partners, such as life-line utilities, may be tested in relation to civil defence emergency management (details of the programme are set out in *The Guide*).
 
 (2) The national exercise programme—
 
@@ -1282,7 +1314,7 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 <a id="DLM357630"></a>
 
-### 8 Response
+### Part 8 Response
 
 <a id="DLM357631"></a>
 
@@ -1316,9 +1348,9 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 - (h) protection of natural and physical resources (to the extent reasonably possible in the circumstances); and
 - (i) preservation of economic activity.
 
-<a id="DLM357632"></a>
+<a id="DLM1879721"></a>
 
-###### General warnings
+##### *General warnings*
 
 <a id="DLM357633"></a>
 
@@ -1330,7 +1362,7 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 (3) For unpredictable events like earthquakes, where warning is not possible, the objective is to inform emergency response by providing assessments of the likely impact on any affected areas.
 
-(4) The responsibility for issuing warnings rests with the agency that through its normal function is involved with the identification and analysis of the particular hazard or threat (see Appendix 1).
+(4) The responsibility for issuing warnings rests with the agency that through its normal function is involved with the identification and analysis of the particular hazard or threat (see [Appendix 1](#DLM1873615)).
 
 (5) Relevant government agencies, CDEM Groups, local authorities, and lifeline utilities must maintain arrangements to respond to warnings.
 
@@ -1357,9 +1389,9 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 (3) The standard operating procedure under this system specifies the principles and methods for disseminating national warnings.
 
-(4) National warnings must be provided by MCDEM to CDEM Groups, local authorities, police, certain government departments, lifeline utilities, and certain broadcasters.
+(4) National warnings must be provided by MCDEM to CDEM Groups, local authorities, Police, certain government departments, lifeline utilities, and certain broadcasters.
 
-(5) Different hazards require different types of warnings and procedures. The civil defence emergency management hazards for which national warnings may be issued are listed in Appendix 1.
+(5) Different hazards require different types of warnings and procedures. The civil defence emergency management hazards for which national warnings may be issued are listed in [Appendix 1](#DLM1873615).
 
 (6) CDEM Groups are responsible for—
 
@@ -1368,9 +1400,9 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 (7) If arrangements are made with the duty officer of MCDEM, the national warning system is available to issue warnings with respect to hazards for which warning arrangements are decided and maintained by other responsible agencies.
 
-<a id="DLM357636"></a>
+<a id="DLM1879722"></a>
 
-###### National Crisis Management Centre
+##### *National Crisis Management Centre*
 
 <a id="DLM357637"></a>
 
@@ -1405,7 +1437,7 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 (2) NCMC is used to gather, collate, assess and produce information, direct response operations and support, issue public information and conduct media liaison, inform and advise the Government, and, where required, co-ordinate government and non-government resources.
 
-(3) The nature of the civil defence emergency determines the level of activation. NCMC may operate in any of the modes indicated in Appendix 2.
+(3) The nature of the civil defence emergency determines the level of activation. NCMC may operate in any of the modes indicated in [Appendix 2](#DLM1873618).
 
 (4) Activating NCMC for a civil defence emergency necessarily involves links with—
 
@@ -1423,9 +1455,9 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 - (f) the New Zealand Fire Service (urban and rural); and
 - (g) the New Zealand Police.
 
-<a id="DLM357640"></a>
+<a id="DLM1879723"></a>
 
-###### Emergency information management
+##### *Emergency information management*
 
 <a id="DLM357641"></a>
 
@@ -1468,7 +1500,7 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
   - (iv) courier; and
 - (f) conform, where practical, to equivalent business-as-usual practice and national standard specifications; and
 - (g) use interoperable data standards; and
-- (h) use business continuity principles (for example, emergency recovery, off-site backup, multiple (redundant) telecommunication paths); and—
+- (h) use business continuity principles (for example, emergency recovery, off-site backup, multiple (redundant) telecommunication paths); and
 - (i) ensure information is appropriately secured.
 
 (2) To ensure that consistent information is available to support decision making at the national level, the following must occur:
@@ -1484,11 +1516,11 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 (3) Relevant government security standards and policies should be followed.
 
-(4) When forwarding information to the National Controller, CDEM Groups complete the national-level information template (further detail is in The Guide).
+(4) When forwarding information to the National Controller, CDEM Groups complete the national-level information template (further detail is in *The Guide*).
 
-<a id="DLM357644"></a>
+<a id="DLM1879724"></a>
 
-###### Public information management
+##### *Public information management*
 
 <a id="DLM357645"></a>
 
@@ -1504,7 +1536,7 @@ The National Public Education Strategy 2003--2008 (the details of which are set 
 
 (3) The ultimate audience includes all people directly or indirectly affected by the emergency.
 
-(4) The detail of public information management is provided in The Guide.
+(4) The detail of public information management is provided in *The Guide*.
 
 <a id="DLM357646"></a>
 
@@ -1540,11 +1572,11 @@ The principles underpinning management of public information at a national level
 
 (4) MCDEM will develop arrangements with national news media agencies to ensure effective and consistent broadcast of warnings and information.
 
-(5) The New Zealand Red Cross will provide, on request by the police, a national inquiry centre to answer inquiries about people in the impact area.
+(5) The New Zealand Red Cross will provide, on request by the Police, a national inquiry centre to answer inquiries about people in the impact area.
 
-<a id="DLM357649"></a>
+<a id="DLM1879725"></a>
 
-###### Mass evacuation
+##### *Mass evacuation*
 
 <a id="DLM357650"></a>
 
@@ -1611,11 +1643,11 @@ The principles underpinning management of public information at a national level
 
 #### 78 Process for evacuation
 
-The process for evacuation (including command, control, and co-ordination, public instructions, special categories of evacuees, security, and evacuee return) is contained in The Guide.
+The process for evacuation (including command, control, and co-ordination, public instructions, special categories of evacuees, security, and evacuee return) is contained in *The Guide*.
 
-<a id="DLM357656"></a>
+<a id="DLM1879726"></a>
 
-###### International assistance for New Zealand
+##### *International assistance for New Zealand*
 
 <a id="DLM357657"></a>
 
@@ -1660,7 +1692,7 @@ The process for evacuation (including command, control, and co-ordination, publi
 - (c) the Virtual On Site Operations Coordination Centre, which provides an Internet tool to facilitate the information exchange between responding governments and organisations involved during an emergency; and
 - (d) surge capacity available through OCHA, which provides a mechanism to rapidly deploy international resources to emergencies with the aim of supporting the co-ordination function in the field.
 
-(3) New Zealand joined consensus on United Nations General Assembly Resolutions 46/182 and 57/150, which were adopted without vote. OCHA is able to deploy resources at short notice if requested by New Zealand in a state of national emergency or a civil defence emergency of national significance (further detail is contained in The Guide).
+(3) New Zealand joined consensus on United Nations General Assembly Resolutions 46/182 and 57/150, which were adopted without vote. OCHA is able to deploy resources at short notice if requested by New Zealand in a state of national emergency or a civil defence emergency of national significance (further detail is contained in *The Guide*).
 
 (4) The United Nations maintains an international register of all types of assets available, which can be accessed, if necessary, through OCHA.
 
@@ -1672,11 +1704,11 @@ The Ministry of Foreign Affairs and Trade will maintain effective lines of commu
 
 <a id="DLM357665"></a>
 
-### 9 Recovery
+### Part 9 Recovery
 
-<a id="DLM357666"></a>
+<a id="DLM1879727"></a>
 
-###### Civil defence emergency management recovery
+##### *Civil defence emergency management recovery*
 
 <a id="DLM357667"></a>
 
@@ -1700,7 +1732,7 @@ The Ministry of Foreign Affairs and Trade will maintain effective lines of commu
 
 (9) Recovery consists of co-ordinated efforts and processes to effect the short-, medium-, and long-term holistic regeneration of a community following an emergency.
 
-(10) Recovery encompasses the community and four environments—
+(10) Recovery encompasses the community and 4 environments—
 
 - (a) social; and
 - (b) economic; and
@@ -1735,7 +1767,7 @@ The Ministry of Foreign Affairs and Trade will maintain effective lines of commu
 
 #### 86 Process of civil defence emergency management recovery
 
-The process of civil defence emergency management recovery, including decision-making, reporting, and media management, is provided in The Guide.
+The process of civil defence emergency management recovery, including decision-making, reporting, and media management, is provided in *The Guide*.
 
 <a id="DLM357670"></a>
 
@@ -1753,13 +1785,13 @@ It is important to establish an exit strategy which should include—
 
 <a id="DLM357671"></a>
 
-### 10 Government financial support
+### Part 10 Government financial support
 
 <a id="DLM357672"></a>
 
 #### 88 Government financial support for civil defence emergencies
 
-(1) Arrangements for government financial support for emergencies are determined by Cabinet. The Guide is to be updated as necessary to record the current arrangements. Ongoing work is being undertaken to further develop arrangements.
+(1) Arrangements for government financial support for emergencies are determined by Cabinet. *The Guide* is to be updated as necessary to record the current arrangements. Ongoing work is being undertaken to further develop arrangements.
 
 (2) The provisions for government financial support apply whether or not there is a state of national emergency or a civil defence emergency of national significance.
 
@@ -1776,7 +1808,7 @@ It is important to establish an exit strategy which should include—
 
 (3) The aim of any government assistance is to provide the minimum level of assistance required to restore to the community the capacity for self-help and to provide solutions that are the most appropriate long-term solutions. This does not imply an obligation to restore a community to a better state than existed before the emergency, and nor is there an obligation to restore to previous levels if those are not sustainable in the longer term. Upgrading of facilities to a level greater than existed previously may be considered as special policy in cases where such upgrading would decrease the likelihood of a recurrence of the civil defence emergency. Wherever possible, government assistance will be provided in accordance with existing departmental policies. Specific principles for recovery assistance are that—
 
-- (a) government has a role in the recovery process after a significant civil defence emergency; and
+- (a) Government has a role in the recovery process after a significant civil defence emergency; and
 - (b) any government response programme should be designed to restore the community capacity for self-help and be consistent with any government policies regarding mitigation and alleviation measures; and
 - (c) initial and primary responsibility for recovery rests with the local community; and
 - (d) risk management and its associated costs should be carried by the individuals, businesses, and local authorities that benefit and are best able to manage or mitigate the risk; and
@@ -1795,7 +1827,7 @@ It is important to establish an exit strategy which should include—
 - (c) government assistance will aid the co-ordination of the recovery process to a significant extent; or
 - (d) there are advantages of economies of scale.
 
-(5) In addition to immediate response measures co-ordinated by MCDEM or other departments, government can normally be expected to provide the following:
+(5) In addition to immediate response measures co-ordinated by MCDEM or other departments, Government can normally be expected to provide the following:
 
 - (a) emergency feeding, housing, and welfare assistance for affected people where this assistance is not available from other sources or agencies; and
 - (b) transportation assistance if evacuation becomes necessary; and
@@ -1804,64 +1836,104 @@ It is important to establish an exit strategy which should include—
   - (i) insurance cannot be obtained; or
   - (ii) the responsible agency cannot effect restoration within an appropriate time frame; and
 - (e) technical assistance with respect to other damage (this will normally be restricted to providing additional expertise to assist in the detailed assessment of damage, establishing procedures, and any necessary support to expedite insurance claims and damage repair, and, if necessary, temporarily providing additional labour to expedite clean-up operations); and
-- (f) co-ordination of the response from government through the Director and, if necessary, the appointment of a Recovery Co-ordinator and the staff and facilities necessary for the Recovery Co-ordinator to carry out his or her role.
+- (f) co-ordination of the response from Government through the Director and, if necessary, the appointment of a Recovery Co-ordinator and the staff and facilities necessary for the Recovery Co-ordinator to carry out his or her role.
 
-**Appendices**
+|  |
+| --- |
+| **Appendices** |
 
-<a id="DLM357674"></a>
+<a id="DLM1873615"></a>
 
-## Appendix 1 National warnings
+### Appendix 1 **National warnings**
 
-cls [60(4)](#DLM357633), [62(5)](#DLM357635)
+[cls 60(4)](#DLM357633), [62(5)](#DLM357635)
+
+<a id="DLM1873626"></a>
+
+##### Civil defence emergency management hazards for which national warnings can be issued
 
 |  |  |  |
 | --- | --- | --- |
-| Civil defence emergency management hazards for which national warnings can be issued |  |  |
 | **Hazard** | **Responsible agency** | **Support agency or agencies** |
-| Severe weather | MetService | MCDEM, Ministry of Health, CDEM Groups, police, fire service, and nominated radio and TV |
+| Severe weather | MetService | MCDEM, Ministry of Health, CDEM Groups, Police, fire service, and nominated radio and TV |
 | Earthquake | Institute of Geological and Nuclear Sciences Limited | MCDEM, Ministry of Health, CDEM Groups, and fire service |
-| Volcanic unrest/eruption | Institute of Geological and Nuclear Sciences Limited | MCDEM, Ministry of Health, CDEM Groups, police, and fire service |
-| Tsunami | MCDEM | Ministry of Health, CDEM Groups, police, fire service, and nominated radio and TV |
-| **Note** |  |  |
-| National warnings can be issued via the national warning system for any type of hazard. |  |  |
+| Volcanic unrest/eruption | Institute of Geological and Nuclear Sciences Limited | MCDEM, Ministry of Health, CDEM Groups, Police, and fire service |
+| Tsunami | MCDEM | Ministry of Health, CDEM Groups, Police, fire service, and nominated radio and TV |
 
-<a id="DLM357676"></a>
+<a id="DLM1873628"></a>
 
-## Appendix 2 NCMC modes
+###### Note:
 
-cl [65(3)](#DLM357639)
+National warnings can be issued via the national warning system for any type of hazard.
 
-|  |  |  |
-| --- | --- | --- |
-| **Mode** | **Roles** | **Scale** |
-| 1 Monitor | Monitor and assess incidents that may lead to a state of local emergency. | Standby. |
-|  |  | Minimal staffing to monitor impending or actual event. |
-|  | Monitor and assess local emergencies. | Other staff on standby. |
-|  |  | Support agencies notified. |
-| 2 Engage | In addition to monitoring activities: collect, analyse, and disseminate information on emergencies; report to/advise government; provide public information service. | Standby. |
-|  |  | Increased staffing. |
-|  |  | Support agencies kept informed. |
-| 3 Assist | In addition to interaction activities: process/co-ordinate requests for support from regional and local organisations. | Partial to full staffing. |
-|  |  | NCMC fully operational. |
-|  |  | All supporting agencies activated. |
-| 4 Manage | Collect, analyse, and disseminate information on emergency (including the provision of a public information service). | Significant emergency. |
-|  |  | Full staffing. |
-|  | Control the overall response. | NCMC fully operational. |
-|  | Co-ordinate logistical support, including aid from overseas and international liaison. Report to/advise government. | All MCDEM staff committed. |
-|  |  | All supporting agencies activated. |
+<a id="DLM1873618"></a>
 
-Diane Morcom,
+### Appendix 2 **NCMC modes**
 
-Clerk of the Executive Council.
+[cl 65(3)](#DLM357639)
 
-<a id="DLM357679"></a>
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Mode** |  | **Roles** | **Scale** |
+| 1 | Monitor | Monitor and assess incidents that may lead to a state of local emergency. | Standby.<br>Minimal staffing to monitor impending or actual event. |
+|  |  | Monitor and assess local emergencies. | Other staff on standby.<br>Support agencies notified. |
+| 2 | Engage | In addition to monitoring activities: collect, analyse, and disseminate information on emergencies; report to/advise Government; provide public information service. | Standby.<br>Increased staffing.<br>Support agencies kept informed. |
+| 3 | Assist | In addition to interaction activities: process/co-ordinate requests for support from regional and local organisations. | Partial to full staffing.<br>NCMC fully operational.<br>All supporting agencies activated. |
+| 4 | Manage | Collect, analyse, and disseminate information on emergency (including the provision of a public information service). | Significant emergency.<br>Full staffing. |
+|  |  | Control the overall response. | NCMC fully operational. |
+|  |  | Co-ordinate logistical support, including aid from overseas and international liaison. Report to/advise Government. | All MCDEM staff committed.<br>All supporting agencies activated. |
 
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 July 2006, makes the national civil defence emergency management plan set out in the Schedule.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 17 November 2005.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the National Civil Defence Emergency Management Plan Order 2005. The reprint incorporates all the amendments to the order as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+
+Coroners Act 2006 (2006 No 38): [section 143](../../../act/public/2006/38-coroners-act-2006.md#DLM378300)
