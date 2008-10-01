@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 24 August 2004
 
@@ -357,7 +357,7 @@ In this Act, unless the context otherwise requires,—
 
 **network utility operator** means a person who—
 
-- (a) undertakes or proposes to undertake the distribution or transmission by pipeline of natural or manufactured gas, petroleum, or geothermal energy; or
+- (a) undertakes or proposes to undertake the distribution or transmission by pipeline of natural or manufactured gas, petroleum, biofuel, or geothermal energy; or
 - (b) operates or proposes to operate a network for the purpose of—
   - (i) telecommunication as defined in section [5](../2001/103-telecommunications-act-2001.md#DLM124974) of the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960); or
   - (ii) radiocommunications as defined in section [2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575); or
@@ -517,6 +517,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **dam** paragraph (a)(iii): repealed, on 15 March 2008, by [section 6(1)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **estimated value**: amended, on 15 March 2008, by [section 6(2)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **large dam**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7 **owner** paragraph (b)(ii): substituted, on 15 March 2008, by [section 6(3)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **prescribed fee**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **restricted building work**: substituted, on 15 March 2008, by [section 6(4)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
@@ -9710,7 +9711,7 @@ A territorial authority that issues a project information memorandum need not co
 
 ### 1 General
 
-This is an eprint of the Building Act 2004. It incorporates all the amendments to the Building Act 2004 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Building Act 2004. It incorporates all the amendments to the Building Act 2004 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -9719,6 +9720,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
+
+Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
 [Building (Building Consent Authority Transition) Order 2008](../../../secondary-legislation/pco-drafted/2008/147-building-building-consent-authority-transition-order-2008.md#DLM1319300) (SR 2008/147)
 
