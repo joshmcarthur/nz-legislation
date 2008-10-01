@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 15 December 1995
 
@@ -758,7 +758,13 @@ unless the Court is satisfied that the standard condition relating to weapons is
 - (a) The standard condition relating to weapons has been discharged pursuant to section [22](#DLM372160) of this Act; or
 - (b) The terms of the standard condition relating to weapons have been modified pursuant to that section—
 
-does not oblige any member of the Police to issue a firearms licence to any person to whom that standard condition applied or, as the case requires, applies.
+does not oblige any Police employee to issue a firearms licence to any person to whom that standard condition applied or, as the case requires, applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(6): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM372162"></a>
 
@@ -2751,12 +2757,14 @@ has effect and may be varied, discharged, and enforced, for the purposes of this
 
 ### 1 General
 
-This is an eprint of the Domestic Violence Act 1995. It incorporates all the amendments to the Domestic Violence Act 1995 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Domestic Violence Act 1995. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
