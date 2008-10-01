@@ -2,6 +2,7 @@
 title: "Cremation Regulations 1973"
 work: "secondary-legislation/pco-drafted/1973/154"
 number: "SR 1973/154"
+made: "1973-06-18"
 gazetted: "1973-06-01"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1973-06-01"
 
 # Cremation Regulations 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Health.
 
@@ -164,7 +171,7 @@ Provided that it shall not be necessary for any such approval to be obtained in 
 
 - (a) A certificate in form [B](#DLM39825) in Schedule 1 to these regulations has been given by a medical practitioner who has attended the deceased during his last illness, and who can certify definitely as to the cause of death; or
 - (b) A certificate has been given by a Coroner in form [C](#DLM39826) in Schedule 1 to these regulations; or
-- (c) A certificate has been given by a Justice, and countersigned by a member of the Police above the rank of constable, in form [D](#DLM39828) in Schedule 1 to these regulations.
+- (c) A certificate has been given by a Justice, and countersigned by a member of the Police above the level of position of constable, in form [D](#DLM39828) in Schedule 1 to these regulations.
 
 (2) The Medical Referee shall, in every case where he considers it necessary, requite to be delivered to him a statutory declaration or other evidence as to the identity of the deceased.
 
@@ -195,6 +202,7 @@ the Medical Referee is not satisfied that the cause of death has been definitely
 <details><summary>Amendment history</summary>
 
 - Subclause (1) was substituted, as from 1 November 1980, by regulation [4](#DLM39802) Cremation Regulations 1973, Amendment No 1 (SR 1980/208).
+- Regulation 7(1)(c): amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subclause (3) was amended, as from 1 January 2001, by section [111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000” for the words “the Crown or by a Hospital Board”.
 
 </details>
@@ -385,7 +393,13 @@ I HEREBY certify that—
 - (c) The cause of death is stated in the post-mortem report to be  \_\_\_\_ ; and
 - (d) I have authorised, pursuant to the said section 7, the burial of the body.
 
-![Image](154-cremation-regulations-1973/reg_nzl_pub.1973_154_end_sch.first_frm.d_gph.18_v1.jpg) Particulars of Deceased Person Full name (if known): Sex: Age: Date: Signature: Justice of the Peace I have no reason to believe that circumstances exist which are likely to call for a further examination of the body of the above-mentioned deceased person. Date: Signature: Member of the Police Rank NOTE—The member of the police countersigning this form must hold a rank above that of constable.
+![Cremation Regulations 1973](154-cremation-regulations-1973/cremationsch1formd.jpg) Particulars of Deceased Person Full name (if known): Sex: Age: Date: Signature: Justice of the Peace I have no reason to believe that circumstances exist which are likely to call for a further examination of the body of the above-mentioned deceased person. Date: Signature: Member of the Police Level of position NOTE—The member of the police countersigning this form must hold a rank above that of constable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form D: amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM39830"></a>
 
@@ -546,3 +560,17 @@ The principal changes are as follows:
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 21 June 1973.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Cremation Regulations 1973. It incorporates all the amendments to the regulations as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
