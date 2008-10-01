@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 17 October 2002
 
@@ -1281,13 +1281,19 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (2) However, if the urgency of the situation requires, a report under section [43](#DLM152782) may be made orally to any member of the police authorised for the purpose by the Commissioner of Police, but in any case of that kind the financial institution or other person must, as soon as practicable, forward to that Commissioner a report that complies with the requirements of subsection [(1)](#DLM152784).
 
-(3) The Commissioner of Police may confer the authority to receive a report under subsection [(2)](#DLM152784) on any specified member of the police or on members of the police of any specified rank or class, or on any member or members of the police for the time being holding any specified office or specified class of offices.
+(3) The Commissioner of Police may confer the authority to receive a report under subsection [(2)](#DLM152784) on any specified member of the police or on members of the police of any specified level of position or class, or on any member or members of the police for the time being holding any specified office or specified class of offices.
 
 (4) If a report under section [43](#DLM152782) is made by or on behalf of a financial institution in respect of property that came into the possession or immediate control of the financial institution through a transaction conducted or proposed to be conducted through the financial institution, the financial institution need not make a suspicious transaction report in respect of the transaction or proposed transaction unless asked to do so by or on behalf of the Commissioner of Police.
 
 (5) In this section, section [47](#DLM152787), and Schedule [5](#DLM154177), **facility**, **financial institution**, **suspicious transaction report**, and **transaction** have the meanings given to them in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
 
 1996 No 9 s [15(2)-(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM152785"></a>
 
@@ -4384,13 +4390,15 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is an eprint of the Terrorism Suppression Act 2002. It incorporates all the amendments to the Terrorism Suppression Act 2002 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Terrorism Suppression Act 2002. It incorporates all the amendments to the Terrorism Suppression Act 2002 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102)
 
