@@ -2,6 +2,7 @@
 title: "Fisheries (Central Area Commercial Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/217"
 number: "SR 1986/217"
+made: "1986-09-02"
 gazetted: "1970-03-25"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1970-03-25"
 
 # Fisheries (Central Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Fisheries.
 
@@ -966,6 +973,28 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 </details>
 
+<a id="DLM1651303"></a>
+
+#### 6C Trawling prohibited from Tirua Point to Pariokariwa Point
+
+(1) A commercial fisher must not use a trawl net for fishing in the waters lying within an area bounded by a line that—
+
+- (a) extends from Tirua Point (at 38°23.22′S and 174°38.04′E), then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.88′S and 174°37.24′E); and
+- (b) then proceeds in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.92′S and 174°37.22′E), then follows a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.36′S and 174°37.03′E); and
+- (c) then proceeds in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.40′S and 174°37.01′E), then follows a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.88′S and 174°35.23′E); and
+- (d) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.98′S and 174°35.23′E), then follows a line along the mean high-water mark to Pariokariwa Point (at 38°53.49′S and 174°30.35′E); and
+- (e) then proceeds generally north-west 2 nautical miles to 38°52.23′S and 174°28.27′E; and
+- (f) then proceeds in a northerly direction to a point (at 38°22.84′S and 174°35.55′E); and
+- (g) then proceeds in a straight line along the Central Fishery Area Management boundary to Tirua Point (at 38°23.22′S and 174°38.04′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6C: inserted, on 1 October 2008, by [regulation 4](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563207) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/269).
+
+</details>
+
 <a id="DLM107716"></a>
 
 #### 7 Danish seining prohibited around lower North Island
@@ -1031,10 +1060,21 @@ No commercial fisher shall use any set net within these waters defined by a line
 
 #### 7D Set netting prohibited from Tirua Point to Pariokariwa Point
 
-No commercial fisher may use any set net in the waters lying within 4 nautical miles from the mean high-water mark that extends from Tirua Point (at approximately 38°23.22'S and 174°38.04'E); then following a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at approximately 38°39.88'S and 174°37.24'E); then in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.92'S and 174°37.22'E); then following a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at approximately 38°42.36'S and 174°37.03'E); then in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.40'S and 174°37.01'E); then following a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.88'S and 174°35.23'E); then in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.98'S and 174°35.23'E); then following a line along the mean high-water mark to Pariokariwa Point (at approximately 38°53.49'S and 174°30.35'E).
+(1) A commercial fisher must not use a set net for fishing in the waters lying within an area bounded by a line that—
+
+- (a) extends from Tirua Point (at 38°23.22′S and 174°38.04′E), then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.88′S and 174°37.24′E); and
+- (b) then proceeds in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.92′S and 174°37.22′E), then follows a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.36′S and 174°37.03′E); and
+- (c) then proceeds in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.40′S and 174°37.01′E), then follows a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.88′S and 174°35.23′E); and
+- (d) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.98′S and 174°35.23′E), then follows a line along the mean high-water mark to Pariokariwa Point (at 38°53.49′S and 174°30.35′E); and
+- (e) then proceeds generally north-west 7 nautical miles to 38°49.23′S and 174°23.23′E; and
+- (f) then proceeds in a northerly direction to a point (at 38°21.80′S and 174°29.43′E); and
+- (g) then proceeds in a straight line along the Central Fishery Management Area boundary to Tirua Point (at 38°23.22′S and 174°38.04′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7D: substituted, on 1 October 2008, by [regulation 5](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563209) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/269).
 - 7D was inserted, as from 21 September 2001, by regulation 3 Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2001 (SR 2001/278).
 - Regulation 7D was substituted, as from 2 October 2003, by regulation [3](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208860) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
 - Regulation 7D was substituted, as from 1 October 2005, by regulation [3](../2005/192-fisheries-central-area-commercial-fishing-amendment-regulations-2005.md#DLM337900) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2005 (SR 2005/192).
@@ -1479,7 +1519,7 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 (1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of regulations [7B](#DLM107723), [13](#DLM107750), [13A](#DLM107754), [14B(4)](#DLM107772) or [(5)](#DLM107772), [14D](#DLM107783), or [14E](#DLM107786).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations 3 to 7A, 7C to 12, 14, 14G, 14H, 14I, 14J, 14M, or 15.
+(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [3](#DLM107693), [3A](#DLM107696), [4 to 6](#DLM107701), [6A](#DLM107708), [6B](#DLM107713), [6C](#DLM1651303), [7](#DLM107716), [7A](#DLM107719), [7C](#DLM107727), [7D](#DLM107730), [8](#DLM107734), [9](#DLM107736), [9A](#DLM107741), [10 to 12](#DLM107744), [14](#DLM107757), [14G](#DLM107796), [14H](#DLM107799), [14I](#DLM107901), [14J](#DLM107905), [14M](#DLM107928), or [15](#DLM107932).
 
 <details><summary>Amendment history</summary>
 
@@ -1488,6 +1528,7 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 - Regulation 16 was substituted, as from 1 October 2001, by regulation [8](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82125) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Subclause (1) was amended, as from 2 October 2003, by regulation [5(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225) by substituting the expression “14B(4) or (5)” for the expression “14B(3), (4), or (5)”.
 - Subclause (1) was amended, as from 1 April 2004, by regulation [4(1)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69) by omitting the expression “14C(1),”.
+- Regulation 16(2): amended, on 1 October 2008, by [regulation 6](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563211) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/269).
 - Subclause (2) was amended, as from 11 July 2002, by regulation 3 Fisheries (Central Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/160) by inserting the expression “14B(1),” before the expression “14B(2),”.
 - Subclause (2) was amended, as from 1 October 2002, by regulation [5](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156354) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275), by omitting the expression “14F,”.
 - Subclause (2) was amended, as from 2 October 2003, by regulation [5(2)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225) by omitting the expression “14B(1), 14B(2),”.
@@ -1652,3 +1693,17 @@ These regulations should be considered in conjunction with the Fisheries (Commer
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Central Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Central Area Commercial Fishing) Regulations 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563200) 2008 (SR 2008/269)
