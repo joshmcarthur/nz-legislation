@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 23 December 1977
 
@@ -1694,7 +1694,7 @@ the Minister may authorise it.
 
 - (a) Any public purpose; or
 - (b) Providing access to any area included in an agreement, lease, or licence granted under the powers conferred by this Act; or
-- (c) The distribution or transmission by pipeline of natural or manufactured gas, petroleum, or geothermal energy; or
+- (c) The distribution or transmission by pipeline of natural or manufactured gas, petroleum, biofuel, or geothermal energy; or
 - (d) An electrical installation or work, as defined in section [2](../1992/122-electricity-act-1992.md#DLM281866) of the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857); or
 - (e) The provision of water systems; or
 - (f) Providing or facilitating access or the supply of water to or the drainage of any other land not forming part of the reserve or for any other purpose connected with any such land.
@@ -1716,6 +1716,7 @@ by the establishment and lawful exercise of the right of way or other easement.
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1)(c): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (1)(f) was substituted, as from 1 April 1980, by section 2 Reserves Amendment Act 1980 (1980 No 35). The Petroleum Act 1937 referred to was repealed, as from 1 April 1993, by section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) Health and Safety in Employment Act 1992 (1992 No 96).
 - Subsection (1A) was inserted, as from 1 January 1980, by section 16 Reserves Amendment Act 1979 (1979 No 63).
 - Subsection (4) was inserted, as from 27 December 1983, by section 5 Reserves Amendment Act 1983 (1983 No 43).
@@ -3919,12 +3920,14 @@ Section [125(1)](#DLM445092)
 
 ### 1 General
 
-This is an eprint of the Reserves Act 1977. It incorporates all the amendments to the Reserves Act 1977 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Reserves Act 1977. It incorporates all the amendments to the Reserves Act 1977 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
 [Reserves Amendment Act 2008](../2008/17-reserves-amendment-act-2008.md#DLM1209230) (2008 No 17)
